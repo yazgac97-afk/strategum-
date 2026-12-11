@@ -4,7 +4,30 @@
   const ANAHTAR_LS = "ai_anahtar";
   const SOHBET_LS = "ai_sohbet";
   const MODELLER = [["claude-sonnet-5-5", "Claude Sonnet 5.5 (dengeli)"], ["claude-opus-5-5", "Claude Opus 5.5 (en güçlü)"], ["claude-haiku-5-5", "Claude Haiku 5.5 (hızlı, ucuz)"]];
-  const ls = { al: (k) => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }, koy: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* yok */ } } };
+  const bellek = {};   // localStorage yazılamazsa (dolu, kapalı) değer bu oturum boyunca burada tutulur
+  const ls = {
+    al: (k) => { try { return localStorage.getItem(k) || bellek[k] || ""; } catch (e) { return bellek[k] || ""; } },
+    koy: (k, v) => { bellek[k] = v; try { localStorage.setItem(k, v); return localStorage.getItem(k) === v; } catch (e) { return false; } },
+    sil: (k) => { delete bellek[k]; try { localStorage.removeItem(k); } catch (e) { /* yok */ } },
+  };
+  // Yapıştırılan metinden anahtarı ayıkla: boşluk, satır sonu, görünmez karakter, tırnak ve "ANTHROPIC_API_KEY=" gibi önekler temizlenir
+  function anahtarAyikla(ham) {
+    const t = String(ham || "").normalize("NFKC").replace(/[\u200B-\u200D\u2060\uFEFF\u00A0\s]/g, "").replace(/[‐‑‒–—―−]/g, "-");
+    const m = t.match(/sk-ant-[A-Za-z0-9_-]+/);
+    return m ? m[0] : t.replace(/^["'`]+|["'`]+$/g, "");
+  }
+  // API hatalarını Türkçe ve ne yapılacağını söyleyen bir cümleye çevir
+  function hataCevir(durum, mesaj, tur) {
+    const m = String(mesaj || "");
+    if (durum === 401 || /invalid x-api-key|authentication/i.test(m)) return "Anthropic bu anahtarı tanımadı (invalid x-api-key). Anahtar silinmiş, yanlış kopyalanmış ya da eksik olabilir: console.anthropic.com → API Keys'ten yeni bir anahtar oluşturup tamamını kopyala.";
+    if (durum === 403 || tur === "permission_error") return "Anahtarın bu işlem için izni yok (" + m + "). Konsolda anahtarın bağlı olduğu workspace'i ve model erişimini kontrol et.";
+    if (/credit balance|billing|purchase credits/i.test(m)) return "Anthropic hesabında kredi yok. console.anthropic.com → Billing'den kredi yükleyince anahtar çalışır.";
+    if (durum === 404 || tur === "not_found_error") return "Seçili model bu anahtarla kullanılamıyor (" + m + "). Ayarlardan başka bir model seç.";
+    if (durum === 429 || tur === "rate_limit_error") return "Kullanım sınırına takıldın (rate limit). Biraz bekleyip tekrar dene.";
+    if (durum === 529 || tur === "overloaded_error") return "Anthropic şu an yoğun (overloaded). Birkaç saniye sonra tekrar dene.";
+    if (durum === 400 && /web_search|tool/i.test(m)) return "Web araması bu hesapta açık değil (" + m + "). Ayarlardan “Webde arama yapabilsin” işaretini kaldır ya da konsolda web aramayı etkinleştir.";
+    return m || ("HTTP " + durum);
+  }
   const AI = { mesajlar: [], mesgul: false, hata: "", ekler: [], iptal: null };   // ekler: kullanıcının tek tek kaldırabildiği bağlam parçaları (yalnız bellekte)
   try { AI.mesajlar = JSON.parse(ls.al(SOHBET_LS) || "[]"); } catch (e) { AI.mesajlar = []; }
   const ayar = () => (P.ayarlar.ai ||= { model: "claude-sonnet-5-5", web: true });
@@ -113,7 +136,7 @@ Kurallar:
       signal: AI.iptal ? AI.iptal.signal : undefined,
     });
     let j = null; try { j = await r.json(); } catch (e) { /* yok */ }
-    if (!r.ok) throw new Error(j?.error?.message || `HTTP ${r.status}`);
+    if (!r.ok) throw new Error(hataCevir(r.status, j?.error?.message, j?.error?.type));
     return j;
   }
   function araclar() {
@@ -217,28 +240,53 @@ Kurallar:
     }
     if (AI.mesgul) html += `<div class="ai-mesaj o yaziyor"><span></span><span></span><span></span></div><button type="button" class="dugme kucuk" id="ai-durdur" style="align-self:flex-start">■ Durdur</button>`;
     else if (navigator.onLine === false) html += `<div class="ai-hata" style="border-style:dashed">Çevrimdışı: asistan şu an yanıt veremez. Dersler, kartlar ve testler çalışmaya devam eder.</div>`;
-    if (AI.hata) html += `<div class="ai-hata">Hata: ${esc(AI.hata)}${/api key|x-api-key|authentication|401/i.test(AI.hata) ? " — API anahtarını kontrol et (⚙)." : ""}</div>`;
+    if (AI.hata) html += `<div class="ai-hata">Hata: ${esc(AI.hata)}${/anahtar|kredi|model|izni/i.test(AI.hata) ? ` <button type="button" class="dugme kucuk" id="ai-hata-ayar">Anahtar ve model ayarı</button>` : ""}</div>`;
     kutu.innerHTML = html;
     kutu.scrollTop = kutu.scrollHeight;
     kutu.querySelectorAll("[data-oneri]").forEach((b) => b.onclick = () => gonder(b.textContent));
     const dd = document.getElementById("ai-durdur"); if (dd) dd.onclick = durdur;
+    const ha = document.getElementById("ai-hata-ayar"); if (ha) ha.onclick = () => window.asistanAyar();
   }
   function kurulumHtml() {
     const a = ayar();
     return `<div class="ai-kurulum"><div class="ai-yildiz">✦</div><b>Asistanı kur</b>
       <p>Asistan, senin Anthropic hesabının API anahtarıyla çalışır (kullandıkça ücretlendirilir; web araması ayrıca 1.000 aramada 10 $). Anahtarı <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a> → API Keys bölümünden oluşturup buraya yapıştır. Anahtar yalnızca bu cihazda saklanır, ilerleme dışa aktarımına girmez.</p>
-      <input type="password" id="ai-anahtar" placeholder="sk-ant-..." autocomplete="off">
-      <select id="ai-model">${MODELLER.map(([k, ad]) => `<option value="${k}" ${a.model === k ? "selected" : ""}>${ad}</option>`).join("")}</select>
+      <div class="satir" style="gap:6px;flex-wrap:nowrap"><input type="password" id="ai-anahtar" placeholder="sk-ant-..." autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="flex:1;min-width:0"><button type="button" class="dugme kucuk" id="ai-goster" title="Anahtarı göster / gizle">👁</button></div>
+      <div id="ai-anahtar-durum" class="soluk kucuk" role="status"></div>
+      <select id="ai-model">${(MODELLER.some(([k]) => k === a.model) ? MODELLER : [...MODELLER, [a.model, a.model]]).map(([k, ad]) => `<option value="${k}" ${a.model === k ? "selected" : ""}>${ad}</option>`).join("")}</select>
       <label class="satir"><input type="checkbox" id="ai-web" ${a.web ? "checked" : ""}> Webde arama yapabilsin</label>
-      <button class="dugme ana" id="ai-kaydet">Kaydet ve başla</button></div>`;
+      <button class="dugme ana" id="ai-kaydet">Anahtarı dene ve kaydet</button>${ls.al(ANAHTAR_LS) ? `<button class="dugme hayalet kucuk" id="ai-sil">Kayıtlı anahtarı sil</button>` : ""}</div>`;
   }
   function kurulumBagla() {
     const k = $("#ai-kaydet"); if (!k) return;
     const anahtarVar = ls.al(ANAHTAR_LS); if (anahtarVar) $("#ai-anahtar").value = anahtarVar;
-    k.onclick = () => {
-      const v = $("#ai-anahtar").value.trim();
-      if (!/^sk-ant-/.test(v)) { bildir("Anahtar “sk-ant-” ile başlamalı"); return; }
-      ls.koy(ANAHTAR_LS, v); const a = ayar(); a.model = $("#ai-model").value; a.web = $("#ai-web").checked; kaydet(); ciz(); bildir("Asistan hazır ✦");
+    const durum = (t, renk) => { const d = $("#ai-anahtar-durum"); if (d) { d.textContent = t; d.style.color = renk ? `var(${renk})` : ""; } };
+    $("#ai-goster").onclick = () => { const i = $("#ai-anahtar"); i.type = i.type === "password" ? "text" : "password"; };
+    const sil = $("#ai-sil"); if (sil) sil.onclick = () => { ls.sil(ANAHTAR_LS); $("#ai-anahtar").value = ""; sil.remove(); durum("Kayıtlı anahtar silindi."); };
+    k.onclick = async () => {
+      const v = anahtarAyikla($("#ai-anahtar").value);
+      if (!v) { durum("Önce anahtarı yapıştır.", "--status-error"); return; }
+      if (/^sk-ant-(oat|ort)/.test(v)) { durum("Bu bir Claude abonelik / Claude Code oturum jetonu; API anahtarı değil. console.anthropic.com → API Keys'ten “sk-ant-api…” ile başlayan bir anahtar oluştur.", "--status-error"); return; }
+      if (!/^sk-ant-/.test(v)) { durum("Bu bir Anthropic API anahtarına benzemiyor (“sk-ant-” ile başlamalı). OpenAI vb. başka bir servisin anahtarı burada çalışmaz.", "--status-error"); return; }
+      $("#ai-anahtar").value = v;
+      if (navigator.onLine === false) { durum("Çevrimdışısın; anahtar denenemedi.", "--status-error"); return; }
+      k.disabled = true; durum("Anahtar deneniyor…");
+      let r, j = null;
+      try {
+        r = await fetch("https://api.anthropic.com/v1/models?limit=100", { headers: { "x-api-key": v, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" } });
+        try { j = await r.json(); } catch (e) { /* yok */ }
+      } catch (e) { k.disabled = false; durum("api.anthropic.com'a ulaşılamadı (" + (e.message || e) + "). İnternet bağlantını ya da güvenlik duvarını kontrol et.", "--status-error"); return; }
+      k.disabled = false;
+      if (!r.ok) { durum(hataCevir(r.status, j?.error?.message, j?.error?.type), "--status-error"); return; }
+      const var_ = new Set((j?.data || []).map((m) => m.id));
+      const a = ayar(); let model = $("#ai-model").value;
+      if (var_.size && !var_.has(model)) {   // seçili model bu hesapta yoksa listedeki en uygun modele geç
+        const yedek = MODELLER.map(([id]) => id).find((id) => var_.has(id)) || [...var_].find((id) => /sonnet/.test(id)) || [...var_][0];
+        if (yedek) { bildir(`${model} bu anahtarla yok; ${yedek} seçildi`); model = yedek; }
+      }
+      const kalici = ls.koy(ANAHTAR_LS, v);
+      a.model = model; a.web = $("#ai-web").checked; kaydet(); ciz();
+      bildir(kalici ? "Anahtar çalışıyor ✦ Asistan hazır" : "Anahtar çalışıyor, ama bu cihaz kaydetmeye izin vermedi: uygulama kapanınca yeniden girmen gerekecek");
     };
   }
   function panelAc(onDoldur) {
