@@ -1,0 +1,550 @@
+{
+ "id": "ed03",
+ "kitap": "ekmanduygu",
+ "bolum": "Bölüm 1 — Kültürler Arası Duygular",
+ "baslik": "Kanıt, Eleştiriler ve Yüz Ölçümünün Doğuşu",
+ "alt": "Hikâye-resim deneyinden FACS'a ve mikro ifadelere",
+ "ozet": "Ekman 1968'de Yeni Gine'ye dikkatle tasarlanmış bir hikâye-resim deneyiyle döndü ve mutluluk, öfke, tiksinti ve üzüntü ifadelerinin yalıtılmış bir toplulukta da tanındığını gösterdi. Karl Heider'in Dani çalışması sonuçları tekrarladı. Bölüm, eleştirilere verilen yanıtlar, duygunun tanımı, doğuştan körler üzerine bulgular, Yüz Hareketi Kodlama Sistemi (FACS), mikro ifadeler ve Dalai Lama ile yapılan görüşmelerle kapanıyor.",
+ "dersler": [
+  {
+   "baslik": "Dashiel tekniği ve sade hikâyeler",
+   "metin": "Eve döndüğünde Ekman, psikolog John Dashiel'in 1930'larda okuma bilmeyen küçük çocuklarla kullandığı bir tekniği keşfetti: çocuklara bir hikâye okunuyor ve bir resim seti gösteriliyordu; hikâyeye uyan resmi göstermeleri yetiyordu. Ekman Fore halkının anlattığı hikâyelerden her ifade için en sık verileni seçti: dostları geldi ve mutlu; öfkeli ve kavga etmek üzere; çocuğu öldü ve çok üzgün; sevmediği bir şeye ya da kötü kokan bir şeye bakıyor; yeni ve beklenmedik bir şeye bakıyor. Korku hikâyesinde (yaban domuzu) değişiklik yapmak zorunda kaldı, çünkü şaşkınlık ya da öfkeyle de ilgili görülebilirdi. Yeni hâli şöyleydi: kişi köyde tek başına evinde oturuyor, evde bıçak, balta ya da ok-yay yok; kapıda dakikalardır duran ve gitmeyen bir yaban domuzu var ve kişi domuzun onu ısıracağından çok korkuyor.",
+   "noktalar": [
+    "John Dashiel (1930'lar): hikâye oku, resim seçtir",
+    "Her ifade için en sık anlatılan hikâye seçildi",
+    "Korku hikâyesi şaşkınlık/öfke karışmasın diye düzenlendi",
+    "Domuz hikâyesi: yalnız, silahsız, kapıda domuz"
+   ]
+  },
+  {
+   "baslik": "Üçlü resim setleri ve kör prosedür",
+   "metin": "Ekman, hikâye okunurken gösterilecek üçer resimlik setler hazırladı; katılımcının yalnızca resmi göstermesi gerekiyordu. Hiçbir resmin birden fazla kullanılmamasına dikkat etti, böylece kişi “çocuğu ölen oydu, kavga eden şuydu, o hâlde domuz hikâyesi bu olmalı” diye eleyerek seçim yapamayacaktı. 1968 sonunda bir ekip ve bu kez konserve yiyeceklerle döndü. Kimsenin farkında olmadan ipucu vermemesi için resimler şeffaf sayfalara yerleştirildi; arkada yalnızca kod numarası görünüyordu ve araştırmacılar hangi kodun hangi ifadeye ait olduğunu bilmemeye özen gösterdi. Cevabı yazan kişi sayfanın ön yüzünü göremiyordu. Bir dipnotta Ekman, ifadelerin öğrenildiğine bağlı bir eleştirmenin on beş yıl sonra, nasıl olduğunu söyleyemese de bir şekilde ipucu verdiklerini iddia ettiğini anlatıyor.",
+   "noktalar": [
+    "Her sette üç resim; katılımcı sadece gösterir",
+    "Resim tekrarı yok → eleme ile tahmin engellendi",
+    "Arkada kod numarası, araştırmacılar kodları bilmiyor",
+    "Cevabı yazan ön yüzü göremiyor"
+   ]
+  },
+  {
+   "baslik": "Sonuçlar: korku ve şaşkınlık bilmecesi",
+   "metin": "Birkaç hafta içinde bu kültürün yaklaşık yüzde üçüne denk gelen üç yüzü aşkın kişiyle çalışıldı; istatistik analiz için fazlasıyla yeterliydi. Mutluluk, öfke, tiksinti ve üzüntü için sonuçlar çok netti. Korku ve şaşkınlık ise birbirinden ayırt edilmedi: korku hikâyesini duyanlar şaşkınlık ifadesini de korku ifadesi kadar sık seçti, tersi de geçerliydi. Ama bu iki ifade öfke, tiksinti, üzüntü ve mutluluktan ayrıldı. Ekman bunun nedenini bugün de bilmediğini söylüyor: hikâyelerle ilgili bir sorun olabilir ya da bu iki duygu bu insanların hayatında o kadar iç içe geçmiştir ki ayrışmamıştır. Okuryazar kültürlerde korku ve şaşkınlık ayırt ediliyor.",
+   "noktalar": [
+    "300'ü aşkın katılımcı ≈ kültürün %3'ü",
+    "Net: mutluluk, öfke, tiksinti, üzüntü",
+    "Korku ve şaşkınlık birbirine karıştı",
+    "Okuryazar kültürlerde ikisi ayrışıyor"
+   ]
+  },
+  {
+   "baslik": "Dış dünyayla temas fark yaratmadı",
+   "metin": "Katılımcıların yirmi üçü dışında hiçbiri film, televizyon ya da fotoğraf görmemişti; İngilizce ya da Pidgin bilmiyor, Batılı bir yerleşimde yaşamamış ve bir Avrupalı için çalışmamıştı. Bu yirmi üç kişi ise film izlemiş, İngilizce konuşuyor ve bir yıldan fazla misyoner okuluna gitmişti. Dış dünyayla az temas edenlerle çok temas edenler arasında hiçbir fark çıkmadı; kadınlarla erkekler arasında da fark yoktu. Bu, medya açığının bulguları açıklayamayacağını gösteriyordu.",
+   "noktalar": [
+    "23 kişi dışında medya görmemiş katılımcılar",
+    "Temaslı ve temassız gruplar arasında fark yok",
+    "Kadın-erkek farkı yok",
+    "Medya açığı kapandı"
+   ]
+  },
+  {
+   "baslik": "Poz deneyi: Amerikalılar Fore yüzlerini okudu",
+   "metin": "Katılımcılar için daha zor olan bir deney daha yapıldı. Pidgin bilen biri hikâyelerden birini okuyup kişiden, hikâyedeki kişi kendisi olsa yüzünün nasıl görüneceğini göstermesini istedi. İlk çalışmaya katılmamış dokuz adam videoya kaydedildi ve kurgulanmamış kayıtlar Amerikalı üniversite öğrencilerine gösterildi. İfadeler kültüre özgü olsaydı öğrenciler doğru yorumlayamazdı; oysa korku ve şaşkınlık pozları dışında duyguları doğru tanıdılar. Korku ve şaşkınlıkta, tıpkı Yeni Ginelilerin yaptığı gibi, iki duyguyu eşit sıklıkla karıştırdılar. Kitapta bu pozlardan dört örnek (aralarında keyif, üzüntü ve tiksinti) yer alıyor.",
+   "noktalar": [
+    "Fore'lu dokuz adam hikâyeye göre yüz pozu verdi",
+    "Kayıtlar kurgulanmadan Amerikalılara gösterildi",
+    "Amerikalılar korku-şaşkınlık dışında hepsini doğru bildi",
+    "Korku-şaşkınlık karışıklığı aynen tekrarlandı"
+   ]
+  },
+  {
+   "baslik": "1969 tepkisi ve Karl Heider'in Dani çalışması",
+   "metin": "Ekman bulgularını 1969'da ulusal antropoloji konferansında açıkladı; pek çok kişi memnun olmadı, çünkü insan davranışının tamamen yetiştirmeye (nurture) bağlı olduğuna inanıyorlardı. Japon-Amerikan çalışmasında ifadelerin yönetiminde kültürel farklar bulmuş olması da onları tatmin etmedi. En iyi çözüm, çalışmayı başka bir yalıtılmış kültürde, tercihen Ekman'ı yanlış çıkarmak isteyen birinin tekrarlamasıydı. Antropolog Karl Heider tam da bunu yaptı. Heider, bugün Endonezya'nın parçası olan Batı İrian'daki Dani halkının duygu kelimeleri bile olmadığını söyleyerek araştırmada bir yanlışlık olması gerektiğini düşünüyordu. Ekman ona bütün malzemeyi verdi ve deneyi öğretti; Heider'in sonuçları, korku-şaşkınlık karışıklığı dâhil, bulguları birebir tekrarladı.",
+   "noktalar": [
+    "1969: antropologlar bulgulara direndi",
+    "En güçlü kanıt: şüpheci birinin tekrarı",
+    "Karl Heider, Dani halkı (Batı İrian)",
+    "Sonuçlar korku-şaşkınlık dâhil tekrarlandı"
+   ]
+  },
+  {
+   "baslik": "Dil eleştirisine yanıt",
+   "metin": "Bütün antropologlar bugün bile ikna olmuş değil. Dil üzerine çalışan bazı psikologlar, her duygu kelimesinin başka dillerde tam karşılığı olmadığı için kelime seçtirilen okuryazar kültür çalışmalarının evrenselliği desteklemediğini söylüyor. Ekman duyguların dilde nasıl temsil edildiğinin evrimin değil kültürün ürünü olduğunu kabul ediyor. Ama yirmiden fazla Batılı ve Doğulu okuryazar kültürde çoğunluğun bir ifadeye verdiği duygu yargısı aynı çıkmış; iki kültürde çoğunluğun aynı ifadeye farklı bir duygu atfettiği tek bir örnek bile yok. Üstelik bulgular kelimeyle sınırlı değil: Yeni Gine'de hikâyeler kullanıldı, poz verdirildi; Japonya'da ise yüz davranışının kendisi ölçüldü ve yalnızken hoş olmayan bir film izleyen Japon ve Amerikalılarda aynı kasların hareket ettiği görüldü.",
+   "noktalar": [
+    "Eleştiri: duygu kelimeleri tam çevrilemez",
+    "Duygunun dildeki temsili kültüreldir",
+    "20+ kültürde çoğunluk hiç farklı duygu atfetmedi",
+    "Kanıtlar kelimeyle sınırlı değil: hikâye, poz, kas ölçümü"
+   ]
+  },
+  {
+   "baslik": "Duygu bir kelime değildir: Ekman'ın tanımı",
+   "metin": "Bir başka eleştirmen tek kelime yerine sosyal durum anlatan hikâyeler kullanıldığı için çalışmayı küçümsedi; bu eleştirmen duyguların kelime olduğunu varsayıyordu. Ekman'a göre kelimeler duyguların temsilidir, duyguların kendisi değil. Ekman duyguyu şöyle tanımlıyor: evrimsel ve kişisel geçmişimizin etkilediği, iyiliğimiz için önemli bir şeyin olduğunu sezdiğimiz özel bir otomatik değerlendirme süreci; ardından durumla başa çıkmak için bir dizi fizyolojik değişim ve duygusal davranış başlar. Kelimeler duygularla başa çıkmanın yollarından biridir ama duygu kelimeye indirgenemez. Yazar, birinin yüz ifadesini gördüğümüzde otomatik olarak aldığımız mesajın genellikle “öfke” gibi soyut bir kelime değil, o kişinin sonra ne yapacağına ya da bu duyguyu neyin doğurduğuna dair bir sezgi olduğunu düşünüyor.",
+   "noktalar": [
+    "Kelime = duygunun temsili, duygunun kendisi değil",
+    "Duygu = otomatik değerlendirmeyle başlayan süreç",
+    "Sonrası: fizyolojik değişim ve duygusal davranış",
+    "Yüzden alınan mesaj: kişi ne yapacak, buna ne yol açtı"
+   ]
+  },
+  {
+   "baslik": "Doğuştan görme engelliler",
+   "metin": "Darwin'in ifadelerin evrimin ürünü olduğu iddiasını destekleyen farklı türde bir kanıt daha var. İfadelerin öğrenilmesi gerekmiyorsa, doğuştan görme engelli olanların da gören insanlara benzer ifadeler göstermesi gerekir. Son altmış yılda yapılan birçok çalışmada tekrar tekrar bulunan sonuç tam olarak bu oldu; özellikle kendiliğinden ortaya çıkan yüz ifadelerinde. Bu bulgu, ifadelerin başkalarını izleyerek öğrenildiği görüşüyle açıklanamaz.",
+   "noktalar": [
+    "Öngörü: öğrenilmiyorsa körler de aynı ifadeleri gösterir",
+    "60 yıllık çalışmalar bunu doğruladı",
+    "En güçlü bulgu kendiliğinden ifadelerde",
+    "Taklit yoluyla öğrenme açıklaması yetersiz"
+   ]
+  },
+  {
+   "baslik": "Yüz Hareketi Kodlama Sistemi (FACS)",
+   "metin": "Kültürler arası bulgular yeni sorular doğurdu: Yüz kaç ifade yapabilir? İfadeler doğru mu, yanıltıcı mı bilgi verir? Her yüz hareketi bir duygu işareti midir? İnsan yüzüyle de yalan söyleyebilir mi? Ekman yüzün on binden fazla ifade yapabildiğini keşfetti ve duygulara en merkezi olanları belirledi. Wally Friesen ile birlikte yüz hareketini anatomik terimlerle ölçmeyi kelimeler, fotoğraflar ve filmlerle anlatan ilk yüz atlasını yazdılar. Bunun için Ekman kendi yüzündeki her kas hareketini yapmayı öğrendi; bazen hareketin belirli bir kastan geldiğini doğrulamak için derisinden iğne geçirip kası elektrikle uyardı. 1978'de yayımlanan FACS bugün dünyada yüzlerce bilim insanı tarafından kullanılıyor ve bilgisayar bilimciler ölçümü otomatikleştirmeye çalışıyor. Ekman bu sistemle binlerce fotoğrafı ve on binlerce kayıtlı ifadeyi ölçtü: psikiyatri hastaları, koroner kalp hastaları, CNN gibi haber programlarına çıkan insanlar ve laboratuvarda duygu uyandırılan katılımcılar.",
+   "noktalar": [
+    "Yüz 10.000'den fazla ifade yapabilir",
+    "FACS: yüz hareketini anatomik olarak ölçer (1978)",
+    "Ekman her kası kendi yüzünde çalıştırmayı öğrendi",
+    "Doğrulama için iğneyle elektrik uyarımı"
+   ]
+  },
+  {
+   "baslik": "Bedendeki profiller ve mikro ifadeler",
+   "metin": "Son yirmi yılda Ekman, yüzde bir ifade belirdiğinde bedende ve beyinde neler olduğunu başka araştırmacılarla inceledi. Öfke, korku, tiksinti ve üzüntünün farklı ifadeleri olduğu gibi, her duyguya özgü hisleri doğuran farklı fizyolojik değişim profilleri de var gibi görünüyor; beyin etkinliği örüntüleri ise yeni yeni belirleniyor. FACS ile yalanı ele veren yüz işaretleri de bulundu. Ekman'ın mikro ifade (micro expression) dediği, saniyenin beşte birinden kısa süren çok hızlı yüz hareketleri, kişinin gizlemeye çalıştığı duyguyu sızdıran önemli bir kaynak. Sahte bir ifade ise genellikle hafifçe asimetriktir ve yüze giriş-çıkışında akıcılık yoktur. Bu çalışmalar Ekman'ı hâkimlerle, polislerle, avukatlarla, FBI, CIA, ATF gibi kurumlarla buluşturdu; casusların, suikastçıların, zimmetçilerin, katillerin ve yabancı liderlerin ifadelerini inceleme fırsatı verdi.",
+   "noktalar": [
+    "Her duygunun kendine özgü fizyolojik profili olabilir",
+    "Mikro ifade: saniyenin 1/5'inden kısa, sızıntı kaynağı",
+    "Sahte ifade: hafif asimetrik, akışı pürüzlü",
+    "Yalan tespiti eğitimi: yargı ve güvenlik kurumları"
+   ]
+  },
+  {
+   "baslik": "Dalai Lama görüşmesi ve kitabın sınırları",
+   "metin": "Kitabın yarısını geçtiğinde Ekman, Dalai Lama ve altı bilim insanı ile filozofla beş gün boyunca yıkıcı duyguları tartıştı. İlk kez Tibet Budizminin, Batı'dan çok farklı olan duygu anlayışını öğrendi. İkinci ve üçüncü bölümlerde yazdığı fikirlerin kısmen Budist görüşle uyuştuğunu, Budist bakışın da fikirlerine genişleme ve incelikler kazandırdığını görünce bu bölümleri büyük ölçüde yeniden yazdı. Ekman bunun Budist bir duygu kitabı olmadığını, yalnızca ara sıra örtüşmelere değineceğini belirtiyor. Beynin duygu mekanizmaları en hareketli araştırma alanlarından biri ama kitaptaki pek çok soruyu cevaplayacak kadar bilgi yok; buna karşın duygusal davranış hakkında çok şey biliniyor. Kitap esas olarak Ekman'ın duygusal davranış araştırmasına dayanıyor; yazar, kanıtlanmış olanın ötesine geçip doğru olduğuna inandığı ama henüz kanıtlanmamış şeyleri de eklediğini açıkça söylüyor.",
+   "noktalar": [
+    "5 gün, Dalai Lama + 6 katılımcı: yıkıcı duygular",
+    "2. ve 3. bölümler Budist görüş ışığında yeniden yazıldı",
+    "Beyin araştırması henüz yetersiz; davranış bilgisi güçlü",
+    "Kitap kanıtlanmamış ama inanılan fikirler de içeriyor"
+   ]
+  }
+ ],
+ "puf": [
+  "Birinin korktuğunu mu şaşırdığını mı ayırt etmekte zorlanırsan şaşırma; bu iki ifade Yeni Gine'de bile karıştırıldı. Bağlama ve devamına bak.",
+  "Bir fikrini sınamak istiyorsan, en iyi kanıt seni yanlış çıkarmak isteyen birinin aynı sonucu bulmasıdır; Heider örneğini hatırla.",
+  "Değerlendirme yaparken karşındakine farkında olmadan ipucu vermemeye dikkat et; Ekman cevapları kör prosedürle topladı.",
+  "Bir yüzü okurken “hangi kelime?” yerine “bu kişi şimdi ne yapacak, buna ne yol açtı?” diye düşün; Ekman'a göre beynin aldığı mesaj budur.",
+  "Saniyenin beşte birinden kısa süren ifadelere dikkat et; mikro ifadeler gizlenen duyguyu sızdırabilir.",
+  "Bir gülümseme yüzün iki yanında eşit değilse ya da aniden açılıp kapanıyorsa sahte olabilir; yazara göre sahte ifade hafif asimetriktir ve akıcı değildir.",
+  "Duygu kelimelerinin dilden dile tam çevrilememesi, ifadelerin farklı olduğu anlamına gelmez; yüz dili kelime dilinden daha evrenseldir.",
+  "Kitabı okurken iddiaların kanıtlanmış mı yoksa yazarın inancı mı olduğuna dikkat et; Ekman bunu açıkça ayırıyor.",
+  "Bir tartışmada eleme yoluyla tahmin yapılabilecek şekilde soru sorma; Ekman her resmi bir kez kullanarak bu tuzağı önledi."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın aniden içeri giren birine tepki veriyor; yüzünde kaşlar kalkmış, gözler açılmış bir ifade var. Korktu mu şaşırdı mı karar veremiyorsun.",
+   "soru": "Ekman'ın bulguları ışığında en mantıklı yaklaşım hangisi?",
+   "secenekler": [
+    "Kaşlar kalktığı için kesinlikle şaşkınlık olduğuna hükmetmek",
+    "İkisinin kolay karıştığını bilip bağlama bakmak",
+    "Bu ifadelerin evrensel olmadığını düşünüp hiç yorum yapmamak",
+    "Gözler açıldığı için kesinlikle korku olduğuna karar vermek"
+   ],
+   "aciklama": "Yeni Gine'de hem Fore halkı hem de Amerikalı öğrenciler korku ve şaşkınlığı karıştırdı. Tek bir anlık görüntü yerine bağlam ve sonraki gelişmeler yardımcı olur."
+  },
+  {
+   "durum": "Bir iş görüşmesinde aday sana gülümsüyor, ama gülümseme yüzünün bir yanında daha belirgin ve bir anda açılıp kapanıyor.",
+   "soru": "Kitaba göre bu gözlem neye işaret edebilir?",
+   "secenekler": [
+    "Gülümsemenin her zaman samimi olduğuna, asimetrinin önemsiz olduğuna",
+    "Adayın gösterim kurallarını hiç bilmediğine ve kültürsüz olduğuna",
+    "Gülümsemenin sahte olabileceğine dair bir ipucuna",
+    "Adayın kesinlikle yalan söylediğine ve hemen elenmesi gerektiğine"
+   ],
+   "aciklama": "Ekman sahte ifadelerin genellikle hafif asimetrik olduğunu ve akıcı biçimde gelip gitmediğini söyler. Bu bir ipucudur; kesin yargı için başka bilgiler de gerekir."
+  },
+  {
+   "durum": "Bir konuşma sırasında karşındakinin yüzünde neredeyse fark edilmeyecek kadar kısa bir öfke ifadesi beliriyor, sonra hemen nötr bir yüze dönüyor.",
+   "soru": "Bu gözlem kitabın hangi kavramıyla açıklanır?",
+   "secenekler": [
+    "Tamamen rastgele, anlamsız bir kas seğirmesiyle",
+    "Gösterim kuralının abartma biçimiyle",
+    "Kültüre özgü sembolik bir jestle",
+    "Bir mikro ifadeyle"
+   ],
+   "aciklama": "Mikro ifadeler saniyenin beşte birinden kısa süren ve kişinin gizlemeye çalıştığı duyguyu ele veren hızlı yüz hareketleridir."
+  },
+  {
+   "durum": "Bir proje önerisinin işe yarayıp yaramadığını sınamak istiyorsun. Ekip içinde öneriye en çok karşı çıkan kişi de var.",
+   "soru": "Ekman'ın Heider deneyimine göre en güçlü sınama hangisi olur?",
+   "secenekler": [
+    "Sınamayı şüpheci kişiye yaptırmak",
+    "Sınama yapmadan öneriyi uygulamaya koymak",
+    "Sınamayı yalnızca öneriyi destekleyenlerle yapmak",
+    "Şüpheci kişiyi süreçten tamamen dışarıda bırakmak"
+   ],
+   "aciklama": "Ekman, bulguları en çok güçlendirecek şeyin onu yanlış çıkarmak isteyen birinin aynı sonucu bulması olduğunu söyler; Heider bunu yaptı."
+  },
+  {
+   "durum": "Bir arkadaşın “Benim dilimde ‘hüzün’ kelimesinin İngilizce tam karşılığı yok; demek ki biz başka türlü üzülüyoruz” diyor.",
+   "soru": "Ekman'ın görüşüne en uygun yanıt hangisi?",
+   "secenekler": [
+    "Yalnızca İngilizce konuşanların duyguları ölçülebilir",
+    "Kelimeler kültüreldir; ifadelerin tanınması ise ortaktır",
+    "Duygular yalnızca kelimelerden ibaret olduğu için bu kanıttır",
+    "Haklısın; kelime farklıysa yüz ifadesi de mutlaka farklıdır"
+   ],
+   "aciklama": "Ekman duygunun dildeki temsilinin kültürel olduğunu kabul eder; ama yirmiden fazla kültürde çoğunluk hiçbir zaman aynı ifadeye farklı bir duygu atfetmemiştir."
+  },
+  {
+   "durum": "Bir yakının sana gergin bir yüzle bakıyor. Kafanda hemen “öfke” etiketini koyuyorsun.",
+   "soru": "Ekman'ın duygu anlayışına göre daha işe yarar düşünce hangisi?",
+   "secenekler": [
+    "Doğru kelimeyi bulana kadar hiçbir şey yapmamak",
+    "Etiketi koyduktan sonra başka bir şey düşünmeye gerek yoktur",
+    "“Bu kişi şimdi ne yapabilir ve ona ne oldu?” diye düşünmek",
+    "Yüzü değil yalnızca kullandığı kelimeleri dikkate almak"
+   ],
+   "aciklama": "Yazara göre bir ifadeyi gördüğümüzde aldığımız mesaj çoğu zaman soyut bir kelime değil, kişinin ne yapacağına ya da bu duyguya neyin yol açtığına dair bir sezgidir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "John Dashiel'in tekniğinin Ekman'a sağladığı avantaj neydi?",
+   "secenekler": [
+    "Katılımcıların ifadeleri kendi yüzlerinde göstermesi",
+    "Hikâye uydurmak yerine yalnızca resim seçmek",
+    "Fotoğraf yerine canlı oyuncular kullanılabilmesi",
+    "Katılımcıların kelime listesinden seçim yapabilmesi"
+   ],
+   "aciklama": "Dashiel çocuklara hikâye okuyup uygun resmi seçtiriyordu; Ekman da hikâye uydurtmak yerine bu yöntemi kullandı."
+  },
+  {
+   "soru": "Ekman korku hikâyesini neden değiştirdi?",
+   "secenekler": [
+    "Hikâye çocuklar için fazla korkutucu olduğu için",
+    "Fore dilinde “korku” kelimesi bulunmadığı için",
+    "Şaşkınlık ya da öfkeye de uyabileceği için",
+    "Yaban domuzları bölgede hiç bulunmadığı için"
+   ],
+   "aciklama": "En sık anlatılan domuz hikâyesi şaşkınlık ya da öfkeye de uyabilirdi; bu ihtimali azaltmak için düzenlendi."
+  },
+  {
+   "soru": "Düzenlenmiş korku hikâyesinin özelliklerinden biri hangisidir?",
+   "secenekler": [
+    "Domuzun aniden içeri dalıp hemen kaçması",
+    "Köydeki herkesin kapıda toplanması",
+    "Kişinin elinde bir balta tutması",
+    "Kişinin evde silahsız ve yalnız olması"
+   ],
+   "aciklama": "Kişi köyde tek başına, evde bıçak, balta ya da ok-yay yok ve domuz dakikalardır kapıda duruyor."
+  },
+  {
+   "soru": "Resim setlerinde hiçbir resmin tekrar kullanılmamasının amacı neydi?",
+   "secenekler": [
+    "Eleme yoluyla tahmin yapılmasını önlemek",
+    "Daha fazla kişinin aynı anda katılabilmesini sağlamak",
+    "Katılımcıların sıkılmasını önlemek",
+    "Fotoğrafların yıpranmasını önlemek"
+   ],
+   "aciklama": "Aynı resim tekrar gelseydi kişi önceki cevaplarından eleyerek seçim yapabilirdi."
+  },
+  {
+   "soru": "Araştırmacıların farkında olmadan ipucu vermesini önlemek için ne yapıldı?",
+   "secenekler": [
+    "Her katılımcıya farklı dilde hikâye anlatıldı",
+    "Cevabı yazan, resimlerin ön yüzünü görmüyordu",
+    "Hikâyeler bir teyp kaydından okundu",
+    "Katılımcılar gözleri bağlıyken resimlere tek tek dokunarak seçti"
+   ],
+   "aciklama": "Resimler şeffaf sayfalardaydı, arkada sadece kod vardı; araştırmacılar kodların anlamını bilmiyordu ve kayıt tutan ön yüzü görmüyordu."
+  },
+  {
+   "soru": "1968 çalışmasına kaç kişi katıldı?",
+   "secenekler": [
+    "Yaklaşık otuz",
+    "Tam olarak yüz",
+    "Üç yüzü aşkın",
+    "Yaklaşık üç bin"
+   ],
+   "aciklama": "Birkaç haftada üç yüzden fazla kişi, yani kültürün yaklaşık yüzde üçü görüldü."
+  },
+  {
+   "soru": "1968 Yeni Gine sonuçları için aşağıdakilerden hangisi doğrudur?",
+   "secenekler": [
+    "Kadınlar erkeklerden çok daha başarılıydı",
+    "Yalnızca öfke ifadesi doğru tanındı",
+    "Mutluluk ve üzüntü sürekli birbirine karıştırıldı",
+    "Korku ve şaşkınlık birbirinden ayırt edilmedi"
+   ],
+   "aciklama": "Mutluluk, öfke, tiksinti ve üzüntü netti; korku ve şaşkınlık ise birbirine karıştı ama diğerlerinden ayrıldı."
+  },
+  {
+   "soru": "Ekman'a göre korku ve şaşkınlığın ayırt edilmemesinin olası açıklamalarından biri hangisidir?",
+   "secenekler": [
+    "İki duygunun o hayatta iç içe yaşanması",
+    "Fore halkının yüz kaslarının farklı gelişmiş olması",
+    "Fotoğraflardaki kişilerin hepsinin Fore olması",
+    "Çevirmenlerin bilerek yanlış çeviri yapması"
+   ],
+   "aciklama": "Ekman nedeni bilmediğini söyler; hikâyelerde bir sorun olabilir ya da iki duygu bu insanların hayatında sıkça iç içedir."
+  },
+  {
+   "soru": "Dış dünyayla temas etmiş 23 katılımcının sonuçları neyi gösterdi?",
+   "secenekler": [
+    "Temaslı katılımcıların çok daha başarılı olduğunu",
+    "İki grup arasında fark bulunmadığını",
+    "Temaslı katılımcıların yalnızca gülümsemeyi tanıdığını",
+    "Temaslı katılımcıların çalışmadan çıkarıldığını"
+   ],
+   "aciklama": "Az temaslı çoğunluk ile film izlemiş, İngilizce bilen 23 kişi arasında fark çıkmadı."
+  },
+  {
+   "soru": "Poz deneyinde Amerikalı öğrencilere ne gösterildi?",
+   "secenekler": [
+    "Ekman'ın kendi yüzünde yaptığı ifadelerin fotoğrafları",
+    "Kendiliğinden kaydedilmiş Fore çocuklarının oyun görüntüleri",
+    "Poz veren dokuz Fore'lu adamın kurgusuz kayıtları",
+    "Gajdusek'in kurgulanmış film kesitleri"
+   ],
+   "aciklama": "İlk çalışmaya katılmamış dokuz Fore'lu adam hikâyeye uygun yüz pozu verdi; kurgusuz kayıtlar ABD'li öğrencilere gösterildi."
+  },
+  {
+   "soru": "Poz deneyinde Amerikalılar hangi duyguları karıştırdı?",
+   "secenekler": [
+    "Mutluluk ve üzüntüyü",
+    "Tiksinti ve küçümsemeyi",
+    "Öfke ve tiksintiyi",
+    "Korku ve şaşkınlığı"
+   ],
+   "aciklama": "Tıpkı Yeni Gineliler gibi korku ve şaşkınlık pozlarını eşit sıklıkla karıştırdılar."
+  },
+  {
+   "soru": "Karl Heider neden Ekman'ın araştırmasında bir yanlışlık olduğunu düşünüyordu?",
+   "secenekler": [
+    "Dani halkının duygu kelimeleri bile olmadığı için",
+    "Ekman'ın verilerini kendisi yeniden analiz ettiği için",
+    "Dani halkının hiç yüz ifadesi göstermediği için",
+    "Fore halkının fotoğraf anlamadığını gördüğü için"
+   ],
+   "aciklama": "Heider, Dani'nin duygu kelimeleri bile olmadığını söyleyip araştırmada bir sorun olması gerektiğini düşünüyordu."
+  },
+  {
+   "soru": "Heider'in Dani sonuçları Ekman'ın bulgularıyla nasıl karşılaştırılır?",
+   "secenekler": [
+    "Yalnızca mutluluk tanınabildi",
+    "Karışıklıklar dâhil aynen tekrarlandı",
+    "Korku-şaşkınlık ayrıştı ama öfke tanınmadı",
+    "Tamamen ters sonuç verdi"
+   ],
+   "aciklama": "Heider'in sonuçları, korku ile şaşkınlığı ayırt edememeye kadar bulguları birebir tekrarladı."
+  },
+  {
+   "soru": "Dil eleştirisine karşı Ekman'ın en güçlü yanıtı nedir?",
+   "secenekler": [
+    "Dil konusunun duygu araştırmasıyla hiç ilgisi olmaması",
+    "Bütün duygu kelimelerinin her dilde tam karşılığı bulunması",
+    "Kültürlerin çoğunluk yargısının hiç ayrışmamış olması",
+    "Yalnızca İngilizce konuşan kültürlerle çalışılmış olması"
+   ],
+   "aciklama": "Yirmiden fazla kültürde çoğunluğun yargısı aynıdır; iki kültürde çoğunluğun farklı duygu atfettiği tek bir örnek yoktur."
+  },
+  {
+   "soru": "Ekman'a göre duygunun dilde nasıl temsil edildiği neyin ürünüdür?",
+   "secenekler": [
+    "Otonom sinir sisteminin",
+    "Yüz kaslarının",
+    "Evrimin",
+    "Kültürün"
+   ],
+   "aciklama": "Duyguların dilde temsili evrimin değil, kültürün ürünüdür."
+  },
+  {
+   "soru": "Ekman'ın duygu tanımına göre duygu sürecini ne başlatır?",
+   "secenekler": [
+    "Önemli bir şeyi sezdiren otomatik değerlendirme",
+    "Yüzümüzde bilinçli olarak bir ifade oluşturmamız",
+    "Duyguyu adlandıran kelimenin zihinde belirmesi",
+    "Başkalarının bize nasıl hissetmemiz gerektiğini söylemesi"
+   ],
+   "aciklama": "Duygu, evrimsel ve kişisel geçmişimizin etkilediği, iyiliğimiz için önemli bir şeyi sezdiğimiz otomatik bir değerlendirmeyle başlar."
+  },
+  {
+   "soru": "Doğuştan görme engellilerle yapılan çalışmalar ne gösterdi?",
+   "secenekler": [
+    "Hiç yüz ifadesi göstermediklerini",
+    "İfadelerinin görenlerinkine benzediğini",
+    "İfadelerinin tamamen farklı kaslarla yapıldığını",
+    "Yalnızca poz verilmiş ifadelerde benzerlik olduğunu"
+   ],
+   "aciklama": "Altmış yıllık çalışmalarda, özellikle kendiliğinden ifadelerde, görenlere benzer ifadeler bulundu."
+  },
+  {
+   "soru": "Ekman'a göre insan yüzü kaç farklı ifade yapabilir?",
+   "secenekler": [
+    "Yaklaşık yüz",
+    "Tam olarak bin",
+    "10.000'i aşkın",
+    "Yaklaşık yedi"
+   ],
+   "aciklama": "Yüz on binden fazla ifade yapabilir; Ekman bunlardan duygu için en merkezi olanları belirledi."
+  },
+  {
+   "soru": "Ekman bir hareketin belirli bir kastan geldiğini doğrulamak için zaman zaman ne yaptı?",
+   "secenekler": [
+    "Yüzünü tamamen uyuşturup hareketsiz bıraktı",
+    "Kasları yalnızca ayna karşısında izledi",
+    "Ameliyatla kası açığa çıkardı",
+    "İğneyle kası elektrikle uyardı"
+   ],
+   "aciklama": "Bazen derisinden iğne geçirerek kası elektrikle uyarıp hareketi üreten kası doğruladı."
+  },
+  {
+   "soru": "FACS ne zaman yayımlandı?",
+   "secenekler": [
+    "1978",
+    "1965",
+    "1969",
+    "2003"
+   ],
+   "aciklama": "Yüz Hareketi Kodlama Sistemi 1978'de yayımlandı."
+  },
+  {
+   "soru": "Mikro ifade nedir?",
+   "secenekler": [
+    "Gösterim kurallarıyla abartılmış ifade",
+    "Gizli duyguyu sızdıran çok kısa yüz hareketi",
+    "Sembolik jestlerin yüzdeki karşılığı",
+    "Yüzün yalnızca bir yanında görülen kalıcı ifade"
+   ],
+   "aciklama": "Mikro ifadeler saniyenin beşte birinden kısa sürer ve kişinin gizlemeye çalıştığı duyguyu ele verir."
+  },
+  {
+   "soru": "Ekman'a göre sahte bir ifade hangi özelliklerle ele verilebilir?",
+   "secenekler": [
+    "Tamamen simetrik ve çok uzun süreli olması",
+    "Ses tonunun her zaman yükselmesi",
+    "Hafif asimetri ve pürüzlü giriş-çıkış",
+    "Yalnızca gözlerde görülmesi"
+   ],
+   "aciklama": "Sahte ifade genellikle hafifçe asimetriktir ve yüze akıcı biçimde girip çıkmaz."
+  },
+  {
+   "soru": "Dalai Lama görüşmesinin kitap üzerindeki etkisi neydi?",
+   "secenekler": [
+    "Kitabın tamamen Budist bir esere dönüştürülmesi",
+    "Yüz fotoğraflarının yerine meditasyon alıştırmaları konması",
+    "Duygu bölümlerinden ikisinin kitaptan çıkarılması",
+    "İkinci ve üçüncü bölümlerin büyük ölçüde yeniden yazılması"
+   ],
+   "aciklama": "Budist bakış fikirleriyle kısmen uyuştu ve onlara incelik kattı; Ekman 2. ve 3. bölümleri kapsamlı biçimde yeniden yazdı. Kitap Budist bir kitap değildir."
+  },
+  {
+   "soru": "Ekman kitabın dayandığı bilgi hakkında ne söylüyor?",
+   "secenekler": [
+    "Davranış araştırmasına dayandığını, inançlarını da içerdiğini",
+    "Tamamen Budist öğretilere dayandığını",
+    "Yalnızca beyin görüntüleme sonuçlarına dayandığını",
+    "Yalnızca kanıtlanmış bulguları içerdiğini, hiçbir kişisel görüş barındırmadığını"
+   ],
+   "aciklama": "Yazar kitabın esas olarak kendi duygusal davranış araştırmasına dayandığını ve kanıtlanmışın ötesine geçen inançlarını da içerdiğini açıkça söyler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "John Dashiel",
+   "arka": "1930'larda çocuklara hikâye okuyup resim seçtiren psikolog."
+  },
+  {
+   "on": "Fore hikâye örnekleri",
+   "arka": "Dostları geldi-mutlu; kavga edecek-öfkeli; çocuğu öldü-üzgün; kötü koku-tiksinti; yeni şey-şaşkın."
+  },
+  {
+   "on": "Düzenlenmiş korku hikâyesi",
+   "arka": "Yalnız, silahsız kişi; kapıda gitmeyen ve ısırabilecek yaban domuzu."
+  },
+  {
+   "on": "Neden resim tekrarı yok?",
+   "arka": "Eleme yoluyla tahmini önlemek için."
+  },
+  {
+   "on": "Kör prosedür",
+   "arka": "Kodlar arkada; araştırmacılar kodları bilmiyor; yazan kişi ön yüzü görmüyor."
+  },
+  {
+   "on": "1968 örneklemi",
+   "arka": "300'ü aşkın kişi, kültürün yaklaşık %3'ü."
+  },
+  {
+   "on": "Net tanınan ifadeler (1968)",
+   "arka": "Mutluluk, öfke, tiksinti, üzüntü."
+  },
+  {
+   "on": "Karışan ifadeler",
+   "arka": "Korku ve şaşkınlık (okuryazar kültürlerde ayrışır)."
+  },
+  {
+   "on": "23 temaslı katılımcı",
+   "arka": "Film izlemiş, İngilizce bilen; diğerlerinden farkları yok."
+  },
+  {
+   "on": "Poz deneyi",
+   "arka": "9 Fore'lu adam poz verdi; ABD'li öğrenciler korku-şaşkınlık dışında doğru tanıdı."
+  },
+  {
+   "on": "1969",
+   "arka": "Bulgular antropoloji konferansında açıklandı; tepkiyle karşılandı."
+  },
+  {
+   "on": "Karl Heider",
+   "arka": "Dani halkıyla (Batı İrian) deneyi tekrarlayan şüpheci antropolog."
+  },
+  {
+   "on": "Dil eleştirisi",
+   "arka": "Duygu kelimeleri tam çevrilemez; Ekman: 20+ kültürde çoğunluk hiç farklı duygu atfetmedi."
+  },
+  {
+   "on": "Ekman'ın duygu tanımı",
+   "arka": "Önemli bir şeyi sezdiğimiz otomatik değerlendirmeyle başlayan, fizyoloji ve davranış içeren süreç."
+  },
+  {
+   "on": "Kelime ve duygu",
+   "arka": "Kelime duygunun temsilidir, kendisi değil."
+  },
+  {
+   "on": "Yüzden alınan mesaj",
+   "arka": "Kişinin ne yapacağı ya da duyguya neyin yol açtığı."
+  },
+  {
+   "on": "Doğuştan görme engelliler",
+   "arka": "Özellikle kendiliğinden ifadeleri görenlere benzer."
+  },
+  {
+   "on": "Yüzün ifade kapasitesi",
+   "arka": "10.000'den fazla."
+  },
+  {
+   "on": "FACS",
+   "arka": "Yüz Hareketi Kodlama Sistemi; 1978; anatomik yüz ölçümü."
+  },
+  {
+   "on": "Wally Friesen",
+   "arka": "Ekman'ın 25 yıllık ortağı; ilk yüz atlasının ortak yazarı."
+  },
+  {
+   "on": "Mikro ifade",
+   "arka": "Saniyenin 1/5'inden kısa, gizlenen duyguyu sızdıran hareket."
+  },
+  {
+   "on": "Sahte ifadenin iki işareti",
+   "arka": "Hafif asimetri; akıcı olmayan giriş-çıkış."
+  },
+  {
+   "on": "Yalan çalışması muhatapları",
+   "arka": "Hâkimler, polis, avukatlar, FBI, CIA, ATF."
+  },
+  {
+   "on": "Dalai Lama görüşmesi",
+   "arka": "5 gün, yıkıcı duygular; 2. ve 3. bölümler yeniden yazıldı."
+  }
+ ],
+ "gorsel_sorular": []
+}

@@ -1,0 +1,723 @@
+{
+ "id": "ey04",
+ "kitap": "ekmanyuz",
+ "bolum": "Duyguların yüz haritaları",
+ "baslik": "Şaşkınlık (Surprise)",
+ "alt": "En kısa duygu: beklenmedik ve yanlış beklenen olaylar, kalkık kaş, iri göz, düşen çene",
+ "ozet": "Şaşkınlık ani başlar, kısa sürer ve hemen yerini başka bir duyguya bırakır. Bu modülde şaşkınlığın nasıl yaşandığını, irkilmeden farkını ve yüzün üç bölgesindeki (kaş/alın, göz kapakları, alt yüz) her ayrıntıyı; tek bölge ifadelerinin anlamlarını, yoğunluk farklarını ve dört şaşkınlık tipini öğreneceksin.",
+ "dersler": [
+  {
+   "baslik": "En kısa duygu",
+   "metin": "Şaşkınlık duyguların en kısasıdır ve aniden başlar. Olayı düşünmeye ve şaşırıp şaşırmadığını tartmaya vaktin olduysa şaşırmamışsındır. Şaşkınlık uzun süremez; ancak şaşırtan olay yeni şaşırtıcı unsurlar açığa çıkarırsa uzar. Geride kalmaz; bittiğinde de başladığı kadar ani biter.",
+   "noktalar": [
+    "Ani başlar, ani biter",
+    "Düşünmeye vakit olduysa şaşkınlık yoktur",
+    "Ancak olay yeni sürprizler açarsa uzar"
+   ]
+  },
+  {
+   "baslik": "Beklenmedik (unexpected) ve yanlış beklenen (misexpected) olay",
+   "metin": "Şaşkınlığı iki tür olay tetikler. Kitabın örneğinde bir adamın karısı ofisine gelir. Karısı her gün o saatte öğle yemeğini bırakıyorsa şaşkınlık yoktur. Nadiren gelir ama sekreter “Eşinizin sokaktan geldiğini görüyorum” derse yine şaşırmaz, çünkü tahmin edip açıklama bulmaya zamanı olmuştur. Karısı habersizce ve alışılmadık biçimde içeri girerse bu beklenmedik şaşkınlıktır: o an özel bir şey beklenmiyordu ve olay olağan dışıydı. Ama kahveci her gün o saatte kendine özgü vuruşuyla kapıyı çalıyorsa ve içeri giren karısıysa bu yanlış beklenen şaşkınlıktır: o an belirli başka bir şey bekleniyordu. Yanlış beklenen şaşkınlıkta olayın olağan dışı olması gerekmez; şaşırtıcı olan beklentiyle zıtlıktır. Kahveci yerine sekreter girse muhtemelen hafif bir şaşkınlık olurdu. Beklentiye ters olay aynı zamanda olağan dışıysa şaşkınlık büyür: o anda eşin gelmesi sekreterin gelmesinden daha şaşırtıcıdır.",
+   "noktalar": [
+    "Beklenmedik: hiçbir şey beklenmiyorken olağan dışı olay",
+    "Yanlış beklenen: belirli bir şey beklenirken başka şeyin olması",
+    "Yanlış beklenende olayın olağan dışı olması gerekmez",
+    "Beklentiye ters + olağan dışı = daha büyük şaşkınlık",
+    "Önceden haber/tahmin şaşkınlığı önler"
+   ]
+  },
+  {
+   "baslik": "Neler şaşırtır ve şaşkınlık ne zaman biter?",
+   "metin": "Beklenmedik ya da yanlış beklenen olduğu sürece neredeyse her şey şaşırtabilir: görüntü, ses, koku, tat, dokunuş. Çikolata kremalı sandığın pastadan tuzlu domuz eti ve mantar tadı gelmesi yanlış beklenen bir tattır. Yalnızca duyular değil; birinin beklenmedik fikri, yorumu ya da önerisi, hatta kendi yeni bir düşüncen ya da hissin de şaşırtabilir. Polisiyelerin tekniği okuru yalnızca korkutmak (bu korku/hayalet türüdür) değil, katilin kim olduğuyla şaşırtmaktır; birçok fıkra da ters köşe sonla şaşırtarak güldürür. Bir olayı önceden doğru tahmin edecek zamanın varsa şaşıramazsın: adam karısının yaklaştığını görebilseydi ilk görüşte şaşırabilirdi ama kapıyı çaldığında artık şaşırmazdı. Şaşkınlık olanı değerlendirene kadar sürer; genellikle hazır bir açıklama vardır (“alışverişteydim, çekim bitti, senden çek almaya geldim, koridorda kahveciyle karşılaştım, kahveni de aldım”). Olay yoruma direnirse şaşkınlık uzar; kişi yönünü kaybedebilir, korkabilir ya da şaşkın kalabilir. Kitabın örneği: savaşta öldüğünü sandığı kocasını kapıda gören kadın şaşırır; adam “ben kocanın ikiziyim” ya da “kayıptım, hafızamı kaybetmiştim” deyince şaşkınlık biter. Açıklama olaydan da olasılıksızsa (“kocanın ruhuyum, seninle konuşmaya geldim”) yeniden şaşırabilir, korkabilir ya da şaşkına dönebilir.",
+   "noktalar": [
+    "Her duyu, fikir ya da kendi düşüncen şaşırtabilir",
+    "Polisiye: kim yaptı sürprizi; fıkra: ters köşe son",
+    "Doğru tahmin edilen olay şaşırtmaz",
+    "Şaşkınlık olay değerlendirilince biter",
+    "Yorumlanamayan olay → yön kaybı, korku ya da şaşkın kalma"
+   ]
+  },
+  {
+   "baslik": "Şaşkınlık nötrdür: ardından gelen duygu ve karışımlar",
+   "metin": "Olay değerlendirilince hızla başka bir duyguya geçilir. “Ne güzel sürpriz” deriz ama şaşkınlığın kendisi hoşluk-hoşnutsuzluk bakımından nötrdür (hedonic tone); deneyime olumlu ya da olumsuz rengi ardından gelen duygu verir. Olay hoşuna giden bir şeyse ya da onu müjdeliyorsa şaşkınlık mutluluğa döner. İğrenç ya da tatsız bir olaya iğrenme, saldırganlık kışkırtan bir olaya öfke, kolayca hafifletilemeyen bir tehdide korku eşlik eder. Korku şaşkınlığın en yaygın ardılıdır; belki beklenmedik olaylar çoğu zaman tehlikeli olduğu ve birçok insan beklenmedik her şeyi tehlikeyle ilişkilendirdiği için. Şaşkınlık kısa sürüp hemen başka duyguya geçtiği için yüz çoğu zaman şaşkınlık ile sonraki duygunun karışımını gösterir; zaten bir duygu yaşarken şaşırtıcı bir şey olursa da karışım görülür. Saf şaşkınlığı ancak kısa ifadelere dikkat eden keskin bir gözlemci yakalar. Örneğin şaşkınlığın iri açık gözleri bir an kalırken alt yüze bir sırıtma yayılabilir; ya da şaşkınlığın kalkık kaşı bir an korkunun yana gerilmiş ağzıyla görünebilir.",
+   "noktalar": [
+    "Şaşkınlık kendi başına ne hoş ne nahoş",
+    "Ardından: mutluluk, iğrenme, öfke ya da korku",
+    "En yaygın ardıl: korku",
+    "Yüzde çoğu zaman şaşkınlık + sonraki duygu karışımı",
+    "Örnek: iri gözler kalırken alt yüzde sırıtma"
+   ]
+  },
+  {
+   "baslik": "Yoğunluk ve irkilme (startle) tepkisi",
+   "metin": "Şaşkınlık hafiften aşırıya değişir: eşin beklenmedik ziyareti, yıllardır görmediğin bir çocukluk arkadaşının ansızın gelmesinden daha az şaşırtıcıdır. İrkilme tepkisi şaşkınlığın en uç biçimi sayılmıştır ama onu şaşkınlıktan ayıran özellikleri vardır. Yüzde görünüşü farklıdır: gözler kırpılır, baş geriye gider, dudaklar geri çekilir ve bir “sıçrama” hareketi olur. Ani ve aşırı uyarım, en iyi örneğiyle silah sesi ya da araba egzozunun patlaması irkilmeye yol açar. Şaşkınlıkta doğru tahmin deneyimi önler; irkilme ise beklenen olaylarla da tetiklenebilir. Art arda silah sesleri, his ve görünüm azalsa da irkilmeyi tekrar tekrar çağırır. Şaşkınlık ne hoş ne nahoştur; irkilme genellikle nahoştur, kimse o hissi sevmez. “İrkiltici bir fikir” demek belki yalnızca bir söz sanatıdır; kişinin ani ve aşırı bir ses, görüntü ya da dokunuş dışında bir şeyle irkilip irkilemeyeceği belli değildir. Yani “irkilme” kelimesi hem en aşırı şaşkınlık tepkisi hem de ondan farklı ama ilişkili bir tepki için kullanılır; irkilme korkuyla da yakından ilişkilidir.",
+   "noktalar": [
+    "İrkilme yüzü: göz kırpma, baş geri, dudaklar geri, sıçrama",
+    "Tetikleyici: silah sesi, egzoz patlaması gibi ani aşırı uyaran",
+    "Beklenen olay da irkiltir; tekrarlandıkça azalır",
+    "İrkilme genelde nahoş, şaşkınlık nötr",
+    "Kelime iki anlamda kullanılır; irkilme korkuyla da ilişkili"
+   ]
+  },
+  {
+   "baslik": "Şaşkınlıktan hoşlananlar ve hiç hoşlanmayanlar",
+   "metin": "Yazarlara göre her duygunun deneyimi zevk verebilir: mutluluk açıkça öyledir ama şaşkınlık, korku, öfke, iğrenme, hatta üzüntü de (genelde olmasa da) zevk verebilir. Bazı insanlar mutlu olmaktan bile nadiren hoşlanır, keyiflerinden suçluluk ya da utanç duyar. Duygulardan zevk alma ya da hiç alamama muhtemelen çocuklukta öğrenilir ama nasıl olduğu pek bilinmez. Şaşırmaya bayılan insanlar vardır: sürpriz parti, sürpriz hediye, sürpriz ziyaret onları mutlu eder; hayatlarını şaşırma olasılığı yüksek olacak şekilde düzenler, yeniliği ararlar. Uç noktada şaşkınlığa “bağımlı” biri planlamadan vazgeçmek zorunda kalır, hayatı dağınık olabilir. Şaşkınlığa hiç dayanamayanlar da vardır: hoş bir sürpriz bile olsa “Lütfen beni asla şaşırtma” derler; yenilikten kaçınır, ne olacağını bilmedikleri deneyimlerden uzak dururlar. Uç noktada her ihtimali hesaplayan aşırı planlı biri olur, beklenmedik olanı bile öngörülebilir diye yorumlar. Yazarların örneği: sürprizden korkan bir bilim insanı yalnızca hipotezlerini doğrular ya da çürütür, beklemediği hiçbir şeyi keşfedemez.",
+   "noktalar": [
+    "Her duygu zevk verebilir; bu muhtemelen çocuklukta öğrenilir",
+    "Sürpriz sevenler yeniliği arar; uçta plansız ve dağınık",
+    "Sürpriz sevmeyenler “beni asla şaşırtma” der; uçta aşırı planlı",
+    "Sürprizden korkan bilim insanı beklenmedik bir şey keşfedemez"
+   ]
+  },
+  {
+   "baslik": "Şaşkınlık kaşı ve alnı",
+   "metin": "Kitapta yüz planları Patricia ve John adlı iki modelin fotoğraflarıyla gösterilir. Şaşkınlıkta üç bölgenin her birinde ayırt edici bir görünüm vardır: kaşlar kalkar, gözler iri açılır, çene düşerek dudaklar aralanır. Şaşkınlık kaşı kavisli ve yüksektir (Şekil 4B; 4A nötr kaş). Kaşın kalkması altındaki deriyi gerer, bu deri her zamankinden daha görünür olur. Kaşların kalkması alnı boydan boya geçen uzun yatay kırışıklıklar oluşturur. Herkeste bu kırışıklıklar çıkmaz: küçük çocukların çoğunda, kaşları kalksa bile görülmez; bazı yetişkinlerde de görülmez. Bazı insanlarda kaşlar hareket etmeden de kalıcı yatay çizgiler vardır, ama bu orta yaşa kadar alışılmadıktır. Nötr yüzde böyle kalıcı kırışıklıklar varsa şaşkınlıkta kaşlar kalktığında daha da derinleşip belirginleşir.",
+   "noktalar": [
+    "Kaşlar kalkık, kavisli ve yüksek",
+    "Kaş altındaki deri gerilir, daha görünür olur",
+    "Alnı boydan boya geçen yatay kırışıklıklar",
+    "Çocukların çoğunda ve bazı yetişkinlerde kırışıklık çıkmaz",
+    "Kalıcı kırışıklık varsa şaşkınlıkta derinleşir"
+   ]
+  },
+  {
+   "baslik": "Yalnızca kaş: soru, şüphe, ünlem, selam ve vurgu",
+   "metin": "Şaşkınlık kaşı bazen yüzün geri kalanı nötrken görülür; o zaman ifade artık bir duygu değil, şaşkınlıkla ilişkili başka anlamlar taşır (Şekil 5B). Kaş birkaç saniye ya da daha uzun tutulursa bu şüphe ya da soru bildiren bir amblemdir. Genellikle dinleyen kişi tarafından yapılır ve söylenene dair sorusunu ya da şüphesini sözsüz bildirir. Soru ciddi olabilir de olmayabilir de; çoğu zaman sahte şüpheyi, duyulana dair inanamamayı ya da hayreti anlatır. Yana ya da geriye bir baş hareketi eşlik ederse bir ünlemdir. Kaşa iğrenme ağzı eşlik ederse anlam şüpheci inanmazlığa (skeptical disbelief) kayar; baş iki yana sallanıyorsa inanamayan ünlem olur (iğrenme bölümündeki Şekil 28). Şekil 5 önemli bir şeyi daha gösterir: Patricia'nın tüm yüzü soru soruyor gibi görünür, ama bu birleşik (composite) bir fotoğraftır; nötr fotoğraftan yalnızca kaş değiştirilmiştir. Kaşı elinle kapatırsan bunu görürsün. Birçok ifadede tek bölgedeki değişiklik diğer bölgelerin de değiştiği izlenimini verir. Kaş çok kısa kaldırılırsa başka anlamlar çıkar: başın eğilmesi ya da hafifçe aşağı yukarı hareketiyle birlikteyse bu bir selamlaşma amblemidir; buna kaş selamı (eyebrow flash) denir, Melanezya'da yaygındır ve bir araştırmacı evrensel olduğunu öne sürmüştür. Hızlı kaş kaldırma konuşma noktalayıcısı da olabilir: konuşan kişi bir kelimeyi vurgulamak için kaşlarını hızla kaldırıp indirir; bu, yazıdaki italik gibidir.",
+   "noktalar": [
+    "Kaş birkaç saniye tutulur + yüz nötr → şüphe/soru amblemi",
+    "+ yana/geri baş hareketi → ünlem",
+    "+ iğrenme ağzı → şüpheci inanmazlık; baş iki yana → inanamayan ünlem",
+    "Tek bölge değişikliği bütün yüz değişmiş gibi gösterir (birleşik fotoğraf)",
+    "Çok kısa + baş hareketi → kaş selamı (eyebrow flash)",
+    "Hızlı kaldır-indir → konuşma noktalayıcısı (italik etkisi)"
+   ]
+  },
+  {
+   "baslik": "Şaşkınlık gözü",
+   "metin": "Şaşkınlıkta gözler iri açılır: alt göz kapakları gevşek, üst göz kapakları kalkıktır (Şekil 6; her model için solda şaşkın, sağda nötr gözler). Şaşkınlıkta gözün beyazı (sklera) irisin, yani gözün renkli kısmının üstünde görünür. Sklera irisin altında da görülebilir; ama bu gözlerin ne kadar derinde olduğuna ve çenenin göz altındaki deriyi gerecek kadar düşüp düşmediğine bağlıdır. Bu yüzden irisin altındaki beyaz, üstündeki beyaz kadar güvenilir bir şaşkınlık işareti değildir. Şaşkınlık gözüne genellikle kaş, ağız ya da ikisi eşlik eder, ama tek başına da görülebilir. Üst göz kapağı kaş ve ağız katılmadan kalkıp skleranın görünmesi neredeyse her zaman saniyenin kesri kadar süren çok kısa bir harekettir. Bu iri göz anlık bir ilgi gösterisi olabilir, “vay be” gibi bir kelimeye eşlik edebilir ya da onun yerini tutabilir. İri göz bir kelimeyi vurgulayan konuşma noktalayıcısı olarak da kullanılabilir.",
+   "noktalar": [
+    "Üst kapak kalkık, alt kapak gevşek",
+    "İrisin üstündeki beyaz: güvenilir işaret",
+    "İrisin altındaki beyaz: göz yapısına ve çeneye bağlı, daha az güvenilir",
+    "Tek başına iri göz: çok kısa; ilgi ya da “vay be”",
+    "İri göz noktalayıcı olarak da kullanılır"
+   ]
+  },
+  {
+   "baslik": "Şaşkınlıkta alt yüz",
+   "metin": "Şaşkınlıkta çene düşer, dudaklar ve dişler aralanır. Şaşkınlığın açık ağzı gevşektir, gergin değildir: dudaklar sıkılmamış, geriye gerilmemiştir; ağız sanki kendiliğinden düşüp açılmış gibi görünür (Şekil 7). Ağız hafif, orta (Şekil 7'deki gibi) ya da daha geniş açık olabilir; bu şaşkınlığın yoğunluğuna göre değişir. Çene yüzün geri kalanı hareketsizken de düşebilir (Şekil 8B, 8A nötr). Bu hareketin anlamı ağzı açık kalmak, apışıp kalmaktır (dumbfounded). Patricia gerçekten apışıp kaldıysa, başka bir zaman apışıp kaldığını anlatmak için amblem olarak ya da oyun olarak apışmış rolü yapmak istediğinde (sahte ifade) görülebilir. Şekil 8 de, Şekil 5 gibi, tek bölgeyi değiştirmenin bütün yüz değişmiş izlenimi yarattığını gösterir: 8B'deki gözler nötr fotoğraftakilerden biraz daha şaşkın görünür, ama ağızları kapatırsan gözlerin ve alnın iki fotoğrafta aynı olduğunu görürsün.",
+   "noktalar": [
+    "Çene düşer; dudaklar ve dişler aralanır",
+    "Ağız gevşek, gergin ya da gerilmiş değil — “düşmüş” gibi",
+    "Ağız açıklığı yoğunlukla artar",
+    "Yalnızca düşmüş çene → ağzı açık kalmışlık (dumbfounded)",
+    "Gerçek, amblem ya da sahte ifade olabilir"
+   ]
+  },
+  {
+   "baslik": "Hafiften aşırıya şaşkınlık",
+   "metin": "Şaşkınlık deneyimi yoğunlukça değişir ve yüz bunu yansıtır. Kaşlarda (biraz daha yükselme) ve gözlerde (biraz daha açılma) küçük değişiklikler olsa da yoğunluğun asıl ipucu alt yüzdedir. Şekil 9A hafif, 9B orta şaşkınlıktır; iki fotoğrafta kaşlar ve gözler aynıdır, yalnızca çenenin ne kadar düştüğü değiştirilmiştir. Daha aşırı şaşkınlıkta ağız daha da geniş açılır ve çoğu zaman “oh” ya da “vay” gibi bir ünlem eşlik eder.",
+   "noktalar": [
+    "Yoğunluğun ana ipucu: alt yüz (çenenin düşme miktarı)",
+    "Kaş biraz daha yükselir, göz biraz daha açılır",
+    "Şekil 9: kaş ve gözler aynı, yalnızca ağız farklı",
+    "Aşırı şaşkınlık: daha geniş ağız + “oh/vay” ünlemi"
+   ]
+  },
+  {
+   "baslik": "Dört şaşkınlık tipi ve gözden geçirme",
+   "metin": "Şaşkınlık yalnızca iki bölgede görünüp üçüncü bölge nötr kalabilir; her iki bölgeli yüzün biraz farklı bir anlamı vardır (Şekil 10). 10A soru soran, biraz belirsiz şaşkınlıktır; eşlik eden sözler “Öyle mi?”, “Gerçekten mi?” olabilir. 10D ile aynı yüzdür, yalnızca şaşkınlık ağzı nötr ağızla örtülmüştür: kaş ve göz hareketleri tek başına olunca şaşkınlık soru soran bir hal alır. 10B hayret etmiş, afallamış (astonished/amazed) şaşkınlıktır; sözleri “Ne?!” ya da ani bir nefes çekişiyle “Aaah” olabilir. 10D'den farkı yalnızca kaş/alındır: göz ve ağız hareketleri tek başına olunca şaşkınlık hayret ifadesine döner. 10C daha sersem (dazed), daha az ilgili şaşkınlıktır; yorgun ya da uyuşturucu etkisindeki birinin şaşkınlığı gibi. 10D'den farkı yalnızca gözlerdir: kaş ve ağız hareketleri tek başına olunca şaşkınlık sersemlemiş görünür. 10D üç bölgenin de katıldığı tam şaşkınlık ifadesidir; mesajı düpedüz şaşkınlıktır. Gözden geçirme (Şekil 11): kaşlar kalkık, kavisli ve yüksek; kaş altındaki deri gerilmiş; alnı yatay kırışıklıklar geçer; göz kapakları açık, üst kapak kalkık, alt kapak aşağıda, irisin üstünde (çoğu zaman altında da) sklera görünür; çene düşmüş, dudaklar ve dişler aralık, ama ağızda gerginlik ya da gerilme yok.",
+   "noktalar": [
+    "Kaş + göz (ağız nötr) → soru soran şaşkınlık (“Öyle mi?”)",
+    "Göz + ağız (kaş nötr) → hayret/afallama (“Ne?!”)",
+    "Kaş + ağız (göz nötr) → sersem, ilgisiz, yorgun şaşkınlık",
+    "Üç bölge birden → tam şaşkınlık",
+    "Özet: kavisli yüksek kaş, gerilmiş deri, yatay alın çizgileri, üstte sklera, gevşek düşmüş çene"
+   ]
+  }
+ ],
+ "puf": [
+  "Birinin gerçekten şaşırıp şaşırmadığını anlamak istiyorsan ifadenin süresine bak: gerçek şaşkınlık bir anda gelip bir anda gider.",
+  "Sürpriz bir haber verdikten sonra şaşkınlığın hangi duyguya döndüğünü izle; asıl tepki o ikinci duygudur.",
+  "Gözün beyazını irisin üstünde görüyorsan şaşkınlık (ya da korku) ihtimali yüksektir; irisin altındaki beyaz tek başına güvenilir değildir.",
+  "Konuşurken biri kaşlarını kaldırıp birkaç saniye tutuyorsa, söylediğinden şüphe ediyor ya da soru soruyordur; açıklamaya fırsat ver.",
+  "Kalabalıkta biri seni görünce kaşlarını hızlıca kaldırıp indiriyorsa bu çoğu zaman bir selamdır (eyebrow flash); karşılık ver.",
+  "Konuşurken kaşlarını hızla kaldıran biri genelde o kelimeyi vurguluyordur; bunu şaşkınlık sanma.",
+  "Şaşkınlıkta ağız gevşek düşer; dudaklar gergin ya da yana çekilmişse korkuyu düşün.",
+  "Yoğunluğu ölçmek için alt yüze bak: çene ne kadar düşmüşse şaşkınlık o kadar güçlüdür.",
+  "Kaş + göz şaşkın, ağız kapalı ise kişi “Gerçekten mi?” diye soruyordur; bilgiyi biraz daha açıkla.",
+  "Biri yorgun ya da dalgınken kaşları kalkık ve ağzı açık ama gözleri iri değilse, bu sersem ve ilgisiz bir şaşkınlıktır; önemli bir şeyi o an anlatmak için uygun zaman olmayabilir.",
+  "Tek bir bölgeye bakıp tüm yüze dair hüküm verme; kitaba göre bir bölgedeki değişiklik diğer bölgeler de değişmiş gibi bir yanılsama yaratır.",
+  "Birine sürpriz hazırlamadan önce sürprizlerden hoşlanıp hoşlanmadığını öğren; kitaba göre bazı insanlar hoş sürprizlere bile dayanamaz.",
+  "Ani bir patlama sesinde göz kırpıp geri sıçrayan biri irkilmiştir; bu şaşkınlıktan farklı ve genelde nahoş bir tepkidir, sakinleşmesine zaman tanı."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Her gün saat 11'de kahveci kapıyı kendine özgü biçimde çalıyor. Bugün aynı saatte kapıyı çalan kişi uzun zamandır görmediğin bir arkadaşın.",
+   "soru": "Kitaba göre bu hangi tür şaşkınlıktır ve neden güçlüdür?",
+   "secenekler": [
+    "İrkilme; ani ve aşırı bir uyaran olduğu ve beden sıçradığı için",
+    "Yanlış beklenen; beklentiye ters olay aynı zamanda olağan dışı olduğu için",
+    "Beklenmedik; o anda özel hiçbir şey beklenmediği ve olay oldukça sıradan olduğu için",
+    "Şaşkınlık değil; çünkü kapının çalınacağı zaten tahmin edilmişti"
+   ],
+   "aciklama": "Belirli bir şey (kahveci) beklenirken başka biri geldi: yanlış beklenen şaşkınlık. Gelen kişi aynı zamanda olağan dışı olduğu için şaşkınlık daha büyüktür."
+  },
+  {
+   "durum": "Bir arkadaşına bir haber veriyorsun. Kaşları kalkıyor, gözleri büyüyor ama ağzı kapalı kalıyor ve “Öyle mi?” diyor.",
+   "soru": "Bu yüz hangi şaşkınlık tipine uyar ve nasıl devam etmelisin?",
+   "secenekler": [
+    "Sersem şaşkınlık; yorgun olduğu için konuşmayı hemen bitirmek gerekir",
+    "Hayret etmiş şaşkınlık; çok etkilendiği için sessizce beklemek gerekir",
+    "Soru soran şaşkınlık; bilgiyi biraz daha açıklamak iyi olur",
+    "Korku; haberden dolayı tehlike hissettiği için onu teselli etmek gerekir"
+   ],
+   "aciklama": "Kaş + göz şaşkın, ağız nötr ise şaşkınlık soru soran, biraz belirsiz bir hal alır (Şekil 10A)."
+  },
+  {
+   "durum": "Toplantıda sunum yaparken dinleyicilerden biri kaşlarını kaldırıp birkaç saniye öyle tutuyor; yüzünün geri kalanı tamamen sakin.",
+   "soru": "Bu ifadeye en uygun tepki hangisi?",
+   "secenekler": [
+    "Bir şüphe ya da soru olabileceğini düşünüp kısaca açıklamak",
+    "Korktuğunu düşünüp sesini yumuşatıp güven verici konuşmak",
+    "Onu selamladığını düşünüp gülümseyerek el sallamak",
+    "Çok şaşırdığını varsayıp sunumu durdurup ne olduğunu sormak"
+   ],
+   "aciklama": "Yüz nötrken birkaç saniye tutulan kalkık kaş şüphe ya da soru amblemidir; dinleyicinin söylenene dair sorusunu sözsüz bildirir."
+  },
+  {
+   "durum": "Kalabalık bir kafeye giriyorsun. Tanıdık biri seni görünce başını hafifçe eğip kaşlarını çok kısa kaldırıp indiriyor.",
+   "soru": "Kitaba göre bu hareket nedir?",
+   "secenekler": [
+    "Söylediğin bir şeyden şüphelendiğini gösteren soru amblemi",
+    "Seni orada gördüğü için yaşadığı derin şaşkınlık",
+    "Seninle karşılaşmaktan rahatsız olduğunu gösteren sızıntı",
+    "Kaş selamı (eyebrow flash): bir selamlaşma amblemi"
+   ],
+   "aciklama": "Çok kısa kaş kaldırma, baş eğme ya da hafif baş sallamayla birlikteyse selamlaşma amblemidir; buna kaş selamı denir."
+  },
+  {
+   "durum": "Arkadaşın, bir arkadaşının ondan habersiz evlendiğini öğreniyor. Çenesi düşüyor ve gözleri iri açılıyor ama kaşları hareket etmiyor; “Ne?!” diye nefes alıyor.",
+   "soru": "Bu yüz hangi şaşkınlık tipidir?",
+   "secenekler": [
+    "Sersem, ilgisiz şaşkınlık",
+    "Selamlaşma amblemiyle oluşan şaşkınlık",
+    "Hayret etmiş, afallamış şaşkınlık",
+    "Soru soran, belirsiz şaşkınlık"
+   ],
+   "aciklama": "Göz ve ağız şaşkın, kaş nötr olunca şaşkınlık hayret/afallama ifadesine döner (Şekil 10B)."
+  },
+  {
+   "durum": "Bir arkadaşın için sürpriz doğum günü partisi planlıyorsun. Ortak bir arkadaşınız “O hoş sürprizlerden bile hoşlanmaz, hep her şeyi önceden bilmek ister” diyor.",
+   "soru": "Kitabın şaşkınlıktan hoşlanma/hoşlanmama anlatımına göre en uygun davranış hangisi?",
+   "secenekler": [
+    "Onun tercihini ciddiye alıp partiyi önceden haber vererek planlamak",
+    "Sürprizi daha büyük yapıp onu bu korkusundan kurtarmaya çalışmak",
+    "Şaşkınlık nötr bir duygu olduğu için tepkisinin önemsiz olduğunu düşünmek",
+    "Herkes sürprizi sevdiği için uyarıyı dikkate almadan devam etmek"
+   ],
+   "aciklama": "Kitaba göre bazı insanlar hoş bir sürpriz bile olsa şaşırtılmaya dayanamaz; bu kişisel farkı ciddiye almak gerekir."
+  },
+  {
+   "durum": "Gece sokakta yürürken yakında bir araba egzozu patlıyor. Yanındaki kişi gözlerini kırpıp başını geri atıyor, dudaklarını geri çekiyor ve yerinden sıçrıyor.",
+   "soru": "Kitaba göre bu tepki nedir ve şaşkınlıktan nasıl ayrılır?",
+   "secenekler": [
+    "Amblem; ses hakkında konuşurken yapılan bilinçli bir harekettir",
+    "Korku; her zaman şaşkınlıktan önce gelir ve uzun sürer",
+    "Şaşkınlık; olay değerlendirilince hızla mutluluğa döner",
+    "İrkilme; beklenen olayla bile tetiklenebilir ve genelde nahoştur"
+   ],
+   "aciklama": "İrkilmede göz kırpılır, baş geri gider, dudaklar geri çekilir ve sıçrama olur; beklenen olaylarla da tetiklenir ve genelde nahoştur."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre en kısa süren duygu hangisidir?",
+   "secenekler": [
+    "İğrenme",
+    "Korku",
+    "Şaşkınlık",
+    "Mutluluk"
+   ],
+   "aciklama": "Şaşkınlık duyguların en kısasıdır; aniden başlar ve aniden biter."
+  },
+  {
+   "soru": "Olayı düşünüp şaşırıp şaşırmadığına karar verecek vaktin olduysa, kitaba göre ne olmuştur?",
+   "secenekler": [
+    "Aslında şaşırmamışsındır",
+    "Şaşkınlığın daha yoğun yaşanır",
+    "Şaşkınlık korkuya dönmüştür",
+    "Şaşkınlık karışım ifadesine dönüşmüştür"
+   ],
+   "aciklama": "Düşünmeye vakit olduysa şaşkınlık yoktur; şaşkınlık aniden yaşanır."
+  },
+  {
+   "soru": "“Yanlış beklenen” (misexpected) şaşkınlığı tanımlayan özellik hangisidir?",
+   "secenekler": [
+    "O an özel hiçbir şey beklenmiyordu",
+    "O an belirli başka bir şey bekleniyordu",
+    "Olay önceden başkası tarafından haber verilmişti",
+    "Olay mutlaka çok olağan dışıydı"
+   ],
+   "aciklama": "Yanlış beklenende belirli bir beklenti vardır; olayın olağan dışı olması gerekmez, beklentiyle zıtlık şaşırtır."
+  },
+  {
+   "soru": "Sekreterin “Eşinizin geldiğini görüyorum” demesi neden şaşkınlığı önler?",
+   "secenekler": [
+    "Sekreterin sözü olayı daha da olağan dışı yapar",
+    "Eşin gelişi yanlış beklenen hale gelir",
+    "Haber irkilme tepkisine yol açar",
+    "Tahmin edip açıklama bulmaya zaman kalır"
+   ],
+   "aciklama": "Önceden haber, olayı tahmin edip yorumlamaya fırsat verdiği için şaşkınlık yaşanmaz."
+  },
+  {
+   "soru": "Kitaba göre şaşkınlığın hoşluk-hoşnutsuzluk tonu (hedonic tone) nedir?",
+   "secenekler": [
+    "Yoğunluğa göre hoştan nahoşa kayar",
+    "Her zaman hoştur; bu yüzden “güzel sürpriz” denir",
+    "Nötrdür; rengi ardından gelen duygu verir",
+    "Her zaman nahoştur; çünkü belirsizlik yaratır"
+   ],
+   "aciklama": "Şaşkınlık kendi başına ne hoş ne nahoştur; olumlu ya da olumsuz tonu sonraki duygu verir."
+  },
+  {
+   "soru": "Şaşkınlığı en sık izleyen duygu hangisidir?",
+   "secenekler": [
+    "İğrenme",
+    "Öfke",
+    "Mutluluk",
+    "Korku"
+   ],
+   "aciklama": "Beklenmedik olaylar çoğu zaman tehlikeli olduğundan korku şaşkınlığın en yaygın ardılıdır."
+  },
+  {
+   "soru": "Bir olay yoruma direnirse şaşkınlığa ne olur?",
+   "secenekler": [
+    "Hemen irkilmeye dönüşür",
+    "Uzar; kişi yön kaybedebilir, korkabilir",
+    "Hiç fark edilmeden kaybolur",
+    "Kısa sürede kendiliğinden mutluluğa dönüşür"
+   ],
+   "aciklama": "Olay açıklanamazsa şaşkınlık uzar; kişi şaşkın, korkmuş ya da yönünü kaybetmiş olabilir."
+  },
+  {
+   "soru": "İrkilme tepkisinin yüz görünümüne ait olmayan özellik hangisidir?",
+   "secenekler": [
+    "Çenenin gevşekçe düşmesi",
+    "Dudakların geri çekilmesi",
+    "Gözlerin kırpılması",
+    "Başın geriye gitmesi"
+   ],
+   "aciklama": "İrkilmede gözler kırpılır, baş geri gider, dudaklar geri çekilir ve sıçrama olur; gevşek düşen çene şaşkınlığa aittir."
+  },
+  {
+   "soru": "İrkilmeyi şaşkınlıktan ayıran özellik hangisidir?",
+   "secenekler": [
+    "Daha uzun süre yüzde kalması",
+    "Beklenen bir olayla da tetiklenebilmesi",
+    "Her zaman hoş bir deneyim olması",
+    "Yalnızca fikir ve sözlerle tetiklenebilmesi"
+   ],
+   "aciklama": "Doğru tahmin şaşkınlığı önler; irkilme ise beklenen olaylarla da (ör. art arda silah sesleri) tetiklenebilir."
+  },
+  {
+   "soru": "Şaşkınlık kaşının görünümü nasıl tarif edilir?",
+   "secenekler": [
+    "Kavisli ve yüksek",
+    "İç uçları kalkık, dış uçları aşağı",
+    "Aşağı inmiş ve çatık",
+    "Düz ve birbirine yaklaşmış"
+   ],
+   "aciklama": "Şaşkınlıkta kaşlar kalkar, kavisli ve yüksek görünür."
+  },
+  {
+   "soru": "Şaşkınlık kaşının yarattığı alın kırışıklıklarıyla ilgili doğru bilgi hangisidir?",
+   "secenekler": [
+    "Kalıcı kırışığı olanlarda kaybolur",
+    "Yalnızca alnın ortasında çıkar",
+    "Küçük çocukların çoğunda görülmez",
+    "Herkeste aynı derinlikte oluşur"
+   ],
+   "aciklama": "Uzun yatay kırışıklıklar alnı boydan boya geçer; çocukların çoğunda ve bazı yetişkinlerde görülmez, kalıcı kırışıklık varsa derinleşir."
+  },
+  {
+   "soru": "Yüzün geri kalanı nötrken birkaç saniye tutulan şaşkınlık kaşı ne anlama gelir?",
+   "secenekler": [
+    "Selamlaşma",
+    "Tam şaşkınlık",
+    "Hafif korku ve endişe",
+    "Şüphe ya da soru"
+   ],
+   "aciklama": "Bu, dinleyicinin söylenene dair şüphesini ya da sorusunu bildiren bir amblemdir."
+  },
+  {
+   "soru": "Kalkık kaşa iğrenme ağzı eklenirse anlam neye döner?",
+   "secenekler": [
+    "Selamlaşmaya",
+    "Şüpheci inanmazlığa",
+    "Ağzı açık kalmışlığa",
+    "Endişeye"
+   ],
+   "aciklama": "Şaşkınlık kaşı + iğrenme ağzı şüpheci inanmazlık; baş iki yana sallanırsa inanamayan ünlemdir."
+  },
+  {
+   "soru": "Kaş selamı (eyebrow flash) hakkında kitapta ne söylenir?",
+   "secenekler": [
+    "Melanezya'da yaygındır, evrensel olduğu öne sürülmüştür",
+    "Korkuyu gizlemek için yapılan bir maskedir",
+    "Uzun süre tutulan kalkık kaşla yapılan bir soru amblemidir",
+    "Yalnızca Batı kültürlerinde görülen bir selamdır"
+   ],
+   "aciklama": "Kısa kaş kaldırma, baş eğme ya da hafif baş sallamayla birlikteyse selamlaşma amblemidir; bir araştırmacı evrensel olduğunu iddia etmiştir."
+  },
+  {
+   "soru": "Şekil 5 ve Şekil 8 gibi birleşik fotoğrafların gösterdiği önemli ilke nedir?",
+   "secenekler": [
+    "Yüzün üç bölgesi her zaman birlikte hareket etmek zorundadır",
+    "Birleşik fotoğraflar duyguları her zaman yanlış gösterir",
+    "Nötr bir yüzde gözler hiçbir duygu taşımaz",
+    "Tek bölgedeki değişiklik tüm yüz değişmiş izlenimi verir"
+   ],
+   "aciklama": "Bu fotoğraflarda yalnızca bir bölge değiştirildiği halde diğer bölgeler de değişmiş gibi görünür; elinle örtünce aynı oldukları görülür."
+  },
+  {
+   "soru": "Şaşkınlıkta en güvenilir göz işareti hangisidir?",
+   "secenekler": [
+    "İrisin altında görünen sklera",
+    "Gerilip yukarı kalkmış alt kapak",
+    "İrisin üstünde görünen sklera",
+    "Kısılmış ve kırışmış göz kenarı"
+   ],
+   "aciklama": "İrisin altındaki beyaz göz yapısına ve çenenin düşmesine bağlı olduğundan daha az güvenilirdir."
+  },
+  {
+   "soru": "Şaşkınlık gözü tek başına (kaş ve ağız katılmadan) görülürse genelde ne kadar sürer?",
+   "secenekler": [
+    "Saatlerce, ruh hali olarak",
+    "Beş-on saniye",
+    "Saniyenin bir kesri",
+    "Bir dakikadan fazla"
+   ],
+   "aciklama": "Tek başına iri göz neredeyse her zaman saniyenin kesri kadar sürer; ilgi ya da “vay be” anlamı taşır."
+  },
+  {
+   "soru": "Şaşkınlık ağzını korku ağzından ayıran özellik nedir?",
+   "secenekler": [
+    "Dudakların yana doğru sıkıca gerilmiş olması",
+    "Dudakların birbirine bastırılarak kapalı olması",
+    "Üst dudağın yalnızca tek tarafta belirgin biçimde yukarı kalkmış olması",
+    "Gevşek olması; dudaklar gergin ya da gerilmiş değildir"
+   ],
+   "aciklama": "Şaşkınlıkta ağız sanki düşüp açılmış gibidir; gerginlik ya da gerilme yoktur."
+  },
+  {
+   "soru": "Yalnızca düşmüş çene, yüzün geri kalanı nötrken, ne anlama gelir?",
+   "secenekler": [
+    "Ağzı açık kalmışlık",
+    "Şüpheci inanmazlık",
+    "Soru soran şaşkınlık",
+    "Endişe ve kaygı"
+   ],
+   "aciklama": "Tek başına düşmüş çene apışıp kalmayı anlatır; gerçek, amblem ya da sahte ifade olabilir."
+  },
+  {
+   "soru": "Şaşkınlığın yoğunluğunu en çok hangi bölge gösterir?",
+   "secenekler": [
+    "Alın",
+    "Alt yüz",
+    "Kaşların iç uçları",
+    "Göz kapakları"
+   ],
+   "aciklama": "Kaş ve gözlerde küçük değişiklikler olsa da yoğunluğun asıl ipucu çenenin ne kadar düştüğüdür."
+  },
+  {
+   "soru": "Kaş ve ağız şaşkın, gözler nötr olan yüz hangi şaşkınlık tipidir?",
+   "secenekler": [
+    "Tam şaşkınlık",
+    "Soru soran şaşkınlık",
+    "Hayret etmiş, afallamış şaşkınlık",
+    "Sersem, ilgisiz şaşkınlık"
+   ],
+   "aciklama": "Gözler katılmayınca şaşkınlık sersemlemiş görünür; yorgun ya da uyuşturucu etkisindeki biri gibi (Şekil 10C)."
+  },
+  {
+   "soru": "Göz ve ağız şaşkın, kaş nötr olan yüze hangi sözler eşlik edebilir?",
+   "secenekler": [
+    "“Ne?!” ya da ani nefesle “Aaah”",
+    "“Buna inanmıyorum, iğrenç”",
+    "“Öyle mi?” ya da “Gerçekten mi?”",
+    "“Merhaba, nasılsın?”"
+   ],
+   "aciklama": "Bu hayret/afallama şaşkınlığıdır (Şekil 10B)."
+  },
+  {
+   "soru": "Kitaba göre şaşkınlığa “bağımlı” biri uç noktada neden vazgeçmek zorunda kalır?",
+   "secenekler": [
+    "Duygularını göstermekten",
+    "Planlamadan",
+    "Sosyal ilişkilerden",
+    "Yenilikten"
+   ],
+   "aciklama": "Tahmin şaşkınlığı yok edeceği için şaşkınlığa bağımlı kişi planlamayı feda eder ve hayatı dağınık olabilir."
+  },
+  {
+   "soru": "Sürprizlerden korkan bilim insanı örneği neyi anlatır?",
+   "secenekler": [
+    "Bilimsel çalışmanın sürpriz gerektirmediğini",
+    "Bilim insanlarının duygusuz olduğunu",
+    "Beklemediği bir şeyi asla keşfedemeyeceğini",
+    "Hipotezlerin her zaman yanlış çıktığını"
+   ],
+   "aciklama": "Sürprizden korkan biri yalnızca hipotezlerini doğrular ya da çürütür, beklemediği hiçbir şeyi keşfedemez."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Şaşkınlığın süresi",
+   "arka": "En kısa duygu: ani başlar, ani biter"
+  },
+  {
+   "on": "Beklenmedik şaşkınlık",
+   "arka": "Hiçbir şey beklenmiyorken olağan dışı bir olay"
+  },
+  {
+   "on": "Yanlış beklenen şaşkınlık",
+   "arka": "Belirli bir şey beklenirken başka bir şeyin olması"
+  },
+  {
+   "on": "Şaşkınlığı ne önler?",
+   "arka": "Olayı önceden doğru tahmin etmek"
+  },
+  {
+   "on": "Şaşkınlık ne zaman biter?",
+   "arka": "Olay değerlendirilip açıklanınca"
+  },
+  {
+   "on": "Şaşkınlığın tonu",
+   "arka": "Nötr; olumlu/olumsuz rengi sonraki duygu verir"
+  },
+  {
+   "on": "En yaygın ardıl duygu",
+   "arka": "Korku"
+  },
+  {
+   "on": "İrkilme yüzü",
+   "arka": "Göz kırpma, baş geri, dudaklar geri çekilir, sıçrama"
+  },
+  {
+   "on": "İrkilme vs şaşkınlık",
+   "arka": "İrkilme beklenen olayla da olur, tekrarlandıkça azalır ve nahoştur"
+  },
+  {
+   "on": "Şaşkınlığın üç bölgesi",
+   "arka": "Kaşlar kalkık, gözler iri açık, çene düşmüş"
+  },
+  {
+   "on": "Şaşkınlık kaşı",
+   "arka": "Kavisli ve yüksek; altındaki deri gerilmiş; alnı boydan boya yatay çizgiler"
+  },
+  {
+   "on": "Yalnızca kaş, birkaç saniye",
+   "arka": "Şüphe/soru amblemi (ciddi ya da sahte şüphe)"
+  },
+  {
+   "on": "Kaş + baş yana/geri",
+   "arka": "Ünlem"
+  },
+  {
+   "on": "Kaş + iğrenme ağzı",
+   "arka": "Şüpheci inanmazlık; baş iki yana sallanırsa inanamayan ünlem"
+  },
+  {
+   "on": "Kaş selamı",
+   "arka": "Çok kısa kaş kaldırma + baş eğme/sallama; Melanezya'da yaygın"
+  },
+  {
+   "on": "Kaş noktalayıcı",
+   "arka": "Konuşurken kelimeyi vurgulamak için hızla kaldırıp indirmek"
+  },
+  {
+   "on": "Şaşkınlık gözü",
+   "arka": "Üst kapak kalkık, alt kapak gevşek; irisin üstünde beyaz"
+  },
+  {
+   "on": "İrisin altındaki beyaz",
+   "arka": "Daha az güvenilir; göz derinliğine ve çene düşmesine bağlı"
+  },
+  {
+   "on": "Tek başına iri göz",
+   "arka": "Saniyenin kesri; ilgi, “vay be” ya da noktalayıcı"
+  },
+  {
+   "on": "Şaşkınlık ağzı",
+   "arka": "Çene düşmüş, dudaklar aralık, gevşek; gerilme yok"
+  },
+  {
+   "on": "Yalnızca düşmüş çene",
+   "arka": "Ağzı açık kalmışlık (dumbfounded): gerçek, amblem ya da sahte"
+  },
+  {
+   "on": "Yoğunluk ipucu",
+   "arka": "Alt yüz: çenenin düşme miktarı; aşırıda “oh/vay”"
+  },
+  {
+   "on": "Kaş + göz",
+   "arka": "Soru soran şaşkınlık (“Öyle mi?”)"
+  },
+  {
+   "on": "Göz + ağız",
+   "arka": "Hayret/afallama (“Ne?!”, ani nefes)"
+  },
+  {
+   "on": "Kaş + ağız",
+   "arka": "Sersem, ilgisiz, yorgun şaşkınlık"
+  },
+  {
+   "on": "Birleşik fotoğraf dersi",
+   "arka": "Tek bölgenin değişmesi bütün yüz değişmiş izlenimi verir"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Sağdaki alın-kaş görüntüsü soldakine göre hangi duygunun kaşını gösteriyor?",
+   "secenekler": [
+    "Üzüntü",
+    "Şaşkınlık",
+    "Küçümseme",
+    "Korku"
+   ],
+   "aciklama": "Kaşlar kavisli ve yüksek, kaş altındaki deri gerilmiş (1) ve alnı boydan boya yatay kırışıklıklar geçiyor (2): şaşkınlık kaşı (Şekil 4B)."
+  },
+  {
+   "soru": "Sağdaki fotoğrafta 1 numaralı okun gösterdiği değişiklik nedir?",
+   "secenekler": [
+    "Kaşların iç uçlarının birbirine yaklaşması",
+    "Kaşların aşağı inip üst göz kapağına baskı yapması",
+    "Kaş altındaki derinin gerilip görünür hale gelmesi",
+    "Alnı boydan boya geçen yatay kırışıklıklar"
+   ],
+   "aciklama": "1 numaralı ok kaşın kalkmasıyla gerilen ve daha görünür olan deriyi, 2 numaralı ok ise yatay alın kırışıklıklarını gösterir."
+  },
+  {
+   "soru": "Bu iki göz çiftinden soldaki, sağdakine göre hangi duygunun gözüdür?",
+   "secenekler": [
+    "Öfke",
+    "İğrenme",
+    "Mutluluk",
+    "Şaşkınlık"
+   ],
+   "aciklama": "Soldaki gözlerde üst kapak kalkmış, irisin üstünde beyaz görünüyor ve alt kapak gevşek: şaşkınlık gözü (Şekil 6)."
+  },
+  {
+   "soru": "Bu gözlerde şaşkınlığın en güvenilir işareti hangisidir?",
+   "secenekler": [
+    "İrisin üstünde görünen göz beyazı",
+    "Göz kenarındaki kaz ayağı kırışıklıkları",
+    "Alt kapağın gerilip yukarı kalkması",
+    "Göz kapaklarının yarı kapanması"
+   ],
+   "aciklama": "Şaşkınlıkta üst kapak kalkar ve irisin üstünde sklera görünür; alttaki beyaz daha az güvenilirdir."
+  },
+  {
+   "soru": "Sağdaki ağız, soldaki nötr ağza göre hangi duygunun alt yüzüdür?",
+   "secenekler": [
+    "İğrenme",
+    "Şaşkınlık",
+    "Korku",
+    "Mutluluk"
+   ],
+   "aciklama": "Çene düşmüş, dudaklar ve dişler aralanmış; ağız gergin değil, sanki kendiliğinden açılmış gibi: şaşkınlık ağzı (Şekil 7)."
+  },
+  {
+   "soru": "Bu yüzde yalnızca bir bölge nötrden farklıdır. İfade hangi anlamı taşır?",
+   "secenekler": [
+    "Hafif endişe",
+    "Şüpheci inanmazlık",
+    "Soru soran şaşkınlık",
+    "Ağzı açık kalmışlık"
+   ],
+   "aciklama": "Yalnızca düşmüş çene, yüzün geri kalanı nötr: apışıp kalmışlık (Şekil 8B). Gözler daha şaşkın görünse de nötr fotoğraftakiyle aynıdır."
+  },
+  {
+   "soru": "Bu iki yüz arasındaki şaşkınlık yoğunluğu farkı hangi bölgeden kaynaklanıyor?",
+   "secenekler": [
+    "Alt yüz: çenenin düşme miktarı",
+    "Kaşların yüksekliği",
+    "Göz kapaklarının ne kadar açıldığı",
+    "Alın kırışıklıklarının sayısı"
+   ],
+   "aciklama": "Şekil 9'da kaşlar ve gözler aynıdır; yalnızca çenenin ne kadar düştüğü değişir (A hafif, B orta şaşkınlık)."
+  },
+  {
+   "soru": "Bu yüzde şaşkınlık iki bölgede görünüyor. Hangi şaşkınlık tipidir?",
+   "secenekler": [
+    "Sersem şaşkınlık",
+    "Hayret etmiş şaşkınlık",
+    "Soru soran şaşkınlık",
+    "Ağzı açık kalmışlık"
+   ],
+   "aciklama": "Kaş ve gözler şaşkın, ağız nötr: soru soran, biraz belirsiz şaşkınlık (Şekil 10A; “Öyle mi?”)."
+  },
+  {
+   "soru": "Bu yüz hangi şaşkınlık tipine örnektir?",
+   "secenekler": [
+    "Tam şaşkınlık",
+    "Sersem, ilgisiz şaşkınlık",
+    "Soru soran şaşkınlık",
+    "Hayret etmiş şaşkınlık"
+   ],
+   "aciklama": "Gözler ve ağız şaşkın, kaş/alın nötr: hayret/afallama (Şekil 10B; “Ne?!”)."
+  },
+  {
+   "soru": "Bu yüzde hangi bölge şaşkınlığa katılmıyor ve sonuç ne?",
+   "secenekler": [
+    "Kaşlar; hayret etmiş, afallamış bir şaşkınlık",
+    "Ağız; soru soran bir şaşkınlık",
+    "Gözler; sersem, ilgisiz bir şaşkınlık",
+    "Hiçbiri eksik değil; tam şaşkınlık"
+   ],
+   "aciklama": "Kaş ve ağız şaşkın ama gözler nötr: yorgun ya da uyuşturucu etkisindeki biri gibi sersem şaşkınlık (Şekil 10C)."
+  },
+  {
+   "soru": "Bu yüzde şaşkınlık kaç bölgede görünüyor ve mesajı ne?",
+   "secenekler": [
+    "İki bölgede; soru soran şaşkınlık",
+    "Üç bölgede; düpedüz şaşkınlık",
+    "İki bölgede; sersem şaşkınlık",
+    "Tek bölgede; ağzı açık kalmışlık"
+   ],
+   "aciklama": "Kaş, göz ve ağız birlikte: tam şaşkınlık ifadesi (Şekil 10D)."
+  },
+  {
+   "soru": "Bu yüzdeki ağzı korku ağzından ayıran özellik nedir?",
+   "secenekler": [
+    "Dudakların gevşek olması, gerilmemesi",
+    "Dudakların birbirine bastırılması",
+    "Dudakların yana doğru gerilmiş olması",
+    "Üst dudağın yalnızca tek tarafta kalkması"
+   ],
+   "aciklama": "Tam şaşkınlıkta (Şekil 11) çene düşer ama ağızda gerginlik ya da gerilme yoktur; korkuda dudaklar gergin ve geriye çekilir."
+  },
+  {
+   "soru": "Bu tam yüz ifadesindeki duygu hangisidir?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Mutluluk",
+    "Korku",
+    "İğrenme"
+   ],
+   "aciklama": "Kavisli yüksek kaşlar, yatay alın çizgileri, üstte görünen sklera ve gevşekçe düşmüş çene: şaşkınlık (Şekil 11)."
+  },
+  {
+   "soru": "Bu birleşik yüzde değişen tek bölge ağızdır. Bu ağız hangi duyguya aittir ve tek başına ne anlatır?",
+   "secenekler": [
+    "İğrenme; hoşlanmama",
+    "Şaşkınlık; apışıp kalma",
+    "Mutluluk; hafif keyif",
+    "Korku; başlayan endişe ve kaygı"
+   ],
+   "aciklama": "Gevşekçe düşmüş çene şaşkınlık ağzıdır; yüzün geri kalanı nötrken ağzı açık kalmışlığı anlatır (Şekil 16A)."
+  }
+ ]
+}

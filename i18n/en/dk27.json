@@ -1,0 +1,570 @@
+{
+ "id": "dk27",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Causes Trump Statistics",
+ "alt": "The cab problem, statistical and causal base rates, stereotypes, and why psychology is hard to teach",
+ "ozet": "Mathematically identical information is used when it fits a causal story and neglected when it is presented as mere statistics. Using the cab problem and Ajzen’s exam experiment, Kahneman distinguishes two kinds of base rates; he discusses the cognitive role of stereotypes and their conflict with social norms. Nisbett and Borgida’s experiment shows that people do not deduce the particular from the general but leap at once from the particular to the general.",
+ "dersler": [
+  {
+   "baslik": "The cab problem: a base rate and an imperfect witness",
+   "metin": "A cab was involved in a hit-and-run accident at night. Two cab companies, the Green and the Blue, operate in the city. The data: 85% of the cabs in the city are Green and 15% are Blue. A witness identified the cab as Blue. The court tested the reliability of the witness under the circumstances that existed on the night of the accident and concluded that the witness correctly identified each of the two colors 80% of the time and failed 20% of the time. What is the probability that the cab involved in the accident was Blue rather than Green? This is a standard problem of Bayesian inference: a base rate and the imperfectly reliable testimony of a witness. Without a witness, the probability that the guilty cab is Blue would be 15%, the base rate of that outcome. If the two companies were equally large, the base rate would be uninformative and you would consider only the reliability of the witness. According to the book, the two versions are mathematically indistinguishable and the Bayesian estimate is 41%; in other words, despite the witness’s 80% reliability, the cab is still more likely to have been Green. People who read the first version do not know how to use the base rate and often ignore it.",
+   "noktalar": [
+    "85% of the cabs are Green, 15% Blue",
+    "The witness said “Blue”; reliability 80%",
+    "Without the witness, probability = base rate = 15%",
+    "The Bayesian answer: 41% Blue",
+    "The statistical base rate is often ignored"
+   ]
+  },
+  {
+   "baslik": "The causal version: “Green drivers drive like madmen”",
+   "metin": "A version of the same story in which only the presentation of the base rate has changed: the two companies operate the same number of cabs, but Green cabs are involved in 85% of accidents. The information about the witness is the same. The two versions are mathematically indistinguishable but psychologically very different. People who see the second version give considerable weight to the base rate, and their average judgment is not far from the Bayesian solution. Why? In the first version, the base rate of Blue cabs is a statistical fact about the cabs in the city; a mind hungry for causal stories finds nothing to chew on: how could the number of Green and Blue cabs in the city cause this driver to hit and run? In the second version, Green drivers cause more than 5 times as many accidents as Blue ones. The conclusion is immediate: the Green drivers must be a collection of reckless madmen! You thus form a stereotype of Green recklessness and apply it to the company’s unknown drivers. Because recklessness is a causally relevant fact about individual drivers, the stereotype fits easily into a causal story. Now there are two causal stories to reconcile: the hit and run evokes a reckless Green driver, while the witness’s testimony strongly suggests the cab was Blue. The two stories’ inferences about the color contradict each other and approximately cancel out; the chances for the two colors are about equal. The Bayesian estimate is 41%, reflecting the fact that the base rate of Green cabs is a little more extreme than the reliability of the witness.",
+   "noktalar": [
+    "An equal number of cabs, but 85% of accidents involve Green",
+    "Mathematically identical, psychologically different",
+    "Green drivers cause more than 5 times as many accidents → the “reckless” stereotype",
+    "The two causal stories roughly cancel each other out",
+    "In this version, judgments are close to the Bayesian solution (41%)"
+   ]
+  },
+  {
+   "baslik": "Two kinds of base rates: statistical and causal",
+   "metin": "The cab example illustrates two kinds of base rates. Statistical base rates are facts about a population to which a case belongs, but they do not seem directly relevant to the individual case. Causal base rates change your view of how the individual case came to be. The two kinds of information are treated differently. Statistical base rates are generally underweighted when specific information about the case at hand is available, and are sometimes neglected altogether. Causal base rates are treated as information about the individual case and are easily combined with other case-specific information.",
+   "noktalar": [
+    "Statistical base rate: a fact about the population",
+    "Causal base rate: changes your view of how the case came about",
+    "The statistical kind is underweighted or neglected",
+    "The causal kind combines easily with case-specific information"
+   ]
+  },
+  {
+   "baslik": "Stereotypes: the norms of categories",
+   "metin": "The causal version of the cab problem took the form of a stereotype: Green drivers are dangerous. Stereotypes are statements about a group that are (at least tentatively) accepted as facts about every member. Two examples: “Most of the graduates of this inner-city school go to college.” “Interest in cycling is widespread in France.” These statements are readily interpreted as setting up a propensity in individual members of the group, and they fit into a causal story: many graduates of that school are eager and able to go to college because of some beneficial features of life there; there are forces in French culture that lead many French people to take an interest in cycling. These facts come to mind when you think about the likelihood that a particular graduate will attend college, or when you consider mentioning the Tour de France to a French person you have just met. Stereotyping is a bad word in our culture, but the author uses it in a neutral sense. One of the basic characteristics of System 1 is that it represents categories by norms and prototypical exemplars: this is how we think of horses, refrigerators and New York police officers; we hold in memory a representation of one or more “normal” members of each category. When the categories are social, these representations are called stereotypes. Some stereotypes are perniciously wrong, and hostile stereotyping can have dreadful consequences; but the psychological fact cannot be avoided: stereotypes, both correct and false, are how we think of categories.",
+   "noktalar": [
+    "Stereotype: a statement about a group, applied to every member",
+    "Examples: inner-city school graduates, interest in cycling in France",
+    "The author uses “stereotype” in a neutral sense",
+    "System 1 represents categories by norms and prototypes",
+    "Some stereotypes are perniciously wrong"
+   ]
+  },
+  {
+   "baslik": "The irony: stereotypes can improve accuracy, but the social norm opposes them",
+   "metin": "The author points out an irony. In the cab problem, neglecting base-rate information is a cognitive flaw, a failure of Bayesian reasoning, and relying on causal base rates is desirable. Stereotyping the Green drivers improves the accuracy of judgment. But in other contexts, such as hiring or profiling, there is a strong social norm against stereotyping, also embedded in the law, and according to the author this is as it should be. In sensitive social contexts we do not want to draw possibly erroneous conclusions about an individual from group statistics; we consider it morally desirable for base rates to be treated as statistical facts about the group rather than as presumptive facts about individuals. In other words, we reject causal base rates. The social norm against stereotyping and profiling has been highly beneficial in creating a more civilized and more equal society. But it is worth remembering that neglecting valid stereotypes inevitably results in suboptimal judgments. Resistance to stereotyping is a laudable moral position, but the idea that this resistance is costless is wrong. The costs are worth paying for a better society, but denying that they exist, while satisfying to the soul and politically correct, is not scientifically defensible. Reliance on the affect heuristic is common in politically charged arguments: the positions we favor have no cost and those we oppose have no benefits. According to the author, we should be able to do better.",
+   "noktalar": [
+    "In the cab problem, the causal base rate improves accuracy",
+    "In hiring and profiling there is a norm against stereotyping; this is as it should be",
+    "Base rates should be treated as statistics about the group",
+    "Resistance is worthy but not costless; denying the cost is not scientific",
+    "The affect heuristic in political debate: our view is assumed to have no cost"
+   ]
+  },
+  {
+   "baslik": "Ajzen’s Yale exam: causal and noncausal base rates",
+   "metin": "Kahneman and Amos did not invent the notion of causal base rates; they borrowed it from the psychologist Icek Ajzen. Ajzen showed participants brief vignettes describing some students who had taken an exam at Yale and asked them to judge the probability that each student had passed. The manipulation of causal base rates was simple: one group was told the students came from a class in which 75% passed, another that they came from a class in which only 25% passed. This is a powerful manipulation, because it immediately suggests the inference that a test only 25% passed must have been brutally difficult, and the difficulty of a test is one of the causal factors that determine every student’s outcome. As expected, participants were highly sensitive to the causal base rates. Ajzen also ingeniously suggested a noncausal base rate: he told participants that the students had been drawn from a sample constructed by selecting students who had passed or failed; for example, “The investigator was mainly interested in the causes of failure and constructed a sample in which 75% had failed the examination.” This base rate is a purely statistical fact about the ensemble from which cases were drawn. These explicitly stated rates had some effect on judgment, but much less than the statistically equivalent causal base rates. System 1 can deal with stories in which the elements are causally linked, but it is weak in statistical reasoning.",
+   "noktalar": [
+    "The concept comes from Icek Ajzen",
+    "Causal: 75% or 25% of the class passed → the inference “the exam was hard”",
+    "Participants were highly sensitive to the causal base rate",
+    "Noncausal: “a sample was constructed in which 75% had failed”",
+    "The noncausal rate had much less effect"
+   ]
+  },
+  {
+   "baslik": "The helping experiment: only 4 of 15 helped immediately",
+   "metin": "The next study is one of the author’s all-time favorites, and it shows that the situation is more complex. The social psychologist Richard Nisbett and his student Eugene Borgida, at the University of Michigan, told students about the renowned “helping experiment” conducted a few years earlier at New York University. In that experiment, participants were led to individual booths and asked to speak over the intercom, in turn, for about two minutes about their personal lives and problems; only one microphone was active at any time. Each group had six participants, one of whom was a stooge. The stooge spoke first: he described his problems adjusting to New York and admitted, with obvious embarrassment, that he was prone to seizures, especially when stressed. Then everyone spoke. When the microphone came back to him, he became agitated and incoherent, said he felt a seizure coming on and asked for help; with choking sounds, saying he was going to die, he fell silent. At this point the next participant’s microphone was automatically activated, and nothing more was heard from the possibly dying man. As far as the participants knew, someone was having a seizure and asking for help, but there were others who could also help. The results: only four of the fifteen participants responded immediately to the appeal. Six never got out of their booth, and five came out only well after the “seizure victim” had apparently choked. The experiment shows that individuals feel relieved of responsibility when they know that others have heard the same request for help (diffusion of responsibility).",
+   "noktalar": [
+    "Nisbett and Borgida, Michigan; they described the NYU helping experiment",
+    "Groups of 6, one a stooge; a seizure scenario over the intercom",
+    "4 of the 15 participants helped immediately",
+    "6 never left the booth; 5 came out much later",
+    "When others also hear, the sense of responsibility decreases"
+   ]
+  },
+  {
+   "baslik": "“And that means you, too”: the aim of the lesson",
+   "metin": "Did the results surprise you? Very probably. Most of us think of ourselves as decent people who would rush to help in such a situation, and we expect other decent people to do the same. The point of the experiment was to show that this expectation is wrong: even normal, decent people do not rush to help when they expect others to take on the unpleasantness of dealing with a seizure; in the author’s words, “And that means you, too.” He says a psychology teacher would hope students would endorse this statement: “When I read the procedure of the helping experiment I thought I would come to the stranger’s help immediately, as I probably would if I found myself alone with a seizure victim. I was probably wrong. If I find myself in a situation in which other people have an opportunity to help, I might not step forward. The presence of others would reduce my sense of personal responsibility more than I initially thought.” The teacher wants the low base rate to be seen as causal, as in the Yale exam: just as a surprisingly high failure rate implies a very difficult test, the conclusion here should be that a potent feature of the situation, such as the diffusion of responsibility, leads normal and decent people to behave in a surprisingly unhelpful way.",
+   "noktalar": [
+    "Most of us assume we would rush to help",
+    "Normal, decent people may also fail to help when others are present",
+    "The aim: being able to say “I might not step forward either”",
+    "The low base rate points to a situational cause (diffusion of responsibility)"
+   ]
+  },
+  {
+   "baslik": "The students learned nothing: “quietly exempting themselves”",
+   "metin": "Changing one’s mind about human nature is hard work, and changing one’s mind for the worse about oneself is even harder. The students could recite the details of the helping experiment on a test and even repeat the “official” interpretation; but had their beliefs about human nature really changed? To find out, Nisbett and Borgida showed students videos of brief interviews allegedly conducted with two people who had taken part in the NYU study. The interviews were short and bland; the interviewees seemed nice, normal, decent people who described their hobbies, their spare time and entirely conventional plans for the future. After each video, the students guessed how quickly that person had come to the aid of the stricken stranger. Bayesian logic says you should first ask what you would guess without seeing the video; the answer is the base rate: only 4 of the 15 participants rushed to help after the first request, so the probability that an unidentified participant helped immediately is 27%. The videos were deliberately designed to be uninformative; the Bayesian solution is to stay with the base rate. The first group was told only the procedure of the experiment; as expected, they predicted that both individuals would rush to help immediately. The second group knew both the procedure and the results. The answer is clear: they had learned nothing at all. Their predictions were indistinguishable from the first group’s; although they knew the base rate, they remained convinced that the people in the video had been quick to help. Nisbett and Borgida found similar results when teaching another study, in which mild social pressure led people to accept much more painful electric shocks than expected. In their words, students “quietly exempt themselves” (and their friends and acquaintances) from the conclusions of experiments that surprise them.",
+   "noktalar": [
+    "The videos: two nice, normal, uninformative interviews",
+    "Base rate: 4/15 = 27% helped immediately",
+    "The predictions of those who knew the results and those who didn’t were the same",
+    "A similar result in the electric-shock study",
+    "Students “quietly exempt themselves”"
+   ]
+  },
+  {
+   "baslik": "Leaping from the particular to the general: the power of individual surprise",
+   "metin": "Teachers of psychology need not despair; Nisbett and Borgida found a way to get the point of the helping experiment across. They told a new group of students the procedure of the experiment but not the group results. They showed the two videos, simply told the students that these two individuals had not helped the stranger, and asked them to guess the overall results. The outcome was dramatic: the students’ guesses were extremely accurate. To teach psychology you must surprise students — but which surprise works? When presented with a surprising statistic, the students learned nothing; when they were surprised by individual cases — two nice people who had not helped — they immediately generalized and concluded that helping is harder than they had thought. Nisbett and Borgida summarize this in a memorable sentence: “Subjects’ unwillingness to deduce the particular from the general was matched only by their willingness to infer the general from the particular.” According to the author, this is a profoundly important conclusion. People taught surprising statistics about human behavior may be impressed enough to tell their friends, but this does not mean their understanding of the world has changed. The test of learning psychology is not whether you have learned a new fact but whether your understanding of the situations you encounter has changed. There is a deep gap between our thinking about statistics and our thinking about individual cases. Statistical results with a causal interpretation have a stronger effect than noncausal information; but even compelling causal statistics will not change long-held beliefs or beliefs rooted in personal experience. Surprising individual cases, by contrast, are powerful, because the incongruity must be resolved and embedded in a causal story. This is also why the book asks the reader direct questions: finding surprises in your own behavior teaches you more than hearing surprising facts about people in general.",
+   "noktalar": [
+    "New group: procedure + “these two did not help” → they guessed the overall result accurately",
+    "The statistical surprise did not teach; the individual surprise did",
+    "“Unwilling to go from the general to the particular, willing to go from the particular to the general”",
+    "The test of learning: has your understanding of situations changed?",
+    "Finding surprises in your own behavior is the most instructive route"
+   ]
+  },
+  {
+   "baslik": "“Speaking of Causes and Statistics”",
+   "metin": "The chapter ends with two sample sentences. The first is a presentation or teaching strategy: “We can’t assume that they will really learn anything from mere statistics. Let’s show them one or two representative individual cases to influence their System 1.” The second points to the dangerous side of causal base rates: “No need to worry about this statistical information being ignored. On the contrary, it will immediately be used to feed a stereotype.” In other words, when you share a statistic about a group that can be interpreted causally, people may take it as a trait to be applied to individuals.",
+   "noktalar": [
+    "Statistics alone do not teach; show a representative individual case",
+    "A statistic that can be read causally can quickly turn into a stereotype",
+    "Take both effects into account when designing a message"
+   ]
+  }
+ ],
+ "puf": [
+  "When explaining an important risk to a team or client, do not give only statistics; add one or two real, representative case stories.",
+  "When sharing statistics about a group, consider that they may turn into a stereotype about individuals, and frame them accordingly.",
+  "In a probability calculation, when the base rate looks like “mere statistics,” deliberately take it into account; the mind tends to neglect noncausal information.",
+  "Even if a witness, analyst or expert is 80% reliable, if the base rate is very lopsided the answer may still lie on the side of the base rate; weigh the two together.",
+  "In hiring and evaluation, avoid applying group statistics to the individual; this is both a legal and a moral norm, and the author supports it too.",
+  "If you notice you are thinking a position you defend “has no cost at all,” suspect the affect heuristic; write down the costs honestly.",
+  "If a failure rate is very high, first ask whether there is a situational cause (a hard exam, bad conditions).",
+  "If you see an emergency in a crowded place, catch the thought “someone else will help”; knowing that responsibility is diffused, step forward.",
+  "When you learn a finding from psychology or behavioral finance, don’t say “I’m the exception”; question your tendency to quietly exempt yourself.",
+  "Measure whether you have truly learned something by whether you behave differently in new situations.",
+  "Note the moments in your own behavior that surprise you; according to the author, your own surprises teach more than general statistics.",
+  "When you notice yourself leaping to a general conclusion from a few striking individual cases, stop; this is powerful but can be misleading."
+ ],
+ "senaryolar": [
+  {
+   "durum": "The compliance unit of an investment bank knows that 2% of transactions turn out to be suspicious. New software flags suspicious transactions with 80% accuracy. A transaction has been flagged, and the team says it is “80% likely to be suspicious.”",
+   "soru": "According to the lesson of the cab problem, which is the correct way to think?",
+   "secenekler": [
+    "The flagged transaction should definitely be treated as 80% likely to be suspicious",
+    "Once the software has flagged it, the base rate no longer matters",
+    "The very low base rate must be considered; the probability is much lower",
+    "The base rate should be used only if it is interpreted causally"
+   ],
+   "aciklama": "As in the cab problem, an imperfect witness (here, the software) must be combined with the base rate. If the base rate is very lopsided, the answer may stay on the side of the base rate despite 80% reliability."
+  },
+  {
+   "durum": "An insurance company tests two presentations: A) “15% of our policyholders are young drivers.” B) “85% of accidents are caused by young drivers.” Customers take presentation B much more seriously.",
+   "soru": "Which distinction in the chapter explains this difference?",
+   "secenekler": [
+    "A causal base rate is used more than a statistical one",
+    "Presentation A is not understood at all because it contains fewer numbers",
+    "Presentation B is far more memorable because it creates a strong anchoring effect",
+    "Customers are already prejudiced against young drivers"
+   ],
+   "aciklama": "Presentation B builds a causal story (“this group is reckless”), like the version in which Green cabs are involved in 85% of accidents. Causal base rates combine easily with case-specific information."
+  },
+  {
+   "durum": "A company gives its employees workplace safety training. The trainer shows only the statistic “70% of accidents are caused by carelessness”; employees nod, but their behavior does not change.",
+   "soru": "According to the chapter’s “Speaking of” sentence, what is recommended?",
+   "secenekler": [
+    "Show the statistic again in a larger font and in color",
+    "Cancel the training completely and hand out written rules to everyone",
+    "Add more and more detailed statistical tables",
+    "Tell one or two real case stories that will affect System 1"
+   ],
+   "aciklama": "“We can’t assume that they will really learn anything from mere statistics. Let’s show them one or two representative individual cases to influence their System 1.”"
+  },
+  {
+   "durum": "In a class, the teacher announces that only 25% passed the exam. One of the parents immediately says, “So the exam must have been very hard.”",
+   "soru": "According to Ajzen’s experiment, this inference is an example of which kind of base rate?",
+   "secenekler": [
+    "A statistical base rate; that is why parents ignore it completely",
+    "A causal base rate; it leads to an inference about the cause of the result",
+    "A sampling base rate; it concerns only the researcher",
+    "A random base rate; it carries no information about the result"
+   ],
+   "aciklama": "25% of the class passing leads to the inference “the exam was hard”; the difficulty of the exam is a causal factor that affects every student’s outcome. Ajzen’s participants were highly sensitive to base rates of this kind."
+  },
+  {
+   "durum": "A researcher says, “To study the causes of bankruptcy, we built a sample in which 75% are bankrupt companies.” Readers estimate the probability that a company chosen at random from this sample went bankrupt.",
+   "soru": "According to Ajzen’s finding, how do readers use this base rate?",
+   "secenekler": [
+    "They use it fully, as if it were a causal base rate",
+    "They use it somewhat, but much less than its causal equivalent",
+    "No reader even notices this information",
+    "They reverse the information and assume the companies are sound"
+   ],
+   "aciklama": "Information about how a sample was constructed is purely statistical. In Ajzen’s experiment, rates of this kind had some effect, but much less than statistically equivalent causal base rates."
+  },
+  {
+   "durum": "Someone collapses in a shopping mall; dozens of people are around, and everyone looks at one another. You too think, “Surely someone has already called an ambulance.”",
+   "soru": "According to the helping experiment in the chapter, which is the best behavior?",
+   "secenekler": [
+    "Wait, because someone in a crowd is sure to take care of it",
+    "Watch what others do and imitate them",
+    "Move away and not interfere with the authorities’ work",
+    "Know that responsibility is diffused and act yourself"
+   ],
+   "aciklama": "The helping experiment shows that people who know others have heard feel less responsible; only 4 of 15 helped immediately. Knowing this is a reason to step forward."
+  },
+  {
+   "durum": "A friend taking a behavioral finance course learns that most investors hold losing stocks too long and says, “Yes, people are like that, but I wouldn’t do it.” He has three stocks in his portfolio that have been at a loss for months.",
+   "soru": "According to Nisbett and Borgida’s finding, what does this show?",
+   "secenekler": [
+    "That your friend has truly internalized the rule",
+    "That the statistic is wrong",
+    "That he is quietly exempting himself from the finding",
+    "That the losing stocks are certain to rise"
+   ],
+   "aciklama": "Students can learn and repeat surprising statistics but “quietly exempt themselves.” The test of learning is not being able to state the fact but seeing your own situation differently."
+  },
+  {
+   "durum": "A manager tells the team, “Last month two of our employees left without any warning, and both said they had the same problem.” The team immediately concludes that there is a company-wide problem.",
+   "soru": "This reaction fits which of Nisbett and Borgida’s observations?",
+   "secenekler": [
+    "People are eager to leap from the particular to the general",
+    "People easily make inferences from the general to the particular",
+    "People are not affected at all by individual cases",
+    "People always prefer statistics to individual cases"
+   ],
+   "aciklama": "“Subjects’ unwillingness to deduce the particular from the general was matched only by their willingness to infer the general from the particular.” Individual cases are powerful — but don’t forget the risk of generalizing from two cases."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In the first version of the cab problem, what was the distribution of cabs in the city?",
+   "secenekler": [
+    "Half and half: 50% Green, 50% Blue",
+    "85% Blue, 15% Green",
+    "85% Green, 15% Blue",
+    "80% Green, 20% Blue"
+   ],
+   "aciklama": "85% of the cabs were Green and 15% Blue; the witness identified the cab as Blue."
+  },
+  {
+   "soru": "How was the witness’s reliability established?",
+   "secenekler": [
+    "He identified each color correctly 80% of the time, wrongly 20%",
+    "He identified Blue cabs 85% correctly and Green ones with 15% error",
+    "His night vision had tested 50% correct",
+    "He always identified Green cabs correctly"
+   ],
+   "aciklama": "The court established that, under the conditions of that night, the witness identified each of the two colors correctly 80% of the time and wrongly 20% of the time."
+  },
+  {
+   "soru": "If there had been no witness at all, what would the probability of the cab being Blue have been?",
+   "secenekler": [
+    "50%",
+    "80%",
+    "41%",
+    "15%"
+   ],
+   "aciklama": "Without a witness, the probability is the base rate of Blue cabs, 15%."
+  },
+  {
+   "soru": "According to the book, what is the Bayesian answer to the cab problem (the probability that the cab was Blue)?",
+   "secenekler": [
+    "15%",
+    "41%",
+    "59%",
+    "80%"
+   ],
+   "aciklama": "The Bayesian estimate is 41%, because the base rate of Green cabs is a little more extreme than the reliability of the witness."
+  },
+  {
+   "soru": "How was the base rate presented in the causal version of the cab problem?",
+   "secenekler": [
+    "An equal number of cabs, but 85% of accidents involve Green cabs",
+    "85% of the cabs in the city are Green and 15% are Blue",
+    "85% of Blue drivers have only recently got their licenses",
+    "85% of witnesses notice Green cabs more easily"
+   ],
+   "aciklama": "The two companies operate the same number of cabs, but Green cabs are involved in 85% of accidents; this gives rise to the “reckless Green driver” stereotype."
+  },
+  {
+   "soru": "How did people’s judgments change in the causal version?",
+   "secenekler": [
+    "They ignored the base rate completely, even more than before",
+    "They dropped the base rate and relied only on the witness’s testimony",
+    "They took the base rate into account and came close to the Bayesian answer",
+    "They gave the probability of the cab being Green as a definite 100%"
+   ],
+   "aciklama": "Those who saw the second version gave considerable weight to the base rate; their average judgment was not far from the Bayesian solution."
+  },
+  {
+   "soru": "In the causal version, Green drivers caused more than how many times as many accidents as Blue drivers?",
+   "secenekler": [
+    "2 times",
+    "3 times",
+    "5 times",
+    "10 times"
+   ],
+   "aciklama": "According to the book, Green cab drivers caused more than 5 times as many accidents as Blue drivers (85 to 15)."
+  },
+  {
+   "soru": "According to the book, how are statistical base rates treated?",
+   "secenekler": [
+    "They are easily and fully combined with case-specific information",
+    "They are noticed only by experts on the subject",
+    "They always get more weight than causal information",
+    "They are underweighted when specific information exists, sometimes neglected"
+   ],
+   "aciklama": "Statistical base rates are generally underweighted when case-specific information is available, and sometimes neglected altogether."
+  },
+  {
+   "soru": "How are causal base rates treated?",
+   "secenekler": [
+    "They are seen as information about the case and easily combined",
+    "They are almost completely neglected when case-specific information exists",
+    "They are used only in experts’ mathematical calculations",
+    "They are less effective than statistical base rates"
+   ],
+   "aciklama": "Causal base rates are seen as information about the individual case and are easily combined with other case-specific information."
+  },
+  {
+   "soru": "How does Kahneman use the concept of a stereotype?",
+   "secenekler": [
+    "Always in a negative, accusatory sense",
+    "As a term used only for ethnic and religious groups",
+    "In a neutral sense: the norms of social categories",
+    "Only to describe beliefs proven to be false"
+   ],
+   "aciklama": "The author uses the term neutrally: System 1 represents categories by norms and prototypes; when the categories are social, these are called stereotypes."
+  },
+  {
+   "soru": "Which are given in the book as examples of representing categories by a “normal member”?",
+   "secenekler": [
+    "Cats, sports cars and hospital doctors",
+    "Pine trees, houses and firefighters",
+    "Birds, telephones and teachers",
+    "Horses, refrigerators and New York police officers"
+   ],
+   "aciklama": "We think of horses, refrigerators and New York police officers through the “normal” members we hold in memory."
+  },
+  {
+   "soru": "According to the author, which is true about the norm against stereotyping in hiring and profiling?",
+   "secenekler": [
+    "It is unnecessary, because stereotypes always improve the accuracy of judgment",
+    "This is as it should be; but saying it is costless is wrong",
+    "It is fully defensible scientifically and has no cost at all",
+    "It is applied only because the law requires it and has no moral value"
+   ],
+   "aciklama": "The norm has created a more civilized and equal society, and this is as it should be; but neglecting valid stereotypes has a cost, and denying it is not scientifically defensible."
+  },
+  {
+   "soru": "From whom did Kahneman and Amos borrow the notion of causal base rates?",
+   "secenekler": [
+    "Icek Ajzen",
+    "Richard Nisbett",
+    "Eugene Borgida",
+    "Paul Slovic"
+   ],
+   "aciklama": "The concept belongs to the psychologist Icek Ajzen."
+  },
+  {
+   "soru": "How was the causal base rate given in Ajzen’s experiment?",
+   "secenekler": [
+    "By saying that 75% or 25% of the class had passed",
+    "By revealing the students’ IQ scores one by one",
+    "By showing the teachers’ grade distributions from previous years",
+    "By saying the sample was constructed by selecting those who failed"
+   ],
+   "aciklama": "Participants were told that 75% or 25% of the class had passed; 25% leads to the inference “the exam was very hard.” Constructing the sample by selection was the noncausal version."
+  },
+  {
+   "soru": "How many people were in each group in the NYU helping experiment?",
+   "secenekler": [
+    "Four, one of them a stooge",
+    "Fifteen, three of them stooges",
+    "Six, one of them a stooge",
+    "Two, one of them a stooge"
+   ],
+   "aciklama": "Each group had six participants, one of whom was a stooge (playing the person having a seizure)."
+  },
+  {
+   "soru": "In the helping experiment, how many of the 15 participants responded to the appeal immediately?",
+   "secenekler": [
+    "2",
+    "11",
+    "6",
+    "4"
+   ],
+   "aciklama": "Only 4 responded immediately; 6 never left their booth, and 5 came out much later."
+  },
+  {
+   "soru": "What is the basic psychological effect shown by the helping experiment?",
+   "secenekler": [
+    "A reduced sense of responsibility when others also hear",
+    "A natural, deep-rooted distrust of strangers",
+    "A lack of medical knowledge about people having seizures",
+    "Distrust of intercom technology"
+   ],
+   "aciklama": "Individuals feel relieved of responsibility when they know that others have heard the same request for help."
+  },
+  {
+   "soru": "In the Nisbett–Borgida study, what was the base rate of a participant having helped immediately?",
+   "secenekler": [
+    "15%",
+    "27%",
+    "41%",
+    "40%"
+   ],
+   "aciklama": "4 of the 15 participants rushed to help after the first request: about 27%."
+  },
+  {
+   "soru": "What were the predictions about the two people in the videos made by students who knew the results of the experiment?",
+   "secenekler": [
+    "Quite low, consistent with the base rate",
+    "Completely random and inconsistent with each other",
+    "Indistinguishable from those of students who did not know the results",
+    "Unanimous that neither person helped at all"
+   ],
+   "aciklama": "They had learned nothing: their predictions were the same as those of the group that did not know the results; they believed the people in the videos had helped quickly."
+  },
+  {
+   "soru": "How did Nisbett and Borgida manage to get students to grasp the point of the helping experiment?",
+   "secenekler": [
+    "By presenting the results in much more detailed statistical tables",
+    "By having them memorize every detail of the experiment again and again",
+    "By making the students take part in a similar experiment themselves",
+    "By saying the two people had not helped and having them guess the overall result"
+   ],
+   "aciklama": "They described the procedure without the group results and said the two people in the videos had not helped. The students’ guesses of the overall result were extremely accurate."
+  },
+  {
+   "soru": "Which is Nisbett and Borgida’s memorable summary sentence?",
+   "secenekler": [
+    "“Unwillingness to deduce the particular from the general was matched only by willingness to infer the general from the particular.”",
+    "“People always and under all conditions prefer statistics to individual cases.”",
+    "“The bigger the surprise, the less and the more superficial the learning.”",
+    "“Teaching psychology is completely impossible, whatever you do.”"
+   ],
+   "aciklama": "“Subjects’ unwillingness to deduce the particular from the general was matched only by their willingness to infer the general from the particular.”"
+  },
+  {
+   "soru": "According to the author, what is the real test of learning psychology?",
+   "secenekler": [
+    "Being able to write every detail of the experiments on an exam",
+    "Being able to tell friends about surprising findings",
+    "Whether your understanding of situations you encounter has changed",
+    "Being able to memorize statistical formulas"
+   ],
+   "aciklama": "The test is not learning a new fact but whether your understanding of the situations you encounter has changed."
+  },
+  {
+   "soru": "According to the author, which is NOT enough to change long-held beliefs or beliefs rooted in personal experience?",
+   "secenekler": [
+    "Surprising and unexpected individual cases",
+    "Causal stories that resolve the incongruity",
+    "Surprises found in your own behavior",
+    "Even compelling causal statistics"
+   ],
+   "aciklama": "Causal statistics are stronger than noncausal ones; but even compelling ones will not change long-held beliefs or beliefs rooted in personal experience."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The cab problem data",
+   "arka": "85% Green, 15% Blue; the witness said “Blue”; the witness is 80% correct, 20% wrong."
+  },
+  {
+   "on": "The Bayesian answer to the cab problem",
+   "arka": "41% Blue; the base rate (85% Green) is a little more extreme than the witness’s reliability (80%)."
+  },
+  {
+   "on": "Without the witness",
+   "arka": "Probability = the base rate of Blue cabs = 15%."
+  },
+  {
+   "on": "The causal cab version",
+   "arka": "An equal number of cabs, but 85% of accidents involve Green → the “Green drivers are reckless” stereotype; judgments approach the Bayesian solution."
+  },
+  {
+   "on": "The two stories cancel out",
+   "arka": "Hit and run → a reckless Green driver; the witness → Blue. The contradictory inferences roughly equalize the chances."
+  },
+  {
+   "on": "Statistical base rate",
+   "arka": "A fact about the population; underweighted or neglected when case-specific information is available."
+  },
+  {
+   "on": "Causal base rate",
+   "arka": "Changes your view of how the case came about; treated as information about the individual case and easily combined."
+  },
+  {
+   "on": "Stereotype (the author’s neutral sense)",
+   "arka": "A statement about a group applied to each of its members; the norms and prototypes of social categories."
+  },
+  {
+   "on": "Examples of stereotypes",
+   "arka": "“Most of the graduates of this inner-city school go to college.” “Interest in cycling is widespread in France.”"
+  },
+  {
+   "on": "The norms of categories",
+   "arka": "We think of horses, refrigerators and New York police officers through their “normal” members."
+  },
+  {
+   "on": "The irony",
+   "arka": "In the cab problem, the stereotype improves accuracy; in hiring and profiling there is a norm against it (rightly so, according to the author)."
+  },
+  {
+   "on": "The cost of resistance",
+   "arka": "Neglecting valid stereotypes produces suboptimal judgments; the cost is worth paying, but denying it is not scientific."
+  },
+  {
+   "on": "The affect heuristic in political debate",
+   "arka": "The position we favor is assumed to have no cost, and the one we oppose no benefits."
+  },
+  {
+   "on": "Ajzen’s Yale exam (causal)",
+   "arka": "75% or 25% of the class passed → the inference “the exam was hard”; participants were highly sensitive."
+  },
+  {
+   "on": "Ajzen (noncausal)",
+   "arka": "“The investigator constructed a sample in which 75% had failed” → much less effect."
+  },
+  {
+   "on": "The helping experiment (NYU)",
+   "arka": "Groups of 6, one a stooge; a seizure over the intercom. Of 15, 4 helped immediately, 5 much later, and 6 never left the booth."
+  },
+  {
+   "on": "Diffusion of responsibility",
+   "arka": "When others have also heard the appeal, individuals feel relieved of responsibility."
+  },
+  {
+   "on": "“And that means you, too”",
+   "arka": "Normal, decent people may also fail to rush to help when others are present; the lesson is to apply this to yourself."
+  },
+  {
+   "on": "Nisbett and Borgida’s videos",
+   "arka": "Students who knew the results predicted the same as those who didn’t; although the base rate was 27%, they said the person “helped right away.”"
+  },
+  {
+   "on": "Quietly exempting oneself",
+   "arka": "Students quietly exempt themselves and their acquaintances from surprising experimental results (in the electric-shock study too)."
+  },
+  {
+   "on": "Teaching that works",
+   "arka": "Procedure + “these two people did not help” → students guessed the overall result extremely accurately."
+  },
+  {
+   "on": "The Nisbett–Borgida sentence",
+   "arka": "“Subjects’ unwillingness to deduce the particular from the general was matched only by their willingness to infer the general from the particular.”"
+  },
+  {
+   "on": "The test of learning",
+   "arka": "Not acquiring a new fact, but a change in your understanding of the situations you encounter."
+  },
+  {
+   "on": "The power of individual surprise",
+   "arka": "Surprising individual cases force you to resolve the incongruity and build a causal story; they teach more than statistics."
+  },
+  {
+   "on": "Speaking of: show a case",
+   "arka": "“We can’t assume that they will really learn anything from mere statistics. Let’s show them one or two representative individual cases to influence their System 1.”"
+  },
+  {
+   "on": "Speaking of: feeding a stereotype",
+   "arka": "“No need to worry about this statistical information being ignored. On the contrary, it will immediately be used to feed a stereotype.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

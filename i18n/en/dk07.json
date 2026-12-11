@@ -1,0 +1,509 @@
+{
+ "id": "dk07",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "Norms, Surprises, and Causes",
+ "alt": "The model of normality, two kinds of surprise, norm theory, the Moses illusion, the perception of causality and intention",
+ "ozet": "The main function of System 1 is to maintain and update a model that represents what is normal in your personal world. In this module you learn about active and passive expectations, how a single repetition normalizes an event, norm theory, the Moses illusion, category norms, and how the mind directly “sees” causes and intentions.",
+ "dersler": [
+  {
+   "baslik": "The powerful computer in our heads",
+   "metin": "Having introduced the basic features and functions of the two systems, Kahneman now looks more closely at System 1. Mixing his metaphors freely, he puts it this way: we carry in our heads a computer of remarkable power. By the standards of ordinary hardware it is not fast, but it can capture the structure of our world through many kinds of associative links within a vast network of ideas of every sort. The spread of activation through the associative machine happens automatically; still, we (System 2) have some control over memory search and can set it up so that spotting a particular event in the environment will grab our attention. The chapter takes a closer look at what System 1 can do and where its limits lie.",
+   "noktalar": [
+    "The computer in our heads is not fast, but it can represent the structure of the world",
+    "The representation consists of associative links in a vast network of ideas",
+    "The spread of activation is automatic",
+    "System 2 can control and program memory search"
+   ]
+  },
+  {
+   "baslik": "Assessing normality: two kinds of surprise",
+   "metin": "The main job of System 1 is to keep up and revise a model of your personal world, a model that stands for what counts as normal in it. The model is built from associations that tie together ideas of circumstances, events, actions and outcomes that occur together, at the same moment or close in time, with some regularity. As these links form and grow stronger, the pattern of associated ideas comes to mirror the structure of the events in your life, and it shapes how you read the present and what you expect from the future. The capacity for surprise is a central feature of mental life, and surprise is the most sensitive gauge of how we understand the world and what we expect of it. There are two main kinds of surprise. Some expectations are active and conscious: you know you are waiting for a particular event. As the hour draws near, you listen for the sound of the door that tells you your child is home from school; when the door opens, you expect a familiar voice. If an actively expected event fails to happen, you are surprised. But there is a much larger category of events that we expect passively: we are not waiting for them, but we are not surprised when they occur. These are events that are normal in a given situation, though not likely enough to be actively anticipated.",
+   "noktalar": [
+    "The main function of System 1: maintaining the “normal” model of your personal world",
+    "The model is built from associations among things regularly seen together",
+    "Surprise is the most sensitive indicator of how we understand the world",
+    "Active expectation: a consciously awaited event; if it fails to happen, we are surprised",
+    "Passive expectation: we are not waiting for it, but we are not surprised when it happens"
+   ]
+  },
+  {
+   "baslik": "The Jon coincidence: a single event normalizes a repetition",
+   "metin": "One event can make its own recurrence less surprising. A few years ago, Kahneman and his wife were staying at a small island resort on the Great Barrier Reef with only forty guest rooms, and at dinner they were surprised to run into Jon, a psychologist they knew. They greeted each other warmly and chatted about the coincidence; Jon left the next day. About two weeks later they were at a theater in London. After the lights had gone down, a latecomer sat in the seat next to Kahneman. When the lights came on at the intermission, he saw that his neighbor was Jon. Kahneman and his wife later agreed that they had been aware of two things at once: first, this was a more remarkable coincidence than the first meeting; second, they were distinctly less surprised to meet Jon the second time than the first. The first encounter had somehow changed the idea of Jon in their minds: he was now “the psychologist who shows up when we travel abroad.” System 2 knew this was an absurd idea, but System 1 had made running into Jon in odd places almost normal. They would have been far more surprised if any acquaintance other than Jon had sat down next to them in the London theater. Yet in terms of probability, meeting Jon at the theater was much less likely than meeting any one of their hundreds of acquaintances; even so, it felt more normal.",
+   "noktalar": [
+    "Jon at a forty-room island resort, and two weeks later at a London theater",
+    "The second coincidence was more remarkable but less surprising",
+    "Jon became “the psychologist who shows up when we travel abroad”",
+    "System 2 found this absurd, but System 1 normalized it",
+    "What was less probable felt more normal"
+   ]
+  },
+  {
+   "baslik": "Burning cars: a passive expectation turns active",
+   "metin": "Under some conditions, passive expectations quickly turn active. Years ago, Kahneman and his wife were driving from New York to Princeton one Sunday evening, as they had done every week for a long time. On the way they saw an unusual sight: a car on fire by the side of the road. The following Sunday, when they reached the same stretch of road, another car was burning there. Again they were distinctly less surprised the second time than the first: this was now “the place where cars catch fire.” Because the circumstances of the recurrence were the same, the second event was enough to create an active expectation: for months, perhaps years, whenever they reached that point on the road they remembered the burning cars and were quite prepared to see another one. But of course they never did.",
+   "noktalar": [
+    "The same road every Sunday: a burning car in the same spot two weeks in a row",
+    "The second event was less surprising: “the place where cars catch fire”",
+    "When the circumstances are the same, a single repetition creates an active expectation",
+    "It was expected for years, but never seen again"
+   ]
+  },
+  {
+   "baslik": "Norm theory: the guest who grimaces on tasting the soup",
+   "metin": "Kahneman and the psychologist Dale Miller wrote a paper aimed at explaining how we come to see events as normal or abnormal. One illustration of what they named “norm theory” (the author notes that his reading of it has shifted a little since) goes like this: at an elegant restaurant, someone idly watching the next table sees the first diner to try the soup grimace as though it hurt. That single moment alters how normal a whole set of other events will seem. If that same diner now jumps sharply when the waiter touches his shoulder, it no longer comes as a surprise; nor would it if a second diner, served from the same bowl, held back a yelp. Such events now look more ordinary than they otherwise would, yet not because anyone predicted them. They look ordinary because they call the earlier event back from memory and get understood in its light. As the observer, the diner's strange reaction to the soup surprised you, and his jumpiness at the waiter's touch surprised you again. But the second oddity pulls up the first, and the two together form a picture: this is an unusually nervous man. If instead the grimace were followed by another diner sending the soup back, the two surprises would join up differently, and the soup would take the blame.",
+   "noktalar": [
+    "Norm theory: Kahneman and Dale Miller",
+    "One abnormal event makes many related events seem more normal",
+    "The second event recruits the first from memory, and they are interpreted together",
+    "Startling at the waiter's touch → the interpretation “the guest is tense”",
+    "If another customer also sends the soup back → the interpretation “the soup is to blame”"
+   ]
+  },
+  {
+   "baslik": "The Moses illusion",
+   "metin": "“How many animals of each kind did Moses take into the ark?” So few people notice what is wrong with this question that it has been named the “Moses illusion.” Moses took no animals into the ark; it was Noah who did. Like the incident of the guest tasting the soup, the Moses illusion is readily explained by norm theory. The idea of animals going into the ark sets up a biblical context, and Moses is not abnormal in that context. You do not positively expect him, but the mention of his name is not surprising. It also helps that Moses and Noah have the same vowel sound and number of syllables. As with the triads that produce cognitive ease, you unconsciously detect associative coherence between “Moses” and “ark” and quickly accept the question. Replace Moses with George W. Bush in the sentence and you will have a poor political joke, but no illusion.",
+   "noktalar": [
+    "The question: “How many animals of each kind did Moses take into the ark?” It was Noah",
+    "Because Moses is not abnormal in a biblical context, the error goes unnoticed",
+    "Moses and Noah: a similar vowel sound and number of syllables",
+    "Associative coherence is sensed, and the question is quickly accepted",
+    "If an out-of-context name replaces Moses, there is no illusion"
+   ]
+  },
+  {
+   "baslik": "Catching an anomaly in under a second",
+   "metin": "When something (cement) does not fit into the current context of activated ideas, the system detects an abnormality, just as you have just experienced. You had no particular idea of what would come after “something,” but when the word “cement” arrived you knew it was abnormal in that sentence. Studies of brain responses show that violations of normality are detected with astonishing speed and subtlety. In a recent experiment, people heard the sentence “Earth revolves around the trouble every year.” A distinctive pattern of brain activity was detected within two-tenths of a second of the onset of the odd word. Even more remarkable, the same brain response occurs at the same speed when a male voice says, “I believe I am pregnant because I feel sick every morning,” or when an upper-class voice says, “I have a large tattoo on my back.” Recognizing the incongruity requires a vast amount of world knowledge to be brought to bear instantly: the voice must be identified as an upper-class English accent and compared with the generalization that large tattoos are rare in the upper class.",
+   "noktalar": [
+    "A word that does not fit the context is instantly sensed as abnormal",
+    "“Earth revolves around the trouble every year”: a brain response within 0.2 seconds",
+    "A male voice saying he is pregnant produces the same rapid response",
+    "An upper-class voice with a tattoo: world knowledge comes into play instantly"
+   ]
+  },
+  {
+   "baslik": "Category norms and communication: a large mouse, a small elephant",
+   "metin": "We are able to communicate with each other because our knowledge of the world and our use of words are largely shared. When I mention a table without saying anything more, you understand that I mean a normal table. You know with certainty that its surface is approximately level and that it has far fewer than 25 legs. We have norms for a vast number of categories, and these norms provide the background for the immediate detection of anomalies such as pregnant men and tattooed aristocrats. To see the role of norms in communication, consider the sentence “The large mouse climbed over the trunk of the very small elephant.” I can count on your norms for the size of mice and elephants not being too far from mine. The norms specify a typical or average size for these animals, and they also contain information about the range or variability within the category. It is very unlikely that either of us pictured a mouse larger than an elephant striding over an elephant smaller than a mouse. Instead, each of us separately but jointly pictured a mouse smaller than a shoe climbing over an elephant larger than a sofa. System 1, which understands language, has access to category norms that specify the range of plausible values as well as the most typical cases.",
+   "noktalar": [
+    "Shared knowledge of the world makes communication possible",
+    "“Table” is understood as having a level surface and far fewer than 25 legs",
+    "Norms contain a typical value and the variability within a category",
+    "A “large mouse” is still smaller than a shoe; a “small elephant” is still larger than a sofa",
+    "System 1 understands language by accessing category norms"
+   ]
+  },
+  {
+   "baslik": "Seeing causes: Fred's anger and the bond headlines",
+   "metin": "“Fred's parents arrived late. The caterers were expected soon. Fred was angry.” You already know why Fred was angry, and it had nothing to do with the caterers being on their way. In the network of associations, anger and lateness are tied together as an effect and a likely cause, whereas anger and waiting for caterers are not. While you were reading, a coherent little story assembled itself, and the reason for Fred's anger was obvious at once. Spotting causal links like this is part of understanding any story and is done automatically by System 1; System 2, your conscious self, simply went along with the causal reading it was handed. An anecdote in Nassim Taleb's The Black Swan shows the same automatic hunt for causes: on the day Saddam Hussein was found and captured in Iraq, bond prices rose at first. Investors seemed to be looking for safer assets that morning, and Bloomberg News ran the headline “U.S. TREASURIES RISE; HUSSEIN CAPTURE MAY NOT CURB TERRORISM.” Thirty minutes later prices had slipped back, and the headline was changed to “U.S. TREASURIES FALL; HUSSEIN CAPTURE BOOSTS ALLURE OF RISKY ASSETS.” The capture was the day's dominant news, and since our thinking is steered by an automatic search for causes, it was bound to be offered as the reason for whatever the market did. On the surface both headlines read like explanations; but a claim that accounts equally well for two opposite outcomes accounts for nothing. What the headlines actually do is feed our appetite for coherence: big events must have effects, and effects must have causes. On any given day we know only a little, and System 1 is very good at weaving the scraps it has into a causal story that hangs together.",
+   "noktalar": [
+    "Fred's anger: parents arriving late → anger (the causal link is built automatically)",
+    "Finding causal connections is an automatic job of System 1; System 2 accepts it",
+    "The day Saddam was captured: first a “Treasuries rise” headline, then “Treasuries fall”",
+    "A statement that explains two opposite outcomes explains nothing",
+    "The headlines only satisfy our need for coherence"
+   ]
+  },
+  {
+   "baslik": "Jane's wallet: “pickpocket,” even though the word is not there",
+   "metin": "Consider this sentence: Jane spent a day seeing the sights in the busy streets of New York and then realized her wallet was gone. People who had read this short story among many others were later given an unexpected memory test, and they linked the word “pickpocket” to the story more strongly than the word “sights,” although only the second word had actually appeared. The principles of associative coherence account for this: a lost wallet could suggest many causes, such as falling out of a pocket or being forgotten at a restaurant. But once a missing wallet, New York and a crowd are put side by side, together they call up the explanation that a pickpocket took it. The puzzling soup story works the same way: the follow-up (a second diner grimacing at the soup, or the first diner overreacting to the waiter's touch) rounds out a believable story by supplying an interpretation of the first surprise that fits with it associatively.",
+   "noktalar": [
+    "The sentence contains “sights” but not “pickpocket”",
+    "In the recall test, “pickpocket” was more strongly associated with the story",
+    "Lost wallet + New York + crowds → the pickpocket explanation",
+    "The mind fills the gap with a coherent causal explanation"
+   ]
+  },
+  {
+   "baslik": "Seeing causality and intention directly: Michotte, Heider and Simmel",
+   "metin": "In a book published in 1945 (and in English in 1963), the Belgian psychologist Albert Michotte, an aristocrat, turned upside down a long tradition of thought about causality that reaches back at least to Hume's account of the association of ideas. The standard view held that we learn physical causation from repeatedly noticing that events go together: time after time we have watched one moving object strike another, which then sets off, usually in the same direction, as with billiard balls or a vase you knock over in passing. Michotte saw it otherwise: in his view we perceive causation as immediately as we perceive color. He showed this with displays in which a black square drawn on paper moves until it meets a second square, which at once starts moving. Viewers know nothing physical has touched anything, yet they experience a strong “illusion of causality”: when the second square starts off right away, they say the first one “launched” it. Studies have found that babies of six months treat this sequence as cause and effect and look surprised when it is changed. It seems we come into the world ready to perceive causality; such impressions do not rest on reasoning about causal patterns but are produced by System 1. Around the same time, in 1944, the psychologists Fritz Heider and Mary-Ann Simmel used a comparable technique to show that we perceive intentional causation. Their film, one minute and forty seconds long, shows a big triangle, a small triangle and a circle moving about a figure that looks like a simple drawing of a house with its door open. Viewers see the big triangle as a bully picking on the small one, the circle as frightened, and the circle and small triangle as teaming up to beat the bully; they follow a series of encounters around the door and a dramatic ending. The sense of intention and feeling is impossible to resist; according to the book, only people with autism do not have it. And all of it exists only in your mind. Your mind is primed, even keen, to pick out agents, to give them character traits and particular goals, and to read their actions as expressions of who they are. The evidence suggests we are born ready to attribute intentions too: babies younger than one year can tell bullies from victims, and they expect a chaser to take the shortest route to whatever it is chasing.",
+   "noktalar": [
+    "Michotte: we see causality as directly as we see color",
+    "Even without contact, the second square seems “launched” (the illusion of causality)",
+    "Even six-month-old infants are surprised when the cause–effect sequence changes",
+    "Heider and Simmel: in a film of triangles and a circle, bullying, fear and alliances are seen",
+    "Infants under one year distinguish bullies from victims"
+   ]
+  },
+  {
+   "baslik": "Free will, religion and the misuse of causal thinking",
+   "metin": "Experiencing an action as freely chosen is something quite different from physical causation. Your hand may be what lifts the salt shaker, but you do not think of this as a sequence of physical causes; you feel it as the result of a choice made by a bodiless “you” who wanted more salt on the food. Many people find it natural to see their soul as the origin and cause of what they do. In a 2005 article in The Atlantic, the psychologist Paul Bloom argued that our built-in readiness to tell physical causation apart from intentional causation accounts for how nearly universal religious belief is. On his account, we experience the world of things as fundamentally distinct from the world of minds, and that is what lets us imagine bodies without souls and souls without bodies. Because we are wired to perceive both kinds of causation, two core beliefs of many religions come easily to us: that a nonmaterial deity is the final cause of the physical world, and that undying souls run our bodies for a while during life and depart from them at death. Bloom holds that evolution shaped these two notions of causality independently and that the roots of religion lie in the makeup of System 1 (this is Bloom's view as presented in the book). How strongly we feel causal intuitions is a theme the book returns to again and again, because people tend to bring causal thinking to bear where statistical reasoning is called for. Statistical thinking reaches conclusions about single cases from the properties of categories and groups. System 1, unfortunately, cannot reason this way; System 2 can learn to think statistically, but few people get the training for it. Kahneman adds that his own choice to talk about mental processes through metaphors of agents also rests on the psychology of causation: at times he treats System 1 as an agent with particular traits and preferences, at times as an associative machine that represents reality through an intricate web of links. Both the system and the machine are fictions; Heider's triangles are not real agents either, but thinking of them as agents is easy and natural. It is a matter of mental economy: the author no more wants you to believe the systems are real than Heider wanted you to think the big triangle is truly a bully.",
+   "noktalar": [
+    "We experience our actions not as a physical chain but as the decision of a disembodied “I”",
+    "Bloom: the distinction between physical and intentional causality may explain the prevalence of religious belief",
+    "People misapply causal thinking to situations that require statistics",
+    "Statistical thinking: drawing conclusions about a single case from the properties of categories",
+    "System 1 cannot think statistically; System 2 can learn, but few are trained",
+    "The agent and machine metaphors are fictions used for mental economy"
+   ]
+  }
+ ],
+ "puf": [
+  "When you experience two coincidences, do not slip into the feeling that “this is normal now”; as in the Jon example, System 1 normalizes with very little repetition.",
+  "If something bad has happened twice in one place (two accidents, two scams), look at the actual frequency before deciding it is a “pattern.”",
+  "When evaluating reactions to a product or campaign, look not only at the average but at the whole range of normal reactions.",
+  "If in market commentary you see one event “explaining” both a rise and a fall, do not trust that explanation; a statement that explains two opposite outcomes explains nothing.",
+  "To catch a small but critical error in a presentation or text (Moses instead of Noah), take the text out of its context and check it sentence by sentence.",
+  "When you face a bad outcome, do not immediately look for a culprit or an intention; sometimes it is just bad luck.",
+  "When telling a story, know that the listener will fill gaps with causes; state the critical causes explicitly to prevent misunderstanding.",
+  "Do not answer a statistical question (e.g., the success rate of a strategy) from a single vivid example; look at category-level data.",
+  "Meeting notes may contain details that were never actually said but were added by association (Jane's wallet); go back to the raw source for important decisions.",
+  "Know that people quickly attribute intentions to behavior; before concluding that someone is deliberately blocking you, weigh other explanations too."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A recruiter finds that two candidates in a row turn out to be old friends of hers. The second time, she is hardly surprised at all.",
+   "soru": "According to the chapter, what explains this reaction?",
+   "secenekler": [
+    "The second coincidence is more probable than the first",
+    "With very little repetition, a new experience starts to feel normal",
+    "The recruiter already knew that the second candidate was a friend",
+    "The feeling of surprise decreased because it arises only in System 2"
+   ],
+   "aciklama": "The sentence from the book: “When the second applicant also turned out to be an old friend of mine, I wasn’t quite as surprised. Very little repetition is needed for a new experience to feel normal!” In the Jon example too, the second encounter was more improbable but less surprising."
+  },
+  {
+   "durum": "Two headlines appear on a finance website on the same day: in the morning, “Stocks rise after central bank decision: investor confidence up,” and in the afternoon, “Stocks fall after central bank decision: uncertainty fears.”",
+   "soru": "Based on Kahneman's Saddam headlines example, what can be said about these headlines?",
+   "secenekler": [
+    "Both correctly explain the real cause of the market movement",
+    "Only the second headline is right, because it is closer to the close",
+    "Explaining opposite outcomes with the same event actually explains nothing",
+    "The central bank decision cannot have affected the market in any way"
+   ],
+   "aciklama": "The day's biggest event is used as the explanation of whatever happens in the market. A statement that can explain two opposite outcomes explains nothing; the headlines only satisfy our need for coherence."
+  },
+  {
+   "durum": "An employee's project fails because of an unforeseeable supplier bankruptcy. The employee becomes increasingly convinced that a rival team deliberately sabotaged the project.",
+   "soru": "Which of the example sentences at the end of the chapter best describes this situation?",
+   "secenekler": [
+    "“She can’t accept that she was just unlucky; she needs a causal story.”",
+    "“Let’s make sure we don’t focus exclusively on the average.”",
+    "“Very little repetition is needed for a new experience to feel normal!”",
+    "“His System 1 constructed a story, and his System 2 believed it.”"
+   ],
+   "aciklama": "The sentence from the book: “She can’t accept that she was just unlucky; she needs a causal story. She will end up thinking that someone intentionally sabotaged her work.” The mind is eager to attribute intentions to agents."
+  },
+  {
+   "durum": "A product team evaluates user satisfaction with a new app by looking only at the average rating (4.1 out of 5) and concludes that “everyone is satisfied.”",
+   "soru": "According to the concept of norms, what might the team be overlooking?",
+   "secenekler": [
+    "That the average rating always represents most users exactly",
+    "The whole range and distribution of reactions, that is, normal variability",
+    "That the ratings have nothing to do with cognitive ease",
+    "That satisfaction is evaluated only by System 2"
+   ],
+   "aciklama": "Norms include not only the typical value but also the range and variability within the category. The sentence from the book: “When we survey the reaction to these products, let’s make sure we don’t focus exclusively on the average. We should consider the entire range of normal reactions.”"
+  },
+  {
+   "durum": "In a quiz, the question is asked: “In which century did Michelangelo paint the Mona Lisa?” Most contestants start guessing the century without noticing the error.",
+   "soru": "Which illusion does this resemble?",
+   "secenekler": [
+    "The Müller-Lyer illusion",
+    "The Moses illusion",
+    "The illusion of becoming famous overnight",
+    "The illusion of causality"
+   ],
+   "aciklama": "The Mona Lisa was painted by Leonardo da Vinci. As in the Moses illusion, because Michelangelo is not abnormal in the context of Renaissance painters, the wrong name feels associatively coherent and the question is quickly accepted."
+  },
+  {
+   "durum": "A friend tells you he lost his phone after a crowded concert. Later, telling the story to someone else, he says “my phone was stolen,” although he has no idea where he lost it.",
+   "soru": "How does the Jane's wallet experiment explain this?",
+   "secenekler": [
+    "Your friend is deliberately lying",
+    "All losses in crowded places really are thefts",
+    "Loss and crowds together evoke the “thief” explanation",
+    "Memory always records events exactly as they happened"
+   ],
+   "aciklama": "In Jane's story, the word “pickpocket” did not appear, yet in recall it was more strongly associated with the story. A lost wallet, a crowd and New York together evoke the pickpocket explanation."
+  },
+  {
+   "durum": "After a striking loss on a single stock, an investor decides that the entire sector is too risky and does not look at sector data at all.",
+   "soru": "According to the chapter's discussion of causality and statistics, what is missing here?",
+   "secenekler": [
+    "Statistical thinking based on the category rather than a single case",
+    "Building a more vivid, detailed and persuasive story about the stock",
+    "Finding a deliberate actor behind the loss",
+    "Having a stronger emotional reaction to the loss"
+   ],
+   "aciklama": "People apply causal thinking to situations that require statistical reasoning. Statistical thinking draws conclusions about individual cases from the properties of categories; System 1 cannot do this."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the book, what is the main function of System 1?",
+   "secenekler": [
+    "Doing complex calculations step by step",
+    "Maintaining the “normal” model of one's personal world",
+    "Deliberately supervising every decision one by one",
+    "Applying statistical information to individual cases"
+   ],
+   "aciklama": "The main function of System 1 is to maintain and update a model of your personal world that represents what is normal in it."
+  },
+  {
+   "soru": "According to Kahneman, what is the most sensitive indicator of how we understand the world?",
+   "secenekler": [
+    "Memory",
+    "Surprise",
+    "Attention",
+    "Mood"
+   ],
+   "aciklama": "The capacity for surprise is an essential aspect of mental life; surprise is the most sensitive indicator of how we understand the world and what we expect from it."
+  },
+  {
+   "soru": "What does “passive expectation” refer to?",
+   "secenekler": [
+    "Events we consciously wait for and are surprised by if they do not happen",
+    "Events we know will never happen",
+    "Events we do not wait for but are not surprised by when they happen",
+    "Expectations that form only while we are asleep"
+   ],
+   "aciklama": "Passive expectation: events that are normal in a situation but not likely enough to be actively expected; we do not wait for them, but we are not surprised when they happen."
+  },
+  {
+   "soru": "What did Kahneman and his wife notice about the second encounter with Jon in London?",
+   "secenekler": [
+    "It was a more ordinary coincidence and less surprising",
+    "It was a more ordinary coincidence but much more surprising",
+    "It was a more remarkable coincidence and much more surprising",
+    "It was more remarkable but less surprising"
+   ],
+   "aciklama": "The second encounter was more improbable but less surprising, because Jon was now “the psychologist who shows up when we travel abroad.”"
+  },
+  {
+   "soru": "What does the burning cars example show?",
+   "secenekler": [
+    "That a single repetition under the same conditions can create an active expectation",
+    "That passive expectations can never turn into active expectations under any conditions",
+    "That cars really do catch fire often on that road",
+    "That surprise increases with each repetition"
+   ],
+   "aciklama": "Because the circumstances of the repetition were the same, the second event created an active expectation; for years they expected a burning car at that spot but never saw one again."
+  },
+  {
+   "soru": "With which psychologist did Kahneman write the work on norm theory?",
+   "secenekler": [
+    "Amos Tversky",
+    "Shane Frederick",
+    "Daniel Gilbert",
+    "Dale Miller"
+   ],
+   "aciklama": "Kahneman and Dale Miller wrote an article on “norm theory,” which explains how events are perceived as normal or abnormal."
+  },
+  {
+   "soru": "In the soup example, how is the first guest's startled reaction to the waiter's touch, after his grimace, interpreted?",
+   "secenekler": [
+    "The interpretation that the soup is bad becomes even stronger",
+    "The guest is thought to be a very tense person",
+    "It is concluded that the waiter was rude and careless",
+    "The two events are treated as independent"
+   ],
+   "aciklama": "The second abnormal event retrieves the first from memory; together they fit the pattern “the guest is a very tense person.” If another customer had sent the soup back, the soup would have been blamed."
+  },
+  {
+   "soru": "What is the error in the question “How many animals of each kind did Moses take into the ark?”",
+   "secenekler": [
+    "Only one animal of each kind was taken into the ark",
+    "It was Noah, not Moses, who took the animals into the ark",
+    "There were no animals on the ark",
+    "Moses had no ark, only a rowboat"
+   ],
+   "aciklama": "It was Noah who took the animals into the ark. Because Moses is not abnormal in a biblical context and the names sound similar, the error mostly goes unnoticed."
+  },
+  {
+   "soru": "Which factor contributes to the Moses illusion?",
+   "secenekler": [
+    "Moses fitting the context, and the similarity in sound to Noah",
+    "The question being very long, complex and convoluted",
+    "People not knowing Bible stories at all",
+    "The question being asked orally rather than in writing"
+   ],
+   "aciklama": "The context makes Moses normal; Moses and Noah have the same vowel sound and number of syllables. If George W. Bush is substituted for Moses, there is no illusion."
+  },
+  {
+   "soru": "How quickly did the brain's anomaly response begin in people who heard the sentence “Earth revolves around the trouble every year”?",
+   "secenekler": [
+    "Within about 2 seconds",
+    "In about 1 second",
+    "Within two-tenths of a second",
+    "After the sentence had completely ended"
+   ],
+   "aciklama": "A distinctive pattern of brain activity was detected within two-tenths of a second of the onset of the odd word."
+  },
+  {
+   "soru": "What does the rapid brain response to an upper-class voice saying “I have a large tattoo on my back” show?",
+   "secenekler": [
+    "That tattoos are always perceived negatively in every society",
+    "That world knowledge comes into play instantly to detect the incongruity",
+    "That the brain responds only to the dictionary meaning of words",
+    "That tone of voice has no effect on meaning"
+   ],
+   "aciklama": "Identifying the voice as an upper-class English accent and comparing it with the generalization that large tattoos are rare in the upper class happens instantly."
+  },
+  {
+   "soru": "In the sentence “The large mouse climbed over the trunk of the very small elephant,” what do most people picture?",
+   "secenekler": [
+    "A mouse larger than an elephant crossing over an elephant smaller than a mouse",
+    "A mouse and an elephant of the same size",
+    "A mouse smaller than a shoe climbing over an elephant larger than a sofa",
+    "That the sentence is meaningless and no image forms"
+   ],
+   "aciklama": "Norms include the typical size and the variability within the category; a “large” mouse is still small, and a “small” elephant is still large."
+  },
+  {
+   "soru": "“Fred's parents arrived late. The caterers were expected soon. Fred was angry.” How do we know the cause of Fred's anger?",
+   "secenekler": [
+    "System 2 compares all the options and makes a logical inference",
+    "The text states the cause of the anger explicitly",
+    "There is a strong link between anger and waiting for caterers",
+    "System 1 automatically links anger and lateness as cause and effect"
+   ],
+   "aciklama": "In the associative network, anger and lack of punctuality are linked as an effect and a possible cause; the coherent story is built automatically and System 2 accepts it."
+  },
+  {
+   "soru": "What is the lesson of Bloomberg's two headlines on the day Saddam Hussein was captured?",
+   "secenekler": [
+    "Markets always react to big news in the same direction",
+    "A statement that explains two opposite outcomes explains nothing",
+    "News agencies predict market movements accurately",
+    "Bond prices are not affected by political events at all"
+   ],
+   "aciklama": "The same event was made the explanation of both the rise and the fall; headlines like these only satisfy our need for coherence."
+  },
+  {
+   "soru": "In the recall test for the story of Jane's wallet, which word was more strongly associated with the story?",
+   "secenekler": [
+    "Sights (which appeared)",
+    "Pickpocket (which did not appear)",
+    "Wallet",
+    "Streets"
+   ],
+   "aciklama": "A lost wallet, New York and crowds together evoked the “pickpocket” explanation; this word was more strongly associated than “sights,” even though it was not in the sentence."
+  },
+  {
+   "soru": "What did Albert Michotte argue about causality?",
+   "secenekler": [
+    "We learn causality from repeated correlations",
+    "We see causality as directly as we see color",
+    "Causality is perceived only after language is learned",
+    "The perception of causality is entirely culturally learned"
+   ],
+   "aciklama": "With his demonstrations of moving squares, Michotte argued that we perceive causality directly; even six-month-old infants are surprised by a change in the cause–effect sequence."
+  },
+  {
+   "soru": "What do viewers see in Heider and Simmel's film?",
+   "secenekler": [
+    "Only geometric shapes moving at random",
+    "Mathematically calculable trajectories of physical collisions",
+    "A bullying triangle, a frightened circle and alliances",
+    "Stationary shapes that never touch each other"
+   ],
+   "aciklama": "In the film of one minute and forty seconds, viewers cannot resist perceiving intention and emotion: a bullying large triangle, a frightened circle, and the circle and small triangle joining to defeat the bully."
+  },
+  {
+   "soru": "According to Paul Bloom's claim, what might explain the prevalence of religious beliefs?",
+   "secenekler": [
+    "Our innate separation of physical and intentional causality",
+    "The repetition of beliefs through the mere exposure effect",
+    "Stories of miracles coming easily to mind through the availability heuristic",
+    "Ego depletion reducing doubt"
+   ],
+   "aciklama": "According to Bloom, we perceive the world of objects as separate from the world of minds; this makes it natural to imagine bodiless souls and an immaterial divine cause."
+  },
+  {
+   "soru": "According to the book, what is statistical thinking?",
+   "secenekler": [
+    "Deriving a general rule from a single vivid, striking case",
+    "Building causal stories between events",
+    "Drawing a conclusion about a single case from the properties of the category",
+    "Estimating average values intuitively"
+   ],
+   "aciklama": "Statistical thinking derives conclusions about individual cases from the properties of categories and ensembles; System 1 cannot do this."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The main function of System 1",
+   "arka": "Maintaining and updating the model that represents what is normal in your personal world."
+  },
+  {
+   "on": "Why surprise matters",
+   "arka": "The most sensitive indicator of how we understand the world and what we expect from it."
+  },
+  {
+   "on": "Active expectation",
+   "arka": "A consciously awaited event (the sound of the door when your child comes home from school); if it does not happen, we are surprised."
+  },
+  {
+   "on": "Passive expectation",
+   "arka": "Events that are normal in the situation, which we do not wait for but are not surprised by when they happen."
+  },
+  {
+   "on": "The Jon coincidence",
+   "arka": "The same acquaintance on the Great Barrier Reef and, two weeks later, in a London theater: the second more improbable but less surprising."
+  },
+  {
+   "on": "Burning cars",
+   "arka": "A burning car in the same spot two Sundays in a row: “the place where cars catch fire”; a passive expectation turned active."
+  },
+  {
+   "on": "Norm theory (Kahneman and Miller)",
+   "arka": "One abnormal event makes subsequent related events seem more normal, because they recruit the first event and are interpreted together with it."
+  },
+  {
+   "on": "The soup and the grimacing guest",
+   "arka": "If he then startles at the waiter's touch, the interpretation is “a tense guest”; if someone else also sends the soup back, it is “bad soup.”"
+  },
+  {
+   "on": "The Moses illusion",
+   "arka": "“How many animals of each kind did Moses take into the ark?” It was Noah who took the animals; context and similar sound hide the error."
+  },
+  {
+   "on": "The speed of the anomaly response",
+   "arka": "In “Earth revolves around the trouble every year,” the brain responds within two-tenths of a second after the odd word."
+  },
+  {
+   "on": "Category norms",
+   "arka": "They include the typical value and the variability within the category; a table has far fewer than 25 legs, and a large mouse is still smaller than a shoe."
+  },
+  {
+   "on": "Fred's anger",
+   "arka": "Parents arriving late → anger: the causal story is built automatically by System 1 and accepted by System 2."
+  },
+  {
+   "on": "The Saddam headlines (Taleb)",
+   "arka": "The same event first explained a rise in bonds and, half an hour later, a fall: a statement that explains two opposite outcomes explains nothing."
+  },
+  {
+   "on": "Jane's wallet",
+   "arka": "“Pickpocket,” which was not in the sentence, was recalled more strongly than “sights,” which was."
+  },
+  {
+   "on": "Michotte",
+   "arka": "We see causality as directly as we see color; “launching” is perceived even with squares that never touch."
+  },
+  {
+   "on": "Heider and Simmel",
+   "arka": "A 1 min 40 s film of triangles and a circle: viewers see bullying, fear and alliance; the perception of intention is irresistible."
+  },
+  {
+   "on": "Paul Bloom",
+   "arka": "Our inborn readiness to separate physical and intentional causality may explain the prevalence of religious beliefs (The Atlantic, 2005)."
+  },
+  {
+   "on": "Causal versus statistical thinking",
+   "arka": "People misapply causal thinking to situations that require statistics; statistics draws conclusions about a single case from the properties of the category."
+  },
+  {
+   "on": "Saying: “When the second applicant also turned out to be an old friend of mine, I wasn’t quite as surprised. Very little repetition is needed for a new experience to feel normal!”",
+   "arka": "A single repetition changes the perception of normality."
+  },
+  {
+   "on": "Saying: “When we survey the reaction to these products, let’s make sure we don’t focus exclusively on the average. We should consider the entire range of normal reactions.”",
+   "arka": "Norms include variability as well as the average."
+  },
+  {
+   "on": "Saying: “She can’t accept that she was just unlucky; she needs a causal story. She will end up thinking that someone intentionally sabotaged her work.”",
+   "arka": "The mind is eager to look for causes and intentions."
+  }
+ ],
+ "gorsel_sorular": []
+}

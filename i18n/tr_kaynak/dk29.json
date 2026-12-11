@@ -1,0 +1,594 @@
+{
+ "id": "dk29",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Sezgisel Tahminleri Evcilleştirmek",
+ "alt": "Gerilemeyen sezgiler, yoğunluk eşleştirmesi ve tahmini ortalamaya doğru düzeltmenin dört adımı",
+ "ozet": "Sezgisel tahminler, dayandıkları kanıt kadar uç olur; kanıtın tahmin gücünü hesaba katmaz ve ortalamaya gerilemeyi yok sayar. Kahneman Julie örneği ve İsrail ordusundaki subay tahminleriyle bu ikameyi gösteriyor, sonra sezgiyi koruyup ılımlılaştıran dört adımlı bir düzeltme yöntemi öneriyor. Bölüm, uç tahminlerin ne zaman savunulabileceğini ve Kim ile Jane örneğinde ne kadar bildiğimizi düşünmenin değerini tartışıyor.",
+ "dersler": [
+  {
+   "baslik": "Hayat tahminlerle dolu: beceriye dayalı ve sezgisel yöntemli sezgiler",
+   "metin": "Hayat bize sürekli tahmin fırsatları sunar: ekonomistler enflasyon ve işsizliği, finansal analistler kârları, askerî uzmanlar kayıpları, risk sermayedarları kârlılığı, yayıncılar ve yapımcılar izleyici sayısını, müteahhitler projelerin süresini, şefler menüdeki yemeklere talebi, mühendisler bir bina için gereken beton miktarını, yangın komutanları yangını söndürmek için gereken araç sayısını tahmin eder. Özel hayatımızda da eşimizin bir taşınma önerisine tepkisini ya da yeni bir işe kendi uyumumuzu tahmin ederiz. Mühendislerinki gibi bazı tahminler büyük ölçüde başvuru tablolarına, kesin hesaplara ve benzer durumlarda gözlenen sonuçların açık analizine dayanır. Diğerleri sezgi ve Sistem 1 içerir; iki ana türü vardır. Bazı sezgiler tekrarlanan deneyimle edinilmiş beceri ve uzmanlığa dayanır: Gary Klein’ın “Sources of Power” ve başka eserlerinde anlattığı satranç ustalarının, yangın komutanlarının ve doktorların hızlı, otomatik yargıları bunlardandır; tanıdık ipuçları fark edildiği için çözüm hızla akla gelir. Öznel olarak bunlardan ayırt edilemeyen diğer sezgiler ise sorulan zor sorunun yerine kolay bir soru koyan sezgisel yöntemlerden doğar. Sezgisel yargılar, zayıf kanıtların gerilemeyen değerlendirmelerine dayansalar bile yüksek güvenle yapılabilir. Elbette pek çok yargı, özellikle mesleki alanda, analiz ile sezginin birleşiminden etkilenir.",
+   "noktalar": [
+    "Tahmin örnekleri: enflasyon, kâr, kayıp, izleyici, proje süresi, beton miktarı…",
+    "Bazı tahminler tablo ve hesaba dayanır (mühendisler)",
+    "Beceriye dayalı sezgi: Gary Klein (satranç ustası, yangın komutanı, doktor)",
+    "Sezgisel yöntemli sezgi: zor sorunun yerine kolay soru",
+    "İki tür sezgi öznel olarak ayırt edilemeyebilir"
+   ]
+  },
+  {
+   "baslik": "Julie: dört yaşında akıcı okuyan bir kız ve not ortalaması",
+   "metin": "Julie bir devlet üniversitesinde son sınıf öğrencisi. Dört yaşındayken akıcı okuyabiliyordu. Not ortalaması (GPA) kaçtır? Amerikan eğitim sistemine aşina insanlar hızla bir sayı söyler; çoğu zaman 3,7 ya da 3,8 civarında. Bu nasıl olur? Birkaç Sistem 1 işlemi devreye girer. Önce kanıt (Julie’nin okuması) ile tahmin hedefi (not ortalaması) arasında nedensel bir bağ aranır; bağ dolaylı olabilir: erken okumak ve yüksek not ortalaması akademik yeteneğin göstergeleridir. Bir bağ şarttır: Julie’nin olta balıkçılığı yarışmasını kazandığına ya da lisede halterde başarılı olduğuna dair bir bilgiyi Sistem 2 muhtemelen ilgisiz diye reddederdi. Süreç fiilen ikilidir: bilgiyi ilgisiz ya da yanlış diye reddedebiliriz ama kanıttaki daha küçük zayıflıkları ayarlamak Sistem 1’in yapabileceği bir şey değildir. Sonuç olarak sezgisel tahminler kanıtın gerçek tahmin gücüne neredeyse tamamen duyarsızdır. Bağ bulununca WYSIATI devreye girer: çağrışım hafızası eldeki bilgiden mümkün olan en iyi hikâyeyi hızla ve otomatik olarak kurar.",
+   "noktalar": [
+    "Julie dört yaşında akıcı okuyordu → tahminler 3,7–3,8",
+    "Adım: kanıt ile hedef arasında nedensel bağ aranır",
+    "İlgisiz bilgi (olta balıkçılığı, halter) reddedilir; süreç ikilidir",
+    "Kanıttaki küçük zayıflıklar ayarlanamaz",
+    "Sezgisel tahmin kanıtın tahmin gücüne neredeyse duyarsızdır"
+   ]
+  },
+  {
+   "baslik": "Norm, ikame ve yoğunluk eşleştirmesi (intensity matching)",
+   "metin": "Sonra kanıt ilgili bir norma göre değerlendirilir: dört yaşında akıcı okuyan bir çocuk ne kadar erken gelişmiştir? Bu başarı hangi göreli sıraya ya da yüzdelik dilime karşılık gelir? Çocuğun karşılaştırıldığı grup (referans grup) tam belirtilmez, ama günlük konuşmada da kural budur: üniversiteden mezun olan biri için “oldukça zeki” dendiğinde “hangi referans grubunu kastediyorsun?” diye nadiren sorarsınız. Bir sonraki adım ikame ve yoğunluk eşleştirmesidir: çocukluktaki bilişsel yeteneğe dair zayıf kanıtın değerlendirmesi, üniversite not ortalaması sorusunun cevabı yerine konur. Julie’ye not ortalamasında da erken okumadaki yüzdelik dilimin aynısı verilir. Soru cevabın not ortalaması ölçeğinde olmasını istediği için bir yoğunluk eşleştirmesi daha gerekir: Julie’nin akademik başarısına dair genel izlenimden, yeteneğine dair kanıta uyan not ortalamasına. Son adım çeviridir. Yoğunluk eşleştirmesi, dayandığı kanıt kadar uç tahminler üretir ve insanlar iki çok farklı soruya aynı cevabı verir: “Julie erken okumada hangi yüzdelik dilimde?” ve “Julie not ortalamasında hangi yüzdelik dilimde?” Yazar bu işlemleri düzenli bir adım dizisi gibi sıraladığını ama çağrışım hafızasında aktivasyonun böyle işlemediğini vurgular: kanıt ve soruyla başlayan, kendi üzerine geri beslenen ve sonunda olabildiğince tutarlı bir çözüme oturan bir aktivasyon yayılması düşünülmelidir.",
+   "noktalar": [
+    "Kanıt bir norma (referans gruba) göre değerlendirilir",
+    "İkame: erken okuma değerlendirmesi not ortalaması cevabı olur",
+    "Yoğunluk eşleştirmesi: aynı yüzdelik dilim iki farklı ölçeğe taşınır",
+    "Sonuç: tahmin kanıt kadar uç",
+    "Gerçekte adım adım değil, yayılan aktivasyonla tutarlı çözüme oturur"
+   ]
+  },
+  {
+   "baslik": "Beş sıfat deneyi: tahmin değerlendirmeyle aynı çıktı",
+   "metin": "Kahneman ve Amos bir deneyde katılımcılardan, bir danışmanın giriş görüşmelerine dayanarak yazdığı iddia edilen sekiz üniversite birinci sınıf öğrencisi betimlemesini değerlendirmelerini istedi. Her betimleme beş sıfattan oluşuyordu, örneğin: zeki, kendine güvenen, çok okuyan, çalışkan, meraklı. Bazı katılımcılara iki soru soruldu: Bu betimleme akademik yetenek açısından sizi ne kadar etkiliyor? Birinci sınıfların betimlemelerinin yüzde kaçı sizi daha çok etkilerdi? Bu sorular betimlemeyi, danışmanların öğrenci betimlemelerine dair normunuzla karşılaştırmanızı gerektirir; böyle bir normun varlığı bile dikkat çekicidir. Betimlemenin ne kadar coşku taşıdığına dair oldukça net bir hissiniz vardır: danışman öğrencinin iyi ama olağanüstü iyi olmadığını düşünüyor; “zeki” yerine “parlak, yaratıcı”, “çok okuyan” yerine “bilgin, engin bilgili”, “çalışkan” yerine “tutkulu, mükemmeliyetçi” gibi daha güçlü sıfatlara yer var. Hüküm: büyük ihtimalle ilk %15’te ama ilk %3’te değil. Bu tür yargılarda, en azından bir kültür içinde, etkileyici bir uzlaşma vardır. Diğer katılımcılara farklı sorular soruldu: Öğrencinin alacağı not ortalaması tahmininiz nedir? Birinci sınıfların yüzde kaçı daha yüksek not ortalaması alır? İki soru seti arasındaki ince farkı fark etmek için ikinci bir bakış gerekir. İlk set sadece kanıtı değerlendirmeyi isterken ikincisi büyük belirsizlik içerir: görüşmeden sonraki yılda ne oldu? Beş sıfattan birinci yılın sonundaki gerçek başarı ne kadar isabetle tahmin edilebilir? Danışmanın kendisi bile görüşmeden not ortalamasını kusursuz tahmin edebilir miydi? Sonuç kolay özetlenir: yüzdelik yargılar aynıydı. Katılımcılar iki soru setini aynıymış gibi ele aldı; tahmin, değerlendirmeyle eşleşti. Yazara göre bu ikamenin rolüne dair belki de elimizdeki en iyi kanıttır: insanlardan tahmin istenir, onlar fark etmeden kanıtın değerlendirmesini koyarlar. Bu süreç sistematik olarak yanlı tahminler üretmeyi garanti eder; ortalamaya gerilemeyi tamamen yok sayar.",
+   "noktalar": [
+    "Beş sıfat: zeki, kendine güvenen, çok okuyan, çalışkan, meraklı",
+    "Değerlendirme: ilk %15’te ama ilk %3’te değil",
+    "Değerlendirme soruları ile not ortalaması tahmin soruları farklı",
+    "Sonuç: yüzdelik yargılar aynıydı → tahmin = değerlendirme",
+    "İkamenin en iyi kanıtı; gerileme tamamen yok sayılır"
+   ]
+  },
+  {
+   "baslik": "İsrail ordusunda subay tahminleri: A ve B oranları aynı",
+   "metin": "Kahneman askerlik hizmeti sırasında, adayları bir dizi görüşme ve saha testine dayanarak subay eğitimine seçen bir birimde bir süre görev yaptı. Başarılı tahminin ölçütü adayın subay okulundaki final notuydu. Puanların geçerliliğinin oldukça zayıf olduğu biliniyordu (yazar bunu sonraki bir bölümde anlatacak). Birim, yazar profesör olup Amos’la sezgisel yargı üzerine çalışırken hâlâ vardı; oradaki bağlantılarından bir iyilik istedi: adayları değerlendirdikleri olağan not sistemine ek olarak, her adayın subay okulunda alacağı nota dair en iyi tahminlerini sordu. Birkaç yüz tahmin topladılar. Tahminleri yapan subayların hepsi okulun harf notu sistemini ve A, B vb. notların yaklaşık oranlarını biliyordu. Sonuç çarpıcıydı: tahminlerdeki A ve B’lerin göreli sıklığı, okulun final notlarındaki sıklıklarla neredeyse aynıydı. Bu, ikame ve yoğunluk eşleştirmesinin ikna edici bir örneğidir. Subaylar iki görevi hiç ayırt edemedi: kendi olağan görevleri olan adayın birimdeki performansını değerlendirmek ve yazarın istediği, gelecekteki notun gerçek tahmini. Kendi notlarını okulun ölçeğine yoğunluk eşleştirmesiyle çevirmişlerdi. Tahminlerinin (ciddi) belirsizliğini hesaba katmamak onları tamamen gerilemeyen tahminlere götürdü.",
+   "noktalar": [
+    "Ölçüt: subay okulu final notu; puanların geçerliliği zayıf",
+    "Birkaç yüz not tahmini toplandı",
+    "Tahminlerdeki A/B oranları gerçek not dağılımıyla neredeyse aynı",
+    "Değerlendirme ile tahmin ayırt edilmedi",
+    "Belirsizlik yok sayıldı → tamamen gerilemeyen tahmin"
+   ]
+  },
+  {
+   "baslik": "Düzeltmenin dört adımı",
+   "metin": "Julie’nin not ortalamasını tahmin etmenin doğru yolu önceki bölümde tanıtılmıştı. Golf ve kilo–piyano örneklerindeki gibi şematik bir formül: okuma yaşı = ortak faktörler + okuma yaşına özgü faktörler = %100; not ortalaması = ortak faktörler + not ortalamasına özgü faktörler = %100. Ortak faktörler genetik olarak belirlenen yetenek, ailenin akademik ilgiyi destekleme derecesi ve aynı insanları hem erken okuyan çocuklar hem başarılı genç yetişkinler yapacak her şeydir. Elbette yalnızca birini etkileyen pek çok faktör vardır: Julie aşırı hırslı ebeveynlerce erken okumaya zorlanmış olabilir, notlarını düşüren mutsuz bir aşk yaşamış olabilir, ergenlikte onu biraz etkileyen bir kayak kazası geçirmiş olabilir. İki ölçüm arasındaki korelasyon, belirleyicileri arasındaki ortak faktörlerin oranına eşittir; yazarın en iyimser tahmini %30 civarıdır. Bununla yansız bir tahmin için gereken her şey elimizdedir. Dört basit adım: 1) Ortalama not ortalamasını tahmin et. 2) Kanıta dair izlenimine uyan not ortalamasını belirle. 3) Kanıtınla not ortalaması arasındaki korelasyonu tahmin et. 4) Korelasyon .30 ise, ortalamadan eşleşen nota olan mesafenin %30’u kadar ilerle. Birinci adım taban çizgisidir: Julie hakkında son sınıf öğrencisi olması dışında hiçbir şey bilmeseydiniz tahmin edeceğiniz not (Tom W’de hiçbir şey bilinmezken taban oranı vermeye benzer). İkinci adım, kanıt değerlendirmenize uyan sezgisel tahmininizdir. Üçüncü adım sizi taban çizgisinden sezginize doğru götürür ama ne kadar ilerleyebileceğiniz korelasyon tahmininize bağlıdır. Dördüncü adımda sezginizden etkilenen ama çok daha ılımlı bir tahmine ulaşırsınız. Bu yaklaşım geneldir: not ortalaması, bir yatırımın kârı ya da bir şirketin büyümesi gibi nicel bir değişkeni tahmin etmeniz gereken her durumda uygulanabilir. Sezginizi temel alır ama onu ılımlılaştırır, ortalamaya doğru geriletir. Sezgisel tahmininizin isabetine güvenmek için iyi sebepleriniz varsa, yani kanıt ile tahmin arasında güçlü bir korelasyon varsa, düzeltme küçük olur.",
+   "noktalar": [
+    "Okuma yaşı ve not ortalaması = ortak faktörler + özgü faktörler",
+    "Korelasyon = ortak faktörlerin oranı; iyimser tahmin %30",
+    "1) Ortalamayı al 2) Sezgisel eşleşen değeri bul 3) Korelasyonu tahmin et",
+    "4) Ortalamadan sezgiye mesafenin korelasyon kadarını (ör. %30) ilerle",
+    "Yatırım kârı, şirket büyümesi gibi her nicel tahminde uygulanabilir"
+   ]
+  },
+  {
+   "baslik": "Gerilemeyen tahminler neden yanlıdır?",
+   "metin": "Sezgisel tahminlerin düzeltilmesi gerekir, çünkü gerilemeyen tahminler yanlıdır. Bir turnuvadaki her golfçü için ikinci gün skorunun ilk günküyle aynı olacağını tahmin ettiğimi düşünün. Bu tahmin ortalamaya gerilemeye izin vermez: ilk gün iyi yapanlar ikinci gün ortalamada daha az iyi yapar, kötü yapanların çoğu iyileşir. Sonunda gerçek sonuçlarla karşılaştırıldığında gerilemeyen tahminlerin yanlı olduğu görülür: ilk gün en iyi yapanlar için ortalamada fazla iyimser, kötü başlayanlar için fazla kötümser. Tahminler kanıt kadar uçtur. Benzer biçimde çocukluk başarılarını ortalamaya geriletmeden üniversite notlarını tahmin etmekte kullanırsanız, erken okuyanların akademik sonuçlarından çoğu zaman hayal kırıklığına uğrar, görece geç okumayı öğrenenlerin notlarıyla ise hoş biçimde şaşırırsınız. Düzeltilmiş sezgisel tahminler bu yanlılıkları ortadan kaldırır; tahminler (yüksek de düşük de) gerçek değeri aşmaya ve altında kalmaya aşağı yukarı eşit ölçüde yatkın olur. Yansız tahminlerde de hata yaparsınız, ama hatalar daha küçüktür ve yüksek ya da düşük sonuçlardan birini kayırmaz.",
+   "noktalar": [
+    "Golfçünün ikinci gün skorunu ilk günle aynı tahmin etmek yanlıdır",
+    "En iyiler için fazla iyimser, kötüler için fazla kötümser",
+    "Erken okuyanlar hayal kırıklığı, geç okuyanlar hoş sürpriz",
+    "Düzeltilmiş tahmin: aşma ve altında kalma eşit olasılıkta",
+    "Hatalar daha küçük ve yönsüz"
+   ]
+  },
+  {
+   "baslik": "Kesikli ve sayısal tahminlerde aynı düzeltme mantığı",
+   "metin": "Tom W, uzmanlık alanı ya da sınavda başarı gibi kesikli sonuçların tahminini, yani bir olaya olasılık atamayı (ya da sonuçları olasılığa göre sıralamayı) göstermek için kullanılmıştı; orada taban oranı ihmaline ve bilginin kalitesine duyarsızlığa karşı bir yöntem anlatılmıştı. Not ortalaması ya da bir firmanın geliri gibi bir ölçek üzerinde ifade edilen tahminlerdeki yanlılıklar da olasılık yargılarındakilere benzer. Düzeltme yöntemleri de benzerdir. İkisinde de vaka hakkında hiçbir şey bilmeseydiniz yapacağınız bir taban çizgisi tahmini vardır: kategorik durumda taban oranı, sayısal durumda ilgili kategorideki ortalama sonuç. İkisinde de aklınıza gelen sayıyı, olasılık ya da not ortalaması fark etmez, ifade eden bir sezgisel tahmin vardır. İkisinde de hedef taban çizgisi ile sezgisel cevabınız arasında bir tahmindir. Yararlı kanıt olmayan varsayılan durumda taban çizgisinde kalırsınız. Öbür uçta ilk tahmininizde kalırsınız; bu ancak onu destekleyen kanıtı eleştirel biçimde gözden geçirdikten sonra hâlâ tamamen eminseniz olur. Çoğu durumda sezgisel yargınız ile gerçek arasındaki korelasyonun mükemmel olduğundan şüphe etmek için bir sebep bulur ve iki kutup arasında bir yere varırsınız. Bu yöntem, uygun bir istatistiksel analizin muhtemel sonuçlarına bir yaklaşıklıktır; başarılı olursa sizi yansız tahminlere, makul olasılık değerlendirmelerine ve sayısal sonuçların ılımlı tahminlerine götürür. İki yöntem de aynı yanlılığa yöneliktir: sezgisel tahminler aşırı özgüvenli ve fazla uç olma eğilimindedir.",
+   "noktalar": [
+    "Taban çizgisi: kategorikte taban oranı, sayısalda ortalama sonuç",
+    "Sezgisel tahmin: aklına gelen sayı",
+    "Hedef: ikisinin arası; kanıt yoksa taban çizgisi",
+    "Tam güven ancak eleştirel incelemeden sonra hâlâ eminsen",
+    "Ortak yanlılık: aşırı özgüvenli ve fazla uç sezgiler"
+   ]
+  },
+  {
+   "baslik": "Düzeltmenin bedeli: “Ben demiştim!” diyememek",
+   "metin": "Sezgisel tahminleri düzeltmek bir Sistem 2 görevidir. İlgili referans kategorisini bulmak, taban çizgisi tahminini yapmak ve kanıtın kalitesini değerlendirmek ciddi çaba ister. Bu çaba ancak riskler yüksek olduğunda ve hata yapmamaya özellikle istekli olduğunuzda haklı çıkar. Üstelik sezgilerinizi düzeltmek hayatınızı zorlaştırabilir. Yansız tahminlerin bir özelliği, nadir ya da uç olayları ancak bilgi çok iyi olduğunda tahmin etmeye izin vermesidir. Tahminlerinizin orta düzeyde geçerli olmasını bekliyorsanız, nadir ya da ortalamadan uzak bir sonucu asla tahmin etmezsiniz. Tahminleriniz yansızsa, uç bir vakayı doğru bilmenin tatmin edici deneyimini hiç yaşamazsınız. Hukuk fakültesindeki en iyi öğrenciniz Yüksek Mahkeme yargıcı olduğunda ya da çok umut verici bulduğunuz bir girişim büyük bir ticari başarıya dönüştüğünde “Ben demiştim!” diyemezsiniz. Kanıtın sınırları göz önüne alındığında, olağanüstü bir lise öğrencisinin Princeton’da tamamen A alan bir öğrenci olacağını asla tahmin etmezsiniz. Aynı sebeple bir risk sermayedarına erken aşamadaki bir girişimin başarı olasılığının “çok yüksek” olduğu asla söylenmez.",
+   "noktalar": [
+    "Düzeltme bir Sistem 2 işidir; risk yüksekse çabaya değer",
+    "Yansız tahmin uç olayı ancak çok iyi bilgiyle öngörür",
+    "“Ben demiştim!” tatminini yaşayamazsın",
+    "Örnekler: Yüksek Mahkeme yargıcı, büyük başarılı girişim, Princeton’da tam A",
+    "Risk sermayedarına “başarı olasılığı çok yüksek” denmez"
+   ]
+  },
+  {
+   "baslik": "Uç tahminlerin savunusu: hataların bedeli eşit değilse",
+   "metin": "Tahminleri ılımlılaştırma ilkesine itirazlar ciddiye alınmalıdır, çünkü yanlılığın olmaması her zaman en önemli şey değildir. Yansız tahmin tercihi, bütün tahmin hataları yönünden bağımsız olarak eşit sayıldığında haklıdır. Ama bir hata türünün diğerinden çok daha kötü olduğu durumlar vardır. Bir risk sermayedarı “bir sonraki büyük şeyi” ararken bir sonraki Google’ı ya da Facebook’u kaçırma riski, sonunda batan bir girişime mütevazı bir yatırım yapma riskinden çok daha önemlidir. Risk sermayedarının amacı, birçok girişimin şansını abartma pahasına bile uç vakaları doğru bilmektir. Büyük krediler veren muhafazakâr bir bankacı için tek bir borçlunun iflas etme riski, yükümlülüklerini yerine getirecek birkaç müşteriyi geri çevirme riskinden ağır basabilir. Bu tür durumlarda “çok iyi bir fırsat”, “ciddi temerrüt riski” gibi uç ifadeler kullanmanın, dayandıkları bilgi yalnızca orta düzeyde geçerli olsa bile sağladığı rahatlık açısından bir haklılığı olabilir. Ama rasyonel bir insan için yansız ve ılımlı tahminler sorun olmamalıdır. Rasyonel risk sermayedarı en umut verici girişimlerin bile ancak orta düzeyde başarı şansı olduğunu bilir; işini mevcut bahisler arasından en umut verici olanları seçmek olarak görür ve yatırım yapacağı girişimin şansı konusunda kendini kandırmaya ihtiyaç duymaz. Benzer biçimde bir firmanın gelirini tahmin eden rasyonel insanlar tek bir sayıya bağlı kalmaz, en olası sonucun etrafındaki belirsizlik aralığını düşünür. Rasyonel biri, başarının ödülü yeterince büyükse, büyük ihtimalle başarısız olacak bir işe de, şansı konusunda kendini kandırmadan büyük para yatırabilir. Ama hepimiz rasyonel değiliz; bazılarımız felç olmamak için çarpıtılmış tahminlerin güvenine ihtiyaç duyabilir. Uç tahminleri kabul ederek kendinizi kandırmayı seçerseniz, bu kendinize düşkünlüğünüzün farkında kalmanız iyi olur.",
+   "noktalar": [
+    "Yansızlık, hatalar eşit bedelliyse en önemlidir",
+    "Risk sermayedarı: bir sonraki Google/Facebook’u kaçırmak daha kötü",
+    "Muhafazakâr bankacı: tek iflas, birkaç iyi müşteriyi kaçırmaktan ağır",
+    "Rasyonel kişi: belirsizlik aralığını düşünür, ödül büyükse riskli bahse girer",
+    "Kendini kandırmayı seçersen bunun farkında ol"
+   ]
+  },
+  {
+   "baslik": "Kim mi Jane mi? Ne kadar bildiğini düşünmek",
+   "metin": "Yazara göre düzeltme yöntemlerinin belki de en değerli katkısı, sizi ne kadar bildiğinizi düşünmeye zorlamasıdır. Akademiden bir örnek ama benzerleri her alanda: bir bölüm genç bir profesör işe alacak ve bilimsel üretkenlik beklentisi en iyi olanı seçmek istiyor. Komisyon seçimi iki adaya indirdi. Kim lisansüstünü yeni bitirdi; referansları muhteşem, parlak bir konuşma yaptı ve görüşmelerde herkesi etkiledi; kayda değer bir bilimsel üretkenlik geçmişi yok. Jane son üç yıldır doktora sonrası araştırmacı; çok üretken, araştırma kaydı mükemmel, ama konuşması ve görüşmeleri Kim’inkiler kadar parlak değildi. Sezgisel seçim Kim’den yanadır, çünkü daha güçlü izlenim bıraktı ve WYSIATI. Ama Kim hakkında Jane’e göre çok daha az bilgi olduğu da bir gerçektir. Küçük sayılar yasasına geri döndük: Kim’den Jane’e göre daha küçük bir bilgi örneklemi var ve küçük örneklemlerde uç sonuçlar çok daha olasıdır. Küçük örneklemlerin sonuçlarında daha çok şans vardır; bu yüzden Kim’in gelecekteki performansına dair tahmininizi ortalamaya doğru daha derin geriletmelisiniz. Kim’in Jane’den daha çok gerileyeceğini hesaba katınca, daha az etkilendiğiniz Jane’i seçebilirsiniz. Yazar akademik seçimlerde Jane’e oy vereceğini, ama Kim’in daha umut verici olduğu sezgisel izlenimini yenmenin bir mücadele olacağını söylüyor; sezgileri izlemek daha doğal ve bir şekilde daha hoştur. Benzer bir sorun, farklı pazarlarda faaliyet gösteren iki girişim arasında seçim yapan bir risk sermayedarı için de geçerlidir: birinin ürününe talep oldukça isabetli tahmin edilebilir; diğeri daha heyecan verici ve sezgisel olarak daha umut vericidir ama beklentileri daha belirsizdir. Belirsizlik hesaba katıldığında ikincisinin hâlâ üstün olup olmadığı dikkatle düşünülmeyi hak eder.",
+   "noktalar": [
+    "Kim: parlak referans ve konuşma, kayıt yok",
+    "Jane: üç yıllık üretken araştırma kaydı, daha sönük konuşma",
+    "Kim hakkında daha az bilgi = daha küçük örneklem = daha çok şans",
+    "Kim’in tahminini daha derin gerilet → Jane seçilebilir",
+    "Risk sermayesi: tahmin edilebilir talep vs heyecanlı ama belirsiz girişim"
+   ]
+  },
+  {
+   "baslik": "Gerilemenin iki sistemli görünümü ve “Sezgisel tahminler üzerine konuşurken”",
+   "metin": "Uç tahminler ve zayıf kanıttan nadir olayları tahmin etme isteği Sistem 1’in görünümleridir. Çağrışım makinesinin tahminlerin uçluğunu, dayandıkları kanıtın algılanan uçluğuna eşlemesi doğaldır; ikame böyle çalışır. Sistem 1’in aşırı özgüvenli yargılar üretmesi de doğaldır, çünkü güven, eldeki kanıttan anlatabileceğiniz en iyi hikâyenin tutarlılığıyla belirlenir. Yazarın uyarısı: sezgileriniz size fazla uç tahminler verecek ve onlara çok fazla inanmaya meyilli olacaksınız. Gerileme Sistem 2 için de bir sorundur. Ortalamaya gerileme fikri yabancıdır, anlatması ve kavraması zordur; Galton anlayana kadar çok zorlandı, pek çok istatistik hocası bu konunun işlendiği dersten çekinir, öğrencileri de çoğu zaman bu kritik kavramı belirsiz biçimde anlar. Sistem 2’nin özel eğitim gerektirdiği bir durumdur. Tahminleri kanıta eşlemek yalnızca sezgisel yaptığımız bir şey değildir; makul de görünür. Gerilemeyi deneyimden öğrenemeyiz; fark edildiğinde bile, uçuş eğitmenleri hikâyesindeki gibi neredeyse her zaman yanlış olan nedensel bir yorum yüklenir. Bölüm sonu cümleleri: o girişim olağanüstü bir kavram kanıtı ortaya koydu ama gelecekte o kadar iyi yapmalarını beklememeliyiz, pazardan hâlâ çok uzaklar ve gerilemeye çok yer var; sezgisel tahminimiz çok olumlu ama muhtemelen fazla yüksek, kanıtımızın gücünü hesaba katıp tahmini ortalamaya doğru geriletelim; en iyi tahmin başarısız olacağı olsa bile yatırım iyi bir fikir olabilir, ama gerçekten bir sonraki Google olduğuna inandığımızı söylemeyelim; o markanın bir yorumunu okudum ve mükemmeldi, ama bu bir tesadüf olabilir, sadece çok sayıda yorumu olan markaları değerlendirip en iyi görüneni seçelim.",
+   "noktalar": [
+    "Uç tahmin ve zayıf kanıttan nadir olay tahmini = Sistem 1",
+    "Güven, hikâyenin tutarlılığından gelir → aşırı özgüven",
+    "Gerileme Sistem 2 için de yabancı; özel eğitim ister",
+    "Gerileme deneyimden öğrenilmez; nedensel yorum yüklenir",
+    "“Kavram kanıtı harika ama gerilemeye çok yer var”",
+    "“Tek yorum tesadüf olabilir; çok yorumu olan markalara bak”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir şirketin gelir ya da kâr büyümesini tahmin ederken önce sektör ortalamasını yaz, sonra sezgisel tahminini; ikisi arasında kanıtının gücü kadar ilerle.",
+  "Kanıtının tahmin gücünü (korelasyonu) dürüstçe tahmin et; %30 gibi düşük bir değer, ortalamadan çok az uzaklaşman gerektiği anlamına gelir.",
+  "Muhteşem bir pilot proje ya da kavram kanıtından sonra tam ölçekli sonuçların daha sıradan olmasını bekle; gerilemeye yer bırak.",
+  "Tek bir parlak mülakat ya da sunum, uzun ve sağlam bir geçmiş performanstan daha az bilgi taşır; adayları bilgi miktarına göre de tart.",
+  "Az bilgi olan seçeneklerin tahminini daha çok ortalamaya çek; küçük örneklem uç izlenim üretir.",
+  "Tahmini tek bir sayı olarak değil, en olası değer etrafında bir belirsizlik aralığı olarak düşün.",
+  "Ödülü çok büyük olan riskli bir yatırıma girebilirsin; ama başarı olasılığı konusunda kendini kandırma.",
+  "Hataların bedeli asimetrikse (bir sonraki büyük fırsatı kaçırmak ya da tek bir büyük iflas) bunu açıkça yaz; uç dili sadece rahatlamak için kullanma.",
+  "Bir değerlendirme puanını (mülakat, not, rating) doğrudan geleceğe çevirme; değerlendirme ile tahmin farklı sorulardır.",
+  "Çevrimiçi alışverişte tek bir mükemmel yoruma değil, çok sayıda yorumu olan ürünlerin ortalamasına bak.",
+  "Önemli tahminlerde dört adımı yazılı uygula: ortalama, sezgisel değer, korelasyon, ortalamadan sezgiye kısmi ilerleme.",
+  "“Ben demiştim” diyememeyi kabul et; yansız tahmin seni nadiren uç bir başarıyı doğru bilen kişi yapar ama ortalamada daha az yanılırsın."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir girişim, pilot bölgede müthiş bir kavram kanıtı sundu: ilk üç ayda hedefin üç katı kullanıcı. Yatırım komitesinden biri “Ülke çapında da aynı performansı gösterirler” diyor.",
+   "soru": "Bölüm sonundaki cümleye en uygun tutum hangisi?",
+   "secenekler": [
+    "Pilot sonuçlarını hiç değiştirmeden ülke geneline yansıtmak gerekir",
+    "Pilot başarılı olduğuna göre tahmini daha da yükseltmeli",
+    "Gerilemeye çok yer var; beklentiyi ılımlılaştırmak gerekir",
+    "Pilot başarısı tamamen şanstır, hiç dikkate alınmamalı"
+   ],
+   "aciklama": "“O girişim olağanüstü bir kavram kanıtı ortaya koydu ama gelecekte o kadar iyi yapmalarını beklememeliyiz; pazardan hâlâ çok uzaklar ve gerilemeye çok yer var.” Kanıtı tamamen yok saymak da yanlıştır."
+  },
+  {
+   "durum": "Bir analist, bir şirketin önümüzdeki yıl kâr büyümesini tahmin ediyor. Sektör ortalaması %5. Yönetimin çok heyecanlı sunumu analistin aklına %25 getiriyor. Analist, sunum izlenimleri ile gerçek büyüme arasındaki korelasyonu yaklaşık .30 görüyor.",
+   "soru": "Kahneman’ın dört adımlı yöntemine göre tahmin yaklaşık kaç olmalı?",
+   "secenekler": [
+    "%25",
+    "%15",
+    "%11",
+    "%5"
+   ],
+   "aciklama": "Ortalamadan (%5) sezgisel değere (%25) mesafe 20 puan; korelasyon .30 olduğu için bu mesafenin %30’u (6 puan) kadar ilerlenir: %5 + 6 = %11."
+  },
+  {
+   "durum": "Bir bölüm iki aday arasında seçim yapıyor: Ali, parlak bir sunum yaptı ve referansları muhteşem ama iş geçmişi yok; Zeynep beş yıldır düzenli olarak hedeflerini aşmış ama sunumu sönüktü.",
+   "soru": "Kim ve Jane örneğine göre hangi düşünce daha isabetli?",
+   "secenekler": [
+    "Ali hakkında az bilgi var; tahmini daha çok gerilet",
+    "Ali daha güçlü izlenim bıraktığı için kesinlikle daha iyidir",
+    "İkisi hakkındaki bilgi miktarı aynı olduğu için fark yoktur",
+    "Sunum performansı her zaman iş performansının en iyi göstergesidir"
+   ],
+   "aciklama": "Kim (burada Ali) hakkında daha küçük bir bilgi örneklemi var; küçük örneklemlerde uç sonuçlar ve şans daha çoktur. Tahmini daha derin geriletince daha az etkilendiğiniz aday seçilebilir."
+  },
+  {
+   "durum": "Bir İK uzmanı, adayların değerlendirme merkezinde aldığı puanların dağılımını birebir kopyalayarak, “ilk yıl performans notları da aynı dağılımda olacak” diye rapor hazırlıyor.",
+   "soru": "Bu yaklaşım bölümdeki hangi örnekle aynı hatayı içerir?",
+   "secenekler": [
+    "Gary Klein’ın deneyimli yangın komutanları",
+    "Muhafazakâr bankacının temkinli kredi kararı",
+    "Risk sermayedarının yeni Google arayışı",
+    "Ordudaki subay okulu not tahminleri"
+   ],
+   "aciklama": "Subaylar kendi değerlendirme notlarını okulun ölçeğine yoğunluk eşleştirmesiyle çevirdi; tahminlerdeki A/B oranları gerçek notlarla neredeyse aynıydı. Belirsizlik yok sayıldığı için tahminler tamamen gerilemeyendi."
+  },
+  {
+   "durum": "Bir risk sermayesi fonu, başarı olasılığı düşük ama başarırsa getirisi devasa olabilecek bir girişime yatırım yapmayı düşünüyor. Ortaklardan biri “Yatırım yapacaksak bunun bir sonraki dev şirket olacağına inanmamız lazım” diyor.",
+   "soru": "Bölüme göre rasyonel bir yatırımcı nasıl düşünür?",
+   "secenekler": [
+    "Ödül yeterince büyükse kendini kandırmadan riskli bahse girilebilir",
+    "Yatırım için başarının çok yüksek olasılıklı olduğuna inanmak şarttır",
+    "Başarı olasılığı düşükse kesinlikle yatırım yapılmamalıdır",
+    "Sadece talebi kesin bilinen girişimlere yatırım yapılmalıdır"
+   ],
+   "aciklama": "Rasyonel biri, ödül yeterince büyükse büyük ihtimalle başarısız olacak bir işe de, şansı konusunda kendini kandırmadan yatırım yapabilir. Bölüm sonu cümlesi: “Yatırım iyi bir fikir olabilir ama bir sonraki Google olduğuna inandığımızı söylemeyelim.”"
+  },
+  {
+   "durum": "Bir arkadaşın yeni bir kahve makinesi markası için tek bir mükemmel yorum okuyup hemen o markayı almak istiyor; diğer markaların yüzlerce yorumu var.",
+   "soru": "Bölüm sonundaki cümleye göre ne önerirsin?",
+   "secenekler": [
+    "Tek mükemmel yorum, markanın en iyisi olduğunu kanıtlar",
+    "Yorumlar hiçbir bilgi vermez, bu yüzden rastgele bir marka seçilmeli",
+    "En pahalı markayı seçmek her zaman en güvenli yoldur",
+    "Tek yorum tesadüf olabilir; çok yorumlu markalar arasından seç"
+   ],
+   "aciklama": "“Bir yorum okudum ve mükemmeldi; ama bu bir tesadüf olabilir. Sadece çok sayıda yorumu olan markaları değerlendirip en iyi görüneni seçelim.” Küçük örneklem uç sonuç üretir."
+  },
+  {
+   "durum": "Bir banka kredi komitesinde, orta düzeyde güvenilir verilere rağmen bir müşteri için “ciddi temerrüt riski” ifadesi kullanılıyor ve kredi reddediliyor.",
+   "soru": "Kahneman’a göre böyle uç bir dilin ne zaman haklılığı olabilir?",
+   "secenekler": [
+    "Hiçbir zaman; uç dil her koşulda yanıltıcı ve yanlıştır",
+    "Hata türlerinden biri diğerinden çok daha pahalıysa",
+    "Sadece eldeki veriler tamamen kesin olduğunda",
+    "Müşteri komiteye karşı kaba davrandığında"
+   ],
+   "aciklama": "Muhafazakâr bir bankacı için tek bir iflas, birkaç iyi müşteriyi kaçırmaktan ağır basabilir. Hata bedelleri asimetrikse uç ifadelerin sağladığı rahatlığın bir haklılığı olabilir."
+  },
+  {
+   "durum": "Bir öğretmen, dört yaşında okumayı söken bir öğrencinin üniversitede de kesinlikle en üst dilimde olacağını söylüyor; geç okuyan bir öğrenci için ise düşük not bekliyor.",
+   "soru": "Gerilemeyen bu tahminlerin sonunda ne olması beklenir?",
+   "secenekler": [
+    "Her iki tahmin de büyük olasılıkla tam isabet eder",
+    "Erken okuyan için hayal kırıklığı, geç okuyan için hoş sürpriz",
+    "Erken okuyan beklenenden de iyi, geç okuyan ise daha da kötü olur",
+    "Okuma yaşı ile notlar arasında hiçbir ilişki yoktur"
+   ],
+   "aciklama": "Gerilemeyen tahminler kanıt kadar uçtur; erken okuyanların akademik sonuçlarından çoğu zaman hayal kırıklığına uğranır, geç okuyanların notları ise hoş sürpriz olur."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Gary Klein’ın anlattığı satranç ustası, yangın komutanı ve doktor yargıları hangi tür sezgiye örnektir?",
+   "secenekler": [
+    "Tekrarlanan deneyimle edinilmiş beceriye dayalı sezgi",
+    "Zor sorunun yerine kolayını koyan sezgisel yöntemli sezgi",
+    "Kanıtı ölçeğe taşıyan yoğunluk eşleştirmesine dayanan sezgi",
+    "Tamamen rastgele tahmine dayanan sezgi"
+   ],
+   "aciklama": "Tanıdık ipuçları fark edildiği için çözüm hızla akla gelir; bu, beceri ve uzmanlığa dayalı sezgidir."
+  },
+  {
+   "soru": "Julie örneğinde insanların not ortalaması tahmini genellikle hangi civardadır?",
+   "secenekler": [
+    "2,5–2,8",
+    "3,0–3,2",
+    "3,7–3,8",
+    "4,0 (tam not)"
+   ],
+   "aciklama": "Amerikan eğitim sistemine aşina olanlar hızla 3,7 ya da 3,8 civarında bir sayı söyler."
+  },
+  {
+   "soru": "Julie’nin olta balıkçılığı yarışması kazandığı bilgisi verilseydi ne olurdu?",
+   "secenekler": [
+    "Not tahmini ciddi biçimde ve hemen yükselirdi",
+    "Tahminler tamamen rastgele dağılırdı",
+    "Tahmin kendiliğinden ortalamaya doğru gerilerdi",
+    "Sistem 2 muhtemelen ilgisiz diye reddederdi"
+   ],
+   "aciklama": "Bir nedensel bağ gerekir; olta balıkçılığı ya da halter gibi ilgisiz bilgiler reddedilir."
+  },
+  {
+   "soru": "Kitaba göre Sistem 1 kanıttaki zayıflıkları nasıl işler?",
+   "secenekler": [
+    "Her zayıflığı ince ayarla tam olarak ve eksiksiz biçimde hesaba katar",
+    "Zayıf kanıtı her zaman tamamen göz ardı eder",
+    "Bilgiyi ya reddeder ya kabul eder; küçük zayıflıkları ayarlayamaz",
+    "Zayıf kanıtı güçlü kanıttan daha çok ağırlıklandırır"
+   ],
+   "aciklama": "Süreç fiilen ikilidir: bilgiyi ilgisiz ya da yanlış diye reddedebiliriz ama küçük zayıflıkları ayarlamak Sistem 1’in işi değildir; bu yüzden sezgisel tahmin kanıtın gücüne duyarsızdır."
+  },
+  {
+   "soru": "Yoğunluk eşleştirmesi tahminleri nasıl etkiler?",
+   "secenekler": [
+    "Tahminleri dayandıkları kanıt kadar uç yapar",
+    "Tahminleri sistematik biçimde ortalamaya doğru çeker",
+    "Tahminleri tamamen rastgele hâle getirir",
+    "Tahminleri her zaman aşağı doğru saptırır"
+   ],
+   "aciklama": "Yoğunluk eşleştirmesi kanıttaki yüzdelik dilimi tahmine aynen taşır; tahmin kanıt kadar uç olur."
+  },
+  {
+   "soru": "Beş sıfat deneyindeki örnek betimlemede hangi sıfatlar vardı?",
+   "secenekler": [
+    "Parlak, yaratıcı, bilgin, tutkulu, mükemmeliyetçi",
+    "Sakin, düzenli, dikkatli, sabırlı, son derece alçakgönüllü",
+    "Zeki, kendine güvenen, çok okuyan, çalışkan, meraklı",
+    "Sosyal, esprili, enerjik, cömert, açık sözlü"
+   ],
+   "aciklama": "Örnek: zeki, kendine güvenen, çok okuyan, çalışkan, meraklı. Parlak, yaratıcı, bilgin gibi sıfatlar betimlemede olmayan “daha güçlü” alternatiflerdir."
+  },
+  {
+   "soru": "Örnek betimleme için katılımcıların ortak değerlendirmesi neydi?",
+   "secenekler": [
+    "İlk %3’te ama ilk %1’de değil",
+    "Ortalamanın altında, son %30’da",
+    "Ortalama düzeyde, %50 civarında",
+    "İlk %15’te ama ilk %3’te değil"
+   ],
+   "aciklama": "Danışman öğrencinin iyi ama olağanüstü iyi olmadığını düşünüyor: büyük ihtimalle ilk %15’te ama ilk %3’te değil."
+  },
+  {
+   "soru": "Beş sıfat deneyinin temel sonucu neydi?",
+   "secenekler": [
+    "Tahmin yargıları değerlendirme yargılarından daha ılımlıydı",
+    "Değerlendirme ve tahmin yüzdelikleri aynıydı",
+    "Katılımcılar not ortalaması tahmin etmeyi reddetti",
+    "Tahminler değerlendirmelerden daha uç çıktı"
+   ],
+   "aciklama": "İki soru seti aynıymış gibi ele alındı: tahmin değerlendirmeyle eşleşti. Yazara göre bu, ikamenin en iyi kanıtlarından biridir."
+  },
+  {
+   "soru": "İsrail ordusundaki birimde subayların not tahminleri hakkında çarpıcı bulgu neydi?",
+   "secenekler": [
+    "Tahminlerdeki A ve B oranı gerçek not dağılımıyla neredeyse aynıydı",
+    "Tahminler gerçek notlarla neredeyse mükemmel bir korelasyon gösterdi",
+    "Subayların çoğu böyle bir tahmin yapmayı açıkça reddetti",
+    "Tahminler ortalamaya doğru doğru biçimde gerilemişti"
+   ],
+   "aciklama": "Tahminlerdeki A ve B’lerin göreli sıklığı okulun final notlarıyla neredeyse aynıydı; subaylar değerlendirmeyi tahmine yoğunluk eşleştirmesiyle çevirmişti."
+  },
+  {
+   "soru": "Subaylar hangi iki görevi ayırt edemedi?",
+   "secenekler": [
+    "Fiziksel testler ile zihinsel testlerin sonuçlarını",
+    "Grup görüşmeleri ile bireysel görüşmeleri",
+    "Bugünü değerlendirmek ile geleceği tahmin etmek",
+    "Harf notları ile sayısal not ortalamalarını"
+   ],
+   "aciklama": "Olağan görevleri (adayın birimdeki performansını değerlendirmek) ile yazarın istediği gerçek tahmini (gelecekteki not) ayırt etmediler."
+  },
+  {
+   "soru": "Kahneman’a göre okuma yaşı ile not ortalaması arasındaki korelasyon için en iyimser tahmin kaçtır?",
+   "secenekler": [
+    "%10",
+    "%80",
+    "%50",
+    "%30"
+   ],
+   "aciklama": "Yazarın en iyimser tahmini yaklaşık %30’dur; korelasyon, belirleyiciler arasındaki ortak faktörlerin oranına eşittir."
+  },
+  {
+   "soru": "Hangisi okuma yaşı ve not ortalaması için “ortak faktör” örneğidir?",
+   "secenekler": [
+    "Mutsuz bir aşk ilişkisi",
+    "Ailenin akademik ilgiyi desteklemesi",
+    "Ergenlikteki bir kayak kazası",
+    "Aşırı hırslı ebeveynlerin erken okumaya zorlaması"
+   ],
+   "aciklama": "Genetik yetenek ve ailenin akademik desteği ortaktır; aşk, kaza ve erken okumaya zorlanma yalnızca birini etkiler."
+  },
+  {
+   "soru": "Düzeltmenin dört adımının doğru sırası hangisidir?",
+   "secenekler": [
+    "Ortalama → sezgisel değer → korelasyon → kısmi ilerleme",
+    "Korelasyon → ortalama → sezgisel değer → kısmi ilerleme",
+    "Sezgisel değer → korelasyon → ortalama → kısmi ilerleme",
+    "Ortalama → korelasyon → kısmi ilerleme → en son sezgisel değer"
+   ],
+   "aciklama": "1) Ortalamayı tahmin et 2) Kanıta uyan değeri belirle 3) Korelasyonu tahmin et 4) Ortalamadan sezgiye mesafenin korelasyon kadarını ilerle."
+  },
+  {
+   "soru": "Korelasyon .30 ise dördüncü adımda ne yapılır?",
+   "secenekler": [
+    "Sezgisel tahmin aynen kabul edilir",
+    "Ortalamadan eşleşen değere olan mesafenin %70’i kadar ilerlenir",
+    "Ortalamadan eşleşen değere mesafenin %30’u kadar ilerlenir",
+    "Ortalama aynen kabul edilir"
+   ],
+   "aciklama": "Ortalamadan (taban çizgisi) sezgisel değere olan mesafenin %30’u kadar ilerlenir."
+  },
+  {
+   "soru": "Gerilemeyen tahminler ilk gün en iyi yapan golfçüler için nasıl bir yanlılık taşır?",
+   "secenekler": [
+    "Ortalamada fazla kötümser",
+    "Rastgele",
+    "Yansız",
+    "Ortalamada fazla iyimser"
+   ],
+   "aciklama": "En iyiler için fazla iyimser, kötü başlayanlar için fazla kötümserdir; tahminler kanıt kadar uçtur."
+  },
+  {
+   "soru": "Düzeltilmiş (yansız) tahminlerin özelliği nedir?",
+   "secenekler": [
+    "Doğru uygulandıklarında hiçbir hata yapmazlar",
+    "Aşma ve altında kalma olasılıkları eşittir",
+    "Her zaman gerçek değerin altında kalırlar",
+    "Uç sonuçları her zaman eksiksiz doğru bilirler"
+   ],
+   "aciklama": "Yansız tahminlerde de hata olur ama hatalar daha küçüktür ve yüksek ya da düşük sonuçlardan birini kayırmaz."
+  },
+  {
+   "soru": "Sayısal tahminlerde “taban çizgisi” nedir?",
+   "secenekler": [
+    "İlgili kategorideki ortalama sonuç",
+    "Akla ilk gelen sezgisel sayı",
+    "En iyi senaryodaki beklenen sonuç",
+    "Geçen yılın gerçekleşen en yüksek değeri"
+   ],
+   "aciklama": "Kategorik durumda taban oranı, sayısal durumda ilgili kategorideki ortalama sonuçtur."
+  },
+  {
+   "soru": "Hangi durumda ilk sezgisel tahminde kalmak doğrudur?",
+   "secenekler": [
+    "Tahmin içinize çok iyi ve doğru geldiğinde",
+    "Ekipteki çoğunluk da tam olarak aynı sayıda birleşiyorsa",
+    "Eleştirel incelemeden sonra hâlâ tam eminseniz",
+    "Elinizde hiçbir yararlı kanıt olmadığında"
+   ],
+   "aciklama": "Öbür uçta ilk tahminde kalınır; bu ancak destekleyici kanıtın eleştirel incelemesinden sonra hâlâ tamamen eminseniz olur. Kanıt yoksa taban çizgisinde kalınır."
+  },
+  {
+   "soru": "Yazara göre yansız tahmin yapmanın “bedeli” nedir?",
+   "secenekler": [
+    "Ortalamada çok daha fazla hata yapmak",
+    "Taban oranlarını hiçbir zaman kullanamamak",
+    "Tahmine daha az çaba harcamak zorunda kalmak",
+    "“Ben demiştim!” tatminini hiç yaşayamamak"
+   ],
+   "aciklama": "Yansız tahmin uç olayları ancak çok iyi bilgiyle öngörür; en iyi öğrenciniz Yüksek Mahkeme yargıcı olduğunda “Ben demiştim!” diyemezsiniz."
+  },
+  {
+   "soru": "Yansız tahmin tercihi hangi koşulda haklıdır?",
+   "secenekler": [
+    "Bütün hatalar yönünden bağımsız olarak eşit sayıldığında",
+    "Bir sonraki Google’ı kaçırmak en büyük ve en pahalı risk olduğunda",
+    "Tek bir borçlunun iflası felaket sayıldığında",
+    "Uç bir dil müşteriye ve yöneticiye rahatlık verdiğinde"
+   ],
+   "aciklama": "Hatalar eşit bedelliyse yansızlık en önemlisidir; hata bedelleri asimetrikse (risk sermayesi, muhafazakâr bankacı) uç tahminlerin bir haklılığı olabilir."
+  },
+  {
+   "soru": "Kim ve Jane örneğinde Kim’in tahmini neden daha derin geriletilmelidir?",
+   "secenekler": [
+    "Kim hakkındaki bilgi örneklemi küçük olduğu için",
+    "Kim, Jane’den çok daha genç olduğu için",
+    "Kim’in referans mektupları güvenilmez olduğu için",
+    "Kim’in iş görüşmesindeki konuşması kötü olduğu için"
+   ],
+   "aciklama": "Küçük örneklemlerde uç sonuçlar ve şans daha fazladır (küçük sayılar yasası); Kim hakkında Jane’e göre çok daha az bilgi vardır."
+  },
+  {
+   "soru": "Kahneman akademik bir seçimde Kim ile Jane arasında kime oy verirdi?",
+   "secenekler": [
+    "Kim’e, çünkü görüşmelerde çok daha parlak bir izlenim bıraktı",
+    "Hiçbirine; komisyondan yeni adaylar isterdi",
+    "Jane’e, ama sezgisini yenmek bir mücadele olurdu",
+    "İki aday arasında kura çekmeyi önerirdi"
+   ],
+   "aciklama": "Jane’e oy verirdi, ama Kim’in daha umut verici olduğu sezgisel izlenimini yenmek bir mücadele olurdu."
+  },
+  {
+   "soru": "Yazara göre gerileme neden Sistem 2 için de sorundur?",
+   "secenekler": [
+    "Çünkü Sistem 2 hesap yapamaz",
+    "Çünkü gerileme yalnızca ve tamamen Sistem 1’in konusudur",
+    "Çünkü Sistem 2 hiçbir zaman devreye girmez",
+    "Çünkü kavram yabancıdır ve deneyimden öğrenilemez"
+   ],
+   "aciklama": "Ortalamaya gerileme fikri yabancıdır, anlatması ve kavraması zordur; özel eğitim gerekir ve fark edildiğinde bile yanlış nedensel yorum yüklenir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İki tür sezgi",
+   "arka": "Beceriye dayalı (Gary Klein: satranç ustası, yangın komutanı, doktor) ve soru ikamesine dayalı sezgisel yöntemli sezgi."
+  },
+  {
+   "on": "Julie örneği",
+   "arka": "Dört yaşında akıcı okudu; not ortalaması tahmini 3,7–3,8. Tahmin, kanıt kadar uç."
+  },
+  {
+   "on": "Nedensel bağ şartı",
+   "arka": "Erken okuma ilgili bulunur; olta balıkçılığı ya da halter ilgisiz diye reddedilir. Süreç ikilidir."
+  },
+  {
+   "on": "Kanıt gücüne duyarsızlık",
+   "arka": "Sistem 1 küçük zayıflıkları ayarlayamaz; sezgisel tahmin kanıtın gerçek tahmin gücüne neredeyse duyarsızdır."
+  },
+  {
+   "on": "Referans grup",
+   "arka": "Kanıt örtük bir norma göre değerlendirilir (“oldukça zeki” – kime göre?)."
+  },
+  {
+   "on": "Yoğunluk eşleştirmesi (intensity matching)",
+   "arka": "Kanıttaki yüzdelik dilimi tahmine aynen taşımak; erken okuma yüzdeliği = not ortalaması yüzdeliği."
+  },
+  {
+   "on": "Beş sıfat deneyi",
+   "arka": "Zeki, kendine güvenen, çok okuyan, çalışkan, meraklı → ilk %15 ama ilk %3 değil. Değerlendirme ve tahmin yüzdelikleri aynı çıktı."
+  },
+  {
+   "on": "Tahmin = değerlendirme",
+   "arka": "Yazara göre ikamenin en iyi kanıtı; tahminler gerilemeyi tamamen yok sayar."
+  },
+  {
+   "on": "Subay okulu tahminleri",
+   "arka": "Birkaç yüz tahmin; A ve B oranları gerçek notlarla neredeyse aynı. Değerlendirme, tahmine çevrildi."
+  },
+  {
+   "on": "Ortak ve özgü faktörler",
+   "arka": "Ortak: genetik yetenek, aile desteği. Özgü: hırslı ebeveyn, mutsuz aşk, kayak kazası."
+  },
+  {
+   "on": "Korelasyon = ortak faktör oranı",
+   "arka": "Okuma yaşı–not ortalaması için yazarın en iyimser tahmini %30."
+  },
+  {
+   "on": "Düzeltmenin dört adımı",
+   "arka": "1) Ortalama 2) Sezgisel eşleşen değer 3) Korelasyon tahmini 4) Ortalamadan sezgiye mesafenin korelasyon kadarını ilerle."
+  },
+  {
+   "on": "Genel uygulama",
+   "arka": "Not ortalaması, yatırım kârı, şirket büyümesi gibi her nicel tahminde; korelasyon güçlüyse düzeltme küçük."
+  },
+  {
+   "on": "Gerilemeyen tahminin yanlılığı",
+   "arka": "En iyiler için fazla iyimser, kötüler için fazla kötümser; erken okuyan hayal kırıklığı, geç okuyan sürpriz."
+  },
+  {
+   "on": "Yansız tahmin",
+   "arka": "Gerçeği aşma ve altında kalma eşit olasılıkta; hatalar küçük ve yönsüz."
+  },
+  {
+   "on": "Kesikli ve sayısal düzeltme",
+   "arka": "Taban çizgisi (taban oranı / ortalama) + sezgisel tahmin → arada bir değer. Kanıt yoksa taban çizgisi."
+  },
+  {
+   "on": "Ortak hedef",
+   "arka": "Sezgisel tahminler aşırı özgüvenli ve fazla uçtur; iki yöntem de bunu düzeltir."
+  },
+  {
+   "on": "Düzeltmenin bedeli",
+   "arka": "Uç vakayı doğru bilip “Ben demiştim!” diyemezsin (Yüksek Mahkeme yargıcı, Princeton’da tam A, dev girişim)."
+  },
+  {
+   "on": "Asimetrik hata bedeli",
+   "arka": "Risk sermayedarı için bir sonraki Google/Facebook’u kaçırmak; muhafazakâr bankacı için tek iflas daha pahalıdır."
+  },
+  {
+   "on": "Rasyonel yatırımcı",
+   "arka": "En umut verici girişimin de orta düzeyde şansı olduğunu bilir; ödül büyükse kendini kandırmadan riskli bahse girer."
+  },
+  {
+   "on": "Kendine düşkünlük",
+   "arka": "Felç olmamak için uç tahminlere sığınıyorsan bunun farkında ol."
+  },
+  {
+   "on": "Kim ve Jane",
+   "arka": "Kim: parlak izlenim, kayıt yok. Jane: üç yıllık üretken kayıt. Kim hakkında az bilgi → daha derin gerilet; Jane seçilebilir."
+  },
+  {
+   "on": "İki girişim",
+   "arka": "Talebi tahmin edilebilir olan vs heyecanlı ama belirsiz olan; belirsizlik hesaba katılınca üstünlük sorgulanmalı."
+  },
+  {
+   "on": "İki sistem ve gerileme",
+   "arka": "Uç tahmin Sistem 1’in eseri; gerilemeyi anlamak Sistem 2 için zor ve özel eğitim ister."
+  },
+  {
+   "on": "Konuşurken: kavram kanıtı",
+   "arka": "“Olağanüstü bir kavram kanıtı ama aynı başarıyı beklemeyelim; pazardan uzaklar, gerilemeye çok yer var.”"
+  },
+  {
+   "on": "Konuşurken: tahmini gerilet",
+   "arka": "“Sezgisel tahminimiz çok olumlu ama muhtemelen fazla yüksek; kanıtın gücünü hesaba katıp ortalamaya geriletelim.”"
+  },
+  {
+   "on": "Konuşurken: bir sonraki Google",
+   "arka": "“En iyi tahmin başarısız olacağı olsa bile yatırım iyi bir fikir olabilir; ama bir sonraki Google olduğuna inandığımızı söylemeyelim.”"
+  },
+  {
+   "on": "Konuşurken: tek yorum",
+   "arka": "“Tek yorum mükemmeldi ama tesadüf olabilir; çok sayıda yorumu olan markalar arasından en iyisini seçelim.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

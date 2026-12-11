@@ -1,0 +1,562 @@
+{
+ "id": "gr31",
+ "kitap": "greene",
+ "bolum": "Kısım 2 — Evre 1: Ayırma (ilgi ve arzu uyandırma)",
+ "baslik": "Adım 1 — Doğru “Kurbanı” Seç (Choose the Right Victim)",
+ "alt": "Kısım 2 ve Evre 1'e giriş; kitabın hedef seçme ölçütleri ve bunlara karşı korunma",
+ "ozet": "Kısım 2, baştan çıkarmayı zamana yayılan, dört evreli bir süreç olarak sunar; Evre 1'in amacı karşı tarafı kendi kapalı dünyasından “ayırmak”tır. Adım 1'de Greene, kime yöneleceğini seçmenin her şeyi belirlediğini söyler ve mutsuz, yalnız, sıkılmış ya da hayal gücü güçlü insanları “ideal hedef” sayar. Bu modül kitabın ölçütlerini, Valmont'tan Kennedy'ye örneklerini öğretir; aynı zamanda bu ölçütlerin neden kırılgan anları hedef aldığını ve bundan nasıl korunulacağını gösterir.",
+ "dersler": [
+  {
+   "baslik": "Kısım 2'ye giriş: Baştan çıkarma bir süreçtir (The Seductive Process)",
+   "metin": "Greene Kısım 2'ye bir teşhisle başlar: çoğumuz fazla kendimize odaklıyız; karşı tarafın bizden ne isteyebileceğinden çok bizim ondan ne istediğimizi düşünürüz. Bu yüzden ara sıra hoş bir şey yapsak bile ardından aceleci, bencil ya da sıradan bir hareketle yarattığımız büyüyü bozarız. Yazara göre sadece sevimli bir kişiliğe ya da tek tük zarif jestlere güvenerek kimse etkilenmez. Baştan çıkarma zamana yayılan bir süreçtir; ne kadar yavaş gidersen o kadar derine işlersin ve bu sabır, odak ve stratejik düşünme ister. Kitap okura her zaman “bir adım önde olmayı”, karşı tarafın gözüne toz serpmeyi ve onu dengesiz tutmayı öğütler. Burada kitabın dilini olduğu gibi bilmek önemli: karşı taraf hep “kurban” (victim) diye anılır. Bu kelime seçimi yaklaşımın tek taraflı ve kontrol odaklı doğasını açıkça gösterir; sağlıklı bir ilişkide iki taraf da özneydir.",
+   "noktalar": [
+    "Asıl engel: kendine odaklılık ve acelecilik",
+    "Tek bir hoş jest yetmez; süreç zamana yayılır",
+    "Yavaşlık = daha derin etki (kitaba göre)",
+    "Kitap karşı tarafa hep “kurban” der",
+    "Sağlıklı okuma: sabrı al, kontrol hırsını alma"
+   ]
+  },
+  {
+   "baslik": "24 bölüm, dört evre, bir “inisiyasyon ritüeli” ve kullanım öğüdü",
+   "metin": "Kısım 2'deki yirmi dört bölüm, ilk temastan sonuca doğru gevşek bir sırayla dizilmiştir; yazar bu sıranın zamansız psikolojik yasalara dayandığını söyler. İnsanların zihni gündelik dertlerle ve güvensizliklerle meşgul olduğu için önce bu kaygıları yavaşça uyutmak ve zihni senin düşüncenle doldurmak gerekir; ilk bölümler bunu anlatır. İlişkiler zamanla tanıdıklığa ve sıkıntıya kayar; Greene'e göre gizem baştan çıkarmanın can damarıdır, bu yüzden sürekli şaşırtmak gerekir. Orta ve son bölümler umut ile umutsuzluğu, zevk ile acıyı dönüşümlü vermeyi anlatır ve yazar açıkça “baştan çıkarıcı ürkek ya da merhametli olamaz” der. Dört evrenin hedefleri şöyledir: karşı tarafın seni düşünmesini sağlamak; zevk ve kafa karışıklığı anlarıyla duygularına erişmek; bilinçaltına inip bastırılmış arzuları kıpırdatmak; son olarak fiziksel teslimiyet. Süreç bir inisiyasyon ritüeline benzetilir: kişiyi alışkanlıklarından koparmak, yeni deneyimler yaşatmak, sınavlardan geçirmek. Greene tüm bölümlerin okunmasını ama uygulamada hedefe ve direncin düzeyine göre seçim yapılmasını önerir; bazen birkaç taktik yeter ve taktikler, Evre 4'teki cinsel bileşen hariç, sosyal ve siyasi alana da uygulanır. Kısmın son öğüdü nettir: sonuca koşmak ve doğaçlama yapmak baştan çıkarıcı değil bencilcedir; gündelik hayat aceleci olduğu için yavaşlık bir fark yaratır ve yazara göre karşındakini âşık eder. Bu taslağı bilmek, birinin seni bilinçli olarak sıcak-soğuk döngüsüne soktuğunu fark etmeni de kolaylaştırır; acele etmemek ise ancak karşı tarafa seçme özgürlüğü tanıdığında sağlıklıdır.",
+   "noktalar": [
+    "Dört evre: düşündürmek → duygulara erişmek → bilinçaltına inmek → fiziksel teslimiyet",
+    "Gizem “can damarı”; rutin baştan çıkarmayı öldürür",
+    "Orta bölümler: umut/umutsuzluk, zevk/acı dönüşümü",
+    "Kitaba göre “ürkek ya da merhametli olmamak” — eleştirel oku",
+    "Süreç bir inisiyasyon ritüeline benzetilir",
+    "Taktikleri hedefe göre seç; acele ve doğaçlama = bencillik (kitaba göre)"
+   ]
+  },
+  {
+   "baslik": "Evre 1'e giriş: Ayırma — ilgi ve arzu uyandırmak (Separation)",
+   "metin": "Evre 1'in hedefi, karşı tarafı kaygılarla ve gündelik işlerle dolu kapalı dünyasından yavaşça ayırmak ve zihnini seninle doldurmaktır. Yazar evrenin sekiz adımını bir akış olarak özetler: önce kimi seçeceğine karar ver (1), ardından dikkat ve ilgi uyandır. Dirençli kişiler için yavaş ve sinsi bir yol, önce dostluk kurmak önerilir (2: sahte güven, dolaylı yaklaşım). Sıkılmış ve ulaşılması kolay olanlar için daha dramatik bir yol, yani gizemli bir varlık (3: karışık sinyaller) ya da başkalarının kapıştığı biri gibi görünmek (4: arzu nesnesi) önerilir. İlgi oluşunca onu arzuya çevirmek gerekir; yazara göre arzudan önce bir boşluk duygusu gelir ve bu duygu kasıtlı olarak yaratılmalıdır (5: kaygı ve hoşnutsuzluk). Arzu ince imalarla beslenir (6), kişinin değerlerini ve ruh hallerini yansıtmak onu büyüler (7), en sonunda karşı konulmaz bir zevk ya da macera vaat edilir (8: ayartma). Bu harita, hangi adımın dürüst bir ilgiye, hangisinin manipülasyona dönüştüğünü ayırt etmek için de iyi bir kontrol listesidir.",
+   "noktalar": [
+    "Evre 1 = kişiyi kapalı dünyasından “ayırmak”",
+    "Adım 2 dirençliler, Adım 3-4 sıkılmışlar için",
+    "Kitaba göre arzudan önce boşluk duygusu gelir (Adım 5)",
+    "İma (6) → ruhuna girme (7) → ayartma (8)",
+    "Harita, manipülasyonu tanımak için de bir kontrol listesi"
+   ]
+  },
+  {
+   "baslik": "Adım 1 — Ana fikir: Kitaba göre “doğru hedef” kimdir?",
+   "metin": "Adım 1'in açılışı her şeyin hedefe bağlı olduğunu söyler: avını iyice incele ve yalnızca cazibene açık olanları seç. Kitaba göre doğru hedefler, içlerindeki bir boşluğu senin doldurabileceğin ve sende egzotik bir şey gören kişilerdir. Yazar bunların çoğunlukla yalnız ya da biraz mutsuz olduğunu (belki yakın zamanda yaşanan kötü bir olay yüzünden) ya da “kolayca öyle yapılabileceğini” ekler; tamamen mutlu birini baştan çıkarmak neredeyse imkânsızdır. İdeal hedefin seni çeken doğal bir niteliği de olmalıdır; bunun uyandırdığı güçlü duygular hamlelerini daha doğal ve canlı gösterir. Bu bölüm kitabın en açık biçimde kırılgan anları hedef aldığı yerlerden biridir. Kendini korumak için şunu bil: yas, ayrılık ya da yalnızlık döneminde birinin seni “tam da şimdi” yoğun ilgiyle sarması tesadüf olmayabilir. Sağlıklı alternatif, kırılgan birine ilgi duyuyorsan onun zor anını bir fırsat değil, sabır ve saygı gerektiren bir durum olarak görmektir.",
+   "noktalar": [
+    "Kitaba göre: boşluğunu doldurabileceğin, seni egzotik bulan biri",
+    "Hedef çoğu zaman yalnız ya da biraz mutsuz (kitaba göre)",
+    "“Tamamen mutlu insan baştan çıkarılamaz”",
+    "Seni çeken doğal bir nitelik, hamleleri doğal gösterir",
+    "Korunma: kırılgan döneminde gelen ani yoğun ilgiye dikkat"
+   ]
+  },
+  {
+   "baslik": "Valmont ve Tourvel: “Tehlikeli İlişkiler”de ava hazırlık",
+   "metin": "Kitap Laclos'nun 18. yüzyıl romanı “Tehlikeli İlişkiler”den (Dangerous Liaisons) bir sahneyle açılır. 1770'lerin Paris'inde ünlü çapkın Vikont de Valmont, başarılarının kolaylığından ve tekdüzeliğinden sıkılmıştır; ağustosta teyzesinin taşradaki şatosuna gider. Orada kocası uzakta olan, 22 yaşındaki, iffetli ve kocasına bağlılığıyla bilinen Présidente de Tourvel'i görür. Paris ölçülerine göre kıyafetleri kötü, sohbeti esprisizdir; ama Valmont onun kendi çekiciliğinden habersiz oluşundan, sadakada parlayan yüzünden, en küçük övgüde kızarmasından etkilenir. Suç ortağı Merteuil Markizi bu hedefle alay eden bir mektup yazar; bu Valmont'u daha da kışkırtır. Tourvel onun ününü bildiği için mesafeli durur; Valmont kiliseye gidip tövbekâr görünerek bu ünü yalanlamaya çalışır. Sonra bir “test” kurar: yürüyüşte bir hendeğe gelinir, Valmont teyzesini taşıdıktan sonra Tourvel'i bilerek biraz beceriksizce kucaklar ve onun kalbinin hızlandığını, kızardığını hisseder. Bu, bir kadının sınırlarını onun bilgisi dışında yoklamanın edebi örneğidir.",
+   "noktalar": [
+    "Kaynak: Laclos, “Tehlikeli İlişkiler” (1782 romanı; olay 1770'ler)",
+    "Valmont kolay başarılardan sıkılmıştır",
+    "Tourvel: iffetli, doğal, kendi çekiciliğinden habersiz",
+    "Merteuil'ün alaycı mektubu hırsı körükler",
+    "Hendek sahnesi: tepkiyi ölçmek için kurgulanmış bir “test”"
+   ]
+  },
+  {
+   "baslik": "Yorum: Valmont neden “yanlış tip”ten kurtuldu?",
+   "metin": "Greene'e göre Valmont'un sorunu hep aynı, yani yanlış tipi seçmesiydi; bu yüzden baştan çıkarmaları mekanikleşmişti, oysa farklı bir hedef tüm dinamiği değiştirmelidir. Tourvel'i kocası kont olduğu, şık giyindiği ya da başkaları onu istediği için seçmez; onu seçer çünkü Tourvel farkında olmadan onu zaten büyülemiştir: çıplak bir kol, prova edilmemiş bir kahkaha. Yazara göre arzunun gücü sonraki hamleleri daha az hesaplı gösterir ve bu güçlü duygu yavaşça karşı tarafa da bulaşır. Kitap Tourvel'i “mükemmel kurban” yapan başka nitelikleri de sayar: sıkılmıştır, saftır ve hileleri göremez; en önemlisi, kendini baştan çıkarılmaya karşı bağışık sanır. Çoğumuz istenmeyen kayışlara karşı önlem alırız; Tourvel hiç almaz, bu onun Aşil topuğudur. Buradan çıkan koruyucu ders açık: “bana olmaz” düşüncesi insanı en savunmasız hâle getirir. Sınırlarını bilmek ve dile getirmek, güçlü bir savunmadır.",
+   "noktalar": [
+    "Aynı tip hedef = mekanik, sıkıcı baştan çıkarma",
+    "Tourvel onu farkında olmadan “önce” büyülemiştir",
+    "Güçlü arzu, hamleleri daha az hesaplı gösterir",
+    "Kitaba göre: sıkılmış, saf, kendini bağışık sanan",
+    "Aşil topuğu: “bana olmaz” inancı"
+   ]
+  },
+  {
+   "baslik": "Yüzeysel ölçütlerin ötesi: Seni sarsan kişi ve küçük bir gerilim",
+   "metin": "Yazar hayatın yanlış kişileri kovalamakla harcanamayacak kadar kısa olduğunu söyler; hedef seçimi baştan çıkarmanın kurulumudur ve sonrasını belirler. Sıradan biri hedefini yüz hatlarına, ortak müzik zevkine ya da benzer hayat amaçlarına göre seçer; Greene'e göre doğru kişi seni kelimelerle anlatılamayacak biçimde sarsan, etkisi yüzeysel şeylerle ilgili olmayan kişidir. Bu kişide çoğu zaman sende olmayan, belki gizlice kıskandığın bir nitelik vardır: Tourvel'in, Valmont'un çoktan kaybettiği masumiyeti gibi. Kitap biraz gerilimin, hatta karşı tarafın senden hafifçe korkmasının ya da hoşlanmamasının erotik potansiyeli artırdığını iddia eder. Yine de kişi etkine açık değilse bunun hiçbir anlamı yoktur; önce “test et”, açık olduğunu hissedince “av başlasın” der. Kierkegaard'ın Johannes'i günlüğünde, yolda gördüğü kızdan aklında yalnızca yeşil pelerini kaldığını, ama onun bu şehirde yaşadığını bilmenin şimdilik yettiğini, her şeyin “yavaş yudumlarla” tadılacağını yazar; kenar alıntısında Kierkegaard ayrıca baştan çıkarılmaya değer birini bulmayı bir şans sayar ve acele edip nişanlananların ne kazanıp ne kaybettiklerini bilmediklerini yazar. Sağlıklı okumada “sende olmayan nitelik” fikri değerlidir; korku ve hoşnutsuzluğu bir çekim aracı saymak ise değildir.",
+   "noktalar": [
+    "Seçim, baştan çıkarmanın “kurulumu”dur",
+    "Yüz, zevk, ortak hedef = “sıradan” ölçütler (kitaba göre)",
+    "Sende olmayan, gizlice imrendiğin nitelik",
+    "Kitaba göre biraz korku/gerilim çekimi artırır — eleştirel bak",
+    "Önce açıklığı “test et” (Kierkegaard: acele edenler kaybeder)"
+   ]
+  },
+  {
+   "baslik": "Keys: Hedefi tepkilerinden tanımak",
+   "metin": "Greene hayat boyu insanları ikna etmek zorunda olduğumuzu, bazılarının etkimize açık, bazılarının ise kapalı olduğunu söyler; bunu kontrol edilemez bir gizem saymak etkisiz bir tutumdur. Baştan çıkarıcılar ihtimali seçer: kendilerine karşı zaaf belli edenlere yönelir, etkilenmeyecek olanları kendi hâline bırakır; herkesi etkileyemezsin. Kişiyi tanımanın yolu tepkileridir, ama bilinçli tepkilere fazla önem verme: seni bariz biçimde memnun etmeye çalışan biri muhtemelen kibrine oynuyor ve senden bir şey istiyordur. Asıl bakılacak şey bilinçli kontrol dışındaki tepkilerdir: kızarma, bir jestini istemsizce taklit etme (mirroring), alışılmadık bir utangaçlık, hatta ani bir öfke ya da kırgınlık. Kitaba göre bunların hepsi etkine açık birine dokunduğunu gösterir. Bu gözlem dürüst bir ilişkide de işe yarar: karşındakinin ilgisini sözlerinden çok istemsiz sinyallerinden okumak, ama “öfke” ya da çekingenliği de bir “evet” saymamak gerekir.",
+   "noktalar": [
+    "Etkine kapalı olanı bırak; herkes etkilenmez",
+    "Bariz memnun etme çabası = muhtemelen bir beklenti",
+    "İstemsiz sinyaller: kızarma, taklit, utangaçlık, ani öfke",
+    "Kitaba göre bunlar “etkine açıklık” işaretidir",
+    "Uyarı: çekingenlik ya da öfke bir “evet” değildir"
+   ]
+  },
+  {
+   "baslik": "Sende uyandırdığı etki ve “ilk sevene koşma” uyarısı",
+   "metin": "Yazara göre doğru hedefi senin üzerindeki etkisinden de tanırsın: seni tedirgin eder, çocukluk idealine denk gelir, heyecan veren kişisel bir tabuyu temsil eder ya da karşı cinsten olsaydın olacağını hayal ettiğin kişiyi çağrıştırır. Böyle derin bir etki tüm hamlelerini dönüştürür; yüzün ve jestlerin canlanır, enerjin artar, karşı taraf direnince (kitaba göre “iyi bir kurban” direnir) daha yaratıcı olursun. Güçlü arzun hedefe bulaşır ve ona senin üzerinde güç sahibi olduğu gibi tehlikeli bir his verir; ama kitap kontrolün sende kaldığını, iyi baştan çıkarıcının ne zaman frenleneceğini bildiğini söyler. Ardından önemli bir uyarı gelir: seni beğeniyor görünen ilk kişinin kollarına koşma; bu baştan çıkarma değil güvensizliktir. Seni çeken bu ihtiyaç düşük düzeyli bir bağlanma yaratır ve iki tarafın ilgisi de söner. Yazar, daha önce düşünmediğin tiplere bakmayı ve tecrübeli avcılar gibi avı ne kadar kolay yakalandığına göre seçmemeyi önerir. Buradaki sağlıklı ders: ihtiyaçtan değil, gerçek ilgiden seçim yapmak.",
+   "noktalar": [
+    "Seni tedirgin eden, çocukluk idealine ya da bir tabuya dokunan kişi",
+    "Derin etki = daha canlı jest, daha çok enerji",
+    "Kitaba göre kontrolü bırakmadan duyguyu göstermek",
+    "İlk beğenene koşmak = güvensizlik, düşük bağlanma",
+    "Denemediğin tiplere bak; kolaylığa göre seçme"
+   ]
+  },
+  {
+   "baslik": "Kitabın “elverişli” tipleri: mutsuzlar, melankolikler, hayalperestler",
+   "metin": "Greene, mükemmel hedefin kişiye göre değiştiğini söylese de bazı tiplerin “daha tatmin edici” olduğunu iddia eder. Casanova mutsuz ya da yakın zamanda talihsizlik yaşamış genç kadınları severdi; bu onun kurtarıcı rolü arzusuna uyuyordu, ayrıca mutlu insanlara ulaşmak zordur: “bulanık suda balık tutmak kolaydır.” Japon romanı “Genji'nin Hikâyesi”nin kahramanı Genji melankolik havalı bir kadına karşı koyamazdı. Kierkegaard'ın “Baştan Çıkarıcının Günlüğü”nde anlatıcı Johannes'in tek şartı hayal gücüdür; her jestini şiirle saracak bir hayal dünyası kadını seçer. Kadınlar için “erkeksi erkek” (Kleopatra'nın kolayca yönettiği Marcus Antonius gibi) ideal hedef sayılır; yazara göre fazla saldırgan görünen erkek birkaç cilveyle köle edilebilir. Görünüşler de yanıltır: Lola Montez çok tutkulu görünürdü ama sorunlu ve kendine takıntılıydı; içine düşen erkekler aylarca dram yaşadı. Kitaba göre dışa dönükler yerine mesafeli ve utangaç insanlar daha iyi hedeftir, çünkü “durgun sular derin akar.” Korunma açısından bu liste, yas, hayal kırıklığı ya da yalnızlık dönemindeki insanların neden özel olarak hedeflendiğini açıkça gösterir.",
+   "noktalar": [
+    "Casanova: mutsuz ya da talihsizlik yaşamış kadınlar (“bulanık su”)",
+    "Genji: melankolik hava",
+    "Johannes (Kierkegaard): hayal gücü şart",
+    "Kadınlar için “erkeksi erkek” (Antonius) — kitaba göre",
+    "Lola Montez: tutkulu görünüş, sorunlu iç dünya",
+    "Utangaç ve mesafeliler, dışa dönüklerden “daha iyi” (kitaba göre)"
+   ]
+  },
+  {
+   "baslik": "Boş zaman, eksiklik ve bastırılmış zevkler: Mao, Shi Pei Pu, Ming Huang",
+   "metin": "Kitaba göre boş zamanı bol olanlar çok açıktır, çünkü zihinlerinde doldurulacak yer vardır; 16. yüzyıl fahişesi Tullia d'Aragona bu yüzden kariyerli adamlar yerine genç erkekleri seçerdi. İşine gömülmüş insanlardan ise kaçınmak gerekir. Kenar alıntısındaki Ovidius da boş zamanı aşkın besini sayar ve Aegisthus'un sırf aylak ve sıkılmış olduğu için zina ettiğini yazar. Freud'a göre baştan çıkarma ebeveynle ilişkide başlar; hepimiz baştan çıkarılmak, rutinlerimizden koparılmak isteriz ve en çok bizde olmayan bir şeye sahip birine çekiliriz. Jiang Qing (sonraki Madame Mao), 1937'de herkesin erkek gibi giyindiği dağ kampında Mao'ya eksik olan rengi getirdi ve ona kendisini komünizm konusunda eğitme fırsatı vererek “Pygmalion kompleksine” oynadı; kitaba göre asıl kontrol onun elindeydi. En büyük eksiklik heyecan ve maceradır: 1964'te kadın rollerinde ünlü Çinli oyuncu Shi Pei Pu, macera arayan genç Fransız diplomat Bouriscout'yu kendini erkek gibi yaşamaya zorlanmış bir kadın olarak tanıtıp yıllarca süren bir ilişkiye ve sonunda casusluğa sürükledi. VIII. yüzyıl imparatoru Ming Huang ise sadeliğiyle bilinirken, oğlunun metresi Yang Kuei-fei'yi gölde yıkanırken görünce onun kölesi oldu. Shi Pei Pu örneği bu stratejinin en karanlık ucunu, yani düpedüz yalana dayalı bir sömürüyü gösterir.",
+   "noktalar": [
+    "Boş zamanı bol = zihninde yer var (Tullia d'Aragona)",
+    "Freud: baştan çıkarma ebeveynle başlar",
+    "Jiang Qing–Mao: eksik olan renk + Pygmalion kompleksi",
+    "Shi Pei Pu–Bouriscout: macera açlığı, yalan ve casusluk",
+    "Ming Huang: bastırılmış zevk sonradan patlar"
+   ]
+  },
+  {
+   "baslik": "Siyasette doğru kitle, Sembol: Büyük Av, Tersine çevirme: yok",
+   "metin": "Greene doğru hedef seçiminin siyasette de aynı önemde olduğunu söyler: kitle baştan çıkarıcıları halka tam da eksik olanı sunar. Napolyon iktidara geldiğinde Fransızların gururu Devrim'in kanlı sonrasıyla ezilmişti; o onlara zafer ve fetih sundu. Kennedy, Amerikalıların Eisenhower yıllarının boğucu rahatlığından sıkıldığını fark etti ve macera ile risk vaat etti; cazibesini de en açık gruba, genç kuşağa göre ayarladı. Yazara göre herkes etkilenmez ama ihtiyacı olan bir inananlar grubu bulursan seni her koşulda destekler. Bölümün simgesi “Büyük Av”dır: aslanlar tehlikelidir, leoparlar zeki ve hızlıdır; tuzağa geri geri giren tavşanlarla vakit kaybetme, çünkü meydan okuma zevktir. Tersine çevirme kısmı tek cümledir: tersi yoktur; sana kapalı ya da istediğin kovalamacayı sunamayacak birini baştan çıkarmaya çalışmaktan kazanç çıkmaz. Bu son cümle sağlıklı bir ilkeye de çevrilebilir: ilgi göstermeyen birini ikna etmeye uğraşma, onun “hayır”ı tam bir cevaptır.",
+   "noktalar": [
+    "Napolyon: ezik gurura zafer ve fetih",
+    "Kennedy: sıkılmış topluma macera; hedef kitle gençler",
+    "Simge: Büyük Av — aslan, leopar; tavşanlarla uğraşma",
+    "Tersine çevirme: yok (kapalı kişiyle uğraşma)",
+    "Sağlıklı karşılığı: “hayır” tam bir cevaptır"
+   ]
+  }
+ ],
+ "puf": [
+  "Birine ilgi duyduğunda acele etme; tanışmayı zamana yaymak hem sana hem ona düşünme alanı bırakır.",
+  "İlgiyi sözlerden çok istemsiz sinyallerde ara (kızarma, jest taklidi, gülümseme); ama çekingenliği ya da öfkeyi asla “evet” sayma.",
+  "Seni beğenen ilk kişiye sırf yalnız kalmamak için bağlanma; ihtiyaçtan kurulan ilişki kitaba göre de çabuk söner.",
+  "Hep aynı tip insana yöneliyorsan bir dur: kitaptaki Valmont gibi tekdüzeliğe saplanmış olabilirsin.",
+  "Seni gerçekten sarsan kişide sende olmayan bir nitelik vardır; bunu bir hedef değil, öğrenebileceğin bir şey olarak gör.",
+  "Yas, ayrılık ya da iş kaybı sonrası biri seni birden yoğun ilgiyle sarıyorsa yavaşla; bu dönemde karar vermek için zaman tanı.",
+  "“Bana olmaz” deme; kendi zaaflarını bilmek ve sınırlarını açıkça söylemek en sağlam korumadır.",
+  "Biri sınırlarını yoklayan küçük “testler” kuruyorsa (bilerek yakınlaşma, tepkini ölçme) bunu fark et ve adını koy.",
+  "Çok meşgul biriyle tanışıyorsan, zihninde yer açılmasını bekle; baskı yapmak yerine uygun zamanı sor.",
+  "Utangaç ve mesafeli insanları hemen ilgisiz sayma; çoğu zaman sadece yavaş açılırlar.",
+  "Biri sana kapalıysa ikna etmeye uğraşma; kitabın kendi “tersine çevirme” kısmı da bunun boşuna olduğunu söyler.",
+  "Bir kişi ya da lider sana “tam da eksik olanı” vaat ediyorsa, vaadin içeriğini ve gerçekliğini ayrıca sorgula."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın yeni ayrılmış ve çok kırılgan. Ortak tanıdığınız biri sana, “Şimdi tam zamanı, şu an her ilgiye açık” diyor.",
+   "soru": "Bölümü okuyan biri olarak en sağlıklı tutum hangisi?",
+   "secenekler": [
+    "Onu daha da yalnız hissettirip tek desteği sen olmak",
+    "Fırsat saymadan destek olmak, ilgiyi onun isteğine göre sonraya bırakmak",
+    "Kitaptaki “bulanık suda balık tut” öğüdüne uyup hemen ve yoğun biçimde yakınlaşmak",
+    "Kırılganlığının geçmesini beklemeden ona ilan-ı aşk etmek"
+   ],
+   "aciklama": "Kitap mutsuz ve yalnız insanları “kolay hedef” sayar; bu, kırılgan anı sömürmektir. Sağlıklı olan, desteği şarta bağlamamak ve ilgiyi kişi toparlandığında, onun isteğine göre gündeme getirmektir."
+  },
+  {
+   "durum": "Bir partide tanıştığın kişi sohbette hafifçe kızarıyor, ama iki kez “biraz yorgunum, kalkacağım” diyor.",
+   "soru": "İstemsiz sinyallerle sözlü sinyal çelişirken ne yaparsın?",
+   "secenekler": [
+    "Onu yorgunluğunu unutturacak bir oyunla ikna etmeye çalışmak",
+    "Kızarmayı gizli bir “evet” sayıp biraz daha oturması için ısrar etmek",
+    "Sözlü sinyale uyup sohbeti nazikçe kapatmak, iletişimi ona bırakmak",
+    "Ertesi gün haber vermeden evinin ya da işinin yakınında “tesadüfen” bitmek"
+   ],
+   "aciklama": "Kitap istemsiz tepkileri “açıklık” işareti sayar; ama açık bir sözlü sinyal her zaman önce gelir. Kızarma rıza değildir; kişinin gitmek istediğini söylemesi yeterli bir cevaptır."
+  },
+  {
+   "durum": "Son üç ilişkin de birbirinin kopyası gibiydi: aynı tip, aynı başlangıç, aynı sıkıcı son.",
+   "soru": "Valmont örneğinden çıkan en yapıcı ders hangisi?",
+   "secenekler": [
+    "Daha zor elde edilen birini sırf meydan okuma için hedeflemek",
+    "İlişkilerde sıkılmanın kaçınılmaz olduğunu kabullenip devam etmek",
+    "Bir sonraki kişiyi bilerek huzursuz edip ilişkiyi heyecanlı tutmak",
+    "Hep aynı tipe yöneldiğini fark edip bunun nedenini sorgulamak"
+   ],
+   "aciklama": "Greene'e göre Valmont'un sorunu hep yanlış tipi seçmesiydi. Bunu kendi seçim kalıplarını fark etmek için kullanmak yapıcıdır; birini “av” olarak kovalamak ya da huzursuz etmek ise değildir."
+  },
+  {
+   "durum": "Kendini çok mantıklı ve “aşka kapılmayacak” biri olarak görüyorsun; yeni tanıştığın kişi tam da bu yüzden seni eğlenceli bir meydan okuma sayıyor.",
+   "soru": "Tourvel'in Aşil topuğundan ne öğrenebilirsin?",
+   "secenekler": [
+    "Bağışık olduğunu sanmak yerine sınırlarını bilip söylemek",
+    "Karşı tarafın her hamlesine ondan daha hesaplı karşılık vermek",
+    "Duygularını tamamen bastırıp kimseyle yakınlaşmamak",
+    "Yanlış anlaşılmamak için kimseyle yalnız kalmamaya yemin etmek"
+   ],
+   "aciklama": "Kitaba göre Tourvel'i savunmasız kılan, hiçbir önlem almamasıydı. Kendini “kapalı” sanmak değil, zaaflarını bilmek ve sınır koymak korur."
+  },
+  {
+   "durum": "Uzun süredir yalnızsın ve seni beğendiğini belli eden ilk kişiye hemen “sevgili” demek istiyorsun, aslında ona pek ilgi duymuyorsun.",
+   "soru": "Bölümdeki “ilk sevene koşma” uyarısının sağlıklı yorumu nedir?",
+   "secenekler": [
+    "Kendini değerli göstermek için onu uzun süre bekletmek",
+    "İhtiyaç değil gerçek ilgi temelinde seçmek, acele etmemek",
+    "Beğenilmeyi zayıflık sayıp kişiyi kasıtlı olarak reddetmek",
+    "İlgisini kullanıp sonra daha “değerli” birine geçmek"
+   ],
+   "aciklama": "Kitap bu kaçışı güvensizlik sayar ve düşük düzeyli bir bağ yarattığını söyler. Doğru ders, yalnızlıktan değil gerçek ilgiden seçim yapmaktır; karşı tarafı araç olarak kullanmak değil."
+  },
+  {
+   "durum": "Bir iş yerinde tanıştığın kişi çok yoğun çalışıyor ve iki kez buluşmayı erteledi.",
+   "soru": "Kitabın “meşgul insanlar” gözlemini saygılı biçimde nasıl uygularsın?",
+   "secenekler": [
+    "Uygun zamanı sorup baskı yapmadan topu ona bırakmak",
+    "İşini aksatacak kadar sık mesaj atıp dikkatini çekmek",
+    "Çalıştığı yere habersiz gidip sürpriz yapmak",
+    "Ona hayatının sıkıcı olduğunu hissettirip boşluk açmak"
+   ],
+   "aciklama": "Kitaba göre meşgul zihinde yer azdır. Saygılı karşılığı onun zamanına uyum sağlamak ve seçimi ona bırakmaktır; boşluk yaratmaya çalışmak manipülasyondur."
+  },
+  {
+   "durum": "Bir siyasetçi, kitlenin “eksik” hissettiği şeyi (gurur, macera) çok etkili sözlerle vaat ediyor; somut bir plan ise yok.",
+   "soru": "Napolyon ve Kennedy örneklerini bilmek sana nasıl yardım eder?",
+   "secenekler": [
+    "Bütün siyasetçilerin aynı olduğunu düşünüp ilgiyi kesmek",
+    "Vaat duygusal olarak doğru geldiği için onu hemen ve koşulsuz desteklemek",
+    "Eksikliğe hitap eden vaadi tanıyıp içeriğini sorgulamak",
+    "Sadece genç kuşağa hitap eden adayları dinlemek"
+   ],
+   "aciklama": "Kitap kitle baştan çıkarıcılarının halka tam da eksik olanı sunduğunu söyler. Bunu bilmek, duygusal çekimi fark edip vaadin gerçekliğini ayrıca değerlendirmeni sağlar."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre insanların baştan çıkarma girişimleri genellikle neden kısa sürer?",
+   "secenekler": [
+    "Karşı taraf her zaman ilk hamleye derin bir kuşkuyla ve mesafeyle baktığı için",
+    "İlk buluşmada niyetimizi yeterince açık söylemediğimiz için",
+    "Yeterince göz alıcı giyinmediğimiz ve dikkat çekmediğimiz için",
+    "Kendimize odaklanıp ardından bencil ya da sıradan davrandığımız için"
+   ],
+   "aciklama": "Greene, iyi bir jestin ardından aceleci, bencil ya da küçük bir davranışın büyüyü bozduğunu ve girişimlerin bu yüzden etki yaratacak kadar uzun sürmediğini söyler."
+  },
+  {
+   "soru": "Kısım 2'deki dört evrenin doğru sırası hangisidir?",
+   "secenekler": [
+    "Düşündürmek, bilinçaltına inmek, fiziksel teslimiyet, duygulara erişmek",
+    "Bilinçaltına inmek, düşündürmek, duygulara erişmek, fiziksel teslimiyet",
+    "Düşündürmek, duygulara erişmek, bilinçaltına inmek, fiziksel teslimiyet",
+    "Duygulara erişmek, düşündürmek, fiziksel teslimiyet, bilinçaltına inmek"
+   ],
+   "aciklama": "Evreler: kurbanın seni düşünmesini sağlamak; zevk ve kafa karışıklığıyla duygulara erişmek; bilinçaltına inmek; fiziksel teslimiyet."
+  },
+  {
+   "soru": "Greene baştan çıkarma sürecini hangi tür bir olaya benzetir?",
+   "secenekler": [
+    "Bir inisiyasyon (erginlenme) ritüeline",
+    "Tanıklı bir mahkeme duruşmasına",
+    "Bir tiyatro oyununun provasına",
+    "Uzun soluklu bir satranç turnuvasına"
+   ],
+   "aciklama": "Kitaba göre süreç, kişiyi alışkanlıklarından koparan, ona yeni deneyimler yaşatan ve sınavlardan geçiren bir inisiyasyon ritüeline benzer."
+  },
+  {
+   "soru": "Kitaba göre Kısım 2'deki taktikler sosyal ve siyasi alana nasıl uygulanır?",
+   "secenekler": [
+    "Evre 4'teki cinsel bileşen hariç aynen uygulanır",
+    "Hiçbiri uygulanamaz; sadece romantik ilişkiler içindir",
+    "Yalnızca Evre 3 ve Evre 4 uygulanabilir",
+    "Yalnızca Evre 1'deki taktikler uygulanabilir"
+   ],
+   "aciklama": "Yazar taktiklerin sosyal ve siyasi baştan çıkarmalara da, Evre 4'teki cinsel bileşen dışında, eşit derecede uygulanabileceğini söyler."
+  },
+  {
+   "soru": "Kısmın kapanış öğüdüne göre sonuca koşmak ve doğaçlama yapmak nedir?",
+   "secenekler": [
+    "Cesaretin ve kararlılığın en iyi göstergesi",
+    "Karşı tarafı şaşırtmanın en doğal biçimi",
+    "Baştan çıkarıcı değil, bencilce bir davranış",
+    "Yalnızca deneyimli baştan çıkarıcılara uygun bir yol"
+   ],
+   "aciklama": "Greene, gündelik hayatta her şeyin aceleyle ve doğaçlamayla yapıldığını, farklı bir şey sunmak için sürece saygı gösterip zaman tanımak gerektiğini söyler."
+  },
+  {
+   "soru": "Evre 1'e girişe göre dirençli ya da zor kişiler için hangi yaklaşım önerilir?",
+   "secenekler": [
+    "Karşı konulmaz bir macerayı hemen vaat etmek",
+    "Başkalarının kapıştığı biri gibi görünmek",
+    "Önce dostluk kurup yavaşça, dolaylı ilerlemek",
+    "Gizemli bir varlıkla onları hemen büyülemek"
+   ],
+   "aciklama": "Dirençliler için Adım 2 (sahte güven, dolaylı yaklaşım) önerilir; sıkılmış ve ulaşılması kolay olanlar için Adım 3 ve 4'teki dramatik yollar."
+  },
+  {
+   "soru": "Kitaba göre arzudan önce genellikle hangi duygu gelir?",
+   "secenekler": [
+    "Ortak bir amaç için birlikte çalışma isteği",
+    "Karşı tarafa duyulan derin bir güven",
+    "Uzun bir dostluğun getirdiği rahatlık",
+    "İçte bir şeyin eksik olduğu boşluk hissi"
+   ],
+   "aciklama": "Evre 1 girişi, arzunun içte bir şeyin eksik olduğu ve doldurulması gerektiği duygusuyla öncelendiğini söyler; Adım 5 bunu kasıtlı yaratmayı önerir."
+  },
+  {
+   "soru": "Valmont neden taşradaki şatoya gitti?",
+   "secenekler": [
+    "Merteuil Markizi onu Tourvel'i baştan çıkarması için özellikle oraya gönderdiği için",
+    "Teyzesi hastalanıp onu yanına çağırdığı için",
+    "Başarılarının kolaylığından ve tekdüzeliğinden sıkıldığı için",
+    "Paris'te bir skandaldan kaçmak zorunda kaldığı için"
+   ],
+   "aciklama": "Valmont'un başarıları fazla kolay ve tekrarlı hâle gelmişti; ağustosta mola vermek için teyzesinin şatosuna gitti. Tourvel'i orada gördü."
+  },
+  {
+   "soru": "Hendek sahnesi Valmont'a ne gösterdi?",
+   "secenekler": [
+    "Tourvel'in kocasına duyduğu sadakatin aslında sahte olduğunu",
+    "Teyzesinin bu yakınlaşmayı onayladığını",
+    "Tourvel'in onun ününden haberdar olmadığını",
+    "Tourvel'in ona fiziksel olarak savunmasız olduğunu"
+   ],
+   "aciklama": "Valmont onu bilerek biraz beceriksizce taşıdı, kalbinin hızlandığını ve kızardığını hissetti; kitaba göre bu, baştan çıkarmanın mümkün olduğunun işaretiydi."
+  },
+  {
+   "soru": "Kitaba göre Tourvel'in “Aşil topuğu” neydi?",
+   "secenekler": [
+    "Paris modasını hiç takip etmeyen kötü kıyafetleri",
+    "Baştan çıkarılmaya bağışık olduğunu sanması",
+    "Kocasının uzun süre evden uzak olması",
+    "Valmont'un ününden hiç haberinin olmaması"
+   ],
+   "aciklama": "Greene, çoğumuzun istenmeyen kayışlara karşı önlem aldığını, Tourvel'in ise kendini bağışık sandığı için hiç önlem almadığını söyler."
+  },
+  {
+   "soru": "Greene'e göre bir hedefin etkine açık olduğunu en iyi ne gösterir?",
+   "secenekler": [
+    "Telefon numarasını hemen vermesi",
+    "Sana yaptığı sık ve abartılı iltifatlar",
+    "Seni memnun etmeye yönelik bariz, sürekli çabaları",
+    "Kızarma, istemsiz taklit gibi tepkiler"
+   ],
+   "aciklama": "Kitap bilinçli tepkilere fazla güvenilmemesini, çünkü bariz memnun etme çabasının bir beklentiyi gizleyebileceğini söyler; istemsiz tepkiler daha anlamlıdır."
+  },
+  {
+   "soru": "Kitaba göre seni beğeniyor görünen ilk kişiye koşmak neyi gösterir?",
+   "secenekler": [
+    "Güvensizliği; zayıf bir bağlanma doğurur",
+    "Cesareti; fırsatı kaçırmadığını gösterir",
+    "Özgüveni; karşı tarafa ne kadar değer verdiğini kanıtlar",
+    "Olgunluğu; oyun oynamadığını gösterir"
+   ],
+   "aciklama": "Yazar bunun baştan çıkarma değil güvensizlik olduğunu, ihtiyaçtan doğan bağın iki tarafta da ilgiyi söndürdüğünü söyler."
+  },
+  {
+   "soru": "Kierkegaard'ın “Baştan Çıkarıcının Günlüğü”ndeki Johannes'in hedefinde aradığı ana nitelik nedir?",
+   "secenekler": [
+    "Soylu bir aile",
+    "Hayal gücü",
+    "Melankoli",
+    "Utangaçlık"
+   ],
+   "aciklama": "Johannes, her jestini şiirle saracak bir hayal dünyası kadınını seçer; kitaba göre hayal gücü olmayan biri de mutlu biri kadar zor baştan çıkarılır."
+  },
+  {
+   "soru": "Lola Montez örneği hangi uyarıyı somutlaştırır?",
+   "secenekler": [
+    "Yaşça büyük kadınlar genç erkekleri tercih eder",
+    "Çok tutkulu görünen kişi güvensiz ve kendine dönük olabilir",
+    "Ünlü fahişeler en kolay baştan çıkarılan insanlardır",
+    "Utangaç ve mesafeli insanlar aslında en tehlikeli hedeflerdir"
+   ],
+   "aciklama": "Montez çok heyecanlı görünürdü ama sorunlu ve kendine takıntılıydı; erkekler bunu fark ettiğinde aylarca süren dramdan kurtulamıyordu."
+  },
+  {
+   "soru": "Tullia d'Aragona neden genç erkekleri tercih ederdi (kitaba göre)?",
+   "secenekler": [
+    "Onun kötü ününden habersiz oldukları için",
+    "Daha zengin ve cömert oldukları için",
+    "Daha kolay evlenmeye razı oldukları için",
+    "Kariyerlilerden daha aylak oldukları için"
+   ],
+   "aciklama": "Kitaba göre boş zamanı bol olanların zihninde doldurulacak yer vardır; genç erkekler kariyer sahibi adamlardan daha aylaktı."
+  },
+  {
+   "soru": "Jiang Qing, Mao'nun hangi kompleksine oynadı?",
+   "secenekler": [
+    "Pygmalion kompleksi: birini yeniden yaratmak",
+    "Narsisizm: kendi imgesine hayranlık",
+    "Oidipus kompleksi: anneye duyulan bağlılık",
+    "Kurtarıcı kompleksi: zor durumdaki birini kurtarma isteği"
+   ],
+   "aciklama": "Kitaba göre Jiang Qing, Mao'nun onu komünizm konusunda eğitmesine izin vererek bir kişiyi yönetme ve yeniden yaratma arzusuna, yani Pygmalion kompleksine oynadı."
+  },
+  {
+   "soru": "Shi Pei Pu, Bouriscout'nun hangi zaafını kullandı?",
+   "secenekler": [
+    "Siyasi görüşlerine olan bağlılığını",
+    "Para ve kariyer hırsını",
+    "Macera arayışını ve can sıkıntısını",
+    "Fransa'daki ailesine duyduğu özlemi"
+   ],
+   "aciklama": "Bouriscout Çin'e macera aramaya gelmiş ama halkla teması az olduğu için hayal kırıklığına uğramıştı; Shi Pei Pu bu sıkıntıyı ve hoşnutsuzluğu kullandı."
+  },
+  {
+   "soru": "Kennedy'nin cazibesini en çok ayarladığı grup hangisiydi?",
+   "secenekler": [
+    "Ülkenin genç kuşağı",
+    "Kırsal kesim çiftçileri",
+    "Doğu Yakası aristokratları",
+    "Savaş gazileri"
+   ],
+   "aciklama": "Kitaba göre Kennedy, Eisenhower yıllarının rahatlığından sıkılan Amerikalılara macera sundu ve çekiciliğini en açık gruba, genç kuşağa göre biçimlendirdi."
+  },
+  {
+   "soru": "Adım 1'in simgesi nedir?",
+   "secenekler": [
+    "Örümcek Ağı",
+    "Büyük Av",
+    "Tiyatro Perdesi",
+    "Avcının Aynası"
+   ],
+   "aciklama": "Simge Büyük Av'dır: tehlikeli aslanlar ve hızlı leoparlar; tuzağa kendiliğinden giren tavşanlarla vakit kaybetme. Diğerleri Adım 2, 3 ve 7'nin simgeleridir."
+  },
+  {
+   "soru": "Adım 1'in “tersine çevirme” (Reversal) kısmı ne söyler?",
+   "secenekler": [
+    "Bazen mutlu insanlar daha kolay baştan çıkarılır",
+    "Tersi yoktur; kapalı biriyle uğraşmak tamamen boşunadır",
+    "Kalabalık bir grubu hedeflemek tek kişiden iyidir",
+    "Bazen hedef seçmeden doğaçlama yapmak çok daha iyi sonuç verir"
+   ],
+   "aciklama": "Kitap bu adımda olası bir tersine çevirme olmadığını, kapalı ya da istenen kovalamacayı sunamayacak birini baştan çıkarmaya çalışmanın boşuna olduğunu söyler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kısım 2'nin temel tezi",
+   "arka": "Baştan çıkarma zamana yayılan bir süreçtir; ne kadar yavaş gidersen o kadar derine işlersin (kitaba göre)."
+  },
+  {
+   "on": "Dört evre",
+   "arka": "1) Seni düşünmesini sağla 2) Zevk ve kafa karışıklığıyla duygularına eriş 3) Bilinçaltına in 4) Fiziksel teslimiyet."
+  },
+  {
+   "on": "Süreç neye benzetilir?",
+   "arka": "Bir inisiyasyon ritüeline: alışkanlıklardan koparma, yeni deneyimler, sınavlar."
+  },
+  {
+   "on": "Kısım 2'nin kapanış öğüdü",
+   "arka": "Sonuca koşma, doğaçlama yapma; bu baştan çıkarıcı değil bencilcedir."
+  },
+  {
+   "on": "Evre 1'in adı ve amacı",
+   "arka": "Ayırma (Separation): kişiyi kapalı gündelik dünyasından ayırıp zihnini seninle doldurmak."
+  },
+  {
+   "on": "Evre 1'in sekiz adımı",
+   "arka": "1 Doğru hedef · 2 Dolaylı yaklaşım · 3 Karışık sinyaller · 4 Arzu nesnesi · 5 Kaygı ve hoşnutsuzluk · 6 İma · 7 Ruhuna gir · 8 Ayartma."
+  },
+  {
+   "on": "Adım 1'de “doğru hedef” (kitaba göre)",
+   "arka": "Boşluğunu doldurabileceğin, sende egzotik bir şey gören, çoğu zaman yalnız ya da biraz mutsuz biri."
+  },
+  {
+   "on": "“Tamamen mutlu insan…”",
+   "arka": "…neredeyse baştan çıkarılamaz (Greene). Korunma notu: kırılgan dönemde ani yoğun ilgiye dikkat."
+  },
+  {
+   "on": "Valmont ve Tourvel",
+   "arka": "Laclos, “Tehlikeli İlişkiler”: kolay zaferlerden sıkılan çapkın, iffetli Présidente'i hedefler."
+  },
+  {
+   "on": "Hendek sahnesi",
+   "arka": "Valmont, Tourvel'i bilerek beceriksizce taşır; kalp atışı ve kızarma ona “test”in sonucunu verir."
+  },
+  {
+   "on": "Tourvel'in Aşil topuğu",
+   "arka": "Kendini baştan çıkarılmaya karşı bağışık sanması; bu yüzden hiç önlem almaz."
+  },
+  {
+   "on": "Valmont'un asıl sorunu",
+   "arka": "Hep aynı, yanlış tipi seçmesi; baştan çıkarmaları mekanikleşmişti."
+  },
+  {
+   "on": "Açıklığın istemsiz işaretleri",
+   "arka": "Kızarma, jest taklidi (mirroring), alışılmadık utangaçlık, ani öfke ya da kırgınlık (kitaba göre)."
+  },
+  {
+   "on": "Bariz memnun etme çabası",
+   "arka": "Kitaba göre muhtemelen kibrine oynuyor ve senden bir şey istiyordur."
+  },
+  {
+   "on": "İlk sevene koşmak",
+   "arka": "Baştan çıkarma değil güvensizlik; düşük düzeyli bağlanma, iki tarafta da sönen ilgi."
+  },
+  {
+   "on": "Casanova'nın tercih ettiği tip",
+   "arka": "Mutsuz ya da yakın zamanda talihsizlik yaşamış genç kadınlar; “bulanık suda balık tutmak kolay”."
+  },
+  {
+   "on": "Johannes'in şartı",
+   "arka": "Hayal gücü: her jestini şiirle saracak bir kadın (Kierkegaard, Baştan Çıkarıcının Günlüğü)."
+  },
+  {
+   "on": "Lola Montez uyarısı",
+   "arka": "Volkan gibi tutkulu görünen kişi çoğu zaman güvensizlik ve kendine dönüklük gizler."
+  },
+  {
+   "on": "Durgun sular",
+   "arka": "Kitaba göre mesafeli ve utangaç insanlar dışa dönüklerden daha iyi hedeftir; “durgun sular derin akar”."
+  },
+  {
+   "on": "Boş zaman (Ovidius)",
+   "arka": "Aşkın besini; Aegisthus aylak ve sıkkın olduğu için zinaya düştü. Meşgul insanlarda yer azdır."
+  },
+  {
+   "on": "Jiang Qing ve Mao",
+   "arka": "Sade kampta eksik olan rengi getirdi; onu eğitme fırsatıyla Pygmalion kompleksine oynadı."
+  },
+  {
+   "on": "Shi Pei Pu ve Bouriscout",
+   "arka": "Kadın olduğunu söyleyen oyuncu, macera arayan diplomatı yıllarca süren ilişkiye ve casusluğa sürükledi."
+  },
+  {
+   "on": "Ming Huang",
+   "arka": "Sadelikle bilinen imparator, Yang Kuei-fei'yi gölde görünce onun kölesi oldu: bastırılmış zevk."
+  },
+  {
+   "on": "Siyasette doğru hedef",
+   "arka": "Napolyon: ezik Fransa'ya zafer. Kennedy: sıkılmış Amerika'ya macera, hedef kitle gençler."
+  },
+  {
+   "on": "Simge: Büyük Av",
+   "arka": "Aslan ve leopar; tuzağa geri geri giren tavşanlarla vakit kaybetme. Meydan okuma zevktir."
+  },
+  {
+   "on": "Her taktik bir sonrakini hazırlar",
+   "arka": "Kitaba göre her taktik bir sonrakini kurar ve giderek daha cüretkâr hamlelere zemin açar. Korunma: tırmanan küçük sınır ihlallerini erken fark et."
+  },
+  {
+   "on": "Stendhal ve Baudelaire (kenar alıntıları)",
+   "arka": "Stendhal: Don Juan'ın aşkı av zevkine benzer, sürekli yeni uyarı ister. Baudelaire: zevki veren nesnenin niteliği değil, iştahın enerjisidir."
+  },
+  {
+   "on": "Kshemendra ve Hint aşk metinleri",
+   "arka": "Kenar alıntıları “kolay kazanılacak” kişileri listeler (kocasından nefret eden, kibirli, kıskanç, kocası hep seyahatte olan kadın vb.): kırılganlığı hedef alan bakışın eski örnekleri."
+  },
+  {
+   "on": "“Yang yükselince Yin doğar”",
+   "arka": "Çin atasözü (Hibbert): ömrünü gündelik işe adamış birinde duygusal yan sonradan hakkını ister; Ming Huang ve Yang Kuei-fei."
+  },
+  {
+   "on": "Adım 1 — Tersine çevirme",
+   "arka": "Yoktur: sana kapalı birini baştan çıkarmaya çalışmaktan kazanç çıkmaz. Sağlıklı karşılığı: “hayır”a saygı."
+  }
+ ],
+ "gorsel_sorular": []
+}

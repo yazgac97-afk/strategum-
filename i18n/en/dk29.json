@@ -1,0 +1,594 @@
+{
+ "id": "dk29",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Taming Intuitive Predictions",
+ "alt": "Nonregressive intuitions, intensity matching, and the four steps for correcting a prediction toward the mean",
+ "ozet": "Intuitive predictions are as extreme as the evidence they rest on; they ignore the predictive power of the evidence and regression to the mean. Kahneman shows this substitution with the example of Julie and with officers’ predictions in the Israeli army, then proposes a four-step correction that keeps the intuition but moderates it. The chapter discusses when extreme predictions can be defended and, through the example of Kim and Jane, the value of thinking about how much we know.",
+ "dersler": [
+  {
+   "baslik": "Life is full of forecasts: skilled intuitions and heuristic intuitions",
+   "metin": "Life constantly gives us occasions to forecast: economists forecast inflation and unemployment, financial analysts earnings, military experts casualties, venture capitalists profitability, publishers and producers audiences, contractors the time needed to complete projects, chefs the demand for dishes on their menu, engineers the amount of concrete needed for a building, fireground commanders the number of trucks needed to put out a fire. In private life, too, we forecast our spouse’s reaction to a proposed move or our own adjustment to a new job. Some predictions, such as engineers’, rely largely on look-up tables, precise calculations and explicit analyses of outcomes observed on similar occasions. Others involve intuition and System 1, in two main varieties. Some intuitions draw on skill and expertise acquired by repeated experience: the rapid, automatic judgments of chess masters, fireground commanders and physicians that Gary Klein has described in “Sources of Power” and elsewhere are of this kind; a solution comes to mind quickly because familiar cues are recognized. Other intuitions, which are sometimes subjectively indistinguishable from these, arise from heuristics that substitute an easy question for the harder one that was asked. Intuitive judgments can be made with high confidence even when they are based on nonregressive assessments of weak evidence. Of course, many judgments, especially in the professional domain, are influenced by a combination of analysis and intuition.",
+   "noktalar": [
+    "Examples of forecasts: inflation, earnings, casualties, audiences, project duration, amount of concrete…",
+    "Some forecasts rely on tables and calculation (engineers)",
+    "Skilled intuition: Gary Klein (chess master, fireground commander, physician)",
+    "Heuristic intuition: an easy question in place of a hard one",
+    "The two kinds of intuition may be subjectively indistinguishable"
+   ]
+  },
+  {
+   "baslik": "Julie: a girl who read fluently at four, and her GPA",
+   "metin": "Julie is currently a senior in a state university. She read fluently when she was four years old. What is her grade point average (GPA)? People familiar with the American educational scene quickly come up with a number, often in the vicinity of 3.7 or 3.8. How does this happen? Several System 1 operations are involved. First, a causal link is sought between the evidence (Julie’s reading) and the target of the prediction (her GPA); the link can be indirect: early reading and a high GPA are both indications of academic talent. A link is necessary: System 2 would probably reject as irrelevant a report that Julie won a fly-fishing competition or excelled at weight lifting in high school. The process is effectively dichotomous: we can reject information as irrelevant or false, but adjusting for smaller weaknesses in the evidence is not something System 1 can do. As a result, intuitive predictions are almost completely insensitive to the actual predictive quality of the evidence. Once a link is found, WYSIATI applies: associative memory quickly and automatically constructs the best possible story from the information available.",
+   "noktalar": [
+    "Julie read fluently at four → estimates of 3.7–3.8",
+    "Step: a causal link between evidence and target is sought",
+    "Irrelevant information (fly fishing, weight lifting) is rejected; the process is dichotomous",
+    "Small weaknesses in the evidence cannot be adjusted for",
+    "Intuitive prediction is almost insensitive to the predictive power of the evidence"
+   ]
+  },
+  {
+   "baslik": "Norms, substitution and intensity matching",
+   "metin": "Next, the evidence is evaluated in relation to a relevant norm: how precocious is a child who reads fluently at age four? What relative rank or percentile corresponds to this achievement? The group to which the child is compared (the reference group) is not fully specified, but this is also the rule in normal speech: if someone graduating from college is described as “quite clever,” you rarely need to ask, “When you say ‘quite clever,’ which reference group do you have in mind?” The next step involves substitution and intensity matching: the evaluation of the flimsy evidence of cognitive ability in childhood is substituted as the answer to the question about college GPA. Julie is assigned the same percentile for her GPA as for her early reading. Because the question requires the answer to be on the GPA scale, another intensity-matching operation is needed: from a general impression of Julie’s academic achievements to the GPA that matches the evidence of her talent. The final step is a translation. Intensity matching yields predictions that are as extreme as the evidence on which they are based, and people give the same answer to two quite different questions: “What is Julie’s percentile score on reading precocity?” and “What is Julie’s percentile score on GPA?” The author stresses that although he listed these operations as an orderly sequence of steps, the spread of activation in associative memory does not work this way: you should imagine a spreading activation, prompted by the evidence and the question, that feeds back upon itself and eventually settles on the most coherent solution possible.",
+   "noktalar": [
+    "The evidence is evaluated against a norm (a reference group)",
+    "Substitution: the evaluation of early reading becomes the answer about GPA",
+    "Intensity matching: the same percentile is carried across two different scales",
+    "Result: the prediction is as extreme as the evidence",
+    "In reality it is not step by step; spreading activation settles on a coherent solution"
+   ]
+  },
+  {
+   "baslik": "The five-adjective experiment: prediction came out identical to evaluation",
+   "metin": "In one experiment, Kahneman and Amos asked participants to judge descriptions of eight college freshmen, allegedly written by a counselor on the basis of entrance interviews. Each description consisted of five adjectives, for example: intelligent, self-confident, well-read, hardworking, inquisitive. Some participants were asked two questions: How much does this description impress you with respect to academic ability? What percentage of descriptions of freshmen do you believe would impress you more? These questions require you to compare the description with your norm for counselors’ descriptions of students; the very existence of such a norm is remarkable. You have a fairly clear sense of how much enthusiasm the description conveys: the counselor thinks the student is good, but not spectacularly good; there is room for stronger adjectives than intelligent (brilliant, creative), well-read (scholarly, erudite, impressively knowledgeable) and hardworking (passionate, perfectionist). The verdict: very likely in the top 15% but unlikely to be in the top 3%. There is impressive consensus in such judgments, at least within a culture. Other participants were asked different questions: What is your estimate of the grade point average the student will obtain? What percentage of freshmen obtain a higher GPA? It takes a second look to notice the subtle difference between the two sets. The first set required only an evaluation of the evidence, while the second involves a great deal of uncertainty: what happened in the year since the interview? How accurately can actual first-year achievement be predicted from five adjectives? Would the counselor herself be perfectly accurate if she predicted GPA from an interview? The result is easy to summarize: the percentile judgments were identical. Participants treated the two sets of questions as if they were the same; prediction matched evaluation. According to the author, this is perhaps the best evidence we have for the role of substitution: people are asked for a prediction and, without noticing, substitute an evaluation of the evidence. This process is guaranteed to produce systematically biased predictions; it completely ignores regression to the mean.",
+   "noktalar": [
+    "Five adjectives: intelligent, self-confident, well-read, hardworking, inquisitive",
+    "Evaluation: top 15% but not top 3%",
+    "The evaluation questions and the GPA prediction questions are different",
+    "Result: the percentile judgments were identical → prediction = evaluation",
+    "The best evidence of substitution; regression is completely ignored"
+   ]
+  },
+  {
+   "baslik": "Officer predictions in the Israeli army: the same proportions of A’s and B’s",
+   "metin": "During his military service, Kahneman spent some time attached to a unit that selected candidates for officer training on the basis of a series of interviews and field tests. The criterion for successful prediction was a cadet’s final grade in officer school. The validity of the ratings was known to be rather poor (the author tells more about this in a later chapter). The unit still existed when the author was a professor working with Amos on intuitive judgment; he asked his contacts there for a favor: in addition to their usual grading of candidates, he asked for their best guess of the grade each candidate would obtain in officer school. They collected a few hundred such forecasts. The officers who made them all knew the school’s letter grading system and the approximate proportions of A’s, B’s and so on. The result was striking: the relative frequency of A’s and B’s in the predictions was almost identical to their frequency in the school’s final grades. This is a compelling example of substitution and intensity matching. The officers completely failed to discriminate between two tasks: their usual mission of evaluating a candidate’s performance during his stay at the unit, and the task the author had asked for, an actual prediction of a future grade. They had translated their own grades onto the school’s scale by intensity matching. Failing to address the (considerable) uncertainty of their predictions led them to predictions that were completely nonregressive.",
+   "noktalar": [
+    "Criterion: the final grade in officer school; the ratings’ validity was poor",
+    "A few hundred grade predictions were collected",
+    "The A/B proportions in the predictions were almost identical to the actual grade distribution",
+    "Evaluation and prediction were not distinguished",
+    "Uncertainty was ignored → completely nonregressive predictions"
+   ]
+  },
+  {
+   "baslik": "The four steps of correction",
+   "metin": "The correct way to predict Julie’s GPA was introduced in the previous chapter. As in the golf and weight–piano examples, here is a schematic formula: reading age = shared factors + factors specific to reading age = 100%; GPA = shared factors + factors specific to GPA = 100%. The shared factors include genetically determined aptitude, the degree to which the family supports academic interests, and anything else that would make the same people precocious readers as children and academically successful as young adults. Of course, many factors affect only one of the two: Julie could have been pushed to read early by overly ambitious parents, she may have had an unhappy love affair that depressed her grades, or a skiing accident in adolescence that left her slightly impaired. The correlation between two measures equals the proportion of shared factors among their determinants; the author’s most optimistic guess is about 30%. With this, we have all we need for an unbiased prediction. Four simple steps: 1) Start with an estimate of average GPA. 2) Determine the GPA that matches your impression of the evidence. 3) Estimate the correlation between your evidence and GPA. 4) If the correlation is .30, move 30% of the distance from the average to the matching GPA. Step 1 is the baseline: the GPA you would predict if you knew nothing about Julie except that she is a graduating senior (similar to assigning the base rate when nothing is known about Tom W). Step 2 is your intuitive prediction, which matches your evaluation of the evidence. Step 3 moves you from the baseline toward your intuition, but how far you may move depends on your estimate of the correlation. At step 4 you end up with a prediction influenced by your intuition but far more moderate. The approach is general: it applies whenever you need to predict a quantitative variable such as GPA, profit from an investment or the growth of a company. It builds on your intuition but moderates it, regressing it toward the mean. When you have good reasons to trust the accuracy of your intuitive prediction — a strong correlation between the evidence and the prediction — the adjustment will be small.",
+   "noktalar": [
+    "Reading age and GPA = shared factors + specific factors",
+    "Correlation = the proportion of shared factors; the optimistic estimate is 30%",
+    "1) Take the average 2) Find the intuitively matching value 3) Estimate the correlation",
+    "4) Move from the average toward the intuition by the correlation’s share of the distance (e.g., 30%)",
+    "Applicable to any quantitative forecast, such as investment profit or company growth"
+   ]
+  },
+  {
+   "baslik": "Why are nonregressive predictions biased?",
+   "metin": "Intuitive predictions need to be corrected because nonregressive predictions are biased. Suppose I predict for each golfer in a tournament that his score on day 2 will be the same as on day 1. This prediction does not allow for regression to the mean: those who did well on day 1 will on average do less well on day 2, and most of those who did poorly will improve. When eventually compared with actual outcomes, nonregressive predictions turn out to be biased: on average overly optimistic for those who did best on day 1 and overly pessimistic for those who had a bad start. The predictions are as extreme as the evidence. Similarly, if you use childhood achievements to predict college grades without regressing toward the mean, you will more often than not be disappointed by the academic outcomes of early readers and happily surprised by the grades of those who learned to read relatively late. Corrected intuitive predictions eliminate these biases; predictions (both high and low) become about equally likely to overestimate and to underestimate the true value. You still make errors with unbiased predictions, but the errors are smaller and do not favor either high or low outcomes.",
+   "noktalar": [
+    "Predicting a golfer’s day 2 score to equal day 1 is biased",
+    "Too optimistic for the best, too pessimistic for the worst",
+    "Early readers disappoint, late readers pleasantly surprise",
+    "Corrected prediction: overshooting and undershooting equally likely",
+    "Errors are smaller and have no direction"
+   ]
+  },
+  {
+   "baslik": "The same logic of correction for discrete and numerical predictions",
+   "metin": "Tom W was used to illustrate predictions of discrete outcomes, such as field of specialization or success in an exam, which are expressed by assigning a probability to an event (or by ranking outcomes by probability); there, a procedure was described to counter base-rate neglect and insensitivity to the quality of information. The biases in predictions expressed on a scale, such as GPA or a firm’s revenue, are similar to those in probability judgments. The corrective procedures are similar too. Both contain a baseline prediction you would make if you knew nothing about the case: in the categorical case the base rate, in the numerical case the average outcome in the relevant category. Both contain an intuitive prediction expressing the number that comes to mind, whether a probability or a GPA. In both, you aim for a prediction between the baseline and your intuitive response. In the default case of no useful evidence, you stay with the baseline. At the other extreme, you stay with your initial prediction; this happens only if you remain completely confident in it after a critical review of the evidence that supports it. In most cases you will find some reason to doubt that the correlation between your intuitive judgment and the truth is perfect, and you will end up somewhere between the two poles. This procedure approximates the likely results of an appropriate statistical analysis; if successful, it moves you toward unbiased predictions, reasonable assessments of probability and moderate predictions of numerical outcomes. Both procedures address the same bias: intuitive predictions tend to be overconfident and overly extreme.",
+   "noktalar": [
+    "Baseline: the base rate in the categorical case, the average outcome in the numerical case",
+    "Intuitive prediction: the number that comes to mind",
+    "The target: somewhere in between; with no evidence, the baseline",
+    "Full confidence only if you are still sure after critical review",
+    "The common bias: overconfident and overly extreme intuitions"
+   ]
+  },
+  {
+   "baslik": "The cost of correction: never being able to say “I thought so!”",
+   "metin": "Correcting intuitive predictions is a task for System 2. Finding the relevant reference category, estimating the baseline prediction and evaluating the quality of the evidence require significant effort. The effort is justified only when the stakes are high and you are particularly keen not to make mistakes. Moreover, correcting your intuitions may complicate your life. A characteristic of unbiased predictions is that they permit the prediction of rare or extreme events only when the information is very good. If you expect your predictions to be of modest validity, you will never guess an outcome that is rare or far from the mean. If your predictions are unbiased, you will never have the satisfying experience of correctly calling an extreme case. You will never be able to say “I thought so!” when your best student in law school becomes a Supreme Court justice, or when a start-up you thought very promising becomes a major commercial success. Given the limitations of the evidence, you will never predict that an outstanding high school student will be a straight-A student at Princeton. For the same reason, a venture capitalist will never be told that the probability of success for a start-up in its early stages is “very high.”",
+   "noktalar": [
+    "Correction is a job for System 2; worth the effort when the stakes are high",
+    "Unbiased prediction foresees extreme events only with very good information",
+    "You will never enjoy the satisfaction of “I thought so!”",
+    "Examples: a Supreme Court justice, a hugely successful start-up, straight A’s at Princeton",
+    "A venture capitalist is never told the “probability of success is very high”"
+   ]
+  },
+  {
+   "baslik": "A defense of extreme predictions: when the costs of errors are unequal",
+   "metin": "Objections to the principle of moderating predictions must be taken seriously, because absence of bias is not always what matters most. A preference for unbiased predictions is justified if all errors of prediction are treated alike, regardless of their direction. But there are situations in which one type of error is much worse than another. When a venture capitalist looks for “the next big thing,” the risk of missing the next Google or Facebook is far more important than the risk of making a modest investment in a start-up that ultimately fails. The venture capitalist’s goal is to call the extreme cases correctly, even at the cost of overestimating the prospects of many other ventures. For a conservative banker making large loans, the risk of a single borrower going bankrupt may outweigh the risk of turning down several would-be clients who would fulfill their obligations. In such cases, the use of extreme language such as “very good prospect” or “serious risk of default” may have some justification for the comfort it provides, even if the information behind it is of only modest validity. But for a rational person, unbiased and moderate predictions should not present a problem. The rational venture capitalist knows that even the most promising start-ups have only a moderate chance of success; she sees her job as picking the most promising bets from those available and does not need to delude herself about the prospects of a start-up she plans to invest in. Similarly, rational people predicting a firm’s revenue are not bound to a single number; they consider the range of uncertainty around the most likely outcome. A rational person will invest a large sum in an enterprise that is most likely to fail if the rewards of success are large enough, without deluding herself about the chances. But we are not all rational, and some of us may need the security of distorted estimates to avoid paralysis. If you choose to delude yourself by accepting extreme predictions, you will do well to remain aware of your self-indulgence.",
+   "noktalar": [
+    "Unbiasedness matters most when errors cost the same",
+    "Venture capitalist: missing the next Google/Facebook is worse",
+    "Conservative banker: a single bankruptcy outweighs losing several good clients",
+    "The rational person: considers the range of uncertainty and takes a risky bet if the reward is large",
+    "If you choose to delude yourself, stay aware of it"
+   ]
+  },
+  {
+   "baslik": "Kim or Jane? Thinking about how much you know",
+   "metin": "According to the author, perhaps the most valuable contribution of the corrective procedures is that they require you to think about how much you know. The example is academic, but the analogies in other spheres are immediate: a department is about to hire a young professor and wants the one whose prospects for scientific productivity are best. The committee has narrowed the choice to two candidates. Kim recently completed her graduate work; her recommendations are spectacular, she gave a brilliant talk and impressed everyone in her interviews; she has no substantial track record of scientific productivity. Jane has held a postdoctoral position for the last three years; she has been very productive and her research record is excellent, but her talk and interviews were less sparkling than Kim’s. The intuitive choice favors Kim, because she left a stronger impression — and WYSIATI. But it is also true that there is much less information about Kim than about Jane. We are back to the law of small numbers: you have a smaller sample of information from Kim than from Jane, and extreme outcomes are much more likely in small samples. There is more luck in the outcomes of small samples, so you should regress your prediction of Kim’s future performance more deeply toward the mean. When you allow for the fact that Kim is likely to regress more than Jane, you might end up selecting Jane even though she impressed you less. The author says he would vote for Jane in an academic choice, but that overcoming his intuitive impression that Kim is more promising would be a struggle; following our intuitions is more natural, and somehow more pleasant. A similar problem faces a venture capitalist choosing between two start-ups in different markets: demand for one’s product can be estimated with fair precision; the other is more exciting and intuitively promising, but its prospects are less certain. Whether the second is still superior once uncertainty is factored in deserves careful consideration.",
+   "noktalar": [
+    "Kim: brilliant recommendations and talk, no track record",
+    "Jane: a three-year productive research record, a less sparkling talk",
+    "Less information about Kim = a smaller sample = more luck",
+    "Regress Kim’s prediction more deeply → Jane may be chosen",
+    "Venture capital: predictable demand vs an exciting but uncertain start-up"
+   ]
+  },
+  {
+   "baslik": "A two-systems view of regression and “Speaking of Intuitive Predictions”",
+   "metin": "Extreme predictions and a willingness to predict rare events from weak evidence are both manifestations of System 1. It is natural for the associative machinery to match the extremeness of predictions to the perceived extremeness of the evidence; this is how substitution works. It is also natural for System 1 to produce overconfident judgments, because confidence is determined by the coherence of the best story you can tell from the evidence at hand. The author’s warning: your intuitions will deliver predictions that are too extreme, and you will be inclined to put far too much faith in them. Regression is also a problem for System 2. The very idea of regression to the mean is alien and difficult to communicate and comprehend; Galton had a hard time before he understood it, many statistics teachers dread the class in which it comes up, and their students often end up with only a vague understanding of this crucial concept. This is a case where System 2 requires special training. Matching predictions to the evidence is not only something we do intuitively; it also seems reasonable. We will not learn to understand regression from experience; even when regression is identified, as in the story of the flight instructors, it is given a causal interpretation that is almost always wrong. The chapter’s closing sentences: that start-up achieved an outstanding proof of concept, but we shouldn’t expect them to do as well in the future — they are still a long way from the market and there is a lot of room for regression; our intuitive prediction is very favorable but probably too high, so let’s take into account the strength of our evidence and regress the prediction toward the mean; the investment may be a good idea even if the best guess is that it will fail, but let’s not say we really believe it is the next Google; I read one review of that brand and it was excellent, but that could have been a fluke — let’s consider only brands with a large number of reviews and pick the one that looks best.",
+   "noktalar": [
+    "Extreme prediction and predicting rare events from weak evidence = System 1",
+    "Confidence comes from the story’s coherence → overconfidence",
+    "Regression is alien to System 2 too; it requires special training",
+    "Regression is not learned from experience; a causal interpretation is attached",
+    "“An outstanding proof of concept, but there is a lot of room for regression”",
+    "“One review could be a fluke; look at brands with many reviews”"
+   ]
+  }
+ ],
+ "puf": [
+  "When forecasting a company’s revenue or profit growth, first write down the industry average, then your intuitive forecast; move between them only as far as the strength of your evidence allows.",
+  "Estimate the predictive power (correlation) of your evidence honestly; a low value like 30% means you should move only a little away from the average.",
+  "After a superb pilot project or proof of concept, expect full-scale results to be more ordinary; leave room for regression.",
+  "A single brilliant interview or presentation carries less information than a long, solid track record; weigh candidates by the amount of information too.",
+  "Pull your forecast for options you know little about closer to the average; a small sample produces extreme impressions.",
+  "Think of a forecast not as a single number but as a range of uncertainty around the most likely value.",
+  "You can take a risky investment whose payoff is very large; but don’t delude yourself about its probability of success.",
+  "If the costs of errors are asymmetric (missing the next big opportunity, or a single big bankruptcy), write this down explicitly; don’t use extreme language just for comfort.",
+  "Don’t translate an evaluation score (interview, grade, rating) directly into the future; evaluation and prediction are different questions.",
+  "When shopping online, look not at a single perfect review but at the average for products with many reviews.",
+  "For important forecasts, apply the four steps in writing: the average, the intuitive value, the correlation, and a partial move from the average toward the intuition.",
+  "Accept that you won’t get to say “I thought so”; unbiased prediction rarely makes you the person who called an extreme success, but on average you will be wrong less."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A start-up presented a superb proof of concept in its pilot region: three times its target number of users in the first three months. A member of the investment committee says, “They’ll show the same performance nationwide.”",
+   "soru": "Which attitude best fits the sentence at the end of the chapter?",
+   "secenekler": [
+    "The pilot results should be projected nationwide without any change",
+    "Since the pilot succeeded, the forecast should be raised even further",
+    "There is a lot of room for regression; expectations should be moderated",
+    "The pilot’s success is entirely luck and should be ignored completely"
+   ],
+   "aciklama": "“That start-up achieved an outstanding proof of concept, but we shouldn’t expect them to do as well in the future. They are still a long way from the market and there is a lot of room for regression.” Ignoring the evidence completely is also wrong."
+  },
+  {
+   "durum": "An analyst is forecasting a company’s profit growth for next year. The industry average is 5%. Management’s very enthusiastic presentation brings 25% to the analyst’s mind. The analyst sees the correlation between presentation impressions and actual growth as about .30.",
+   "soru": "According to Kahneman’s four-step method, roughly what should the forecast be?",
+   "secenekler": [
+    "25%",
+    "15%",
+    "11%",
+    "5%"
+   ],
+   "aciklama": "The distance from the average (5%) to the intuitive value (25%) is 20 points; since the correlation is .30, you move 30% of that distance (6 points): 5% + 6 = 11%."
+  },
+  {
+   "durum": "A department is choosing between two candidates: Adam gave a brilliant presentation and has spectacular references but no work history; Zoe has consistently exceeded her targets for five years but her presentation was dull.",
+   "soru": "According to the example of Kim and Jane, which line of thinking is more accurate?",
+   "secenekler": [
+    "There is little information about Adam; regress his forecast more",
+    "Adam is definitely better because he made a stronger impression",
+    "There is no difference because the amount of information about both is the same",
+    "Presentation performance is always the best indicator of job performance"
+   ],
+   "aciklama": "There is a smaller sample of information about Kim (here, Adam); small samples contain more extreme results and more luck. When you regress the forecast more deeply, the candidate who impressed you less may be the one chosen."
+  },
+  {
+   "durum": "An HR specialist prepares a report that copies the distribution of candidates’ assessment-center scores exactly, stating that “first-year performance ratings will follow the same distribution.”",
+   "soru": "This approach contains the same mistake as which example in the chapter?",
+   "secenekler": [
+    "Gary Klein’s experienced fireground commanders",
+    "The conservative banker’s cautious lending decision",
+    "The venture capitalist’s search for the next Google",
+    "The officer-school grade predictions in the army"
+   ],
+   "aciklama": "The officers translated their own evaluation grades onto the school’s scale by intensity matching; the A/B proportions in the predictions were almost identical to the actual grades. Because uncertainty was ignored, the predictions were completely nonregressive."
+  },
+  {
+   "durum": "A venture capital fund is considering investing in a start-up with a low probability of success but a potentially huge payoff if it succeeds. One partner says, “If we’re going to invest, we have to believe this will be the next giant company.”",
+   "soru": "According to the chapter, how does a rational investor think?",
+   "secenekler": [
+    "If the reward is large enough, a risky bet can be taken without self-delusion",
+    "To invest, it is essential to believe that success is highly probable",
+    "If the probability of success is low, one should definitely not invest",
+    "One should invest only in start-ups whose demand is known for certain"
+   ],
+   "aciklama": "A rational person can invest in an enterprise that is most likely to fail if the reward is large enough, without deluding herself about its chances. The closing sentence of the chapter: “The investment may be a good idea, even if the best guess is that it will fail. Let’s not say we really believe it is the next Google.”"
+  },
+  {
+   "durum": "A friend reads a single excellent review of a new coffee machine brand and wants to buy it immediately; the other brands have hundreds of reviews.",
+   "soru": "According to the sentence at the end of the chapter, what would you recommend?",
+   "secenekler": [
+    "A single excellent review proves the brand is the best",
+    "Reviews give no information, so a random brand should be chosen",
+    "Choosing the most expensive brand is always the safest route",
+    "One review could be a fluke; choose among brands with many reviews"
+   ],
+   "aciklama": "“I read one review of that brand and it was excellent. Still, that could have been a fluke. Let’s consider only the brands that have a large number of reviews and pick the one that looks best.” A small sample produces extreme results."
+  },
+  {
+   "durum": "In a bank’s credit committee, despite data of only moderate reliability, the phrase “serious risk of default” is used about a customer, and the loan is refused.",
+   "soru": "According to Kahneman, when might such extreme language be justified?",
+   "secenekler": [
+    "Never; extreme language is misleading and wrong in all circumstances",
+    "When one type of error is much more costly than the other",
+    "Only when the available data are completely certain",
+    "When the customer has been rude to the committee"
+   ],
+   "aciklama": "For a conservative banker, a single bankruptcy may outweigh losing several good clients. When the costs of errors are asymmetric, the comfort that extreme phrasing provides may have some justification."
+  },
+  {
+   "durum": "A teacher says that a student who learned to read at four will certainly be in the top bracket at university too, while expecting low grades for a student who read late.",
+   "soru": "What can be expected to happen in the end with these nonregressive predictions?",
+   "secenekler": [
+    "Both predictions will most likely be spot on",
+    "Disappointment for the early reader, a pleasant surprise for the late reader",
+    "The early reader will do even better than expected, and the late reader even worse",
+    "There is no relationship at all between reading age and grades"
+   ],
+   "aciklama": "Nonregressive predictions are as extreme as the evidence; the academic outcomes of early readers are often disappointing, while the grades of late readers are a pleasant surprise."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "The judgments of chess masters, fireground commanders and physicians described by Gary Klein are examples of which kind of intuition?",
+   "secenekler": [
+    "Skilled intuition acquired through repeated experience",
+    "Heuristic intuition that substitutes an easy question for a hard one",
+    "Intuition based on intensity matching that carries evidence onto a scale",
+    "Intuition based on entirely random guessing"
+   ],
+   "aciklama": "A solution comes to mind quickly because familiar cues are recognized; this is intuition based on skill and expertise."
+  },
+  {
+   "soru": "In the Julie example, what is people’s GPA estimate usually in the vicinity of?",
+   "secenekler": [
+    "2.5–2.8",
+    "3.0–3.2",
+    "3.7–3.8",
+    "4.0 (a perfect score)"
+   ],
+   "aciklama": "People familiar with the American educational scene quickly come up with a number around 3.7 or 3.8."
+  },
+  {
+   "soru": "What would happen if you were told that Julie had won a fly-fishing competition?",
+   "secenekler": [
+    "The GPA estimate would rise sharply and immediately",
+    "The estimates would scatter completely at random",
+    "The estimate would spontaneously regress toward the mean",
+    "System 2 would probably reject it as irrelevant"
+   ],
+   "aciklama": "A causal link is needed; irrelevant information such as fly fishing or weight lifting is rejected."
+  },
+  {
+   "soru": "According to the book, how does System 1 handle weaknesses in the evidence?",
+   "secenekler": [
+    "It accounts for every weakness fully and completely through fine adjustment",
+    "It always ignores weak evidence completely",
+    "It either rejects or accepts information; it cannot adjust for small weaknesses",
+    "It gives more weight to weak evidence than to strong evidence"
+   ],
+   "aciklama": "The process is effectively dichotomous: we can reject information as irrelevant or false, but adjusting for small weaknesses is not System 1’s job; this is why intuitive prediction is insensitive to the strength of the evidence."
+  },
+  {
+   "soru": "How does intensity matching affect predictions?",
+   "secenekler": [
+    "It makes predictions as extreme as the evidence they are based on",
+    "It systematically pulls predictions toward the mean",
+    "It makes predictions completely random",
+    "It always biases predictions downward"
+   ],
+   "aciklama": "Intensity matching carries the percentile of the evidence unchanged into the prediction; the prediction is as extreme as the evidence."
+  },
+  {
+   "soru": "Which adjectives were in the sample description in the five-adjective experiment?",
+   "secenekler": [
+    "Brilliant, creative, scholarly, passionate, perfectionist",
+    "Calm, orderly, careful, patient, extremely modest",
+    "Intelligent, self-confident, well-read, hardworking, inquisitive",
+    "Sociable, witty, energetic, generous, outspoken"
+   ],
+   "aciklama": "The example: intelligent, self-confident, well-read, hardworking, inquisitive. Adjectives such as brilliant, creative and scholarly are the “stronger” alternatives not used in the description."
+  },
+  {
+   "soru": "What was participants’ shared evaluation of the sample description?",
+   "secenekler": [
+    "In the top 3% but not the top 1%",
+    "Below average, in the bottom 30%",
+    "Average, around 50%",
+    "In the top 15% but not the top 3%"
+   ],
+   "aciklama": "The counselor thinks the student is good but not spectacularly good: very likely in the top 15% but unlikely to be in the top 3%."
+  },
+  {
+   "soru": "What was the main result of the five-adjective experiment?",
+   "secenekler": [
+    "The prediction judgments were more moderate than the evaluation judgments",
+    "The evaluation and prediction percentiles were identical",
+    "Participants refused to predict GPA",
+    "The predictions came out more extreme than the evaluations"
+   ],
+   "aciklama": "The two sets of questions were treated as if they were the same: prediction matched evaluation. According to the author, this is among the best evidence for substitution."
+  },
+  {
+   "soru": "What was the striking finding about the officers’ grade predictions in the Israeli army unit?",
+   "secenekler": [
+    "The proportions of A’s and B’s in the predictions were almost identical to the actual grade distribution",
+    "The predictions showed an almost perfect correlation with actual grades",
+    "Most officers openly refused to make such a prediction",
+    "The predictions had correctly regressed toward the mean"
+   ],
+   "aciklama": "The relative frequency of A’s and B’s in the predictions was almost identical to the school’s final grades; the officers had translated evaluation into prediction by intensity matching."
+  },
+  {
+   "soru": "Which two tasks did the officers fail to distinguish?",
+   "secenekler": [
+    "The results of physical tests and mental tests",
+    "Group interviews and individual interviews",
+    "Evaluating the present and predicting the future",
+    "Letter grades and numerical GPAs"
+   ],
+   "aciklama": "They did not distinguish their usual task (evaluating a candidate’s performance at the unit) from the actual prediction the author requested (a future grade)."
+  },
+  {
+   "soru": "According to Kahneman, what is the most optimistic estimate of the correlation between reading age and GPA?",
+   "secenekler": [
+    "10%",
+    "80%",
+    "50%",
+    "30%"
+   ],
+   "aciklama": "The author’s most optimistic guess is about 30%; the correlation equals the proportion of shared factors among the determinants."
+  },
+  {
+   "soru": "Which of the following is an example of a “shared factor” for reading age and GPA?",
+   "secenekler": [
+    "An unhappy love affair",
+    "The family’s support for academic interests",
+    "A skiing accident in adolescence",
+    "Overly ambitious parents pushing early reading"
+   ],
+   "aciklama": "Genetic aptitude and the family’s academic support are shared; a love affair, an accident and being pushed to read early affect only one of the two."
+  },
+  {
+   "soru": "What is the correct order of the four steps of correction?",
+   "secenekler": [
+    "Average → intuitive value → correlation → partial move",
+    "Correlation → average → intuitive value → partial move",
+    "Intuitive value → correlation → average → partial move",
+    "Average → correlation → partial move → intuitive value last"
+   ],
+   "aciklama": "1) Estimate the average 2) Determine the value that matches the evidence 3) Estimate the correlation 4) Move from the average toward the intuition by the correlation’s share of the distance."
+  },
+  {
+   "soru": "If the correlation is .30, what is done in the fourth step?",
+   "secenekler": [
+    "The intuitive prediction is accepted as is",
+    "You move 70% of the distance from the average to the matching value",
+    "You move 30% of the distance from the average to the matching value",
+    "The average is accepted as is"
+   ],
+   "aciklama": "You move 30% of the distance from the average (the baseline) to the intuitive value."
+  },
+  {
+   "soru": "What bias do nonregressive predictions carry for the golfers who did best on day 1?",
+   "secenekler": [
+    "Too pessimistic on average",
+    "Random",
+    "Unbiased",
+    "Too optimistic on average"
+   ],
+   "aciklama": "They are too optimistic for the best and too pessimistic for those who started badly; the predictions are as extreme as the evidence."
+  },
+  {
+   "soru": "What is the characteristic of corrected (unbiased) predictions?",
+   "secenekler": [
+    "When applied correctly, they make no errors at all",
+    "Overshooting and undershooting are equally likely",
+    "They always fall below the true value",
+    "They always call extreme outcomes perfectly"
+   ],
+   "aciklama": "Unbiased predictions also make errors, but the errors are smaller and do not favor either high or low outcomes."
+  },
+  {
+   "soru": "What is the “baseline” in numerical predictions?",
+   "secenekler": [
+    "The average outcome in the relevant category",
+    "The first intuitive number that comes to mind",
+    "The expected outcome in the best-case scenario",
+    "Last year’s highest actual value"
+   ],
+   "aciklama": "In the categorical case it is the base rate; in the numerical case it is the average outcome in the relevant category."
+  },
+  {
+   "soru": "In which situation is it right to stay with your initial intuitive prediction?",
+   "secenekler": [
+    "When the prediction feels very good and right to you",
+    "When the majority of the team also agrees on exactly the same number",
+    "When you are still completely sure after a critical review",
+    "When you have no useful evidence at all"
+   ],
+   "aciklama": "At the other extreme you stay with the initial prediction; this happens only if you remain completely confident after critically reviewing the supporting evidence. With no evidence, you stay with the baseline."
+  },
+  {
+   "soru": "According to the author, what is the “cost” of making unbiased predictions?",
+   "secenekler": [
+    "Making many more errors on average",
+    "Never being able to use base rates",
+    "Having to put less effort into forecasting",
+    "Never getting the satisfaction of “I thought so!”"
+   ],
+   "aciklama": "Unbiased prediction foresees extreme events only with very good information; when your best student becomes a Supreme Court justice, you cannot say “I thought so!”"
+  },
+  {
+   "soru": "Under what condition is a preference for unbiased predictions justified?",
+   "secenekler": [
+    "When all errors are treated alike, regardless of direction",
+    "When missing the next Google is the biggest and costliest risk",
+    "When a single borrower’s bankruptcy is considered a disaster",
+    "When extreme language gives comfort to the client and the manager"
+   ],
+   "aciklama": "When errors cost the same, unbiasedness matters most; when the costs of errors are asymmetric (venture capital, the conservative banker), extreme predictions may have some justification."
+  },
+  {
+   "soru": "In the Kim and Jane example, why should Kim’s prediction be regressed more deeply?",
+   "secenekler": [
+    "Because the sample of information about Kim is small",
+    "Because Kim is much younger than Jane",
+    "Because Kim’s letters of recommendation are unreliable",
+    "Because Kim’s talk in the job interview was poor"
+   ],
+   "aciklama": "Small samples contain more extreme outcomes and more luck (the law of small numbers); there is much less information about Kim than about Jane."
+  },
+  {
+   "soru": "In an academic choice between Kim and Jane, whom would Kahneman vote for?",
+   "secenekler": [
+    "Kim, because she made a much more brilliant impression in the interviews",
+    "Neither; he would ask the committee for new candidates",
+    "Jane, but overcoming his intuition would be a struggle",
+    "He would suggest drawing lots between the two candidates"
+   ],
+   "aciklama": "He would vote for Jane, but overcoming his intuitive impression that Kim is more promising would be a struggle."
+  },
+  {
+   "soru": "According to the author, why is regression a problem for System 2 as well?",
+   "secenekler": [
+    "Because System 2 cannot calculate",
+    "Because regression belongs solely and entirely to System 1",
+    "Because System 2 never comes into play",
+    "Because the concept is alien and cannot be learned from experience"
+   ],
+   "aciklama": "The idea of regression to the mean is alien and difficult to communicate and comprehend; it requires special training, and even when noticed it is given a wrong causal interpretation."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Two kinds of intuition",
+   "arka": "Skilled intuition (Gary Klein: chess master, fireground commander, physician) and heuristic intuition based on substituting questions."
+  },
+  {
+   "on": "The Julie example",
+   "arka": "She read fluently at four; the GPA estimate is 3.7–3.8. The prediction is as extreme as the evidence."
+  },
+  {
+   "on": "The requirement of a causal link",
+   "arka": "Early reading is judged relevant; fly fishing or weight lifting is rejected as irrelevant. The process is dichotomous."
+  },
+  {
+   "on": "Insensitivity to the strength of evidence",
+   "arka": "System 1 cannot adjust for small weaknesses; intuitive prediction is almost insensitive to the actual predictive power of the evidence."
+  },
+  {
+   "on": "The reference group",
+   "arka": "Evidence is evaluated against an implicit norm (“quite clever” — compared with whom?)."
+  },
+  {
+   "on": "Intensity matching",
+   "arka": "Carrying the evidence’s percentile unchanged into the prediction; early-reading percentile = GPA percentile."
+  },
+  {
+   "on": "The five-adjective experiment",
+   "arka": "Intelligent, self-confident, well-read, hardworking, inquisitive → top 15% but not top 3%. Evaluation and prediction percentiles came out identical."
+  },
+  {
+   "on": "Prediction = evaluation",
+   "arka": "According to the author, the best evidence of substitution; the predictions completely ignore regression."
+  },
+  {
+   "on": "Officer-school predictions",
+   "arka": "A few hundred predictions; A and B proportions almost identical to actual grades. Evaluation was translated into prediction."
+  },
+  {
+   "on": "Shared and specific factors",
+   "arka": "Shared: genetic aptitude, family support. Specific: ambitious parents, an unhappy love affair, a skiing accident."
+  },
+  {
+   "on": "Correlation = the proportion of shared factors",
+   "arka": "For reading age–GPA, the author’s most optimistic estimate is 30%."
+  },
+  {
+   "on": "The four steps of correction",
+   "arka": "1) Average 2) Intuitively matching value 3) Estimate of correlation 4) Move from the average toward the intuition by the correlation’s share of the distance."
+  },
+  {
+   "on": "General application",
+   "arka": "Any quantitative forecast, such as GPA, investment profit or company growth; if the correlation is strong, the correction is small."
+  },
+  {
+   "on": "The bias of nonregressive prediction",
+   "arka": "Too optimistic for the best, too pessimistic for the worst; the early reader disappoints, the late reader surprises."
+  },
+  {
+   "on": "Unbiased prediction",
+   "arka": "Overshooting and undershooting the truth are equally likely; errors are small and directionless."
+  },
+  {
+   "on": "Discrete and numerical correction",
+   "arka": "Baseline (base rate / average) + intuitive prediction → a value in between. With no evidence, the baseline."
+  },
+  {
+   "on": "The shared target",
+   "arka": "Intuitive predictions are overconfident and overly extreme; both procedures correct this."
+  },
+  {
+   "on": "The cost of correction",
+   "arka": "You can’t call the extreme case and say “I thought so!” (a Supreme Court justice, straight A’s at Princeton, a giant start-up)."
+  },
+  {
+   "on": "Asymmetric costs of error",
+   "arka": "For a venture capitalist, missing the next Google/Facebook is costlier; for a conservative banker, a single bankruptcy is."
+  },
+  {
+   "on": "The rational investor",
+   "arka": "Knows even the most promising start-up has a moderate chance; takes a risky bet without self-delusion if the reward is large."
+  },
+  {
+   "on": "Self-indulgence",
+   "arka": "If you take refuge in extreme predictions to avoid paralysis, stay aware of it."
+  },
+  {
+   "on": "Kim and Jane",
+   "arka": "Kim: a brilliant impression, no track record. Jane: a three-year productive record. Little information about Kim → regress more deeply; Jane may be chosen."
+  },
+  {
+   "on": "The two start-ups",
+   "arka": "One with predictable demand vs one that is exciting but uncertain; once uncertainty is factored in, the second’s superiority should be questioned."
+  },
+  {
+   "on": "The two systems and regression",
+   "arka": "Extreme prediction is the work of System 1; understanding regression is hard for System 2 and requires special training."
+  },
+  {
+   "on": "Speaking of: proof of concept",
+   "arka": "“That start-up achieved an outstanding proof of concept, but we shouldn’t expect them to do as well in the future. They are still a long way from the market and there is a lot of room for regression.”"
+  },
+  {
+   "on": "Speaking of: regress the prediction",
+   "arka": "“Our intuitive prediction is very favorable, but it is probably too high. Let’s take into account the strength of our evidence and regress the prediction toward the mean.”"
+  },
+  {
+   "on": "Speaking of: the next Google",
+   "arka": "“The investment may be a good idea, even if the best guess is that it will fail. Let’s not say we really believe it is the next Google.”"
+  },
+  {
+   "on": "Speaking of: a single review",
+   "arka": "“I read one review of that brand and it was excellent. Still, that could have been a fluke. Let’s consider only the brands that have a large number of reviews and pick the one that looks best.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

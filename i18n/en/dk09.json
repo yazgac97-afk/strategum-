@@ -1,0 +1,547 @@
+{
+ "id": "dk09",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "How Judgments Happen",
+ "alt": "Basic assessments, reading competence from faces, averages and sums, intensity matching and the mental shotgun",
+ "ozet": "System 2 asks questions and looks for answers; System 1, meanwhile, keeps producing “basic assessments” without any intention, and these assessments readily stand in for harder questions. In this module you learn about Todorov's studies of faces, what follows from representing sets by prototypes (the Exxon Valdez birds), intensity matching across dimensions (the Julie example) and the “mental shotgun” that computes more than it needs to.",
+ "dersler": [
+  {
+   "baslik": "Questions go to System 2, continuous assessment to System 1",
+   "metin": "There is no limit to the questions you can answer, whether someone else asks them or you ask yourself, and no limit to the attributes you can judge. You could count the capital letters on this page, compare the height of your windows with those of the house opposite, or rate your senator's political prospects on a scale running from “excellent” to “disastrous.” Questions are addressed to System 2, which receives or generates them and, either way, steers attention and searches memory to find the answers. System 1 works differently: it keeps track of what is happening inside and outside the mind all the time and, with no particular intention and little or no effort, keeps producing assessments of many aspects of the situation. These basic assessments matter a great deal for intuitive judgment, because they easily take the place of harder questions; that is the central idea of the heuristics and biases approach. Two further features of System 1 make it easy to swap one judgment for another. One is the ability to translate values from one dimension to another, which you use when you answer a question most people find easy: “If Sam were as tall as he is intelligent, how tall would he be?” The other is the mental shotgun: System 2's intention to answer a particular question or judge a particular attribute automatically sets off other computations as well, including basic assessments.",
+   "noktalar": [
+    "Questions go to System 2, which directs attention and searches memory",
+    "System 1 keeps producing basic assessments without intention or effort",
+    "Basic assessments easily stand in for hard questions",
+    "Translation across dimensions: “If Sam were as tall as he is intelligent?”",
+    "The mental shotgun: an intention to compute one thing triggers other computations too"
+   ]
+  },
+  {
+   "baslik": "Basic assessments: the gazelle and the city dweller",
+   "metin": "Evolution has shaped System 1 to keep assessing the main problems an organism must solve to survive: How are things going? Is there a threat, or a big opportunity? Is everything normal? Should I approach or avoid? For a person living in a city these questions may be less pressing than for a gazelle on the savanna, but we have inherited the neural machinery that evolved to keep track of the level of threat, and it has not been switched off. Situations are constantly judged as good or bad, as calling for escape or allowing approach. A good mood and cognitive ease are the human versions of assessments of safety and familiarity.",
+   "noktalar": [
+    "Evolutionary questions: How are things? Is there a threat or opportunity? Is it normal? Approach or avoid?",
+    "The mechanisms that assess threat have not been switched off in modern humans",
+    "Situations are constantly judged good/bad, flee/approach",
+    "Good mood and cognitive ease = assessments of safety and familiarity"
+   ]
+  },
+  {
+   "baslik": "Todorov: dominance and trustworthiness at a glance",
+   "metin": "A special case of basic assessment is the ability to tell friend from foe at a glance. This ability improves the odds of surviving in a dangerous world, and such a specialized ability has indeed evolved. Kahneman's Princeton colleague Alex Todorov studied the biological roots of quick judgments about how safe it is to deal with a stranger. Todorov showed that a single look at a stranger's face lets us judge two facts about that person that may be crucial: how dominant (and therefore potentially threatening) he is, and how trustworthy he is, that is, whether his intentions are more likely to be friendly or hostile. The shape of the face provides the cues for judging dominance: a “strong” square chin is one of them. The facial expression (a smile or a frown) provides the cues for judging the stranger's intentions. A square chin combined with a downturned mouth may spell trouble. Face reading is far from perfectly accurate: round chins are not a reliable sign of meekness, and smiles can (to some extent) be faked. Even so, an imperfect ability to size up strangers still gives a survival advantage.",
+   "noktalar": [
+    "The ability to tell friend from foe at a glance has evolved",
+    "Todorov: dominance and trustworthiness are read from a face at a glance",
+    "Cue for dominance: the shape of the face (a square chin)",
+    "Cue for intention: the facial expression (a smile or a frown)",
+    "Accuracy is imperfect: a round chin does not mean meekness, and a smile can be faked"
+   ]
+  },
+  {
+   "baslik": "Faces and elections: the competent-looking candidate wins",
+   "metin": "This ancient mechanism has been put to a new use in the modern world: it has some influence on how people vote. Todorov showed his students photographs of men's faces, sometimes for as little as one-tenth of a second, and asked them to rate the faces on various attributes, including likability and competence. The observers agreed quite well with one another on these ratings. The faces were not chosen at random: they were the campaign portraits of politicians competing for office. Todorov then compared the election results with the competence ratings that Princeton students had given after a brief look at the photographs, with no political context at all. In about 70% of the races for senator, congressman and governor, the winner was the candidate whose face had earned the higher competence rating. This striking result was quickly confirmed in national elections in Finland, in zoning board elections in England, and in various contests in Australia, Germany and Mexico. Surprisingly (at least to Kahneman), in Todorov's study competence ratings predicted voting outcomes far better than likability ratings. Todorov found that people judge competence by combining the two dimensions of strength and trustworthiness: faces that radiate competence pair a strong chin with a slight, confident-looking smile. There is no evidence that these facial features actually predict how well politicians will perform in office. But studies of the brain's response to winning and losing candidates show that we are biologically inclined to reject candidates who lack the attributes we value; in this research, the losers evoked stronger signs of (negative) emotional response. Kahneman sees this as an example of what he will later call a judgment heuristic: voters trying to form an impression of how good a candidate will be in office fall back on a simpler assessment that is made quickly and automatically and is available when System 2 has to make its decision.",
+   "noktalar": [
+    "Faces were shown for as little as a tenth of a second; ratings were consistent",
+    "In ~70% of races, the candidate whose face was judged more competent won",
+    "Also confirmed in Finland, England, Australia, Germany and Mexico",
+    "The competence rating was a better predictor than the likability rating",
+    "Competent face = strong chin + slight confident smile; it does not predict performance in office"
+   ]
+  },
+  {
+   "baslik": "The uninformed voter who watches a lot of television",
+   "metin": "Political scientists followed up Todorov's initial research by identifying a category of voters for whom System 1's automatic preferences were especially likely to play a large role. They found what they were looking for among voters who were politically uninformed and watched a great deal of television. As expected, the effect of facial competence on voting was about three times larger among poorly informed, TV-prone voters than among others who were better informed and watched less television. Clearly, the relative importance of System 1 in determining voting choices is not the same for everyone. Kahneman says we will come across other examples of such individual differences.",
+   "noktalar": [
+    "Voters who are politically uninformed and watch a lot of TV",
+    "The facial competence effect is about 3 times larger in this group",
+    "The weight of System 1 in voting choices varies from person to person"
+   ]
+  },
+  {
+   "baslik": "Understanding language, and not everything gets assessed: the blocks",
+   "metin": "System 1 of course understands language, and understanding relies on basic assessments that are routinely made as part of perceiving events and grasping messages. These assessments include computations of similarity and representativeness, attributions of causality, and assessments of the availability of associations and examples. They are made even when no particular task set is in place, and their results are used as task demands arise. The list of basic assessments is long, but not every possible attribute gets assessed. Take a brief look at Figure 7 in the book: there are two towers and a row of blocks laid flat. A glance gives you an immediate impression of many features of the display: you know that the two towers are the same height and that they resemble each other more than the left tower resembles the row of blocks in the middle. But you do not immediately know that the number of blocks in the left tower is the same as the number of blocks laid out on the floor, and you have no impression of how tall a tower built from the floor blocks would be. To confirm that the numbers are the same, you would have to count the two sets of blocks and compare the results, an activity that only System 2 can carry out.",
+   "noktalar": [
+    "Understanding language relies on assessments of similarity, representativeness, causality and availability",
+    "Basic assessments are made even without a task",
+    "Not every attribute gets assessed",
+    "At a glance: the two towers are the same height and resemble each other",
+    "That the numbers of blocks are equal is known only by counting (System 2)"
+   ]
+  },
+  {
+   "baslik": "Sets and prototypes: it knows the average, not the sum",
+   "metin": "For another example, consider this question: what is the average length of the lines in Figure 8? The question is easy, and System 1 answers it without being asked. Experiments show that a fraction of a second is enough to register the average length of an array of lines with considerable accuracy. What is more, the accuracy of these judgments does not suffer when the observer is cognitively busy with a memory task. People do not necessarily know how to express the average in inches or centimeters, but they are very accurate at adjusting the length of another line to match the average. System 2 is not needed to form an impression of the norm of length for an array; System 1 does it automatically and effortlessly, just as it registers the color of the lines and the fact that they are not parallel. We can also form an immediate impression of the number of objects in an array: precisely if there are four or fewer, roughly if there are more. Now another question: what is the total length of the lines in Figure 8? This is a different experience, because System 1 has no suggestion to offer. The only way to answer it is to bring in System 2, which will laboriously estimate the average, estimate or count the lines, and multiply the average length by the number of lines. That System 1 cannot compute the total length of a set of lines at a glance may seem obvious to you; you never imagined it could. But it is in fact an instance of an important limitation of that system: because System 1 represents categories by a prototype or a set of typical exemplars, it handles averages well and sums poorly. The size of the category, the number of instances it contains, tends to be ignored in judgments about what Kahneman calls “sum-like variables.”",
+   "noktalar": [
+    "The average length is registered accurately in a fraction of a second, even when busy",
+    "Number of objects: a precise impression for 4 or fewer, a rough one for more",
+    "System 1 has no suggestion for the total length; System 2 calculates it",
+    "System 1 represents categories by prototypes: good with averages, poor with sums",
+    "Category size is ignored for sum-like variables"
+   ]
+  },
+  {
+   "baslik": "The Exxon Valdez birds: the number does not matter, the prototype does",
+   "metin": "In one of the many experiments prompted by the lawsuits that followed the disastrous Exxon Valdez oil spill, participants were asked how much they would be willing to pay for nets to cover oil ponds in which migratory birds often drown. Different groups stated how much they would pay to save 2,000, 20,000 or 200,000 birds. If saving birds is an economic good, it should be a sum-like variable: saving 200,000 birds should be worth much more than saving 2,000. Yet the average contributions of the three groups were $80, $78 and $88 respectively. The number of birds made very little difference. What participants in all three groups were responding to was a prototype: the awful image of a helpless bird drowning, its feathers soaked in thick oil. According to the book, the almost complete neglect of quantity in such emotional contexts has been confirmed many times.",
+   "noktalar": [
+    "Willingness to pay for 2,000 / 20,000 / 200,000 birds: $80 / $78 / $88",
+    "The number of birds made almost no difference",
+    "What people responded to was the prototype: an image of a drowning, oil-soaked bird",
+    "Neglect of quantity in emotional contexts has been confirmed many times"
+   ]
+  },
+  {
+   "baslik": "Intensity matching",
+   "metin": "Questions about your happiness, the president's popularity, the proper punishment of financial criminals and the prospects of a politician share an important feature: they all refer to an underlying dimension of intensity or amount, which permits the use of the word “more”: happier, more popular, more severe or (for a politician) more powerful. A candidate's political future, for example, can range from “She will be defeated in the primary” to “She will someday be president of the United States.” Here we encounter a new ability of System 1: an underlying scale of intensity allows matching across diverse dimensions. If crimes were colors, murder would be a deeper shade of red than theft. If crimes were expressed as music, mass murder would be played fortissimo, while accumulating unpaid parking tickets would be a faint pianissimo. And of course you have similar feelings about the intensity of punishments. In classic experiments, some people adjusted the loudness of a sound to the severity of crimes, and others adjusted it to the severity of legal punishments. If you heard two notes, one for the crime and one for the punishment, you would feel a sense of injustice if one were much louder than the other.",
+   "noktalar": [
+    "Many questions carry an underlying intensity dimension (“more” happy, popular, severe)",
+    "System 1 can match intensities across different dimensions",
+    "Murder is a deeper red than theft; mass murder is fortissimo",
+    "The loudness of a sound can be adjusted to the severity of crime and punishment",
+    "If the intensities of crime and punishment do not match, injustice is felt"
+   ]
+  },
+  {
+   "baslik": "Julie read fluently at age four: the matching game",
+   "metin": "Kahneman gives an example we will meet again later: “Julie read fluently when she was four years old.” Now match Julie's reading prowess as a child to the following scales of intensity. How tall is a man who is as tall as Julie was precocious? What about 6 feet (about 1.83 m)? Obviously too little. 7 feet (about 2.13 m)? Probably too much. You are looking for a height that is as remarkable as reading at four: quite remarkable, but not extraordinary. Reading at fifteen months would be extraordinary, perhaps like a man who is 7 feet 8 inches (about 2.34 m) tall. What level of income in your profession matches Julie's reading achievement? Which crime is as severe as Julie was precocious? What graduating GPA in an Ivy League college matches Julie's reading? Not very hard, was it? Moreover, you can be assured that your matches will be quite close to those of other people in your cultural milieu. Kahneman says we will see later that when people are asked to predict Julie's college GPA from the age at which she learned to read, they translate from one scale to the other and pick the matching GPA. And we will also see why predicting by matching is statistically wrong, although it is perfectly natural for System 1 and acceptable to the System 2 of most people other than statisticians.",
+   "noktalar": [
+    "Julie read fluently at four: remarkable, but not extraordinary",
+    "Height matching: 6 feet too little, 7 feet too much; reading at 15 months ≈ 7 feet 8 inches",
+    "It can also be matched to income, crime and an Ivy League GPA",
+    "Matches are close to one another among people in the same culture",
+    "Predicting by matching is statistically wrong but feels natural to System 1"
+   ]
+  },
+  {
+   "baslik": "The mental shotgun: VOTE–NOTE, VOTE–GOAT",
+   "metin": "System 1 carries out many computations at any given moment. Some of them are routine assessments that go on continuously: as long as your eyes are open, your brain computes a full three-dimensional representation of what is in your field of view, with the shapes of objects, their positions in space and their identities. No intention is needed to start this operation or the continuous monitoring for violated expectations. Unlike these routine assessments, other computations are made only when needed: you do not keep assessing how happy or wealthy you are, and even if you are a political addict you do not keep assessing the president's prospects. Occasional judgments are voluntary; they happen only when you intend them. You do not automatically count the syllables of every word you read, but you can do so if you choose. Our control over intended computations, however, is far from precise: we often compute much more than we want or need. Kahneman calls this excess computation the mental shotgun: it is impossible to aim a shotgun at a single point, because it fires pellets that scatter, and it seems almost as hard for System 1 not to do more than System 2 asks of it. Two experiments he read long ago suggested this image. In the first, participants listened to pairs of words and were asked to press a key as quickly as possible whenever they detected that the words rhymed. The words rhyme in both of these pairs: VOTE–NOTE and VOTE–GOAT. You see the difference because you are reading the pairs: VOTE and GOAT rhyme but are spelled differently. The participants only heard the words, yet they were influenced by the spelling too: they were distinctly slower to recognize the words as rhyming when the spellings differed. Although the instructions required only a comparison of sounds, the participants also compared spellings, and the mismatch on the irrelevant dimension slowed them down. An intention to answer one question evoked another, which was not only superfluous but actually harmful to the main task.",
+   "noktalar": [
+    "Routine assessments are continuous and unintended (3D vision, violated expectations)",
+    "Other judgments are voluntary and are made only when intended",
+    "The mental shotgun: we compute more than we want",
+    "The VOTE–GOAT pair was judged “rhyming” more slowly because the spelling differs",
+    "Unnecessary computation can harm the main task"
+   ]
+  },
+  {
+   "baslik": "“Some jobs are snakes”: computing metaphorical truth",
+   "metin": "In the second study, people listened to a series of sentences and were asked to press one key as quickly as possible if the sentence was literally true and another key if it was not. What are the correct responses for the following sentences? Some roads are snakes. Some jobs are snakes. Some jobs are jails. All three sentences are literally false. But you probably noticed that the second sentence is more obviously false than the other two; the reaction times collected in the experiment confirmed a substantial difference. The reason for the difference is that the two difficult sentences can be metaphorically true (winding roads can be likened to snakes, oppressive jobs to jails). Once again, the intention to perform one computation evoked another. And once again, the correct answer prevailed in the conflict, but the conflict with the irrelevant answer disrupted performance. Kahneman says that in the next chapter he will show how the combination of the mental shotgun with intensity matching explains why we have intuitive judgments about many things we know little about.",
+   "noktalar": [
+    "All three sentences are literally false",
+    "“Some jobs are snakes” is the most obviously false; the other two are answered more slowly",
+    "Why: the other two can be metaphorically true",
+    "The correct answer wins, but the unnecessary computation disrupts performance",
+    "Mental shotgun + intensity matching = intuitions even on topics we know little about"
+   ]
+  }
+ ],
+ "puf": [
+  "Know that on first meeting someone you automatically form a “trustworthy or dominant?” impression; this impression is flawed and should not decide on its own.",
+  "When choosing a candidate or executive, separate the “looks competent” impression (strong chin, confident smile) from concrete performance data.",
+  "If you have little information on a subject, expect System 1 cues such as faces and appearance to influence your decision more; gather information first.",
+  "In donations, insurance or campaign budgets, deliberately take the number into account: the difference between 2,000 and 200,000 can get lost in an emotional image.",
+  "When estimating a project's total cost or duration, do not trust your “average” impression; write down the number of parts and the average separately, and multiply.",
+  "In decisions about penalties, bonuses or compensation, remember that the intensity-matching feeling (“this punishment fits this crime”) can be statistically flawed as a prediction method.",
+  "When assessing a company's financial soundness, deliberately set aside the question of whether you like its products (the mental shotgun).",
+  "In tasks slowed by the mental shotgun (e.g., audio checks, quick verification), remove irrelevant information from the screen or desk.",
+  "Judging attractiveness is an automatic basic assessment; use blind evaluation to reduce this effect in hiring or assessment.",
+  "When translating someone's excellence in one area into another (e.g., early reading in childhood → university success), ask whether this is matching or a real prediction."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A member of an investment committee is asked whether a company is financially sound. The member says he loves the company's products and gives a positive assessment.",
+   "soru": "Based on the example sentences at the end of the chapter, what kind of error is this?",
+   "secenekler": [
+    "An accurate use of intensity matching",
+    "Correct measurement of a sum-like variable with a prototype",
+    "A clear instance of the mental shotgun",
+    "A deliberate System 2 analysis"
+   ],
+   "aciklama": "The sentence from the book: “He was asked whether he thought the company was financially sound, but he couldn’t forget that he likes their product.” The intention to answer one question also triggered an irrelevant assessment."
+  },
+  {
+   "durum": "A charity is preparing two separate campaigns: one says “Save 5,000 children,” the other “Save 500,000 children.” Both campaigns use the same heartbreaking photograph of a child.",
+   "soru": "Based on the Exxon Valdez bird experiment, what can be expected of the donation amounts?",
+   "secenekler": [
+    "The second campaign raises about 100 times more in donations",
+    "Donations will be exactly proportional to the number",
+    "No donations come in because the large number seems unbelievable",
+    "The donation amounts may turn out close to each other"
+   ],
+   "aciklama": "Average willingness to pay for 2,000, 20,000 and 200,000 birds was $80, $78 and $88. People respond to the prototype image, not the number; in emotional contexts quantity is neglected."
+  },
+  {
+   "durum": "A party will choose between two candidates in a district. Consultants say the candidate whose photo looks “more competent” will win most voters; most voters in the district are not very interested in politics and watch a lot of television.",
+   "soru": "According to Todorov and the follow-up studies, which is true?",
+   "secenekler": [
+    "Among such voters, the facial competence effect is larger",
+    "Facial competence is a strong indicator of success in office",
+    "The likability rating is more decisive than the competence rating",
+    "The face effect has been seen only in US elections"
+   ],
+   "aciklama": "The competence effect was about three times larger among poorly informed, TV-prone voters. But there is no evidence that these facial features predict performance in office."
+  },
+  {
+   "durum": "Estimating how long a job of 40 tasks will take, a project manager immediately says “about a month” on the impression that “tasks seem to take 2 days on average,” without actually doing any calculation.",
+   "soru": "According to the chapter, which weakness plays a role in this estimate?",
+   "secenekler": [
+    "System 1 cannot sense the average at all",
+    "System 1 senses the average but not the sum",
+    "System 2 is always inaccurate in calculating totals",
+    "As the number of tasks increases, the impression of the average disappears"
+   ],
+   "aciklama": "Because System 1 represents categories by prototypes, it is good with averages and poor with sums. The total (40 × 2 = 80 working days) can only be found through System 2's deliberate calculation."
+  },
+  {
+   "durum": "A disciplinary board proposes a very severe penalty for a minor rule violation. One board member says, “This sounds wrong, as if one were a whisper and the other a shout.”",
+   "soru": "Which ability in the book explains this feeling?",
+   "secenekler": [
+    "The mental shotgun",
+    "Mere exposure",
+    "Intensity matching",
+    "Neglect of base rates"
+   ],
+   "aciklama": "The intensity scales of crime and punishment are matched; if one of two notes were much louder than the other, injustice would be felt. The sentence from the book: the punishment won't feel just unless its intensity matches the crime."
+  },
+  {
+   "durum": "A manager says that an intern who, like Julie, began reading at four will certainly perform at a “top” level in the company, and that this will be “equally exceptional.”",
+   "soru": "According to the book, what can be said about this prediction method?",
+   "secenekler": [
+    "It is a statistically flawless, reliable prediction method",
+    "It is the product of careful calculation by System 2",
+    "It is a method used only by statisticians",
+    "Matching across scales; natural but statistically wrong"
+   ],
+   "aciklama": "Translating exceptionality on one scale directly into another scale is matching. Kahneman says it feels natural to System 1 but is statistically wrong (details in later chapters)."
+  },
+  {
+   "durum": "A recruiter says she unknowingly rates the résumés of candidates she finds attractive more favorably and cannot prevent it.",
+   "soru": "How does the first example sentence at the end of the chapter explain this?",
+   "secenekler": [
+    "Attractiveness is an automatic basic assessment, and it has an influence",
+    "Judging attractiveness is an optional System 2 computation",
+    "Attractiveness only matters in the first interview",
+    "Attractiveness can have no effect at all on evaluation"
+   ],
+   "aciklama": "The sentence from the book: “Evaluating people as attractive or not is a basic assessment. You do that automatically whether or not you want to, and it influences you.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the book, why do “basic assessments” matter in intuitive judgment?",
+   "secenekler": [
+    "They are made only deliberately, by System 2",
+    "They are always statistically correct",
+    "They easily take the place of harder questions",
+    "They are produced only in moments of danger"
+   ],
+   "aciklama": "System 1 continuously produces basic assessments, and these easily stand in for difficult questions; this is the central idea of the heuristics and biases approach."
+  },
+  {
+   "soru": "Which ability of System 1 does the question “If Sam were as tall as he is intelligent, how tall would he be?” show?",
+   "secenekler": [
+    "Computing an average",
+    "Searching memory deliberately and systematically",
+    "Making causal inferences",
+    "Translating across dimensions"
+   ],
+   "aciklama": "System 1 can translate values across dimensions (intelligence → height); this ability supports substitution."
+  },
+  {
+   "soru": "According to the book, what are a good mood and cognitive ease the human counterparts of?",
+   "secenekler": [
+    "The judgment of safety and familiarity",
+    "Assessments of the level of threat and danger",
+    "The drive for curiosity and exploration",
+    "Fatigue and depletion"
+   ],
+   "aciklama": "Evolution shaped System 1 to assess situations continuously; a good mood and ease are the human counterparts of assessments of safety and familiarity."
+  },
+  {
+   "soru": "According to Todorov, which two attributes are assessed from a stranger's face at a glance?",
+   "secenekler": [
+    "Intelligence and level of education",
+    "Dominance and trustworthiness",
+    "Age and health",
+    "Wealth and social status"
+   ],
+   "aciklama": "The shape of the face gives cues for assessing dominance (a square chin), and the facial expression gives cues for assessing intention and trustworthiness."
+  },
+  {
+   "soru": "According to Todorov, what is the facial cue for assessing dominance?",
+   "secenekler": [
+    "The color of the eyes",
+    "A smile or a frown",
+    "The shape of the face (a square chin)",
+    "Skin color"
+   ],
+   "aciklama": "The shape of the face is the cue for dominance (a strong square chin); the facial expression is the cue for assessing intention."
+  },
+  {
+   "soru": "In Todorov's study, in roughly what percentage of senate, congressional and gubernatorial races did the candidate whose face was judged more competent win?",
+   "secenekler": [
+    "50%",
+    "60%",
+    "90%",
+    "70%"
+   ],
+   "aciklama": "In about 70% of them, the winner was the candidate whose face had received the higher competence rating."
+  },
+  {
+   "soru": "In Todorov's study, which facial rating better predicted election results?",
+   "secenekler": [
+    "Competence",
+    "Attractiveness",
+    "Likability",
+    "Age"
+   ],
+   "aciklama": "To Kahneman's surprise as well, competence ratings predicted voting outcomes much better than likability ratings."
+  },
+  {
+   "soru": "According to Todorov, which features does a “competent-looking” face combine?",
+   "secenekler": [
+    "A round chin and a big, broad smile",
+    "A strong chin and a slight, confident smile",
+    "A square chin and a downturned mouth",
+    "A thin face and a serious expression"
+   ],
+   "aciklama": "People judge competence by combining strength and trustworthiness: a strong chin + a slight, confident smile. A square chin with a downturned mouth, by contrast, spells trouble."
+  },
+  {
+   "soru": "In which group of voters was the effect of facial competence on voting about three times larger?",
+   "secenekler": [
+    "Among politically informed voters who watch little TV",
+    "Among older and retired voters",
+    "Among uninformed voters who watch a lot of TV",
+    "Among young first-time voters"
+   ],
+   "aciklama": "The effect was about three times larger among poorly informed, TV-prone voters; the weight of System 1 in voting decisions varies from person to person."
+  },
+  {
+   "soru": "When you see the blocks in Figure 7, what can you not know immediately?",
+   "secenekler": [
+    "That the two towers are the same height",
+    "That the two towers resemble each other more than the floor blocks",
+    "That the blocks are in different positions",
+    "That the left tower and the floor have equal numbers of blocks"
+   ],
+   "aciklama": "The equal height and similarity of the towers are seen instantly; but confirming that the numbers of blocks are equal requires counting, that is, System 2."
+  },
+  {
+   "soru": "How long does it take to register the average length of an array of lines?",
+   "secenekler": [
+    "A fraction of a second",
+    "About 5 seconds",
+    "About 30 seconds",
+    "It can only be found by careful measurement"
+   ],
+   "aciklama": "A fraction of a second is enough, and this judgment is not impaired even while the person is busy with a memory task; System 1 does it automatically."
+  },
+  {
+   "soru": "According to the book, when can we form a precise immediate impression of the number of objects in an array?",
+   "secenekler": [
+    "If there are ten objects or fewer",
+    "If there are at most four objects",
+    "If the objects are the same color",
+    "If the objects are arranged in a regular order"
+   ],
+   "aciklama": "With four objects or fewer the impression of number is precise; with more, it is rough."
+  },
+  {
+   "soru": "Why is System 1 good with averages and poor with sums?",
+   "secenekler": [
+    "Because sums are always very large",
+    "Because it cannot work with numbers at all",
+    "Because it represents categories by prototypes",
+    "Because averages are emotionally much more neutral"
+   ],
+   "aciklama": "System 1 represents categories by prototypes; the size of the category (the number of instances) is ignored in judgments about sum-like variables."
+  },
+  {
+   "soru": "In the Exxon Valdez experiment, what was the average willingness to pay for 2,000, 20,000 and 200,000 birds?",
+   "secenekler": [
+    "$20, $200 and $2,000",
+    "$8, $78 and $880",
+    "$80, $180 and $880",
+    "$80, $78 and $88"
+   ],
+   "aciklama": "$80, $78 and $88 respectively: the number made very little difference, because people were responding to the prototype of an oil-soaked bird."
+  },
+  {
+   "soru": "In the book's analogy “if crimes were music,” how would mass murder be played?",
+   "secenekler": [
+    "Fortissimo (very loud)",
+    "Pianissimo (very soft)",
+    "Staccato (short and detached)",
+    "Adagio (at a slow tempo)"
+   ],
+   "aciklama": "Mass murder would be played fortissimo, while accumulating unpaid parking tickets would be a faint pianissimo: intensity matching."
+  },
+  {
+   "soru": "In the Julie example, what height corresponds to reading at fifteen months?",
+   "secenekler": [
+    "6 feet",
+    "7 feet 8 inches",
+    "7 feet",
+    "6 feet 6.5 inches"
+   ],
+   "aciklama": "Reading at four is quite remarkable but not extraordinary (between 6 and 7 feet); reading at fifteen months would be extraordinary, perhaps like 7 feet 8 inches."
+  },
+  {
+   "soru": "According to Kahneman, what kind of method is predicting Julie's GPA by matching from her reading age?",
+   "secenekler": [
+    "Both natural and statistically correct",
+    "Statistically correct but foreign to System 1",
+    "Natural to System 1 but statistically wrong",
+    "A method used only by statisticians"
+   ],
+   "aciklama": "Predicting by matching is perfectly natural to System 1 and acceptable to most people's System 2 except statisticians'; but it is statistically wrong."
+  },
+  {
+   "soru": "What does the mental shotgun mean?",
+   "secenekler": [
+    "Attention locking onto one point",
+    "System 2 completely suppressing System 1",
+    "Memory producing random recollections",
+    "Computing more than was asked for"
+   ],
+   "aciklama": "You cannot aim a shotgun at a single point; System 1 likewise computes more than System 2 asks of it."
+  },
+  {
+   "soru": "Why was recognizing the pair VOTE–GOAT as rhyming slower than VOTE–NOTE?",
+   "secenekler": [
+    "Spellings were compared too, and the mismatch slowed things down",
+    "The word GOAT is less familiar to participants",
+    "VOTE and GOAT do not actually rhyme",
+    "The words were read by different people in different tones of voice"
+   ],
+   "aciklama": "Although only a comparison of sounds was asked for, participants also compared spellings; the mismatch on an irrelevant dimension slowed the task."
+  },
+  {
+   "soru": "Of the sentences “Some roads are snakes / Some jobs are snakes / Some jobs are jails,” which is answered “false” most quickly?",
+   "secenekler": [
+    "Some roads are snakes",
+    "Some jobs are snakes",
+    "Some jobs are jails",
+    "All three at the same speed"
+   ],
+   "aciklama": "All three are literally false; but the other two are answered more slowly because they can be metaphorically true."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Basic assessments",
+   "arka": "Assessments that System 1 continuously produces without intention or effort; they easily stand in for hard questions."
+  },
+  {
+   "on": "Translation across dimensions",
+   "arka": "Being able to answer “If Sam were as tall as he is intelligent, how tall would he be?” with ease."
+  },
+  {
+   "on": "Basic evolutionary questions",
+   "arka": "How are things going? Is there a threat or an opportunity? Is everything normal? Should I approach or avoid?"
+  },
+  {
+   "on": "Todorov: two assessments from a face",
+   "arka": "Dominance (the shape of the face, a square chin) and trustworthiness (the facial expression: a smile or a frown)."
+  },
+  {
+   "on": "The limit of face reading",
+   "arka": "A round chin is not a reliable sign of meekness; a smile can be faked to some extent."
+  },
+  {
+   "on": "Competent faces and elections",
+   "arka": "In ~70% of races the candidate whose face was judged more competent won; competence was a better predictor than likability."
+  },
+  {
+   "on": "The competent-looking face",
+   "arka": "A strong chin + a slight, confident smile. There is no evidence that it predicts performance in office."
+  },
+  {
+   "on": "The uninformed, TV-prone voter",
+   "arka": "The facial competence effect is about three times larger among these voters."
+  },
+  {
+   "on": "Figure 7 (blocks)",
+   "arka": "The towers' equal height is seen instantly; the equality of block numbers is known only by counting (System 2)."
+  },
+  {
+   "on": "Figure 8 (lines)",
+   "arka": "The average length is sensed in a fraction of a second; the total length requires System 2's calculation."
+  },
+  {
+   "on": "Representation by prototype",
+   "arka": "System 1 represents categories by typical exemplars: good with averages, poor with sums."
+  },
+  {
+   "on": "Sum-like variables",
+   "arka": "Variables for which the size of the category matters; System 1 tends to ignore this size."
+  },
+  {
+   "on": "The Exxon Valdez birds",
+   "arka": "An average of $80 / $78 / $88 for 2,000 / 20,000 / 200,000 birds: not the number, but the prototype of an oil-soaked bird."
+  },
+  {
+   "on": "Intensity matching",
+   "arka": "Matching intensity across dimensions: murder is a deeper red than theft, mass murder is fortissimo."
+  },
+  {
+   "on": "Notes for crime and punishment",
+   "arka": "The loudness of a sound can be adjusted to the severity of crime and punishment; if the two do not match, injustice is felt."
+  },
+  {
+   "on": "Julie read at four",
+   "arka": "Height matching: 6 feet too little, 7 feet too much; reading at 15 months ≈ 7 feet 8 inches. Predicting GPA this way is statistically wrong."
+  },
+  {
+   "on": "The mental shotgun",
+   "arka": "The intention to compute one thing triggers other computations as well; we compute more than we want."
+  },
+  {
+   "on": "VOTE–NOTE / VOTE–GOAT",
+   "arka": "Only the sounds were to be compared, but spelling was compared too; the differently spelled pair was recognized more slowly."
+  },
+  {
+   "on": "“Some jobs are snakes”",
+   "arka": "The most obviously false sentence; “some roads are snakes” and “some jobs are jails” are answered more slowly because they can be metaphorically true."
+  },
+  {
+   "on": "Saying: “Evaluating people as attractive or not is a basic assessment. You do that automatically whether or not you want to, and it influences you.”",
+   "arka": "Basic assessments are automatic."
+  },
+  {
+   "on": "Saying: “There are circuits in the brain that evaluate dominance from the shape of the face. He looks the part for a leadership role.”",
+   "arka": "Reading dominance from a face is automatic (but it does not predict performance)."
+  },
+  {
+   "on": "Saying: “The punishment won’t feel just unless its intensity matches the crime. Just like you can match the loudness of a sound to the brightness of a light.”",
+   "arka": "Intensity matching determines the sense of fairness."
+  },
+  {
+   "on": "Saying: “This was a clear instance of a mental shotgun. He was asked whether he thought the company was financially sound, but he couldn’t forget that he likes their product.”",
+   "arka": "An irrelevant assessment intrudes on the judgment."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "What information can you NOT get instantly from a brief glance at this figure?",
+   "secenekler": [
+    "That the two towers are roughly the same height",
+    "That the left tower and the floor have equal numbers of blocks",
+    "That the two towers resemble each other more than the floor blocks",
+    "That the floor blocks are arranged differently from the towers"
+   ],
+   "aciklama": "At a glance you see the towers' equal height and similarity; but the equality of the numbers of blocks is known only by counting and comparing the two sets, that is, with System 2."
+  },
+  {
+   "soru": "Looking at these lines, what information does System 1 produce effortlessly and instantly?",
+   "secenekler": [
+    "The total length of the lines",
+    "The length of each line in centimeters",
+    "The average length of the lines",
+    "The ratio of the lines' total length to the average"
+   ],
+   "aciklama": "The average length is registered accurately in a fraction of a second, even when busy. System 1 has no suggestion for the total length; System 2 must multiply the average by the number."
+  }
+ ]
+}

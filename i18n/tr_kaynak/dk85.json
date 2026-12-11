@@ -1,0 +1,606 @@
+{
+ "id": "dk85",
+ "kitap": "kahneman",
+ "bolum": "Sonuçlar",
+ "baslik": "Sonuçlar — İki Benlik, Econ'lar ve İnsanlar, İki Sistem",
+ "alt": "Kitabın üç ayrımı gerçek hayatta, politikada ve kurumlarda ne işe yarar?",
+ "ozet": "Kahneman son bölümde kitabın üç ayrımını tersten ele alıyor: iki benlik (deneyimleyen ve hatırlayan), iki tür (Econ'lar ve İnsanlar) ve iki sistem (Sistem 1 ve Sistem 2). Hatırlayan benliğin zamanı yok sayan kurallarını, rasyonelliğin “tutarlılık” tanımını, Chicago okulu ile davranışsal iktisat tartışmasını, dürtme (nudge) ve liberter paternalizmi, son olarak da bireylerin ve kurumların hatalara karşı neler yapabileceğini anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "Üç ayrım ve iki benlik: hatırlayan benliğin seçimleri neden hatalı?",
+   "metin": "Kitap iki hayali karakterle başladı, iki türü tartıştı ve iki benlikle bitti. İki karakter, hızlı düşünmeyi yapan sezgisel Sistem 1 ile yavaş düşünmeyi yapan, Sistem 1'i izleyen ve sınırlı kaynaklarıyla elinden geldiğince kontrolü elinde tutan çabalı Sistem 2'dir. İki tür, teori diyarında yaşayan hayali Econ'lar ile gerçek dünyada davranan İnsanlardır. İki benlik ise yaşamı yaşayan deneyimleyen benlik ile skoru tutup seçimleri yapan hatırlayan benliktir. Kahneman son bölümde bu üç ayrımın uygulamalarını ters sırayla, yani önce iki benlikten başlayarak ele alıyor. Hatırlayan benlik ile deneyimleyen benliğin çıkarları arasındaki çatışma, yazarın sandığından zor bir problem çıktı. Soğuk el deneyinde süre ihmali ile doruk-son kuralı açıkça saçma seçimlere yol açtı: katılımcılar seçimi hatırlayan benliğe bıraktı ve daha fazla acı içerse de daha iyi hatıra bırakan denemeyi tekrarlamayı seçti. Hatıranın kalitesine göre seçmek, örneğin travma sonrası stres ihtimalinin olduğu uç durumlarda haklı olabilir; ama soğuk el travmatik değildi. Başkası adına seçim yapan tarafsız bir gözlemci kısa denemeyi seçerdi; insanların kendi adlarına yaptığı seçimler hata olarak nitelenmeyi hak ediyor. Operada ve Jen'in hayatında görülen süre ihmali ve doruk-son kuralı da aynı ölçüde savunulamaz: bütün bir hayatı son anlarıyla değerlendirmek ya da hangi hayatın daha arzu edilir olduğuna karar verirken süreye hiç ağırlık vermemek anlamsızdır.",
+   "noktalar": [
+    "İki karakter: Sistem 1 (hızlı) ve Sistem 2 (yavaş, denetleyici)",
+    "İki tür: Econ'lar (teori) ve İnsanlar (gerçek dünya)",
+    "İki benlik: deneyimleyen ve hatırlayan",
+    "Soğuk el seçimleri açıkça saçmaydı",
+    "Hatıraya göre seçmek yalnızca uç durumlarda (TSSB riski) haklı olabilir",
+    "Tarafsız gözlemci kısa denemeyi seçerdi"
+   ]
+  },
+  {
+   "baslik": "Zaman en sınırlı kaynaktır: hatırlayan benliğin önyargıları",
+   "metin": "Hatırlayan benlik Sistem 2'nin bir inşasıdır; ama epizodları ve hayatları değerlendirme biçiminin ayırt edici özellikleri hafızamızın özellikleridir. Süre ihmali ve doruk-son kuralı Sistem 1'den kaynaklanır ve Sistem 2'nin değerleriyle örtüşmek zorunda değildir: sürenin önemli olduğuna inanırız, hafızamız ise önemli olmadığını söyler. Geçmişi değerlendiren kurallar karar vermek için kötü rehberlerdir, çünkü zaman önemlidir; varoluşumuzun temel gerçeği zamanın en sınırlı kaynak olmasıdır. Bu ikili, uzun süreli ılımlı bir mutluluk yerine kısa süreli yoğun bir sevinci kayıran bir önyargı yaratır. Aynı önyargının ayna görüntüsü, kısa süreli yoğun ama katlanılabilir bir acıdan, çok daha uzun süreli ılımlı bir acıdan daha fazla korkmamıza yol açar. Süre ihmali ayrıca sonu daha iyi olacak diye uzun bir hafif tatsızlığı kabul etmemize ve kötü bitme ihtimali varsa uzun mutlu bir dönem fırsatından vazgeçmemize neden olur. “Yapma, pişman olursun” öğüdü bilge gelir, çünkü beklenen pişmanlık hatırlayan benliğin hükmüdür; ama o bakış her zaman doğru değildir. Deneyimleyen benliğin çıkarını gözeten tarafsız bir gözlemci farklı bir öğüt verebilir; süre ihmali, doruk ve sona aşırı vurgu ve sonradan görme (hindsight) yatkınlığı birleşince gerçek deneyimimizin çarpık bir yansıması ortaya çıkar.",
+   "noktalar": [
+    "Hatırlayan benlik Sistem 2'nin inşası; kuralları Sistem 1'den",
+    "Zaman en sınırlı kaynaktır, ama hafıza onu yok sayar",
+    "Kısa yoğun sevinci uzun ılımlı mutluluğa tercih etme eğilimi",
+    "“Yapma, pişman olursun” = hatırlayan benliğin hükmü, her zaman doğru değil"
+   ]
+  },
+  {
+   "baslik": "Süre ağırlıklı iyi oluş ve politika sonuçları",
+   "metin": "Süre ağırlıklı (duration-weighted) iyi oluş anlayışı, unutulmaz olsun ya da olmasın hayatın bütün anlarına eşit davranır. Bazı anlar unutulmaz ya da önemli oldukları için daha fazla ağırlık kazanır: unutulmaz bir anı düşünmeye harcanan zaman onun süresine eklenmelidir. Bir an, sonraki anların deneyimini değiştirerek de önem kazanabilir: keman çalışılan bir saat, yıllar sonra müzik çalma ya da dinleme saatlerini zenginleştirebilir; TSSB'ye yol açan kısa korkunç bir olay da yol açtığı uzun süreli acının toplam süresiyle tartılmalıdır. Bu bakışta bir anın unutulmaz ya da anlamlı olduğu ancak sonradan anlaşılır; “Bunu hep hatırlayacağım” ya da “Bu anlamlı bir an” sözleri içtenlikle söylense de çoğu zaman yanlış çıkan vaatler ya da tahminlerdir. Süre ağırlıklandırmanın mantığı güçlüdür ama tam bir teori olamaz, çünkü insanlar hatırlayan benlikleriyle özdeşleşir ve hikâyelerini önemser; iki benlik de hesaba katılmalıdır. Konu tıp ve refah politikalarını da ilgilendiriyor: körlük, sağırlık ya da böbrek yetmezliği tedavisine yatırım, insanların bu durumlardan ne kadar korktuğuna mı, hastaların gerçekten yaşadığı acıya mı, yoksa kurtulma isteğinin yoğunluğuna ve buna verecekleri fedakârlığa mı göre belirlenmeli? Körlük ile sağırlığın ya da kolostomi ile diyalizin sıralaması kullanılan ölçüye göre değişebilir. Yazara göre toplumdaki acı miktarını gösteren bir endeksin bir gün işsizlik, engellilik ve gelir ölçüleriyle birlikte ulusal istatistiklere girmesi artık düşünülebilir.",
+   "noktalar": [
+    "Süre ağırlıklı görüş: bütün anlara eşit davranır",
+    "Keman pratiği ve TSSB: sonraki anları etkileyen anlar ağırlık kazanır",
+    "“Hep hatırlayacağım” = çoğu zaman yanlış çıkan bir tahmin",
+    "Tedavi yatırımı: korku mu, yaşanan acı mı, kurtulma isteği mi?",
+    "Ulusal istatistiklerde bir acı endeksi düşünülebilir"
+   ]
+  },
+  {
+   "baslik": "Econ'lar ve İnsanlar: rasyonellik tutarlılıktır",
+   "metin": "Gündelik dilde, akıl yürütülebilen, inançları gerçeklikle genel olarak uyumlu, tercihleri çıkar ve değerleriyle örtüşen insanlara makul (reasonable) deriz. “Rasyonel” kelimesi daha fazla düşünme, hesap ve daha az sıcaklık çağrıştırır, ama gündelik dilde rasyonel biri kesinlikle makuldür. İktisatçılar ve karar teorisyenleri için ise kelimenin anlamı bambaşkadır: tek test, inanç ve tercihlerin makul olması değil, iç tutarlılıktır. Rasyonel biri, diğer bütün inançları hayaletlerin varlığıyla tutarlı olduğu sürece hayaletlere inanabilir; tercihleri tutarlıysa sevilmek yerine nefret edilmeyi tercih edebilir. Rasyonellik, makul olsun ya da olmasın mantıksal tutarlılıktır. Econ'lar bu tanıma göre rasyoneldir; ama İnsanların böyle olamayacağına dair ezici kanıt var: bir Econ hazırlama etkisine (priming), WYSIATI'ye, dar çerçevelemeye, içeriden bakışa ya da tercih tersinmelerine kapılmaz. Bu tanım sonlu bir zihnin uygulayamayacağı mantık kurallarına bağlılık istediği için imkânsız derecede kısıtlayıcıdır. Makul insanlar bu tanıma göre rasyonel olamaz, ama bu yüzden irrasyonel diye damgalanmamalıdır. “İrrasyonel” dürtüsellik, duygusallık ve makul argümana inatla direnme çağrıştıran güçlü bir kelimedir; Kahneman, Tversky ile çalışmalarının insan seçimlerinin irrasyonel olduğunu kanıtladığı söylendiğinde irkiliyor: araştırmaları yalnızca İnsanların rasyonel ajan modeliyle iyi betimlenmediğini gösterdi.",
+   "noktalar": [
+    "Gündelik dilde rasyonel = makul",
+    "İktisatta rasyonel = iç tutarlılık, makul olsun olmasın",
+    "Econ priming, WYSIATI, dar çerçeve, içeriden bakış, tercih tersinmesine kapılmaz",
+    "İnsanlar irrasyonel değil; rasyonel ajan modeli onları iyi betimlemiyor"
+   ]
+  },
+  {
+   "baslik": "Chicago okulu ve liberter yaklaşım: özgürlük bedava mı?",
+   "metin": "İnsanların irrasyonel olmadığı ama daha doğru yargılar ve daha iyi kararlar için sık sık yardıma ihtiyaç duyduğu, politika ve kurumların bazen bu yardımı sağlayabileceği iddiası masum görünse de tartışmalıdır. Önemli Chicago iktisat okulunun yorumunda insan rasyonelliğine inanç, insanları kendi seçimlerine karşı korumanın gereksiz, hatta ahlaksız olduğu bir ideolojiyle bağlantılıdır: rasyonel insanlar özgür olmalı ve kendilerine bakmaktan sorumlu olmalıdır. Okulun önde gelen ismi Milton Friedman bu görüşü bir kitabının adında dile getirdi: Free to Choose (Seçme Özgürlüğü). Ajanların rasyonel olduğu varsayımı, liberter kamu politikasının entelektüel temelidir: seçimler başkalarına zarar vermedikçe bireyin seçme hakkına karışma. Ünlü bir örnek A Theory of Rational Addiction (Rasyonel Bağımlılık Teorisi) makalesidir: yoğun ve anlık hazza güçlü tercihi olan rasyonel bir ajanın gelecekteki bağımlılığı bilerek kabul edebileceğini açıklar. Nobel ödüllü Gary Becker'ın yarı şaka “obezite salgını, diyabete yakında çare bulunacağı inancıyla açıklanabilir” demesi değerli bir noktaya işaret ediyordu: tuhaf davranışlar gördüğümüzde önce iyi bir nedenleri olup olmadığına bakmalı, psikolojik açıklamalara ancak nedenler inandırıcılığını yitirince başvurmalıyız; Kahneman Becker'ın obezite açıklamasının muhtemelen öyle olduğunu düşünüyor. Econ'lardan oluşan bir ulusta devlet yoldan çekilmeli: kasksız motosiklet süren, emeklilik için birikim yapmayan ya da bağımlılık yapan maddelere yönelen yurttaş ne yaptığını bilir. Davranışsal iktisatçılar için ise özgürlüğün bir bedeli vardır: kötü seçim yapan bireyler ve onlara yardım etmek zorunda hisseden toplum öder. Hiçbir davranışsal iktisatçı yurttaşları dengeli beslenmeye zorlayan bir devlet istemez; ama Chicago okulu için özgürlük bedavadır, çünkü rasyonel ajanlar hata yapmaz.",
+   "noktalar": [
+    "Chicago okulu: rasyonel insanı korumak gereksiz, hatta ahlaksız",
+    "Friedman: Free to Choose; liberter politika: zarar yoksa karışma",
+    "Rasyonel bağımlılık teorisi; Becker'ın obezite esprisi",
+    "Davranışsal iktisatta özgürlüğün bedeli var; Chicago'da özgürlük bedava"
+   ]
+  },
+  {
+   "baslik": "Dürtme (nudge) ve liberter paternalizm",
+   "metin": "2008'de iktisatçı Richard Thaler ve hukukçu Cass Sunstein, kısa sürede uluslararası çok satan ve davranışsal iktisadın kutsal kitabı olan Nudge'ı yazdı. Kitap dile Econ ve İnsan gibi kelimeler kazandırdı ve insanların özgürlüğünü kısıtlamadan iyi kararlar vermelerine yardım etme ikilemine bir dizi çözüm sundu. Thaler ve Sunstein, devletin ve diğer kurumların insanları uzun vadeli çıkarlarına hizmet eden kararlara dürtmesine izin veren liberter paternalizmi (libertarian paternalism) savunur. Emeklilik planına katılmanın varsayılan seçenek yapılması bir dürtme örneğidir: çıkmak için yalnızca bir kutuyu işaretlemek yeterliyken otomatik kayıtla kimsenin özgürlüğünün azaldığı söylenemez. Kararın çerçevelenmesi, yani Thaler ve Sunstein'ın deyişiyle seçim mimarisi (choice architecture), sonuç üzerinde büyük etki yapar. Psikolojisi sağlamdır: varsayılan seçenek doğal olarak normal seçim gibi algılanır; ondan sapmak bir eylemde bulunmaktır (commission), daha çabalı düşünme ister, daha fazla sorumluluk yükler ve hiçbir şey yapmamaktan daha çok pişmanlık uyandırır. Bunlar, başka türlü ne yapacağından emin olmayan birini yönlendirebilecek güçlü kuvvetlerdir.",
+   "noktalar": [
+    "Thaler ve Sunstein, Nudge (2008)",
+    "Liberter paternalizm: özgürlüğü kısmadan iyi karara dürtmek",
+    "Varsayılan emeklilik planı: çıkmak için bir kutu yeter",
+    "Seçim mimarisi (choice architecture)",
+    "Varsayılandan sapmak: çaba, sorumluluk, pişmanlık"
+   ]
+  },
+  {
+   "baslik": "İstismara karşı koruma: ince yazı ve sade sözleşmeler",
+   "metin": "İnsanlar, Econ'lardan daha çok, zayıflıklarını, özellikle Sistem 1'in tuhaflıklarını ve Sistem 2'nin tembelliğini bilerek istismar edenlere karşı da korunmaya ihtiyaç duyar. Rasyonel ajanların önemli kararları dikkatle verdiği ve kendilerine verilen tüm bilgiyi kullandığı varsayılır. Bir Econ sözleşmeyi imzalamadan önce ince yazıyı okur ve anlar; İnsanlar genelde okumaz. Müşterilerin rutin olarak okumadan imzalayacağı sözleşmeler tasarlayan vicdansız bir şirketin, önemli bilgiyi göz önünde saklamak için epey hukuki alanı vardır. Rasyonel ajan modelinin uç biçiminin zararlı bir sonucu, müşterilerin ilgili bilgi açıklandığı sürece başka korumaya ihtiyaç duymadığının varsayılmasıdır; yazının boyutu ve dilin karmaşıklığı önemsiz sayılır. Nudge'ın önerileri ise şirketlerin İnsan müşterilerin okuyup anlayabileceği kadar sade sözleşmeler sunmasını ister. Kârları müşterilerin daha iyi bilgilenmesinden zarar görebilecek şirketlerin bu önerilere ciddi direnç göstermesi, yazara göre iyi bir işarettir. Şirketlerin daha iyi ürünle rekabet ettiği dünya, kazananın en iyi kafa karıştıran olduğu dünyadan iyidir.",
+   "noktalar": [
+    "İnsanlar bilerek yapılan istismara karşı korunmalı",
+    "Econ ince yazıyı okur, İnsan okumaz",
+    "Uç model: bilgiyi açıklamak yeterli sayılır",
+    "Nudge: İnsanların anlayabileceği sade sözleşmeler"
+   ]
+  },
+  {
+   "baslik": "Save More Tomorrow, Nudge Unit ve devlette davranışsal ilkeler",
+   "metin": "Liberter paternalizmin dikkat çekici bir özelliği geniş bir siyasi yelpazeye hitap etmesidir. Davranışsal politikanın amiral gemisi olan Save More Tomorrow (Yarın Daha Çok Biriktir), Kongre'de aşırı muhafazakârlarla liberallerden oluşan sıra dışı bir koalisyonca desteklendi. Şirketlerin çalışanlarına sunduğu bu planda katılanlar, her zam aldıklarında işverenin birikim planına katkılarını sabit bir oranda artırmasına izin verir; artış, çalışan çıkmak istediğini bildirene kadar otomatik sürer. Richard Thaler ve Shlomo Benartzi'nin 2003'te önerdiği bu buluş milyonlarca çalışanın birikim oranını artırdı. Psikolojisi sağlamdır: hemen bir değişiklik istemediği için anlık kayba direnci aşar; birikimi zamlara bağlayarak kayıpları katlanması çok daha kolay olan vazgeçilmiş kazançlara çevirir; otomatiklik de Sistem 2'nin tembelliğini çalışanların uzun vadeli çıkarıyla hizalar; kimseyi zorlamadan, hile ya da yanıltma olmadan. Yaklaşım İngiltere ve Güney Kore'de, Muhafazakârlardan Obama'nın Demokrat yönetimine kadar pek çok kesimde benimsendi. İngiltere hükümeti resmî adı Behavioural Insight Team olan, ama herkesin Nudge Unit dediği küçük bir birim kurdu; Thaler bu ekibin danışmanı. Sunstein, Obama tarafından Bilgi ve Düzenleme İşleri Ofisi'nin (OIRA) yöneticiliğine atandı; Yönetim ve Bütçe Ofisi'nin 2010 raporu “açık, basit, belirgin ve anlamlı açıklamalar” önerdi ve bir sonucun kayıp olarak çerçevelenmesinin kazanç olarak sunulmasından daha etkili olabileceğini kabul etti. Uygulamalar arasında yakıt tüketimi açıklamalarının çerçevelenmesi, sağlık sigortasına otomatik kayıt, anlaşılmaz Gıda Piramidi yerine dengeli bir diyetle dolu Gıda Tabağı (Food Plate) imgesi ve et etiketinde “%90 yağsız” yazılabilmesini ancak “%10 yağ” ifadesinin bitişik, aynı renk, boyut ve yazı tipinde gösterilmesi şartına bağlayan USDA kuralı var.",
+   "noktalar": [
+    "Save More Tomorrow: zamla otomatik artan birikim (Thaler ve Benartzi, 2003)",
+    "Anlık kayıp yok, kayıp → vazgeçilmiş kazanç, tembellik → otomatiklik",
+    "İngiltere'nin Nudge Unit'i (Behavioural Insight Team)",
+    "Sunstein OIRA'da; “açık, basit, belirgin ve anlamlı açıklamalar”",
+    "Gıda Tabağı; “%90 yağsız” yanında eşit puntoda “%10 yağ”"
+   ]
+  },
+  {
+   "baslik": "İki sistem: Sistem 2 kim olduğumuzu sandığımız şeydir",
+   "metin": "Kitap zihnin işleyişini iki hayali karakter, otomatik Sistem 1 ve çabalı Sistem 2 arasındaki huzursuz bir etkileşim olarak anlattı. Ama iki sistem beyinde ya da başka bir yerde gerçekten yoktur: “Sistem 1 X'i yapar” demek, “X otomatik olarak olur” demenin kısayoludur; “Sistem 2 Y için seferber olur” ise “uyarılma artar, gözbebekleri büyür, dikkat odaklanır ve Y etkinliği gerçekleştirilir” demenin kısayoludur. Dikkatli Sistem 2, kim olduğumuzu düşündüğümüz şeydir: yargıları dile getirir ve seçimleri yapar, ama çoğu zaman Sistem 1'in ürettiği fikir ve duyguları onaylar ya da rasyonelleştirir. Bir projeye liderinin sevgili kız kardeşini hatırlattığı için iyimser baktığını ya da diş hekimine belli belirsiz benzeyen birini bu yüzden sevmediğini bilmeyebilirsin; açıklama istense hafızanda sunulabilir nedenler arar, mutlaka bulur ve uydurduğun hikâyeye inanırsın. Ama Sistem 2 yalnızca Sistem 1'in avukatı değildir; pek çok aptalca düşünce ve uygunsuz dürtünün dışa vurulmasını da engeller. Dikkat yatırımı birçok işte performansı artırır ve karşılaştırma, seçim, düzenli akıl yürütme gibi işler için şarttır. Yine de Sistem 2 rasyonellik timsali değildir: yetenekleri ve eriştiği bilgi sınırlıdır; çoğu zaman hata yaparız çünkü daha iyisini bilmeyiz.",
+   "noktalar": [
+    "Sistemler beyinde gerçek yapılar değil, kısayol ifadelerdir",
+    "Sistem 2 = kim olduğumuzu sandığımız; çoğu zaman Sistem 1'i rasyonelleştirir",
+    "Kız kardeş ve diş hekimi örneği: nedeni bilmeyiz, hikâye uydururuz",
+    "Sistem 2 dürtüleri de engeller, ama sınırlıdır"
+   ]
+  },
+  {
+   "baslik": "Sistem 1'in mucizeleri ve sezginin sınırları",
+   "metin": "Kitapta Sistem 1'e ve ona atfedilen sezgisel hatalara daha çok sayfa ayrıldı; ama sayfa sayısı sezgisel düşüncenin mucizeleri ile kusurları arasındaki dengenin kötü bir göstergesidir. Sistem 1 yanlış yaptığımız pek çok şeyin kaynağıdır, ama doğru yaptığımız şeylerin, yani yaptıklarımızın çoğunun da kaynağıdır. Mucizelerden biri ilişkisel bellekteki zengin ve ayrıntılı dünya modelidir: şaşırtıcı olayı normalden saniyenin kesri içinde ayırır, sürpriz yerine ne beklendiğini hemen üretir ve sürprizlere otomatik olarak nedensel yorum arar. Bellek, bir ömür boyunca pratikle kazanılan beceri dağarcığını da tutar: yoldaki taşın etrafından dolaşmaktan bir müşterinin başlayan öfke patlamasını önlemeye kadar. Beceri kazanmak için düzenli bir ortam, yeterli pratik imkânı ve düşünce ile eylemlerin doğruluğu hakkında hızlı ve net geri bildirim gerekir; bu koşullar varsa akla hızla gelen sezgisel yargılar çoğunlukla doğrudur. Beceri yokken bazen, 17 × 24 gibi, Sistem 2'nin çağrılması gerektiği hemen anlaşılır; ama Sistem 1 nadiren afallar. Kapasite sınırı olmadan bol keseden hesap yapar; bir soruya cevap ararken ilgili soruların cevaplarını da üretir ve istenen yerine akla daha kolay gelen bir cevabı koyabilir. Bu sezgisel cevap daha basit değil, yalnızca daha erişilebilirdir; çoğu zaman yaklaşık olarak doğrudur, bazen de tamamen yanlış. Sistem 1 bilişsel rahatlığı kaydeder ama güvenilmez hâle geldiğinde uyarı vermez; Sistem 2'nin becerili bir yanıtı sezgisel olandan ayırmasının basit bir yolu yoktur. Tek çaresi yavaşlayıp kendi yanıtını kurmaktır, ki tembel olduğu için bunu istemez; yarasa-top probleminde olduğu gibi. WYSIATI, yoğunluk eşleştirme ve ilişkisel tutarlılık gibi özellikler; çapalama, gerilemesiz tahminler ve aşırı güven gibi öngörülebilir önyargılara yol açar.",
+   "noktalar": [
+    "Sistem 1 doğru yaptıklarımızın da (çoğunun) kaynağıdır",
+    "Beceri: düzenli ortam + pratik + hızlı, net geri bildirim",
+    "Sezgisel cevap daha basit değil, daha erişilebilirdir",
+    "Sistem 1 güvenilmezken uyarı vermez; Sistem 2 tembeldir"
+   ]
+  },
+  {
+   "baslik": "Önyargılara karşı ne yapılabilir? Bireyler ve kurumlar",
+   "metin": "Kısa cevap: ciddi bir çaba yatırımı olmadan pek az şey başarılabilir. Kahneman tecrübeyle biliyor ki Sistem 1 kolay eğitilmez; büyük ölçüde yaşa bağladığı bazı etkiler dışında sezgisel düşüncesi aşırı güvene, uç tahminlere ve planlama yanılgısına eskisi kadar yatkın. Yalnızca hata olasılığı yüksek durumları tanımada ilerledi: “Bu sayı bir çapa olacak…”, “Problem yeniden çerçevelenirse karar değişebilir…”; başkalarının hatalarını tanımada ise kendininkilerden çok daha fazla ilerledi. Sistem 1 kaynaklı hataları engellemenin yolu ilkesel olarak basit: bilişsel bir mayın tarlasında olduğunun işaretlerini tanı, yavaşla ve Sistem 2'den takviye iste. Müller-Lyer yanılsamasında farklı yönlere bakan oklu çizgiler görünce uzunluk izlenimine güvenmemen gerektiğini bilirsin. Ne yazık ki bu mantıklı prosedür en çok gerektiğinde en az uygulanır: ciddi bir hata yapmak üzereyken çalan bir alarm zili yoktur, bilişsel yanılsamalar algısal olanlardan daha zor tanınır ve büyük bir kararın stresinde sezgilerini sorgulamak hoş değildir. Mayın tarlasını başkası girerken görmek, kendin girmek üzereyken görmekten çok daha kolaydır; gözlemciler aktörlerden daha az meşgul ve bilgiye daha açıktır. Yazar bu yüzden kitabı karar vericilere değil eleştirmenlere ve dedikoduculara yönelik yazdı. Kurumlar hatalardan kaçınmada bireylerden iyidir: doğal olarak daha yavaş düşünür ve düzenli prosedürler dayatabilir. Kontrol listeleri, referans sınıfı tahmini (reference-class forecasting) ve ön ölüm analizi (premortem) uygulatabilir; ayırt edici bir kelime dağarcığı sağlayarak insanların mayın tarlasına yaklaşırken birbirini kolladığı bir kültürü teşvik edebilir.",
+   "noktalar": [
+    "Sistem 1 kolay eğitilmez; Kahneman bile aşırı güvene yatkın",
+    "Yöntem: mayın tarlasını tanı, yavaşla, Sistem 2'yi çağır",
+    "Hatayı başkasında görmek daha kolay: kitap eleştirmen ve dedikoducular için",
+    "Kurumlar: kontrol listesi, referans sınıfı tahmini, premortem"
+   ]
+  },
+  {
+   "baslik": "Karar fabrikası, toplantılar ve su sebili dedikodusu",
+   "metin": "Bir kurum, başka ne üretirse üretsin, yargı ve karar üreten bir fabrikadır. Her fabrika ürününün kalitesini ilk tasarımda, üretimde ve son denetimde güvenceye almalıdır. Karar üretiminde bunlara karşılık gelen aşamalar şunlardır: çözülecek problemin çerçevelenmesi, karara götüren ilgili bilginin toplanması ve düşünüp gözden geçirme. Karar ürününü iyileştirmek isteyen bir kurum bu aşamaların her birinde rutin olarak verimlilik iyileştirmeleri aramalıdır; kilit kavram rutindir. Sürekli kalite kontrol, kurumların genelde felaketlerden sonra yaptığı toptan süreç incelemelerine bir alternatiftir. Yapılacak çok şey var; bir örnek, etkili toplantı yönetimi gibi temel bir beceri için sistematik eğitimin dikkat çekici yokluğudur. Sonuçta yapıcı eleştiri becerisi için daha zengin bir dil şarttır. Tıpta olduğu gibi yargı hatalarını tanımlamak bir teşhis işidir ve kesin bir kelime dağarcığı gerektirir: bir hastalığın adı, onunla ilgili bilinen her şeyin asıldığı bir kancadır. “Çapa etkileri”, “dar çerçeveleme” ya da “aşırı tutarlılık” gibi etiketler de bir önyargı hakkında bildiğimiz her şeyi, nedenlerini, etkilerini ve çarelerini bellekte bir araya getirir. Su sebili başındaki daha isabetli dedikodudan daha iyi kararlara doğrudan bir bağ vardır: karar vericiler bazen kendi şüphelerinin çekingen sesini duymaktan çok, bugünkü dedikoducuların ve gelecekteki eleştirmenlerin seslerini hayal etmekte daha başarılıdır. Eleştirmenlerinin incelikli ve adil olduğuna güvendiklerinde ve kararlarının yalnızca sonucuna göre değil nasıl alındığına göre de yargılanacağını bildiklerinde daha iyi seçimler yaparlar.",
+   "noktalar": [
+    "Kurum = yargı ve karar fabrikası",
+    "Üç aşama: çerçeveleme, bilgi toplama, gözden geçirme",
+    "Rutin kalite kontrol, felaket sonrası incelemelerden iyidir",
+    "Kesin kelime dağarcığı = teşhis için kanca",
+    "Karar, sonucuyla değil nasıl alındığıyla da yargılanmalı"
+   ]
+  }
+ ],
+ "puf": [
+  "“Yapma, pişman olursun” öğüdünü duyduğunda dur ve sor: bu, hatırlayan benliğin mi yoksa yaşayacağım günlerin mi çıkarına?",
+  "“Bu anı hep hatırlayacağım” dediğinde bunun bir tahmin olduğunu bil; kararlarını böyle vaatlere değil süreye ve gerçek deneyime dayandır.",
+  "Kısa ve yoğun bir haz için uzun ve sakin bir mutluluktan vazgeçmek üzereysen, süre ihmalinin seni yönlendirip yönlendirmediğini kontrol et.",
+  "Bir ekip ya da müşteri için seçim tasarlarken varsayılan seçeneği onların uzun vadeli çıkarına göre kur; ama çıkışı tek bir tıklama kadar kolay bırak.",
+  "Birikim yapmakta zorlanıyorsan Save More Tomorrow mantığını kendine uygula: her maaş artışında birikim oranını otomatik olarak yükselt.",
+  "Sözleşmelerin ince yazısını oku ya da okutturmadan imzalama; kitaba göre İnsanlar genelde okumaz ve bu istismar edilebilir.",
+  "Kendi sözleşme ve tekliflerini müşterinin gerçekten anlayabileceği sadelikte yaz; kafa karıştırarak değil daha iyi ürünle rekabet et.",
+  "Önemli bir sayı duyduğunda “Bu bir çapa olabilir” de; bir problem sunulduğunda “Başka türlü çerçevelenirse kararım değişir mi?” diye sor.",
+  "Büyük kararlarda kendi sezgine güvenmek yerine, başkasının seni dışarıdan izlediğini hayal et; mayın tarlası başkasında daha kolay görünür.",
+  "Kurumunda karar süreçlerine kontrol listeleri, referans sınıfı tahmini ve premortem gibi rutinler ekle.",
+  "Kararları üç aşamada denetle: problem doğru çerçevelendi mi, ilgili bilgi toplandı mı, sonunda gözden geçirme yapıldı mı?",
+  "Toplantı yönetimini bir beceri olarak gör ve geliştir; kitap bunun için sistematik eğitimin neredeyse hiç olmadığını vurguluyor.",
+  "Ekipte önyargılar için ortak bir dil kur (çapa, dar çerçeve, aşırı tutarlılık); isimlendirmek, birbirini kollamayı kolaylaştırır.",
+  "Ekibindeki kararları yalnızca sonuca göre değil, nasıl alındıklarına göre değerlendir; böylece insanlar daha iyi süreçlere yönelir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir şirket, çalışanların emeklilik planına katılım oranını artırmak istiyor. Bir yönetici zorunlu katılım öneriyor, diğeri otomatik kayıt ve isteyenin tek kutuyla çıkabilmesini.",
+   "soru": "Kitaba göre liberter paternalizme uygun seçenek hangisidir?",
+   "secenekler": [
+    "Otomatik kayıt ve kolay çıkış imkânı",
+    "Zorunlu katılım, çünkü herkesin çıkarına olan budur",
+    "Hiçbir müdahale yapmamak, çünkü çalışanlar rasyoneldir",
+    "Katılmayanlara maaş kesintisi uygulamak"
+   ],
+   "aciklama": "Varsayılan seçenek olarak otomatik kayıt bir dürtmedir; kimsenin özgürlüğü azalmaz, çünkü çıkmak için bir kutuyu işaretlemek yeter."
+  },
+  {
+   "durum": "Bir arkadaşın, beş yıllık sakin ve tatmin edici bir iş yerine iki yıllık çok heyecanlı ama sonunda büyük olasılıkla kötü bitecek bir girişim teklifini “Olmazsa ömür boyu pişman olurum” diye kabul etmek istiyor.",
+   "soru": "Kahneman'ın sonuç bölümüne göre bu düşüncede hangi uyarı yapılabilir?",
+   "secenekler": [
+    "Pişmanlık beklentisi her zaman en güvenilir karar ölçütüdür",
+    "Beklenen pişmanlık, hatırlayan benliğin hükmüdür",
+    "Süre önemsizdir, yalnızca deneyimin yoğunluğu hesaba katılmalıdır",
+    "Kötü bitecek her fırsat, süresinden bağımsız olarak reddedilmelidir"
+   ],
+   "aciklama": "Yazar, “Yapma, pişman olursun” tipi öğütlerin hatırlayan benliğin hükmü olduğunu, deneyimleyen benliğin çıkarını gözeten bir gözlemcinin farklı öğüt verebileceğini söylüyor. Kitap bir seçimi dayatmıyor; süreyi ve deneyimi de hesaba katmayı öneriyor."
+  },
+  {
+   "durum": "Bir yatırım komitesi, kötü sonuçlanan bir yatırımı tartışıyor. Bazı üyeler kararı alan analisti yalnızca sonuca bakarak suçluyor; analiz, veri ve süreç ise titizlikle yürütülmüştü.",
+   "soru": "Kitabın son paragrafına göre daha iyi kararlar için komite neyi değerlendirmeli?",
+   "secenekler": [
+    "Yalnızca sonucu, çünkü sonuç her şeyi gösterir",
+    "Sonucu kadar kararın nasıl alındığını",
+    "Analistin geçmişteki başarı sayısını",
+    "Piyasanın o günkü genel ruh hâlini"
+   ],
+   "aciklama": "Karar vericiler, kararlarının yalnızca sonucuna göre değil nasıl alındığına göre de yargılanacağını bildiklerinde daha iyi seçimler yapar."
+  },
+  {
+   "durum": "Bir tüketici kredisi şirketi, faiz koşullarını 20 sayfalık sözleşmenin ortasında küçük puntoyla veriyor ve “Bilgiyi zaten açıkladık” diyor.",
+   "soru": "Kitaba göre bu yaklaşımın sorunu nedir?",
+   "secenekler": [
+    "Hiçbir sorun yok; bilgi açıklandığı sürece müşteri korunmuştur",
+    "Faiz oranlarının sözleşmede hiç yer almaması gerekir",
+    "Sorun yalnızca sözleşmenin dilinin İngilizce olmamasıdır",
+    "İnsanlar ince yazıyı okumaz; sade sözleşme gerekir"
+   ],
+   "aciklama": "Rasyonel ajan modelinin uç biçimi bilgiyi açıklamayı yeterli sayar; Nudge'ın önerileri ise İnsanların okuyup anlayabileceği kadar sade sözleşmeler ister."
+  },
+  {
+   "durum": "Bir proje yöneticisi kendi projesinin süresini tahmin ederken çok iyimser. Kahneman'ın kitabını okumuş ve “Artık önyargılarımı bildiğime göre bu hatayı yapmam” diyor.",
+   "soru": "Sonuç bölümüne göre bu beklenti ne kadar gerçekçi?",
+   "secenekler": [
+    "Tamamen gerçekçi; önyargıyı bilmek onu ortadan kaldırır",
+    "Gerçekçi; Sistem 2 her zaman Sistem 1'i düzeltir",
+    "Gerçekçi değil; Sistem 1 kolay eğitilmez, bilmek yetmez",
+    "Gerçekçi değil; planlama yanılgısı yalnızca ekiplerde görülür"
+   ],
+   "aciklama": "Kahneman kendi sezgisel düşüncesinin planlama yanılgısına hâlâ yatkın olduğunu söylüyor; yalnızca riskli durumları tanımada ilerledi. Kurumsal prosedürler (referans sınıfı tahmini, premortem) daha etkilidir."
+  },
+  {
+   "durum": "Bir belediye, et etiketlerinde yalnızca “%90 yağsız” yazılmasına izin verip vermemeyi tartışıyor.",
+   "soru": "Kitapta anlatılan USDA kuralı bu konuda ne öngörüyor?",
+   "secenekler": [
+    "Eşit puntoda “%10 yağ” varsa izin veriyor",
+    "“%90 yağsız” yazısını tamamen yasaklıyor",
+    "Yalnızca “%10 yağ” yazılmasını zorunlu kılıyor",
+    "Etikette herhangi bir oran yazılmasını yasaklıyor"
+   ],
+   "aciklama": "“%90 yağsız” yazılabilir, ama “%10 yağ” ifadesinin bitişik, aynı renk, boyut, yazı tipi ve arka planla gösterilmesi şartıyla. Bu, çerçeveleme etkisine karşı bir önlemdir."
+  },
+  {
+   "durum": "Bir finans kurumu, büyük yatırım kararlarında hataları azaltmak istiyor. Seçenekler: her analistten daha dikkatli olmasını istemek ya da karar sürecine zorunlu kontrol listesi, referans sınıfı tahmini ve premortem eklemek.",
+   "soru": "Kitaba göre hangisi daha etkili olur ve neden?",
+   "secenekler": [
+    "Analistlerden dikkatli olmalarını istemek; bireyler kendini kolayca düzeltir",
+    "İkisi de etkisizdir; önyargılar hiçbir şekilde azaltılamaz",
+    "Kurumsal prosedürler; kurumlar yavaş düşünür ve düzen dayatabilir",
+    "Analistlere sezgilerine daha çok güvenmelerini söylemek"
+   ],
+   "aciklama": "Kurumlar hatalardan kaçınmada bireylerden iyidir: doğal olarak daha yavaş düşünür ve düzenli prosedürleri uygulatabilirler."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre hatıranın kalitesine göre seçim yapmak hangi durumda haklı olabilir?",
+   "secenekler": [
+    "Her durumda, çünkü kararları hatırlayan benlik verir",
+    "Travma sonrası stres ihtimali gibi uç durumlarda",
+    "Yalnızca soğuk el gibi kısa deneylerde",
+    "Hiçbir durumda haklı olamaz"
+   ],
+   "aciklama": "Uç durumlarda, örneğin TSSB ihtimalinde haklı olabilir; ama soğuk el deneyimi travmatik değildi."
+  },
+  {
+   "soru": "Hatırlayan benlik ile ilgili hangisi doğrudur?",
+   "secenekler": [
+    "Sistem 2'nin inşası; kuralları Sistem 1'den gelir",
+    "Hem kendisi hem kuralları Sistem 1'in ürünüdür",
+    "Hem kendisi hem kuralları Sistem 2'nin ürünüdür",
+    "İki sistemden de bağımsız, ayrı bir yapıdır"
+   ],
+   "aciklama": "Hatırlayan benlik Sistem 2'nin bir inşasıdır; süre ihmali ve doruk-son kuralı ise hafızanın, yani Sistem 1'in özellikleridir."
+  },
+  {
+   "soru": "Kitaba göre varoluşumuzun temel gerçeği nedir?",
+   "secenekler": [
+    "Zamanın en sınırlı kaynak olması",
+    "Hatıraların her şeyden önemli olması",
+    "Mutluluğun genetik olması",
+    "Paranın mutluluğu belirlemesi"
+   ],
+   "aciklama": "Zaman en sınırlı kaynaktır, ama hatırlayan benlik bu gerçeği görmezden gelir."
+  },
+  {
+   "soru": "Süre ihmali ile doruk-son kuralının birleşimi hangi önyargıyı doğurur?",
+   "secenekler": [
+    "Uzun ılımlı mutluluğu kısa yoğun sevince tercih etmeyi",
+    "Her deneyime eşit ağırlık vermeyi",
+    "Kısa yoğun sevinci uzun mutluluğa yeğlemeyi",
+    "Yalnızca ortalamaya bakmayı"
+   ],
+   "aciklama": "Kısa süreli yoğun sevinci uzun süreli ılımlı mutluluğa tercih eden bir önyargı; ayna görüntüsü kısa yoğun acıdan uzun ılımlı acıdan daha çok korkmaktır."
+  },
+  {
+   "soru": "“Yapma, pişman olursun” öğüdü neden bilge gelir?",
+   "secenekler": [
+    "Hatırlayan benliğin hükmü olduğu için",
+    "Deneyimleyen benliğin sesi olduğu için",
+    "Her zaman istatistiksel olarak doğru olduğu için",
+    "Sistem 2'nin dikkatli hesabına dayandığı için"
+   ],
+   "aciklama": "Beklenen pişmanlık hatırlayan benliğin hükmüdür ve biz bu hükümleri kesin kabul etmeye yatkınız; ama o bakış her zaman doğru değildir."
+  },
+  {
+   "soru": "Süre ağırlıklı görüşte keman çalışılan bir saat neden ek ağırlık kazanabilir?",
+   "secenekler": [
+    "Çok unutulmaz olduğu için",
+    "Pahalı ve zaman alıcı bir etkinlik olduğu için",
+    "Sonraki yılların müziğini zenginleştirdiği için",
+    "Doruk bir an olduğu için"
+   ],
+   "aciklama": "Bir an, sonraki anların deneyimini değiştirerek önem kazanabilir; TSSB'ye yol açan kısa bir olay da yol açtığı uzun acıyla tartılmalıdır."
+  },
+  {
+   "soru": "Kitaba göre “Bunu hep hatırlayacağım” sözü nasıl görülmeli?",
+   "secenekler": [
+    "Çoğu zaman yanlış çıkan bir tahmin olarak",
+    "Kesin bir gerçek olarak",
+    "Deneyimleyen benliğin kesin ve güvenilir hükmü olarak",
+    "Anlamsız bir klişe olarak"
+   ],
+   "aciklama": "İçtenlikle söylense de çoğu zaman yanlış çıkan bir tahmindir; söylediğimiz pek çok şey on yıl sonra unutulur."
+  },
+  {
+   "soru": "Kahneman'a göre hangi tedavi kararı sorusu hangi benliğin esas alındığına göre farklı sonuç verebilir?",
+   "secenekler": [
+    "İlaç fiyatlarının belirlenmesi",
+    "Yeni hastane binalarının nereye kurulacağı",
+    "Doktor maaşlarının belirlenmesi",
+    "Körlük ile sağırlığın sıralanması"
+   ],
+   "aciklama": "Korkuya, yaşanan acıya ya da kurtulma isteğine göre ölçüm yapıldığında bu durumların sıralaması değişebilir."
+  },
+  {
+   "soru": "İktisatçılar ve karar teorisyenleri için rasyonelliğin tek testi nedir?",
+   "secenekler": [
+    "İnançların gerçeklikle uyumu",
+    "İç tutarlılık",
+    "Duygusal sakinlik",
+    "Toplumsal fayda"
+   ],
+   "aciklama": "Rasyonellik, makul olsun ya da olmasın mantıksal tutarlılıktır; hayaletlere inanmak bile tutarlıysa rasyonel sayılabilir."
+  },
+  {
+   "soru": "Kahneman, çalışmalarının ne gösterdiğini söylüyor?",
+   "secenekler": [
+    "İnsanların irrasyonel olduğunu",
+    "İnsanların tamamen rasyonel olduğunu",
+    "Duyguların her kararı tek başına ve tamamen belirlediğini",
+    "Rasyonel ajan modelinin İnsanlara uymadığını"
+   ],
+   "aciklama": "“İrrasyonel” dürtüsellik ve inat çağrıştıran güçlü bir kelime; araştırmaları yalnızca rasyonel ajan modelinin İnsanları iyi betimlemediğini gösterdi."
+  },
+  {
+   "soru": "Hangisi kitapta bir Econ'un kapılmayacağı şeyler arasında sayılmaz?",
+   "secenekler": [
+    "Hazırlama etkisi (priming)",
+    "Bütçe kısıtı",
+    "Dar çerçeveleme",
+    "Tercih tersinmesi"
+   ],
+   "aciklama": "Kitap priming, WYSIATI, dar çerçeveleme, içeriden bakış ve tercih tersinmelerini sayıyor; bütçe kısıtı bir önyargı değildir."
+  },
+  {
+   "soru": "Milton Friedman'ın görüşünü yansıtan kitabının adı nedir?",
+   "secenekler": [
+    "Free to Choose",
+    "Nudge",
+    "A Theory of Rational Addiction",
+    "The Wealth of Nations"
+   ],
+   "aciklama": "Free to Choose (Seçme Özgürlüğü); Chicago okulunun liberter bakışını yansıtır."
+  },
+  {
+   "soru": "Gary Becker'ın obezite esprisinden Kahneman hangi değerli dersi çıkarıyor?",
+   "secenekler": [
+    "Tuhaf davranışta önce iyi bir neden aramak gerektiğini",
+    "Obezitenin yalnızca psikolojik olduğunu",
+    "Diyabet tedavisinin yakında bulunacağını",
+    "İktisatçıların sağlık ve beslenme konularına hiç girmemesi gerektiğini"
+   ],
+   "aciklama": "Psikolojik açıklamalara ancak nedenler inandırıcılığını yitirince başvurulmalı; Kahneman Becker'ın obezite açıklamasının muhtemelen bu durumda olduğunu düşünüyor."
+  },
+  {
+   "soru": "Kitaba göre Chicago okulu için özgürlük neden “bedava”dır?",
+   "secenekler": [
+    "Devlet hiçbir hizmet sunmadığı için",
+    "Vergiler düşük olduğu için",
+    "Rasyonel ajanlar hata yapmaz",
+    "Piyasa her zaman kazandığı için"
+   ],
+   "aciklama": "Davranışsal iktisatçılar için özgürlüğün bedelini kötü seçim yapanlar ve toplum öder; Chicago okulunda rasyonel ajanlar hata yapmadığı için bu sorun yoktur."
+  },
+  {
+   "soru": "Nudge kitabını kimler yazdı?",
+   "secenekler": [
+    "Kahneman ve Tversky",
+    "Milton Friedman ve Gary Becker",
+    "Thaler ve Sunstein",
+    "Thaler ve Benartzi"
+   ],
+   "aciklama": "İktisatçı Richard Thaler ve hukukçu Cass Sunstein, 2008."
+  },
+  {
+   "soru": "Kitaba göre varsayılan seçenekten sapmak neden zordur?",
+   "secenekler": [
+    "Yasal olarak yasaklandığı için",
+    "Sapmak çaba, sorumluluk ve pişmanlık getirdiği için",
+    "Her zaman daha pahalı olduğu için",
+    "İnsanlar varsayılan seçeneğin varlığını hiçbir zaman fark etmediği için"
+   ],
+   "aciklama": "Varsayılan normal seçim gibi algılanır; ondan sapmak daha çabalı düşünme ister, sorumluluk yükler ve hiçbir şey yapmamaktan daha çok pişmanlık uyandırır."
+  },
+  {
+   "soru": "Save More Tomorrow planında birikim oranı ne zaman artar?",
+   "secenekler": [
+    "Her ay sabit olarak",
+    "Yalnızca yıl sonunda",
+    "Her zam alındığında",
+    "Şirket kâr ettiğinde"
+   ],
+   "aciklama": "Her zamda sabit bir oranda otomatik artar; çalışan çıkmak istediğini bildirene kadar sürer."
+  },
+  {
+   "soru": "Save More Tomorrow anlık kayba direnci nasıl aşar?",
+   "secenekler": [
+    "Çalışana ek prim vererek",
+    "Artışı gelecekteki zamlara bağlayarak",
+    "Birikimi herkes için yasal bir zorunluluk hâline getirerek",
+    "Faiz oranlarını yükselterek"
+   ],
+   "aciklama": "Anlık değişiklik yoktur; artışlar zamlarla geldiği için kayıplar daha kolay katlanılan vazgeçilmiş kazançlara dönüşür."
+  },
+  {
+   "soru": "İngiltere hükümetinin “Nudge Unit” olarak bilinen biriminin resmî adı nedir?",
+   "secenekler": [
+    "Office of Information and Regulatory Affairs",
+    "Choice Architecture Office",
+    "Rational Policy Unit",
+    "Behavioural Insight Team"
+   ],
+   "aciklama": "Behavioural Insight Team; Thaler bu ekibin danışmanıdır. OIRA ise Sunstein'ın ABD'de yönettiği ofistir."
+  },
+  {
+   "soru": "Kitaba göre “Sistem 1 X'i yapar” ifadesi neyin kısayoludur?",
+   "secenekler": [
+    "“Beynin sol yarısı X'i yapar”",
+    "“X bilinçli olarak seçilir”",
+    "“X duygularla yapılır”",
+    "“X otomatik olarak olur”"
+   ],
+   "aciklama": "Sistemler beyinde gerçek yapılar değildir; “Sistem 1 X'i yapar” “X otomatik olarak olur” demektir."
+  },
+  {
+   "soru": "Kitaba göre Sistem 2 ile ilgili hangisi doğrudur?",
+   "secenekler": [
+    "Rasyonelliğin timsalidir",
+    "Sistem 1'in yalnızca avukatıdır",
+    "Sınırsız bilgiye, kapasiteye ve her zaman doğru mantığa sahiptir",
+    "Kim olduğumuzu sandığımız, Sistem 1'i sık onaylayan sistem"
+   ],
+   "aciklama": "Sistem 2 yargıları dile getirir ve seçer, ama sıklıkla Sistem 1'in fikirlerini rasyonelleştirir; yine de dürtüleri engeller ve sınırlıdır."
+  },
+  {
+   "soru": "Beceri kazanmanın kitaptaki üç koşulu hangileridir?",
+   "secenekler": [
+    "Zekâ, motivasyon, iyi öğretmen",
+    "Düzenli ortam, pratik, hızlı geri bildirim",
+    "Uzun deneyim, yüksek ücret ve güçlü bir rekabet ortamı",
+    "Doğuştan yetenek, sabır, şans"
+   ],
+   "aciklama": "Bu koşullar varsa sezgisel yargılar çoğunlukla doğru olur."
+  },
+  {
+   "soru": "Kitaba göre sezgisel (heuristic) cevabın asıl özelliği nedir?",
+   "secenekler": [
+    "Orijinal sorudan her zaman daha basit olması",
+    "Her zaman yanlış olması",
+    "Rastgele üretilmesi",
+    "Daha erişilebilir olması"
+   ],
+   "aciklama": "Sezgisel cevap daha basit ya da tutumlu olmak zorunda değildir, yalnızca daha erişilebilirdir; çoğu zaman yaklaşık doğrudur."
+  },
+  {
+   "soru": "Kahneman neden kitabını karar vericilerden çok eleştirmenlere ve dedikoduculara yönelik yazdığını söylüyor?",
+   "secenekler": [
+    "Karar vericiler kitap okumadığı için",
+    "Dedikoducuların daha akıllı olduğu için",
+    "Hata başkasında daha kolay görüldüğü için",
+    "Eleştirmenlerin ve yorumcuların daha çok kitap satın aldığı için"
+   ],
+   "aciklama": "Gözlemciler aktörlerden daha az meşgul ve bilgiye daha açıktır; hatayı başkasında görmek kendinde görmekten kolaydır."
+  },
+  {
+   "soru": "Kitaba göre karar üretiminin üç aşaması hangileridir?",
+   "secenekler": [
+    "Çerçeveleme, bilgi toplama, gözden geçirme",
+    "Fikir, oylama, uygulama",
+    "Bütçeleme, yönetim kurulu onayı, iç denetim ve raporlama",
+    "Analiz, sunum, onay"
+   ],
+   "aciklama": "Fabrikadaki tasarım, üretim ve son denetim aşamalarına karşılık gelirler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kitabın üç ayrımı",
+   "arka": "İki sistem (1 ve 2), iki tür (Econ ve İnsan), iki benlik (deneyimleyen ve hatırlayan)."
+  },
+  {
+   "on": "Soğuk el seçimleri",
+   "arka": "Açıkça saçma; tarafsız gözlemci kısa denemeyi seçerdi. Kişilerin kendi seçimleri “hata”dır."
+  },
+  {
+   "on": "Hatırlayan benliğin kökeni",
+   "arka": "Sistem 2'nin inşası; ama süre ihmali ve doruk-son kuralı Sistem 1'den (hafızadan) gelir."
+  },
+  {
+   "on": "Zamanın yeri",
+   "arka": "Varoluşun temel gerçeği: zaman en sınırlı kaynaktır; hatırlayan benlik bunu yok sayar."
+  },
+  {
+   "on": "Süre ihmalinin önyargıları",
+   "arka": "Kısa yoğun sevinci uzun ılımlı mutluluğa tercih; kısa yoğun acıdan daha çok korku; iyi bitecek diye uzun tatsızlığı kabul."
+  },
+  {
+   "on": "“Yapma, pişman olursun”",
+   "arka": "Hatırlayan benliğin hükmü; deneyimleyen benliği gözeten bir gözlemci farklı öğüt verebilir."
+  },
+  {
+   "on": "Süre ağırlıklı iyi oluş",
+   "arka": "Bütün anlara eşit davranır; bir an düşünülerek ya da sonraki anları etkileyerek ağırlık kazanır."
+  },
+  {
+   "on": "“Hep hatırlayacağım”",
+   "arka": "Bir vaat ya da tahmin; içten olsa da çoğu zaman yanlış çıkar."
+  },
+  {
+   "on": "İki benlik ve sağlık politikası",
+   "arka": "Körlük/sağırlık, kolostomi/diyaliz sıralaması korkuya, yaşanan acıya ya da kurtulma isteğine göre değişebilir."
+  },
+  {
+   "on": "Rasyonellik (iktisatta)",
+   "arka": "İç tutarlılık; makul olsun ya da olmasın. Hayaletlere inanmak bile tutarlıysa rasyonel."
+  },
+  {
+   "on": "“İrrasyonel” kelimesi",
+   "arka": "Kahneman'a göre yanlış etiket; İnsanlar yalnızca rasyonel ajan modeliyle iyi betimlenmez."
+  },
+  {
+   "on": "Chicago okulu",
+   "arka": "Rasyonel insanı kendi seçimlerine karşı korumak gereksiz, hatta ahlaksız; Friedman: Free to Choose."
+  },
+  {
+   "on": "Rasyonel bağımlılık teorisi",
+   "arka": "Yoğun anlık hazza tercih duyan rasyonel ajan gelecekteki bağımlılığı bilerek kabul edebilir (Becker ve ark.)."
+  },
+  {
+   "on": "Becker'ın dersi",
+   "arka": "Tuhaf davranışta önce iyi bir neden ara; psikolojiye ancak nedenler inandırıcılığını yitirince başvur."
+  },
+  {
+   "on": "Özgürlüğün bedeli",
+   "arka": "Davranışsal iktisatta kötü seçim yapanlar ve toplum öder; Chicago'da özgürlük bedava."
+  },
+  {
+   "on": "Liberter paternalizm",
+   "arka": "Özgürlüğü kısmadan insanları uzun vadeli çıkarlarına dürtmek (Thaler ve Sunstein)."
+  },
+  {
+   "on": "Seçim mimarisi (choice architecture)",
+   "arka": "Kararın çerçevelenmesi; sonuç üzerinde büyük etkisi vardır."
+  },
+  {
+   "on": "Varsayılanın gücü",
+   "arka": "Normal seçim gibi algılanır; sapmak çaba, sorumluluk ve pişmanlık getirir."
+  },
+  {
+   "on": "Save More Tomorrow",
+   "arka": "Thaler ve Benartzi (2003): birikim her zamda otomatik artar; kayıp yerine vazgeçilmiş kazanç."
+  },
+  {
+   "on": "Nudge Unit",
+   "arka": "İngiltere'nin Behavioural Insight Team'i; danışmanı Thaler."
+  },
+  {
+   "on": "OIRA ve Sunstein",
+   "arka": "Obama döneminde Sunstein bu ofisi yönetti; “açık, basit, belirgin ve anlamlı açıklamalar”."
+  },
+  {
+   "on": "%90 yağsız kuralı",
+   "arka": "USDA: “%10 yağ” bitişik, aynı renk, boyut ve yazı tipinde gösterilirse izin."
+  },
+  {
+   "on": "Sistemler gerçek mi?",
+   "arka": "Hayır; “Sistem 1 X'i yapar” = “X otomatik olur” kısayolu."
+  },
+  {
+   "on": "Sistem 2'nin rolü",
+   "arka": "Kim olduğumuzu sandığımız şey; çoğu zaman Sistem 1'i rasyonelleştirir ama dürtüleri de engeller."
+  },
+  {
+   "on": "Beceri kazanmanın koşulları",
+   "arka": "Düzenli ortam, yeterli pratik, hızlı ve net geri bildirim."
+  },
+  {
+   "on": "Sezgisel cevap",
+   "arka": "Daha basit değil, daha erişilebilir; çoğu zaman yaklaşık doğru, bazen tamamen yanlış."
+  },
+  {
+   "on": "Mayın tarlası kuralı",
+   "arka": "İşaretleri tanı, yavaşla, Sistem 2'den takviye iste (Müller-Lyer örneği)."
+  },
+  {
+   "on": "Kurumsal araçlar",
+   "arka": "Kontrol listesi, referans sınıfı tahmini, premortem, ortak kelime dağarcığı."
+  },
+  {
+   "on": "Karar fabrikası",
+   "arka": "Çerçeveleme, bilgi toplama, gözden geçirme; rutin kalite kontrol."
+  },
+  {
+   "on": "Su sebili dedikodusu",
+   "arka": "Daha isabetli dedikodu → daha iyi kararlar; karar süreciyle de yargılanmalı."
+  }
+ ],
+ "gorsel_sorular": []
+}

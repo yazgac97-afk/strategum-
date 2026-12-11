@@ -1,0 +1,1 @@
+ci21 dersler[5].noktalar[3]: TR source reads "Ezber ihtiyaç ve umut..." — "Ezber" looks like a typo (probably "Ezici" = pressing/overwhelming); rendered in EN as "Pressing need and hope". Fix the TR source.

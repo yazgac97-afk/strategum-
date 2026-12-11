@@ -1,0 +1,774 @@
+{
+ "id": "ey06",
+ "kitap": "ekmanyuz",
+ "bolum": "Duyguların yüz haritaları",
+ "baslik": "İğrenme ve küçümseme (Disgust & Contempt)",
+ "alt": "Tiksinti: kalkık üst dudak, kırışan burun, yükselen yanaklar; küçümsemenin tek taraflı ağzı",
+ "ozet": "İğrenme bir uzaklaşma ve kurtulma duygusudur; küçümseme ise yalnızca insanlara ve davranışlarına yönelen, üstünlük içeren yakın bir akrabasıdır. Bu modülde iğrenmenin nasıl yaşandığını, öfkeyle ilişkisini, alt yüz-göz kapağı-kaştaki her ayrıntıyı, amblem ve noktalayıcı kullanımlarını, küçümseme ifadelerini ve şaşkınlık ile korkuyla karışımlarını öğreneceksin.",
+ "dersler": [
+  {
+   "baslik": "İğrenmenin tetikleyicileri ve kültür farkı",
+   "metin": "İğrenme bir tiksinme (aversion) duygusudur. Tükürmek istediğin bir tat, hatta tatsız bir şeyi yeme düşüncesi bile seni iğrendirebilir. Burnundan uzak tutmak ya da uzaklaşmak istediğin bir koku, hatta iğrenç bir şeyin nasıl kokacağını düşünmek güçlü bir iğrenme yaratabilir. Tadının ya da kokusunun kötü olacağını düşündüğün bir şeyin görüntüsü, iğrenç bir olayla ilişkili sesler ve kaygan, yapışkan bir nesne gibi itici bir dokunuş da iğrenme uyandırır. Ama iğrenç bulunan tatlar, kokular ve dokunuşlar evrensel değildir; bir kültürde itici olan başka bir kültürde çekici olabilir. Yazarların yiyecek örnekleri: köpek eti, boğa testisi, çiğ balık, dana beyni herkes için iştah açıcı değildir. Aynı kültürde de birlik yoktur: bazıları çiğ istiridyeye bayılır, bazıları yenmesini izlemeye bile dayanamaz. Aile içinde bile ayrılık olur; çocuklar bazı yiyecekleri iğrenç bulur, sonradan onları iştahla yer.",
+   "noktalar": [
+    "İğrenme = tiksinme; tat, koku, görüntü, ses, dokunuş",
+    "Sadece düşünce bile iğrendirebilir",
+    "İğrenç bulunan şeyler kültüre göre değişir (köpek eti, çiğ balık, dana beyni)",
+    "Aynı kültürde ve ailede de farklılık var (çiğ istiridye; çocukların yemekleri)"
+   ]
+  },
+  {
+   "baslik": "Kurtulma-uzaklaşma tepkisi ve iğrenmenin yoğunluğu",
+   "metin": "İğrenme genellikle kurtulma (getting-rid-of) ve uzaklaşma (getting-away-from) tepkileri içerir; amaç nesneyi uzaklaştırmak ya da kendini nesneden uzaklaştırmaktır. En uç, kontrolsüz, ilkel iğrenmede bulantı ve kusma olabilir; bu yalnızca itici bir şeyi tatmakla değil, görmek ya da koklamakla da ortaya çıkabilir. Elbette bulantı ve kusma iğrenme olmadan da olur, iğrenme de bulantı ve kusma olmadan yaşanabilir. İğrenmenin yoğunluğu değişir. Bulantı-kusmanın karşı ucunda hafif bir hoşlanmama, nesneden yüz çevirme vardır. Bu hafif iğrenmede kurtulma ve uzaklaşma dürtüleri bastırılabilir ya da eyleme dökülmeyebilir, ama nesneden hoşlanılmaz. Kitabın örnekleri: Ev sahibinin hazırladığı yeni bir yemeğin kokusuna hafif iğrenme duysan da kendini tatmaya ikna edebilirsin. Ağır ter kokan birinden hafifçe iğrenip temastan hoşlanmasan da idare edebilirsin. Bir arkadaşının çocuğunu nasıl disipline ettiğini duyup yöntemini onaylamadığın için hafif iğrenebilirsin ama dostluğunuz bunu atlatabilir.",
+   "noktalar": [
+    "Temel tepki: nesneyi uzaklaştırmak ya da ondan uzaklaşmak",
+    "En uç: bulantı ve kusma (tat, görüntü ya da koku ile)",
+    "Bulantı iğrenmesiz, iğrenme bulantısız olabilir",
+    "Hafif uç: hoşlanmama, yüz çevirme; dürtüler bastırılabilir",
+    "Örnekler: ev sahibinin yemeği, ter kokusu, arkadaşın disiplin yöntemi"
+   ]
+  },
+  {
+   "baslik": "İnsanlar, eylemler ve fikirler",
+   "metin": "Yalnızca tatlar, kokular, dokunuşlar ya da bunların düşüncesi, görüntüsü, sesi değil; insanların görünüşü ve davranışları, hatta fikirler de iğrenme uyandırabilir. Kitaba göre bazı insanlar şekil bozukluğu ya da sakatlığı olan, çirkin buldukları ya da açık yarası olan birini gördüklerinde iğrenme yaşar; kan görmek ya da bir ameliyata tanık olmak da bazılarını iğrendirir. Bazı insan eylemleri de iğrençtir: bir köpeğe ya da kediye kötü davranan, işkence eden biri iğrenmenin hedefi olabilir; başkalarının sapkınlık saydığı cinsel davranışlar da bazı insanlarda iğrenme uyandırır. İnsanlara davranma biçimi ya da bir hayat felsefesi alçaltıcı bulunursa, öyle görenlerde iğrenme yaratabilir. Burada kitap kimin neyi iğrenç bulabileceğini betimler; bu tepkilerin haklı olduğunu söylemez. Öğrenilecek nokta, iğrenmenin bedensel duyulardan ahlaki ve toplumsal yargılara kadar genişleyebildiğidir.",
+   "noktalar": [
+    "İğrenme insan görünüşüne ve davranışlarına da yönelebilir",
+    "Kan, açık yara, ameliyat görmek bazı insanları iğrendirir",
+    "Hayvana işkence eden kişi iğrenme hedefi olabilir",
+    "Alçaltıcı bulunan felsefe ya da insanlara davranış biçimi de iğrendirebilir",
+    "Kitap tepkileri betimler, onaylamaz"
+   ]
+  },
+  {
+   "baslik": "Küçümseme (contempt) ve alay (scorn)",
+   "metin": "Küçümseme iğrenmenin yakın akrabasıdır ama bazı açılardan farklıdır. Küçümseme yalnızca insanlara ya da insanların davranışlarına karşı duyulur; tatlara, kokulara, dokunuşlara karşı duyulmaz. Köpek pisliğine basmak iğrenme uyandırır ama asla küçümseme uyandırmaz; dana beyni yeme fikri iğrenç olabilir ama küçümseme yaratmaz. Ama böyle iğrenç şeyleri yiyen insanları küçümseyebilirsin; çünkü küçümsemede hedefe karşı tepeden bakan bir tavır (condescension) vardır. Kişileri ya da davranışlarını beğenmeyip onlardan (genellikle ahlaken) üstün hissedersin. Kusurları alçaltıcıdır, ama iğrenmedeki gibi onlardan uzaklaşman gerekmez. Alay (scorn) küçümsemenin bir türüdür: küçümsenen kişi kusurları yüzünden, çoğu zaman alay edeni eğlendiren ve alay edileni inciten bir mizahla aşağılanır.",
+   "noktalar": [
+    "Küçümseme yalnızca insanlara ve davranışlarına yönelir",
+    "Köpek pisliği → iğrenme, asla küçümseme",
+    "Küçümsemede tepeden bakma ve (ahlaki) üstünlük duygusu var",
+    "İğrenmenin aksine uzaklaşma gerekmez",
+    "Alay: kusurla dalga geçen, gülen tarafı eğlendiren, hedefi inciten küçümseme"
+   ]
+  },
+  {
+   "baslik": "İğrenme ve öfke",
+   "metin": "İğrenme ya da küçümseme çoğu zaman öfkeyle birlikte yaşanır; birine iğrenç davrandığı için öfkelenebilirsin. Partide fazla içip dağılan bir adamın karısı hem iğrenebilir hem de iğrenç davrandığı için öfkelenebilir. Çocuk istismarcısı da hem cinsel eylemi nedeniyle iğrenmenin hem ahlaki suçu nedeniyle öfkenin hedefi olabilir. Birinin davranışı seni öfkelendirmek yerine iğrendiriyorsa bu genellikle tehdit oluşturmadığı içindir; tepkin kendini savunmak ya da saldırmak değil, ondan uzaklaşmaktır. Toplumun bazı kesimlerinde öfkeyi ifade etmek yasak (tabu) olduğu için iğrenme sık sık öfkeyi maskelemek için kullanılır. Paradoks şudur: insanlar iğrenmenin değil öfkenin hedefi olmayı tercih edebilir; iğrençsen, kusurun itici bulunuyor demektir. Ama iğrenme mi öfke mi yaratmayı tercih edeceğin, duygunun yoğunluğuna ve belirli bir davranışa mı yoksa sana mı yöneldiğine bağlıdır.",
+   "noktalar": [
+    "İğrenme/küçümseme sık sık öfkeyle birlikte",
+    "Tehdit yoksa iğrenme, tehdit varsa öfke ağır basar",
+    "İğrenme, öfke tabusu olan yerlerde öfkeyi maskelemekte kullanılır",
+    "Paradoks: insanlar iğrenme yerine öfke almayı tercih edebilir",
+    "Tercih, yoğunluğa ve davranışa mı kişiye mi yöneldiğine bağlı"
+   ]
+  },
+  {
+   "baslik": "İğrenmekten ve küçümsemekten zevk almak",
+   "metin": "İğrenme öfkenin yanı sıra şaşkınlık, korku, üzüntü ve mutlulukla da karışabilir. İnsanlar iğrenmekten de zevk alabilir, ama bu en sık görülen duygu zevki biçimlerinden değildir. Bazıları kötü bir koku ya da tat arayabilir, bir şeyden iğrenmenin verdiği hazla iğrenmeyle flört eder. Birçok kültürde çocuklar, kendilerini ya da başkalarını iğrendirebilecek konulara merak duymaktan caydırılır; itici bir şeyden keyif almaktan utanmaları öğretilir. İğrenmekten biraz haz alan yetişkinler bunu başkalarından saklayabilir, sapkınlık saydıkları bu durumdan suçluluk duyabilir ya da zevk aldıklarının farkında bile olmayabilirler. Çok daha yaygın ve toplumca kabul gören, küçümsemekten zevk almaktır. Başkalarını küçümseyen insanlar, küçümsemelerinin ima ettiği güç ve ilke nedeniyle çoğu zaman saygı ve hayranlık görür. Bazıları küçümsemeyi baskın kişilerarası üslubu haline getirir: kibirli, kendini beğenmiş ve üstün tavırla dünyaya tepeden bakar, bu yüksek duruş için statü kazanabilirler. Birçok insan ise küçümsemekten zevk alamaz; böyle küstah bir duyguyu kabul etmek onlar için tehlikelidir. Bazıları da iğrenme duygusuna hiç tahammül edemez; deneyim o kadar zehirlidir ki hafif bir iğrenme kokusu bile şiddetli bulantıyı tetikleyebilir.",
+   "noktalar": [
+    "İğrenme; şaşkınlık, korku, üzüntü, mutluluk ve öfkeyle karışabilir",
+    "Bazıları iğrenmeden zevk alır ama bunu genelde saklar ya da fark etmez",
+    "Küçümsemekten zevk almak daha yaygın ve kabul görür",
+    "Küçümseyici üslup: kibirli, üstün tavır; statü getirebilir",
+    "Bazıları iğrenmeye hiç dayanamaz: hafif iğrenme bile bulantı yapar"
+   ]
+  },
+  {
+   "baslik": "İğrenmede alt yüz: üst dudak, burun, alt dudak, yanaklar",
+   "metin": "İğrenmenin en önemli ipuçları ağızda ve burundadır; daha az ölçüde alt göz kapaklarında ve kaştadır. Özetle üst dudak kalkar, alt dudak kalkar ya da iner, burun kırışır, alt göz kapakları yukarı itilir ve kaş iner. Şekil 23'te Patricia'nın üst dudağı kalkmıştır (1); bu, burnun ucunun görünüşünü de değiştirir. Kalkık üst dudağa burnun yanlarında ve sırtında kırışma eşlik edebilir de etmeyebilir de (2); iğrenme ne kadar aşırıysa burun kırışmasının görünme olasılığı o kadar yüksektir. Alt dudak kalkmış ve hafifçe öne çıkmış (3) ya da inmiş ve hafifçe öne çıkmış (4) olabilir. Yanaklar kalkar; bu da alt göz kapağının görünüşünü değiştirir, göz açıklığını daraltır ve gözün altında birçok çizgi ve kıvrım oluşturur (5).",
+   "noktalar": [
+    "En önemli ipuçları: ağız ve burun",
+    "Üst dudak kalkar; burun ucunun görünüşü değişir",
+    "Burnun yanları ve sırtı kırışabilir; aşırı iğrenmede daha olası",
+    "Alt dudak: kalkık ve öne ya da inik ve öne",
+    "Yanaklar kalkar → göz daralır, göz altında çizgiler"
+   ]
+  },
+  {
+   "baslik": "Göz kapakları ve kaş: daha az önemli unsurlar",
+   "metin": "İğrenmede alt göz kapağı yanakların kalkmasıyla yukarı itilir ve altında çizgiler oluşur, ama gergin değildir; korkudaki gibi gerilmiş bir alt kapak yoktur. Kaş tipik olarak iğrenmede aşağı iner ve bu üst göz kapağını da indirir; ama bu oldukça önemsiz bir unsurdur. Şekil 23'te kaş ve üst göz kapağı nötr bir fotoğraftan alınmış olmasına rağmen Patricia iğrenmiş görünür. Şekil 23'ü kaşın da indiği Şekil 24 ile karşılaştırırsan iğrenme ifadesinin biraz daha tamam ve biraz daha yoğun göründüğünü fark edersin; ama aradaki fark büyük değildir.",
+   "noktalar": [
+    "Alt kapak yukarı itilir, altında çizgiler; ama gergin değil",
+    "Kaş tipik olarak iner ve üst kapağı indirir",
+    "Kaş önemsiz bir unsur: nötr kaşla da yüz iğrenmiş görünür",
+    "Kaş inince ifade biraz daha tamam ve yoğun (Şekil 24)"
+   ]
+  },
+  {
+   "baslik": "İğrenme amblemleri, sahte iğrenme ve yüz noktalayıcıları",
+   "metin": "Şekil 24'teki yüz düzeni, kişi gerçekten iğrenmediği ama iğrenç bir şeye gönderme yapmak için bir duygu amblemi kullandığı durumlarda da görülebilir. Patricia “Geçen hafta bu lokantada yemek yerken hamamböceği gördüm” demiş olsaydı, iğrenme amblemlerinden birini gösterebilirdi; ama yüzünü, şu an iğrenmediği başkalarınca anlaşılacak biçimde kullanırdı. Burnunu hızla kırıştırıp yanaklarını ve üst dudağını hafifçe kaldırabilir ya da burnunu kırıştırmadan yalnızca üst dudağını kaldırabilirdi. Bunların amblem olduğunu gösteren iki ipucu vardır: yüzün yalnızca bir kısmı katılır (ya burun kırışması/yanak kalkması/hafif dudak kalkması ya da burun kırışmasız dudak kalkması, büyük olasılıkla ikisi birden değil) ve ifade birkaç saniye sürmek yerine kısa bir parlamadır. Sahte iğrenme (mock) ise Şekil 24'teki tam ifadeyi kullanabilir, ama onu yüzde gereğinden uzun tutar: iğrenmiş rolü oynanır. Yaygın olmasa da bazı insanlar burun kırıştırmayı ya da hafif kalkık üst dudağı bir kelimeyi vurgulayan konuşma noktalayıcısı olarak kullanır. Kitap diğer noktalayıcıları da hatırlatır: hızla kalkan şaşkınlık kaşı ya da hızla açılan şaşkınlık göz kapakları; ileride görülecek olan, aşağı inip birleşen öfke kaşı ile birleşip kalkan üzüntü kaşı. Her durumda yüz hareketi bir el hareketi gibi kelimeyi vurgular, italik yapar. Bazı insanların neden elleri yerine ya da elleriyle birlikte yüzle vurguladığı ve hangi noktalayıcının seçildiğinin psikolojik bir anlamı olup olmadığı pek bilinmez. Yazarlara göre kişiliği yansıtıyor olabilir, çocuklukta konuşmayı öğrenirken farkında olmadan bir ebeveyni taklit etmekten kaynaklanabilir ya da sinir sistemi anatomisiyle belirleniyor olabilir.",
+   "noktalar": [
+    "Amblem: iğrenç bir şeyden söz ederken (hamamböceği hikâyesi)",
+    "Amblem ipucu 1: yüzün yalnızca bir kısmı katılır",
+    "Amblem ipucu 2: kısa bir parlama, birkaç saniye değil",
+    "Sahte iğrenme: tam ifade ama gereğinden uzun tutulur",
+    "Noktalayıcılar: burun kırıştırma/üst dudak; şaşkınlık kaşı ve gözü; öfke ve üzüntü kaşı",
+    "Neden yüzle vurgulandığı bilinmiyor: kişilik, ebeveyn taklidi ya da nöroanatomi olabilir"
+   ]
+  },
+  {
+   "baslik": "Yoğunluk farkları ve gözden geçirme",
+   "metin": "İğrenme hafiften aşırıya değişir. Hafif iğrenmede burun daha az kırışır ve üst dudak Şekil 24'tekinden daha az kalkar. Daha aşırı iğrenmede hem burun kırışması hem üst dudağın kalkması daha fazladır. Burun kanatlarından dudak köşelerinin dışına doğru inen kırışıklık, yani burun-dudak oluğu (nasolabial fold), belirginleşip derinleşebilir. Aşırı iğrenmede dil öne gelip ağızda görünebilir ya da ağızdan dışarı çıkabilir (kitabın ilerideki Şekil 61'i). Gözden geçirme (Şekil 30): İğrenme öncelikle alt yüzde ve alt göz kapağında görülür. Üst dudak kalkar. Alt dudak da kalkıp üst dudağa doğru itilir ya da iner ve hafifçe öne çıkar. Burun kırışır. Yanaklar kalkar. Alt kapağın altında çizgiler görülür; kapak yukarı itilir ama gergin değildir. Kaş iner ve üst kapağı indirir.",
+   "noktalar": [
+    "Hafif: daha az burun kırışması ve dudak kalkması",
+    "Aşırı: daha fazla kırışma ve kalkma; burun-dudak oluğu derinleşir",
+    "Çok aşırı: dil öne gelir ya da dışarı çıkar",
+    "Özet: üst dudak kalkık, alt dudak kalkık ya da inik-öne, burun kırışık, yanaklar kalkık",
+    "Alt kapak itilmiş ama gergin değil; kaş inik"
+   ]
+  },
+  {
+   "baslik": "Küçümseme ifadeleri",
+   "metin": "Küçümseme, kapalı dudaklı iğrenme ağzının bir varyasyonuyla gösterilir. Şekil 25'te üç küçümseme ifadesi vardır. 25A'da John tek taraflı (unilateral) küçümseme ağzını gösterir: dudaklar hafifçe birbirine bastırılmış, bir taraftaki köşe kalkmıştır. 25B'de Patricia'nın ifadesi temelde aynıdır, ama üst dudağı bir tarafta kalkmış ve dişleri görünür hale gelmiştir; bu ifadeye alaycı, burun kıvıran (scornful, sneering) bir hava katar. 25C'de Patricia daha hafif bir küçümseme gösterir: yüzünün bir tarafında üst dudak zar zor fark edilecek kadar kalkmıştır. Şekil 26 küçümseme ile iğrenme unsurlarının karışımıdır. Küçümseme, dudak dudağa bastırılmışken ağız köşelerinin gerilip hafifçe kalkmasında görülür; bu John'un 25A'sına çok benzer, farkı tek taraflı değil çift taraflı (bilateral) olmasıdır: köşeler Patricia'nın ağzının iki yanında da gerilmiştir. Şekil 26'daki iğrenme izi ise alt dudağın hafifçe öne ve yukarı konumundan ve hafifçe kırışmış burundan gelir; Patricia'nın 24B'deki alt dudağıyla karşılaştırırsan benzerliği görürsün.",
+   "noktalar": [
+    "Küçümseme: kapalı dudaklı iğrenme ağzının varyasyonu",
+    "Tek taraflı: dudaklar hafif bastırılmış, bir köşe kalkık (25A)",
+    "Bir tarafta üst dudak kalkıp dişler görünürse → alaycı, burun kıvıran (25B)",
+    "Hafif küçümseme: tek tarafta zar zor fark edilen dudak kalkması (25C)",
+    "Küçümseme-iğrenme karışımı: çift taraflı gergin köşeler + öne-yukarı alt dudak + hafif burun kırışması (26)"
+   ]
+  },
+  {
+   "baslik": "İğrenme karışımları: şaşkınlık, inanmazlık ve korku",
+   "metin": "İğrenme şaşkınlıkla karışabilir. Şekil 27'de tam iğrenme (27A), şaşkınlık (27B) ve ikisinin karışımı (27C) vardır: alt yüz ve alt göz kapağı iğrenme, kaş/alın ve üst göz kapağı şaşkınlık. Bu ifade Patricia beklenmedik bir şeyden iğrendiyse ve şaşkınlık henüz tamamen geçmediyse görülebilir. Ama çoğu zaman 27C gerçekten karışık bir iğrenme-şaşkınlık hissi değildir; şaşkınlık kaşı, iğrenme ifadesini vurgulamak için bir amblem olarak eklenmiştir. 27A'da Patricia'nın “ııığ” gibi bir ses çıkardığını, 27C'de ise “Aman Tanrım, ne iğrenç!” dediğini düşünebilirsin. İğrenme ve şaşkınlık unsurları, iki mesajın karışımı olmayan, yeni bir mesaj üreten başka bir ifadede de birleşir (Şekil 28): şaşkınlık kaşı/alnı ile alt göz kapağını da içeren iğrenme alt yüzü. Patricia'nın ifadesinde ayrıca üst göz kapağı sarkıktır ve ağzı Şekil 26'daki küçümseme-iğrenme karışımıdır. John'da daha önce gösterilmemiş bir iğrenme alt yüzü vardır: üst dudak ve yanaklar kalkık, hafif burun kırışması, alt dudak kalkık ve hafifçe öne çıkmış, kaş inmemiş; bu, Patricia'nın 23B'deki alt yüzünün bir varyasyonudur. Şekil 28'deki yüzler inanmazlığı (disbelief) anlatır. Yalnızca şaşkınlık kaşının olduğu Şekil 5B soru anlamı taşıyordu; iğrenme ağzı eklenince mesaj inanmazlık, şüphecilik, kuşkuculuğa döner. Böyle bir ifadeye sık sık başın iki yana sallanması eşlik eder. İğrenme korkuyla da karışabilir. Şekil 29'da John korku (29A), iğrenme (29B) ve iğrenme (alt yüz ve alt göz kapağı) ile korkunun (kaş/alın ve üst göz kapağı) karışımını (29C) gösterir. Bu karışımın anlamı iğrenç bir şeyden çekinmek, dehşetle beklemektir (dread). İğrenme en sık öfkeyle karışır; bu bir sonraki bölümde, iğrenme-mutluluk ve iğrenme-üzüntü karışımları da ilgili bölümlerde gösterilir.",
+   "noktalar": [
+    "İğrenme (alt yüz + alt kapak) + şaşkınlık (kaş + üst kapak) = 27C",
+    "27C çoğu zaman vurgu amaçlı şaşkınlık amblemi: “Aman Tanrım, ne iğrenç!”",
+    "Şaşkınlık kaşı + iğrenme alt yüzü → inanmazlık, şüphecilik (Şekil 28); baş iki yana",
+    "Şekil 5B (yalnızca kaş) soru; iğrenme ağzı eklenince inanmazlık",
+    "İğrenme (alt yüz + alt kapak) + korku (kaş + üst kapak) → iğrenç bir şeyden çekinme (29C)",
+    "En sık karışım: iğrenme-öfke (sonraki bölüm)"
+   ]
+  }
+ ],
+ "puf": [
+  "İğrenmeyi tanımak için önce üst dudağa ve burna bak: kalkık üst dudak ve kırışan burun en güçlü ipuçlarıdır.",
+  "Kaşlara bakarak iğrenmeyi dışlama; kitaba göre kaş nötr olsa bile alt yüz iğrenmeyi gösterebilir.",
+  "Göz altındaki çizgiler ve daralan göz iğrenmede yanakların kalkmasından gelir; alt kapak gergin değilse korku değil iğrenme düşün.",
+  "Biri anlattığı bir şey hakkında burnunu hızlıca kırıştırıp bırakıyorsa bu sana değil, anlattığı şeye yönelik bir amblemdir.",
+  "Tam bir iğrenme yüzü gereğinden uzun tutuluyorsa büyük olasılıkla şaka yapılıyordur (sahte iğrenme).",
+  "Ağzın tek köşesinin hafifçe kalkması küçümsemeyi gösterebilir; özellikle bir tarafta üst dudak kalkıp dişler görünüyorsa alay ediliyordur.",
+  "Biri sana karşı küçümseme gösteriyorsa bunun bir üstünlük tavrı olduğunu, mutlaka senden uzaklaşmak istediği anlamına gelmediğini bil.",
+  "Bir yemeği beğenmeyen birine ısrar etme; kitaba göre iğrenilen şeyler kültüre ve kişiye göre değişir, bu bir tercih değil tepkidir.",
+  "Kalkık kaşla birlikte iğrenme ağzı gördüğünde ve baş iki yana sallanıyorsa kişi söylenene inanmıyordur; kanıt ya da açıklama sun.",
+  "Öfkeyi ifade etmenin hoş karşılanmadığı ortamlarda öfke iğrenmeyle maskelenebilir; iğrenme yüzünün altında öfke olup olmadığını düşün.",
+  "Kendi küçümseyici ifadelerine dikkat et; kitaba göre insanlar iğrenmenin hedefi olmaktansa öfkenin hedefi olmayı tercih edebilir, küçümseme ilişkiyi daha çok yaralar.",
+  "Bir sağlık ortamında kan, yara ya da ameliyat karşısında iğrenen birini yargılama; kitaba göre bu tepki birçok insanda görülür."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın geçen hafta gittiği lokantada hamamböceği gördüğünü anlatıyor. Anlatırken burnunu bir an kırıştırıp hemen bırakıyor, sonra gülümsüyor.",
+   "soru": "Kitaba göre bu ifade ne anlatır?",
+   "secenekler": [
+    "Şu an sana karşı duyduğu yoğun iğrenme",
+    "İğrenç bir şeyden söz eden bir duygu amblemi",
+    "Anlattığı olayın tamamen uydurma olduğu",
+    "Sana duyduğu öfkeyi ustaca gizleyen bir maske"
+   ],
+   "aciklama": "Yüzün yalnızca bir kısmı katılıyor ve ifade kısa bir parlama: iğrenç bir şeyden söz eden duygu amblemi."
+  },
+  {
+   "durum": "Toplantıda bir fikir sunuyorsun. Karşındaki kişi dudaklarını hafifçe birbirine bastırıp ağzının yalnızca bir köşesini kaldırıyor.",
+   "soru": "Bu ifade büyük olasılıkla neyi gösterir ve nasıl davranmak mantıklıdır?",
+   "secenekler": [
+    "Korku; fikrinden tehdit hissettiği için onu rahatlatmak",
+    "Mutluluk; fikrini çok beğendiği için hemen konuyu kapatmak",
+    "Şaşkınlık; fikri beklemediği için daha yüksek sesle tekrar etmek",
+    "Küçümseme; fikrine dair çekincesini sakin bir soruyla açmak"
+   ],
+   "aciklama": "Tek taraflı, dudakları hafif bastırılmış ve bir köşesi kalkık ağız küçümsemedir (Şekil 25A). Bunu düşmanlık saymadan, sakin bir soruyla netleştirmek en sağlıklısıdır."
+  },
+  {
+   "durum": "Bir arkadaşına inanılması zor bir haber veriyorsun. Kaşları kalkıyor, üst dudağı ve yanakları hafifçe kalkıyor ve başını iki yana sallıyor.",
+   "soru": "Kitaba göre bu yüz ne anlatır?",
+   "secenekler": [
+    "İnanmazlık ve şüphecilik",
+    "Sana yönelik öfke ve tehdit",
+    "Haberden duyduğu korku",
+    "Saf şaşkınlık ve merak"
+   ],
+   "aciklama": "Şaşkınlık kaşı + iğrenme alt yüzü yeni bir mesaj üretir: inanmazlık, şüphecilik; sık sık baş iki yana sallanır (Şekil 28)."
+  },
+  {
+   "durum": "Partide eşin fazla içip dağınık davranıyor. Yüzünde hem tiksinti hem kızgınlık beliriyor.",
+   "soru": "Kitaba göre bu durum neyi örnekler?",
+   "secenekler": [
+    "Öfkenin yalnızca tehdit anında görülmesini",
+    "İğrenmenin her zaman küçümsemeye dönüşmesini",
+    "İğrenme ile öfkenin birlikte yaşanmasını",
+    "İğrenmenin hiçbir zaman öfkeyle karışmamasını"
+   ],
+   "aciklama": "Kitapta, fazla içip dağılan kocasına hem iğrenme hem öfke duyan eş örneği verilir: iğrenç davrandığı için öfkelenmek."
+  },
+  {
+   "durum": "Ev sahibin özenle yeni bir yemek hazırlamış. Kokusu seni biraz rahatsız ediyor ama tatmaya karar veriyorsun.",
+   "soru": "Bu deneyim kitaba göre iğrenmenin hangi ucunu gösterir?",
+   "secenekler": [
+    "İğrenme değil, aslında küçümsemeyi",
+    "Hafif, bastırılan iğrenmeyi",
+    "Bulantı ve kusmayla gelen uç iğrenmeyi",
+    "Şaşkınlığın yavaş yavaş iğrenmeye dönüşmesini"
+   ],
+   "aciklama": "Hafif iğrenmede kurtulma ve uzaklaşma dürtüleri bastırılabilir; kişi hoşlanmasa da yemeği tatmaya kendini ikna edebilir."
+  },
+  {
+   "durum": "Bir arkadaşın kötü kokan bir şey hakkında şaka yaparken tam bir iğrenme yüzü takınıyor ve bunu uzun uzun, abartarak sürdürüyor.",
+   "soru": "Kitaba göre bu ne tür bir ifadedir?",
+   "secenekler": [
+    "Gerçek iğrenmeyle korkunun karışımı",
+    "Bastırılmış gerçek iğrenmenin sızıntısı",
+    "Sahte (mock) iğrenme, yani bir oyun",
+    "Konuşmayı vurgulayan bir noktalayıcı"
+   ],
+   "aciklama": "Sahte iğrenme tam ifadeyi kullanır ama yüzde gereğinden uzun tutar: iğrenmiş rolü oynanır."
+  },
+  {
+   "durum": "Bir hasta, yarasının pansumanının yapılacağını öğrenince kaşları kalkıp birbirine yaklaşıyor, üst göz kapakları açılıyor; aynı anda üst dudağı kalkıyor ve burnu kırışıyor.",
+   "soru": "Bu karışım ifade kitaba göre ne anlama gelir?",
+   "secenekler": [
+    "İğrenç bir şeyi dehşetle beklemek",
+    "Pansumandan önce yaşadığı mutluluk",
+    "Pansumana dair şüphe ve inanmazlık",
+    "Sağlık çalışanına duyduğu küçümseme"
+   ],
+   "aciklama": "Kaş ve üst kapakta korku, alt yüz ve alt kapakta iğrenme: iğrenç bir şeyden çekinmek, dehşetle beklemek (Şekil 29C)."
+  },
+  {
+   "durum": "İş yerinde öfke göstermek hoş karşılanmıyor. Bir meslektaşın seni haksız yere eleştirdiğinde müdürün yüzünde öfke değil, belirgin bir tiksinti görüyorsun.",
+   "soru": "Kitaba göre bu durumun olası açıklaması nedir?",
+   "secenekler": [
+    "İğrenmenin yalnızca tatlarla ilgili olması",
+    "Müdürün o an hiçbir duygu yaşamaması",
+    "Tiksintinin her durumda şaşkınlıktan doğması",
+    "İğrenmenin öfkeyi maskelemek için kullanılması"
+   ],
+   "aciklama": "Öfkeyi ifade etmenin tabu olduğu ortamlarda iğrenme sık sık öfkeyi maskelemek için kullanılır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitap iğrenmeyi en temel olarak nasıl tanımlar?",
+   "secenekler": [
+    "Bir üstünlük ve tepeden bakma duygusu",
+    "Bir tiksinme (aversion) duygusu",
+    "Beklenmedik olaya verilen ani tepki",
+    "Zarar beklentisine verilen tepki"
+   ],
+   "aciklama": "İğrenme bir tiksinme duygusudur; tat, koku, görüntü, ses ve dokunuşla tetiklenebilir."
+  },
+  {
+   "soru": "Kitapta iğrenç bulunan yiyeceklerin kültüre göre değiştiğini göstermek için verilen örneklerden biri değildir?",
+   "secenekler": [
+    "Beyaz peynir",
+    "Çiğ balık",
+    "Dana beyni ve boğa testisi",
+    "Köpek eti"
+   ],
+   "aciklama": "Örnekler köpek eti, boğa testisi, çiğ balık ve dana beynidir."
+  },
+  {
+   "soru": "İğrenmenin temel hedefi nedir?",
+   "secenekler": [
+    "Nesneyi daha yakından ve dikkatle incelemek",
+    "Nesneye saldırıp onu yok etmek",
+    "Nesneden üstün olduğunu göstermek",
+    "Nesneyi ya da kendini uzaklaştırmak"
+   ],
+   "aciklama": "İğrenme kurtulma ve uzaklaşma tepkilerini içerir."
+  },
+  {
+   "soru": "Bulantı ve kusma ile iğrenme arasındaki ilişki nasıl tarif edilir?",
+   "secenekler": [
+    "Bulantı her zaman iğrenmenin kanıtıdır",
+    "İğrenme her zaman kusmayla sonuçlanır",
+    "Biri diğeri olmadan da ortaya çıkabilir",
+    "İkisi de yalnızca kötü bir tatla tetiklenir"
+   ],
+   "aciklama": "Bulantı ve kusma uç iğrenmede görülebilir; ama iğrenmesiz bulantı ve bulantısız iğrenme de olur."
+  },
+  {
+   "soru": "Küçümsemeyi iğrenmeden ayıran özellik hangisidir?",
+   "secenekler": [
+    "Her durumda bulantı ve kusmayla birlikte gelmesi",
+    "Hedeften mutlaka uzaklaşmayı gerektirmesi",
+    "Yalnızca tatlara, kokulara ve dokunuşlara yönelmesi",
+    "Yalnızca insanlara ve davranışlarına yönelmesi"
+   ],
+   "aciklama": "Küçümseme yalnızca insanlara ya da davranışlarına duyulur; tat, koku ya da dokunuşa duyulmaz."
+  },
+  {
+   "soru": "Köpek pisliğine basmak kitaba göre hangi duyguyu uyandırır?",
+   "secenekler": [
+    "Yalnızca şaşkınlık",
+    "Hem küçümseme hem de hafif bir korku",
+    "İğrenme, ama asla küçümseme",
+    "Küçümseme, ama asla iğrenme"
+   ],
+   "aciklama": "Tatlar, kokular ve dokunuşlar iğrenme uyandırabilir ama küçümseme uyandırmaz."
+  },
+  {
+   "soru": "Küçümsemede hedefe karşı hangi tavır vardır?",
+   "secenekler": [
+    "Merak ve ilgi",
+    "Tepeden bakma, üstünlük",
+    "Hayranlık ve özenme",
+    "Korku ve hızla kaçınma isteği"
+   ],
+   "aciklama": "Küçümsemede hedefe tepeden bakılır, genellikle ahlaken üstün hissedilir."
+  },
+  {
+   "soru": "Alay (scorn) nasıl tanımlanır?",
+   "secenekler": [
+    "Kusurla mizah yoluyla dalga geçen küçümseme türü",
+    "Öfkenin içe atılıp bastırılmış bir biçimi",
+    "Korkuyu gizlemek için kullanılan bir amblem",
+    "Hafif iğrenmenin günlük dildeki farklı bir adı"
+   ],
+   "aciklama": "Alay, küçümsenen kişinin kusurları yüzünden, çoğu zaman alay edeni eğlendiren ve hedefi inciten mizahla aşağılanmasıdır."
+  },
+  {
+   "soru": "Kitaba göre birinin davranışı seni öfkelendirmek yerine iğrendiriyorsa bunun olası nedeni nedir?",
+   "secenekler": [
+    "Davranışın çok tehlikeli olması",
+    "Davranışın beklenmedik olması",
+    "Davranışın bir tehdit oluşturmaması",
+    "Davranışın yalnızca tatla ilgili olması"
+   ],
+   "aciklama": "Tehdit yoksa tepki savunma ya da saldırı değil, uzaklaşmadır; bu yüzden iğrenme ağır basar."
+  },
+  {
+   "soru": "Kitaba göre toplumun bazı kesimlerinde iğrenme neden öfkeyi maskelemek için kullanılır?",
+   "secenekler": [
+    "İğrenme daha yoğun bir duygu olduğu için",
+    "Öfkeyi ifade etmek tabu olduğu için",
+    "İğrenme her zaman daha kibar olduğu için",
+    "Öfke yüzde görülemediği için"
+   ],
+   "aciklama": "Öfke ifadesine karşı tabu olan yerlerde iğrenme öfkeyi örtmek için kullanılır."
+  },
+  {
+   "soru": "Kitaptaki paradoksa göre insanlar sık sık hangi duygunun hedefi olmayı tercih eder?",
+   "secenekler": [
+    "Küçümsemenin",
+    "Korkunun",
+    "İğrenmenin",
+    "Öfkenin"
+   ],
+   "aciklama": "İğrenç bulunmak itici olmak demektir; bu yüzden insanlar iğrenme yerine öfkeyi tercih edebilir. Ama bu yoğunluğa ve hedefin davranış mı kişi mi olduğuna bağlıdır."
+  },
+  {
+   "soru": "Kitaba göre hangisi daha yaygın ve toplumca daha kabul görür?",
+   "secenekler": [
+    "Küçümsemekten zevk almak",
+    "Şaşkınlıktan rahatsız olmak",
+    "Korkudan zevk almak",
+    "İğrenmekten zevk almak"
+   ],
+   "aciklama": "Küçümsemekten zevk almak, iğrenmekten zevk almaktan çok daha yaygın ve kabul görür; küçümseyenler güç ve ilke nedeniyle saygı görebilir."
+  },
+  {
+   "soru": "İğrenmenin en önemli ipuçları yüzün hangi bölgesindedir?",
+   "secenekler": [
+    "Üst göz kapakları",
+    "Alın ve şakaklar",
+    "Kaş ve alın",
+    "Ağız ve burun"
+   ],
+   "aciklama": "En önemli ipuçları ağız ve burundadır; daha az ölçüde alt göz kapakları ve kaştadır."
+  },
+  {
+   "soru": "İğrenmede üst dudağın kalkması hangi değişikliğe de yol açar?",
+   "secenekler": [
+    "Kaşların aşağı inip birbirine yaklaşmasına",
+    "Alın çizgilerinin artmasına",
+    "Burun ucunun görünüşünün değişmesine",
+    "Üst göz kapağının belirgin biçimde kalkmasına"
+   ],
+   "aciklama": "Kalkık üst dudak burnun ucunun görünüşünü değiştirir (Şekil 23, ok 1)."
+  },
+  {
+   "soru": "Burun kırışması ile iğrenmenin yoğunluğu arasındaki ilişki nedir?",
+   "secenekler": [
+    "Burun kırışınca iğrenme azalır",
+    "İğrenme arttıkça görülme olasılığı artar",
+    "Yalnızca hafif iğrenmede ortaya çıkar, aşırıda kaybolur",
+    "Yoğunlukla hiçbir ilişkisi bulunmaz, rastgeledir"
+   ],
+   "aciklama": "İğrenme ne kadar aşırıysa burun kırışmasının da görünme olasılığı o kadar yüksektir."
+  },
+  {
+   "soru": "İğrenmede göz altında çizgiler ve kıvrımlar oluşmasının nedeni nedir?",
+   "secenekler": [
+    "Yanakların kalkması",
+    "Kaşların kalkması",
+    "Alt kapağın gerilmesi",
+    "Üst kapağın kalkması"
+   ],
+   "aciklama": "Yanaklar kalkınca alt göz kapağı yukarı itilir, göz daralır ve altında çizgiler oluşur (ok 5)."
+  },
+  {
+   "soru": "İğrenmede kaşın rolü hakkında kitap ne söyler?",
+   "secenekler": [
+    "Tipik olarak iner ama önemsizdir",
+    "Her zaman şaşkınlıktaki gibi yukarı kalkar",
+    "İğrenmede kaş hiç hareket etmez",
+    "İğrenmenin en önemli ipucudur"
+   ],
+   "aciklama": "Kaş tipik olarak iner, ama nötr kaşla da yüz iğrenmiş görünür; kaş inince ifade biraz daha tamam olur."
+  },
+  {
+   "soru": "İğrenme duygu amblemini gerçek ifadeden ayıran iki ipucu hangisidir?",
+   "secenekler": [
+    "Tüm yüzün katılımı ve uzun süre",
+    "Kaş kalkması ve baş eğme",
+    "Kısmi yüz katılımı ve kısa süre",
+    "Sesli bir tepki ve gözlerin dolması"
+   ],
+   "aciklama": "Amblemde yüzün yalnızca bir kısmı katılır ve ifade birkaç saniye değil kısa bir parlama olarak görülür."
+  },
+  {
+   "soru": "Sahte (mock) iğrenme nasıl anlaşılır?",
+   "secenekler": [
+    "İfade mikro ifade olarak görünür",
+    "Tam ifade gereğinden uzun tutulur",
+    "Yalnızca burun hızla kırıştırılır",
+    "Yalnızca üst dudak çok kısa ve hafifçe kalkar"
+   ],
+   "aciklama": "Sahte iğrenme tam ifadeyi kullanabilir ama olağandışı uzun tutar: rol yapılır."
+  },
+  {
+   "soru": "Kitapta sayılan yüz noktalayıcılarından biri değildir?",
+   "secenekler": [
+    "Burun kırıştırma",
+    "Aşağı inip birleşen öfke kaşı",
+    "Hızla kalkan şaşkınlık kaşı",
+    "Gülümseyen dudaklar"
+   ],
+   "aciklama": "Kitap şaşkınlık kaşı ve göz kapağı, iğrenme burun kırıştırması/üst dudak, öfke kaşı ve üzüntü kaşını noktalayıcı olarak sayar."
+  },
+  {
+   "soru": "Aşırı iğrenmede hangi kırışıklık belirginleşip derinleşebilir?",
+   "secenekler": [
+    "Çenedeki yatay çizgi",
+    "Alnın ortasındaki dikey çizgi ve oluk",
+    "Burun-dudak oluğu",
+    "Göz kenarındaki kaz ayağı çizgileri"
+   ],
+   "aciklama": "Burun kanatlarından dudak köşelerinin dışına inen kırışıklık aşırı iğrenmede derinleşir; dil öne de gelebilir."
+  },
+  {
+   "soru": "Tek taraflı küçümseme ağzının özelliği nedir?",
+   "secenekler": [
+    "Üst dudak iki yanda da belirgin biçimde kalkık",
+    "Dudaklar hafif bastırılmış, bir köşe kalkık",
+    "Dudaklar açık, iki köşe de geriye doğru gerilmiş",
+    "Çene düşmüş, dudaklar gevşek"
+   ],
+   "aciklama": "John'un 25A'sında dudaklar hafifçe birbirine bastırılmış ve bir taraftaki köşe kalkmıştır."
+  },
+  {
+   "soru": "Küçümseme ifadesine alaycı, burun kıvıran (sneering) havayı ne katar?",
+   "secenekler": [
+    "Bir tarafta kalkıp dişleri gösteren üst dudak",
+    "Kaşların birbirine çekilip yukarı kalkması",
+    "Alt göz kapağının gerilip yukarı çekilmesi",
+    "Çenenin gevşekçe düşmesi"
+   ],
+   "aciklama": "25B'de üst dudak bir tarafta kalkıp dişler görünür; bu alaycı, burun kıvıran havayı ekler."
+  },
+  {
+   "soru": "Şekil 26'daki küçümseme-iğrenme karışımında küçümseme unsuru nereden gelir?",
+   "secenekler": [
+    "Gerilip kalkmış alt göz kapakları",
+    "Kalkmış ve birbirine yaklaşmış kaşlar",
+    "Tek tarafta kalkıp dişleri gösteren üst dudak",
+    "İki yanda gergin, hafif kalkık köşeler"
+   ],
+   "aciklama": "Küçümseme, dudaklar bastırılmışken her iki köşenin gerilip hafifçe kalkmasıdır; iğrenme izi öne-yukarı alt dudak ve hafif burun kırışmasındadır."
+  },
+  {
+   "soru": "Şekil 27C'deki şaşkınlık kaşı çoğu zaman neyi temsil eder?",
+   "secenekler": [
+    "Vurgu için eklenmiş bir amblemi",
+    "Tamamen geçmiş bir mutluluğu",
+    "Gerçek ve güçlü bir korkuyu",
+    "Bastırılmaya çalışılan bir öfke sızıntısını"
+   ],
+   "aciklama": "Çoğu zaman 27C gerçek bir karışık his değildir; şaşkınlık kaşı iğrenmeyi vurgulayan amblemdir (“Aman Tanrım, ne iğrenç!”)."
+  },
+  {
+   "soru": "Şaşkınlık kaşı yalnızken soru anlamı taşır. Ona iğrenme alt yüzü eklenince mesaj neye döner?",
+   "secenekler": [
+    "Küçümseme ve alaya",
+    "Kısa bir selamlaşma ve ilgiye",
+    "Korku ve ani bir dehşete",
+    "İnanmazlık ve şüpheciliğe"
+   ],
+   "aciklama": "Şekil 28'deki yüzler inanmazlık, şüphecilik, kuşkuculuk anlatır; sık sık baş iki yana sallanır."
+  },
+  {
+   "soru": "İğrenme-korku karışımının (Şekil 29C) anlamı nedir?",
+   "secenekler": [
+    "Korkutucu bir şeye karşı duyulan küçümseme",
+    "İğrenç bir şeye ansızın şaşırmak",
+    "İğrenç bir şeyden çekinmek, dehşetle beklemek",
+    "Tehlike geçince rahatlamak"
+   ],
+   "aciklama": "Kaş ve üst kapak korku, alt yüz ve alt kapak iğrenme: iğrenç bir şeyden çekinmek (dread)."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İğrenme",
+   "arka": "Tiksinme duygusu; tat, koku, görüntü, ses, dokunuş ya da bunların düşüncesi"
+  },
+  {
+   "on": "Kültür farkı örnekleri",
+   "arka": "Köpek eti, boğa testisi, çiğ balık, dana beyni; çiğ istiridye"
+  },
+  {
+   "on": "İğrenmenin hedefi",
+   "arka": "Nesneyi uzaklaştırmak ya da ondan uzaklaşmak"
+  },
+  {
+   "on": "Uç iğrenme",
+   "arka": "Bulantı ve kusma (tat, görüntü ya da kokuyla)"
+  },
+  {
+   "on": "Hafif iğrenme",
+   "arka": "Hoşlanmama, yüz çevirme; dürtüler bastırılabilir"
+  },
+  {
+   "on": "İnsanlara yönelik iğrenme",
+   "arka": "Görünüş (yara, kan, ameliyat), davranış (hayvana işkence), alçaltıcı fikirler"
+  },
+  {
+   "on": "Küçümseme",
+   "arka": "Yalnızca insanlara/davranışlara; tepeden bakma, ahlaki üstünlük; uzaklaşma gerekmez"
+  },
+  {
+   "on": "Alay (scorn)",
+   "arka": "Kusurla mizah yoluyla dalga geçen küçümseme; alay edeni eğlendirir, hedefi incitir"
+  },
+  {
+   "on": "İğrenme mi öfke mi?",
+   "arka": "Tehdit yoksa iğrenme (uzaklaş), tehdit varsa öfke (savun/saldır)"
+  },
+  {
+   "on": "İğrenme maskesi",
+   "arka": "Öfke tabusu olan yerlerde iğrenme öfkeyi örtebilir"
+  },
+  {
+   "on": "Paradoks",
+   "arka": "İnsanlar iğrenme yerine öfkenin hedefi olmayı tercih edebilir"
+  },
+  {
+   "on": "Küçümsemekten zevk",
+   "arka": "Yaygın ve kabul görür; kibirli, üstün üslup statü getirebilir"
+  },
+  {
+   "on": "İğrenmenin ana ipuçları",
+   "arka": "Ağız ve burun; daha az alt kapak ve kaş"
+  },
+  {
+   "on": "Üst dudak",
+   "arka": "Kalkar; burun ucunun görünüşü değişir"
+  },
+  {
+   "on": "Burun",
+   "arka": "Yanları ve sırtı kırışır; iğrenme arttıkça daha olası"
+  },
+  {
+   "on": "Alt dudak",
+   "arka": "Kalkık ve hafif öne ya da inik ve hafif öne"
+  },
+  {
+   "on": "Yanaklar ve alt kapak",
+   "arka": "Yanaklar kalkar, göz daralır, göz altında çizgiler; kapak gergin değil"
+  },
+  {
+   "on": "Kaş",
+   "arka": "Tipik olarak iner; önemsiz unsur"
+  },
+  {
+   "on": "İğrenme amblemi",
+   "arka": "Kısmi yüz + kısa parlama; ör. hamamböceği hikâyesinde burun kırıştırma"
+  },
+  {
+   "on": "Sahte iğrenme",
+   "arka": "Tam ifade, gereğinden uzun tutulur"
+  },
+  {
+   "on": "Yüz noktalayıcıları",
+   "arka": "Şaşkınlık kaşı/gözü, burun kırıştırma/üst dudak, öfke kaşı, üzüntü kaşı"
+  },
+  {
+   "on": "Aşırı iğrenme",
+   "arka": "Burun-dudak oluğu derinleşir; dil öne gelebilir"
+  },
+  {
+   "on": "Tek taraflı küçümseme",
+   "arka": "Dudaklar hafif bastırılmış, bir köşe kalkık"
+  },
+  {
+   "on": "Alaycı küçümseme",
+   "arka": "Bir tarafta üst dudak kalkar, dişler görünür"
+  },
+  {
+   "on": "Küçümseme-iğrenme karışımı",
+   "arka": "Çift taraflı gergin köşeler + öne-yukarı alt dudak + hafif burun kırışması"
+  },
+  {
+   "on": "İğrenme + şaşkınlık (27C)",
+   "arka": "Çoğu zaman vurgu amblemi: “Aman Tanrım, ne iğrenç!”"
+  },
+  {
+   "on": "İnanmazlık yüzü",
+   "arka": "Şaşkınlık kaşı + iğrenme alt yüzü; baş iki yana sallanır"
+  },
+  {
+   "on": "İğrenme + korku (29C)",
+   "arka": "İğrenç bir şeyden çekinmek, dehşetle beklemek"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu yüzde 1 numaralı okun gösterdiği değişiklik nedir?",
+   "secenekler": [
+    "Üst dudağın kalkması",
+    "Alt dudağın öne büzülmesi",
+    "Burun kanatlarının açılması",
+    "Ağız köşelerinin geriye gerilmesi"
+   ],
+   "aciklama": "Ok 1 kalkan üst dudağı gösterir; bu burnun ucunun görünüşünü de değiştirir (Şekil 23A)."
+  },
+  {
+   "soru": "Bu fotoğrafta kaş ve üst göz kapağı nötr bir fotoğraftan alınmıştır. Yüz yine de hangi duyguyu gösterir?",
+   "secenekler": [
+    "Korku",
+    "Öfke",
+    "İğrenme",
+    "Üzüntü"
+   ],
+   "aciklama": "Kalkık üst dudak, kırışan burun (2), kalkık ve öne çıkmış alt dudak (3) ve kalkan yanaklar iğrenmedir; kaş önemsiz bir unsurdur (Şekil 23B)."
+  },
+  {
+   "soru": "Bu yüzde 5 numaralı oka işaret eden göz altı çizgileri neden oluşur?",
+   "secenekler": [
+    "Üst kapağın sarkmasından",
+    "Kaşların çok yukarı kalkmasından",
+    "Alt kapağın korkudaki gibi gerilmesinden",
+    "Yanakların kalkıp alt kapağı itmesinden"
+   ],
+   "aciklama": "Yanaklar kalkınca alt göz kapağı yukarı itilir, göz daralır ve altında çizgiler, kıvrımlar oluşur."
+  },
+  {
+   "soru": "Bu tam yüz ifadesi hangi duygudur?",
+   "secenekler": [
+    "Küçümseme",
+    "İğrenme",
+    "Öfke",
+    "Korku"
+   ],
+   "aciklama": "Kalkık üst dudak, kırışık burun, kalkık yanaklar, göz altı çizgiler ve inmiş kaş: tam iğrenme (Şekil 24B)."
+  },
+  {
+   "soru": "Bu ifade bir sohbette yalnızca kısa bir an görünüp kaybolmak yerine uzun süre tutulursa kitaba göre ne olur?",
+   "secenekler": [
+    "Korkuya dönüşen iğrenme",
+    "İğrenme amblemi",
+    "Hafif ve gizlenmeye çalışılan iğrenme",
+    "Sahte (mock) iğrenme, oyun"
+   ],
+   "aciklama": "Tam iğrenme ifadesinin gereğinden uzun tutulması iğrenmiş rolü oynamak, yani sahte iğrenmedir."
+  },
+  {
+   "soru": "Bu yüzde ağzın durumu hangi duyguyu gösterir?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Mutluluk",
+    "Küçümseme",
+    "Korku"
+   ],
+   "aciklama": "Dudaklar hafifçe bastırılmış ve bir köşe kalkmış: tek taraflı küçümseme ağzı (Şekil 25A)."
+  },
+  {
+   "soru": "Bu yüzdeki ifade, sıradan küçümsemeye hangi tonu ekler?",
+   "secenekler": [
+    "Alaycı, burun kıvıran bir ton",
+    "Şaşkın, soru soran bir ton",
+    "Korkulu ve tedirgin, çekingen bir ton",
+    "Neşeli, sevecen bir ton"
+   ],
+   "aciklama": "Üst dudak bir tarafta kalkıp dişler görünüyor: alaycı, burun kıvıran (sneering) küçümseme (Şekil 25B)."
+  },
+  {
+   "soru": "Bu yüzdeki hafif değişiklik ne anlatır?",
+   "secenekler": [
+    "Hafif mutluluk",
+    "Hafif küçümseme",
+    "Hafif şaşkınlık",
+    "Hafif korku"
+   ],
+   "aciklama": "Yüzün bir tarafında üst dudak zar zor fark edilecek kadar kalkmış: daha hafif bir küçümseme (Şekil 25C)."
+  },
+  {
+   "soru": "Bu yüz iki duygunun unsurlarını taşır. Hangi ikisi?",
+   "secenekler": [
+    "Mutluluk ve şaşkınlık",
+    "Öfke ve üzüntü",
+    "Küçümseme ve iğrenme",
+    "Korku ve şaşkınlık"
+   ],
+   "aciklama": "Çift taraflı gerilmiş, hafif kalkık köşeler küçümsemeyi; öne-yukarı alt dudak ve hafif kırışık burun iğrenmeyi gösterir (Şekil 26)."
+  },
+  {
+   "soru": "Bu birleşik yüzde hangi bölgeler hangi duyguya aittir?",
+   "secenekler": [
+    "Kaş ve üst kapak şaşkınlık; alt yüz ve alt kapak iğrenme",
+    "Kaş ve üst kapak korku; alt yüz ve alt kapak iğrenme",
+    "Kaş ve üst kapak öfke; alt yüz ve alt kapak ise korku",
+    "Kaş ve üst kapak iğrenme; alt yüz ve alt kapak şaşkınlık"
+   ],
+   "aciklama": "27C'de kaş/alın ve üst kapak şaşkınlık, alt yüz ve alt kapak iğrenmedir; çoğu zaman şaşkınlık kaşı iğrenmeyi vurgulayan bir amblemdir."
+  },
+  {
+   "soru": "Bu iki yüzün ortak mesajı nedir?",
+   "secenekler": [
+    "Korku ve dehşet",
+    "Bastırılmış öfke",
+    "Mutlu ve meraklı bir şaşkınlık",
+    "İnanmazlık, şüphecilik"
+   ],
+   "aciklama": "Şaşkınlık kaşı ile iğrenme alt yüzü birleşince yeni bir mesaj doğar: inanmazlık, kuşkuculuk (Şekil 28)."
+  },
+  {
+   "soru": "Bu birleşik yüzün anlamı kitaba göre nedir?",
+   "secenekler": [
+    "Birini küçümseyip onunla alay etmek",
+    "İğrenç bir şeyi dehşetle beklemek",
+    "Söylenene inanmamak ve kuşkulanmak",
+    "Beklenmedik bir şeye şaşırmak"
+   ],
+   "aciklama": "Kaş ve üst kapak korku, alt yüz ve alt kapak iğrenme: iğrenç bir şeyden çekinme, dehşetle bekleme (Şekil 29C)."
+  },
+  {
+   "soru": "Bu yüzde hangi duygu görülür?",
+   "secenekler": [
+    "Şaşkınlık",
+    "İğrenme",
+    "Korku",
+    "Mutluluk"
+   ],
+   "aciklama": "Kalkık üst dudak, kalkık ve öne çıkmış alt dudak ve inmiş kaş: John'un iğrenme yüzü (Şekil 29B)."
+  },
+  {
+   "soru": "Bu yüzde alt dudağın konumu kitapta tarif edilen iki iğrenme türünden hangisidir?",
+   "secenekler": [
+    "Tek tarafta yukarı kıvrılmış",
+    "Kalkmış ve üst dudağa itilmiş",
+    "Sıkıca içe çekilmiş",
+    "İnmiş ve hafifçe öne çıkmış"
+   ],
+   "aciklama": "Şekil 30'un solunda alt dudak inmiş ve hafifçe öne çıkmış, dişler görünüyor; sağda ise kalkıp üst dudağa doğru itilmiş."
+  }
+ ]
+}

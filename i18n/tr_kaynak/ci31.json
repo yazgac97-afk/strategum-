@@ -1,0 +1,492 @@
+{
+ "id": "ci31",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 4 — Sosyal Kanıt: Doğrular Biziz",
+ "baslik": "Hayır Demek: Otomatik Pilotu Ne Zaman Kapatmalı?",
+ "alt": "Sahte alkışçılardan Marslı tüketicilere, şerit değiştiren sürücülerden uçuruma koşan bufalolara",
+ "ozet": "Cialdini sosyal kanıtı bir uçağın otomatik pilotuna benzetir: Çoğu zaman güvenilir bir yardımcıdır, ama içine yanlış veri girildiğinde bizi rotadan çıkarır. Bu modülde yanlış verinin iki kaynağını öğreniyorsun: kasıtlı olarak üretilmiş sahte kanıt (opera klakları, kurgulanmış “sokak röportajı” reklamları) ve kendiliğinden çığ gibi büyüyen masum hatalar (otoyoldaki şerit değiştirme kazaları, uçuruma koşan bufalolar). Hipodromda sahte favori yaratan bahisçiyi anlatan okuyucu raporu, savunmanın neden önemli olduğunu gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Savunmanın ikilemi: otomatik pilot benzetmesi",
+   "metin": "Bölüm zararsız bir hazır kahkaha uygulamasıyla başlayıp cinayet ve intihar hikâyelerine kadar ilerledi; hepsini sosyal kanıt açıkladı. Bu kadar geniş bir davranış yelpazesine yayılan bir etki silahına karşı nasıl korunabiliriz? Cialdini'ye göre zorluk şurada: Çoğu zaman sosyal kanıtın verdiği bilgiye karşı korunmak istemeyiz bile; nasıl davranacağımıza dair sunduğu kanıt genellikle geçerli ve değerlidir ve her kararın artılarını eksilerini tek tek araştırmadan yolumuza güvenle devam etmemizi sağlar. Bu anlamda sosyal kanıt, çoğu uçakta bulunan otomatik pilota benzer. Ama otomatik pilotun da sorunları vardır: Kontrol mekanizmasına kilitlenen uçuş bilgisi yanlışsa rotadan çıkarız ve hatanın büyüklüğüne göre sonuçlar ağır olabilir. Otomatik pilot çoğu zaman düşman değil müttefik olduğu için onu tamamen kapatmak da istemeyiz.",
+   "noktalar": [
+    "Sosyal kanıt çoğu zaman geçerli ve değerlidir",
+    "Otomatik pilot gibi: karar yükünü azaltır",
+    "Sorun: içine yanlış veri girdiğinde",
+    "Tamamen kapatmak çözüm değil"
+   ]
+  },
+  {
+   "baslik": "Çıkış yolu: verinin yanlış olduğu anları tanımak",
+   "metin": "Otomatik pilotun dezavantajları esas olarak kontrol sistemine yanlış veri girildiğinde ortaya çıktığına göre, en iyi savunma verinin hatalı olduğunu fark etmektir. Sosyal kanıt otomatik pilotunun yanlış bilgiyle çalıştığı durumlara duyarlı hale gelirsek, gerektiğinde mekanizmayı devreden çıkarıp kontrolü elimize alabiliriz. Cialdini, yanlış verinin sosyal kanıtı kötü bir danışmana dönüştürdüğü iki tür durum tanımlar: Birincisi, sosyal kanıtın kasıtlı olarak sahteleştirildiği durumlar; ikincisi, masum ve doğal bir hatanın çığ gibi büyüyerek bizi yanlış karara ittiği durumlar.",
+   "noktalar": [
+    "En iyi savunma: hatalı veriyi fark etmek",
+    "Fark edince kontrolü ele al, düzelt, sonra yeniden devreye sok",
+    "Durum 1: Kasıtlı sahte kanıt",
+    "Durum 2: Çığ gibi büyüyen masum hata"
+   ]
+  },
+  {
+   "baslik": "Birinci durum: sahte kanıt ve opera klakları (claque)",
+   "metin": "Kasıtlı sahte kanıt durumları her zaman, gerçeğe aldırmadan, kalabalığın sömürücülerin istediği gibi davrandığı izlenimini yaratmak isteyenlerce üretilir. Hazır kahkaha bunun bir türüdür ama çok daha fazlası vardır ve sahteciliğin çoğu bariz biçimde açıktır. Hazır tepkiler elektronik çağa özgü değildir: Sosyal kanıtın kaba biçimde sömürüsü, en köklü sanat dallarından biri olan operanın tarihinde izlenebilir. Klak (claquing) denen bu olgunun 1820'de Paris operasının iki müdavimi, Sauton ve Porcher tarafından başlatıldığı söylenir. Bu ikili, ürünleri alkış olan iş insanlarıydı: “L'Assurance des Succès Dramatiques” adıyla örgütlenip kendilerini ve çalışanlarını, beğeni dolu bir seyirci tepkisi garanti etmek isteyen şarkıcılara ve opera yöneticilerine kiraladılar. Yapay tepkileriyle gerçek seyirci tepkisini o kadar iyi tetiklediler ki kısa sürede klaklar (bir lider, yani chef de claque, ve birkaç klakör) opera dünyasında yerleşik bir gelenek haline geldi. Müzik tarihçisi Robert Sabin'e göre 1830'a gelindiğinde klak, gündüz para toplayıp gece alkışlayan, tamamen açık bir kurumdu.",
+   "noktalar": [
+    "Sahte kanıt, sömürücülerin kalabalık izlenimi yaratmasıdır",
+    "Klak: 1820, Paris, Sauton ve Porcher",
+    "Ürünleri: kiralık alkış",
+    "1830'a kadar yerleşik bir kurum (Robert Sabin)"
+   ]
+  },
+  {
+   "baslik": "Klak uzmanları ve tarifesi: sahteciliğin açıklığı",
+   "metin": "Klak geliştikçe uzmanlaştı: İşaret gelince ağlayan pleureuse, coşkuyla “bis” (tekrar) ve “encore” diye bağıran bisseur ve bugünün kahkaha efekti sanatçılarının akrabası, bulaşıcı kahkahasıyla seçilen rieur. Cialdini'ye göre bizim için en öğretici olan, sahteciliğin göz önünde olmasıdır. Klakı gizlemeye ya da çeşitlendirmeye gerek görülmezdi; çoğu zaman yıllarca aynı koltuklarda otururlar, yirmi yıldır görevde olan bir chef de claque tarafından yönetilirlerdi. Para işleri bile halktan saklanmazdı: Klakın doğuşundan yüz yıl sonra Londra'daki Musical Times'ın bir okuru, İtalyan klakörlerin ilan edilmiş tarifelerini okuyabiliyordu. Tarifeye göre bir beyefendinin sahneye girişinde alkış 25 liret, bir hanımefendinin girişinde 15 liret; performans sırasında sıradan alkış 10, ısrarlı alkış 15, daha da ısrarlı alkış 17 liret; “Bene!” ya da “Bravo!” diye araya girmek 5 liret, ne pahasına olursa olsun bir “bis” 50 liret; çılgın coşku ise ayrıca pazarlıkla belirleniyordu. Yazar bunu şöyle bağlar: Rigoletto'da da televizyon dizisinde de seyirci, açıkça sahte olan sosyal kanıtla bile başarıyla yönlendirildi.",
+   "noktalar": [
+    "Uzmanlar: pleureuse (ağlayan), bisseur (bis diyen), rieur (gülen)",
+    "Aynı koltuklar, yıllarca aynı chef de claque",
+    "Tarife gazetede açıkça yayımlandı",
+    "Örnek: “bis” 50 liret, çılgın coşku pazarlıkla",
+    "Açıkça sahte kanıt bile işe yarar"
+   ]
+  },
+  {
+   "baslik": "Sömürücülerin hatası: bariz sahtelik bize ipucu verir",
+   "metin": "Bugünün sömürücüleri de Sauton ve Porcher gibi sosyal kanıta mekanik biçimde uyduğumuzu bilir ve ürettikleri kanıtın yapaylığını saklama gereği duymaz; ortalama bir kahkaha efektinin amatörlüğü bunun kanıtıdır. Neredeyse kendinden emin bir tavırla ikilemimizi bilirler: Ya bizi kandırmalarına izin vereceğiz ya da bizi savunmasız kılan değerli otomatik pilotlarımızdan vazgeçeceğiz. Cialdini'ye göre ama bu kesinlik içinde önemli bir hata yaparlar: Sahte kanıtı bu kadar özensiz üretmeleri bize karşı koyma imkânı verir. Otomatik pilot istenince açılıp kapanabildiği için, yanlış bir verinin kullanıldığını fark edene kadar sosyal kanıtın rotasına güvenerek ilerleyebiliriz. Sonra kontrolü alır, yanlış bilgiye göre düzeltme yapar ve otomatik pilotu yeniden açarız. Bunun bedeli yalnızca açıkça sahte sosyal kanıta karşı biraz uyanık olmaktır.",
+   "noktalar": [
+    "Sömürücüler sahteliği saklamaya bile uğraşmaz",
+    "Bu özensizlik bize bir ipucu verir",
+    "Sahteyi görünce: kontrolü al, düzelt, yeniden aç",
+    "Bedel: biraz uyanıklık"
+   ]
+  },
+  {
+   "baslik": "“Prova edilmemiş röportaj” reklamları ve Marslı Tüketiciler",
+   "metin": "Sıradan insanların bir ürünü coşkuyla övdüğü, çoğu zaman kaydedildiklerini bilmeden konuştukları izlenimi veren reklamlar, sosyal kanıt ilkesine uygun olarak çok etkilidir. Bu reklamlarda her zaman görece ince bir çarpıtma vardı: Yalnızca ürünü beğenenleri duyarız, dolayısıyla ürüne ne kadar destek olduğu hakkında yanlı bir tablo ediniriz. Cialdini'ye göre son zamanlarda daha kaba ve etik dışı bir sahtecilik ortaya çıktı: Reklam yapımcıları çoğu zaman gerçek tanıklık toplamaya bile uğraşmıyor, bir muhabire hazırlıksızca tanıklık eden sıradan insanları canlandırması için oyuncu tutuyor. Sahneler açıkça kurgulanmış, katılımcılar belli ki oyuncu, diyaloglar besbelli önceden yazılmış. Mizah yazarı Dave Barry de bunu fark etmiş; sokakta rastgele durdurulmuş gibi görünen ve Angela Lansbury'ye Bufferin hakkında hevesle soru soran tüketicileri örnek vererek, insana benzeyen ama insan gibi davranmayan bu kişilere “Marslı Tüketiciler” (Consumers From Mars) demiştir. Cialdini bu terimi kendisi de kullanır; alışverişte başka bir gezegenden gelen bu insanların zevklerini yok sayması gerektiğini hatırlatır.",
+   "noktalar": [
+    "İnce çarpıtma: yalnızca beğenenleri duyarız",
+    "Kaba çarpıtma: “sıradan insan” rolündeki oyuncular",
+    "Dave Barry: “Marslı Tüketiciler”",
+    "Bariz sahte tanıklık = otomatik pilotu kapat sinyali"
+   ]
+  },
+  {
+   "baslik": "Karşı saldırı: sahte kanıtı cezalandırmak",
+   "metin": "Cialdini böyle bir etki girişimiyle karşılaştığında içinde net bir alarm çaldığını söyler: “Dikkat! Bu durumda kötü sosyal kanıt var. Otomatik pilotu geçici olarak kapat.” Bunu yapmak kolaydır; yalnızca sahte sosyal kanıta karşı uyanık olmaya bilinçli olarak karar vermek gerekir. Ama yazar yanlış bilgiyi görmezden gelmenin ötesinde, saldırgan bir karşı atağı savunur: Sosyal kanıtı sahteleştirenleri mümkün olduğunca cezalandırmalıyız. Sahte “prova edilmemiş röportaj” reklamlarında yer alan ürünleri satın almamalı, üreticiye tepkimizi açıklayan ve bu kadar aldatıcı bir sunum hazırlayan reklam ajansıyla çalışmayı bırakmasını öneren bir mektup yazmalıyız. Elbette önemli ve kişisel araştırma gerektiren ya da uzman olduğumuz durumlarda başkalarının davranışına her zaman güvenmek istemeyiz; ama pek çok durumda başkalarının davranışını geçerli bir bilgi kaynağı olarak kullanabilmek isteriz. Yazar, modern hayatın karar yüküne karşı sahip olduğu güvencelerden birini baltalayanlara karşı haklı bir öfke duyduğunu ve okurun da öyle hissetmesi gerektiğini söyler.",
+   "noktalar": [
+    "Alarm: “Kötü sosyal kanıt — otomatik pilotu kapat”",
+    "Sahte tanıklıklı ürünleri satın alma",
+    "Üreticiye mektup: ajansla çalışmayı bırakın",
+    "Önemli ya da uzman olduğun konularda kendi araştırmanı yap"
+   ]
+  },
+  {
+   "baslik": "İkinci durum: çığ gibi büyüyen masum hata (otoyol kazaları)",
+   "metin": "Sosyal kanıtın bizi yanlış yönlendirdiği ikinci durum, masum ve doğal bir hatanın çığ gibi büyüyen bir sosyal kanıt üretmesidir. Acil durumda herkesin endişelenecek bir şey görmediği çoğulcu cehalet bunun bir örneğidir. Ama Cialdini'nin bildiği en iyi örnek, otoyol polisi olan bir öğrencisinin anlattığıdır. Sosyal kanıtın işlendiği bir dersten sonra öğrenci, onu hep şaşırtan bir trafik kazası türünün nedenini artık anladığını söyledi. Kaza genellikle şehir otoyolunda, yoğun saatte, tüm şeritlerde araçlar yavaş ama düzenli ilerlerken olurdu. Biri diğerinin arkasındaki iki araç aynı anda yan şeride geçmek için sinyal verince, saniyeler içinde arkadaki uzun bir sürücü dizisi de önde bozulmuş bir araç ya da inşaat bariyeri olduğunu düşünerek aynı şeyi yapardı. Boş yerlere sıkışma telaşında sık sık çarpışma olurdu. Tuhaf olan şuydu: Çoğu zaman önde kaçınılacak hiçbir engel yoktu ve kaza anında bu, bakan herkes için açık olmalıydı; polis, önü açıkça boş bir şeritten çıkmaya çalışan sürücülerin kazalarına birden çok kez tanık olmuştu.",
+   "noktalar": [
+    "Tesadüfen aynı anda şerit değiştiren iki araç",
+    "Arkadakiler önde engel var sanıp aynı şeyi yapar",
+    "Sıkışma sırasında çarpışma",
+    "Çoğu zaman önde hiçbir engel yoktu"
+   ]
+  },
+  {
+   "baslik": "İki ders: kalabalık bir şey biliyor sanırız, ama o da bize bakıyor",
+   "metin": "Cialdini'ye göre polisin anlattıkları sosyal kanıta nasıl tepki verdiğimize dair iki içgörü sunar. Birincisi, çok sayıda insan aynı şeyi yapıyorsa bizim bilmediğimiz bir şeyi bildiklerini varsayarız; özellikle emin olmadığımızda kalabalığın ortak bilgisine çok büyük güven duyarız. İkincisi, kalabalık çoğu zaman yanılır, çünkü üstün bir bilgiye göre değil, kendisi de sosyal kanıta tepki vererek hareket etmektedir. İki sürücü tesadüfen aynı anda şerit değiştirince sonraki ikisi öndekilerin bir engel gördüğünü düşünür; dört araç arka arkaya sinyal verince arkadakiler için kanıt artık inkâr edilemez hale gelir: “Öndekiler bir şey biliyor olmalı.” Yolun gerçek durumuna bakmadan şerit boyunca bir hücum başlar ve kaza olur. Ders şu: Sosyal kanıt gibi bir otomatik pilot sistemine asla tamamen güvenilmemeli; içine kimse kötü veri koymasa bile kendi kendine şaşabilir. Arada bir onu durumun diğer kanıtlarıyla, yani nesnel gerçeklerle, geçmiş deneyimlerimizle ve kendi yargılarımızla karşılaştırmalıyız. Bunun için çok çaba ya da zaman gerekmez; kısa bir göz gezdirme yeter.",
+   "noktalar": [
+    "Kalabalığın bizim bilmediğimizi bildiğini sanırız",
+    "Kalabalık da çoğu zaman sosyal kanıta tepki veriyordur",
+    "Otomatik pilot kendi kendine de şaşabilir",
+    "Kontrol: nesnel gerçekler, deneyim, kendi yargın",
+    "Kısa bir göz gezdirme yeterli"
+   ]
+  },
+  {
+   "baslik": "Bufalo avı: başını kaldırıp bakmamanın bedeli",
+   "metin": "Cialdini bu konunun ona hep Blackfeet, Cree, Snake ve Crow gibi bazı Kızılderili kabilelerinin Kuzey Amerika bizonunu (bufalo) avlama yöntemini hatırlattığını söyler. Bufaloları yanlış sosyal kanıta özellikle açık hale getiren iki özellik vardır. Birincisi, gözleri başlarına öyle yerleşmiştir ki yanları önlerinden daha kolay görürler. İkincisi, koşarken, örneğin bir izdihamda, başlarını aşağıda tutarlar ve sürünün üstünü göremezler. Kabileler bu yüzden bir sürüyü bir uçuruma doğru koşturarak çok sayıda bufaloyu öldürebileceklerini fark etti; etraflarındaki gürleyen sosyal kanıta tepki veren ve önlerinde ne olduğuna bakmak için başlarını hiç kaldırmayan hayvanlar gerisini kendileri yapıyordu. Bir gözlemciye göre önde gidenler arkadakilerce itiliyor, diğerleri de kendi istekleriyle peşlerinden atlıyordu. Yazarın son benzetmesi: Otomatik pilottaki bir pilot arada bir gösterge paneline ve pencereden dışarıya bakar; biz de kalabalığın kanıtına kilitlendiğimizde arada bir başımızı kaldırıp etrafa bakmalıyız.",
+   "noktalar": [
+    "Bufalonun gözleri yana bakar; koşarken baş aşağıdadır",
+    "Kabileler sürüyü uçuruma doğru koşturdu",
+    "Önde gidenler arkadakilerce itildi",
+    "Ders: Arada bir başını kaldır ve etrafa bak"
+   ]
+  },
+  {
+   "baslik": "Okuyucu Raporu: hipodromda sahte favori",
+   "metin": "Eski bir hipodrom çalışanı, sosyal kanıtın nasıl sahteleştirildiğini anlatır. Hipodromda oranlar, paranın nereye yatırıldığına göre belirlenir: Bir ata ne kadar çok para yatırılırsa oranı o kadar düşer. At yarışı oynayanların çoğu yarış ya da bahis stratejisi hakkında şaşırtıcı derecede az şey bilir; özellikle o yarıştaki atları tanımadıklarında çoğu zaman yalnızca favoriye oynarlar ve anlık oranları gösteren tabelada favorinin hangisi olduğunu görebilirler. Yüksek miktarlarla oynayan biri, gerçekten kazanma şansı olduğunu düşündüğü bir atı aklında tutar; sonra kazanma şansı olmayan, oranı yüksek (örneğin 15'e 1) bir at seçer. Gişeler açılır açılmaz bu zayıf ata yüz dolar yatırır ve tabelada oranı 2'ye 1'e düşen anlık bir favori yaratır. Emin olmayan bahisçiler tabelaya bakıp erkenden oynayanların favorisine yönelir, çığ büyür; bu sırada asıl atının oranı yükselmiş olur ve büyük parayı ona yatırır. Anlatıcı bir keresinde yüz dolarlık bir bahisle yarış öncesi 10'a 1 olan bir atın favoriye dönüştüğünü, “bir şey biliyorlar” söylentilerinin yayıldığını, kendisinin de dahil herkesin o ata oynadığını, atın ise ayağı sakat olarak sonuncu geldiğini anlatır.",
+   "noktalar": [
+    "Oranlar yatırılan paraya göre belirlenir",
+    "Bilgisiz bahisçiler tabeladaki favoriye oynar",
+    "Yüz dolarla zayıf bir atı sahte favori yap",
+    "Çığ büyürken asıl ata yüksek oranla oyna",
+    "Örnek: 10'a 1'lik at favori oldu, sonuncu geldi"
+   ]
+  },
+  {
+   "baslik": "Kapanış dersi: kim en savunmasız?",
+   "metin": "Cialdini okuyucu raporundan sonra bölümü tek bir cümleyle bağlar: Sosyal kanıt, belirli bir durumda kendini yabancı ya da emin olmayan hisseden ve bu yüzden nasıl davranacağına dair kanıtı kendi dışında aramak zorunda kalan insanlar için en güçlüdür. Hipodromdaki deneyimsiz bahisçi, yeni bir ortama girmiş çalışan ya da tanımadığı bir şehirdeki kalabalık bu yüzden en savunmasız olanlardır. Bölümün bütün savunma önerileri bu noktada birleşir: Belirsiz olduğunda sosyal kanıta yaslanmak doğaldır; ama tam da o anlarda kanıtın sahte olup olmadığını ve kalabalığın gerçekten bir şey bilip bilmediğini kontrol etmek gerekir.",
+   "noktalar": [
+    "Sosyal kanıt en çok yabancı ve emin olmayanlarda güçlü",
+    "Dışarıdan kanıt arayan kişi en savunmasızdır",
+    "Belirsiz anlarda kanıtı kontrol et",
+    "Sahte mi, yoksa çığ gibi büyüyen bir hata mı?"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir ürünün yalnızca övgü dolu “sıradan insan” yorumlarıyla tanıtıldığını görürsen, beğenmeyenlerin sesini neden duymadığını sor.",
+  "Kurgulanmış olduğu belli “sokak röportajı” reklamlarını gördüğünde içinden “Kötü sosyal kanıt, otomatik pilotu kapat” de.",
+  "Sahte tanıklık ya da sahte yorum kullandığını fark ettiğin markalardan alışveriş yapmayarak ve geri bildirim vererek karşılık ver.",
+  "Kalabalığın bir şeye yöneldiğini gördüğünde “Gerçekten bir şey mi biliyorlar, yoksa onlar da birbirine mi bakıyor?” diye sor.",
+  "Trafikte önündeki araçlar topluca şerit değiştiriyorsa, sen de değiştirmeden önce yolun ilerisine bak; engel olmayabilir.",
+  "Yatırım ya da bahis gibi alanlarda “herkes buna yatırıyor” bilgisinin manipüle edilebileceğini unutma; erken hareketler kasıtlı olabilir.",
+  "Önemli bir kararda ya da uzman olduğun bir konuda kalabalığa değil kendi araştırmana güven.",
+  "Popülerlik göstergelerini (beğeni, yorum, satış sayısı) nesnel bilgilerle ve kendi deneyiminle karşılaştır; kısa bir kontrol yeterlidir.",
+  "Yeni ve yabancı bir ortamda sosyal kanıta daha çok yaslandığını bil; bu anlarda bir adım geri çekilip “Neyi doğrulayabilirim?” diye sor.",
+  "Sosyal kanıtı tamamen reddetme; çoğu zaman güvenilir bir yardımcıdır. Amaç, yalnızca verinin bozuk olduğu anlarda kontrolü eline almaktır.",
+  "Etik ikna için: Ürünün ya da fikrin gerçek destekçilerini göster, onları uydurma; sahte kalabalık fark edildiğinde güveni kalıcı olarak yok eder."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir televizyon reklamında “sokakta rastgele durdurulan” insanlar bir ağrı kesiciyi coşkuyla övüyor. Konuşmalar fazla akıcı, ışık mükemmel ve herkes aynı sloganı tekrarlıyor.",
+   "soru": "Cialdini'nin önerisine göre bu reklama nasıl tepki vermelisin?",
+   "secenekler": [
+    "Sahte kanıtı fark edip otomatik pilotu kapatmak ve ürünü almamak",
+    "Bu kadar çok kişi övdüğüne göre ürünü hemen denemek",
+    "Reklamdaki insanların gerçekten sıradan insanlar olduğunu varsaymak",
+    "Reklamı izlemeye devam edip kararı tamamen onlara bırakmak"
+   ],
+   "aciklama": "Yazar bariz biçimde kurgulanmış “prova edilmemiş röportaj” reklamlarını “Marslı Tüketiciler” olarak görür; önerisi otomatik pilotu kapatmak, bu ürünleri almamak ve üreticiye mektupla tepki bildirmektir."
+  },
+  {
+   "durum": "Otoyolda yavaş ilerleyen trafikte önündeki iki araç aynı anda sağ şeride geçmek için sinyal veriyor. Arkalarındaki araçlar da birer birer sinyal vermeye başlıyor. Sen de içgüdüsel olarak sinyal kolunu tutuyorsun.",
+   "soru": "Kitaptaki otoyol örneğine göre en doğru davranış hangisi?",
+   "secenekler": [
+    "Herkes geçiyorsa önde bir engel olmalı, hemen geçmek",
+    "Diğerlerinden önce geçebilmek için hızlanmak",
+    "Korna çalarak diğer sürücüleri uyarmak",
+    "Önce yolun ilerisine bakıp engeli kontrol etmek"
+   ],
+   "aciklama": "Polisin anlattığı kazalarda çoğu zaman önde hiçbir engel yoktu; sürücüler yalnızca birbirlerine tepki veriyordu. Kısa bir bakış, çığ gibi büyüyen sosyal kanıtı nesnel gerçekle karşılaştırmanı sağlar."
+  },
+  {
+   "durum": "Yeni bir kripto para projesinin sosyal medya hesabında kısa sürede binlerce beğeni ve “Herkes alıyor, kaçırmayın!” yorumu birikiyor. Projenin teknik ayrıntıları ise belirsiz.",
+   "soru": "Bu bölümdeki bilgilere göre en akıllıca yaklaşım hangisi?",
+   "secenekler": [
+    "Bu kadar ilgi varsa projenin değerli olduğunu kabul etmek",
+    "Erken davranıp herkesten önce büyük miktarda yatırmak",
+    "Kanıtın üretilmiş olabileceğini bilip kendim araştırmak",
+    "Yorumları okumayı bırakıp yalnızca beğeni sayısına bakmak"
+   ],
+   "aciklama": "Hipodromdaki sahte favori örneğinde olduğu gibi erken ve görünür “kalabalık” kasıtlı olarak yaratılabilir. Önemli kararlarda yazar kendi araştırmamızı yapmamızı önerir."
+  },
+  {
+   "durum": "Bir tiyatro gösterisinde salonun birkaç yerinden sürekli ve abartılı alkışlar geliyor; her sahne sonunda aynı kişiler “Bravo!” diye bağırıyor. Sen oyunu oldukça vasat buluyorsun ama kendini de alkışlarken yakalıyorsun.",
+   "soru": "Bu durumu en iyi açıklayan tarihsel örnek hangisi?",
+   "secenekler": [
+    "Bufalo avı: sürünün uçuruma koşması",
+    "Opera klakları: kiralık alkışçılar",
+    "Kayıp cüzdan deneyi: benzer bulucunun etkisi",
+    "Chicago tarikatı: kehanet sonrası taraftar arayışı"
+   ],
+   "aciklama": "1820'de Paris'te başlayan klak, kiralık alkışçılarla gerçek seyirci tepkisini tetikliyordu; kitaba göre açıkça sahte olsa bile işe yarıyordu."
+  },
+  {
+   "durum": "Bir hipodromda ilk kez bahis oynuyorsun. Gişeler açılır açılmaz oranı çok yüksek olan bir atın oranı aniden 2'ye 1'e düşüyor ve etrafta “Bir şey biliyorlar” fısıltıları başlıyor.",
+   "soru": "Okuyucu raporuna göre bu durumda neye dikkat etmelisin?",
+   "secenekler": [
+    "Ani favorinin erken bir bahisle yaratılmış olabileceğine",
+    "Fısıltıların her zaman içeriden bilgiye dayandığına",
+    "Oranların yalnızca atın gerçek performansını yansıttığına",
+    "En iyi stratejinin her zaman favoriye oynamak olduğuna"
+   ],
+   "aciklama": "Raporda bir bahisçi gişeler açılır açılmaz zayıf bir ata yüz dolar yatırıp sahte favori yaratıyor, kalabalık onu izlerken asıl atına yüksek oranla oynuyordu. Kendini yabancı hisseden en savunmasızdır."
+  },
+  {
+   "durum": "Bir e-ticaret sitesinde bir ürünün yüzlerce beş yıldızlı yorumu var. Yorumların çoğu aynı gün yazılmış, birbirine çok benzer cümleler içeriyor ve hiç olumsuz yorum yok.",
+   "soru": "Cialdini'nin “Hayır Demek” önerilerine göre en uygun tepki hangisi?",
+   "secenekler": [
+    "Yorum sayısı yüksek olduğu için ürünü hemen satın almak",
+    "Yorumların yalnızca birkaçını okuyup karar vermek",
+    "Bariz sahtelik işaretlerini görüp otomatik pilotu kapatmak",
+    "Bütün çevrimiçi yorumların her zaman sahte olduğunu kabul etmek"
+   ],
+   "aciklama": "Yazar sahte kanıtın çoğu zaman özensizce üretildiğini ve bu özensizliğin bize ipucu verdiğini söyler. Bütün yorumları reddetmek değil, bariz sahteliği fark edince kontrolü almak gerekir."
+  },
+  {
+   "durum": "Bir arkadaşın bir restoranı yalnızca önünde sürekli kalabalık olduğu için çok beğendiğini söylüyor. Sen ise orada yediğin yemeği kötü bulmuştun.",
+   "soru": "Bu bölüme göre sosyal kanıtı hangi kanıtlarla karşılaştırmalısın?",
+   "secenekler": [
+    "Yalnızca restoranın sosyal medya takipçi sayısıyla",
+    "Gerçekler, deneyimin ve yargınla",
+    "Yalnızca arkadaşının görüşüyle",
+    "Restoranın reklam bütçesiyle"
+   ],
+   "aciklama": "Cialdini'ye göre otomatik pilotu arada bir durumun diğer kanıtlarıyla, yani nesnel gerçeklerle, geçmiş deneyimlerimizle ve kendi yargılarımızla karşılaştırmalıyız."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cialdini sosyal kanıtı neye benzetir?",
+   "secenekler": [
+    "Eski bir pusulaya",
+    "Bir trafik ışığına",
+    "Otomatik pilota",
+    "Basit bir termometreye"
+   ],
+   "aciklama": "Sosyal kanıt, çoğu zaman güvenilir ama içine yanlış veri girildiğinde bizi rotadan çıkaran bir otomatik pilot gibidir."
+  },
+  {
+   "soru": "Kitaba göre sosyal kanıta karşı en iyi savunma nedir?",
+   "secenekler": [
+    "Hatalı veriyi fark etmek",
+    "Sosyal kanıtı tamamen reddetmek",
+    "Her kararı tek başına vermek",
+    "Yalnızca uzmanları dinlemek"
+   ],
+   "aciklama": "Otomatik pilotun sorunları yanlış veriden kaynaklandığı için en iyi savunma, verinin hatalı olduğunu fark edip o anlarda kontrolü almaktır."
+  },
+  {
+   "soru": "Cialdini'ye göre sosyal kanıtın bizi yanlış yönlendirdiği iki durum hangisidir?",
+   "secenekler": [
+    "Sahte kanıt ve büyüyen masum hata",
+    "Otorite baskısı ve kıtlık algısı",
+    "Yorgunluk ve aceleyle karar verme",
+    "Uzman görüşü ve medya etkisi"
+   ],
+   "aciklama": "Birincisi sosyal kanıtın kasıtlı olarak sahteleştirilmesi, ikincisi masum bir hatanın çığ gibi büyüyerek yanlış karara itmesidir."
+  },
+  {
+   "soru": "Klak geleneğinin 1820'de kimler tarafından başlatıldığı söylenir?",
+   "secenekler": [
+    "Verdi ve Rossini",
+    "Sabin ve Barry",
+    "Sauton ile Porcher",
+    "Goethe ve Werther"
+   ],
+   "aciklama": "Paris operasının iki müdavimi Sauton ve Porcher, “L'Assurance des Succès Dramatiques” adıyla alkış satan bir iş kurdu."
+  },
+  {
+   "soru": "Klakta “pleureuse” hangi rolü üstlenirdi?",
+   "secenekler": [
+    "Bulaşıcı biçimde gülmek",
+    "Bis diye bağırmak",
+    "İşaret gelince ağlamak",
+    "Klakı yönetmek"
+   ],
+   "aciklama": "Pleureuse işaret gelince ağlayan, bisseur “bis” ve “encore” diye bağıran, rieur bulaşıcı kahkahasıyla seçilen klak üyesiydi."
+  },
+  {
+   "soru": "Klakın lideri nasıl adlandırılırdı?",
+   "secenekler": [
+    "Chef de claque",
+    "Maître d'applaudissement",
+    "Grand bisseur",
+    "Capo rieur"
+   ],
+   "aciklama": "Klak bir lider (chef de claque) ve birkaç klakörden oluşurdu; bazı liderler yirmi yıl görevde kalırdı."
+  },
+  {
+   "soru": "İtalyan klakörlerin tarifesine göre ne pahasına olursa olsun bir “bis” kaç liretti?",
+   "secenekler": [
+    "5 liret kadar",
+    "50 liret",
+    "25 liret",
+    "17 liret"
+   ],
+   "aciklama": "Tarifede “bis” 50 liret, beyefendi girişinde alkış 25, sıradan alkış 10, “Bravo!” diye araya girmek 5 liretti; çılgın coşku pazarlıkla belirleniyordu."
+  },
+  {
+   "soru": "Cialdini'ye göre klak örneğinin en öğretici yanı nedir?",
+   "secenekler": [
+    "Çok pahalıya mal olması",
+    "Sahteliğin açık olması",
+    "Yalnızca Paris'te kalması",
+    "Kısa sürede yasaklanması"
+   ],
+   "aciklama": "Klak gizlenmezdi; aynı koltuklarda oturur, tarifeleri gazetede yayımlanırdı. Buna rağmen seyirciyi yönlendirmeye devam etti."
+  },
+  {
+   "soru": "Cialdini'ye göre sömürücülerin yaptığı “önemli hata” nedir?",
+   "secenekler": [
+    "Çok pahalı reklamlar yapmaları",
+    "Sahteliği özensizce yapmaları",
+    "Yalnızca gençleri hedeflemeleri",
+    "Uzmanları reklamlarında kullanmaları"
+   ],
+   "aciklama": "Sahte kanıtı bu kadar bariz üretmeleri, otomatik pilotu ne zaman kapatacağımıza dair ipucunu bize kendileri verir."
+  },
+  {
+   "soru": "“Prova edilmemiş röportaj” reklamlarındaki ince çarpıtma nedir?",
+   "secenekler": [
+    "Ürünün fiyatının gizlenmesi",
+    "Ürünün adının hiç söylenmemesi",
+    "Reklamın çok kısa olması",
+    "Yalnız beğenenlerin gösterilmesi"
+   ],
+   "aciklama": "Yalnızca ürünü beğenenleri duyduğumuz için ürüne ne kadar destek olduğu hakkında yanlı bir tablo ediniriz."
+  },
+  {
+   "soru": "Dave Barry, kurgulanmış reklamlardaki tüketicilere ne ad verdi?",
+   "secenekler": [
+    "Sahte Komşular Grubu",
+    "Marslı Tüketiciler",
+    "Kiralık Yüzler",
+    "Plastik İnsanlar"
+   ],
+   "aciklama": "Barry, insana benzeyen ama insan gibi davranmayan bu kişilere “Consumers From Mars” (Marslı Tüketiciler) dedi."
+  },
+  {
+   "soru": "Dave Barry'nin örneğinde tüketiciler kime, hangi ürün hakkında soru soruyordu?",
+   "secenekler": [
+    "Lansbury'ye, Bufferin hakkında",
+    "Bir doktora, bir vitamin hakkında",
+    "Bir şefe, bir kek karışımı hakkında",
+    "Bir sporcuya, bir içecek hakkında"
+   ],
+   "aciklama": "Sokakta rastgele durdurulmuş gibi görünen tüketiciler Angela Lansbury'ye Bufferin hakkında hevesle soru soruyordu."
+  },
+  {
+   "soru": "Cialdini sahte “sokak röportajı” reklamlarına karşı hangi karşı saldırıyı önerir?",
+   "secenekler": [
+    "Reklamları izlemeyi tamamen bırakmak",
+    "Ürünü alıp hemen iade etmek",
+    "Reklam ajansına dava açmak",
+    "Ürünü almamak, üreticiye yazmak"
+   ],
+   "aciklama": "Bu ürünleri satın almamayı ve üreticiye tepkimizi açıklayıp aldatıcı ajansla çalışmayı bırakmasını öneren bir mektup yazmayı önerir."
+  },
+  {
+   "soru": "Otoyol polisinin anlattığı kazalarda en şaşırtıcı olan neydi?",
+   "secenekler": [
+    "Kazaların hep gece olması",
+    "Önde çoğu zaman engel olmaması",
+    "Yalnızca kamyonların karışması",
+    "Sürücülerin hepsinin genç olması"
+   ],
+   "aciklama": "Polis, önü açıkça boş bir şeritten çıkmaya çalışan sürücülerin kazalarına birden çok kez tanık olmuştu."
+  },
+  {
+   "soru": "Cialdini'ye göre kalabalık neden çoğu zaman yanılır?",
+   "secenekler": [
+    "Çünkü kalabalıktaki insanlar daha az zekidir",
+    "Çünkü kalabalık her zaman aceleci davranır",
+    "Çünkü o da sosyal kanıtla hareket eder",
+    "Çünkü kalabalıkta herkes yalan söyler"
+   ],
+   "aciklama": "Kalabalık çoğu zaman üstün bir bilgiye göre değil, kendisi de sosyal kanıta tepki vererek hareket eder."
+  },
+  {
+   "soru": "Bufaloları yanlış sosyal kanıta özellikle açık hale getiren iki özellik hangisidir?",
+   "secenekler": [
+    "Kokuyu iyi alamamaları ve yavaş koşmaları",
+    "Ses duymamaları ve çok ağır olmaları",
+    "Sürüden ayrılamamaları ve gece görememeleri",
+    "Gözleri yana bakar, başları aşağıdadır"
+   ],
+   "aciklama": "Gözleri yanları önlerinden kolay görecek biçimde yerleşmiştir ve koşarken başlarını aşağıda tuttukları için sürünün üstünü göremezler."
+  },
+  {
+   "soru": "Okuyucu raporundaki bahisçi sahte favori yaratmak için ne yapıyordu?",
+   "secenekler": [
+    "Jokeylere rüşvet veriyordu",
+    "Sahte söylentiler yayıyordu",
+    "Tabeladaki oranları değiştiriyordu",
+    "Zayıf bir ata erken bahis yatırıyordu"
+   ],
+   "aciklama": "Gişeler açılır açılmaz şansı olmayan, oranı yüksek bir ata yüz dolar yatırıp onu tabelada anlık favori yapıyordu."
+  },
+  {
+   "soru": "Okuyucu raporunda yüz dolarlık bahisle favoriye dönüşen atın sonu ne oldu?",
+   "secenekler": [
+    "Yarışı rahatça kazandı",
+    "Fotoğraf finişle ikinci oldu",
+    "Sakat çıktı, sonuncu geldi",
+    "Start öncesi yarıştan çekildi"
+   ],
+   "aciklama": "Herkesin, anlatıcı dahil, oynadığı at ayağı sakat olarak sonuncu geldi; birçok kişi para kaybetti."
+  },
+  {
+   "soru": "Bölümün kapanış dersine göre sosyal kanıt en çok kimler için güçlüdür?",
+   "secenekler": [
+    "Kendini yabancı hissedenler",
+    "Alanında uzman olanlar",
+    "Yaşça büyük olanlar",
+    "Grubu yöneten liderler"
+   ],
+   "aciklama": "Sosyal kanıt, belirli bir durumda yabancı ya da emin olmayan ve bu yüzden kanıtı dışarıda arayanlar için en güçlüdür."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Otomatik pilot benzetmesi",
+   "arka": "Sosyal kanıt çoğu zaman güvenilir bir otomatik pilottur; içine yanlış veri girince rotadan çıkarır."
+  },
+  {
+   "on": "Savunmanın özü",
+   "arka": "Verinin hatalı olduğu anları tanı; kontrolü al, düzelt, otomatik pilotu yeniden aç."
+  },
+  {
+   "on": "Yanlış verinin iki kaynağı",
+   "arka": "1) Kasıtlı sahte sosyal kanıt 2) Çığ gibi büyüyen masum hata."
+  },
+  {
+   "on": "Klak (claque)",
+   "arka": "1820'de Paris'te Sauton ve Porcher'in başlattığı kiralık alkış işi: “L'Assurance des Succès Dramatiques”."
+  },
+  {
+   "on": "Klak uzmanları",
+   "arka": "Pleureuse (ağlayan), bisseur (“bis” diye bağıran), rieur (bulaşıcı kahkahalı); lider: chef de claque."
+  },
+  {
+   "on": "İtalyan klak tarifesi",
+   "arka": "Beyefendi girişi 25, hanımefendi girişi 15, sıradan alkış 10, ısrarlı 15, daha ısrarlı 17, “Bravo!” 5, “bis” 50 liret; çılgın coşku pazarlıkla."
+  },
+  {
+   "on": "Klakın dersi",
+   "arka": "Açıkça sahte ve herkesçe bilinen sosyal kanıt bile seyirciyi yönlendirdi."
+  },
+  {
+   "on": "Sömürücülerin hatası",
+   "arka": "Sahte kanıtı özensizce üretirler; bu bariz sahtelik, otomatik pilotu kapatma sinyalimiz olur."
+  },
+  {
+   "on": "“Prova edilmemiş röportaj” reklamlarının iki çarpıtması",
+   "arka": "İnce: yalnızca beğenenler gösterilir. Kaba: sıradan insan rolündeki oyuncular."
+  },
+  {
+   "on": "Marslı Tüketiciler (Dave Barry)",
+   "arka": "İnsana benzeyen ama insan gibi davranmayan, kurgulanmış reklamlardaki “sıradan” tüketiciler."
+  },
+  {
+   "on": "Cialdini'nin iç alarmı",
+   "arka": "“Dikkat! Bu durumda kötü sosyal kanıt var. Otomatik pilotu geçici olarak kapat.”"
+  },
+  {
+   "on": "Karşı saldırı",
+   "arka": "Sahte tanıklıklı ürünleri alma; üreticiye mektup yazıp aldatıcı ajansla çalışmayı bırakmasını öner."
+  },
+  {
+   "on": "Otoyol şerit kazaları",
+   "arka": "Tesadüfen aynı anda şerit değiştiren iki araç → arkadakiler engel var sanır → toplu hücum → kaza; çoğu zaman engel yok."
+  },
+  {
+   "on": "Otoyol örneğinin iki dersi",
+   "arka": "1) Kalabalığın bildiği bir şey var sanırız 2) Kalabalık da çoğu zaman sosyal kanıta tepki veriyordur."
+  },
+  {
+   "on": "Otomatik pilotu neyle karşılaştır?",
+   "arka": "Nesnel gerçekler, geçmiş deneyimlerin ve kendi yargın; kısa bir göz gezdirme yeter."
+  },
+  {
+   "on": "Bufalo avı",
+   "arka": "Blackfeet, Cree, Snake, Crow kabileleri sürüyü uçuruma koşturdu; baş aşağıda koşan bufalolar önlerine bakmadı."
+  },
+  {
+   "on": "Okuyucu Raporu — hipodrom",
+   "arka": "Zayıf bir ata erken 100 dolar → tabelada sahte favori → kalabalık onu izler → asıl at yüksek oranla oynanır."
+  },
+  {
+   "on": "Kapanış dersi",
+   "arka": "Sosyal kanıt en çok, kendini yabancı ya da emin olmayan hisseden ve kanıtı dışarıda arayanlar için güçlüdür."
+  }
+ ],
+ "gorsel_sorular": []
+}

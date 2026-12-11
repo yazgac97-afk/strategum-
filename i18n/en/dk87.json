@@ -1,0 +1,664 @@
+{
+"id": "dk87",
+"kitap": "kahneman",
+"bolum": "Appendices — The Original Articles",
+"baslik": "Appendix B — Choices, Values, and Frames",
+"alt": "Kahneman and Tversky's 1984 article: the value function, decision weights, framing, mental accounting",
+"ozet": "This article discusses the cognitive and psychophysical determinants of choice in risky and riskless contexts. The psychophysics of value leads to risk aversion in gains and risk seeking in losses; the psychophysics of chance leads to overweighting of sure things and of low probabilities. When the same problem is framed differently, preferences change and the invariance principle of rational choice is violated. Mental accounting explains some anomalies of consumer behavior, and whether a negative outcome is treated as a cost or as a loss changes its acceptability. The article ends with the distinction between decision values and experience values.",
+"dersler": [
+{
+"baslik": "Normative and descriptive analysis; risk aversion and Bernoulli",
+"metin": "Making decisions is like speaking prose: people do it all the time, knowingly or unknowingly; so the topic is shared by many disciplines, from mathematics to psychology. Normative analysis is concerned with the nature of rationality and the logic of decision making; descriptive analysis is concerned with people's beliefs and preferences as they are, not as they should be. The tension between the two characterizes much of the study of judgment and choice. Risky choices, such as whether or not to take an umbrella or whether or not to go to war, are made without advance knowledge of their consequences; so choosing an action can be thought of as accepting a gamble that can yield various outcomes with different probabilities. The psychophysical approach has its roots in Daniel Bernoulli's essay of 1738, which tried to explain why people are generally averse to risk and why risk aversion decreases with increasing wealth. A large majority of people choosing between an 85% chance to win $1,000 (with a 15% chance to win nothing) and a sure $800 choose the sure thing, although the expected value of the gamble is 0.85 × 1,000 = $850. Preferring a sure outcome over a gamble that has higher or equal expectation is called risk averse; rejecting a sure thing in favor of a gamble of lower or equal expectation is called risk seeking. According to Bernoulli, people evaluate prospects not by the expectation of their monetary outcomes but by the expectation of their subjective value (utility), and utility is a concave function of money: the difference between the utilities of $200 and $100 is greater than that between $1,200 and $1,100. So the subjective value of a gain of $800 is more than 80% of the value of a gain of $1,000, and a sure $800 is preferred to an 80% chance to win $1,000, which has the same expected value.",
+"noktalar": [
+"Normative: what should be; descriptive: what is",
+"A risky choice = accepting a gamble",
+"A sure $800 > an 85% chance at $1,000 (expected $850): risk aversion",
+"Bernoulli (1738): utility is a concave function of money",
+"Risk seeking: preferring a gamble of lower or equal expectation to a sure thing"
+]
+},
+{
+"baslik": "The value function: gains and losses, the S-curve and loss aversion",
+"metin": "In decision analysis, outcomes are usually described in terms of total wealth: a $20 bet on a fair coin toss is represented as a choice between current wealth W and an even chance of W + 20 or W − 20. According to the authors, this is psychologically unrealistic: people do not normally think of relatively small outcomes in terms of states of wealth, but rather as gains, losses and neutral outcomes such as the maintenance of the status quo. If the carriers of subjective value are changes of wealth rather than final states, the psychophysical analysis should be applied to gains and losses rather than to total assets; this assumption is central to prospect theory (1979). Introspection and psychophysical measurements suggest that subjective value is a concave function of the size of a gain; the same holds for losses: the difference between a loss of $200 and a loss of $100 appears greater than the difference between a loss of $1,200 and a loss of $1,100. When the two are combined, an S-shaped function results (Figure 1). This value function is (a) defined on gains and losses rather than on total wealth, (b) concave in the domain of gains and convex in the domain of losses, and (c) considerably steeper for losses than for gains. The last property is loss aversion: the aversiveness of losing X dollars is greater than the attractiveness of gaining X dollars. Most undergraduates refused to stake $10 on the toss of a coin if they stood to win less than $30. Just as concavity in gains entails risk aversion, convexity in losses entails risk seeking: between an 85% chance to lose $1,000 (with a 15% chance to lose nothing) and a sure loss of $800, a large majority choose the gamble, although its expected value (−$850) is worse than the sure loss (−$800). Risk seeking in losses has also been observed with nonmonetary outcomes, such as hours of pain and loss of human lives.",
+"noktalar": [
+"People think in gains and losses, not states of wealth",
+"The value function: concave for gains, convex for losses, steeper for losses",
+"Loss aversion: most refuse to risk $10 for a gain of less than $30",
+"Risk seeking in losses: an 85% chance of −$1,000 instead of a sure −$800",
+"Risk seeking also appears with hours of pain and human lives"
+]
+},
+{
+"baslik": "The axioms of rational choice: transitivity, substitution, dominance, invariance",
+"metin": "Is it wrong to be risk averse in gains and risk seeking in losses? These preferences conform to compelling intuitions about the subjective value of gains and losses, and people are presumed to be entitled to their own values; but the S-shaped value function has implications that are normatively unacceptable. Modern decision theory begins with the axioms of von Neumann and Morgenstern (1947), which govern the preferences of a rational decision maker. These include transitivity (if A is preferred to B and B to C, then A is preferred to C) and substitution (if A is preferred to B, then an even chance of A or C is preferred to an even chance of B or C). There is convincing evidence that people do not always obey the substitution axiom, and its normative merit is disputed (Allais and Hagen). But all analyses of rational choice incorporate two principles: dominance and invariance. Dominance: if A is at least as good as B in every respect and better in at least one, A should be preferred. Invariance: the preference order between prospects should not depend on the manner in which they are described; in particular, two versions of a choice problem that are recognized as equivalent when shown together should elicit the same preference even when shown separately. The authors show that the requirement of invariance, however elementary and innocuous it may seem, cannot generally be satisfied.",
+"noktalar": [
+"Transitivity: if A > B and B > C, then A > C",
+"Substitution: if A > B, then (A or C) > (B or C)",
+"Dominance: the option at least as good in every respect and better in one is preferred",
+"Invariance: preference should not depend on the description",
+"Invariance cannot generally be satisfied"
+]
+},
+{
+"baslik": "Framing of outcomes: the Asian disease problem",
+"metin": "The same option can be framed in different ways; for example, the outcomes of a gamble can be described as gains and losses relative to the status quo, or as asset positions that incorporate initial wealth. Problem 1 (N = 152): Imagine that the U.S. is preparing for the outbreak of an unusual Asian disease, which is expected to kill 600 people. If Program A is adopted, 200 people will be saved (72%). If Program B is adopted, there is a one-third probability that 600 people will be saved and a two-thirds probability that no people will be saved (28%). This formulation takes as its reference point a state in which the disease is allowed to take 600 lives; the outcomes are gains measured in lives saved, and the preference is risk averse, as expected. Problem 2 (N = 155), with the same story: If Program C is adopted, 400 people will die (22%). If Program D is adopted, there is a one-third probability that nobody will die and a two-thirds probability that 600 people will die (78%). C and D are in fact indistinguishable from A and B; but the second version assumes a reference state in which no one dies, and the options are losses measured by the number of deaths; so the gamble is preferred to a sure 400 deaths. The risk seeking in the second version is even stronger than the risk aversion in the first. The failure of invariance is both pervasive and robust: it is as common among sophisticated respondents as among naive ones, and it is not eliminated even when the same respondents answer both questions within a few minutes. Respondents confronted with their conflicting answers are typically puzzled; even after rereading the problems they still wish to be risk averse in the “lives saved” version, risk seeking in the “lives lost” version, and consistent as well. In their stubborn appeal, framing effects resemble perceptual illusions more than computational errors.",
+"noktalar": [
+"Problem 1 (lives saved): A, a sure 200 saved, 72%; B, the gamble, 28%",
+"Problem 2 (deaths): C, a sure 400 die, 22%; D, the gamble, 78%",
+"The options are actually identical; only the reference point differs",
+"The effect appears in experts too and persists within the same person",
+"Framing effects resemble perceptual illusions"
+]
+},
+{
+"baslik": "The violation of dominance, and can invariance be ensured?",
+"metin": "Problem 3 (N = 86): E: 25% chance to win $240 and 75% chance to lose $760 (0%). F: 25% chance to win $250 and 75% chance to lose $750 (100%). It is easy to see that F dominates E, and everyone chose F. Problem 4 (N = 150), two concurrent decisions: (i) A: a sure gain of $240 (84%), or B: 25% chance to gain $1,000 and 75% chance to gain nothing (16%). (ii) C: a sure loss of $750 (13%), or D: 75% chance to lose $1,000 and 25% chance to lose nothing (87%). The majority were risk averse in the first decision and risk seeking in the second; 73% of respondents chose A and D, and only 3% chose B and C. The same pattern was observed in a version with lower stakes that was actually played for real money. But the preferred combination is dominated by the rejected one: adding A and D yields a 25% chance to win $240 and a 75% chance to lose $760, which is exactly E; adding B and C yields F. Susceptibility to framing and the S-shaped value function thus produce a violation of dominance in a set of concurrent decisions. The moral is disturbing: invariance is normatively essential, intuitively compelling, and psychologically unfeasible. The authors see only two ways of guaranteeing invariance. The first is to transform equivalent versions into the same canonical representation; this is the rationale behind the standard admonition to students of business to consider each decision in terms of total assets rather than gains and losses (Schlaifer). But this advice is easier to give than to follow: except for the prospect of ruin, it is more natural to think of financial outcomes as gains and losses, combining concurrent decisions exceeds the capabilities of intuitive computation, and a canonical representation is even harder to achieve for health or quality of life. The second is to evaluate options in terms of their actuarial rather than their psychological consequences; this has some appeal in the case of human lives, but it is clearly inadequate for financial choices and entirely inapplicable to outcomes that lack an objective metric. The conclusion: frame invariance cannot be expected to hold, and a sense of confidence in a particular choice does not ensure that the same choice would be made in another frame. It is good practice to test the robustness of preferences by deliberate attempts to frame a decision problem in more than one way.",
+"noktalar": [
+"Problem 3: F dominates E; everyone chose F",
+"Problem 4: 73% chose A+D, 3% chose B+C",
+"A+D = E, B+C = F: the preferred combination is dominated",
+"Invariance: normatively essential, psychologically unfeasible",
+"Advice: deliberately test a decision in more than one frame"
+]
+},
+{
+"baslik": "The psychophysics of chances: decision weights",
+"metin": "According to Bernoulli's expectation rule, the value of an uncertain prospect is obtained by weighting the utility of each possible outcome by its probability and adding them up. Consider the psychophysical intuition: let the value of the status quo be zero and the value of a cash gift of $300 be one. Now suppose you are given a lottery ticket that has a single prize of $300; how does the value of the ticket vary with the probability of winning? Barring the utility of gambling, the value must lie between zero (no chance) and one (certainty). Intuition suggests that value is not a linear function of probability: an increase from 0% to 5% appears to have a larger effect than an increase from 30% to 35%, which in turn appears smaller than an increase from 95% to 100%. This suggests a category-boundary effect: a change from impossibility to possibility, or from possibility to certainty, has a bigger impact than a comparable change in the middle of the scale. Figure 2 plots the weight attached to an event as a function of its stated numerical probability; its most salient feature is that decision weights are regressive with respect to stated probabilities: except near the endpoints, an increase of .05 in the probability of winning increases the value of the prospect by less than 5% of the value of the prize. Over most of the range, decision weights are lower than the corresponding probabilities. Underweighting moderate and high probabilities relative to sure things contributes to risk aversion in gains, by making favorable gambles less attractive, and to risk seeking in losses, by making unfavorable gambles less aversive. Low probabilities, by contrast, are overweighted; very low probabilities are either greatly overweighted or neglected altogether, so decision weights are highly unstable in that region. The overweighting of low probabilities reverses the pattern: it enhances the value of long shots and amplifies the aversiveness of a small chance of a severe loss. So people are often risk seeking in dealing with improbable gains and risk averse in dealing with unlikely losses; decision weights thus contribute to the attractiveness of both lottery tickets and insurance policies.",
+"noktalar": [
+"Value does not rise linearly with probability",
+"Category-boundary effect: 0→5% and 95→100% matter more than 30→35%",
+"Decision weights are regressive: lower than probabilities over most of the range",
+"Low probabilities are overweighted or neglected altogether",
+"The joint attraction of lotteries and insurance"
+]
+},
+{
+"baslik": "The pseudo-certainty effect and probabilistic insurance",
+"metin": "The nonlinearity of decision weights inevitably leads to violations of invariance. Problem 5 (N = 85): a two-stage game; in the first stage there is a 75% chance to end the game without winning anything and a 25% chance to move into the second stage. In the second stage, A: a sure win of $30 (74%), or B: an 80% chance to win $45 (26%); the choice must be made before the game starts. Problem 6 (N = 81): C: a 25% chance to win $30 (42%), or D: a 20% chance to win $45 (58%). Because there is one chance in four of reaching the second stage, A offers a .25 probability of winning $30, and B offers a .25 × .80 = .20 probability of winning $45: the two problems are identical in terms of probabilities and outcomes. Yet in Problem 5 the majority chose the high chance of the smaller amount, and in Problem 6 the larger amount. These results were obtained with real money, and they were confirmed with real or hypothetical payoffs, with human lives as outcomes, and with a nonsequential representation. The authors attribute this to the interaction of the framing of probabilities with the nonlinearity of decision weights: people ignore the first stage, which yields the same outcome whatever decision is made, and focus on the second stage, where there is a sure gain and an 80% chance. People's choices in the sequential version are practically identical to their choices between a sure gain of $30 and an 85% chance to win $45. Because an event that is actually uncertain is weighted as if it were certain, this is called the pseudo-certainty effect. There is a counterpart at the low end of the probability range: you hesitate to buy earthquake insurance because the premium is high, and the agent offers, “For half the regular premium you can be fully covered if the quake occurs on an odd day of the month. This is a good deal because for half the price you are covered for more than half the days.” Most people find such probabilistic insurance distinctly unattractive, because in the low-probability region the impact on the decision weight of reducing the probability from p to p/2 is considerably smaller than that of reducing it from p/2 to zero: reducing the risk by half is not worth half the premium. This aversion matters for three reasons: first, it undermines the classical explanation of insurance in terms of a concave utility function, since according to expected utility theory probabilistic insurance should be preferred; second, it represents many protective actions, such as a medical checkup, new tires or a burglar alarm, that reduce but do not eliminate risk; third, the acceptability of insurance can be manipulated by framing. A policy that covers fire but not flood can be seen as full protection against a specific risk or as a reduction in the overall probability of property loss; the elimination of a risk is far more attractive than its reduction. According to Slovic, Fischhoff and Lichtenstein, a hypothetical vaccine that reduces the probability of contracting a disease from 20% to 10% was found less attractive when described as effective in half the cases than when presented as fully effective against one of two exclusive and equally probable virus strains that produce identical symptoms.",
+"noktalar": [
+"Problem 5: a sure $30 chosen by 74%; Problem 6, same probabilities: 42%",
+"The first stage is ignored: an uncertain event is weighted as if certain (pseudo-certainty)",
+"Probabilistic insurance: halving the risk seems not worth half the premium",
+"Eliminating a risk is far more attractive than reducing it",
+"Vaccine: “effective in half the cases” < “fully effective against one strain”"
+]
+},
+{
+"baslik": "Formulation effects: mortality–survival and the cash discount",
+"metin": "The public-health problem is a formulation effect in which a change of wording from “lives saved” to “lives lost” shifts preference from risk aversion to risk seeking: subjects adopted the descriptions of the outcomes as given in the question and evaluated them as gains or losses. McNeil, Pauker, Sox and Tversky (1982) found that the preferences of physicians and patients between hypothetical therapies for lung cancer varied markedly when the possible outcomes were described in terms of mortality or of survival. Unlike radiation therapy, surgery entails a risk of death during treatment; as a result, surgery was relatively less attractive when the statistics were given in terms of mortality. A physician, and perhaps a presidential adviser as well, could influence the decision of a patient or of the President, without distorting or suppressing information, merely by framing the outcomes. Formulation effects can occur fortuitously, without anyone being aware of the impact of the frame, but they can also be exploited deliberately to manipulate the relative attractiveness of options. Thaler (1980) noted that lobbyists for the credit card industry insisted that any price difference between cash and credit purchases be labeled a cash discount rather than a credit card surcharge. The two labels frame the difference as a gain or a loss by implicitly designating either the lower or the higher price as normal; because losses loom larger than gains, consumers are less likely to accept a surcharge than to forgo a discount. Evaluations are susceptible to formulation because of the nonlinearity of the value function and because people evaluate options relative to the reference point suggested by the wording of the problem. Studies of language comprehension show that people quickly recode much of what they hear into an abstract representation that no longer distinguishes active from passive or what was said from what was implied; unfortunately, this silent and effortless mental machinery is not adequate to recode the two versions of the public-health problem, or the mortality–survival statistics, into a common abstract form.",
+"noktalar": [
+"A change of wording (saved → lost) reverses preference",
+"Lung cancer: surgery is less attractive in the mortality frame",
+"Framing can influence a decision without distorting information",
+"“Cash discount,” yes; “credit card surcharge,” no",
+"The mind recodes many messages into abstract form but cannot merge these frames"
+]
+},
+{
+"baslik": "Mental accounting: the calculator and the lost ticket",
+"metin": "According to the authors, to evaluate a multiattribute option a person sets up a mental account that specifies the advantages and disadvantages of the option relative to a multiattribute reference state; the option is acceptable if the value of its advantages exceeds the value of its disadvantages. The analysis owes much to Richard Thaler's work. Problem 7: You are about to buy a jacket for $125 and a calculator for $15; the salesman tells you that the calculator is on sale for $10 at another branch of the store, 20 minutes' drive away. Would you make the trip? This option combines the disadvantage of inconvenience with a financial advantage that can be framed in three ways. A minimal account includes only the differences between the options: a gain of $5. A topical account relates the outcomes to a reference level determined by the context of the decision: the topic is the calculator, and the gain is the reduction of its price from $15 to $10. A comprehensive account includes the jacket and other expenses as well, such as monthly expenses. According to the authors, people spontaneously frame decisions in terms of topical accounts. When the prices were interchanged (the calculator at $125, $120 at the other branch; the jacket at $15), the result changed sharply: 68% of respondents (N = 88) were willing to make the trip to save $5 on a $15 calculator, but only 29% of 93 respondents on a $125 calculator. Yet the two versions are identical in terms of both minimal and comprehensive accounts. The standard deviation of the prices that different stores in a city quote for the same product is roughly proportional to the product's average price; that is, consumers hardly exert more effort to save $15 on a $150 purchase than to save $5 on a $50 purchase. People find it easier to buy a car stereo or a Persian rug in the context of buying a car or a house than separately. Problem 8 (N = 200): You have bought a $10 ticket and, on entering the theater, discover that you have lost it; would you pay $10 for another ticket? Yes 46%, no 54%. Problem 9 (N = 183): The ticket costs $10; on entering the theater you discover that you have lost a $10 bill; would you still pay $10 for a ticket? Yes 88%, no 12%. Going to the theater is a transaction in which the cost of the ticket is exchanged for the experience of seeing the play; buying a second ticket raises the cost of the play to an unacceptable level, whereas the lost cash is not posted to the play's account. When the two problems were given to the same respondents, the willingness to replace a lost ticket increased significantly after the lost-cash version, but not the other way around. The normative status is debatable: saving $5 on a $15 purchase may be more pleasurable, and paying twice for the same ticket more annoying; if secondary consequences such as regret, frustration and self-satisfaction are considered legitimate, the preferences may not violate invariance. But secondary consequences can change on reflection: the satisfaction of saving $5 on a $15 item can be marred by realizing that you would not exert the same effort to save $10 on a $200 purchase. The authors do not recommend that every two problems with the same primary consequences be resolved in the same way; they say that systematically examining alternative frames is a useful reflective device.",
+"noktalar": [
+"Minimal, topical and comprehensive accounts",
+"68% would make the trip for $5 on a $15 item, 29% on a $125 item",
+"Price dispersion is proportional to the average price; the rug and stereo example",
+"Lost ticket: 46% buy again; lost $10: 88% buy a ticket",
+"Secondary consequences may be legitimate; examine alternative frames"
+]
+},
+{
+"baslik": "Losses and costs: the status quo, the endowment effect and the twins",
+"metin": "Many decisions are choices between retaining the status quo and accepting an alternative that is advantageous in some respects and disadvantageous in others. If the status quo defines the reference level for all attributes, the advantages of the alternative are evaluated as gains and its disadvantages as losses; because losses loom larger than gains, the decision maker will be biased in favor of retaining the status quo. Thaler (1980) coined the term endowment effect for the reluctance of people to part with assets that belong to their endowment: when it is more painful to give up an asset than it is pleasurable to obtain it, buying prices will be significantly lower than selling prices. Large differences between buying and selling prices have been found in hypothetical and real transactions; in standard economics, these prices should coincide, apart from transaction costs and effects of wealth. The authors also observed reluctance to trade between hypothetical jobs that differed in weekly salary (S) and workplace temperature (T): most people assigned to position (S1, T1) did not wish to move to (S2, T2), which was better in one respect and worse in the other, and most of those assigned to (S2, T2) did not wish to move to (S1, T1). The same difference looms larger as a disadvantage than as an advantage. In general, loss aversion favors stability over change. If hedonically identical twins who find two environments equally attractive are separated by circumstances and placed in these two environments, they will no longer be indifferent as soon as they adopt their new states as reference points; each will prefer to stay where he is. The instability of preferences produces a preference for stability. The combination of adaptation and loss aversion also provides limited protection against regret and envy, by reducing the attractiveness of foregone alternatives and of others' endowments. But loss aversion does not play a significant role in routine economic exchanges: a store owner does not experience money paid to suppliers as losses and money received from customers as gains; he adds costs and revenues over a period and evaluates only the balance. Consumers' payments are likewise evaluated not as losses but as alternative purchases: money is viewed as a proxy for the goods and services it could buy (“I can either buy a new camera or a new tent”).",
+"noktalar": [
+"When the status quo is the reference, disadvantages count as losses: status quo bias",
+"The endowment effect: selling price > buying price (Thaler)",
+"The salary–temperature jobs: both sides wanted to stay put",
+"The twins: the instability of preferences produces a preference for stability",
+"In routine exchange, a payment is not a loss but an alternative purchase"
+]
+},
+{
+"baslik": "The difference between cost and loss, and the dead-loss effect",
+"metin": "In some cases a disadvantage can be framed either as a cost or as a loss. The purchase of insurance, too, can be framed as a choice between a sure loss and the risk of a greater loss; the cost–loss discrepancy can lead to violations of invariance. According to Slovic, Fischhoff and Lichtenstein, 80% of subjects, choosing between a sure loss of $50 and a 25% chance to lose $200, were risk seeking and chose the gamble; but only 35% refused to pay $50 for insurance against a 25% risk of losing $200. Similar results were reported by Schoemaker and Kunreuther and by Hershey and Schoemaker. The same amount of money was framed in the first problem as an uncompensated loss and in the second as the cost of protection; because losses are more aversive than costs, the preference was reversed. There is a counterpart in the positive domain: Problem 10: Would you accept a gamble that offers a 10% chance to win $95 and a 90% chance to lose $5? Problem 11: Would you pay $5 to participate in a lottery that offers a 10% chance to win $100 and a 90% chance to win nothing? The two questions, separated by a short filler problem, were answered by 132 undergraduates, with the order reversed for half of the respondents. Although the options are objectively identical, 55 respondents expressed different preferences in the two versions; of these, 42 rejected the gamble in Problem 10 but accepted the equivalent lottery in Problem 11. Thinking of the $5 as a payment makes the venture more acceptable than thinking of the same amount as a loss. It follows that a person's subjective state can be improved by framing negative outcomes as costs rather than as losses. This may explain a paradoxical form of behavior that could be labeled the dead-loss effect: in Thaler's example, a man develops tennis elbow soon after paying the membership fee in a tennis club and continues to play in agony to avoid wasting his investment. Assuming he would not play if he had not paid the fee, how can playing in agony improve his lot? According to the authors, playing in pain maintains the evaluation of the fee as a cost; if he stopped playing, he would have to recognize the fee as a dead loss, which may be more aversive than playing in pain.",
+"noktalar": [
+"The gamble instead of a sure $50 loss: 80%; refusing insurance of the same amount: only 35%",
+"Losses are more aversive than costs",
+"Problems 10–11: 55 of 132 chose differently; 42 accepted the lottery",
+"A payment frame is more acceptable than a loss frame",
+"Tennis elbow: playing keeps the fee as a “cost”"
+]
+},
+{
+"baslik": "Decision values and experience values; the hedonic treadmill",
+"metin": "The concepts of utility and value are used in two distinct senses: (a) experience value, the degree of pleasure or pain, satisfaction or anguish in the actual experience of an outcome; and (b) decision value, the contribution of an anticipated outcome to the overall attractiveness or aversiveness of an option in a choice. The distinction is rarely explicit in decision theory, because it is tacitly assumed that the two coincide; this is part of the conception of an idealized decision maker who can predict future experiences with perfect accuracy and evaluate options accordingly. For ordinary decision makers, however, the correspondence is far from perfect (March, 1978): some factors that affect experience are not easily anticipated, and some factors that affect decisions have no comparable effect on experience. The most fundamental problem of hedonic psychophysics is the determination of the level of adaptation or aspiration that separates positive from negative outcomes. The hedonic reference point is largely determined by the objective status quo, but it is also affected by expectations and social comparisons: an employee who receives a smaller raise than everyone else in the office may experience an objective improvement as a loss. The pleasure or pain associated with a change of state also depends critically on the dynamics of hedonic adaptation: Brickman and Campbell's (1971) concept of the hedonic treadmill suggests the radical hypothesis that rapid adaptation will cause the effects of any objective improvement to be short-lived. The complexity of hedonic experience makes it difficult for the decision maker to anticipate the actual experience that outcomes will produce: many a person who ordered a meal when ravenously hungry has admitted to a big mistake when the fifth course arrived on the table. Framing effects complicate the relationship further: framing the outcomes of lung cancer therapies as mortality or survival hardly affects experience, but it can strongly affect choice. In other cases, however, the frame affects experience too: framing an expenditure as an uncompensated loss or as the price of insurance probably changes the experience of that outcome. In such cases the evaluation of outcomes in the context of decisions not only anticipates experience but also molds it.",
+"noktalar": [
+"Experience value: the pleasure or pain actually lived",
+"Decision value: the contribution of an anticipated outcome to an option's attractiveness",
+"The hedonic reference point: the status quo, expectations, social comparison",
+"The hedonic treadmill (Brickman and Campbell): adaptation makes improvements short-lived",
+"The fifth course: experience is hard to anticipate; the frame sometimes shapes experience too"
+]
+}
+],
+"puf": [
+"When evaluating an investment or a job offer, rewrite the outcomes in the language of both gains and losses; if your preference changes, you are frame-dependent.",
+"In a losing position, notice your tendency to gamble rather than “accept the sure loss”; risk seeking in losses is a natural consequence of the value function.",
+"Evaluate concurrent decisions (positions in a portfolio, offers made at the same time) by their combined outcomes, not one by one; otherwise you may choose a dominated combination.",
+"You may be paying too much for the option that eliminates a small risk completely, compared with the cheaper option that halves it; compare the two in numbers.",
+"In a multi-stage offer, don't forget the probability of the first stage; the “certainty” in the second stage is actually uncertain (pseudo-certainty).",
+"When presenting a product or service, “90% success” and “10% failure” are the same information; show both together to give customers balanced information.",
+"Evaluate price differences in absolute rather than relative terms: a $5 saving is the same $5 whether the item costs $15 or $125.",
+"Watch out for “small” add-ons tucked into a big purchase (like a stereo when buying a car); topical accounting makes them look cheap.",
+"Think of a lost ticket as you would think of lost cash; decide whether to buy another ticket within that frame.",
+"When deciding whether to sell something you own (shares, a house, an object), ask, “If I didn't own it today, would I buy it at this price?” It offsets the endowment effect.",
+"Ask yourself whether you overvalue your current job, city or arrangement simply because it is the status quo; loss aversion favors stability.",
+"You can frame insurance and protection spending as the cost of protection rather than as a loss; but know that this is a deliberate choice.",
+"If you are keeping up something you don't want because of a fee or ticket you have already paid for, stop: accepting the dead loss may be better than carrying on in pain.",
+"When predicting how a future outcome will make you feel, remember the mistake of ordering food when ravenously hungry; decision value and experience value differ."
+],
+"senaryolar": [
+{
+"durum": "A portfolio manager holding a stock that has lost value faces two options: realize the loss now and lose a sure 80,000 lira, or wait; by his estimate, there is an 85% chance of a 100,000-lira loss and a 15% chance of closing with no loss.",
+"soru": "According to the article, which will most people choose, and why?",
+"secenekler": [
+"The sure loss, because people are risk averse in losses",
+"The sure loss, because its expected value is better and everyone sees this",
+"It makes no difference, because the two options have the same expected value",
+"Waiting, because the value function is convex for losses"
+],
+"aciklama": "Risk seeking in losses: an 85% chance of −$1,000 is preferred to a sure −$800, even though its expected value (−850) is worse. By the expected-value calculation, waiting is the worse choice here."
+},
+{
+"durum": "A hospital's management presents a new treatment program to two separate boards in two different ways: one is told “900 of 1,000 patients survive,” the other “100 of 1,000 patients die.”",
+"soru": "According to the article's findings, what is to be expected?",
+"secenekler": [
+"Both boards make the same decision, because the information is the same",
+"The survival frame makes the treatment look more attractive",
+"The mortality frame makes the treatment look more attractive",
+"Only the non-physician members are affected by the frame"
+],
+"aciklama": "McNeil and colleagues found that the preferences of physicians and patients varied markedly with the mortality–survival frame; surgery, which carries a risk of death, was less attractive in the mortality frame. According to the article, experts are affected too."
+},
+{
+"durum": "An insurance agent offers a client two products: a full policy that covers earthquake risk completely, or a partial policy at half the price that halves the risk. The client finds the partial policy “absurd.”",
+"soru": "According to the article, what is the reason for the client's reaction?",
+"secenekler": [
+"The partial policy always has lower expected utility",
+"The client overweights high probabilities",
+"Reducing a risk seems less valuable than eliminating it",
+"Partial policies are legally invalid and cannot be sold at all"
+],
+"aciklama": "In the low-probability region, the impact on the decision weight of going from p to p/2 is much smaller than that of going from p/2 to zero. According to the article, expected utility theory actually predicts that probabilistic insurance should be preferred."
+},
+{
+"durum": "A friend thinks it is “not worth it” to drive to a store 30 minutes away to save 100 lira on a 3,000-lira phone, but sets off at once to save the same 100 lira on a 200-lira pair of headphones.",
+"soru": "Which concept in the article explains this behavior?",
+"secenekler": [
+"Topical mental accounting",
+"The endowment effect",
+"The pseudo-certainty effect",
+"Risk seeking in losses (the value function)"
+],
+"aciklama": "People evaluate a saving relative to the price of the item (a topical account): 68% were willing to make the trip for $5 on a $15 calculator, 29% on a $125 one. The absolute saving is the same."
+},
+{
+"durum": "A friend has lost a concert ticket (500 lira) and says, “I can't pay another 500 lira; I'd be paying twice.” Last month, when the same friend lost 500 lira from her wallet, she had no hesitation about going to a concert.",
+"soru": "According to the article, what explains this difference?",
+"secenekler": [
+"Lost cash is more painful, so the concert becomes unimportant",
+"Because a lost ticket can be legally reimbursed",
+"Because a second ticket is always more expensive",
+"A lost ticket is posted to the concert's account; lost cash is not"
+],
+"aciklama": "Topical mental accounting: the lost ticket is posted to the play's account and doubles its cost; lost cash only makes one feel a little less rich. Problem 8: 46%, Problem 9: 88%. Thinking of a lost ticket as lost cash is a reasonable reframing."
+},
+{
+"durum": "An employee is offered a choice between two jobs. Her current job A has a high salary but a poor office; alternative B has a slightly lower salary but a very good office. At another company, someone in a B-type position also turns down an offer to move to an A-type job.",
+"soru": "How does the article explain why both people stay where they are?",
+"secenekler": [
+"The two people have completely opposite tastes",
+"Both consider salary completely unimportant",
+"A difference looms larger as a disadvantage",
+"Because switching costs and bureaucracy are very high"
+],
+"aciklama": "As in the salary–temperature experiment, loss aversion, by making the current situation the reference point, magnifies the attribute to be given up as a loss; both sides want to stay put."
+},
+{
+"durum": "A friend paid a large fee for an annual gym membership; although he is injured, he keeps training in pain “so the money isn't wasted.”",
+"soru": "How does the article explain this behavior?",
+"secenekler": [
+"If he quit, he would have to count the fee as a dead loss",
+"By the belief that exercise heals the injury by itself",
+"By a tendency toward risk aversion in losses",
+"By pressure from the trainer"
+],
+"aciklama": "The dead-loss effect: in Thaler's tennis-elbow example, playing in pain keeps the fee as a cost; quitting means accepting it as a dead loss."
+},
+{
+"durum": "A retail chain wants to charge card payers 3% more than cash payers. The marketing team is debating what to call this.",
+"soru": "According to the article, which frame will consumers accept more readily?",
+"secenekler": [
+"“Credit card surcharge,” because it is an honest label",
+"“Cash discount”; the difference looks like a forgone gain",
+"Both have the same effect, because the price difference is the same",
+"Using no label at all persuades consumers more"
+],
+"aciklama": "Thaler's observation: lobbyists insisted that the difference be called a “cash discount.” Because losses loom larger than gains, people are less willing to accept a surcharge than to forgo a discount."
+}
+],
+"sorular": [
+{
+"soru": "What does it exemplify when most people choose a sure $800 over an 85% chance of $1,000?",
+"secenekler": [
+"Risk aversion",
+"Risk seeking",
+"Loss aversion and endowment",
+"The pseudo-certainty effect"
+],
+"aciklama": "Preferring a sure outcome to a gamble with a higher expected value ($850) is risk aversion."
+},
+{
+"soru": "How did Bernoulli explain risk aversion?",
+"secenekler": [
+"By nonlinear weighting of probabilities",
+"By utility being a concave function of money",
+"By losses looming larger than gains",
+"By people's moral dislike of gambling"
+],
+"aciklama": "According to Bernoulli, utility is a concave function of money: the utility of $800 is more than 80% of the utility of $1,000."
+},
+{
+"soru": "According to the authors, what is the real carrier of subjective value?",
+"secenekler": [
+"The final state of total wealth",
+"The size of annual income",
+"A person's relative wealth ranking in society",
+"Changes of wealth"
+],
+"aciklama": "People think of small outcomes not as states of wealth but as gains, losses and neutral outcomes; prospect theory is built on this."
+},
+{
+"soru": "Which of these is NOT one of the three properties of the value function?",
+"secenekler": [
+"It is defined on gains and losses",
+"It is concave for gains and convex for losses",
+"It is steeper for losses than for gains",
+"It is steeper for gains than for losses"
+],
+"aciklama": "The function is steeper for losses (loss aversion); it is not steeper for gains."
+},
+{
+"soru": "Which observation is given as evidence of loss aversion?",
+"secenekler": [
+"Most would not stake $10 for a gain of less than $30",
+"Most accepted every coin-toss bet immediately without thinking",
+"Most staked $10 even for a gain of $11",
+"Everyone refused the bet, whatever the gain"
+],
+"aciklama": "The attraction of the possible gain is not sufficient to compensate for the aversiveness of the possible loss."
+},
+{
+"soru": "What does the substitution axiom state?",
+"secenekler": [
+"If A > B and B > C, then A > C",
+"Preference should not depend on the description",
+"The option that is better in every respect should be preferred",
+"If A > B, then (A or C) > (B or C)"
+],
+"aciklama": "The first is transitivity, the third invariance, the fourth dominance."
+},
+{
+"soru": "According to the article, which two principles are incorporated in all analyses of rational choice?",
+"secenekler": [
+"Transitivity and substitution",
+"Dominance and invariance",
+"Risk aversion and loss aversion",
+"Linearity and additivity"
+],
+"aciklama": "Although the normative value of the substitution axiom is disputed, dominance and invariance are present in all analyses."
+},
+{
+"soru": "In Asian disease Problem 1 (lives saved), what proportion chose the sure option (A)?",
+"secenekler": [
+"28%",
+"72%",
+"22%",
+"78%"
+],
+"aciklama": "A (200 people saved) 72%, B (the gamble) 28%. In Problem 2, C (400 people die) 22%, D (the gamble) 78%."
+},
+{
+"soru": "In Problem 4, what is the combination of A and D equal to?",
+"secenekler": [
+"Option E in Problem 3",
+"Option F in Problem 3",
+"A sure gain of $240",
+"A sure loss of $750"
+],
+"aciklama": "A + D = a 25% chance to gain $240 and a 75% chance to lose $760 = E; an option dominated by F."
+},
+{
+"soru": "The advice to business students to “think in terms of total assets” is an example of which approach?",
+"secenekler": [
+"Actuarial evaluation",
+"Topical accounting",
+"Pseudo-certainty",
+"Canonical representation"
+],
+"aciklama": "Transforming equivalent versions into the same canonical representation is the first way of guaranteeing invariance (Schlaifer)."
+},
+{
+"soru": "According to the article, what is good practice for testing the robustness of preferences?",
+"secenekler": [
+"Framing the problem in more than one way",
+"Deciding quickly and never changing the decision",
+"Relying only on expert opinion",
+"Always choosing the sure option"
+],
+"aciklama": "Confidence in a choice does not guarantee the same choice in another frame; so multiple frames are recommended (Fischhoff, Slovic and Lichtenstein)."
+},
+{
+"soru": "What does the category-boundary effect refer to?",
+"secenekler": [
+"Transitions at the endpoints having more impact",
+"Changes in the middle of the range having the most impact",
+"Probabilities always being weighted linearly across the whole range",
+"The categories of gains and losses becoming mixed up"
+],
+"aciklama": "Changes from 0% to 5% and from 95% to 100% have a bigger impact than a change from 30% to 35%."
+},
+{
+"soru": "What is the pseudo-certainty effect?",
+"secenekler": [
+"A certain event being underweighted as if it were uncertain",
+"Low probabilities being neglected",
+"An uncertain event being weighted as if it were certain",
+"Losses being treated as costs"
+],
+"aciklama": "People ignore the first stage and treat the “sure” $30 in the second stage as truly certain."
+},
+{
+"soru": "Why is probabilistic earthquake insurance found unattractive?",
+"secenekler": [
+"Because premiums are always higher than for a full policy",
+"Because halving seems much less valuable than eliminating",
+"Because people consider earthquakes impossible",
+"Because expected utility theory explicitly prohibits such policies"
+],
+"aciklama": "Going from p to p/2 is weighted as much less effective than going from p/2 to zero; yet expected utility theory treats probabilistic insurance as preferable."
+},
+{
+"soru": "In the study by McNeil and colleagues, which treatment became less attractive in the mortality frame?",
+"secenekler": [
+"Surgery",
+"Radiation therapy",
+"Drug therapy",
+"Neither; preferences did not change"
+],
+"aciklama": "Because surgery carries a risk of death during treatment, it was relatively less attractive in the mortality frame."
+},
+{
+"soru": "In Problem 7, what proportion were willing to go to the other branch to save $5 on the $15 calculator?",
+"secenekler": [
+"29%",
+"46%",
+"68%",
+"88%"
+],
+"aciklama": "68%; when the calculator cost $125, only 29%."
+},
+{
+"soru": "In which kinds of accounts are the two versions of the calculator problem identical?",
+"secenekler": [
+"In the minimal and comprehensive accounts",
+"Only in the topical account",
+"Only in the minimal account",
+"They are not identical in any account"
+],
+"aciklama": "The two versions are the same in the minimal ($5) and comprehensive accounts; they differ only in the topical account."
+},
+{
+"soru": "What does the endowment effect predict?",
+"secenekler": [
+"That buying prices will be higher than selling prices",
+"That buying and selling prices will always be equal, apart from transaction costs",
+"That selling prices will be higher than buying prices",
+"That owned assets will be regarded as worthless"
+],
+"aciklama": "If giving up an asset is more painful than acquiring it is pleasurable, the selling price asked will be higher than the buying price offered."
+},
+{
+"soru": "What is the conclusion of the twins thought experiment?",
+"secenekler": [
+"The twins come to want to swap places over time",
+"The environments always remain equal",
+"Adaptation increases envy",
+"Unstable preferences produce a preference for stability"
+],
+"aciklama": "Both twins, taking their new situations as reference points, want to stay where they are; adaptation and loss aversion also provide limited protection against regret and envy."
+},
+{
+"soru": "According to the article, why does loss aversion not play a significant role in routine economic exchanges?",
+"secenekler": [
+"Because store owners like risk",
+"Because payments are treated as alternative purchases, not losses",
+"Because cash is hardly ever used in routine exchanges",
+"Because government regulation prevents it"
+],
+"aciklama": "The merchant looks at the balance of costs and revenues; the consumer sees money as a proxy for the things it could buy."
+},
+{
+"soru": "Of the 55 respondents who expressed different preferences in Problems 10 and 11, how many rejected the gamble and accepted the lottery?",
+"secenekler": [
+"13",
+"55",
+"42",
+"132"
+],
+"aciklama": "42; thinking of $5 as a payment is more acceptable than thinking of it as a loss."
+},
+{
+"soru": "In the tennis-elbow example, why does the man keep playing in pain?",
+"secenekler": [
+"His doctor advised him to play",
+"He has to take part in a club tournament",
+"He is risk averse in losses",
+"To avoid treating the fee as a dead loss"
+],
+"aciklama": "Playing maintains the evaluation of the fee as a cost; quitting makes it a dead loss (the dead-loss effect)."
+},
+{
+"soru": "What is the difference between experience value and decision value?",
+"secenekler": [
+"One concerns risky choices, the other riskless ones",
+"They are two names for the same thing",
+"One is pleasure lived; the other is contribution to choice",
+"One is used only for gains, the other only for losses"
+],
+"aciklama": "Experience value is the pleasure or pain of the actual experience; decision value is the contribution of an anticipated outcome to an option's attractiveness."
+},
+{
+"soru": "Who proposed the concept of the hedonic treadmill?",
+"secenekler": [
+"Richard Thaler and Shlomo Benartzi",
+"James March",
+"Brickman and Campbell",
+"Slovic and Fischhoff"
+],
+"aciklama": "Brickman and Campbell (1971): rapid adaptation makes the effect of any objective improvement short-lived."
+},
+{
+"soru": "According to the article, when can an objective improvement be experienced as a loss?",
+"secenekler": [
+"When the raise is larger than expected",
+"When one gets a smaller raise than everyone else",
+"When the raise is completely tax-exempt",
+"When the raise was not expected at all"
+],
+"aciklama": "The hedonic reference point is also determined by expectations and social comparisons."
+}
+],
+"kartlar": [
+{
+"on": "Normative and descriptive analysis",
+"arka": "Normative: rationality and what should be. Descriptive: people's beliefs and preferences as they are."
+},
+{
+"on": "Risk aversion",
+"arka": "Choosing a sure outcome over a gamble of higher or equal expected value (a sure $800 > 85% at $1,000)."
+},
+{
+"on": "Risk seeking",
+"arka": "Preferring a gamble of lower or equal expected value to a sure outcome (85% at −$1,000 > a sure −$800)."
+},
+{
+"on": "Bernoulli (1738)",
+"arka": "Utility is a concave function of money; this explains risk aversion."
+},
+{
+"on": "The value function (Figure 1)",
+"arka": "Defined on gains and losses; concave for gains, convex for losses; steeper for losses (an S-curve)."
+},
+{
+"on": "Loss aversion",
+"arka": "Losing X is more aversive than gaining X is attractive; most refuse a $10 bet for a gain of less than $30."
+},
+{
+"on": "The transitivity and substitution axioms",
+"arka": "If A>B and B>C, then A>C. If A>B, then (A or C) > (B or C)."
+},
+{
+"on": "Dominance",
+"arka": "The option that is at least as good in every respect and better in at least one should be preferred."
+},
+{
+"on": "Invariance",
+"arka": "Preference order should not depend on the description; normatively essential, psychologically unfeasible."
+},
+{
+"on": "The Asian disease problem",
+"arka": "Lives saved: sure option 72%, gamble 28%. Deaths: sure option 22%, gamble 78%. The options are identical."
+},
+{
+"on": "Problems 3 and 4",
+"arka": "Everyone chose F; but 73% chose A+D (= E). The frame led to a violation of dominance."
+},
+{
+"on": "Canonical representation",
+"arka": "Transforming equivalent versions into the same form (total assets); easy to say, hard to do."
+},
+{
+"on": "Actuarial evaluation",
+"arka": "Looking at objective rather than psychological consequences; inadequate in finance, inapplicable to outcomes with no metric."
+},
+{
+"on": "Category-boundary effect",
+"arka": "A shift from impossible to possible, or possible to certain, has more impact than a similar change in the middle."
+},
+{
+"on": "Decision weights (Figure 2)",
+"arka": "Regressive: lower than probabilities over most of the range; low probabilities are overweighted or neglected. Explains the joint appeal of lotteries and insurance."
+},
+{
+"on": "Pseudo-certainty effect",
+"arka": "Weighting an uncertain event as if it were certain: 74% in Problem 5, 42% in the identical Problem 6."
+},
+{
+"on": "Probabilistic insurance",
+"arka": "Half the premium for full cover “if the quake occurs on an odd day of the month”: halving the risk seems not worth half the premium."
+},
+{
+"on": "Eliminating vs reducing a risk",
+"arka": "Eliminating is far more attractive; vaccine: “fully effective against one strain” > “effective in half the cases.”"
+},
+{
+"on": "The mortality–survival frame",
+"arka": "McNeil et al.: surgery less attractive in the mortality frame; physicians are affected too."
+},
+{
+"on": "Cash discount vs card surcharge",
+"arka": "Lobbyists insisted on the “cash discount” label; a surcharge looks like a loss."
+},
+{
+"on": "Mental accounting",
+"arka": "A mental account that tracks an option's advantages and disadvantages relative to a reference state (Thaler)."
+},
+{
+"on": "Minimal, topical, comprehensive accounts",
+"arka": "Only the difference; a reference set by the topic of the decision; all expenses. People spontaneously use topical accounts."
+},
+{
+"on": "The calculator problem",
+"arka": "68% would make the trip for $5 on a $15 item, 29% on a $125 item."
+},
+{
+"on": "Lost ticket vs lost cash",
+"arka": "Lost ticket: 46% buy again. Lost $10: 88% buy a ticket."
+},
+{
+"on": "Status quo bias",
+"arka": "When the status quo is the reference, disadvantages count as losses, and stability is chosen over change."
+},
+{
+"on": "Endowment effect",
+"arka": "Selling price higher than buying price; in the salary–temperature jobs, both sides wanted to stay put."
+},
+{
+"on": "The cost–loss difference",
+"arka": "The gamble instead of a sure $50 loss: 80%; refusing $50 insurance against the same risk: 35%. Losses are more aversive than costs."
+},
+{
+"on": "Dead-loss effect",
+"arka": "Playing on with tennis elbow keeps the fee as a cost; quitting means accepting the dead loss."
+},
+{
+"on": "Experience value vs decision value",
+"arka": "Pleasure/pain lived vs an anticipated outcome's contribution to choice; they do not coincide for ordinary decision makers (March)."
+},
+{
+"on": "The hedonic treadmill",
+"arka": "Brickman and Campbell: rapid adaptation makes every objective improvement short-lived. The fifth-course example."
+}
+],
+"gorsel_sorular": [
+{
+"soru": "In the hypothetical function in the figure, the lower-left branch of the curve is steeper than the upper-right branch. What does this feature represent?",
+"secenekler": [
+"Loss aversion",
+"Risk seeking in gains",
+"Overweighting of low probabilities",
+"The concave utility of wealth and Bernoulli"
+],
+"aciklama": "The value function is steeper for losses than for gains: losing X dollars is more aversive than gaining X dollars is attractive."
+},
+{
+"soru": "What behavior does the convexity of this S-shaped curve on the loss side predict?",
+"secenekler": [
+"Always preferring a sure loss to a gamble",
+"Preferring a gamble to a sure gain in the domain of gains",
+"Choosing a gamble instead of a sure loss",
+"Giving probabilities linear weight across the whole range"
+],
+"aciklama": "Convexity brings risk seeking in losses: an 85% chance of −$1,000 instead of a sure −$800."
+},
+{
+"soru": "In the graph, the dashed line shows where the decision weight equals the probability, and the bold curve shows hypothetical decision weights. What is seen at very low probabilities?",
+"secenekler": [
+"The weights are lower than the probabilities",
+"The weights are higher than the probabilities",
+"The weights exactly equal the probabilities",
+"The weights are always zero"
+],
+"aciklama": "Low probabilities are overweighted (the curve lies above the dashed line); this contributes to the appeal of lotteries and insurance. Very low probabilities may sometimes be neglected altogether."
+},
+{
+"soru": "In the same graph, the bold curve lies below the dashed line at moderate and high probabilities. To which behavior in the domain of gains does this contribute?",
+"secenekler": [
+"Risk seeking in gains",
+"The endowment effect",
+"Topical mental accounting",
+"Risk aversion"
+],
+"aciklama": "Underweighting moderate and high probabilities relative to certainty makes favorable gambles less attractive and contributes to risk aversion in gains."
+}
+]
+}

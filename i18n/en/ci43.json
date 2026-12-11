@@ -1,0 +1,474 @@
+{
+ "id": "ci43",
+ "kitap": "cialdini",
+ "bolum": "Chapter 6 — Authority",
+ "baslik": "Authority I: The Milgram Experiment and Directed Deference",
+ "alt": "How far will ordinary people go when an authority asks them to, and why?",
+ "ozet": "Cialdini opens the authority chapter with Milgram's obedience experiments: most ordinary people kept delivering the highest shock to a pleading human being simply because a lab-coated researcher asked them to. This module covers the setup and results of the experiment, why the alternative explanations collapsed, the variations that support the obedience explanation, the social and religious roots of obedience to authority, medication errors in hospitals, and actor Robert Young's Sanka commercial.",
+ "dersler": [
+  {
+   "baslik": "A nightmare scenario: Sitting in the “Learner's” chair",
+   "metin": "Cialdini puts the reader in the place of a volunteer taking part in Milgram's experiment. You see a newspaper ad for a “memory study”; at the laboratory you meet a researcher in a gray lab coat carrying a clipboard, and another volunteer who looks as ordinary as you. The researcher explains that the study concerns the effects of punishment on learning and memory: one person will learn pairs of words (the Learner), and the other will test him and give him an increasingly strong electric shock for every mistake (the Teacher). In the drawing you become the Learner; you are strapped into a chair, an electrode is attached to your arm, and you are told that the shocks can be extremely painful but will cause “no permanent tissue damage.” With each mistake the shock increases by 15 volts: at 75, 90 and 105 volts you groan, at 120 volts you shout that it hurts, and at 150 volts you cry out, “Get me out of here!” But the Teacher simply asks the next question; at around 300 volts you say you will no longer answer, and your silence is counted as a wrong answer. In the end you are nearly paralyzed by the force of the shocks, and the Teacher keeps reading the questions and pulling the levers even at around 400 volts.",
+   "noktalar": [
+    "The experiment was presented as a “punishment and memory study”",
+    "Roles: Learner and Teacher; the researcher wears a gray lab coat",
+    "The shock increases by 15 volts with each mistake",
+    "At 150 volts, “Get me out of here!”; at 300 volts, refusal to answer",
+    "The Teacher continues despite the pleas"
+   ]
+  },
+  {
+   "baslik": "The real experiment and its astonishing results",
+   "metin": "According to the book, this nightmare is largely a real series of experiments; the only fake element is the shocks. The Learner is not a real participant but an actor pretending to be shocked. The experiment's real purpose is not the effect of punishment on memory but this question: How much suffering will ordinary people be willing to inflict on an innocent person when it is their job to do so? The result is chilling: about two-thirds of the subjects pulled all thirty shock switches and kept pressing the last one (450 volts) until the researcher ended the experiment. None of the forty subjects quit when the victim first demanded his release, when he begged for it, or when his reaction became, in Milgram's words, “definitely an agonized scream”; the first to stop did so only after the 300-volt shock, and even then they were a distinct minority. Before the experiment, colleagues, graduate students and psychology majors at Yale estimated that 1 to 2 percent would go all the way; a group of thirty-nine psychiatrists predicted only about one person in a thousand.",
+   "noktalar": [
+    "The shocks were fake; the Learner was an actor",
+    "The real question: how much pain will we inflict on an innocent person when ordered to?",
+    "About two-thirds continued all the way to 450 volts",
+    "Nobody quit before 300 volts",
+    "Predictions: 1–2%; psychiatrists: 1 in 1,000"
+   ]
+  },
+  {
+   "baslik": "Why did the alternative explanations collapse?",
+   "metin": "Some attributed the results to the subjects being men, to their not knowing the danger of high voltage, or to their being a sadistic minority. According to the book, there is strong evidence against each of these. In a later experiment, female Teachers went all the way just as often as men; gender was not decisive. Even in the variation in which the victim announced he had a heart condition and shouted, “My heart's starting to bother me. I refuse to go on,” 65 percent of the subjects continued to the highest shock; so ignorance of the danger was no explanation either. The subjects were a standard cross section of society, varied in age, occupation and education, and personality tests found them psychologically normal. They were, in fact, just like you and me; or, as Milgram likes to put it, they are you and me. So the real question becomes uncomfortably personal: What could make us do such things?",
+   "noktalar": [
+    "Women went all the way as often as men",
+    "Heart-condition variation: 65% still went to the end",
+    "The subjects were a standard cross section of society and psychologically normal",
+    "Milgram: “they are you and me”"
+   ]
+  },
+  {
+   "baslik": "The real culprit: A deep-seated sense of duty to authority",
+   "metin": "According to Milgram, the answer is a deep-seated sense of duty to authority within us all; the subjects could not defy the wishes of the lab-coated researcher. The evidence is strong: the subjects hated what they were doing; they trembled, perspired, stammered protests, bit their lips until they bled, and some fell into fits of uncontrollable nervous laughter. One observer describes a poised businessman who within twenty minutes was reduced to a twitching, stuttering wreck, yet still obeyed to the end. When the roles of researcher and victim were switched, so that the researcher said “stop” and the victim said “go on,” 100 percent of the subjects refused to give a single shock; when the researcher was strapped into the chair and the other participant gave the order to continue, nobody touched a lever either. In the variation where two researchers gave conflicting orders, the subjects pleaded, “Wait, wait. Which is it going to be? One says stop, one says go,” and tried frantically to work out who was the bigger boss; when they couldn't, every one of them stopped the shocks. Milgram's chief finding is this: adults are extremely willing to go to almost any lengths on the command of an authority.",
+   "noktalar": [
+    "The subjects were suffering, but they obeyed",
+    "When the victim gave the order: 100% stopped",
+    "When the researcher was the victim: nobody gave a shock",
+    "Two conflicting authorities: subjects looked for the “bigger boss” and stopped when they couldn't find one",
+    "Chief finding: an extreme willingness to obey on an authority's command"
+   ]
+  },
+  {
+   "baslik": "S. Brian Willson: The train that carried out its orders",
+   "metin": "For those who doubt the power of authority pressure, Cialdini tells the story of S. Brian Willson. On September 1, 1987, Willson and two friends lay down on the railroad tracks leading out of the Naval Weapons Station in Concord to protest shipments of military equipment to Nicaragua; they had notified the Navy and railroad officials three days earlier. But the civilian train crew, under orders not to stop, did not even slow down, although they could see the protesters about 600 feet ahead. Two of the men managed to scramble clear; both of Willson's legs were severed below the knee. Navy corpsmen at the scene refused to treat him or let him be taken to the hospital in their ambulance; onlookers, including his wife and son, tried to stanch the bleeding for forty-five minutes until a private ambulance arrived. Willson, who had served four years in Vietnam, did not blame the crew: “They were just doing what I did in 'Nam. They were following orders.” Most striking of all, the train crew filed suit against Willson for the “humiliation, mental anguish, and physical stress” they suffered because he had not allowed them to carry out their orders without cutting off his legs.",
+   "noktalar": [
+    "The train crew had orders not to stop and did not slow down",
+    "The corpsmen refused to help because of their orders",
+    "Willson: “They were following orders”",
+    "The crew sued Willson for obstructing their orders"
+   ]
+  },
+  {
+   "baslik": "Why do we obey? Society, religion and upbringing",
+   "metin": "According to the book, there are good reasons why obedience to authority is so strong. A multilayered and widely accepted system of authority confers an immense advantage on a society; it makes possible sophisticated structures for production, trade, defense, expansion and social control. The alternative, anarchy, would according to philosopher Thomas Hobbes render life “solitary, poor, nasty, brutish, and short.” That is why we are trained from birth that obedience to proper authority is right and disobedience is wrong: in parental lessons, childhood rhymes, stories and songs, and in adulthood through the legal, military and political systems. Religious instruction contributes too: in the first book of the Bible, failure to obey the ultimate authority leads to the loss of paradise. Cialdini sees Abraham's willingness to sacrifice his son on an unexplained command as perhaps the closest biblical representation of the Milgram experiment: here the correctness of an action is judged not by its senselessness, harmfulness or injustice, but by the command of the higher authority.",
+   "noktalar": [
+    "A system of authority provides production, defense and order",
+    "Hobbes: under anarchy, life is “nasty, brutish, and short”",
+    "From birth we are taught that obedience is right",
+    "Religious instruction: disobedience means losing paradise; Abraham's test",
+    "Correctness comes to be measured by the source of the command"
+   ]
+  },
+  {
+   "baslik": "Click, whirr obedience: The blessing and the curse of the shortcut",
+   "metin": "The Abraham and Milgram stories show the power of obedience, but according to the book they can be misleading about how obedience usually happens. Most of the time we don't weigh the pros and cons of authority's demands at such length; our obedience happens without thinking, in click, whirr fashion. Information from a recognized authority is a valuable shortcut for deciding how to act. As Milgram also noted, when we were children our parents and teachers knew more than we did and controlled rewards and punishments; in adulthood the same reasons apply to employers, judges and government leaders. This makes so much sense that we obey even when it makes no sense at all. This is the paradox common to all the weapons of influence: mechanical compliance usually produces the right result, but because we react instead of thinking, glaring exceptions are inevitable.",
+   "noktalar": [
+    "In real life, obedience usually happens without thought",
+    "Information from an authority is a practical shortcut",
+    "Authorities' knowledge and power over rewards and punishments make obedience sensible",
+    "Paradox: we obey even when it makes no sense at all"
+   ]
+  },
+  {
+   "baslik": "Blind obedience in medicine: “Right ear” or “R ear”?",
+   "metin": "One of the areas where authority pressure is most visible is medicine. Because health matters so much to us, physicians are respected authorities who sit at the top of the hospital hierarchy; as a result, a tradition of automatic deference to doctors' orders has developed among health-care personnel. The danger is that when a physician makes an obvious error, no one lower down thinks to question it. According to a study by the U.S. Health Care Financing Administration in the early 1980s, the daily rate of medication errors in the average hospital was 12 percent; a decade later, a Harvard study attributed 10 percent of in-hospital cardiac arrests to medication errors. According to the book by Michael Cohen and Neil Davis of Temple University, much of the problem is the mindless deference given to the “boss” of the case, the attending physician; patients, nurses, pharmacists and other physicians do not question the prescription. In the case of the “rectal earache,” a doctor prescribing drops for a patient's right ear abbreviated “right ear” as “R ear,” and the duty nurse put the drops into the patient's anus (rear). Neither patient nor nurse questioned this nonsensical treatment; according to the book, when a legitimate authority has spoken, what would otherwise make sense becomes irrelevant.",
+   "noktalar": [
+    "In hospitals, a tradition of automatic deference to doctors' orders",
+    "Daily medication error rate of 12%; 10% of cardiac arrests due to medication errors",
+    "Cohen and Davis: nobody questions the prescription",
+    "The “R ear” case: the drops were administered rectally",
+    "When authority speaks, we stop looking at the whole situation"
+   ]
+  },
+  {
+   "baslik": "An actor playing a doctor: Robert Young and Sanka coffee",
+   "metin": "According to the book, if our behavior is governed this thoughtlessly, there are bound to be professionals who want to exploit it. Advertisers use the respect for physicians by hiring actors who play doctors. Cialdini's favorite example is the commercial in which actor Robert Young warns against the dangers of caffeine and recommends decaffeinated Sanka coffee. The commercial sold so much coffee that it ran for years in various versions. Why should we take an actor's word for it? Because, as the advertising agency knew perfectly well, Young was associated in the public's mind with the doctor he had played in the long-running television series “Marcus Welby, M.D.” Objectively, it makes no sense to be swayed by an actor who merely used to play a doctor; but as a practical matter, that man moved the Sanka.",
+   "noktalar": [
+    "Advertisers use actors who play doctors",
+    "Robert Young was known for his doctor role in the Marcus Welby series",
+    "The commercial was highly successful and ran for years",
+    "Illogical but effective: no real authority, only an image"
+   ]
+  }
+ ],
+ "puf": [
+  "If an order or instruction seems wrong to you, state your objection openly; most of Milgram's subjects objected but did not stop. Objecting is not enough; you have to stop.",
+  "If two authorities conflict, the responsibility is still yours: in Milgram's study, when the orders conflicted, everyone fell back on their conscience.",
+  "If you are a team leader, explicitly ask those below you to question you; according to the book, hierarchy can switch off thinking.",
+  "In the hospital, ask the name and dose of the medication you are given and why it is being given; failing to question is a major factor in medication errors.",
+  "When you receive an abbreviated or ambiguous instruction, confirm its meaning (the “R ear” case).",
+  "The thought “I was following orders” does not remove responsibility; the Willson story shows what it can cost.",
+  "When you see a doctor, professor or expert in an ad, check whether the person is really an expert in that field.",
+  "If you are a genuine expert in a field, stating it clearly increases your persuasiveness; but don't use that authority on subjects where you are not an expert.",
+  "If you need to challenge a senior person's idea in a meeting, rely on data and start with a question: “Have we also checked this from this angle?”",
+  "Obeying authority is usually sensible; the goal is not disobedience but being able to recognize when a situation makes no sense.",
+  "Don't trust your prediction of how you would react: people consistently underestimate the influence of authority."
+ ],
+ "senaryolar": [
+  {
+   "durum": "You have just started at a financial firm. Your manager tells you to carry out a transaction on a client's account without the client's approval; this clearly violates internal rules.",
+   "soru": "According to the lesson of the Milgram experiment, what is the healthiest response?",
+   "secenekler": [
+    "Carry out the instruction immediately without question, since the manager knows best",
+    "Object, but carry out the instruction anyway",
+    "Point out the rule and wait until written approval arrives",
+    "Hand the task over to another employee without saying anything"
+   ],
+   "aciklama": "Most of Milgram's subjects objected but continued. Real protection means turning the objection into action and not carrying out the wrong instruction."
+  },
+  {
+   "durum": "In the hospital, the dose of a medication prescribed for a relative appears to be twice the maximum daily dose on the box. The nurse says, “That's what the doctor wrote.”",
+   "soru": "According to the book's medical examples, what is the right thing to do?",
+   "secenekler": [
+    "Wait without asking anything, since the doctor wrote it",
+    "Have them confirm why the dose is so high",
+    "Insist that they give the medication at the dose you think is right",
+    "Accuse the nurse of negligence and file a complaint immediately"
+   ],
+   "aciklama": "According to Cohen and Davis, most medication errors stem from the prescription going unquestioned. A respectful confirmation question brings two “professional minds” back into play."
+  },
+  {
+   "durum": "A young engineer on your team, who knows you are running the project, spots a serious mistake in your plan but doesn't say anything; the mistake comes to light later.",
+   "soru": "As a leader, what is the most effective step to prevent this in the future?",
+   "secenekler": [
+    "Abolish the hierarchy completely and give everyone equal authority",
+    "Give a written warning to everyone who failed to find the mistake",
+    "Explicitly invite questioning and reward those who object",
+    "Carry on making decisions on your own exactly as before"
+   ],
+   "aciklama": "According to the book, when a legitimate authority speaks, subordinates can stop thinking. Explicitly permitting questioning breaks this click, whirr response."
+  },
+  {
+   "durum": "An actor who spent years playing a successful lawyer in a TV series says in an ad for a legal-advice app, “If I were you, I'd use this.”",
+   "soru": "According to the Robert Young example, how should you evaluate this ad?",
+   "secenekler": [
+    "You should remember that the actor has no real legal expertise",
+    "The actor knows the subject and is trustworthy because he played a lawyer for years",
+    "Because he is famous, everything in the ad is legally guaranteed",
+    "You should watch the actor's series before trying the app"
+   ],
+   "aciklama": "Robert Young had only played a doctor, yet the commercial still sold Sanka. A role is not real expertise."
+  },
+  {
+   "durum": "During a military exercise, your commander orders, “Keep firing even if civilians enter the area”; you can see people in the area.",
+   "soru": "According to the Willson story and Milgram's findings, what is the right way to think?",
+   "secenekler": [
+    "Stop firing and report the situation to higher command immediately",
+    "If an order was given, responsibility lies entirely and solely with the commander",
+    "Keep firing first and write a detailed report afterward",
+    "Questioning orders is a breach of discipline; they must be obeyed under all circumstances"
+   ],
+   "aciklama": "The train crew obeyed the order not to stop, and a man lost his legs. An order does not justify obvious harm; you need to stop and report."
+  },
+  {
+   "durum": "Two of your managers give conflicting instructions on the same matter: one tells you to ship the product in its defective state, the other tells you to wait for quality control.",
+   "soru": "What does Milgram's conflicting-authorities variation tell you?",
+   "secenekler": [
+    "Listening to the higher-ranking one is always the safest course",
+    "The conflict is an opportunity to bring your own judgment into play",
+    "You should ship the product while waiting for the managers to agree",
+    "You should follow whichever instruction came last"
+   ],
+   "aciklama": "When the orders conflicted, Milgram's subjects first looked for the “bigger boss” and, failing to find one, fell back on their conscience. The conflict gives you room to use your own judgment."
+  },
+  {
+   "durum": "The speaker at a seminar is a well-known professor. He makes a claim in your field of expertise that seems to contradict the data, and everyone in the room is nodding.",
+   "soru": "According to the book, what is the most balanced response?",
+   "secenekler": [
+    "Accept the claim as true because a professor said it",
+    "Accuse the speaker of incompetence in front of everyone",
+    "Leave the room without saying anything",
+    "Respectfully ask for the source of the data"
+   ],
+   "aciklama": "Authorities are usually right, but click, whirr obedience prevents us from noticing when something makes no sense. Asking for the source is both respectful and protective."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What was the stated purpose of the Milgram experiment as explained to participants?",
+   "secenekler": [
+    "To study the effects of punishment on memory",
+    "To measure obedience to authority and its limits",
+    "To measure the threshold of pain tolerance",
+    "To observe teamwork"
+   ],
+   "aciklama": "The experiment was presented as a “memory study”; its real purpose was obedience."
+  },
+  {
+   "soru": "In the experiment, by how much did the shock increase with each wrong answer?",
+   "secenekler": [
+    "5 volts",
+    "10 volts",
+    "A 30-volt step",
+    "15 volts"
+   ],
+   "aciklama": "The shock increased by 15 volts with each mistake; there were thirty switches in all, and the highest shock was 450 volts."
+  },
+  {
+   "soru": "Which element of the Milgram experiment was fake?",
+   "secenekler": [
+    "The researcher's lab coat",
+    "The laboratory being at Yale",
+    "The electric shocks",
+    "The list of word pairs"
+   ],
+   "aciklama": "The shocks were not real; the Learner was an actor pretending to be in pain."
+  },
+  {
+   "soru": "Roughly what proportion of the subjects continued to the highest shock (450 volts)?",
+   "secenekler": [
+    "One-quarter",
+    "Two-thirds",
+    "1–2 percent",
+    "Less than half"
+   ],
+   "aciklama": "About two-thirds pressed every switch and kept delivering 450 volts until the researcher stopped them."
+  },
+  {
+   "soru": "Before the experiment, how did psychiatrists estimate the proportion of people who would go all the way?",
+   "secenekler": [
+    "10 percent",
+    "Half",
+    "One in a thousand",
+    "1–2 percent"
+   ],
+   "aciklama": "Thirty-nine psychiatrists said one in a thousand; the estimate of colleagues and students at Yale was 1–2%."
+  },
+  {
+   "soru": "When did the first subjects begin to quit giving shocks?",
+   "secenekler": [
+    "After 300 volts, when the victim refused to answer",
+    "At 120 volts, when the victim shouted that it hurt",
+    "At 150 volts, when the victim demanded to be let out",
+    "The first time the victim asked to be released"
+   ],
+   "aciklama": "Nobody stopped until the 300-volt shock had been given and the victim shouted that he would no longer answer; even then, those who stopped were a minority."
+  },
+  {
+   "soru": "In the heart-condition variation, what percentage of subjects continued to the highest shock?",
+   "secenekler": [
+    "25 percent",
+    "About half",
+    "85 percent",
+    "65 percent"
+   ],
+   "aciklama": "Even though the victim said his heart was bothering him, the result did not change: 65% went to the end."
+  },
+  {
+   "soru": "What did the experiment with female Teachers show?",
+   "secenekler": [
+    "That women stopped earlier",
+    "That gender did not determine obedience",
+    "That women gave higher shocks",
+    "That women refused to take part in the experiment"
+   ],
+   "aciklama": "Women went all the way as often as men; the aggression explanation collapsed."
+  },
+  {
+   "soru": "What happened when the researcher said “stop” and the victim said “go on”?",
+   "secenekler": [
+    "Half of the subjects continued",
+    "All of the subjects stopped the shocks",
+    "The subjects became confused and abandoned the experiment",
+    "The subjects listened to the victim"
+   ],
+   "aciklama": "When the order came only from the other participant, 100% of the subjects refused to give even a single shock."
+  },
+  {
+   "soru": "In the variation in which two researchers gave conflicting orders, what did the subjects first try to do?",
+   "secenekler": [
+    "Run the experiment by their own rules",
+    "Talk directly to the victim and calm him down",
+    "Work out which one was the bigger boss",
+    "Get approval from a third person"
+   ],
+   "aciklama": "The subjects' eyes darted between the two researchers as they tried to find out who was in charge; when they couldn't, they stopped."
+  },
+  {
+   "soru": "According to Milgram, what is the chief finding of the study?",
+   "secenekler": [
+    "That adults are extremely obedient when given orders",
+    "That men are more obedient than women",
+    "That people are innately aggressive",
+    "That pain and punishment markedly speed up learning"
+   ],
+   "aciklama": "In Milgram's words: the extreme willingness of adults to go to almost any lengths on the command of an authority."
+  },
+  {
+   "soru": "In the S. Brian Willson incident, why did the train crew not slow down?",
+   "secenekler": [
+    "Because they could not see the protesters",
+    "Because of a brake failure",
+    "Because they had orders not to stop",
+    "Because they knew nothing about the protest"
+   ],
+   "aciklama": "The crew could see the protesters about 600 feet ahead, but they had orders not to stop."
+  },
+  {
+   "soru": "According to the book, what is the most remarkable aspect of the Willson incident?",
+   "secenekler": [
+    "Willson taking the train crew to court",
+    "The Navy formally apologizing after the incident",
+    "The protest stopping that day's shipment",
+    "The crew seeking damages from Willson"
+   ],
+   "aciklama": "The crew sought damages from Willson because he had not allowed them to carry out their orders without cutting off his legs."
+  },
+  {
+   "soru": "How does Thomas Hobbes describe life under anarchy?",
+   "secenekler": [
+    "Free but dangerous and uncertain",
+    "Equal, peaceful and self-sufficient",
+    "Solitary, poor, nasty, brutish, and short",
+    "Hard but honorable and independent"
+   ],
+   "aciklama": "The book invokes Hobbes's description when explaining the value of a system of authority."
+  },
+  {
+   "soru": "Which biblical narrative does Cialdini see as closest to the Milgram experiment?",
+   "secenekler": [
+    "Noah building the ark",
+    "Joseph being thrown into the well by his brothers",
+    "Moses bringing the Ten Commandments to the people",
+    "Abraham preparing to sacrifice his son"
+   ],
+   "aciklama": "Obedience to an unexplained command: correctness measured by the source of the command."
+  },
+  {
+   "soru": "According to the book, why is obedience to authority valuable as a shortcut?",
+   "secenekler": [
+    "Because authorities generally have more knowledge and power",
+    "Because authorities are right in every case",
+    "Because the law requires obedience in every case",
+    "Because obedience earns a person social status"
+   ],
+   "aciklama": "From parents to employers, authorities generally know more and control rewards and punishments; that is why obedience usually works."
+  },
+  {
+   "soru": "According to the U.S. Health Care Financing Administration study, what was the daily medication error rate in the average hospital?",
+   "secenekler": [
+    "About 20 percent",
+    "2 percent",
+    "5 percent",
+    "12 percent"
+   ],
+   "aciklama": "In the early 1980s, the daily rate of medication administration errors was found to be 12%."
+  },
+  {
+   "soru": "According to the Harvard study, what share of in-hospital cardiac arrests are attributable to medication errors?",
+   "secenekler": [
+    "10 percent",
+    "25 percent",
+    "About half",
+    "1 percent"
+   ],
+   "aciklama": "A Harvard study conducted a decade later attributed 10% of cardiac arrests to medication errors."
+  },
+  {
+   "soru": "What caused the error in the “rectal earache” case?",
+   "secenekler": [
+    "The pharmacy sending the wrong drug",
+    "An abbreviation being carried out without question",
+    "The patient using the medication on his own",
+    "The nurse being untrained for the procedure"
+   ],
+   "aciklama": "The prescription reading “R ear” was taken as “rear”; neither nurse nor patient questioned the nonsensical treatment."
+  },
+  {
+   "soru": "Why was Robert Young's Sanka commercial effective?",
+   "secenekler": [
+    "Young was a real nutrition expert",
+    "The public knew him from his role as a doctor in a TV series",
+    "The coffee was markedly cheaper than its competitors",
+    "The commercial presented detailed scientific data"
+   ],
+   "aciklama": "Young was known for his doctor role in the series “Marcus Welby, M.D.”; there was no real authority, only an image."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The stated purpose of the Milgram experiment",
+   "arka": "The effect of punishment on learning and memory (real purpose: obedience to authority)."
+  },
+  {
+   "on": "Who was the Learner?",
+   "arka": "An actor pretending to be shocked; the shocks were fake."
+  },
+  {
+   "on": "Shock increments",
+   "arka": "15 volts per mistake; 30 switches, with a maximum of 450 volts."
+  },
+  {
+   "on": "Milgram's main result",
+   "arka": "About two-thirds of the subjects continued all the way to 450 volts."
+  },
+  {
+   "on": "Expert predictions",
+   "arka": "Colleagues and students at Yale: 1–2%; 39 psychiatrists: 1 in 1,000."
+  },
+  {
+   "on": "The heart-condition variation",
+   "arka": "Even though the victim complained about his heart, 65% went to the end."
+  },
+  {
+   "on": "Female Teachers",
+   "arka": "They went to the end as often as men; the gender explanation does not hold."
+  },
+  {
+   "on": "The role-reversal variation",
+   "arka": "When the victim gave the order, 100% stopped; when the researcher was the victim, nobody gave a shock."
+  },
+  {
+   "on": "Two conflicting researchers",
+   "arka": "The subjects looked for the bigger boss; when they couldn't find one, they all stopped."
+  },
+  {
+   "on": "“They are you and me”",
+   "arka": "The subjects were a standard cross section of society and psychologically normal."
+  },
+  {
+   "on": "S. Brian Willson",
+   "arka": "A train under orders not to stop severed his legs; the crew sued him."
+  },
+  {
+   "on": "Hobbes on anarchy",
+   "arka": "Life would be “solitary, poor, nasty, brutish, and short.”"
+  },
+  {
+   "on": "A religious example of obedience",
+   "arka": "Abraham's willingness to sacrifice his son on an unexplained command."
+  },
+  {
+   "on": "Click, whirr obedience",
+   "arka": "We usually obey authority without thinking; a sensible shortcut, but its exceptions are dangerous."
+  },
+  {
+   "on": "Medication errors in hospitals",
+   "arka": "A 12% daily error rate; 10% of cardiac arrests due to medication errors."
+  },
+  {
+   "on": "Cohen and Davis",
+   "arka": "Patients, nurses, pharmacists and other physicians do not question the prescription."
+  },
+  {
+   "on": "The “R ear” case",
+   "arka": "Drops for the right ear were administered rectally; nobody questioned it."
+  },
+  {
+   "on": "Robert Young and Sanka",
+   "arka": "A decaffeinated coffee commercial featuring an actor who had played a doctor sold for years."
+  }
+ ],
+ "gorsel_sorular": []
+}

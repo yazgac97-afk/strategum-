@@ -1,0 +1,560 @@
+{
+ "id": "dk10",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "Answering an Easier Question",
+ "alt": "Substitution, target and heuristic questions, the 3-D heuristic, the mood and affect heuristics, characteristics of System 1",
+ "ozet": "Our minds are rarely stumped, because when System 1 cannot find a quick answer to a hard question, it answers an easier one instead. In this module you learn how substitution works, the distinction between target and heuristic questions, the question pairs in Table 1, the 3-D heuristic, the mood heuristic in the happiness question, Slovic's affect heuristic, and the “Characteristics of System 1” list that sums up Part 1.",
+ "dersler": [
+  {
+   "baslik": "We are rarely stumped: we have an opinion on everything",
+   "metin": "A striking thing about our mental life is how seldom we are at a loss. Now and then, yes, you meet a question like 17 × 24 = ? whose answer does not come at once, but such speechless moments are uncommon. The normal state of your mind is to have intuitive feelings and opinions about almost everything that comes your way. You like or dislike people long before you know much about them; you trust or distrust strangers without knowing why; you sense that a venture will succeed without analyzing it. Whether or not you say so out loud, you often have answers to questions you do not fully understand, based on evidence you could neither explain nor defend.",
+   "noktalar": [
+    "Moments when we are speechless (like 17 × 24) are rare",
+    "We like or dislike people without knowing them",
+    "We trust or distrust strangers without knowing why",
+    "We answer questions we do not understand with evidence we cannot explain"
+   ]
+  },
+  {
+   "baslik": "Substitution: the target question and the heuristic question",
+   "metin": "Kahneman offers a simple account of how we come up with intuitive opinions on complex matters: if a satisfying answer to a hard question cannot be found quickly, System 1 finds a related, easier question and answers that one. He calls the operation of answering one question in place of another substitution, and he adopts the following terms. The target question is the assessment you set out to produce. The heuristic question is the simpler question you answer instead. The technical definition of a heuristic is a simple procedure that helps find adequate, though often imperfect, answers to difficult questions. The word comes from the same root as “eureka.”",
+   "noktalar": [
+    "Substitution: answering a related, easier question in place of a hard one",
+    "Target question: the assessment you want to produce",
+    "Heuristic question: the simpler question you answer instead",
+    "Heuristic: a simple procedure that yields adequate but often imperfect answers",
+    "“Heuristic” and “eureka” share the same root"
+   ]
+  },
+  {
+   "baslik": "The core of the heuristics and biases approach; how it differs from Pólya",
+   "metin": "The idea of substitution came up early in Kahneman's work with Amos and became the core of the heuristics and biases approach. They asked themselves: how do people manage to make judgments of probability without knowing exactly what probability is? Their conclusion was that people must somehow simplify this impossible task, and they set out to discover how they do it. Their answer was this: when asked to judge probability, people actually judge something else and believe they have judged probability. System 1 often makes this move when it faces difficult target questions, if the answer to a related and easier heuristic question is readily available. Replacing one question with another can also be a good strategy for solving hard problems: in his classic How to Solve It, George Pólya recommends substitution: “If you can’t solve a problem, then there is an easier problem you can solve: find it.” But Pólya's heuristics are strategic methods that System 2 applies deliberately. The heuristics Kahneman discusses in this chapter, by contrast, are not chosen; they are a consequence of the mental shotgun, that is, of our imprecise control over aiming our answers at the questions.",
+   "noktalar": [
+    "When asked about probability, people judge something else but think they have judged probability",
+    "Substitution is the core of the heuristics and biases approach",
+    "Pólya: “If you can't solve a problem, there is an easier problem you can solve: find it”",
+    "Pólya's heuristics are deliberate System 2 strategies",
+    "Kahneman's heuristics are not chosen; they result from the mental shotgun"
+   ]
+  },
+  {
+   "baslik": "Table 1: five target questions and five heuristic questions",
+   "metin": "The left column of Table 1 in the book lists hard questions, and the right column lists the heuristic questions that are easily answered in their place. Instead of “How much would you contribute to save an endangered species?”: “How much emotion do I feel when I think of dying dolphins?” Instead of “How happy are you with your life these days?”: “What is my mood right now?” Instead of “How popular will the president be six months from now?”: “How popular is the president right now?” Instead of “How should financial advisers who prey on the elderly be punished?”: “How much anger do I feel when I think of financial predators?” Instead of “This woman is running for the primary. How far will she go in politics?”: “Does this woman look like a political winner?” To give a reasoned answer to the questions on the left, you would have to deal with other hard questions: What is the meaning of happiness? What are the likely political developments over the next six months? What are the standard sentences for other financial crimes? How strong is the candidate's competition? What other environmental or other causes should be considered? Dealing with these seriously is completely impractical. But you are not limited to perfectly reasoned answers: there is an intuitive alternative to careful reasoning, which sometimes works quite well and sometimes leads to serious errors. The mental shotgun makes it easy to produce quick answers to hard questions without putting much work on the lazy System 2: your feelings about dolphins and financial swindlers, your current mood, your impressions of the candidate's political skill, or the president's current standing come readily to mind.",
+   "noktalar": [
+    "Donation to save a species → the emotion felt about dying dolphins",
+    "Happiness with life → current mood",
+    "The president's popularity in 6 months → current popularity",
+    "Punishment for a swindling adviser → the anger felt",
+    "The candidate's political future → “does she look like a winner?”"
+   ]
+  },
+  {
+   "baslik": "Fitting the answer to the target question: intensity matching and lazy endorsement",
+   "metin": "Something is still missing from the story: the answers need to be fitted to the original questions. For example, my feelings about dying dolphins must be expressed in dollars. Another ability of System 1, intensity matching, is ready to solve this problem. Both feelings and contribution amounts are intensity scales: I can feel more or less strongly about dolphins, and there is a contribution that matches the intensity of my feelings; the dollar amount that comes to my mind is the matching amount. Similar intensity matches are possible for all the questions: a candidate's political skill can range from “pathetic” to “extraordinarily impressive,” and the scale of political success likewise ranges from “she will be eliminated in the primary” to “she will someday be president of the United States.” The automatic processes of the mental shotgun and intensity matching often make one or more answers available for easy questions that can be mapped onto the target question. In some cases substitution occurs and System 2 endorses the heuristic answer. Of course, System 2 has the opportunity to reject this intuitive answer or to modify it by incorporating other information. But a lazy System 2 often follows the path of least effort and endorses a heuristic answer without much scrutiny of whether it is truly appropriate. You will not be stumped, you will not have to work very hard, and you may not even notice that you did not answer the question you were asked. Moreover, you may not realize that the target question was difficult, because an intuitive answer to it came readily to mind.",
+   "noktalar": [
+    "The heuristic answer is translated onto the target question's scale through intensity matching",
+    "Intensity of feeling about dolphins → a matching contribution amount",
+    "System 2 can reject or correct the heuristic answer",
+    "A lazy System 2 often endorses it without much scrutiny",
+    "We do not notice that we did not answer the question asked, or even that it was hard"
+   ]
+  },
+  {
+   "baslik": "The 3-D heuristic: three men in a corridor",
+   "metin": "Figure 9 in the book depicts three men walking along a corridor drawn in perspective. The question is whether, as printed on the page, the man on the right is bigger than the man on the left. The answer seems obvious at once: yes, the one on the right is bigger. Yet a ruler shows that the two figures are exactly the same size. Our sense of their relative size is in the grip of a strong illusion, and the illusion is a clean example of substitution. Because the corridor is drawn in perspective, it seems to stretch away into the distance. Your visual system automatically treats the image as a three-dimensional scene rather than as ink on a flat page. Read in three dimensions, the man on the right is much farther away and therefore much bigger. For most people this three-dimensional impression is impossible to shake off. Only painters, illustrators and seasoned photographers have trained themselves to see the drawing as a flat object on paper. Everyone else substitutes: the compelling sense of size in 3-D decides the judgment of size in 2-D. The illusion comes from a 3-D heuristic. This is a genuine illusion, not a misreading of the question. You understood that you were being asked about the printed figures; experiments show that if you were asked to estimate their size, you would answer in inches rather than feet. The question did not confuse you; rather, you were swayed by the answer to a question nobody asked: how tall are these three men? The key move of the heuristic, putting three-dimensional size in place of two-dimensional size, took place automatically. The drawing contains depth cues that invite a 3-D reading. Those cues have nothing to do with the task of judging the size of the figures on the page, and you ought to have disregarded them, but you could not. The bias that goes with this heuristic is that things that seem farther away also seem bigger on the page. A judgment built on substitution is bound to be biased in predictable ways; here the substitution happens so deep inside perception that there is no way to prevent it.",
+   "noktalar": [
+    "The figure on the right looks bigger, but measured, the figures are the same size",
+    "The perceptual system automatically interprets the drawing as a 3-D scene",
+    "Only artists and photographers can see the drawing as a flat object",
+    "The question is not misunderstood; an unasked question (“how tall are the people?”) has an influence",
+    "Bias: objects that appear distant also look bigger on the page"
+   ]
+  },
+  {
+   "baslik": "The mood heuristic for happiness: how many dates?",
+   "metin": "One of the clearest examples of substitution comes from a questionnaire given to German students. Among its items were these two: “How happy are you these days?” and “How many dates did you have last month?” The researchers wanted to know whether the two answers were related, that is, whether students who dated often would describe themselves as happier than students who dated less. Surprisingly, they did not: the two answers were essentially uncorrelated. Clearly, when the students were asked how happy they were, dating was not the first thing on their minds. A second group answered the same questions in the opposite order, dating first and happiness second. Now the picture changed completely: the number of dates and reported happiness were about as strongly correlated as two psychological measures ever are. The explanation is straightforward and illustrates substitution well. Dating was not central to these students' lives (in the first version, happiness and dating were unrelated), yet being asked to think about their love lives clearly stirred their feelings. Students with many dates were reminded of something that made them happy; students with none were reminded of loneliness and rejection. That feeling, called up by the dating question, was still present when the general happiness question arrived. The psychology is just like that of the size illusion in Figure 9: judging “happiness these days” is neither natural nor easy, and answering it well takes real thought. Students who had just been asked about dating did not need to think much, because they already had an answer to a related question in mind: how happy they were with their romantic life. They answered the question they had an answer for in place of the one they had been asked.",
+   "noktalar": [
+    "Happiness asked first, then dating: correlation ~zero",
+    "Dating asked first, then happiness: correlation very high",
+    "The dating question arouses an emotion, which carries over to the happiness question",
+    "“Happiness these days” is a difficult assessment",
+    "The question with a ready answer (love life) replaces the question asked"
+   ]
+  },
+  {
+   "baslik": "Are the students confused? WYSIATI and current mood",
+   "metin": "As with the size illusion, we can ask whether the students were confused. Did they really take the question they were asked and the one they answered to mean the same thing? Certainly not. The students had not lost, even briefly, the ability to tell their love life apart from their life as a whole. Asked about the two ideas, they would say they differ. But nobody asked them whether the ideas differ; they were asked how happy they were, and System 1 had an answer ready. Dating is not the only case. The same thing happens when a question about the students' relationship with their parents, or about their money situation, comes right before the general happiness question. Either way, how satisfied they feel in that particular area dominates what they report about their happiness. Any emotionally charged question that shifts a person's mood will do the same. WYSIATI: when people judge their own happiness, their present mood takes up a very large part of the picture.",
+   "noktalar": [
+    "The students are not confusing the two concepts; the question asked was different",
+    "System 1 had a ready answer",
+    "A question about relations with parents or finances has the same effect",
+    "Any emotional question that changes mood affects the happiness answer",
+    "WYSIATI: current mood looms very large in evaluating happiness"
+   ]
+  },
+  {
+   "baslik": "The affect heuristic: Slovic",
+   "metin": "The way conclusions outrank arguments is clearest when emotions are involved. The psychologist Paul Slovic proposed an affect heuristic, in which what people like and dislike shapes what they believe about the world. Your political leanings decide which arguments strike you as convincing. If you favor the current health policy, you will believe that it brings large benefits and that its costs are easier to bear than those of the alternatives. If you take a hawkish line toward other countries, you will tend to see them as fairly weak and likely to give way to your country's wishes; if you are a dove, you will tend to see them as strong and hard to push around. How you feel about things like irradiated food, red meat, nuclear power, tattoos or motorcycles steers your beliefs about their risks and benefits. If you dislike any of them, you will probably judge the risks to be high and the benefits slight. That conclusions come first does not mean your mind is sealed shut or that your views cannot be moved by information and sound reasoning. If you find out that something you dislike is less risky than you had thought, your beliefs, and even your feelings about it, may shift at least somewhat. But news that the risk is low will also make the benefits look better to you, even though the information said nothing at all about benefits.",
+   "noktalar": [
+    "Slovic: our likes and dislikes determine our beliefs",
+    "You see the benefits of a policy you like as large and its costs as small",
+    "A hawk sees the other side as weak, a dove as strong",
+    "You see the risk of something you dislike (nuclear power, tattoos, motorcycles) as high and its benefit as low",
+    "Information about low risk also makes unmentioned benefits look better"
+   ]
+  },
+  {
+   "baslik": "Another face of System 2: an apologist, not a critic",
+   "metin": "This reveals a new aspect of System 2's “personality.” So far Kahneman has mostly portrayed it as a fairly compliant monitor that gives System 1 a lot of freedom. He has also shown System 2 at work in deliberate memory search, demanding calculations, comparisons, planning and choosing. In the bat-and-ball puzzle and many other examples of the two systems interacting, System 2 seemed to have the final say: it could resist System 1's suggestions, slow things down and insist on logical analysis. Criticizing oneself is another of its jobs. Where attitudes are concerned, however, System 2 acts less as a critic of System 1's feelings than as their defender (an apologist): it endorses rather than enforces. When it searches for information and arguments, it mostly looks for material that fits what is already believed, not for material that would put those beliefs to the test. An active System 1 that hunts for coherence proposes answers to a System 2 that asks little of them.",
+   "noktalar": [
+    "System 2 is normally a monitor: computation, comparison, planning, self-criticism",
+    "When attitudes are involved, System 2 becomes an apologist for emotions",
+    "An endorser, not an enforcer",
+    "The search for information is done to support existing beliefs, not to test them",
+    "A coherence-seeking System 1 suggests, an undemanding System 2 accepts"
+   ]
+  },
+  {
+   "baslik": "Characteristics of System 1 (1): from impressions to biases",
+   "metin": "Kahneman closes Part 1 with a summary list of the features and activities he has attributed to System 1. Each sentence written as if System 1 were acting replaces a more precise but clumsier statement saying that some mental event happens automatically and fast. The aim is to give you an intuitive sense of the “personality” of this fictional System 1, so that, as with any character you know well, you can guess what it would do in various situations, and usually guess right. The first part of the list, as summarized in the lesson, says that System 1: produces impressions, feelings and inclinations, which turn into beliefs, attitudes and intentions once System 2 endorses them; works automatically and quickly, with little or no effort and with no sense of deliberate control; can be set up by System 2 to call on attention when it spots a certain pattern (search); after enough training, carries out skilled responses and produces skilled intuitions; builds a coherent pattern of active ideas in associative memory; ties the feeling of cognitive ease to illusions of truth, to pleasant feelings and to lowered vigilance; tells the surprising apart from the normal; infers and invents causes and intentions; overlooks ambiguity and pushes doubt aside; leans toward believing and confirming; exaggerates emotional consistency (the halo effect); and concentrates on the evidence at hand while ignoring evidence that is missing (WYSIATI).",
+   "noktalar": [
+    "Generates impressions, feelings, inclinations; endorsed by System 2, they become beliefs, attitudes, intentions",
+    "Automatic, fast, effortless; can be programmed by System 2 to search",
+    "With training it produces skilled responses and intuitions",
+    "Links ease to illusions of truth, pleasant feelings and low vigilance",
+    "Distinguishes surprise; invents causes and intentions; neglects ambiguity",
+    "Biased to believe, the halo effect, WYSIATI"
+   ]
+  },
+  {
+   "baslik": "Characteristics of System 1 (2): from judgment to prospect theory",
+   "metin": "The rest of the list, as the lesson summarizes it, says that System 1: produces a limited set of basic assessments; represents sets through norms and prototypes rather than adding them up; matches intensities across different scales (for example, size to loudness); computes more than it was asked to (the mental shotgun); and sometimes answers an easier question in place of a hard one (heuristics). The final five entries carry an asterisk, marking features that the book takes up later, mainly in connection with prospect theory: it reacts more to changes than to states (prospect theory); it gives too much weight to low probabilities; its sensitivity to quantity diminishes (psychophysics); it reacts more strongly to losses than to gains (loss aversion); and it frames decisions narrowly, each one in isolation. The chapter's “Speaking of” sentences also supply practical checks for catching substitution: “Do we still remember the question we are trying to answer? Or have we substituted an easier one?” and “The question we face is whether this candidate can succeed. The question we seem to answer is whether she interviews well. Let’s not substitute.”",
+   "noktalar": [
+    "A limited set of basic assessments; represents sets by norms and prototypes",
+    "Matches intensities across scales; computes more than intended",
+    "Substitutes an easy question for a hard one (heuristics)",
+    "Starred items: sensitivity to change, overweighting low probabilities, diminishing sensitivity",
+    "Starred items: loss aversion, narrow framing"
+   ]
+  }
+ ],
+ "puf": [
+  "In an important decision, write the question on paper and check whether your answer really belongs to that question or to an easier one.",
+  "When evaluating a candidate, answer “Did they do well in the interview?” and “Will they succeed in this job?” separately.",
+  "When estimating a company's future value, do not rely solely on last year's performance; ask, “Is this heuristic good enough? What other information do we need?”",
+  "When you ask yourself “Am I satisfied with my life?”, remember that your answer is influenced by your mood at that moment; do not make important decisions after a bad day.",
+  "When designing a survey or customer research, remember that the order of questions can change the answers (the dating–happiness experiment).",
+  "When you love a project, notice the tendency to see its costs as low and its benefits as high; ask someone independent for a cost estimate.",
+  "When assessing the risk of something you dislike (e.g., a technology, an investment instrument), check risk and benefit information from separate sources.",
+  "Know that quick figures for a donation or a penalty come from the intensity of your feeling about the issue; calculate the figure with reasons as well.",
+  "When researching to support your own view, search with equal effort for the strongest arguments on the other side; otherwise System 2 becomes merely an apologist.",
+  "If you have an immediate answer to a hard question, remember that the answer coming easily does not mean the question is easy.",
+  "Remember that perspective and depth cues in a chart or presentation can distort the perception of size; measure if necessary."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A hiring panel is discussing whether a candidate will succeed in the job. Most of the conversation is about how articulate and likable the candidate was in the interview.",
+   "soru": "Based on the chapter's “Speaking of” sentences, which warning would be appropriate?",
+   "secenekler": [
+    "“A candidate who does well in the interview will surely succeed in the job; let's move on.”",
+    "“The question is success in the job; we're answering interview performance.”",
+    "“The candidate being likable is sufficient evidence on its own.”",
+    "“Interview performance and job success are two names for the same question.”"
+   ],
+   "aciklama": "The sentence from the book: “The question we face is whether this candidate can succeed. The question we seem to answer is whether she interviews well. Let’s not substitute.”"
+  },
+  {
+   "durum": "Estimating a company's value five years from now, an analyst looks only at last year's very strong profit and assigns a high value.",
+   "soru": "Which critical question does Kahneman suggest?",
+   "secenekler": [
+    "“Since last year's profit is a sure indicator of future value, the estimate is right.”",
+    "“If profit is high, it's natural for us to like the company, and that raises the value.”",
+    "“We're using last year as a heuristic; is it good enough, what else do we need?”",
+    "“Since a five-year forecast is impossible, we shouldn't make any estimate at all.”"
+   ],
+   "aciklama": "The sentence from the book: “We are using last year’s performance as a heuristic to predict the value of the firm several years from now. Is this heuristic good enough? What other information do we need?”"
+  },
+  {
+   "durum": "A customer satisfaction survey first asks “Was the delivery of your last order late?” and immediately afterward asks “How satisfied are you with our brand overall?” Overall satisfaction scores come out unexpectedly low.",
+   "soru": "Based on the German students experiment, what is the most likely explanation?",
+   "secenekler": [
+    "Customers are genuinely not satisfied with the brand at all, overall",
+    "Customers did not read the questions carefully",
+    "Long surveys always produce low scores",
+    "The emotion aroused by the first question carried over to the general one"
+   ],
+   "aciklama": "When dating was asked first and happiness second, the correlation rose very high. The first question arouses a feeling about a specific domain; because the general assessment is hard, that ready feeling takes the place of the answer."
+  },
+  {
+   "durum": "A friend of yours strongly dislikes nuclear power. A new report tells her that the risk of nuclear power plants is much lower than she thought. Although the report says nothing about benefits, she now starts to see the benefits as greater too.",
+   "soru": "Which concept explains this change?",
+   "secenekler": [
+    "The affect heuristic: risk and benefit are tied to feeling together",
+    "Mere exposure: the report was liked because it was repeated many times",
+    "The halo effect: the author of the report was likable",
+    "Base-rate neglect: the statistics were ignored"
+   ],
+   "aciklama": "According to Slovic's affect heuristic, likes determine beliefs about risk and benefit together. Information about low risk also changes the view of benefits for the better, even if nothing is said about them."
+  },
+  {
+   "durum": "An association asks donors, “How much would you donate to save endangered sea turtles?” Donors name a figure immediately, without any calculation.",
+   "soru": "According to the book, how is this quick figure formed?",
+   "secenekler": [
+    "The turtle population and rescue cost are calculated deliberately",
+    "The intensity of the feeling is translated into a matching donation amount",
+    "The figure is chosen at random and is based on nothing",
+    "Donors first research donations made for other species"
+   ],
+   "aciklama": "As in Table 1, the heuristic question (how much emotion do I feel?) is answered in place of the target question (how much to donate?); intensity matching translates that feeling into an amount of money."
+  },
+  {
+   "durum": "A policy adviser holds a very tough (hawkish) attitude toward a country. He interprets every new report on that country's military strength as “they're actually weak.”",
+   "soru": "According to the chapter, what role of System 2 does this show?",
+   "secenekler": [
+    "System 2 working as a neutral critic",
+    "System 2 being completely switched off",
+    "System 2 acting as an apologist and endorser of emotions",
+    "System 2 always rejecting System 1's suggestions"
+   ],
+   "aciklama": "When attitudes are involved, System 2 is an apologist rather than a critic of System 1's emotions; the search for information is done to find information consistent with existing beliefs, not to test them."
+  },
+  {
+   "durum": "A presentation uses a 3-D bar chart drawn in perspective. The bar at the back looks much bigger to viewers, even though it actually has the same value as the one in front.",
+   "soru": "Which concept explains this illusion?",
+   "secenekler": [
+    "The halo effect: the credibility of the presenter",
+    "Intensity matching: the darkness of the color is translated into perceived size",
+    "Mere exposure: the background is seen for longer",
+    "The 3-D heuristic: the three-dimensional impression replaces the flat judgment"
+   ],
+   "aciklama": "As in Figure 9, depth cues are irrelevant to the task, but the perceptual system interprets the picture in 3-D; objects that appear distant also look bigger on the page."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, what is the normal state of our mind?",
+   "secenekler": [
+    "Being stumped and not knowing what to say on most questions",
+    "Having an intuitive opinion about almost everything",
+    "Deliberately analyzing every question",
+    "Having opinions only on subjects one is an expert in"
+   ],
+   "aciklama": "Moments when we are speechless (like 17 × 24) are rare; normally we have intuitive opinions about almost everything we encounter."
+  },
+  {
+   "soru": "What is the “target question”?",
+   "secenekler": [
+    "The easier question answered in its place",
+    "Any question someone else asks you",
+    "The assessment you intend to produce",
+    "A test question whose answer is known"
+   ],
+   "aciklama": "The target question is the assessment you want to produce; the heuristic question is the simpler question you answer instead."
+  },
+  {
+   "soru": "According to the book, the word “heuristic” comes from the same root as which word?",
+   "secenekler": [
+    "Hero",
+    "Euphoria",
+    "Hermeneutic",
+    "Eureka"
+   ],
+   "aciklama": "Heuristic comes from the same root as “eureka” (I have found it); it means a simple procedure that yields adequate but imperfect answers to hard questions."
+  },
+  {
+   "soru": "According to Kahneman and Tversky, what do people do when asked to judge probability?",
+   "secenekler": [
+    "They judge something else and think they have judged probability",
+    "They carefully calculate the probability with mathematical formulas",
+    "They refuse to make a judgment",
+    "They consult experts"
+   ],
+   "aciklama": "Without knowing exactly what probability is, they simplify this impossible task: they actually judge something else and believe they have judged probability."
+  },
+  {
+   "soru": "What is the difference between Pólya's heuristics and the heuristics Kahneman discusses?",
+   "secenekler": [
+    "Both work entirely unconsciously and automatically",
+    "Pólya's are deliberate strategies; Kahneman's are not chosen",
+    "Pólya's are used only in statistics",
+    "Kahneman's are deliberately taught in schools"
+   ],
+   "aciklama": "Pólya's advice to “find an easier problem” is a deliberate strategy; Kahneman's heuristics are the result of the mental shotgun, that is, of imprecise control."
+  },
+  {
+   "soru": "In Table 1, which heuristic question takes the place of “How happy are you with your life these days?”",
+   "secenekler": [
+    "How happy was I last year?",
+    "How happy are my friends?",
+    "What is my mood right now?",
+    "How much money do I have?"
+   ],
+   "aciklama": "According to Table 1, “What is my mood right now?” is answered in place of the question about happiness with life."
+  },
+  {
+   "soru": "In Table 1, which question is answered in place of “How popular will the president be six months from now?”",
+   "secenekler": [
+    "How will the economy be six months from now?",
+    "How much do I like the president?",
+    "How strong are the president's rivals?",
+    "How popular is the president right now?"
+   ],
+   "aciklama": "Instead of future popularity, the president's current standing comes easily to mind and is used as the answer."
+  },
+  {
+   "soru": "In Table 1, what heuristic question replaces “How should financial advisers who prey on the elderly be punished?”",
+   "secenekler": [
+    "How much anger do I feel toward financial predators?",
+    "What are the standard sentences for similar crimes?",
+    "How many people did these advisers defraud?",
+    "What does the law prescribe for this crime?"
+   ],
+   "aciklama": "Instead of the punishment question, the intensity of the anger felt is answered; it is then translated into a severity of punishment through intensity matching."
+  },
+  {
+   "soru": "How is the feeling about dying dolphins translated into a contribution amount?",
+   "secenekler": [
+    "Through a deliberate cost calculation",
+    "Through intensity matching",
+    "By imitating the contributions others make",
+    "Through the availability heuristic"
+   ],
+   "aciklama": "Both feelings and contribution amounts are intensity scales; the dollar amount that comes to mind is the one that matches the intensity of the feeling."
+  },
+  {
+   "soru": "In Figure 9, what is true about the size of the three figures on the page?",
+   "secenekler": [
+    "The figure on the right is the largest on the page",
+    "The figure on the left is the largest on the page",
+    "The figures on the right and left are the same size on the page",
+    "The middle figure is twice the size of the others"
+   ],
+   "aciklama": "Measured with a ruler, the figures are exactly the same size; because of perspective, the one on the right looks bigger."
+  },
+  {
+   "soru": "According to Kahneman, which statement about understanding the question in the 3-D illusion is correct?",
+   "secenekler": [
+    "People think the question is about real-world sizes",
+    "The illusion appears only when the question is misunderstood",
+    "People estimate the size of the figures in feet",
+    "The question is understood, but the answer to an unasked question has an influence"
+   ],
+   "aciklama": "It is a true illusion: you understand the question (your estimate would be in inches), but you are influenced by the answer to the unasked question “How tall are the three people?”"
+  },
+  {
+   "soru": "According to the book, who has developed the skill of seeing the drawing as a flat object on the page?",
+   "secenekler": [
+    "Artists and photographers",
+    "Mathematicians and civil engineers",
+    "Psychologists and neurologists",
+    "Architects and urban planners"
+   ],
+   "aciklama": "Only visual artists and experienced photographers have developed this skill; for the rest of us, the 3-D impression replaces the 2-D judgment."
+  },
+  {
+   "soru": "In the German student survey, what was the correlation between the two answers when the happiness question was asked before the dating question?",
+   "secenekler": [
+    "Very high",
+    "About zero",
+    "Moderately positive",
+    "Strongly negative"
+   ],
+   "aciklama": "When happiness was asked first, the correlation was about zero; when the order was reversed, it approached the highest levels seen in psychological measurement."
+  },
+  {
+   "soru": "When the dating question was asked first, what influenced the happiness answers?",
+   "secenekler": [
+    "Students thinking dating and happiness are exactly the same concept",
+    "Students filling in the survey incorrectly",
+    "The emotion aroused by the dating question remaining in mind",
+    "The happiness question being worded more clearly"
+   ],
+   "aciklama": "The students were not confusing the concepts; the emotion aroused by the dating question was on their minds and was used as a ready answer in place of the hard happiness question."
+  },
+  {
+   "soru": "Which questions, asked before the general happiness question, also produce the same effect?",
+   "secenekler": [
+    "The weather and traffic congestion",
+    "The number of books read last month",
+    "Favorite food and color",
+    "Relations with parents, or money"
+   ],
+   "aciklama": "A question about relations with parents or one's finances also makes satisfaction in that domain dominate the happiness report; any emotional question that changes mood has the same effect."
+  },
+  {
+   "soru": "According to Paul Slovic's affect heuristic, if you dislike something, what are you likely to believe?",
+   "secenekler": [
+    "That its risk is high and its benefit negligible",
+    "That its risk is low and its benefit high",
+    "That both its risk and its benefit are high",
+    "That its risk and benefit cannot be measured"
+   ],
+   "aciklama": "Feelings about things like irradiated food, nuclear power, tattoos or motorcycles drive beliefs about risk and benefit together."
+  },
+  {
+   "soru": "According to the book, what is someone with a hawkish attitude inclined to think about other nations?",
+   "secenekler": [
+    "That they are strong and will not be easily coerced",
+    "That they are relatively weak and will submit",
+    "That they are completely neutral",
+    "That they are economically more developed"
+   ],
+   "aciklama": "Hawks see the other side as weak and likely to submit, doves as strong and not easily coerced; emotional attitude determines belief."
+  },
+  {
+   "soru": "How does System 2 behave when attitudes are involved?",
+   "secenekler": [
+    "As a harsh critic of emotions",
+    "As a completely neutral referee",
+    "As an apologist and endorser of emotions",
+    "As an enforcer that always overrides System 1"
+   ],
+   "aciklama": "Here System 2 is an apologist, not a critic; an endorser, not an enforcer."
+  },
+  {
+   "soru": "In the “Characteristics of System 1” list, what are the items marked with an asterisk about?",
+   "secenekler": [
+    "Features that belong to System 2",
+    "Old features that Kahneman now considers invalid",
+    "Features found only in experts",
+    "Prospect theory features to be covered in later parts"
+   ],
+   "aciklama": "The starred items (sensitivity to change, overweighting of low probabilities, diminishing sensitivity, loss aversion, narrow framing) are covered in later parts of the book."
+  },
+  {
+   "soru": "Which of the following appears in the “Characteristics of System 1” list?",
+   "secenekler": [
+    "Represents sets by prototypes and does not sum them",
+    "Performs complex, multi-step calculations by following rules",
+    "Compares several topics at the same time",
+    "Deliberately maintains doubt and uncertainty"
+   ],
+   "aciklama": "The list says that System 1 represents sets by norms and prototypes and does not integrate them; following rules, multiple comparison and doubt are the work of System 2."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Substitution",
+   "arka": "When no quick answer to a hard question is found, System 1 answers a related, easier question."
+  },
+  {
+   "on": "Target question and heuristic question",
+   "arka": "Target question: the assessment you want to produce. Heuristic question: the simpler question you answer instead."
+  },
+  {
+   "on": "Heuristic (technical definition)",
+   "arka": "A simple procedure that finds adequate but often imperfect answers to hard questions; same root as “eureka.”"
+  },
+  {
+   "on": "How is probability judged?",
+   "arka": "Instead of probability, people judge something else and believe they have judged probability (the core of the heuristics and biases approach)."
+  },
+  {
+   "on": "Pólya's heuristic",
+   "arka": "“If you can’t solve a problem, then there is an easier problem you can solve: find it.” A deliberate System 2 strategy."
+  },
+  {
+   "on": "Table 1: saving a species",
+   "arka": "Instead of “How much would you contribute?”: “How much emotion do I feel when I think of dying dolphins?”"
+  },
+  {
+   "on": "Table 1: happiness",
+   "arka": "Instead of “How happy are you with your life these days?”: “What is my mood right now?”"
+  },
+  {
+   "on": "Table 1: the president",
+   "arka": "Instead of “How popular will the president be six months from now?”: “How popular is the president right now?”"
+  },
+  {
+   "on": "Table 1: financial swindlers",
+   "arka": "Instead of “How should they be punished?”: “How much anger do I feel when I think of financial predators?”"
+  },
+  {
+   "on": "Table 1: the candidate",
+   "arka": "Instead of “How far will she go in politics?”: “Does she look like a political winner?”"
+  },
+  {
+   "on": "Fitting the answer",
+   "arka": "The heuristic answer is translated onto the target question's scale (dollars, punishment, success) through intensity matching."
+  },
+  {
+   "on": "The 3-D heuristic (Figure 9)",
+   "arka": "The figures in the corridor are the same size on the page, but the one on the right looks bigger; the 3-D impression of size replaces the 2-D judgment."
+  },
+  {
+   "on": "A true illusion, not a misunderstanding",
+   "arka": "The question is understood (the estimate would be in inches), but the answer to the unasked question “how tall are the people?” has an influence."
+  },
+  {
+   "on": "The dating–happiness experiment",
+   "arka": "Happiness asked first: correlation ~0; dating asked first: very high. The emotion aroused replaces the happiness answer."
+  },
+  {
+   "on": "WYSIATI and happiness",
+   "arka": "When people evaluate their happiness, their current mood looms very large."
+  },
+  {
+   "on": "The affect heuristic (Slovic)",
+   "arka": "Our likes and dislikes determine our beliefs about the world, especially judgments of risk and benefit."
+  },
+  {
+   "on": "Hawk and dove",
+   "arka": "A hawk sees other nations as weak and likely to submit; a dove sees them as strong and not easily coerced."
+  },
+  {
+   "on": "The side effect of low-risk information",
+   "arka": "Learning that an activity's risk is low also makes its unmentioned benefits look better."
+  },
+  {
+   "on": "The apologist System 2",
+   "arka": "With attitudes, System 2 is an apologist rather than a critic; an endorser rather than an enforcer."
+  },
+  {
+   "on": "Characteristics of System 1 (selection)",
+   "arka": "Generates impressions, works automatically, builds coherence, distinguishes surprise, invents causes, suppresses doubt, the halo effect, WYSIATI, representation by prototype, intensity matching, the mental shotgun, substitution."
+  },
+  {
+   "on": "The starred characteristics",
+   "arka": "Sensitivity to changes, overweighting low probabilities, diminishing sensitivity to quantity, loss aversion, narrow framing (in later parts)."
+  },
+  {
+   "on": "Saying: “Do we still remember the question we are trying to answer? Or have we substituted an easier one?”",
+   "arka": "The basic check question for catching substitution."
+  },
+  {
+   "on": "Saying: “The question we face is whether this candidate can succeed. The question we seem to answer is whether she interviews well. Let’s not substitute.”",
+   "arka": "Interview performance and job success are different questions."
+  },
+  {
+   "on": "Saying: “He likes the project, so he thinks its costs are low and its benefits are high. Nice example of the affect heuristic.”",
+   "arka": "Liking distorts judgments of risk and benefit together."
+  },
+  {
+   "on": "Saying: “We are using last year’s performance as a heuristic to predict the value of the firm several years from now. Is this heuristic good enough?”",
+   "arka": "Notice the heuristic and ask what other information is needed."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "As printed on the page, how does the figure on the right compare with the one on the left?",
+   "secenekler": [
+    "It is exactly the same size",
+    "It is slightly larger",
+    "It is about twice as large",
+    "It is slightly smaller"
+   ],
+   "aciklama": "Measured with a ruler, the figures are the same size. The perceptual system interprets the drawing in 3-D; the figure on the right, which appears farther away, is perceived as larger. This is the 3-D heuristic, an example of substitution."
+  },
+  {
+   "soru": "In this drawing, what makes the figure on the right look larger?",
+   "secenekler": [
+    "The figure being drawn in a darker color",
+    "The perspective of the corridor and the depth cues",
+    "The bag on the figure's back being bigger than the others'",
+    "The figure standing in front of the others"
+   ],
+   "aciklama": "The corridor drawn in perspective provides depth cues; in the 3-D interpretation the person on the right is both farther away and larger. These cues are irrelevant to the task but cannot be ignored."
+  }
+ ]
+}

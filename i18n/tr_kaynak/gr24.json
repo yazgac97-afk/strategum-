@@ -1,0 +1,557 @@
+{
+ "id": "gr24",
+ "kitap": "greene",
+ "bolum": "Kısım 1 — Baştan Çıkarıcı Karakter",
+ "baslik": "Baştan Çıkarıcının Kurbanları II: Tip 10–18",
+ "alt": "Profesör'den Akışkan Cinsiyet'e: dokuz tip, eksiklikleri ve bu eksikliklerin nasıl sömürülebileceğine karşı uyanıklık",
+ "ozet": "Kurban tiplerinin ikinci yarısı: Profesör, Güzel, Yaşlanan Bebek, Kurtarıcı, Hovarda, Put Tapan, Duyu Düşkünü, Yalnız Lider ve Akışkan Cinsiyet. Her ders tipin eksikliğini, kitaba göre nasıl tanındığını ve kitabın önerdiği yaklaşımı anlatır; zayıflığı abartma, acı-şefkat döngüsü, düşük özsaygıyı kullanma gibi manipülatif önerileri ise mekanizmasıyla birlikte, fark etme ve korunma çerçevesinde aktarır.",
+ "dersler": [
+  {
+   "baslik": "Tip 10 — Profesör (The Professor)",
+   "metin": "Kitaba göre bu tipler karşılarına çıkan her şeyi analiz etme ve eleştirme tuzağından çıkamaz; zihinleri aşırı gelişmiş ve aşırı uyarılmıştır. Aşktan ya da cinsellikten söz ederken bile büyük bir düşünce ve analizle konuşurlar. Zihinlerini bedenleri pahasına geliştirdikleri için birçoğu kendini fiziksel olarak aşağı hisseder ve bunu başkalarına zihinsel üstünlük taslayarak telafi eder. Konuşmaları çoğu zaman alaycı ya da ironiktir; ne demek istediklerini tam anlamazsın ama sana tepeden baktıklarını sezersin. Zihinsel hapishanelerinden kaçmak, analizsiz saf bir fizikselliğe ulaşmak isterler ama bunu kendi başlarına yapamazlar. Bazen başka Profesörlerle ya da aşağı görebilecekleri insanlarla ilişki kurarlar; Greene'e göre derinde güçlü fiziksel varlığı olan biri, örneğin bir Çapkın ya da Siren tarafından alt edilmeyi özlerler. Kitap, entelektüel güçlerinin altında kemiren güvensizlikler olduğunu, onlara bir Don Juan ya da Siren gibi hissettirmenin onları “kölen” yapacağını, kendinde entelektüel eğilimler varsa bunları gizlemeyi ve onların zihinsel üstünlük duygusunu korumalarına izin vermeyi önerir; çoğunda mazoşist bir eğilim olduğunu da iddia eder. Eleştirel not: “kölen olur”, “kontrol sende” gibi ifadeler ilişkiyi bir güç oyunu olarak kurar. Kendini tanıma açısından ders daha değerlidir: her şeyi analiz eden biri, bedenini ve duyularını ihmal ettiğinde bu boşluğu sağlıklı yollarla (spor, dans, doğa) doldurabilir; böylece onu ustaca “dolduran” birine bağımlı olmaz.",
+   "noktalar": [
+    "Her şeyi analiz eder ve eleştirir; zihin aşırı gelişmiş",
+    "Fiziksel aşağılık hissini zihinsel üstünlükle telafi eder",
+    "Alaycı/ironik konuşma, tepeden bakış",
+    "Kitaba göre derinde fiziksel varlığı güçlü biri tarafından alt edilmeyi özler",
+    "“Kölen olur” dili bir güç oyunudur; sağlıklısı bedeni kendin ihmal etmemek"
+   ]
+  },
+  {
+   "baslik": "Tip 11 — Güzel (The Beauty)",
+   "metin": "Kitaba göre Güzel hayatın erken döneminden itibaren başkalarının bakışları altındadır. İnsanların ona bakma arzusu gücünün kaynağıdır ama aynı zamanda büyük bir mutsuzluğun da: güçlerinin azaldığından, artık dikkat çekmediğinden sürekli endişelenir. Kendine dürüst olursa yalnızca görünüşü için tapılmanın tekdüze, tatminsiz ve yalnız olduğunu da sezer. Birçok erkek güzellikten çekinir ve ona uzaktan tapmayı tercih eder; yaklaşanlar ise çoğu zaman sohbet için yaklaşmaz. Güzel yalnızlıktan muzdariptir. Greene'e göre bu seduksiyonda en önemlisi, kimsenin takdir etmediği yanlarını onaylamaktır: zekâsı (genellikle sanıldığından yüksektir), becerileri, karakteri. Bedeni de övülmelidir, çünkü bu onun gücünü bildiği ve en çok dayandığı alandır; ama zihni ve ruhu da. Entelektüel uyarım onu şüphelerinden uzaklaştırır. Hep bakıldığı için edilgen olma eğilimindedir; altında çoğu zaman bir hayal kırıklığı yatar: daha aktif olmak, biraz da kendisi kovalamak ister. Kitap burada biraz cilve, yani arada soğuk davranıp onu peşinden gelmeye davet etmeyi önerir; tek dezavantajı, birçok güvensizliğinin sürekli ilgi ve özen gerektirmesidir. Kitap bu tipi “bağımlı hâle gelecek” biri olarak anlatır; sağlıklı okuması ise şudur: birini yalnızca görünüşü için değil zihni ve karakteri için gerçekten görmek, her ilişkide değerli bir şeydir; bunu bağımlılık yaratma aracı olarak kullanmak ise değildir.",
+   "noktalar": [
+    "Sürekli bakılmak: hem güç hem endişe kaynağı",
+    "Yalnızca görünüş için tapılmak tekdüze ve yalnız",
+    "Güzel yalnızlıktan muzdariptir (erkekler ya çekinir ya sohbet için yaklaşmaz)",
+    "Kitaba göre: zekâsını, becerilerini, karakterini onayla",
+    "Edilgenliğin altında aktif olma, kovalama isteği",
+    "Gerçekten görmek değerlidir; bağımlılık aracı yapmak değil"
+   ]
+  },
+  {
+   "baslik": "Tip 12 — Yaşlanan Bebek (The Aging Baby)",
+   "metin": "Kitaba göre bazı insanlar büyümeyi reddeder: belki ölümden ya da yaşlanmaktan korkarlar, belki çocukken yaşadıkları hayata tutkuyla bağlıdırlar. Sorumluluktan hoşlanmaz, her şeyi oyuna ve eğlenceye çevirmeye çalışırlar. Yirmili yaşlarında sevimli, otuzlarında ilginç olabilirler; ama kırklarına geldiklerinde etkileri azalmaya başlar. Sanılanın aksine bir Yaşlanan Bebek, başka bir Yaşlanan Bebekle birlikte olmak istemez; bu birliktelik oyun ve hafiflik şansını artıracak gibi görünse de rekabet istemezler, bir yetişkin figürü isterler. Greene'e göre bu tiple sorumlu, ağırbaşlı taraf olmaya hazır olmak gerekir: onun genç ruhunu sevdiğini göster (gerçekten seversen daha iyi), ona katıl ama hoşgörülü yetişkin kal; sorumlu olarak onu oynamakta özgür bırakırsın. Davranışlarını yargılamadan, eleştirmeden sevgi dolu yetişkini oynarsan güçlü bir bağ oluşur. Kitap uyarısı: Yaşlanan Bebekler bir süre eğlenceli olabilir ama tüm çocuklar gibi çoğu zaman güçlü biçimde narsisttirler; bu, ilişkiden alınabilecek hazzı sınırlar. Greene onları kısa süreli eğlenceler ya da bastırılmış ebeveynlik içgüdüleri için geçici bir çıkış olarak görmeyi önerir. Sağlıklı okuma: bir ilişkide sürekli “ebeveyn” rolüne itildiğini fark ediyorsan, bu dengesizliğin uzun vadede seni yorup yormadığını sormak gerekir.",
+   "noktalar": [
+    "Büyümeyi reddeder; sorumluluktan kaçar, her şeyi oyuna çevirir",
+    "20'lerde sevimli, 30'larda ilginç, 40'larda yıpratıcı",
+    "Başka bir Yaşlanan Bebek değil, yetişkin figürü ister",
+    "Kitaba göre: hoşgörülü, yargılamayan yetişkin ol",
+    "Uyarı: çoğu zaman narsisttirler; sürekli ebeveyn rolü yorar"
+   ]
+  },
+  {
+   "baslik": "Tip 13 — Kurtarıcı (The Rescuer)",
+   "metin": "Kitaba göre çoğumuz kırılgan ya da zayıf görünen insanlara çekiliriz; hüzünleri, hatta depresyonları bile çekici gelebilir. Bazı insanlar ise bunu çok daha ileri götürür ve yalnızca sorunları olan insanlara çekilir. Bu soylu görünebilir ama Kurtarıcıların genelde karmaşık güdüleri vardır: çoğu zaman hassas yaradılışlıdırlar ve gerçekten yardım etmek isterler; aynı zamanda başkalarının sorunlarını çözmek onlara hoşlandıkları bir güç verir, kendilerini üstün ve kontrolde hissettirir ve kendi sorunlarından dikkatlerini dağıtmanın mükemmel yoludur. Onları empatilerinden tanırsın: iyi dinler, seni açılıp konuşmaya teşvik ederler; geçmişlerinde de bağımlı ve sorunlu insanlarla ilişkiler görürsün. Kitap bu tipe karşı zayıflıkları abartmayı, kadınsa “tehlikedeki genç kız”, erkekse “bu sert dünyayla baş edemeyen oğlan” rolünü oynamayı, az sevgi görmüş, kötü ilişkiler yaşamış biri izlenimi vermeyi, sonra da ilişkiyi sürekli yeni ihtiyaç ve kırılganlıklarla beslemeyi önerir; “ahlaki kurtarılma” için de kötü biri olduğunu, sert ama sevgi dolu bir ele ihtiyaç duyduğunu ima etmeyi. Bu öneriler açıkça aldatmaya dayanır: birinin yardım etme isteğini sahte kırılganlıkla sömürmek, onu tükenmişliğe sürükleyen bir döngü kurar. Korunma açısından: kendinde Kurtarıcı eğilimi görüyorsan, sürekli kriz yaşayan birinin sende ne uyandırdığına ve yardımın karşılıklı olup olmadığına bak; sağlıklı destek, karşındakini bağımlı değil güçlü kılar.",
+   "noktalar": [
+    "Yalnızca sorunlu insanlara çekilir",
+    "Güdüler karışık: gerçek yardım isteği + güç ve kontrol + kendi sorunlarından kaçış",
+    "İşaret: güçlü empati, iyi dinleme, bağımlı insanlarla geçmiş",
+    "Kitabın “zayıflığı abart” önerisi aldatmadır",
+    "Korunma: yardım karşılıklı mı? Seni tüketiyor mu?"
+   ]
+  },
+  {
+   "baslik": "Tip 14 — Hovarda (The Roué)",
+   "metin": "Kitaba göre bu tipler iyi bir hayat sürmüş ve pek çok haz tatmıştır; hazcı hayatlarını finanse edecek paraları muhtemelen vardır ya da bir zamanlar vardı. Dışarıdan kinik ve bıkkın görünürler, ama dünya görmüşlükleri çoğu zaman bastırmaya çalıştıkları bir duygusallığı gizler. Hovardalar usta baştan çıkarıcılardır, ama onları kolayca baştan çıkarabilecek bir tip vardır: genç ve masum olan. Yaşlandıkça kayıp gençliklerini özler; çoktan kaybettikleri masumiyetin eksikliğini hissedip onu başkalarında arzulamaya başlarlar. Greene, bu tipe karşı genç olmanın ve en azından masumiyet görüntüsünü korumanın gerektiğini, dünyada ne kadar az deneyimin olduğunu, her şeyi hâlâ bir çocuk gibi gördüğünü öne çıkarmayı anlatır. Kitap onların ilerlemelerine direniyor görünmeyi, hatta onlardan hoşlanmıyor ya da onlara güvenmiyor gibi yapmayı önerir: direnen taraf olarak dinamiği kontrol edersin. Uzun süre bastırdıkları romantizm patladığında kontrolü kaybettikleri için derinden âşık olabilirler. Kitabın son uyarısı önemlidir: asla erken teslim olma ve gardını asla indirme, çünkü bu tipler tehlikeli olabilir. Korunma açısından okuma: yaşça ve deneyimce çok ileride olan birinin özellikle senin “masumiyetine” ilgi duyması, aradaki güç farkını hatırlatan bir işarettir; bu ilişkilerde kendi sınırlarını ve temponu korumak hayati önemdedir.",
+   "noktalar": [
+    "Çok haz tatmış; dışarıdan kinik, içte bastırılmış duygusallık",
+    "Zaafı: genç ve masum olan; kayıp gençliğini özler",
+    "Kitaba göre direnen taraf dinamiği kontrol eder",
+    "Bastırılmış romantizm patlayınca kontrolü kaybeder",
+    "Uyarı: bu tipler tehlikeli olabilir; gardını ve sınırını koru"
+   ]
+  },
+  {
+   "baslik": "Tip 15 — Put Tapan (The Idol Worshiper)",
+   "metin": "Herkes içinde bir eksiklik hisseder; kitaba göre Put Tapanların iç boşluğu çoğu insandan büyüktür. Kendilerinden tatmin olamadıkları için dünyada tapacak bir şey, iç boşluklarını dolduracak bir şey ararlar. Bu çoğu zaman manevi konulara ya da değerli bir davaya büyük ilgi biçimini alır; sözde yüce bir şeye odaklanarak kendi boşluklarından, kendilerinde sevmedikleri şeylerden dikkatlerini dağıtırlar. Kolay tanınırlar: enerjilerini bir davaya ya da dine akıtanlardır ve yıllar içinde bir tarikattan diğerine geçerler. Kitap bu tipe karşı onların tapınma nesnesi olmayı, bağlı oldukları davanın ya da dinin yerini almayı önerir: önce onların manevi ilgisini paylaşıyor görünmek, sonra yerine geçmek; kusurlarını gizlemek ya da onlara aziz parlaklığı vermek, onların kendilerinde görmek istedikleri nitelikleri yansıtmak, romantizmle dini iç içe akıtmak. Kitap iki noktaya dikkat çeker: aşırı aktif zihinleri onları şüpheci yapabilir ve fiziksel uyarım (dağ yürüyüşü, tekne gezisi, cinsellik) onları dağıtır; ikincisi, genelde özsaygıları düşüktür ve Greene bunu yükseltmeye çalışmamayı, “onlar sana tapmalı, sen onlara değil” demeyi önerir. Kısa vadede “yeterli” kurbanlardır ama bitmeyen arayışları sonunda yeni bir tapınma nesnesi aramalarına yol açar. Bu, açıkça manipülatif bir reçetedir: düşük özsaygıyı bilerek sürdürmek ve manevi arayışı taklit etmek, tarikat liderlerinin klasik yöntemidir. Korunma açısından: biri manevi ya da idealist arayışını aşırı yansıtıp seni kendine tapınmaya yönlendiriyorsa ve özsaygını güçlendirmek yerine onu küçük tutuyorsa, bu bir alarm işaretidir.",
+   "noktalar": [
+    "İç boşluk çok büyük; tapacak bir dava ya da din arar",
+    "İşaret: enerjisini davaya/dine akıtır, tarikattan tarikata geçer",
+    "Kitaba göre öneri: davanın yerini al, idealini yansıt",
+    "Aşırı aktif zihin şüphecilik getirir; düşük özsaygı",
+    "Özsaygıyı küçük tutma önerisi tarikat yöntemidir: alarm işareti"
+   ]
+  },
+  {
+   "baslik": "Tip 16 — Duyu Düşkünü (The Sensualist)",
+   "metin": "Kitaba göre bu tipleri belirleyen hazza düşkünlükleri değil, aşırı aktif duyularıdır. Bazen bu, görünüşlerinde, modaya, renge, stile ilgilerinde görülür. Bazen daha inceliklidir: çok hassas oldukları için çoğu zaman oldukça utangaçtırlar ve öne çıkmaktan, gösterişli olmaktan kaçınırlar. Onları çevrelerine ne kadar duyarlı olduklarından tanırsın: güneş ışığı almayan bir odaya dayanamazlar, bazı renkler onları depresif yapar, bazı kokular heyecanlandırır. Greene'e göre görme duyusu dışında duyusal deneyimi önemsizleştiren bir kültürde yaşarlar; Duyu Düşkünü'nün eksiği tam olarak tadını çıkarabileceği yeterince duyusal deneyimdir. Kitabın önerisi: duyularını hedefle, onları güzel yerlere götür, ayrıntıya dikkat et, gösteriyle sar ve bol fiziksel cazibe kullan; mümkün olduğunca çok duyuya hitap et. Kitap, Kleopatra'nın kronik bir Duyu Düşkünü olan Marcus Antonius üzerinde böyle çalıştığını, aynı taktiklerin tekrar tekrar kullanılabileceğini ama duyusal hitapların türünün biraz değiştirilmesi gerektiğini söyler. Kitap ayrıca hedefleri “dağınık ve zayıf” tutmaktan ve onları hayvanlar gibi renk ve kokuyla yemlemekten söz eder; bu dil, karşı tarafı karar veremez hâle getirmeyi amaçlar ve rızayla bağdaşmaz. Sağlıklı okuma: güzel bir mekân, iyi bir yemek, özenli bir ortam paylaşmak herkesin hoşuna gider; burada sınır, deneyimi birlikte keyif almak için mi yoksa karşındakinin muhakemesini bulandırmak için mi sunduğundur.",
+   "noktalar": [
+    "Belirleyici: aşırı aktif duyular (haz düşkünlüğü değil)",
+    "Hassas oldukları için çoğu zaman utangaçtır",
+    "İşaret: ışığa, renge, kokuya aşırı duyarlılık",
+    "Eksikliği: kültürün ihmal ettiği duyusal deneyim",
+    "Kleopatra ve Antonius örneği",
+    "“Dağınık ve zayıf tut” dili rızayla bağdaşmaz"
+   ]
+  },
+  {
+   "baslik": "Tip 17 — Yalnız Lider (The Lonely Leader)",
+   "metin": "Kitaba göre güçlü insanlar başkalarından pek farklı değildir, ama onlara farklı davranılır ve bu kişiliklerini derinden etkiler. Çevrelerindeki herkes dalkavukça davranır, bir hesabı vardır, onlardan bir şey ister. Bu onları şüpheci ve güvensiz, biraz da sert yapar; ama Greene'e göre görünüşe aldanmamak gerekir: Yalnız Liderler baştan çıkarılmayı, birinin yalnızlıklarını kırıp onları alt etmesini özler. Sorun şu ki çoğu insan denemeye cesaret edemeyecek kadar çekinir ya da onların gördüğü ve hor gördüğü yöntemleri, yani dalkavukluk ve cazibeyi kullanır. Kitap bu tiple eşit, hatta üstün gibi davranmayı, onlara hiç görmedikleri muameleyi yapmayı önerir: dolaysız olursan samimi görünür ve onları etkilersin, çünkü belki risk pahasına dürüst olacak kadar önemsiyorsundur (kitap güçlülere karşı açık sözlülüğün tehlikeli olabileceğini de not eder). Kitap ayrıca Yalnız Liderlerin “biraz acı verip ardından şefkat göstererek” duygusallaştırılabileceğini söyler; bu acı-şefkat döngüsü, bağımlılık yaratan ilişkilerin bilinen bir örüntüsüdür ve sağlıklı değildir. Greene'e göre bu en zor tiplerden biridir: hem şüphecidirler hem de zihinleri sorumluluklarla doludur, seduksiyon için az zihinsel alanları vardır; sabırla, zihinlerini yavaş yavaş seninle doldurman gerekir ve başarırsan yalnızlıkları yüzünden sana bağımlı hâle gelirler. Sağlıklı okuma: güç sahibi birine dürüst ve eşit davranmak gerçekten değerlidir; ama bunu yalnızlığını sömürmek için değil, gerçek bir bağ için yapmak gerekir.",
+   "noktalar": [
+    "Çevresi dalkavuk ve çıkarcı; bu onu şüpheci yapar",
+    "Kitaba göre yalnızlığının kırılmasını özler",
+    "Dalkavukluğu görür ve hor görür",
+    "Eşit davranmak, dolaysız dürüstlük etkiler (risklidir)",
+    "Acı-şefkat döngüsü önerisi sağlıklı değildir",
+    "En zor tiplerden: şüpheci ve zihni dolu; sabır gerekir"
+   ]
+  },
+  {
+   "baslik": "Tip 18 — Akışkan Cinsiyet (The Floating Gender)",
+   "metin": "Kitaba göre hepimizin karakterinde erillik ve dişilik bir arada bulunur, ama çoğumuz toplumsal olarak kabul gören yanı geliştirip sergilemeyi, diğerini bastırmayı öğreniriz. Akışkan Cinsiyet tipindekiler, cinsiyetlerin bu kadar keskin ayrılmasını bir yük olarak hisseder. Greene, onların bazen bastırılmış ya da gizli eşcinsel sanıldığını ama bunun bir yanlış anlama olduğunu yazar: heteroseksüel olabilirler, ama eril ve dişil yanları akış hâlindedir; bunu göstermek başkalarını rahatsız edebileceğinden bastırmayı, belki de bir uca giderek saklamayı öğrenirler. Aslında cinsiyetleriyle oynayabilmeyi, iki yanlarını da tam olarak ifade edebilmeyi çok isterler. Pek çok kişi bu tipe belli olmadan girer: bir kadının eril bir enerjisi, bir erkeğin gelişmiş bir estetik yanı olabilir. Kitap bariz işaretler aramamayı söyler, çünkü bu tipler çoğu zaman yeraltına çekilir ve bu yanlarını saklar; bu da onları güçlü bir seduksiyona açık kılar. Kitaba göre Akışkan Cinsiyet tipinin aradığı, belirsiz cinsiyetli bir başka kişi, yani karşı cinsten karşılığıdır: senin yanında rahatlayıp karakterlerinin bastırılmış yanını ifade edebileceklerini göstermek. Bu, kendi tipini baştan çıkarmanın en iyi olduğu tek durumdur: iki taraf da birbirinde bastırılmış arzuları uyandırır ve yargılanma korkusu olmadan her türlü cinsiyet kombinasyonunu keşfetme izni bulur. Kendin bu tipte değilsen kitap bu tipten uzak durmanı söyler; onları yalnızca baskılar ve daha fazla rahatsızlık yaratırsın. Sağlıklı okuma: birinin bastırdığı bir yanını güvenle ifade edebileceği, yargılanmadığı bir alan sunmak her ilişkinin değerli bir parçasıdır.",
+   "noktalar": [
+    "Herkeste erillik ve dişilik var; çoğumuz birini bastırırız",
+    "Bu tip cinsiyetlerin keskin ayrımını yük olarak hisseder",
+    "Kitaba göre eşcinsellikle karıştırılmamalı; yanları akış hâlinde",
+    "Bariz işaret arama; çoğu zaman saklanır",
+    "Kendi tipini baştan çıkarmanın işe yaradığı tek istisna",
+    "Bu tipte değilsen kitaba göre uzak dur"
+   ]
+  }
+ ],
+ "puf": [
+  "Her şeyi analiz ettiğini fark ettiğinde bedenine dön: spor, dans, yürüyüş. Kitaba göre Profesör tipinin boşluğu fiziksellik eksikliğidir; bu boşluğu kendin doldurursan onu ustaca “dolduran” birine bağımlı olmazsın.",
+  "Güzel bulduğun birine yalnızca görünüşünden söz etme; fikirlerini, becerilerini, karakterini gerçekten merak et.",
+  "Bir ilişkide sürekli “ebeveyn” rolüne itildiğini fark ediyorsan bunu konuş; tek taraflı sorumluluk zamanla yorar.",
+  "Kurtarıcı eğilimin varsa, sürekli kriz yaşayan birinin sende neyi tetiklediğine bak; yardımın karşılıklı olup olmadığını sor.",
+  "Biri seni kendi kırılganlığıyla sürekli bağlıyor ve her yeni krizde ilişkinin merkezine o geliyorsa, bu dinamiği fark et.",
+  "Yaşça ve deneyimce çok ileride biri özellikle “masumiyetine” ilgi duyuyorsa, aradaki güç farkını hesaba kat ve kendi temponu koru.",
+  "Biri manevi ya da idealist arayışını aşırı yansıtıp seni ona hayranlığa çekiyor ve özsaygını küçük tutuyorsa bunu alarm işareti say.",
+  "Güzel mekânlar, iyi yemek ve özenli ortamlar paylaşmak bir ilişkiyi zenginleştirir; ama bunları karşındakinin muhakemesini bulandırmak için kullanma.",
+  "Güç sahibi biriyle konuşurken dalkavukluk yapma; saygılı ama dürüst ve eşit bir tavır kitaba göre de daha etkilidir.",
+  "İlişkide “önce acı, sonra şefkat” döngüsünü tanı; bu döngü bağımlılık yaratır, sevgi değil.",
+  "İnsanların bastırdığı yanlarını yargılamadan karşılamak, güven veren bir ilişkinin temelidir.",
+  "Kendine sor: on sekiz tipten hangisinin eksikliği sende baskın, ve kimin bu boşluğu “doldurur” gibi görünerek sana yaklaşabileceğini fark eder misin?"
+ ],
+ "senaryolar": [
+  {
+   "durum": "Yeni tanıştığın biri, her buluşmada yeni bir kişisel kriz anlatıyor ve “bana senden başka kimse yardım edemez” diyor. Sen de sürekli onu kurtarmaya çalışırken yoruluyorsun.",
+   "soru": "Kurtarıcı tipini bilen biri bu durumda ne yapar?",
+   "secenekler": [
+    "Daha çok fedakârlık yaparak onu sonunda kurtarmaya çalışır",
+    "Onu suçlayıp krizlerini abarttığını yüzüne vurur",
+    "Onu bağlamak için kendi sorunlarını da abartıp anlatır",
+    "Dinamiği fark edip destek ile sınır arasında denge kurar"
+   ],
+   "aciklama": "Kitap Kurtarıcıya karşı zayıflığı abartmayı ve ilişkiyi sürekli yeni ihtiyaçlarla beslemeyi önerir; bunu tanımak, kendi sınırını korumayı sağlar."
+  },
+  {
+   "durum": "Çok çekici bir arkadaşın, insanların hep görünüşünden söz etmesinden yorulduğunu ve kimsenin fikirlerini sormadığını söylüyor.",
+   "soru": "Güzel tipi hakkındaki gözlemden çıkan sağlıklı tavır hangisi?",
+   "secenekler": [
+    "Onun görünüşünü daha da çok övüp moralini yükseltmek",
+    "Onu bağımlı kılmak için yalnızca senin anladığını söylemek",
+    "Fikirlerini ve ilgi alanlarını gerçekten merak etmek",
+    "Görünüşünden hiç söz etmeyip ona soğuk davranmak"
+   ],
+   "aciklama": "Kitaba göre Güzel'in takdir edilmeyen yanları zekâsı, becerileri ve karakteridir. Bunu gerçek merakla görmek değerlidir; bağımlılık aracı yapmak değil."
+  },
+  {
+   "durum": "Manevi bir topluluğa yeni katılan bir tanıdığın, liderin ona “sen hiçbir şeysin, ancak benimle tamamlanırsın” dediğini anlatıyor.",
+   "soru": "Put Tapan tipini bilen biri bunu nasıl değerlendirir?",
+   "secenekler": [
+    "Özsaygıyı küçük tutmanın manipülasyon işareti olduğunu",
+    "Bunun derin bir manevi öğretinin doğal parçası olduğunu",
+    "Liderin yalnızca dürüst ve sert bir öğretmen olduğunu",
+    "Tanıdığının biraz daha çabalaması gerektiğini"
+   ],
+   "aciklama": "Kitap Put Tapanların düşük özsaygısını yükseltmemeyi ve “onlar sana tapmalı” anlayışını önerir; bu tarikat yöntemidir ve alarm işaretidir."
+  },
+  {
+   "durum": "İş yerinde güçlü bir yöneticiyle konuşma fırsatın var. Herkes ona iltifat ediyor.",
+   "soru": "Yalnız Lider tipine dair gözlemin sağlıklı kullanımı hangisi?",
+   "secenekler": [
+    "Herkesten daha abartılı iltifatlarla dikkatini çekmek",
+    "Saygılı ama dürüst, eşit bir dille görüşünü söylemek",
+    "Önce onu eleştirip sonra şefkat göstererek etkilemek",
+    "Onunla hiç konuşmayıp uzak durarak merak uyandırmak"
+   ],
+   "aciklama": "Kitaba göre Yalnız Liderler dalkavukluğu görür ve hor görür; dürüstlük samimi görünür. Acı-şefkat döngüsü ise sağlıklı değildir."
+  },
+  {
+   "durum": "Partnerin her zaman sorumluluktan kaçıyor, faturaları, planları, kararları hep sana bırakıyor; sen de giderek yoruluyorsun.",
+   "soru": "Yaşlanan Bebek bölümünden çıkan sağlıklı ders hangisi?",
+   "secenekler": [
+    "Hoşgörülü ebeveyn rolünü hiç şikâyet etmeden sürdürmek",
+    "Onu cezalandırmak için sen de her şeyi bırakmak",
+    "Dengesizliği açıkça konuşup işleri paylaşmayı önermek",
+    "Ona sürekli eleştirip ders vererek değişmesini beklemek"
+   ],
+   "aciklama": "Kitap bu tipe yargılamayan yetişkin olmayı önerir ama narsisizmlerinin hazzı sınırladığını da kabul eder. Tek taraflı ebeveynlik yorar; açık konuşma gerekir."
+  },
+  {
+   "durum": "Senden yirmi yaş büyük, çok deneyimli biri sana “senin masumiyetin beni büyülüyor” diyor ve hızla ilerlemek istiyor.",
+   "soru": "Hovarda bölümünü bilen biri ne yapar?",
+   "secenekler": [
+    "Masum rolünü abartıp onu peşinden koşturmayı planlar",
+    "Onu kaçırmamak için hemen onun temposuna uyar",
+    "Ona güvenmiyormuş gibi yaparak oyunu kontrol eder",
+    "Güç farkını görüp kendi sınırını ve temposunu korur"
+   ],
+   "aciklama": "Kitap bu tipin tehlikeli olabileceğini, gardın indirilmemesi gerektiğini söyler. Sağlıklı tutum oyun kurmak değil, kendi sınırını korumaktır."
+  },
+  {
+   "durum": "Bir buluşmada karşındaki kişi seni çok güzel bir mekâna götürdü, sürekli şarap dolduruyor ve “karar verme, sadece akışa bırak” diyor.",
+   "soru": "Duyu Düşkünü bölümündeki eleştirel nota göre ne fark edilmeli?",
+   "secenekler": [
+    "Sınırın, muhakemeyi bulandırma amacı olup olmadığı",
+    "Güzel ortamın her zaman bir manipülasyon olduğu",
+    "Duyusal keyfin bir ilişkide hiç yeri olmadığı",
+    "Kararlarını tamamen karşındakine bırakmanın en iyisi olduğu"
+   ],
+   "aciklama": "Kitap hedefi “dağınık ve zayıf” tutmaktan söz eder; bu rızayla bağdaşmaz. Güzel bir ortam sorun değildir; sorun muhakemeyi bulandırma amacıdır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre Profesör tipi kendini neden çoğu zaman fiziksel olarak aşağı hisseder?",
+   "secenekler": [
+    "Çocukken sık sık hastalandığı ve zayıf kaldığı için",
+    "Spor yapmayı ahlaken yanlış bulduğu için",
+    "Zihnini bedeni pahasına geliştirdiği için",
+    "Çevresindeki herkes ondan güçlü olduğu için"
+   ],
+   "aciklama": "Zihinlerini bedenleri pahasına geliştirdikleri için fiziksel aşağılık hisseder, bunu zihinsel üstünlükle telafi ederler."
+  },
+  {
+   "soru": "Profesör'ün konuşma tarzı kitapta nasıl tarif edilir?",
+   "secenekler": [
+    "Alaycı ya da ironik",
+    "Sıcak, içten ve duygusal",
+    "Kısa ve askerî",
+    "Coşkulu ve çocuksu"
+   ],
+   "aciklama": "Konuşmaları çoğu zaman alaycı ya da ironiktir; ne dediklerini tam anlamazsın ama tepeden baktıklarını sezersin."
+  },
+  {
+   "soru": "Kitaba göre Profesör tipi derinde kimin tarafından alt edilmeyi özler?",
+   "secenekler": [
+    "Kendisinden daha zeki bir akademisyen",
+    "Onu sürekli eleştiren bir Ahlakçı",
+    "Sakin ve ağırbaşlı bir yetişkin figürü",
+    "Fiziksel varlığı güçlü biri"
+   ],
+   "aciklama": "Greene'e göre derinde bir Çapkın ya da Siren gibi güçlü fiziksel varlığı olan biri tarafından alt edilmeyi özlerler."
+  },
+  {
+   "soru": "Kitaba göre Güzel'in (The Beauty) temel acısı nedir?",
+   "secenekler": [
+    "Hiç kimsenin ona bakmaması ve fark etmemesi",
+    "Yalnızlık ve yalnızca görünüş için tapılmak",
+    "Sürekli para sorunları yaşaması ve borçlanması",
+    "Ailesinin onu aşırı şımartmış olması"
+   ],
+   "aciklama": "Bakılmak gücüdür ama aynı zamanda endişe kaynağıdır; yalnızca görünüşü için tapılmak tekdüze ve yalnızdır. Güzel yalnızlıktan muzdariptir."
+  },
+  {
+   "soru": "Kitaba göre Güzel'in kimsenin takdir etmediği yanları hangileridir?",
+   "secenekler": [
+    "Saçları, gözleri ve gülümsemesi",
+    "Zekâsı, becerisi ve karakteri",
+    "Serveti, evi ve arabası",
+    "Ailesi, çevresi ve unvanı"
+   ],
+   "aciklama": "Greene, onun zekâsının (genellikle sanıldığından yüksek), becerilerinin ve karakterinin onaylanmasının en önemli şey olduğunu söyler."
+  },
+  {
+   "soru": "Kitaba göre Güzel'in edilgenliğinin altında ne yatar?",
+   "secenekler": [
+    "Derin bir tembellik ve ilgisizlik",
+    "Erkeklerden korkma ve kaçınma",
+    "Gösterişten hoşlanmama ve utanma",
+    "Aktif olma ve kovalama isteği"
+   ],
+   "aciklama": "Hep bakıldığı için edilgendir; ama altında daha aktif olma, biraz da kendisi kovalama isteği vardır."
+  },
+  {
+   "soru": "Kitaba göre bir Yaşlanan Bebek başka bir Yaşlanan Bebekle neden ilişki istemez?",
+   "secenekler": [
+    "Rekabet değil yetişkin figürü istediği için",
+    "İkisinin de aynı hobilere ve arkadaşlara sahip olduğu için",
+    "Ailesi bu ilişkiye karşı çıkacağı için",
+    "Yaşıtlarıyla hiç anlaşamadığı için"
+   ],
+   "aciklama": "Oyun şansını artıracak gibi görünse de rekabet istemez; sorumlu bir yetişkin figürü ister."
+  },
+  {
+   "soru": "Kitaba göre Yaşlanan Bebek hangi yaşlarda yıpratıcı olmaya başlar?",
+   "secenekler": [
+    "Yirmilerinde",
+    "Otuzlarında",
+    "Kırklarında",
+    "Ellilerinde"
+   ],
+   "aciklama": "Yirmilerinde sevimli, otuzlarında ilginç olabilirler; kırklarına geldiklerinde etkileri azalmaya başlar."
+  },
+  {
+   "soru": "Kitap Yaşlanan Bebek ilişkisinin hazzını neyin sınırladığını söyler?",
+   "secenekler": [
+    "Parasal sorunlarının",
+    "Aşırı kıskançlıklarının",
+    "Güçlü narsisizmlerinin",
+    "Sağlık kaygılarının"
+   ],
+   "aciklama": "Tüm çocuklar gibi çoğu zaman güçlü biçimde narsisttirler; bu ilişkiden alınacak hazzı sınırlar."
+  },
+  {
+   "soru": "Kitaba göre Kurtarıcıların (The Rescuer) güdüleri neden “karmaşık” sayılır?",
+   "secenekler": [
+    "Yardım isteğine güç ve kontrol hazzı karışır",
+    "Yalnızca para ya da ün kazanmak için yardım ederler",
+    "Aslında kimseye yardım etmek istemezler",
+    "Sadece toplumda iyi görünmek isterler"
+   ],
+   "aciklama": "Gerçekten yardım etmek isterler; ama sorun çözmek onlara güç ve kontrol hissi verir ve kendi sorunlarından dikkatlerini dağıtır."
+  },
+  {
+   "soru": "Kurtarıcı'yı kitaba göre hangi özelliğinden tanırsın?",
+   "secenekler": [
+    "Sürekli kendinden söz etmesinden",
+    "Sert ve eleştirel dilinden",
+    "Lüks yaşam tarzından",
+    "Empatisinden ve iyi dinlemesinden"
+   ],
+   "aciklama": "İyi dinler, seni açılıp konuşmaya teşvik eder; geçmişinde bağımlı ve sorunlu insanlarla ilişkiler vardır."
+  },
+  {
+   "soru": "Kitabın Kurtarıcı tipi için önerdiği yaklaşımın etik sorunu nedir?",
+   "secenekler": [
+    "Kurtarıcıyı gereğinden fazla övmeyi gerektirmesi",
+    "Sahte kırılganlıkla yardım isteğini sömürmesi",
+    "İlişkiyi aşırı hızlı biçimde bitirmesi",
+    "Kurtarıcıya hiç ihtiyaç göstermemeyi istemesi"
+   ],
+   "aciklama": "Kitap zayıflıkları abartmayı ve ilişkiyi sürekli yeni ihtiyaçlarla beslemeyi önerir; bu aldatmaya dayanır."
+  },
+  {
+   "soru": "Kitaba göre Hovarda'yı (The Roué) kolayca baştan çıkarabilecek tip hangisidir?",
+   "secenekler": [
+    "Zengin ve güçlü olan",
+    "Genç ve masum olan",
+    "Deneyimli bir Siren",
+    "Kinik bir Profesör"
+   ],
+   "aciklama": "Yaşlandıkça kayıp gençliklerini özler, kaybettikleri masumiyeti başkalarında arzularlar."
+  },
+  {
+   "soru": "Hovarda'nın kinik dış görünüşü kitaba göre neyi gizler?",
+   "secenekler": [
+    "Gizli bir maddi sıkıntıyı",
+    "Derin ve eski bir öfke ile kini",
+    "Ağır bir sağlık sorununu",
+    "Bastırılmış bir duygusallığı"
+   ],
+   "aciklama": "Dünya görmüşlükleri, bastırmaya çalıştıkları bir duygusallığı gizler; bu romantizm patladığında kontrolü kaybederler."
+  },
+  {
+   "soru": "Kitabın Hovarda bölümündeki son uyarısı nedir?",
+   "secenekler": [
+    "Gardını asla indirme; tehlikeli olabilirler",
+    "Onlara mümkün olduğunca erken teslim ol",
+    "Onlara asla masum görünme, her zaman dürüst ol",
+    "Onlarla hiç konuşmadan uzak dur"
+   ],
+   "aciklama": "Kitap asla erken teslim olmamayı ve gardını indirmemeyi, bu tiplerin tehlikeli olabileceğini söyler."
+  },
+  {
+   "soru": "Put Tapan'ı (The Idol Worshiper) kitaba göre en kolay ne ele verir?",
+   "secenekler": [
+    "Sürekli lüks ürünler satın alması",
+    "Spor salonunda saatler geçirmesi",
+    "Enerjisini bir davaya ya da dine akıtması",
+    "Tek bir işte ömür boyu çalışması"
+   ],
+   "aciklama": "Enerjilerini bir davaya ya da dine akıtanlardır ve yıllar içinde bir tarikattan diğerine geçerler."
+  },
+  {
+   "soru": "Kitaba göre Put Tapan'ın özsaygısı konusunda ne önerilir ve bu nasıl değerlendirilmelidir?",
+   "secenekler": [
+    "Övgüyle yükseltmek önerilir; bu sağlıklıdır",
+    "Tamamen yok saymak önerilir; bu nötrdür",
+    "Yükseltmemek önerilir; bu tarikat yöntemidir",
+    "Terapiye yönlendirmek önerilir; bu en iyisidir"
+   ],
+   "aciklama": "Kitap özsaygılarını yükseltmeye çalışmamayı, “onlar sana tapmalı” anlayışını önerir; bu manipülatif bir yöntemdir."
+  },
+  {
+   "soru": "Kitaba göre Duyu Düşkünü'nü (The Sensualist) asıl belirleyen nedir?",
+   "secenekler": [
+    "Aşırı aktif duyuları",
+    "Hazza olan düşkünlüğü",
+    "Lükse olan ilgisi",
+    "Gösteriş merakı"
+   ],
+   "aciklama": "Greene, onları belirleyenin haz sevgisi değil aşırı aktif duyular olduğunu söyler; bu yüzden çoğu zaman utangaçtırlar."
+  },
+  {
+   "soru": "Kitap, Duyu Düşkünü'ne duyusal hitapla etki etmeye hangi tarihî örneği verir?",
+   "secenekler": [
+    "Josephine ve Napolyon Bonapart",
+    "Dietrich ve von Sternberg",
+    "Casanova ve İspanyol kontes",
+    "Kleopatra ve Marcus Antonius"
+   ],
+   "aciklama": "Kitaba göre Kleopatra, kronik bir Duyu Düşkünü olan Marcus Antonius üzerinde böyle çalıştı."
+  },
+  {
+   "soru": "Kitaba göre Yalnız Lider'e karşı hangi yöntem işe yaramaz?",
+   "secenekler": [
+    "Ona eşit gibi davranmak",
+    "Dalkavukluk ve cazibe",
+    "Dolaysız dürüstlük",
+    "Sabırla yaklaşmak"
+   ],
+   "aciklama": "Yalnız Liderler dalkavukluğu ve cazibe taktiklerini görür ve hor görür; eşit davranmak ve dürüstlük etkiler."
+  },
+  {
+   "soru": "Kitaba göre Yalnız Lider neden en zor tiplerden biridir?",
+   "secenekler": [
+    "Hiç kimseyle yüz yüze konuşmayı kabul etmediği için",
+    "Şüpheci ve zihni sorumluluklarla dolu olduğu için",
+    "Çok sık seyahat edip bulunamadığı için",
+    "Aşırı utangaç ve içine kapanık olduğu için"
+   ],
+   "aciklama": "Hem şüphecidirler hem de zihinleri sorumluluklarla doludur; seduksiyon için az zihinsel alanları vardır."
+  },
+  {
+   "soru": "Kitabın Yalnız Lider için andığı “acı, ardından şefkat” yaklaşımı neden sorunludur?",
+   "secenekler": [
+    "Liderlerin acıya hiç duyarlı olmadığı için",
+    "Şefkatin liderleri hep kızdırdığı için",
+    "Uygulaması çok uzun zaman aldığı için",
+    "Bağımlılık yaratan bir döngü olduğu için"
+   ],
+   "aciklama": "Acı ve şefkatin dönüşümlü verilmesi, bağımlılık yaratan ilişkilerin bilinen bir örüntüsüdür."
+  },
+  {
+   "soru": "Kitaba göre Akışkan Cinsiyet tipi hakkında yaygın yanlış anlama nedir?",
+   "secenekler": [
+    "Gizli eşcinsel sanılması",
+    "Aşırı utangaç biri sanılması",
+    "Ahlakçı sanılması",
+    "Cimri sanılması"
+   ],
+   "aciklama": "Greene, bu tipin bazen bastırılmış ya da gizli eşcinsel sanıldığını ama heteroseksüel de olabileceklerini, yanlarının akış hâlinde olduğunu yazar."
+  },
+  {
+   "soru": "Kitaba göre “kendi tipini baştan çıkarma” kuralının tek istisnası hangisidir?",
+   "secenekler": [
+    "Hovarda (The Roué)",
+    "Drama Kraliçesi",
+    "Akışkan Cinsiyet",
+    "Yaşlanan Bebek"
+   ],
+   "aciklama": "Akışkan Cinsiyet tipi, karşı cinsten belirsiz cinsiyetli bir karşılık arar; kitap bunu kuralın tek istisnası sayar."
+  },
+  {
+   "soru": "Akışkan Cinsiyet tipinde değilsen kitap ne önerir?",
+   "secenekler": [
+    "Onu değiştirmeye çalışmayı",
+    "Onu kıskandırmayı",
+    "Bu tipten uzak durmayı",
+    "Onunla hemen evlenmeyi"
+   ],
+   "aciklama": "Kendin bu tipte değilsen onları yalnızca baskılar ve daha fazla rahatsızlık yaratırsın; kitap uzak durmayı söyler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Tip 10 — Profesör (The Professor)",
+   "arka": "Her şeyi analiz eder; zihin bedenin pahasına gelişmiş. Fiziksel aşağılık hissini zihinsel üstünlükle telafi eder."
+  },
+  {
+   "on": "Profesör'ün derindeki özlemi (kitaba göre)",
+   "arka": "Analizsiz, saf fiziksellik; fiziksel varlığı güçlü biri (Çapkın ya da Siren) tarafından alt edilmek."
+  },
+  {
+   "on": "Profesör'e karşı kitabın önerisi",
+   "arka": "Entelektüel eğilimini gizle, onun zihinsel üstünlük duygusunu korumasına izin ver; “kontrol sende” dili bir güç oyunudur."
+  },
+  {
+   "on": "Tip 11 — Güzel (The Beauty)",
+   "arka": "Hep bakılır; güç kaynağı aynı zamanda endişe kaynağı. Yalnızca görünüş için tapılmak tekdüze ve yalnızdır."
+  },
+  {
+   "on": "Güzel'in takdir edilmeyen yanları",
+   "arka": "Zekâsı (sanıldığından yüksek), becerileri, karakteri; kitaba göre bunları onaylamak en önemlisi."
+  },
+  {
+   "on": "Güzel'in edilgenliği",
+   "arka": "Hep bakıldığı için edilgendir; altında aktif olma ve kendisi de kovalama isteği yatar."
+  },
+  {
+   "on": "Tip 12 — Yaşlanan Bebek (The Aging Baby)",
+   "arka": "Büyümeyi reddeder; sorumluluktan kaçar, her şeyi oyuna çevirir. 20'lerde sevimli, 40'larda yıpratıcı."
+  },
+  {
+   "on": "Yaşlanan Bebek ne tür bir partner ister?",
+   "arka": "Başka bir Yaşlanan Bebek değil; hoşgörülü, sorumlu bir yetişkin figürü."
+  },
+  {
+   "on": "Yaşlanan Bebek hakkında kitabın uyarısı",
+   "arka": "Tüm çocuklar gibi çoğu zaman güçlü biçimde narsisttirler; bu ilişkinin hazzını sınırlar."
+  },
+  {
+   "on": "Tip 13 — Kurtarıcı (The Rescuer)",
+   "arka": "Yalnızca sorunlu insanlara çekilir; güdüleri karışıktır: gerçek yardım isteği + güç ve kontrol + kendi sorunlarından kaçış."
+  },
+  {
+   "on": "Kurtarıcı'yı tanıma işaretleri",
+   "arka": "Güçlü empati, iyi dinleme, seni konuşturma; geçmişte bağımlı ve sorunlu insanlarla ilişkiler."
+  },
+  {
+   "on": "Kurtarıcı'ya karşı kitabın önerisi nasıl okunmalı?",
+   "arka": "Zayıflığı abartmak, sahte kırılganlıkla bağlamak aldatmadır; yardım isteğini sömürür."
+  },
+  {
+   "on": "Tip 14 — Hovarda (The Roué)",
+   "arka": "Çok haz tatmış, kinik ve bıkkın; içte bastırılmış duygusallık. Zaafı: genç ve masum olan."
+  },
+  {
+   "on": "Hovarda hakkında kitabın son uyarısı",
+   "arka": "Asla erken teslim olma, gardını indirme; bu tipler tehlikeli olabilir."
+  },
+  {
+   "on": "Tip 15 — Put Tapan (The Idol Worshiper)",
+   "arka": "İç boşluğu çok büyük; tapacak bir dava ya da din arar, tarikattan tarikata geçer."
+  },
+  {
+   "on": "Put Tapan'ın iki özelliği (kitaba göre)",
+   "arka": "Aşırı aktif zihin (şüphecilik) ve düşük özsaygı."
+  },
+  {
+   "on": "Put Tapan bölümündeki alarm işareti",
+   "arka": "Kitap özsaygıyı yükseltmemeyi önerir: “onlar sana tapmalı.” Bu tarikat yöntemidir."
+  },
+  {
+   "on": "Tip 16 — Duyu Düşkünü (The Sensualist)",
+   "arka": "Belirleyici olan haz düşkünlüğü değil aşırı aktif duyular; çoğu zaman utangaç."
+  },
+  {
+   "on": "Duyu Düşkünü'nü tanıma işaretleri",
+   "arka": "Güneş almayan odaya dayanamaz, bazı renkler depresif yapar, bazı kokular heyecanlandırır."
+  },
+  {
+   "on": "Kleopatra ve Marcus Antonius",
+   "arka": "Kitaba göre Kleopatra, kronik bir Duyu Düşkünü olan Antonius'a duyusal hitaplarla etki etti."
+  },
+  {
+   "on": "Tip 17 — Yalnız Lider (The Lonely Leader)",
+   "arka": "Çevresi dalkavuk ve çıkarcı; şüpheci ve serttir ama kitaba göre yalnızlığının kırılmasını özler."
+  },
+  {
+   "on": "Yalnız Lider'e karşı ne işe yarar, ne yaramaz?",
+   "arka": "Dalkavukluk ve cazibe yaramaz; eşit davranmak ve dolaysız dürüstlük etkiler. Acı-şefkat döngüsü sağlıklı değildir."
+  },
+  {
+   "on": "Tip 18 — Akışkan Cinsiyet (The Floating Gender)",
+   "arka": "Eril ve dişil yanları akış hâlinde; cinsiyetlerin keskin ayrımını yük sayar. Kitaba göre eşcinsellikle karıştırılmamalı."
+  },
+  {
+   "on": "Akışkan Cinsiyet'in aradığı kişi",
+   "arka": "Karşı cinsten, aynı biçimde belirsiz cinsiyetli bir karşılık; kendi tipini baştan çıkarmanın işe yaradığı tek istisna."
+  }
+ ],
+ "gorsel_sorular": []
+}

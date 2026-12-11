@@ -1,0 +1,727 @@
+{
+ "id": "ey21",
+ "kitap": "ekmanyuz",
+ "bolum": "Duyguların Yüz Planları (Blueprints)",
+ "baslik": "Öfke: Deneyimi, Yüz Planı ve Karışımları",
+ "alt": "En tehlikeli duygu — üç yüz bölgesinin hepsi konuşmadıkça öfke belirsiz kalır",
+ "ozet": "Ekman ve Friesen öfkeyi en tehlikeli duygu olarak tanımlar ve onu tetikleyen altı ana yolu anlatır. Yüzde öfke kaşta, göz kapaklarında ve ağızda ayrı ayrı izler bırakır; ama diğer duyguların aksine ancak üç bölge birlikte devreye girdiğinde kesinleşir. Bu modül öfkenin her bölgedeki görünüşünü, yoğunluğunu ve tiksinti, küçümseme, şaşkınlık ve korkuyla karışımlarını öğretir.",
+ "dersler": [
+  {
+   "baslik": "Öfke deneyimi: en tehlikeli duygu",
+   "metin": "Yazarlara göre öfke muhtemelen en tehlikeli duygudur; çünkü insan en çok öfkeliyken başkasına bilerek zarar verir. Birinin neden öfkelendiğini biliyorsak saldırısını kınasak bile anlarız; görünür bir kışkırtma olmadan saldıran kişiyi ise tuhaf ya da “deli” buluruz. Öfke deneyiminin bir parçası kontrolü kaybetme riskidir; “Kendimi kaybettim” cümlesi pişman olunan davranışı açıklamak için sık kullanılır. Çocuklara anne babaya ve yetişkinlere fiziksel saldırmamaları, hatta öfkelerini hiç göstermemeleri öğretilir. Kitaba göre kızlar ve erkekler farklı yetiştirilir: kızlara öfkeyi kimseye göstermemeleri, erkeklere ise kışkırtılırsa akranlarına öfke göstermeleri öğretilir. Yetişkinleri de öfkeyi nasıl yönettiklerine göre etiketleriz: “yavaş kaynayan”, “fitili kısa”, “patlayıcı”, “sıcakkanlı/hırçın”, “soğukkanlı”.",
+   "noktalar": [
+    "Öfke: kasıtlı zarar vermenin en olası olduğu duygu",
+    "Sebebi bilinen saldırı anlaşılır, sebepsiz saldırı tuhaf bulunur",
+    "Kontrolü kaybetme riski deneyimin parçası",
+    "Kızlara öfkeyi hiç göstermemek, erkeklere akranlara göstermek öğretilir (kitaba göre)",
+    "Etiketler: fitili kısa, patlayıcı, soğukkanlı vb."
+   ]
+  },
+  {
+   "baslik": "Öfkenin birinci yolu: engellenme (frustration)",
+   "metin": "Öfkeyi uyandırmanın bir yolu, bir etkinliğinizin ya da hedefinize giden yolun engellenmesidir. Engel o anki bir işe ya da hayatınızın genel gidişine dair olabilir. Engelleyenin keyfi, haksız ya da kinle davrandığına inanırsanız öfkeniz hem daha olası hem daha yoğun olur; sizi hiç düşünmeden engelleyen biri de aynı etkiyi yaratır, oysa başka seçeneği olmadığını düşündüğünüz kişiye daha az kızarsınız. Engel bir insan olmak zorunda değildir: bir nesneye ya da doğa olayına da kızabilirsiniz, ama biraz utanır ya da kendinizi daha az haklı hissedersiniz. Engellenmede beklenen eylem engeli fiziksel ya da sözlü saldırıyla kaldırmaktır. Engelleyen sizden güçlüyse öfke yine doğrudan gösterilebilir ya da dolaylı yollara sapar: arkasından bağırıp küfretmek, onu temsil eden bir şeye sembolik saldırmak ya da öfkeyi daha güvenli bir hedefe, bir günah keçisine (scapegoat) yöneltmek.",
+   "noktalar": [
+    "Engel: o anki iş ya da hayatın genel yönü",
+    "Keyfi, haksız, kinci ya da umursamaz engel öfkeyi artırır",
+    "Nesneye/doğaya öfke mümkün ama daha “haksız” hissettirir",
+    "İfade biçimleri: doğrudan, dolaylı (arkasından), sembolik, günah keçisine kaydırma"
+   ]
+  },
+  {
+   "baslik": "Diğer tetikleyiciler: tehdit, incinme, ahlak, beklenti, karşı öfke",
+   "metin": "İkinci yol fiziksel tehdittir. Tehdit eden önemsiz ve zarar veremeyecek biriyse öfkeden çok küçümseme, çok daha güçlü biriyse öfkeden çok korku duyarsınız; güçler denkse öfke-korku karışımı olasıdır. Tepki saldırmak, sözle uyarmak ya da blöf yapmak, ya da kaçmak olabilir; kaçarken bile öfke sürebilir. Üçüncü yol psikolojik incinmedir: hakaret, reddedilme ya da duygularınızı hiçe sayan bir davranış. İncinmek için o kişiyi bir ölçüde önemsemeniz gerekir; umursamadığınız birinin hakareti olsa olsa küçümseme ya da şaşkınlık doğurur, çok sevdiğiniz birinden gelen incinme ise öfkenin yerine ya da yanında üzüntü getirir. Bazen kişi incitenin davranışını kendi hatasıyla açıklar ve öfke yerine suçluluk, yani kendine öfke duyar. Dördüncü yol ahlaki değerlerin çiğnendiğini görmektir: doğrudan etkilenmeseniz de bir çocuğa aşırı sert davranılması sizi öfkelendirebilir; bu tür öfke toplumsal reformdan terörizme kadar siyasi eylemlerin önemli bir motorudur. Daha az önemli iki kaynak daha vardır: birinin beklentilerinizi karşılamaması (en çok ebeveynin çocuğa tepkisi) ve size yöneltilen öfkeye öfkeyle karşılık vermek; özellikle karşı tarafın öfkesi haksız görünüyorsa.",
+   "noktalar": [
+    "Tehdit eden zayıfsa küçümseme, çok güçlüyse korku, denkse öfke-korku",
+    "Psikolojik incinme için kişiyi önemsemek gerekir",
+    "Çok sevilen kişiden incinme: üzüntü ya da suçluluk (kendine öfke)",
+    "Ahlaki öfke çoğu zaman kendini haklı görür; siyasi eylemlerin motoru",
+    "Beklentinin karşılanmaması ve karşılıklı öfke daha az önemli iki kaynak",
+    "Kasıtlı görünen zarar her türde öfkeyi artırır"
+   ]
+  },
+  {
+   "baslik": "Öfkenin bedendeki karşılığı, yoğunluğu ve kişisel farklar",
+   "metin": "Darwin öfkenin fizyolojisini anlatırken Shakespeare'in V. Henry'sinden “kaplanı taklit et” dizelerini alıntılar. Kan basıncı yükselir, yüz kızarabilir, alındaki ve boyundaki damarlar belirginleşir; nefes değişir, beden dikleşir, kaslar gerilir ve saldırgana doğru hafif bir öne hareket olabilir. Yoğun öfkede ya da hiddette yerinde durmak imkânsızlaşabilir, ama saldırı şart değildir: kişi bağırabilir, kontrollü biçimde kırıcı sözler söyleyebilir ya da öfkesini ne sözüne ne sesine yansıtabilir. Bazıları öfkeyi alışkanlıkla içe döndürür; kitap, bazı psikosomatik rahatsızlıkların öfkesini ifade edemeyenlerde görüldüğünü öne süren kuramlardan söz eder. Yazarların yazdığı dönemde öfkesini ifade edemeyen insanlara çok ilgi gösterildiğini, birçok terapi ve yarı-terapi girişiminin insanlara öfkelerini ifade etmeyi ve başkalarının öfkesine katlanmayı öğrettiğini de not eder. Öfke hafif sinirlilikten hiddete uzanır; yavaş birikebilir ya da birden tam güçle gelebilir. İnsanlar ne kadar çabuk öfkelendikleri ve öfkenin ne kadar sürdüğü konusunda da farklıdır: bazıları saatlerce kurtulamaz, özellikle öfkelerini tam gösteremeden kışkırtma bittiyse.",
+   "noktalar": [
+    "Fizyoloji: tansiyon artar, yüz kızarır, damarlar belirginleşir, beden dikleşir",
+    "Saldırı şart değil: bağırma, kırıcı söz ya da tamamen gizleme",
+    "İçe dönük öfke ve psikosomatik kuramlar (kitaba göre tartışmalı alan)",
+    "Hafif sinirlilikten hiddete; yavaş birikim ya da ani patlama",
+    "Kişiler başlama hızında ve sürede farklıdır"
+   ]
+  },
+  {
+   "baslik": "Öfkeden hoşlananlar, öfkeden korkanlar ve karışımlar",
+   "metin": "Öfke diğer bütün duygularla karışabilir: öfke-korku, öfke-üzüntü, öfke-tiksinti, öfke-şaşkınlık; öfke ve mutluluk birlikte olunca küçümseyen ya da kendini beğenmiş bir ifade ortaya çıkar. Bazı insanlar öfke deneyiminden büyük zevk alır: tartışmayı, düşmanca atışmaları, hatta fiziksel kavgayı heyecan verici ve tatmin edici bulurlar. Kitaba göre öfkeli bir atışma iki kişi arasında yakınlığı kurabilir ya da yeniden kurabilir; bazı çiftler şiddetli kavgaların ardından hemen tutku ve yakınlığa geçen tekrar eden bir döngüyle bilinir. Kitap öfkeyle birlikte bazı cinsel uyarılma duygularının da olabileceğini, ama bunun yaygın mı yoksa sadizme özgü mü olduğunun bilinmediğini not eder. Birçok kişi öfke bittiği için rahatlama hisseder, ama bu öfkenin kendisinden zevk almakla aynı şey değildir. Öbür uçta öfkelenince kendine kızan, öfkeyi hiç hissetmemeyi hayat felsefesi yapan, öfkeden korkan, öfke gösterince üzülen, utanan ya da kendinden tiksinen insanlar vardır. Bu kişiler genellikle saldırı dürtüsünü kontrol edememekten endişe eder; bu endişe haklı da olabilir, abartılı da.",
+   "noktalar": [
+    "Öfke + mutluluk = küçümseme ya da kendini beğenmişlik",
+    "Bazıları tartışmadan ve kavgadan zevk alır",
+    "Kavga-tutku döngüsü olan çiftler (kitabın gözlemi)",
+    "Öfke sonrası rahatlama ≠ öfkeden zevk almak",
+    "Öfkeden korkanlar: saldırı dürtüsünü kaybetme kaygısı"
+   ]
+  },
+  {
+   "baslik": "Öfke kaşı ve alın (the anger brow)",
+   "metin": "Öfkede kaşlar aşağı indirilir ve birbirine yaklaştırılır. Korku kaşında da iç uçlar birbirine çekilir; fark, öfkede kaşın aşağı inmesi, korkuda ise yukarı kalkmasıdır. Öfke kaşı aşağı doğru açılı ya da düz biçimde inik görünebilir. İç uçların yaklaşması genellikle kaşların arasında dikey çizgiler oluşturur. Öfkede alında yatay kırışıklık oluşmaz; varsa bunlar yüzün kalıcı kırışıklarıdır. Öfke kaşı yüzün geri kalanı nötrken tek başına görülürse anlamı belirsizdir: kişi öfkesini gizlemeye çalışıyor olabilir, hafif sinirli ya da öfkenin başlangıcında olabilir, ciddi bir ruh halinde olabilir ya da bir şeye yoğun biçimde odaklanmış olabilir. Bir anlığına belirip nötre dönerse bir konuşma vurgulayıcısıdır (punctuator); bir kelimeyi ya da ifadeyi altını çizer gibi vurgular. Buna karşılık korku kaşı tek başına bile açıkça endişeli ya da kaygılı görünür.",
+   "noktalar": [
+    "Kaşlar aşağı ve birbirine doğru çekilir",
+    "Kaş arasında dikey çizgiler; alında yatay çizgi yok",
+    "Korku kaşı da yaklaşır ama yukarı kalkar",
+    "Tek başına öfke kaşı: gizlenen öfke, hafif sinir, ciddiyet ya da odaklanma",
+    "Anlık öfke kaşı = konuşma vurgulayıcısı"
+   ]
+  },
+  {
+   "baslik": "Öfke gözleri ve göz kapakları",
+   "metin": "Öfkede göz kapakları gerilir ve göz sert, delici bir bakışla dışarı bakar. Kitap iki tip öfke gözü gösterir: biri daha dar, diğeri daha açık. Her ikisinde de alt göz kapağı gergindir; bir tipte daha fazla, diğerinde daha az yükselir. İki tipte de üst kapak inik görünür, çünkü inen kaş üst kapağın üzerine bastırarak gözün üst kısmını daraltır. Bu yüzden bu öfke gözleri kaş katılmadan oluşamaz. Gergin ve kalkık alt kapakla sabit, sert bakış tek başına da görülebilir; ama anlamı belirsizdir: Hafif öfke mi, öfkeyi kontrol etme mi, odaklanma güçlüğü mü, konsantrasyon, kararlılık ya da ciddiyet mi? Kaş ve göz birlikte, yani iki bölge devredeyken bile aynı belirsizlik sürer.",
+   "noktalar": [
+    "Gergin kapaklar, sert ve delici bakış",
+    "İki tip: dar ve daha açık öfke gözü",
+    "Alt kapak her iki tipte gergin, yükselme miktarı farklı",
+    "Üst kapağın inik görünmesi kaşın aşağı bastırmasından",
+    "Kaş + göz (iki bölge) hâlâ belirsiz"
+   ]
+  },
+  {
+   "baslik": "Öfke ağzı: dudak dudağa bastırılmış ve açık kare ağız",
+   "metin": "İki temel öfke ağzı vardır: dudakların birbirine sıkıca bastırıldığı kapalı ağız ve kare biçimli açık ağız. Kapalı, dudak dudağa bastırılmış ağız iki çok farklı öfkede görülür: kişi fiziksel şiddet uygularken, birine bedenen saldırırken ve bağırma ya da düşmanca bir şey söyleme dürtüsünü bastırmaya çalışırken. Açık ağızlı öfke ise konuşma sırasında, kişi bağırırken ya da öfkesini sözle dile getirirken görülür. Bu ağızlar genellikle öfke gözü ve kaşıyla birlikte gelir; tek başına göründüklerinde mesaj belirsizdir. Yalnızca bastırılmış dudaklar hafif öfke, kontrol edilen öfke, ağır bir şey kaldırmak gibi fiziksel efor ya da konsantrasyon anlamına gelebilir. Açık kare ağız da tek başına, öfkesiz bağırma (maçta tezahürat gibi) ya da bazı konuşma sesleri sırasında görülebilir.",
+   "noktalar": [
+    "Kapalı ağız: fiziksel saldırı ya da bağırmayı bastırma",
+    "Açık kare ağız: bağırma, sözlü öfke",
+    "Tek başına bastırılmış dudak: hafif/kontrollü öfke, efor, konsantrasyon",
+    "Tek başına kare ağız: maçta bağırmak ya da bazı sesler"
+   ]
+  },
+  {
+   "baslik": "İki bölgede öfke neden belirsizdir?",
+   "metin": "Öfke yalnızca kaş ve göz kapaklarında görünürse mesaj belirsizdir; ağız ve alt kapakta görünürken alın nötrse de durum aynıdır. Kitaba göre öfke bu açıdan diğer duygulardan ayrılır: şaşkınlık ya da korku kaş-göz ya da göz-ağızla, tiksinti ağız-gözle, üzüntü ve mutluluk da iki bölgeyle açıkça gösterilebilir; yalnızca öfke iki bölgeyle sınırlı kalınca belirsizleşir. Bu belirsizliği ses tonu, beden duruşu, el hareketleri, söylenen sözler ve bağlam azaltır: Patricia öfkeli olmadığını söylerken yumruklarını sıkıyorsa ya da hoşlanmayacağı bir şey söylediğiniz anda bu ifade geldiyse öfke yargınız büyük olasılıkla doğrudur. Bazı insanlar öfkelerini kontrol ederken onu özellikle tek bir bölgede gösterir; aile ve yakın arkadaşlar bunu öğrenir, böylece çoğu kişi için belirsiz olan ifade bir yakın için belirsiz olmaz. Patricia'nın gözleri hafifçe fırlamış ve alt kapağı gergin, kaşı inik ama ağzı nötrken de mesaj belirsizdir; alt yüze üst dudakta hafif gerginlik, dudak köşelerinde gerilme, alt dudakta öne çıkma ve hafif burun deliği genişlemesi eklenince belirsizlik kalkar. Demek ki her bölgede aşırı işaret gerekmez; her bölgede bir miktar kayıt yeterlidir.",
+   "noktalar": [
+    "Kaş+göz ya da ağız+alt kapak: öfke belirsiz",
+    "Diğer duygular iki bölgeyle net gösterilebilir; öfke gösterilemez",
+    "Belirsizliği ses, duruş, eller, sözler ve bağlam çözer",
+    "Yakınlar, kişinin öfkeyi hangi bölgede sakladığını öğrenebilir",
+    "Üç bölgede de hafif işaret yeterli (36B örneği)"
+   ]
+  },
+  {
+   "baslik": "Tam öfke ifadesi ve öfkenin yoğunluğu",
+   "metin": "Tam öfke ifadesinde iki tip öfke gözü iki tip öfke ağzıyla birleşir. Kapalı ağızlı tam öfke kişi fiziksel şiddet uygularken ya da bağırma dürtüsünü bastırırken görülür; açık ağızlı olan bağırmaya ya da sözlü öfkeye eşlik eder. Daha açık öfke gözü mesajı biraz daha vurgulu yapar. Yoğunluk göz kapaklarındaki gerginlikten, gözün ne kadar fırladığından ve dudakların ne kadar sıkı bastırıldığından okunur. Sert bir dudak bastırma alt dudağın altında bir şişkinlik ve çenede kırışma yaratır; hafif öfkede bu şişkinlik ve kırışma azalır ya da kaybolur. Açık ağızlı öfkede ağzın ne kadar açıldığı da yoğunlukla ilgilidir. Hafif öfke tek ya da iki bölgede de görülebilir, ama o zaman kişinin hafif mi öfkeli, çok öfkeli ama kontrol mü ediyor, yoksa hiç öfkeli değil de odaklanmış, kararlı ya da şaşkın mı olduğu belirsizleşir.",
+   "noktalar": [
+    "Yoğunluk: kapak gerginliği ve gözdeki fırlama",
+    "Sıkı dudak bastırma: alt dudak altında şişkinlik ve çene kırışığı",
+    "Açık ağızda açıklık miktarı yoğunluğu gösterir",
+    "Daha açık öfke gözü mesajı vurgular",
+    "Tek/iki bölgede hafif öfke ile kararlılık karışabilir"
+   ]
+  },
+  {
+   "baslik": "Öfke karışımları I: tiksinti ve küçümsemeyle",
+   "metin": "Önceki bölümlerde karışımlar iki duygunun farklı yüz bölgelerinde görünmesiyle oluşuyordu. Öfkede ise üç bölge birlikte kayıt yapmazsa mesaj belirsizleştiği için, bir ya da iki bölgesi başka duyguya ayrılan öfke karışımlarında öfke genellikle diğer duygunun altında kaybolur. Bunun bir sonucu da öfkenin kolay maskelenmesidir: tek bir bölgeyi kontrol etmek ya da örtmek öfke mesajının kesinliğini azaltmaya yeter. İki istisna vardır. Birincisi tiksinti-öfke karışımlarında öfke korunur; belki bu iki duygu çok sık karıştığı ya da görünüş ve bağlam olarak benzediği için. İkincisi karışımın farklı bir teknikle, iki duygunun her bölgenin içinde harmanlanmasıyla yapılmasıdır. Patricia'nın öfke-tiksinti karışımında (38C) ağız hem öfkedeki gibi bastırılmış hem tiksintideki gibi üst dudak kalkıktır; burun tiksintideki gibi kırışıktır; alt kapaklarda hem öfkenin gerginliği hem tiksintinin torbalanması vardır; üst kapak inik ve gergindir; kaşlar ise iki duygu arasında, yalnızca kısmen birbirine yaklaşmıştır. İfade sanki “Bana böyle iğrenç bir şeyi göstermeye nasıl cüret edersin!” der. John'un 39A'sında öfke kaş ve gözde, tiksinti ağızdadır; 39B'de ise küçümseme ağızda, öfke kaş ve gözdedir.",
+   "noktalar": [
+    "Bölgelere ayrılmış öfke karışımında öfke çoğu zaman kaybolur",
+    "Öfke kolay maskelenir: tek bölgeyi örtmek yeter",
+    "İstisna 1: tiksinti-öfke karışımında öfke korunur",
+    "İstisna 2: her bölgenin içinde harmanlanmış karışım (38C)",
+    "39B: küçümseme ağızda + öfke kaş ve gözde"
+   ]
+  },
+  {
+   "baslik": "Öfke karışımları II: şaşkınlık ve korkuyla; öfkenin özeti",
+   "metin": "Zaten öfkeliyken beklenmedik yeni bir kışkırtma gelirse şaşkınlık ve öfke aynı anda yaşanabilir. John'un öfke-şaşkınlık karışımında şaşkınlık ağızda, öfke kaş ve gözdedir; ama baskın mesaj şok, yani şaşkınlıktır ve öfke kesin değildir. Aynı yüz şaşkın bir merakla da görülebilir; çünkü inik ve yaklaşmış kaşın anlamlarından biri şaşkınlık ya da kafa karışıklığıdır (perplexity). Pek çok kışkırtma ve tehdit hem korku hem öfke doğurur ve kişi durumla başa çıkmaya çalışırken bu karışım uzun sürebilir. 41B ve 41C'de korku ağızda, öfke kaş ve gözdedir; yine öfke zayıf, korku baskındır ve bu yüzler hiç öfke yokken, kafası karışmış ya da odaklanmış bir korkuda da görülebilir. Patricia'nın 41A'sında korku kaşı ve gözüyle öfke ağzı birleşir; yazarlar bunun gerçek bir karışım olduğundan kuşkuludur: daha büyük olasılıkla korkan ve çığlık atmamak için dudaklarını bastıran birinin yüzüdür. Özetle öfkede kaşlar iner ve yaklaşır, aralarında dikey çizgiler belirir; alt kapak gerilir, kalkabilir de kalkmayabilir de; üst kapak gergindir ve kaşın etkisiyle inebilir; gözlerde sert bir bakış ve fırlamış bir görünüm olabilir; dudaklar ya köşeleri düz ya da aşağıda sıkıca bastırılmış ya da bağırır gibi kare açılmıştır. Burun delikleri genişleyebilir ama bu şart değildir ve üzüntüde de görülebilir. Üç bölgede kayıt yoksa öfke belirsizdir. Öfke mutluluk ve üzüntüyle de karışır (sonraki modüller).",
+   "noktalar": [
+    "Öfke-şaşkınlık: baskın mesaj şaşkınlık",
+    "Öfke-korku: korku baskın, öfke zayıf",
+    "41A (korku kaş-göz + öfke ağız) muhtemelen çığlığı bastıran korku",
+    "Burun deliği genişlemesi şart değil, üzüntüde de olur",
+    "Kural: üç bölge yoksa öfke belirsiz"
+   ]
+  }
+ ],
+ "puf": [
+  "Kaşları çatık birini hemen öfkeli sanma: kitaba göre bu tek başına konsantrasyon, ciddiyet ya da başlangıç sinirliliği de olabilir; ağza ve göz kapaklarına da bak.",
+  "Öfkeyi teyit etmek için üç bölgeyi tara: inik-yaklaşmış kaş, gergin alt kapak ve sert bakış, bastırılmış ya da kare ağız.",
+  "İki bölgede öfke görüyorsan bağlamı devreye sok: söylenenler, ses tonu, sıkılmış yumruklar ve o anda ne konuşulduğu belirsizliği çözer.",
+  "Dudakların sıkıca bastırıldığını görünce iki olasılığı düşün: ya bir şey söylememek için kendini tutuyor ya da sadece efor ve odak var.",
+  "Yakınlarının öfkeyi hangi bölgede sakladığını öğren; kitap, aile ve yakın arkadaşların bu kişisel işareti çözebildiğini söyler.",
+  "Bir konuşmada kaşın bir an çatılıp hemen düzelmesi çoğu zaman sadece vurgudur; buna öfke anlamı yükleme.",
+  "Birinin öfkesini tetikleyen şeyin engellenme mi, tehdit mi, incinme mi, ahlaki ihlal mi olduğunu sormak, onunla nasıl konuşacağını belirler.",
+  "Kendi öfkende “karşı taraf bunu kasten mi yaptı?” sorusunun öfkeni büyüttüğünü fark et; kasıt algısı öfkeyi yoğunlaştırır.",
+  "Sevdiğin birinden incindiğinde öfkenin yerini üzüntü ya da suçluluk alabilir; kitap bunu öfkenin kendine dönmesi olarak açıklar.",
+  "Gülümseyen ama kaşları çatık ve göz kapakları gergin birini görünce kitabın “yakaladım seni” karışımını ya da öfkeyi örten bir maskeyi düşün.",
+  "Tiksinti ve öfke birlikte geldiğinde öfke kaybolmaz; buruşuk burun + bastırılmış dudak + kısmen yaklaşmış kaş “nasıl cüret edersin” mesajıdır.",
+  "Öfke ile korku karışınca yüzde korku baskın çıkar; öfkenin varlığını sesten ve sözlerden doğrula.",
+  "Çenede kırışma ve alt dudak altında şişkinlik, dudak bastırmanın, dolayısıyla öfkenin yoğun olduğunu gösterir.",
+  "Öfke kolay maskelenir: tek bir bölgeyi örtmek yeter. O yüzden öfkenin yokluğuna değil, gözlerdeki gerginliğe odaklan."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Toplantıda iş arkadaşın raporunu okurken kaşlarını aşağı indirip çatıyor; gözleri ve ağzı tamamen rahat.",
+   "soru": "Kitaba göre bu yüz için en doğru yorum hangisi?",
+   "secenekler": [
+    "Kesin öfkeli; rapordan rahatsız olmuş",
+    "Korkmuş; kaş tek başına korkuyu gösterir",
+    "Şaşırmış; kaşı oynayan herkes şaşırmıştır",
+    "Odaklanma, ciddiyet ya da hafif sinir"
+   ],
+   "aciklama": "Tek başına öfke kaşı belirsizdir: kontrol edilen öfke, hafif sinir, ciddi ruh hali ya da yoğun odaklanma olabilir."
+  },
+  {
+   "durum": "Arkadaşına hoşlanmayacağı bir haber verdin. Kaşları indi, alt göz kapakları gerildi; ağzı nötr. Ama hemen “Yok, kızmadım” diyor ve yumruklarını sıkıyor.",
+   "soru": "Bu durumda en mantıklı çıkarım hangisi?",
+   "secenekler": [
+    "Bağlam ve yumruklar öfke yönünde işaret eder",
+    "Yüz iki bölgede olduğu için hiçbir şey söylenemez",
+    "Ağız nötr olduğuna göre kesinlikle kızmamıştır",
+    "Yumruk sıkmak korkunun işaretidir, öfkenin değil"
+   ],
+   "aciklama": "Kitap tam bu örneği verir: iki bölgeli öfke belirsizdir ama inkâr, sıkılmış yumruklar ve haberin içeriği öfke yargısını büyük olasılıkla doğru kılar."
+  },
+  {
+   "durum": "Yeni tanıştığın biri sohbet sırasında dudaklarını sıkıca birbirine bastırıyor; kaşları ve gözleri nötr. O sırada ağır bir kutuyu masaya taşıyor.",
+   "soru": "Dudak bastırmayı nasıl yorumlamalısın?",
+   "secenekler": [
+    "Bastırılmış dudak her zaman öfkedir",
+    "Fiziksel eforun bir parçası olabilir",
+    "Bastırılmış dudak üzüntünün klasik işaretidir",
+    "Kişi kesinlikle bağırmak üzeredir"
+   ],
+   "aciklama": "Tek başına bastırılmış dudak hafif ya da kontrollü öfke, konsantrasyon ya da ağır bir şey kaldırmak gibi fiziksel efor anlamına gelebilir."
+  },
+  {
+   "durum": "Kalabalık bir maçta yanındaki kişi ağzı kare biçiminde açık bağırıyor; kaşları ve gözleri rahat, takımı gol atmış.",
+   "soru": "Kitaba göre bu ağız neyi gösteriyor olabilir?",
+   "secenekler": [
+    "Öfkeli bağırma; kare ağız her durumda öfkedir",
+    "Korku çığlığı; kare ağız korku ağzının ta kendisidir",
+    "Öfkesiz bir bağırış; tek başına belirsizdir",
+    "Hayal kırıklığı; takımı aslında yeniliyor olmalı"
+   ],
+   "aciklama": "Açık kare ağız yüzün geri kalanı nötrken maçta bağırmak gibi öfkesiz bağırmalarda ya da bazı konuşma seslerinde de görülür."
+  },
+  {
+   "durum": "Sokakta senden belirgin şekilde güçlü ve iri biri sana tehditkâr biçimde yaklaşıyor.",
+   "soru": "Kitaba göre bu durumda büyük olasılıkla hangi duyguyu yaşarsın?",
+   "secenekler": [
+    "Saf öfke; tehdit her zaman öfke doğurur",
+    "Küçümseme; tehdit edene tepeden bakarsın",
+    "Mutluluk; tehlike heyecan verir",
+    "Öfkeden çok korku"
+   ],
+   "aciklama": "Tehdit eden çok daha güçlüyse öfke yerine büyük olasılıkla korku, zayıfsa küçümseme, güçler denkse öfke-korku karışımı duyulur."
+  },
+  {
+   "durum": "Çok sevdiğin bir yakının sana kırıcı bir söz söylüyor. Kızmak yerine “herhalde ben bir şey yaptım” diye düşünüp kendini suçluyorsun.",
+   "soru": "Kitap bu tepkiyi nasıl açıklar?",
+   "secenekler": [
+    "Öfkenin kendine yönelmesi, yani suçluluk",
+    "Bu öfke değil, saf tiksintidir",
+    "İncinme yalnızca yabancılardan gelince öfke doğurur",
+    "Bu bir ahlaki öfke türüdür"
+   ],
+   "aciklama": "Kişiyi çok önemsiyorsak onun davranışını kendi hatamızla açıklayabilir ve öfke yerine suçluluk, yani kendimize öfke duyabiliriz."
+  },
+  {
+   "durum": "Birinin yüzünde kaşlar çatık ve gözler sert; ama ağzı şaşkınlıkla açılmış.",
+   "soru": "Bu yüzdeki baskın mesaj hangisidir?",
+   "secenekler": [
+    "Öfke; kaş ve göz her zaman baskındır",
+    "Şaşkınlık; öfke bu karışımda kesin değil",
+    "Tiksinti; açık ağız tiksintinin işaretidir",
+    "Mutluluk; açık ağız sevinçtir"
+   ],
+   "aciklama": "Öfke-şaşkınlık karışımında şok baskındır; aynı yüz şaşkın, kafası karışmış bir merakla da görülebilir."
+  },
+  {
+   "durum": "Dişçi koltuğundaki birinin kaşları korkuyla kalkmış, gözleri açılmış; dudaklarını ise sıkıca bastırıyor.",
+   "soru": "Yazarlara göre bu kombinasyon büyük olasılıkla neyi gösterir?",
+   "secenekler": [
+    "Gerçek bir korku-öfke karışımını",
+    "Yalnızca öfkeyi; bastırılmış dudak belirleyicidir",
+    "Korkan ve çığlığı bastırmaya çalışan birini",
+    "Mutluluğu maskeleyen bir korkuyu"
+   ],
+   "aciklama": "41A'daki gibi korku kaş-gözü + öfke ağzı, yazarlara göre büyük olasılıkla gerçek bir karışım değil, çığlık atmamak için dudaklarını bastıran korkmuş bir kişidir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre öfkeyi diğer duyguların yüz ifadesinden ayıran temel özellik nedir?",
+   "secenekler": [
+    "Yalnızca alt yüzde ve dudaklarda görünmesi",
+    "Üç bölge olmadıkça belirsiz kalması",
+    "Her durumda burun deliklerinin genişlemesi",
+    "Alında belirgin yatay kırışıklar oluşturması"
+   ],
+   "aciklama": "Şaşkınlık, korku, tiksinti, üzüntü ve mutluluk iki bölgeyle net gösterilebilir; öfke ancak üç bölgede kayıt varsa netleşir."
+  },
+  {
+   "soru": "Öfke kaşını korku kaşından ayıran özellik hangisidir?",
+   "secenekler": [
+    "Öfkede iç uçlar yaklaşmaz",
+    "Öfkede alında yatay çizgiler belirir",
+    "Öfkede kaş iner, korkuda kalkar",
+    "Korkuda kaşlar arasında hiç çizgi olmaz"
+   ],
+   "aciklama": "İki kaşta da iç uçlar birbirine çekilir; öfkede kaş aşağı iner, korkuda yukarı kalkar."
+  },
+  {
+   "soru": "Öfkeli bir yüzün alnında yatay çizgiler görürsen bunlar büyük olasılıkla nedir?",
+   "secenekler": [
+    "Öfkenin şiddetlendiğinin işareti",
+    "Öfkeye karışan şaşkınlığın işareti",
+    "Kişinin öfkeyi maskelediğinin kanıtı",
+    "Yüzün kalıcı kırışıkları"
+   ],
+   "aciklama": "Öfkede alında yatay kırışıklık oluşmaz; görünüyorsa kalıcı kırışıklardır."
+  },
+  {
+   "soru": "Tek başına görülen öfke kaşının olası anlamları arasında hangisi kitapta sayılmaz?",
+   "secenekler": [
+    "Hafif bir mutluluk",
+    "Ciddi bir ruh hali",
+    "Yoğun bir odaklanma",
+    "Bastırılmaya çalışılan öfke"
+   ],
+   "aciklama": "Kitap gizlenen öfke, hafif sinir/başlangıç, ciddiyet, odaklanma ve anlık vurgulayıcı anlamlarını sayar; mutluluk yoktur."
+  },
+  {
+   "soru": "Öfke gözünde üst kapağın inik görünmesinin nedeni nedir?",
+   "secenekler": [
+    "Alt kapağın yukarı doğru itmesi",
+    "İnen kaşın kapağa bastırması",
+    "Yanakların belirgin biçimde yükselmesi",
+    "Bakışın aşağıya doğru yönelmesi"
+   ],
+   "aciklama": "İnen kaş üst kapağın üzerine baskı yaparak gözün üst kısmını daraltır; bu yüzden bu gözler kaşsız oluşamaz."
+  },
+  {
+   "soru": "Kapalı, dudak dudağa bastırılmış öfke ağzı hangi iki durumda görülür?",
+   "secenekler": [
+    "Ağlarken ve kahkaha atarken",
+    "Şaşırdığında ve ardından korkunca",
+    "Saldırıda ve bağırmayı bastırırken",
+    "Esnerken ve hızlı hızlı konuşurken"
+   ],
+   "aciklama": "Kapalı öfke ağzı bedensel saldırı sırasında ya da bağırma/kırıcı söz dürtüsünü bastırırken görülür."
+  },
+  {
+   "soru": "Açık, kare biçimli öfke ağzı en çok neye eşlik eder?",
+   "secenekler": [
+    "Sessiz, içten içe bir kızgınlığa",
+    "Bedensel bir saldırı anına",
+    "Öfkeyi saklama çabasına",
+    "Bağırmaya ya da sözlü öfkeye"
+   ],
+   "aciklama": "Açık ağızlı öfke konuşma sırasında, kişi bağırırken ya da öfkesini sözle ifade ederken görülür."
+  },
+  {
+   "soru": "Kitaba göre engellenmeden doğan öfke en çok ne zaman yoğunlaşır?",
+   "secenekler": [
+    "Engelleyen keyfi ya da kinle davrandığında",
+    "Engel insan değil, bir doğa olayı olduğunda",
+    "Engelleyenin başka seçeneği olmadığında",
+    "Engel çok önemsiz bir işe dair olduğunda"
+   ],
+   "aciklama": "Engelleyenin keyfi, haksız ya da kinci davrandığına (ya da hiç düşünmediğine) inanmak öfkeyi hem daha olası hem daha yoğun kılar."
+  },
+  {
+   "soru": "Öfkeyi güçlü bir patron yerine evdeki köpeğe yöneltmeye kitapta ne denir?",
+   "secenekler": [
+    "Sembolik ifade biçimi",
+    "Günah keçisine kaydırma",
+    "Ahlaki öfke tepkisi",
+    "Karşılıklı öfke döngüsü"
+   ],
+   "aciklama": "Öfkeyi daha güvenli ya da uygun bir hedefe yöneltmek günah keçisine (scapegoat) kaydırmadır."
+  },
+  {
+   "soru": "Sizi tehdit eden kişi önemsiz ve size zarar veremeyecek biriyse kitaba göre ne hissetmeniz olasıdır?",
+   "secenekler": [
+    "Korku",
+    "Üzüntü",
+    "Küçümseme",
+    "Suçluluk duygusu"
+   ],
+   "aciklama": "Zayıf ve zararsız bir tehdit edene karşı öfkeden çok küçümseme duyulur."
+  },
+  {
+   "soru": "Kitaba göre psikolojik incinmeden öfke duymanın ön koşulu nedir?",
+   "secenekler": [
+    "İncitenin sizden güçlü olması",
+    "İncitenin bir yabancı olması",
+    "İncinmenin fiziksel olması",
+    "İnciteni bir ölçüde önemsemeniz"
+   ],
+   "aciklama": "Önemsemediğiniz birinin hakareti olsa olsa küçümseme ya da şaşkınlık doğurur; incinmek için kişiyi önemsemek gerekir."
+  },
+  {
+   "soru": "Kitap ahlaki öfke hakkında hangisini söyler?",
+   "secenekler": [
+    "Toplumsal ve siyasi eylemlerin motorudur",
+    "Yalnızca kişi doğrudan etkilendiğinde duyulur",
+    "Hiçbir zaman kendini haklı gören bir öfke değildir",
+    "Sadece çocuklara yapılan haksızlıkta duyulur"
+   ],
+   "aciklama": "Değerlerimiz çiğnenince duyulan öfke reformdan terörizme kadar toplumsal ve siyasi eylemleri güdüleyebilir."
+  },
+  {
+   "soru": "Kitapta “daha az önemli” olarak anılan iki öfke kaynağı hangileridir?",
+   "secenekler": [
+    "Engellenme ve fiziksel tehdit",
+    "Beklenti ihlali ve karşı öfke",
+    "Psikolojik incinme ve ahlaki ihlal",
+    "Hakarete uğramak ve reddedilmek"
+   ],
+   "aciklama": "Beklentilerin karşılanmaması ve karşılık olarak öfkelenmek, ilk dört ana kaynaktan daha az önemli sayılır."
+  },
+  {
+   "soru": "Öfke ile mutluluk aynı anda yaşandığında kitaba göre nasıl bir ifade ortaya çıkar?",
+   "secenekler": [
+    "Kaygılı ve gergin bir ifade",
+    "Hüzünlü ve dalgın bir ifade",
+    "Küçümseyen, kendini beğenmiş ifade",
+    "Boş, tamamen ifadesiz bir yüz"
+   ],
+   "aciklama": "Kitap öfke ile mutluluğun birlikte yaşanmasını alaycı küçümseme ya da kendini beğenmişlik (smugness) olarak tarif eder."
+  },
+  {
+   "soru": "Öfke karışımlarında öfkenin çoğu zaman diğer duygunun altında kaybolmasının nedeni nedir?",
+   "secenekler": [
+    "Öfkenin yalnızca ağız bölgesinde görünmesi",
+    "Öfkenin duygular arasında en zayıfı olması",
+    "Öfkenin başka duygularla hiç karışmaması",
+    "Öfkenin üç bölgeye ihtiyaç duyması"
+   ],
+   "aciklama": "Bir ya da iki bölge başka duyguya verilince öfke üç bölgede kayıt yapamaz ve mesaj zayıflar."
+  },
+  {
+   "soru": "Öfke mesajının karışımda korunduğu iki istisna hangileridir?",
+   "secenekler": [
+    "Tiksinti-öfke ve bölge içi harmanlama",
+    "Korku-öfke ve şaşkınlık-öfke karışımları",
+    "Mutluluk-öfke ve üzüntü-öfke karışımları",
+    "Küçümseme-öfke ve korku-öfke karışımları"
+   ],
+   "aciklama": "Tiksinti-öfke karışımlarında ve iki duygunun her bölgenin içinde harmanlandığı karışımlarda öfke korunur."
+  },
+  {
+   "soru": "Patricia'nın 38C öfke-tiksinti karışımında kaşların durumu nasıldır?",
+   "secenekler": [
+    "Tamamen kalkık ve birbirinden ayrık",
+    "Arada, yalnızca kısmen yaklaşmış",
+    "Hiç hareket etmemiş, tamamen nötr",
+    "Üzüntüdeki gibi iç uçları kalkık"
+   ],
+   "aciklama": "38C'de inik kaş öfke ile tiksinti arasında bir yerdedir; kaşlar yalnızca kısmen birbirine yaklaşmıştır."
+  },
+  {
+   "soru": "Kitaba göre öfkenin kolay maskelenmesinin nedeni nedir?",
+   "secenekler": [
+    "Öfkenin yüzde hiçbir zaman görünmemesi",
+    "Öfkenin her zaman gülümsemeyle karışması",
+    "Tek bölgeyi örtmenin yetmesi",
+    "Öfkenin yalnızca seste kendini belli etmesi"
+   ],
+   "aciklama": "Öfke üç bölgeye muhtaç olduğundan yalnızca bir bölgeyi kontrol etmek ya da örtmek mesajın kesinliğini azaltır."
+  },
+  {
+   "soru": "Öfke ifadesinde burun deliklerinin genişlemesi hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Öfkenin olmazsa olmaz işaretidir",
+    "Yalnızca korku ifadesinde görülür",
+    "Öfkenin maskelendiğini gösterir",
+    "Şart değil; üzüntüde de görülür"
+   ],
+   "aciklama": "Özet listesine göre burun deliği genişlemesi öfke ifadesi için gerekli değildir, üzüntüde de olabilir."
+  },
+  {
+   "soru": "36B'deki öfke ifadesi neden önemlidir?",
+   "secenekler": [
+    "Üç bölgede hafif işaretin yettiğini gösterir",
+    "Öfkenin tek bir bölgeyle netleştiğini gösterir",
+    "Öfkenin her zaman açık ağızla geldiğini gösterir",
+    "Öfkenin korkuyla asla karışmadığını gösterir"
+   ],
+   "aciklama": "36B'de kaş yalnızca inik, alt yüz hafif gergin; ama her bölgede bir miktar kayıt olduğu için öfke sinyali yeterlidir."
+  },
+  {
+   "soru": "Kitaba göre bazı insanların öfkeden korkmasının olağan nedeni nedir?",
+   "secenekler": [
+    "Öfkenin çevreye bulaşıcı olması",
+    "Saldırı dürtüsünü kaçırma kaygısı",
+    "Öfkenin yüzü çirkinleştirmesi",
+    "Öfkenin hep üzüntüye dönüşmesi"
+   ],
+   "aciklama": "Öfkeden kaçınan kişiler genellikle saldırı dürtülerinin kontrolünü kaybetmekten endişe eder; bu endişe haklı ya da abartılı olabilir."
+  },
+  {
+   "soru": "Öfke-korku karışımında (41B, 41C) hangi duygu baskındır?",
+   "secenekler": [
+    "Öfke",
+    "İkisi eşit",
+    "Korku",
+    "Tiksinti"
+   ],
+   "aciklama": "Korku ağızda, öfke kaş ve gözdeyken öfke zayıf, korku baskın kalır; yüz öfkesiz bir kafa karışıklığıyla da görülebilir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Öfke kaşı",
+   "arka": "Kaşlar aşağı iner ve birbirine yaklaşır; arada dikey çizgiler; alında yatay çizgi yok."
+  },
+  {
+   "on": "Öfke kaşı ile korku kaşı farkı",
+   "arka": "İkisinde de iç uçlar yaklaşır; öfkede kaş iner, korkuda kalkar."
+  },
+  {
+   "on": "Tek başına öfke kaşının 5 olası anlamı",
+   "arka": "Gizlenen öfke, hafif sinir/başlangıç, ciddiyet, yoğun odak, anlık vurgulayıcı."
+  },
+  {
+   "on": "Öfke gözü",
+   "arka": "Gergin kapaklar, sert ve delici bakış; dar ve daha açık iki tipi var."
+  },
+  {
+   "on": "Neden öfke gözü kaşsız olmaz?",
+   "arka": "Üst kapağın inik görünmesini inen kaşın baskısı sağlar."
+  },
+  {
+   "on": "İki öfke ağzı",
+   "arka": "Dudak dudağa bastırılmış kapalı ağız ve açık kare ağız."
+  },
+  {
+   "on": "Kapalı öfke ağzı ne zaman?",
+   "arka": "Fiziksel saldırı sırasında ya da bağırma dürtüsünü bastırırken."
+  },
+  {
+   "on": "Tek başına bastırılmış dudak",
+   "arka": "Hafif/kontrollü öfke, fiziksel efor (ağır kaldırma) ya da konsantrasyon."
+  },
+  {
+   "on": "Öfkenin altın kuralı",
+   "arka": "Üç bölgede kayıt yoksa öfke mesajı belirsizdir."
+  },
+  {
+   "on": "İki bölgeli öfkeyi ne netleştirir?",
+   "arka": "Ses tonu, duruş, eller (sıkılmış yumruk), sözler ve bağlam."
+  },
+  {
+   "on": "Öfke yoğunluğunun işaretleri",
+   "arka": "Kapak gerginliği, gözdeki fırlama, dudak baskısı (çene kırışığı, alt dudak altı şişkinlik), ağız açıklığı."
+  },
+  {
+   "on": "Öfkenin 4 ana kaynağı",
+   "arka": "Engellenme, fiziksel tehdit, psikolojik incinme, ahlaki değerlerin çiğnenmesi."
+  },
+  {
+   "on": "Öfkenin 2 küçük kaynağı",
+   "arka": "Beklentinin karşılanmaması ve size yöneltilen öfkeye karşılık."
+  },
+  {
+   "on": "Engellenmede öfkeyi artıran algı",
+   "arka": "Engelleyenin keyfi, haksız, kinci ya da umursamaz davrandığı inancı."
+  },
+  {
+   "on": "Günah keçisi (scapegoat)",
+   "arka": "Öfkeyi güçlü engelleyen yerine daha güvenli bir hedefe kaydırmak."
+  },
+  {
+   "on": "Tehdit edenin gücü ve duygu",
+   "arka": "Zayıfsa küçümseme, çok güçlüyse korku, denkse öfke-korku karışımı."
+  },
+  {
+   "on": "Sevilen kişiden incinme",
+   "arka": "Öfke yerine/yanında üzüntü; ya da kendini suçlama (kendine öfke)."
+  },
+  {
+   "on": "Öfke + mutluluk",
+   "arka": "Küçümseme ya da kendini beğenmişlik (smugness); “yakaladım seni” ifadesi."
+  },
+  {
+   "on": "Öfke karışımlarında ne olur?",
+   "arka": "Öfke genellikle diğer duygunun altında kaybolur; bu yüzden öfke kolay maskelenir."
+  },
+  {
+   "on": "Öfkenin korunduğu iki istisna",
+   "arka": "Tiksinti-öfke karışımı ve bölgelerin içinde harmanlanmış karışım."
+  },
+  {
+   "on": "38C öfke-tiksinti karışımı",
+   "arka": "Bastırılmış + kalkık üst dudak, kırışık burun, gergin ve torbalı alt kapak, kısmen yaklaşmış kaş: “Nasıl cüret edersin!”"
+  },
+  {
+   "on": "39B",
+   "arka": "Küçümseme ağızda, öfke kaş ve gözde: küçümseme-öfke karışımı."
+  },
+  {
+   "on": "Öfke-şaşkınlık karışımı",
+   "arka": "Şaşkınlık ağızda, öfke kaş-gözde; baskın mesaj şaşkınlık (şok)."
+  },
+  {
+   "on": "41A neden gerçek karışım sayılmaz?",
+   "arka": "Korku kaş-göz + bastırılmış dudak; muhtemelen çığlığı bastıran korkmuş kişi."
+  },
+  {
+   "on": "Burun deliği genişlemesi",
+   "arka": "Öfkede olabilir ama şart değil; üzüntüde de görülebilir."
+  },
+  {
+   "on": "Öfke fizyolojisi",
+   "arka": "Tansiyon artar, yüz kızarır, alın-boyun damarları belirginleşir, beden dikleşir, öne hafif hareket."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu kaş-alın görüntüsü hangi duyguya ait?",
+   "secenekler": [
+    "Korku",
+    "Üzüntü",
+    "Şaşkınlık",
+    "Öfke"
+   ],
+   "aciklama": "Kaşlar aşağı inmiş ve birbirine yaklaşmış, kaşlar arasında dikey çizgiler var (1); alındaki çizgiler (2) kalıcı kırışıklardır."
+  },
+  {
+   "soru": "Bu kaş, öfke kaşından hangi bakımdan ayrılır?",
+   "secenekler": [
+    "Kaş inmek yerine kalkmıştır",
+    "İç uçları birbirinden uzaklaşmıştır",
+    "Kaşların arasında hiç çizgi yoktur",
+    "Yalnızca tek bir kaş hareket etmiştir"
+   ],
+   "aciklama": "Bu korku kaşıdır: iç uçlar yine yaklaşır ama kaş inmek yerine kalkar."
+  },
+  {
+   "soru": "Yüzün geri kalanı nötrken bu kaş için en doğru yorum hangisi?",
+   "secenekler": [
+    "Kesinlikle öfkeli, birazdan patlayacak",
+    "Sinir, ciddiyet ya da yoğun odak olabilir",
+    "Açıkça endişeli ve kaygılı görünüyor",
+    "Bir şeye şaşırmış ve merakla bakıyor"
+   ],
+   "aciklama": "Tek başına öfke kaşı belirsizdir: gizlenen öfke, başlangıç sinirliliği, ciddiyet ya da odaklanma olabilir."
+  },
+  {
+   "soru": "Patricia'nın bu yüzü (yalnızca kaş-alın değişmiş) en çok hangi izlenimi verir?",
+   "secenekler": [
+    "Belirsiz bir ciddiyet",
+    "Bastırılmış öfke",
+    "Endişe ya da kaygı",
+    "Hafif mutluluk"
+   ],
+   "aciklama": "Korku kaşı tek başına bile açıkça endişeli ya da kaygılı görünür; öfke kaşı ise belirsiz kalır."
+  },
+  {
+   "soru": "Bu yüzde kaş ve göz kapakları değişmiş, ağız nötr. Kitaba göre mesaj nedir?",
+   "secenekler": [
+    "Kesin, eksiksiz bir öfke",
+    "Açık ve tartışmasız bir korku",
+    "Gizlenmeye çalışılan bir mutluluk",
+    "Belirsiz: öfke, kararlılık ya da odak"
+   ],
+   "aciklama": "Kaş ve göz kapağı, yani iki bölgede öfke görünse bile anlam belirsizdir."
+  },
+  {
+   "soru": "Bu ağız tipi, öfkenin hangi biçimine eşlik eder?",
+   "secenekler": [
+    "Bağırmaya ya da sözlü öfkeye",
+    "Bağırmayı bastırma çabasına",
+    "Bedensel bir saldırı anına",
+    "Sessiz ve kontrollü bir sinire"
+   ],
+   "aciklama": "Açık, kare biçimli öfke ağzı bağırırken ya da öfke sözle ifade edilirken görülür."
+  },
+  {
+   "soru": "Yüzün geri kalanı nötr olsa bu ağız tek başına neyi gösterebilir?",
+   "secenekler": [
+    "Kesinlikle yoğun bir öfkeyi",
+    "Hafif öfke, efor ya da odağı",
+    "Kesinlikle derin bir üzüntüyü",
+    "Mutlaka bir tiksinti tepkisini"
+   ],
+   "aciklama": "Tek başına bastırılmış dudak hafif/kontrollü öfke, fiziksel efor ya da konsantrasyon olabilir."
+  },
+  {
+   "soru": "Bu yüzdeki ifade neden belirsiz değil, öfke olarak okunur?",
+   "secenekler": [
+    "Ağız kare biçiminde açıldığı için",
+    "Alında yatay çizgiler belirdiği için",
+    "Her bölgede hafif bir işaret olduğu için",
+    "Yalnızca gözler aşırı gergin olduğu için"
+   ],
+   "aciklama": "36B'de kaş inik, gözler fırlamış ve alt kapak gergin, alt yüzde hafif gerginlik ve burun deliği genişlemesi var: her bölgede kayıt öfkeyi netleştirir."
+  },
+  {
+   "soru": "Bu tam ifade hangi duruma en çok uyar?",
+   "secenekler": [
+    "Çığlığı bastırmaya çalışan korkmuş kişi",
+    "Ağır bir kutu kaldıran kişi",
+    "Kötü bir koku alan kişi",
+    "Birine bağıran, sözle saldıran kişi"
+   ],
+   "aciklama": "Üç bölgede öfke ve açık kare ağız: bağırma ya da sözlü öfke; açık öfke gözü mesajı daha da vurgular."
+  },
+  {
+   "soru": "Bu yüzde hangi iki duygu her bölgenin içinde harmanlanmış?",
+   "secenekler": [
+    "Öfke ve tiksinti",
+    "Korku ve şaşkınlık",
+    "Üzüntü ve öfke",
+    "Mutluluk ve küçümseme"
+   ],
+   "aciklama": "Bastırılmış ama üst dudağı kalkık ağız, kırışık burun, gergin ve torbalı alt kapak, kısmen yaklaşmış kaş: öfke-tiksinti karışımı (38C)."
+  },
+  {
+   "soru": "Bu karışımda ağız hangi duyguyu taşıyor?",
+   "secenekler": [
+    "Korku",
+    "Küçümseme",
+    "Mutluluk",
+    "Şaşkınlık duygusu"
+   ],
+   "aciklama": "39B: ağızda küçümseme, kaş ve gözlerde öfke var; küçümseme-öfke karışımı."
+  },
+  {
+   "soru": "Bu yüzün baskın mesajı nedir?",
+   "secenekler": [
+    "Saf ve yoğun öfke",
+    "Tiksinti ve iğrenme",
+    "Şaşkınlık (şok)",
+    "Derin bir hüzün"
+   ],
+   "aciklama": "Öfke kaş-gözde, şaşkınlık ağızda; ama baskın mesaj şaşkınlıktır, öfke kesin değildir."
+  },
+  {
+   "soru": "Korku kaşı ve gözüne bastırılmış dudak eşlik ediyor. Yazarlar bu yüzü nasıl yorumlar?",
+   "secenekler": [
+    "Eksiksiz, tam bir öfke ifadesi",
+    "Gerçek bir öfke-korku karışımı",
+    "Mutluluğunu saklamaya çalışan biri",
+    "Çığlığı bastırmaya çalışan biri"
+   ],
+   "aciklama": "41A: yazarlar bunun gerçek bir karışım olduğundan kuşkulu; büyük olasılıkla korkudan çığlık atmamak için dudaklar bastırılıyor."
+  },
+  {
+   "soru": "Bu karışımda hangi duygu baskın görünür?",
+   "secenekler": [
+    "Korku",
+    "Öfke",
+    "Mutluluk",
+    "Tiksinti"
+   ],
+   "aciklama": "41C: korku ağızda, öfke kaş ve gözde; öfke zayıf, korku baskın kalır."
+  },
+  {
+   "soru": "Bu yüz hangi duygunun tam ifadesidir?",
+   "secenekler": [
+    "Üzüntü",
+    "Öfke",
+    "Tiksinti",
+    "Korku"
+   ],
+   "aciklama": "İnik ve yaklaşmış kaş, gergin kapaklar ve sert bakış, sıkıca bastırılmış dudaklar: kapalı ağızlı tam öfke (42A)."
+  }
+ ]
+}

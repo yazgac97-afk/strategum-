@@ -1,0 +1,590 @@
+{
+ "id": "ey25",
+ "kitap": "ekmanyuz",
+ "bolum": "Facial Deceit",
+ "baslik": "Facial Deceit I: Display Rules and the Techniques of Facial Management",
+ "alt": "Why and how people control their faces: four reasons, three techniques",
+ "ozet": "Facial expressions are considered more trustworthy than words, yet everyone lies with their face from time to time. This module explains why controlling the face is harder than controlling words, the simple rules people use, the four reasons for facial control (cultural and personal display rules, vocational requirements, the needs of the moment) and the three management techniques (qualifying, modulating, and falsifying: simulating, neutralizing, masking).",
+ "dersler": [
+  {
+   "baslik": "Why do we trust the face, and why are we fooled?",
+   "metin": "People find facial expressions of emotion more trustworthy than words; almost everyone has had a moment when they thought they could tell from someone's face that he was lying. The authors say that no matter what your political persuasion, there was probably at least one witness in the Senate Watergate Hearings whose facial expressions proved to you that he was lying. Yet nearly everyone has been taken in by facial expressions. The book distinguishes two kinds of lie: the lie of commission, when the person's face shows a feeling he does not feel at all; and the lie of omission, when what the person actually feels leaves no trace on his face. It is not only actors or politicians who lie convincingly with their faces; almost everyone tries it sometimes. Children are taught not only what they should not say, but what looks they should not allow on their face: “Don't you look angry at me!” “Wipe that look off your face!” They are also taught to put on false faces, usually smiling ones: “Smile at that nice man; he wants to help you.” Well before adulthood, most people have learned to manage their faces to meet the demands of society.",
+   "noktalar": [
+    "Facial expression is considered more trustworthy than words",
+    "Lie of commission: showing an emotion not felt",
+    "Lie of omission: not showing at all what is felt",
+    "Almost everyone sometimes lies with their face",
+    "Facial control is taught in childhood (“Wipe that look off your face!”)"
+   ]
+  },
+  {
+   "baslik": "Why is controlling the face harder than controlling words?",
+   "metin": "According to the authors, people manage their faces, but not perfectly. They are more practiced at lying with words than with the face, and more practiced with the face than with the body; because you are held more responsible for your words than for your face, and what you say is interpreted more than your face is (and the face more than the body). But the difference between words and face is not great. Monitoring words is easier than monitoring the face, for two reasons: facial expressions can flash on and off in less than a second; and you can listen to your own words as the other person does and change them word by word, even in the middle of a word, but you cannot see your own face. Trying to see it would also disrupt the conversation. Instead you must rely on a less accurate source of information: the feedback from your facial muscles.",
+   "noktalar": [
+    "Order of practice: words > face > body",
+    "Why: we are held more responsible for our words",
+    "Facial expressions can last less than a second",
+    "You hear your own words, but cannot see your own face",
+    "The only source for the face: muscle feedback (less accurate)"
+   ]
+  },
+  {
+   "baslik": "Falsifying and inhibiting: the face has no dictionary, and its response is involuntary",
+   "metin": "Falsifying words is easier than falsifying the face. You were explicitly taught to speak; you have a vocabulary and a grammar, and there is a dictionary to consult, even a thesaurus. You can write out in advance what you will say, rehearse it aloud, and ask a friend to point out the wrong word. Try that with the face: your critic has few words to describe the mistake on your face, his views are based on intuition, and such vague criticism does not help you change your expression. You were not taught to speak with your face; what you learned was not which muscle to move for each emotion, but the need to control your face. Inhibiting what is revealed in words is much easier than inhibiting what is revealed in the face; one reason is speed, and more important is that the facial expressions triggered during emotion are involuntary. When a rabid-looking dog runs at you barking, your heart speeds up, your breathing quickens and your facial muscles automatically form the fear blueprint; there is no automatic string of words that will come out of your mouth, at most a gasp or a scream. Being involuntary does not mean uncontrollable: just as you can breathe fast whenever you want, you can put on a face whenever you want; but controlling your breathing in a moment of fear means struggling against opposing impulses. The same is true of the face.",
+   "noktalar": [
+    "For words there is a dictionary, rehearsal and concrete criticism; for the face there is not",
+    "We were taught to control the face, not the muscles",
+    "Facial expressions of emotion are involuntary; words are not",
+    "The dog example: the face automatically forms the fear blueprint",
+    "Involuntary ≠ uncontrollable; but control is a struggle"
+   ]
+  },
+  {
+   "baslik": "The face tells both truth and lies; people's simple rules",
+   "metin": "Because people practice the face less than words, can monitor it less, and can falsify and inhibit it less, facial expression holds the promise of revealing what a person really feels. But because people are taught to control their faces, and can inhibit an involuntary response or put on a face they do not feel at all, the expression can deceive you. In a conversation the face can be more accurate than words (words also contain deception clues, such as slips of the tongue); but the face can also be even more misleading than words. Most people follow these simple rules: The eyes are the most truthful. If a person says in words that he feels an emotion but shows no emotion on his face, you distrust the words. If he says in words that he feels a negative emotion and smiles, it depends on the situation: you believe someone who says he is afraid of the dentist and smiles, treating the smile as a social comment; but if someone disappointed in an appealing way says he is angry and smiles, you distrust the words. If a person does not put something into words but shows it on his face, especially if he denies it in words, you believe the face: someone who says “I'm not at all surprised” and looks surprised is surprised. According to the authors, these rules probably work part of the time, but they can be improved upon.",
+   "noktalar": [
+    "The face can be both more accurate and more misleading",
+    "Rule 1: The eyes are the most truthful",
+    "Rule 2: The words say it, the face shows no emotion → distrust the words",
+    "Rule 3: Negative words + a smile → it depends on the situation",
+    "Rule 4: The words deny it, the face shows it → believe the face",
+    "These rules work part of the time; they can be improved upon"
+   ]
+  },
+  {
+   "baslik": "Reason 1: Cultural display rules",
+   "metin": "The authors coined the term “display rules” for what people learn, probably quite early in life, about the need to manage the appearance of particular emotions in particular situations. For example, in the United States middle-class, urban, white, adult males follow the display rule of not showing fear in public; young women of the same group who have not yet become mothers follow the rule of not showing anger in public. These rules are learned by being told or by observation and imitation; once learned, they work as habits, like driving a car; you think about them only in an unfamiliar setting (the rules vary from culture to culture) or when you cannot work out the situation, your role, or what is expected of you. The rules can also be more specific: at middle-class American weddings the bride and her family may cry or look sad, the groom and his family may not. A rule often also specifies what must be shown in place of the forbidden emotion: in beauty contests it is the winners, not the losers, who burst into tears, because the losers must conceal distress and show at least slight happiness, while the winner only has to be careful not to look smug. Before the announcement, everyone is concentrating on not crying but smiling; when the winner is announced, the obligation to hold back the tears is lifted. Rules also adjust intensity: at a funeral there is a kind of pecking order of the right to grieve; if the dead man's secretary shows more intense grief than his wife, she implies something improper about their relationship.",
+   "noktalar": [
+    "Display rule: which emotion is shown, where, and how much",
+    "Example: men don't show fear, young women don't show anger (the book's US example)",
+    "Works like a habit; varies from culture to culture",
+    "Wedding: the bride may cry, the groom may not",
+    "Beauty contest: the winner cries, the losers smile",
+    "A pecking order of grief intensity at a funeral"
+   ]
+  },
+  {
+   "baslik": "Reasons 2–4: Personal rules, vocation and the needs of the moment",
+   "metin": "Cultural display rules are conventions followed by all (non-rebellious) members of a particular class, subculture or culture; they are the first and most widespread reason for facial control. The second reason is personal display rules: habits arising from the idiosyncrasies of family life. Someone may have been brought up never to look angrily at an authority figure, or at someone of the opposite sex. A personal rule can also be very general: histrionic persons customarily overintensify all emotions; poker-faced persons try to maintain a constant neutral expression. The third reason is vocational requirements: actors, good diplomats, lawyers, salespeople, politicians, doctors, nurses, perhaps teachers must be skilled at managing their faces. It is not known whether they entered these professions because they were already skilled, or acquired the skill through training. The fourth reason is the need of the moment: a guilty prisoner testifying to his innocence (unless he is a professional criminal) serves not a rule or a profession but his own escape; an embezzler must show false surprise when the theft is discovered; a husband who runs into his lover while with his wife must inhibit the smile that would show his pleasure.",
+   "noktalar": [
+    "Personal rules: habits specific to a family",
+    "The histrionic person overintensifies, the poker-faced person stays neutral",
+    "Vocation: actor, diplomat, lawyer, salesperson, doctor, nurse",
+    "Talent or training — not known",
+    "Need of the moment: lying to save oneself (the prisoner, embezzler and lover examples)"
+   ]
+  },
+  {
+   "baslik": "“Message control” instead of “lying”: both messages carry information",
+   "metin": "When someone is said to be lying with his face or his words, it is usually a need of the moment that is meant. Yet all four reasons can involve false messages or the omission of messages; society condemns the lie told for personal gain more than one told because of personality, profession or its own conventions. According to the authors, the word “lie” can be misleading, because it implies that the only important thing is the true feeling underneath; but the false message is important as well, if you know it is false. That is why they propose calling the process “message control.” Sometimes people do not control their messages; the information is internally consistent: this is frank or honest communication. At other times they conceal one message and substitute another; then there are two conflicting messages, one reflecting the actual feeling and the other what the person wants to convey or thinks he should convey. If someone in a severe depression, while still sad, conceals his sad expression and tries to look moderately happy, taking him to be happy will mislead you; but ignoring his effort to look happy will also mislead you, because it may be telling you that he is beginning to feel better, that he is not to be trusted, that he wants to please you, or that you don't need to worry so much about him.",
+   "noktalar": [
+    "All four reasons can involve false or omitted messages",
+    "Society most condemns the lie for personal gain",
+    "The proposed term: message control",
+    "Frank communication: the messages are consistent",
+    "Both conflicting messages carry information (the depression example)"
+   ]
+  },
+  {
+   "baslik": "Technique 1: Qualifying",
+   "metin": "When managing your facial appearance, you can qualify the appearance of the emotion you feel, modulate its expression, or falsify the message. In qualifying, you add a further expression to the one you have just shown, as a comment on it. If you show fear as the dentist approaches and then add an element of disgust, you are telling the dentist you are disgusted with yourself for being afraid. The intensity of the felt expression does not change (as in modulating), and it is not concealed or replaced by an unfelt expression (as in falsifying). The qualifying expression follows the first immediately; it may be a social comment required by a cultural or personal rule, or it may be a genuine additional feeling. The most common qualifier is the smile, and it is added to any of the negative emotions: it tells the likely consequences or limits of the negative emotion, how seriously it should be taken, and that you are still in control. A smile added to anger means “I won't go too far”; if the smile is blended with the anger instead of being added afterward, it says you are enjoying being angry. A smile added to sadness means “I can stand it,” “I won't cry again,” “I'm not going to kill myself”; added to fear, it means “I'll go through with it anyway,” “I'm not going to run away.” Qualifying is the mildest form of management; it distorts very little, usually arises from display rules rather than from the needs of the moment, and its traces are usually obvious; that is why the authors do not deal separately with ways of recognizing it.",
+   "noktalar": [
+    "Qualifying: adding a comment to an expression afterward",
+    "The dentist example: fear + disgust at oneself",
+    "The most common qualifier: the smile",
+    "Anger + a smile afterward = “I won't go too far”; a blended smile = enjoying the anger",
+    "Sadness + smile = “I can stand it”; fear + smile = “I'm not going to run away”",
+    "The mildest and usually obvious form of management"
+   ]
+  },
+  {
+   "baslik": "Technique 2: Modulating",
+   "metin": "In modulating, you change the intensity of the expression so as to show more or less than you feel; you do not add a comment to the message, nor do you change the kind of message. There are three ways to modulate: varying the number of facial areas involved, the duration of the expression, or the excursion of the facial muscles. John, following the rule of deintensifying fear to apprehension when afraid, instead of the full fear expression involving all three areas, does one or more of the following: removes the fear from the mouth, perhaps from the eyes too, or shows the fear only with the mouth; shortens the duration of the expression; stretches the mouth less, tenses the lower lid less, raises and draws together the brow less. If he felt only apprehension and wanted to look afraid, he would reverse these steps and intensify the expression. According to the authors, people usually use all three ways at once when modulating.",
+   "noktalar": [
+    "Modulating: increasing or decreasing intensity",
+    "Way 1: the number of areas involved",
+    "Way 2: the duration of the expression",
+    "Way 3: the excursion of the muscle movement",
+    "The three ways are usually used together"
+   ]
+  },
+  {
+   "baslik": "Technique 3a: Simulating",
+   "metin": "In falsifying, you either show an emotion when you feel none (simulating), show nothing of an emotion you do feel (neutralizing), or cover an emotion you feel with the appearance of one you do not feel (masking). In simulating, while experiencing no emotion you try to give the impression of experiencing a particular emotion: like putting on a sad expression while listening to a misfortune that has befallen someone thought to be your close friend, even though you don't care at all. Successful simulation requires remembering how each emotion feels on the inside of your face, so that you can voluntarily put your face into that state. You usually cannot know in advance that you will need to simulate; you have no chance to rehearse in a mirror. Children and adolescents often practice facial expressions in a mirror to become skilled, and adults practice for special occasions of which they have notice. Most often, however, you must rely on proprioceptive sensations — how your face feels from the inside; you must be sensitive to these sensations and match them to your memory of how your face felt when you were angry or afraid.",
+   "noktalar": [
+    "Falsifying = simulating, neutralizing, masking",
+    "Simulating: showing an emotion when there is none",
+    "Required: remembering how the emotion feels inside the face",
+    "Mirror rehearsal is often not possible",
+    "Relying on proprioceptive sensations"
+   ]
+  },
+  {
+   "baslik": "Techniques 3b–c: Neutralizing and masking",
+   "metin": "Neutralizing is the opposite of simulating: while experiencing a strong emotion you try to look as if you feel nothing; it is an extreme deintensification that brings intensity down to zero. In neutralizing, the person tries to keep the facial muscles relaxed, inhibiting any contraction; to freeze the face into a nonemotional poker face (setting the jaw, tightening but not pressing the lips, staring without tensing the lids); or to camouflage the face (biting the lips, sucking the lips, wiping the eyes, rubbing part of the face). According to the book, neutralizing is very difficult, especially if strong events are provoking an emotional reaction; typically the person looks so wooden or tense that he at least gives away the fact that he is falsifying, even if the actual emotion is not revealed. That is why people most often mask rather than neutralize; masking is easier and more successful. In masking, an unfelt emotion is simulated to cover a felt one: looking sad at news of a misfortune while feeling nothing is simulating; feeling disgust and covering it with a sad look is masking. People mask because hiding one expression with another is easier than showing nothing, and because the reason for hiding an emotion usually requires a false statement in its place: a depressed person who must not be suspected of still thinking about suicide must not only neutralize sadness but also show happiness. The smile, the most common qualifier, is also the most common mask. According to the reason Darwin first suggested, the muscle movements of the smile are the most different from those of the negative emotions; anatomically, the smile best conceals anger, disgust, sadness or fear in the lower face; and the social situation often calls for the friendly message of the smile. Sometimes one negative emotion is masked with another (anger over fear, sadness over anger), and sometimes happiness is masked with a negative expression. All three techniques can be used for any of the four reasons.",
+   "noktalar": [
+    "Neutralizing: relaxing, freezing into a poker face, or camouflaging",
+    "Neutralizing is hard; the person looks wooden/tense",
+    "Masking: covering what is felt with what is not felt; easier and more successful",
+    "The smile is the most common mask: according to Darwin, the movement most different from the negative emotions",
+    "A negative emotion can also be masked with a negative one (anger over fear)",
+    "Three techniques × four reasons: every combination is possible"
+   ]
+  }
+ ],
+ "puf": [
+  "When reading someone's face, register both messages: what they feel and what they are trying to show. According to the book, the false message also tells you something.",
+  "According to the book, the rule “the eyes are the most truthful” works only part of the time; don't rely on it alone — use the clues in the next module as well.",
+  "In a foreign culture or a new setting, pay attention to what people do not show; display rules vary from culture to culture.",
+  "Know that when managing your own face you are less successful than with your words; before an important conversation, pay attention to how your face feels from the inside.",
+  "If someone says “I'm scared” while smiling, the smile is usually a comment (“I'll go through with it anyway”); you can trust their words.",
+  "If a face looks excessively frozen and wooden, assume something is being hidden even if you can't see the emotion; neutralizing often gives itself away.",
+  "Don't ignore a depressed loved one's effort to look happy; that effort may signal recovery, a wish to please you, or a warning.",
+  "Remember that at ceremonies such as funerals and weddings people adjust their expressions according to rules; don't immediately take a difference in intensity for the “real feeling.”",
+  "If you know someone who is poker-faced or who exaggerates everything, consider that this may be a personal display rule.",
+  "When talking with someone whose profession involves facial management, such as a diplomat, salesperson or lawyer, don't take their facial expression at face value.",
+  "Be honest with yourself: which technique do you use most — qualifying with a smile, deintensifying, or masking?",
+  "If you want to show the other person your anger but also convey that you are in control, according to the book a deliberately deintensified anger expression sends that message."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A friend says “I'm not at all surprised,” but her brows are raised, her eyes wide open and her jaw dropped.",
+   "soru": "According to the simple rules people follow, what do you believe?",
+   "secenekler": [
+    "Her face; against denying words, the face wins",
+    "Her words; facial expressions are never reliable",
+    "Neither; no judgment can be made in such cases",
+    "Her words; because surprise is easy to fake on the face"
+   ],
+   "aciklama": "If a person denies something in words but shows it on the face, people believe the face; the book gives this example."
+  },
+  {
+   "durum": "At a beauty contest the winner's name is announced; the contestant declared the winner starts sobbing, while the others smile.",
+   "soru": "How does the book explain this picture?",
+   "secenekler": [
+    "Because the losers actually left the contest satisfied",
+    "The rules leave the losers smiling and release the winner to cry",
+    "Because the winning contestant is actually sad to have won",
+    "Because crying is always the sign of the most intense happiness"
+   ],
+   "aciklama": "The losers must conceal distress and show slight happiness; the winner's obligation to hold back tears is lifted, and she only has to avoid looking smug."
+  },
+  {
+   "durum": "In a business meeting your manager makes it clear he is very annoyed with you, but then smiles slightly.",
+   "soru": "What might this smile added afterward be saying?",
+   "secenekler": [
+    "That he takes great, sly pleasure in his anger",
+    "That he was never actually angry and was joking",
+    "That he won't go too far",
+    "That he is afraid of you and backing down"
+   ],
+   "aciklama": "A qualifying smile added to anger afterward means “I won't go too far”; if the smile were blended with the anger, it would mean enjoying the anger."
+  },
+  {
+   "durum": "On hearing of a misfortune that has befallen someone he dislikes, an acquaintance actually feels inward disgust, but puts on a sad expression.",
+   "soru": "In the book's terms, which technique is this?",
+   "secenekler": [
+    "Simulating; because he shows a sad expression",
+    "Qualifying; he adds a comment to his sadness",
+    "Modulating; he increases the intensity of the disgust",
+    "Masking; the disgust is being covered"
+   ],
+   "aciklama": "Feeling nothing and looking sad would be simulating; covering felt disgust with a sad look is masking."
+  },
+  {
+   "durum": "A loved one who is coming out of a severe depression tries, even if forced, to smile while talking with you.",
+   "soru": "According to the book, how should you assess this?",
+   "secenekler": [
+    "Take into account both the lingering sadness and the message of the effort",
+    "Look at the smile and decide they have fully recovered",
+    "Ignore the smile completely and focus only on the sadness",
+    "Tell them right away that their smile is fake"
+   ],
+   "aciklama": "Both messages carry information: taking them to be happy misleads you, and so does ignoring their effort; the effort may convey recovery, a wish to please you, or something else."
+  },
+  {
+   "durum": "A student waiting for an exam result is very frightened, but tries to keep their face completely expressionless in front of friends; they clench their jaw and bite their lip.",
+   "soru": "According to the book, what is the likely result of this effort?",
+   "secenekler": [
+    "A flawless poker face; no one notices anything",
+    "Even if the fear doesn't show, the falseness may be sensed",
+    "The fear soon turns into happiness",
+    "It is certain their friends will think they are angry"
+   ],
+   "aciklama": "Neutralizing is very difficult; the person usually looks so tense and wooden that the falsifying is noticed even if the emotion is not revealed."
+  },
+  {
+   "durum": "At a wedding, the bride's mother wipes away her tears while the groom's father keeps smiling and does not cry even when his eyes fill.",
+   "soru": "What best explains this difference?",
+   "secenekler": [
+    "The groom's father not being moved by the wedding at all",
+    "The bride's mother being unhappy about the wedding",
+    "A display rule specific to their role",
+    "Men in general never feeling sadness"
+   ],
+   "aciklama": "According to the book, at middle-class American weddings the bride and her family may cry, the groom and his family may not: a display rule specific to role and situation."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the book, what is a “lie of omission”?",
+   "secenekler": [
+    "Showing on the face an emotion that is not felt at all",
+    "The felt emotion leaving no trace on the face",
+    "Describing an emotion in exaggerated words",
+    "Changing a facial expression afterward with a comment"
+   ],
+   "aciklama": "In a lie of omission, what the person actually feels does not show on the face at all; in a lie of commission, an emotion that is not felt is shown."
+  },
+  {
+   "soru": "According to the book, through which channel are people most practiced at lying?",
+   "secenekler": [
+    "Body movements",
+    "Facial expressions",
+    "Words",
+    "Tone of voice"
+   ],
+   "aciklama": "The order is words > face > body, because we are held most responsible for our words."
+  },
+  {
+   "soru": "Which is one of the reasons monitoring words is easier than monitoring the face?",
+   "secenekler": [
+    "Facial expressions are always slow and long",
+    "The facial muscles give no feedback at all",
+    "Words come out involuntarily",
+    "You hear your words but can't see your face"
+   ],
+   "aciklama": "You can hear your own words one by one and change them; you cannot see your own face and must rely on less accurate muscle feedback."
+  },
+  {
+   "soru": "According to the authors, what makes producing a false expression with the face difficult?",
+   "secenekler": [
+    "The face has no dictionary and no rehearsal",
+    "The facial muscles are excessively strong",
+    "Expressions are completely different in every culture",
+    "The face can only be seen in a mirror"
+   ],
+   "aciklama": "For speech there is a dictionary, rehearsal and concrete criticism; for the face there is not. We were taught to control the face, not the muscles."
+  },
+  {
+   "soru": "What point is the rabid dog example given to illustrate?",
+   "secenekler": [
+    "That fear always ends in flight",
+    "That facial expression is triggered involuntarily",
+    "That words are much faster than the face",
+    "That dogs can read human faces"
+   ],
+   "aciklama": "The heart, breathing and facial muscles respond automatically; there is no automatic string of words, at most a gasp or a scream."
+  },
+  {
+   "soru": "According to the book, what does it NOT mean for facial expression to be “involuntary”?",
+   "secenekler": [
+    "That it is triggered automatically in the moment of emotion",
+    "That controlling it is a struggle against opposing impulses",
+    "That it can never be controlled",
+    "That it works like breathing"
+   ],
+   "aciklama": "Being involuntary does not mean uncontrollable; like breathing fast, it can be done at will, but in the moment of emotion control means struggling against opposing impulses."
+  },
+  {
+   "soru": "According to people's simple rules, what happens if someone says he feels a negative emotion and smiles?",
+   "secenekler": [
+    "The words are always trusted",
+    "The smile is always trusted",
+    "Neither is ever trusted",
+    "It depends on the situation"
+   ],
+   "aciklama": "Someone who says he is afraid of the dentist and smiles is believed; someone disappointed in an appealing way who says he is angry and smiles is not."
+  },
+  {
+   "soru": "What do “display rules” describe?",
+   "secenekler": [
+    "The management of emotions according to the situation",
+    "The anatomical limits of facial muscle movement",
+    "The lighting rules to follow in photography",
+    "How long micro expressions last"
+   ],
+   "aciklama": "Display rules are rules, probably learned early in life, about how particular emotions are to be managed in particular situations."
+  },
+  {
+   "soru": "According to the book, when do people consciously think about display rules?",
+   "secenekler": [
+    "Constantly and consciously in every conversation",
+    "In an unfamiliar setting or when their role is unclear",
+    "Only during childhood",
+    "They never think about them consciously"
+   ],
+   "aciklama": "The rules work as habits, like driving a car; they are thought about in a foreign culture or when the situation and role are unclear."
+  },
+  {
+   "soru": "How does the book explain the winner crying at beauty contests?",
+   "secenekler": [
+    "By the winner actually being disappointed",
+    "By the winner being required by the rules to cry",
+    "By the obligation to hold back tears being lifted",
+    "By crying not being forbidden for the losers"
+   ],
+   "aciklama": "Before the announcement everyone concentrates on not crying; the winner no longer needs to hold back the tears and only has to avoid looking smug."
+  },
+  {
+   "soru": "Which function of display rules does the funeral example show?",
+   "secenekler": [
+    "Forbidding an emotion completely",
+    "Substituting one emotion for another",
+    "Setting rules only for men",
+    "Adjusting the intensity of an emotion"
+   ],
+   "aciklama": "The intensity of grief is adjusted according to a pecking order of legitimate rights; if the secretary shows more intense grief than the wife, she implies something improper."
+  },
+  {
+   "soru": "Histrionic people overintensifying all emotions is an example of which reason for control?",
+   "secenekler": [
+    "A personal display rule",
+    "A cultural display rule",
+    "Vocational requirement",
+    "The need of the moment"
+   ],
+   "aciklama": "Personal display rules are habits arising from family life; they can also be very general: the histrionic person overintensifies, the poker-faced person stays neutral."
+  },
+  {
+   "soru": "An embezzler showing false surprise when the theft is discovered illustrates which reason?",
+   "secenekler": [
+    "A cultural display rule",
+    "The need of the moment",
+    "Vocational requirement",
+    "A personal display rule"
+   ],
+   "aciklama": "A lie of the moment told to save oneself is the need of the moment."
+  },
+  {
+   "soru": "Which term do the authors propose instead of “lying,” and why?",
+   "secenekler": [
+    "Emotion suppression; because a negative emotion is always hidden",
+    "Facial mask; because a smile is always used",
+    "Message control; the false message also gives information",
+    "Social role; because everyone is always playing a role"
+   ],
+   "aciklama": "“Lying” implies that only the true feeling matters; but a message known to be false also gives important information."
+  },
+  {
+   "soru": "Which feature distinguishes qualifying from modulating and falsifying?",
+   "secenekler": [
+    "The intensity of the emotion is deliberately changed",
+    "The emotion is completely hidden and wiped out",
+    "An emotion that is not felt is shown",
+    "A comment is added to the emotion"
+   ],
+   "aciklama": "In qualifying, the intensity of the felt expression does not change and it is not hidden; a comment expression is simply added right after it."
+  },
+  {
+   "soru": "According to the book, what does a qualifying smile added to fear mean?",
+   "secenekler": [
+    "“I'll go through with it anyway”",
+    "“Actually I'm not afraid at all”",
+    "“I take great pleasure in this”",
+    "“I'm very angry with you”"
+   ],
+   "aciklama": "A smile added to fear means “I'll go through with it anyway,” “I'm not going to run away.”"
+  },
+  {
+   "soru": "Why do the authors not deal separately with ways of recognizing qualifying?",
+   "secenekler": [
+    "Because recognizing qualifying is completely impossible",
+    "Little distortion; its traces are usually obvious",
+    "Because qualifying is seen only in young children",
+    "Because qualifying always arises from the need of the moment"
+   ],
+   "aciklama": "Qualifying is the mildest form of management; it distorts the message very little and is usually plainly visible."
+  },
+  {
+   "soru": "What are the three ways of modulating?",
+   "secenekler": [
+    "Smile, brow and tone of voice",
+    "Simulating, neutralizing and masking",
+    "Number of areas, duration, excursion",
+    "Onset, duration and offset time"
+   ],
+   "aciklama": "Modulating is done by changing the number of areas involved, the duration of the expression, or the excursion of the muscle movement."
+  },
+  {
+   "soru": "What is the difference between simulating and masking?",
+   "secenekler": [
+    "In simulating an emotion is hidden; in masking nothing is hidden",
+    "Simulating can be done only with a smile",
+    "Masking can be done only with a neutral face",
+    "In simulating there is no emotion beneath; in masking there is"
+   ],
+   "aciklama": "Showing an emotion while feeling nothing is simulating; covering a felt emotion with another expression is masking."
+  },
+  {
+   "soru": "According to the book, what does successful simulation require most?",
+   "secenekler": [
+    "How the emotion feels on the face",
+    "A long rehearsal in front of the mirror",
+    "Extraordinarily strong facial muscles",
+    "An inattentive other person"
+   ],
+   "aciklama": "There is usually no chance to rehearse; you have to match proprioceptive sensations with the memory of how the emotion feels on the face."
+  },
+  {
+   "soru": "Which of the following is NOT one of the ways of neutralizing listed in the book?",
+   "secenekler": [
+    "Keeping the facial muscles relaxed",
+    "Showing the felt emotion in an exaggerated way",
+    "Freezing the face into a poker face",
+    "Camouflaging by biting the lips or rubbing the face"
+   ],
+   "aciklama": "Neutralizing is done by relaxing, freezing or camouflaging; exaggerating belongs to modulating (intensifying)."
+  },
+  {
+   "soru": "According to the book, why do people mask more often than they neutralize?",
+   "secenekler": [
+    "Because masking is never noticed",
+    "Because neutralizing is a skill unique to professionals",
+    "Because it is easier and more successful",
+    "Because masking is required by display rules"
+   ],
+   "aciklama": "Hiding one expression with another is easier than showing nothing, and the reason for hiding usually requires a false message in its place."
+  },
+  {
+   "soru": "Drawing on Darwin, what is the anatomical reason the smile is the most common mask?",
+   "secenekler": [
+    "The smile is the easiest muscle movement",
+    "The smile almost closes the eyes",
+    "The smile also moves the brows upward",
+    "It is the movement most different from the negative emotions"
+   ],
+   "aciklama": "The muscle movements of the smile are the most different from those of the negative emotions; it best conceals anger, disgust, sadness and fear in the lower face."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Lie of commission",
+   "arka": "Showing on the face an emotion that is not felt at all."
+  },
+  {
+   "on": "Lie of omission",
+   "arka": "The felt emotion not showing on the face at all."
+  },
+  {
+   "on": "The order of practice in lying",
+   "arka": "Words > face > body; because we are held most responsible for our words."
+  },
+  {
+   "on": "Why is monitoring the face hard?",
+   "arka": "Expressions can last less than a second and you cannot see your own face; you rely only on muscle feedback."
+  },
+  {
+   "on": "Why is falsifying the face hard?",
+   "arka": "For the face there is no dictionary, rehearsal or concrete criticism; we were taught control, not the muscles."
+  },
+  {
+   "on": "Why is inhibiting the face hard?",
+   "arka": "Facial expressions of emotion are triggered involuntarily (the dog example); control is a struggle."
+  },
+  {
+   "on": "People's 4 simple rules",
+   "arka": "The eyes are the most truthful; words but no face → distrust the words; negative words + smile → it depends; denying words + showing face → believe the face."
+  },
+  {
+   "on": "Display rules",
+   "arka": "Rules learned early about how particular emotions are to be managed in particular situations."
+  },
+  {
+   "on": "The 3 functions of a display rule",
+   "arka": "Forbidding an emotion, requiring another emotion in its place, adjusting the intensity."
+  },
+  {
+   "on": "The beauty contest",
+   "arka": "The losers hide their distress and smile; the winner may cry, but must not look smug."
+  },
+  {
+   "on": "The funeral and the right to grieve",
+   "arka": "Grief intensity is adjusted to a pecking order of legitimate rights; the secretary should not grieve more than the wife."
+  },
+  {
+   "on": "The 4 reasons for facial control",
+   "arka": "Cultural rules, personal rules, vocational requirements, the needs of the moment."
+  },
+  {
+   "on": "Examples of personal display rules",
+   "arka": "Never looking angrily at authority; the histrionic person's overintensifying; the poker-faced person staying neutral."
+  },
+  {
+   "on": "Examples of the need of the moment",
+   "arka": "The guilty prisoner's innocent face; the embezzler's false surprise; not smiling at one's lover in front of one's wife."
+  },
+  {
+   "on": "Message control",
+   "arka": "The term the authors propose instead of “lying”: the false message also carries information."
+  },
+  {
+   "on": "The three management techniques",
+   "arka": "Qualifying, modulating, falsifying (simulating, neutralizing, masking)."
+  },
+  {
+   "on": "Qualifying",
+   "arka": "Adding a comment right after an expression; the intensity does not change and nothing is hidden."
+  },
+  {
+   "on": "The smile qualifier",
+   "arka": "To anger: I won't go too far. To sadness: I can stand it. To fear: I'm not going to run away."
+  },
+  {
+   "on": "Modulating",
+   "arka": "Increasing/decreasing intensity: number of areas, duration, muscle excursion."
+  },
+  {
+   "on": "Simulating",
+   "arka": "Showing an emotion when there is none; relies on proprioceptive sensations."
+  },
+  {
+   "on": "Neutralizing",
+   "arka": "Showing nothing while an emotion is present: relaxing, freezing, camouflaging; risk of looking wooden."
+  },
+  {
+   "on": "Masking",
+   "arka": "Covering a felt emotion with an unfelt one; the most common mask is the smile."
+  },
+  {
+   "on": "Why is the smile the best mask?",
+   "arka": "Darwin: its muscle movements are the most different from those of the negative emotions; it best conceals the lower face."
+  },
+  {
+   "on": "Masking a negative with a negative",
+   "arka": "Anger over fear, sadness over anger; or covering happiness with a negative expression."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Someone in the dentist's chair is showing this face. In terms of the book's management techniques, what is the smile most likely to be?",
+   "secenekler": [
+    "Modulating that increases the intensity of the fear",
+    "Simulating done when there is no emotion at all",
+    "Neutralizing that wipes out the fear completely",
+    "Qualifying (a comment) added to the fear"
+   ],
+   "aciklama": "A smile with fear brows and eyes: qualifying that says “I'll go through with it anyway”; it could also be a failed mask."
+  },
+  {
+   "soru": "In this face the smile has not been added to the anger afterward; it is present at the same time. According to the book, what does this convey?",
+   "secenekler": [
+    "That they are enjoying their anger",
+    "That they won't go too far",
+    "That they are hiding their fear",
+    "That they were never angry"
+   ],
+   "aciklama": "If the smile is added to anger afterward as a comment, it says “I won't go too far”; if blended with the anger, it shows the anger is being enjoyed."
+  },
+  {
+   "soru": "If someone about to shout presses their lips together like this, which technique or process is at work?",
+   "secenekler": [
+    "Simulating an anger that is not felt",
+    "Holding back and suppressing verbal anger",
+    "Adding a comment to anger with a smile",
+    "Masking anger with a sadness expression"
+   ],
+   "aciklama": "The closed, pressed anger mouth is seen in the effort to suppress the urge to shout; the anger continues in the rest of the face."
+  }
+ ]
+}

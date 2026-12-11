@@ -1,0 +1,595 @@
+{
+ "id": "dk84",
+ "kitap": "kahneman",
+ "bolum": "Kısım 5 — İki Benlik",
+ "baslik": "Bölüm 38 — Hayat Üzerine Düşünmek",
+ "alt": "Odaklanma yanılsaması: Hayatta hiçbir şey, onu düşünürken sandığın kadar önemli değildir",
+ "ozet": "Evlilik çevresinde yükselip düşen yaşam doyumu grafiği, Kahneman'a göre mutluluktan çok, soruya yanıt verirken aklımıza neyin geldiğini gösteriyor. Hayatımızı değerlendirirken küçük ve erişilebilir bir fikir örneklemi kullanırız; bu da odaklanma yanılsamasını doğurur. California araştırması, araba sorusu, felçliler ve kolostomi hastaları üzerindeki bulgular; gençlikte konan hedeflerin etkisi ve “yanlış istemek” (miswanting) bu bölümün konusu.",
+ "dersler": [
+  {
+   "baslik": "Evlilik grafiği ve duygusal tahmin hatası",
+   "metin": "Şekil 16, Andrew Clark, Ed Diener ve Yannis Georgellis'in Alman Sosyo-Ekonomik Paneli analizinden alınmıştır: aynı kişilere her yıl yaşam doyumları sorulmuş, geçen yıl yaşadıkları büyük değişiklikler de kaydedilmiştir. Grafik, evlenme zamanı çevresinde bildirilen yaşam doyumunu gösterir ve izleyicilerde sinirli kahkahalara yol açar. Çünkü insanlar evlenmenin kendilerini daha mutlu edeceğini ya da mevcut mutluluğu kalıcı kılacağını umarak evlenir. Daniel Gilbert ve Timothy Wilson'ın terimiyle, evlenme kararı birçok kişi için büyük bir duygusal tahmin hatası (affective forecasting) yansıtır. Gelin ve damat boşanma oranının yüksek, evlilik hayal kırıklığının daha da yaygın olduğunu bilir ama bu istatistiklerin kendilerine uymadığına inanır. Grafikte yaşam doyumu evlilik yılında zirve yapar, sonra sert biçimde düşer; yaygın yorum, ilk sevinçlerin alışkanlığa dönüşüp kaybolduğu bir uyum sürecidir.",
+   "noktalar": [
+    "Alman Sosyo-Ekonomik Paneli: aynı kişiler her yıl",
+    "Doyum evlilik çevresinde zirve yapıp sert düşüyor",
+    "Duygusal tahmin hatası (Gilbert ve Wilson)",
+    "Çiftler boşanma istatistiklerinin kendilerine uymadığına inanır"
+   ]
+  },
+  {
+   "baslik": "Hayatı değerlendirmek bir yargıdır: ikame ve ruh hâli sezgiseli",
+   "metin": "Kahneman başka bir okuma öneriyor: insanlar hayatlarını değerlendirmeleri istendiğinde zihinlerinde ne oluyor? “Hayatınızdan bir bütün olarak ne kadar memnunsunuz?” sorusu telefon numarası sorusu kadar basit değildir, ama herkes birkaç saniyede yanıt verir. Bazılarının daha önce başka bir vesileyle ürettiği hazır bir cevabı olabilir. Çoğunluk ise tam bu soruya hızla cevap bulamaz ve Sistem 1 devreye girerek başka, daha kolay bir sorunun cevabını onun yerine koyar. Önceki ayki flört sayısı sorulan öğrenciler “bugünlerdeki mutluluklarını” sanki hayatlarındaki tek önemli şey flörtmüş gibi bildirmişti. Norbert Schwarz'ın deneyinde katılımcılar yaşam doyumu anketinden önce fotokopi çekti; yarısı makinenin üstünde deneycinin bıraktığı 10 sentlik bir bozuk para (dime) buldu. Bu küçük şans, hayattan genel memnuniyeti belirgin biçimde artırdı. Ruh hâli sezgiseli (mood heuristic), yaşam doyumu sorularını yanıtlamanın bir yoludur.",
+   "noktalar": [
+    "Yaşam doyumu sorusuna saniyeler içinde yanıt veririz",
+    "Çoğumuz daha kolay bir soruyu ikame ederiz (Sistem 1)",
+    "Flört sayısı sorusu mutluluk yanıtını belirledi",
+    "Fotokopi makinesinde bulunan bozuk para memnuniyeti artırdı"
+   ]
+  },
+  {
+   "baslik": "Küçük bir erişilebilir fikir örneklemi ve dikkat",
+   "metin": "Flört anketi ve bozuk para deneyi, genel iyi oluş sorularına verilen yanıtların ihtiyatla karşılanması gerektiğini gösterdi. Ama hayatını değerlendirirken aklına gelen tek şey o anki ruh hâlin değildir. Yakın geçmişteki ya da yakın gelecekteki önemli olaylar, eşin sağlığı ya da gencin kötü arkadaşları gibi süregiden kaygılar, önemli başarılar ve acı başarısızlıklar aklına gelebilir. Soruyla ilgili birkaç fikir aklına gelir, çoğu gelmez. Hayatına hızla verdiğin puan, hayatının alanlarının dikkatli bir tartımıyla değil, son derece erişilebilir küçük bir fikir örneklemiyle belirlenir. Yakında evlenmiş ya da evlenecek olanlar, hayatları sorulunca bunu hatırlar; ABD'de evlilik neredeyse hep gönüllü olduğu için de bu düşünce onları mutlu eder. Şekil 16, insanların hayatları sorulduğunda evliliklerini düşünme olasılığının grafiği olarak okunabilir; bu düşüncenin belirginliği yenilik kayboldukça azalır. Grafikten ne mutluluk ne de evliliğe uyum hakkında çok şey öğrenebiliriz; evliliklerini hatırlayınca mutlu olanlar günün geri kalanında daha mutlu olmayabilir.",
+   "noktalar": [
+    "Puanı küçük, erişilebilir bir fikir örneklemi belirler",
+    "Evlilik grafiği = evliliği düşünme olasılığının grafiği",
+    "Yenilik azaldıkça düşüncenin belirginliği azalır",
+    "Yeni evliler de sonunda ana ve çevreye bağlı yaşar"
+   ]
+  },
+  {
+   "baslik": "Evlilik, dengeleyici etkiler ve mizacın kalıtımı",
+   "metin": "DRM çalışmalarında partneriyle yaşayan ve yaşamayan kadınlar arasında deneyimlenen iyi oluşta genel bir fark yoktu. Zaman kullanımının ayrıntıları bunu açıklıyordu: partneri olan kadınlar daha az zaman yalnız, ama arkadaşlarıyla da çok daha az zaman geçiriyor; daha çok sevişiyor, ama daha çok ev işi yapıyor, yemek hazırlıyor ve çocuk bakıyor; bunlar görece sevilmeyen etkinlikler. Eşle geçen uzun zaman da bazıları için diğerlerine göre çok daha keyiflidir. Yani evlilik mutluluğa etki etmediği için değil, bazı yönleri iyileştirip bazılarını kötüleştirdiği için ortalamada deneyimi değiştirmez. Koşullarla yaşam doyumu arasındaki düşük korelasyonların bir nedeni de deneyimlenen mutluluğun ve yaşam doyumunun büyük ölçüde mizacın genetiğiyle belirlenmesidir: doğumda ayrılan ikizlerle yapılan çalışmalara göre iyi oluş eğilimi boy ya da zekâ kadar kalıtsaldır. Bazı durumlarda düşük korelasyon dengeleyici etkilerden, gelir gibi durumlarda ise bazı insanların paraya diğerlerinden çok daha fazla önem vermesinden kaynaklanır.",
+   "noktalar": [
+    "DRM: partnerli ve partnersiz kadınlar arasında fark yok",
+    "Evlilik bazı yönleri iyileştirir, bazılarını kötüleştirir",
+    "İyi oluş eğilimi boy ya da zekâ kadar kalıtsal (ikiz çalışmaları)",
+    "Gelirin etkisi, paraya verilen öneme göre değişir"
+   ]
+  },
+  {
+   "baslik": "Gençlikte konan hedefler, gelir ve doyum: hibrit bir iyi oluş görüşü",
+   "metin": "Başka bir amaçla yürütülen büyük bir yükseköğretim çalışması, gençlerin kendilerine koyduğu hedeflerin ömür boyu etkisini gösterdi. Veriler, 1976'da seçkin okullarda eğitime başlamış yaklaşık 12.000 kişiden 1995-1997'de toplanan anketlerden geliyordu. 17-18 yaşında katılımcılar “maddi olarak çok varlıklı olmak” hedefini “önemsiz”den “vazgeçilmez”e 4 puanlık bir ölçekte değerlendirmişti; yirmi yıl sonraki ankette 1995 gelirleri ve genel yaşam doyumları ölçüldü. Yüksek gelir isteyenlerin çoğu buna ulaştı: örneklemdeki 597 hekim ve sağlık profesyonelinde para önemi ölçeğindeki her ek puan, 1995 doları ile 14.000 doların üzerinde ek iş geliriyle ilişkiliydi. Çalışmayan evli kadınlarda her puan, belli ki eşlerinin kazancı yoluyla, 12.000 doların üzerinde ek hane geliri demekti. 18 yaşında gelire verilen önem, yetişkinlikte gelirden duyulan memnuniyeti de öngördü. Yüksek gelirli grup (200.000 doların üstünde hane geliri) ile düşük-orta gelirli grup (50.000 doların altında) karşılaştırıldığında, gelirin yaşam doyumuna etkisi parayı vazgeçilmez hedef olarak görenlerde 5 puanlık ölçekte 0,57 puandı; parayı önemsiz görenlerde yalnızca 0,12. Para isteyip elde edenler ortalamadan belirgin biçimde daha memnun, para isteyip elde edemeyenler belirgin biçimde daha memnuniyetsizdi. Aynı ilke diğer hedefler için de geçerli: memnuniyetsiz bir yetişkinliğin tariflerinden biri, ulaşılması özellikle zor hedefler koymaktır. 20 yıl sonraki yaşam doyumuna göre bir gencin koyabileceği en az umut verici hedef “bir sahne sanatında başarılı olmak”tı. Bu bulgular nedeniyle Kahneman iyi oluş tanımını değiştirdi: insanların ne istediğini görmezden gelen bir iyi oluş kavramı savunulamaz; ama yalnızca hayatlarını düşündüklerinde ne hissettiklerine bakıp yaşarken nasıl hissettiklerini görmezden gelen bir kavram da savunulamaz. Her iki benliğin iyi oluşunu hesaba katan hibrit bir görüşün karmaşıklığını kabul etmeliyiz.",
+   "noktalar": [
+    "1976'da seçkin okullara başlayan ~12.000 kişi",
+    "18 yaşında “çok varlıklı olmak” hedefi, 4 puanlık ölçek",
+    "Hekimlerde her puan ≈ +14.000 $ iş geliri",
+    "Parayı vazgeçilmez görenlerde gelir etkisi 0,57; önemsiz görenlerde 0,12",
+    "Para isteyip alamayanlar belirgin biçimde memnuniyetsiz",
+    "En az umut verici hedef: sahne sanatında başarı"
+   ]
+  },
+  {
+   "baslik": "Odaklanma yanılsaması (focusing illusion)",
+   "metin": "İnsanların hayatlarıyla ilgili sorulara verdikleri yanıtın hızı ve o anki ruh hâlinin etkisi, hayatlarını dikkatle incelemediklerini, ikame ve WYSIATI (Ne Görüyorsan O Var) örnekleri olan sezgiseller kullandıklarını gösterir. Bozuk para bulanlar hayatta şanslı hissetmekten fazlası olduğunu unutmaz; mutluluk kavramı bir bozuk parayla değişmez, ama Sistem 1 bütünün yerine onun küçük bir parçasını kolayca koyar. Hayatın dikkatin yöneltildiği her yönü genel değerlendirmede büyük görünür. Odaklanma yanılsamasının özü tek cümlede şöyle: “Hayatta hiçbir şey, onu düşünürken sandığın kadar önemli değildir.” Fikrin kökeni, California'dan Princeton'a taşınma üzerine bir aile tartışmasıydı: Kahneman'ın eşi California'da insanların daha mutlu olduğunu savundu. Yazar iklimin iyi oluşun önemli bir belirleyicisi olmadığını, İskandinav ülkelerinin muhtemelen dünyanın en mutlu ülkeleri olduğunu, kalıcı yaşam koşullarının iyi oluşa etkisinin az olduğunu söyledi. Kısa süre sonra küresel ısınma üzerine bir çalıştayda, California'da yaşamanın nasıl bir şey olduğunu bile bilmezken daha sıcak bir gezegende yaşamayı tahmin etmenin saçma olduğunu savundu.",
+   "noktalar": [
+    "Yanıtlar hızlı ve ruh hâline duyarlı: sezgisel, ikame ve WYSIATI",
+    "Sistem 1 parçayı bütünün yerine koyar",
+    "“Hayatta hiçbir şey, onu düşünürken sandığın kadar önemli değildir”",
+    "Köken: California mı Princeton mı tartışması"
+   ]
+  },
+  {
+   "baslik": "California araştırması: iklim mutluluğu belirliyor mu?",
+   "metin": "Kahneman ve David Schkade iki soruyu inceledi: California'da yaşayanlar başkalarından daha mutlu mu ve insanlar Californialıların göreli mutluluğu hakkında ne düşünüyor? California, Ohio ve Michigan'daki büyük devlet üniversitelerinden geniş öğrenci örneklemleri toplandı. Bir kısmı hayatlarının çeşitli yönlerinden ne kadar memnun olduklarını ayrıntılı bildirdi; diğerleri ise “senin ilgi ve değerlerine sahip”, başka bir bölgede yaşayan birinin aynı anketi nasıl dolduracağını tahmin etti. Sonuç, yazarın aile tartışmasını kazandığını gösterdi. Californialılar iklimlerini seviyor, Ortabatılılar kendi iklimlerinden nefret ediyordu; ama iklim iyi oluşun önemli bir belirleyicisi değildi ve iki bölgedeki öğrencilerin yaşam doyumu arasında hiçbir fark yoktu. Her iki bölgedeki öğrenciler de Californialıların daha mutlu olduğu yanılgısını paylaşıyordu ve bu hata iklimin önemine dair abartılı bir inanca dayanıyordu. Hatanın özü WYSIATI'dir: iklime fazla, iyi oluşun diğer belirleyicilerine çok az ağırlık vermek.",
+   "noktalar": [
+    "Kahneman ve Schkade: California, Ohio, Michigan öğrencileri",
+    "Californialılar iklimini seviyor, Ortabatılılar nefret ediyor",
+    "Ama yaşam doyumunda hiç fark yok",
+    "Herkes Californialıların daha mutlu olduğunu sanıyor: odaklanma yanılsaması"
+   ]
+  },
+  {
+   "baslik": "Arabandan ne kadar zevk alıyorsun? On ayak parmağı ve yeni taşınanlar",
+   "metin": "“Arabandan ne kadar zevk alıyorsun?” sorusuna hemen bir yanıt gelir. Şimdi şunu sor: “Arabamdan NE ZAMAN zevk alıyorum?” Cevap şaşırtıcı ama basittir: arabanı düşündüğünde; bu da muhtemelen pek sık değildir. Araba sürerken genellikle başka şeyler düşünürsün ve ruh hâlini düşündüğün şey belirler. İlk soruyu yanıtlarken aslında daha dar bir soruyu yanıtlarsın: “Arabamı düşündüğümde ondan ne kadar zevk alıyorum?” Bu ikame, arabanı nadiren düşündüğün gerçeğini görmezden gelmene yol açar; bu bir tür süre ihmalidir. Arabanı seviyorsan ondan aldığın zevki abartırsın; bu, hem mevcut aracının erdemlerini düşünürken hem de yenisini almayı tasarlarken seni yanıltır. Californialıları düşünürken de yaz yürüyüşü ya da ılık kış gibi ayırt edici bir yöne dikkat eden birini hayal edersin; oysa onlar bu yönlere az dikkat eder. Ömrü boyunca orada yaşamış biri için California'da yaşamak on ayak parmağına sahip olmak gibidir: güzel ama üzerine pek düşünülmez. Bir yön, karşıt bir alternatif çok erişilebilirse belirgin olur: Ohio'dan California'ya yeni taşınan biri birkaç yıl boyunca hayatı sorulunca taşınmayı ve iklim farkını hatırlar; gerçekte daha mutlu olsa da olmasa da kendini daha mutlu bildirir.",
+   "noktalar": [
+    "Arabandan yalnızca onu düşündüğünde zevk alırsın",
+    "Soru gizlice daralır: “düşündüğümde ne kadar?”",
+    "Uzun süreli Californialı için iklim = on ayak parmağı",
+    "Yeni taşınan, karşıtlık yüzünden kendini daha mutlu bildirir"
+   ]
+  },
+  {
+   "baslik": "Felçliler (paraplegics): uyum, düşünmeyi bırakmaktır",
+   "metin": "“Felçliler günün ne kadarını kötü bir ruh hâlinde geçirir?” sorusu, muhtemelen şu anda durumunu düşünen bir felçliyi aklına getirdi. Bu tahmin kazadan sonraki ilk günler için doğru olabilir; kurbanlar bir süre başka pek bir şey düşünmez. Ama zamanla, birkaç istisna dışında, yeni bir durum tanıdıklaştıkça dikkat ondan çekilir. Başlıca istisnalar kronik ağrı, sürekli yüksek gürültü ve ağır depresyondur: ağrı ve gürültü biyolojik olarak dikkati çeken sinyallerdir, depresyon da kendini besleyen bir kötü düşünceler döngüsüdür; bunlara uyum olmaz. Felç bu istisnalardan biri değildir: ayrıntılı gözlemler, felçlilerin kazadan bir ay sonra bile zamanın yarısından fazlasında oldukça iyi bir ruh hâlinde olduğunu gösteriyor; durumlarını düşündüklerinde ruh hâlleri elbette kasvetlidir. Çoğu zaman çalışır, okur, şakalardan ve arkadaşlardan keyif alır, gazetede siyaset okuyunca kızarlar. Yeni bir duruma, iyi ya da kötü, uyum büyük ölçüde onu giderek daha az düşünmekten ibarettir; bu anlamda felç ve evlilik dahil çoğu uzun süreli koşul, yalnızca onlara dikkat ettiğimizde içinde bulunduğumuz yarı zamanlı durumlardır.",
+   "noktalar": [
+    "Dikkat, yeni durum tanıdıklaştıkça çekilir",
+    "Uyumun olmadığı istisnalar: kronik ağrı, gürültü, ağır depresyon",
+    "Felçliler bir ay sonra bile zamanın yarısından fazlasında iyi ruh hâlinde",
+    "Uzun süreli koşullar “yarı zamanlı durumlar”dır"
+   ]
+  },
+  {
+   "baslik": "Beruria Cohn çalışması, piyango kazananlar ve kolostomi hastaları",
+   "metin": "Princeton'da Kahneman'ın danışmanlığında tez yapan Beruria Cohn, bir anket şirketinin verileriyle insanlara felçlilerin zamanın ne kadarını kötü ruh hâlinde geçirdiğini sordurdu. Yanıtlayanların bir kısmına kazanın bir ay, diğerlerine bir yıl önce olduğu söylendi; her biri tanıdığı bir felçli olup olmadığını da belirtti. Yeni felçliler için iki grup yakın tahminde bulundu: felçli tanıyanlar %75, hayal etmek zorunda olanlar %70. Bir yıl sonrası için ise keskin bir fark çıktı: felçli tanıyanlar %41, tanımayanlar ortalama %68 dedi. Felçli tanıyanlar dikkatin durumdan giderek çekildiğini gözlemlemişti; diğerleri bu uyumu öngöremedi. Piyango kazananların bir ay ve bir yıl sonraki ruh hâli tahminlerinde de aynı örüntü görüldü. Felçlilerin ve diğer ağır kronik durumdakilerin yaşam doyumu deneyimlerine göre düşük olabilir; çünkü hayatı değerlendirme talebi onlara başkalarının ve kendi eski hayatlarını hatırlatır. Kolostomi hastalarında deneyim örneklemesi sağlıklı nüfustan hiçbir fark göstermedi; yine de hastalar kolostomisiz daha kısa bir hayat için ömürlerinden yıllar vermeye razıydı. Kolostomisi kapatılanlar o dönemi berbat olarak hatırladı ve oraya dönmemek için kalan ömürlerinden daha da fazlasını vermeye razıydı: hatırlayan benlik, deneyimleyen benliğin rahatça taşıdığı hayat hakkında devasa bir odaklanma yanılsamasına kapılıyor.",
+   "noktalar": [
+    "1 ay sonra: tanıyanlar %75, tanımayanlar %70",
+    "1 yıl sonra: tanıyanlar %41, tanımayanlar %68",
+    "Piyango kazananlarda da aynı örüntü",
+    "Kolostomi: deneyim normal, ama yıllarını vermeye razılar"
+   ]
+  },
+  {
+   "baslik": "Yanlış istemek (miswanting) ve araba mı, kulüp mü?",
+   "metin": "Daniel Gilbert ve Timothy Wilson, duygusal tahmin hatalarından doğan kötü seçimler için yanlış istemek (miswanting) kelimesini önerdi; Kahneman bu kelimenin gündelik dile girmesini istiyor. Odaklanma yanılsaması (Gilbert ve Wilson'ın deyişiyle odakçılık, focalism) yanlış istemenin zengin bir kaynağıdır; özellikle büyük alımların ya da değişen koşulların gelecekteki iyi oluşumuza etkisini abartmamıza yol açar. İki taahhüdü karşılaştır: konforlu yeni bir araba almak ya da her hafta toplanan bir gruba, örneğin poker ya da kitap kulübüne katılmak. Başlangıçta ikisi de yeni ve heyecanlıdır. Kritik fark: arabayı sürerken zamanla ona pek dikkat etmezsin, ama taahhüt ettiğin sosyal etkileşime her zaman dikkat edersin. WYSIATI nedeniyle arabanın uzun vadeli faydasını abartman muhtemeldir; ama sosyal bir toplantı ya da tenis oynamak, çello öğrenmek gibi doğası gereği dikkat isteyen etkinlikler için aynı hatayı yapman olası değildir. Odaklanma yanılsaması başta heyecan verici olan mal ve deneyimler lehine bir önyargı yaratır; zaman ihmal edilir ve uzun vadede dikkat değerini koruyacak deneyimler hak ettiğinden az takdir edilir.",
+   "noktalar": [
+    "Yanlış istemek: duygusal tahmin hatasından doğan kötü seçim",
+    "Odakçılık (focalism) = odaklanma yanılsaması",
+    "Araba zamanla dikkat çekmez; haftalık kulüp hep dikkat ister",
+    "Başta heyecan veren mallar lehine önyargı"
+   ]
+  },
+  {
+   "baslik": "Zaman tekrar tekrar: zihin hikâyede iyi, zamanda kötü",
+   "metin": "Zamanın rolü bu kısmın nakaratı oldu. Deneyimleyen benliğin hayatını, her biri bir değere sahip anlar dizisi olarak tanımlamak mantıklıdır; bir epizodun değeri, yani hedonimetre toplamı, anlarının değerlerinin toplamıdır. Ama zihin epizodları böyle temsil etmez. Hatırlayan benlik hikâye anlatır ve seçim yapar; ne hikâyeler ne de seçimler zamanı doğru temsil eder. Hikâye modunda bir epizod birkaç kritik anla, özellikle başlangıç, doruk ve sonla temsil edilir; süre ihmal edilir. Beklenti teorisinde (prospect theory) süre ihmalinin başka bir biçimi vardı: bir durum, ona geçişle temsil edilir. Piyango kazanmak bir süre devam edecek yeni bir servet durumu yaratır, ama karar faydası kazanma haberine verilecek tepkinin beklenen yoğunluğuna karşılık gelir; dikkatin çekilmesi ve yeni duruma uyum ihmal edilir. Aynı geçişe odaklanma ve uyumun ihmali kronik hastalıklara tepki tahminlerinde ve odaklanma yanılsamasında da görülür. Zihin hikâyelerde iyidir ama zamanı işlemek için iyi tasarlanmamış görünüyor. Kahneman'a göre son on yılda mutluluk hakkında çok şey öğrendik; ama “mutluluk” kelimesinin basit bir anlamı olmadığını ve öyleymiş gibi kullanılmaması gerektiğini de öğrendik.",
+   "noktalar": [
+    "Hedonimetre toplamı = anların değerlerinin toplamı",
+    "Hikâye modu: başlangıç, doruk ve son; süre ihmal edilir",
+    "Beklenti teorisi: durum, ona geçişle temsil edilir",
+    "“Mutluluk” kelimesinin basit bir anlamı yoktur"
+   ]
+  }
+ ],
+ "puf": [
+  "Büyük bir alım (araba, ev, saat) yapmadan önce kendine sor: “Bunu alınca, gün içinde onu ne kadar sık düşüneceğim?”",
+  "Paranı ya da zamanını yatırırken sürekli dikkat isteyen deneyimleri (kulüp, spor, enstrüman, arkadaş buluşması) tek seferlik heyecan veren mallara tercih etmeyi düşün.",
+  "Birinin iş ya da hayat memnuniyetini sormak için kötü bir günü (arabası bozulmuş, kavga etmiş) seçme; ruh hâli sezgiseli yanıtı çarpıtır.",
+  "Kendi hayatını puanlarken aklına ilk gelen birkaç şeye takılma; hayatının alanlarını tek tek düşünüp sonra genel bir yargıya var.",
+  "Şehir, ülke ya da iş değiştirme kararında “Oradakiler daha mutlu” düşüncesine şüpheyle yaklaş; tek bir belirgin özelliği (iklim, maaş, unvan) abartıyor olabilirsin.",
+  "Kötü bir değişiklik yaşayan birinin (hastalık, sakatlık, kayıp) zamanla bunu daha az düşüneceğini ve uyum sağlayacağını hatırla; ilk haftalara bakarak geleceği karartma.",
+  "Uyum sağlanamayan şeylere özellikle dikkat et: kronik ağrı, sürekli gürültü ve depresyon. Bunlar için önlem almak, uyum beklemekten daha önemli.",
+  "Hedef koyarken hem iddialı hem ulaşılabilir ol; kitaba göre ulaşılması çok zor hedefler memnuniyetsiz bir yetişkinliğin tariflerinden biri.",
+  "Paraya çok önem veriyorsan gelirin doyumuna etkisinin de büyük olacağını bil: elde edersen memnun, edemezsen belirgin biçimde memnuniyetsiz olabilirsin.",
+  "Yeni bir duruma (terfi, taşınma, evlilik) dair beklentilerini kurarken ilk heyecanın değil, alışkanlığa dönüştükten sonraki günlük hayatın seni nasıl etkileyeceğini hayal et.",
+  "“İki şehir arasında yaşamak” gibi karmaşık düzenlemeler kurmadan önce yanlış istemek (miswanting) ihtimalini masaya koy.",
+  "Bir yatırımın ya da kararın ilk günkü getirisine veya geçişin yarattığı heyecana değil, yeni durumda geçecek uzun zamana odaklan."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın, mevcut evinden 10 dakika uzakta, iki kat büyük bir eve taşınmak için büyük bir kredi çekmeyi düşünüyor ve “Bu ev hayatımı değiştirecek, her gün mutlu olacağım” diyor.",
+   "soru": "Kitabın bakış açısıyla en isabetli uyarı hangisi?",
+   "secenekler": [
+    "Evi düşünmediğin anlarda ruh hâlin değişmeyebilir",
+    "Büyük ev mutluluğu kesinlikle düşürür, almamalısın",
+    "Ev alımları her zaman doğru duygusal tahminle yapılır",
+    "Büyük evin mutluluk etkisi yıllar geçtikçe giderek artar"
+   ],
+   "aciklama": "Odaklanma yanılsaması: arabadaki gibi, evden yalnızca onu düşündüğünde zevk alırsın. “Daha büyük ev bizi uzun vadede daha mutlu etmeyebilir” bölümdeki örnek cümlelerden biri."
+  },
+  {
+   "durum": "İnsan kaynakları uzmanı, çalışan memnuniyeti anketini aynı sabah ofisin klimasının bozulduğu ve herkesin trafikte sıkıştığı bir günde uyguluyor.",
+   "soru": "Kitaba göre bu anketin sonuçlarıyla ilgili en olası sorun nedir?",
+   "secenekler": [
+    "Çalışanlar soruları daha dikkatli okuyup daha doğru yanıt verir",
+    "Kötü ruh hâli memnuniyeti düşük gösterebilir",
+    "Anlık ruh hâlinin iş memnuniyeti yanıtlarına hiçbir etkisi olmaz",
+    "Kötü gün, çalışanları her zamankinden daha olumlu yanıt vermeye iter"
+   ],
+   "aciklama": "Ruh hâli sezgiseli: bozuk para bulmak bile yaşam doyumunu artırmıştı. Bölümdeki örnek: arabası bozulmuş birine iş memnuniyetini sormak için kötü bir gün."
+  },
+  {
+   "durum": "Bir yatırımcı, yeni ve parlak bir spor araba ile her hafta toplanan bir yatırım kulübüne üyelik arasında karar veriyor. Bütçesi ikisine birden yetmiyor.",
+   "soru": "Uzun vadeli iyi oluş açısından kitap hangi yönde bir uyarı yapar?",
+   "secenekler": [
+    "Araba her zaman daha uzun süreli mutluluk sağlar",
+    "Kulüp sıkıcı olacağı için arabaya yönelmek gerekir",
+    "Arabanın faydasını abartma; kulüp dikkat ister",
+    "İkisinin uzun vadeli etkisi tamamen aynıdır"
+   ],
+   "aciklama": "Araba zamanla dikkat çekmez; haftalık sosyal toplantı ise hep dikkat ister. WYSIATI yüzünden arabanın uzun vadeli faydasını abartırız."
+  },
+  {
+   "durum": "Bir arkadaşın trafik kazasında felç kalan bir tanıdığı için “Hayatı bitti, artık hep mutsuz olacak” diyor. Kaza bir yıl önce olmuş.",
+   "soru": "Beruria Cohn'un bulgularına göre bu tahmin hakkında ne söylenebilir?",
+   "secenekler": [
+    "Doğrudur; felçliler bir yıl sonra da zamanın çoğunda mutsuzdur",
+    "Doğrudur; felçlilerle tanışanlar daha kötümser tahmin yapar",
+    "Muhtemelen abartılı; uyumu görmeyen fazla tahmin eder",
+    "Tahmin yapılamaz, çünkü uyum hakkında veri yoktur"
+   ],
+   "aciklama": "Bir yıl sonrası için felçli tanıyanlar %41, tanımayanlar %68 kötü ruh hâli tahmin etti. Tanımayanlar dikkatin zamanla durumdan çekildiğini öngöremiyor."
+  },
+  {
+   "durum": "Bir arkadaşın son zamanlarda neşeli görünüyor, ama “Hayatından memnun musun?” diye sorulunca “Hiç değilim” diyor. Kısa süre önce boşanmış.",
+   "soru": "Bu çelişkiyi kitap nasıl açıklar?",
+   "secenekler": [
+    "Neşeli görünmesi bir rol, gerçekte hep mutsuz",
+    "Yaşam doyumu soruları her zaman deneyimi doğru ölçer",
+    "Boşanma deneyimlenen iyi oluşu kalıcı olarak sıfırlar",
+    "Soru ona boşanmayı hatırlatıyor"
+   ],
+   "aciklama": "Bölümdeki örnek cümle: genelde neşeli görünen ama sorulunca mutsuz olduğunu söyleyen biri için soru muhtemelen boşanmasını düşündürüyordur."
+  },
+  {
+   "durum": "Bir genç, 18 yaşında hayattaki en önemli hedefinin “ünlü bir sahne sanatçısı olmak” olduğunu söylüyor ve başka bir hedefi yok.",
+   "soru": "Kitaptaki uzun dönemli çalışmaya göre bu durum hakkında hangisi söylenebilir?",
+   "secenekler": [
+    "20 yıl sonraki doyuma göre en az umut verici hedef buydu",
+    "Bu hedef, 20 yıl sonraki yaşam doyumu açısından en umut verici hedefti",
+    "Hedeflerin yetişkinlikteki doyumla hiçbir ilişkisi bulunmadı",
+    "Sanat hedefleri yalnızca geliri artırdı, doyumu etkilemedi"
+   ],
+   "aciklama": "Ulaşılması özellikle zor hedefler memnuniyetsiz bir yetişkinliğin tarifidir; en az umut verici hedef “bir sahne sanatında başarılı olmak”tı. (Kitap bunu ortalama bir bulgu olarak veriyor, bireysel bir kehanet olarak değil.)"
+  },
+  {
+   "durum": "Ohio'dan California'ya yeni taşınan bir yazılımcı, anketlerde hayatından eskisine göre çok daha memnun olduğunu söylüyor.",
+   "soru": "Kitaba göre bu yanıt neyi yansıtıyor olabilir?",
+   "secenekler": [
+    "İklimin günlük mutluluğu kalıcı olarak ikiye katladığını",
+    "Taşınma ve iklim karşıtlığının akla gelmesini",
+    "Californialıların genetik olarak daha mutlu olmasını",
+    "Ohio'nun yaşam doyumunu düşüren tek eyalet olmasını"
+   ],
+   "aciklama": "Karşıt bir alternatif erişilebilir olduğunda bir yön belirginleşir. Yeni taşınan biri, gerçekten daha mutlu olsun ya da olmasın, iklimi düşündüğü için kendini daha mutlu bildirir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Şekil 16'daki evlilik grafiğinin verisi hangi kaynaktan geliyor?",
+   "secenekler": [
+    "Gallup Dünya Anketi'nden",
+    "DRM çalışmalarından",
+    "Princeton'daki öğrenci anketlerinden",
+    "Alman Sosyo-Ekonomik Paneli"
+   ],
+   "aciklama": "Andrew Clark, Ed Diener ve Yannis Georgellis'in Alman Sosyo-Ekonomik Paneli analizinden."
+  },
+  {
+   "soru": "Gilbert ve Wilson'ın evlenme kararı için kullanılan terimi hangisidir?",
+   "secenekler": [
+    "Duygusal tahmin hatası",
+    "Kayıptan kaçınma eğilimi",
+    "Temsil edicilik",
+    "Çapa etkisi"
+   ],
+   "aciklama": "Evlenme kararı birçok kişi için büyük bir duygusal tahmin (affective forecasting) hatası yansıtır."
+  },
+  {
+   "soru": "Kahneman evlilik grafiğinin alternatif okuması olarak neyi öneriyor?",
+   "secenekler": [
+    "Evliliği düşünme olasılığının azaldığını",
+    "Evliliğin mutluluğu kalıcı olarak düşürdüğünü",
+    "Evli kişilerin anketlere bilerek yalan söylediğini",
+    "Mutluluğun evlilikten bağımsız sabit olduğunu"
+   ],
+   "aciklama": "Grafik, hayatları sorulduğunda insanların evliliklerini düşünme olasılığının grafiği olarak okunabilir; yenilik azaldıkça bu düşünce sönükleşir."
+  },
+  {
+   "soru": "Norbert Schwarz'ın deneyinde katılımcıların yarısı fotokopi makinesinde ne buldu?",
+   "secenekler": [
+    "Bozuk para (dime)",
+    "Bir piyango bileti",
+    "Deneyciden bir teşekkür notu",
+    "Bir indirim kuponu"
+   ],
+   "aciklama": "Deneycinin bıraktığı bir dime (10 sent) bulanların hayattan genel memnuniyeti belirgin biçimde arttı."
+  },
+  {
+   "soru": "Kitaba göre hayatına hızla verdiğin puanı ne belirler?",
+   "secenekler": [
+    "Küçük, erişilebilir bir fikir örneklemi",
+    "Hayat alanlarının tek tek dikkatli tartımı",
+    "Geçen yılın ortalama mutluluğu",
+    "Gelir düzeyi ve sağlık durumu"
+   ],
+   "aciklama": "Puan, hayatın alanlarının dikkatli bir tartımıyla değil, son derece erişilebilir küçük bir fikir örneklemiyle belirlenir."
+  },
+  {
+   "soru": "DRM'de partneriyle yaşayan ve yaşamayan kadınların deneyimlenen iyi oluşu nasıl karşılaştırıldı?",
+   "secenekler": [
+    "Partneri olanlar belirgin biçimde daha mutluydu",
+    "Partneri olmayanlar daha mutluydu",
+    "Genel bir fark yoktu",
+    "Yalnızca hafta sonları fark vardı"
+   ],
+   "aciklama": "Genel fark yoktu; evlilik bazı yönleri iyileştirip (daha az yalnızlık, daha çok sevişme) bazılarını kötüleştiriyordu (daha az arkadaş, daha çok ev işi)."
+  },
+  {
+   "soru": "Kitaba göre iyi oluş eğilimi ne kadar kalıtsaldır?",
+   "secenekler": [
+    "Hiç kalıtsal değildir",
+    "Boy ya da zekâ kadar kalıtsaldır",
+    "Yalnızca annenin mizacından geçer",
+    "Yalnızca erken çocuklukta kalıtsaldır"
+   ],
+   "aciklama": "Doğumda ayrılan ikizlerle yapılan çalışmalara göre iyi oluş eğilimi boy ya da zekâ kadar kalıtsaldır."
+  },
+  {
+   "soru": "Yükseköğretim çalışmasında 597 hekimde para önemi ölçeğindeki her ek puan neyle ilişkiliydi?",
+   "secenekler": [
+    "Yaklaşık 5.000 $ daha az gelirle",
+    "12.000 $'ın üzerinde ek hane geliriyle",
+    "Gelirde hiçbir değişiklik olmamasıyla",
+    "14.000 $'ın üzerinde ek iş geliriyle"
+   ],
+   "aciklama": "Hekimlerde her ek puan 1995 doları ile 14.000 $'ın üzerinde ek iş geliri demekti; çalışmayan evli kadınlarda 12.000 $'ın üzerinde ek hane geliri."
+  },
+  {
+   "soru": "Parayı vazgeçilmez hedef sayanlarda gelirin yaşam doyumuna etkisi ne kadardı?",
+   "secenekler": [
+    "5 puanlık ölçekte 0,57",
+    "5 puanlık ölçekte 0,12",
+    "10 puanlık ölçekte 2,5",
+    "Hiçbir anlamlı etki bulunmadı"
+   ],
+   "aciklama": "0,57 puan; parayı önemsiz görenlerde ise yalnızca 0,12 puan."
+  },
+  {
+   "soru": "20 yıl sonraki yaşam doyumuna göre bir gencin koyabileceği en az umut verici hedef hangisiydi?",
+   "secenekler": [
+    "Sahne sanatında başarı",
+    "Çok varlıklı olmak",
+    "Aile kurmak",
+    "Akademik bir kariyer yapmak"
+   ],
+   "aciklama": "“Bir sahne sanatında başarılı olmak”; ulaşılması özellikle zor hedefler memnuniyetsizlik tarifidir."
+  },
+  {
+   "soru": "Kahneman bu bulgular üzerine iyi oluş tanımını nasıl değiştirdi?",
+   "secenekler": [
+    "Yalnızca deneyimleyen benliğe odaklanmaya karar verdi",
+    "İki benliği de hesaba katan hibrit bir görüşe geçti",
+    "Yalnızca yaşam doyumunu esas aldı",
+    "İyi oluşun ölçülemeyeceğine karar verdi"
+   ],
+   "aciklama": "İnsanların ne istediğini görmezden gelen bir kavram da, nasıl yaşadıklarını görmezden gelen bir kavram da savunulamaz; hibrit görüş gerekir."
+  },
+  {
+   "soru": "Odaklanma yanılsamasını özetleyen cümle hangisidir?",
+   "secenekler": [
+    "“Ne görüyorsan o vardır.”",
+    "“Kayıplar, aynı büyüklükteki kazançlardan hep daha büyük görünür.”",
+    "“Hayatta hiçbir şey, onu düşünürken sandığın kadar önemli değildir.”",
+    "“Hatıralar elimizde kalan tek şeydir.”"
+   ],
+   "aciklama": "Odaklanma yanılsamasının tek cümlelik özü budur."
+  },
+  {
+   "soru": "Odaklanma yanılsaması fikrinin kökeni neydi?",
+   "secenekler": [
+    "Bir piyango deneyi",
+    "Felçlilerle yapılan uzun bir görüşme dizisi",
+    "Taşınma üzerine bir aile tartışması",
+    "Bir otomobil reklamı"
+   ],
+   "aciklama": "Kahneman'ın eşi California'da insanların daha mutlu olduğunu savunmuştu."
+  },
+  {
+   "soru": "Kahneman ve Schkade'nin araştırmasında California ve Ortabatı öğrencilerinin yaşam doyumu nasıl çıktı?",
+   "secenekler": [
+    "Californialılar belirgin biçimde daha memnundu",
+    "Ortabatılılar biraz daha memnundu",
+    "Yalnızca kışın fark vardı",
+    "Hiçbir fark yoktu"
+   ],
+   "aciklama": "İki bölge arasında yaşam doyumunda hiçbir fark yoktu; oysa herkes Californialıların daha mutlu olduğunu sanıyordu."
+  },
+  {
+   "soru": "California araştırmasında öğrencilerin ortak yanılgısının kaynağı neydi?",
+   "secenekler": [
+    "Gelir farklarını bilmemeleri",
+    "İklimin önemini abartmaları",
+    "Kendi eyaletlerini sevmemeleri",
+    "Anket sorularını baştan yanlış anlamaları"
+   ],
+   "aciklama": "Hata iklimin önemine dair abartılı bir inanca, yani iklime fazla, diğer belirleyicilere az ağırlık veren WYSIATI'ye dayanıyordu."
+  },
+  {
+   "soru": "Kitaba göre arabandan ne zaman zevk alırsın?",
+   "secenekler": [
+    "Her sürüşünde",
+    "Yalnızca uzun yolculuklarda",
+    "Satın aldığın ilk yıl boyunca",
+    "Onu düşündüğünde"
+   ],
+   "aciklama": "Arabandan, onu düşündüğünde zevk alırsın; bu da pek sık değildir."
+  },
+  {
+   "soru": "Uzun süredir orada yaşayan biri için California'da yaşamak kitapta neye benzetiliyor?",
+   "secenekler": [
+    "Bir piyango kazanmaya",
+    "Yıl boyu sürekli tatilde olmaya",
+    "Yeni bir araba almaya",
+    "On ayak parmağına sahip olmak"
+   ],
+   "aciklama": "Güzel ama üzerine pek düşünülmeyen bir şey: on ayak parmağı."
+  },
+  {
+   "soru": "Hangisi kitaba göre uyum sağlanamayan istisnalardan biri DEĞİLDİR?",
+   "secenekler": [
+    "Kronik ağrı",
+    "Sürekli yüksek gürültü",
+    "Felç",
+    "Ağır depresyon"
+   ],
+   "aciklama": "Felç istisna değildir; felçliler bir ay sonra bile zamanın yarısından fazlasında oldukça iyi bir ruh hâlindedir."
+  },
+  {
+   "soru": "Kitaba göre yeni bir duruma uyum büyük ölçüde neden ibarettir?",
+   "secenekler": [
+    "Duruma ilişkin bilgiyi unutmaktan",
+    "Durumu sürekli yeniden değerlendirmekten",
+    "Onu giderek daha az düşünmekten",
+    "Başkalarıyla karşılaştırmaktan"
+   ],
+   "aciklama": "Uyum, durumu giderek daha az düşünmektir; uzun süreli koşullar yarı zamanlı durumlardır."
+  },
+  {
+   "soru": "Beruria Cohn çalışmasında felçli tanımayanlar, kazadan bir yıl sonrası için kötü ruh hâli oranını kaç tahmin etti?",
+   "secenekler": [
+    "%41",
+    "%68",
+    "%75",
+    "%70"
+   ],
+   "aciklama": "Tanımayanlar %68, tanıyanlar %41 dedi; bir ay sonrası için tahminler %70 ve %75'ti."
+  },
+  {
+   "soru": "Kolostomi hastalarıyla ilgili hangi bulgu bir odaklanma yanılsamasına işaret eder?",
+   "secenekler": [
+    "Deneyim örneklemesinde sağlıklılardan çok daha mutsuz çıkmaları",
+    "Kolostomiyi gün içinde neredeyse hiç düşünmemeleri",
+    "Deneyimleri normalken yıllarını vermeye razı olmaları",
+    "Kolostomi kapatıldıktan sonra o dönemi güzel hatırlamaları"
+   ],
+   "aciklama": "Deneyim örneklemesi sağlıklılardan fark göstermedi, ama hastalar yıllarını vermeye razıydı; kapatılanlar o dönemi berbat hatırladı."
+  },
+  {
+   "soru": "“Yanlış istemek” (miswanting) terimini kim önerdi?",
+   "secenekler": [
+    "Ed Diener ve Andrew Clark",
+    "Gilbert ve Wilson",
+    "Kahneman ve Schkade",
+    "Norbert Schwarz"
+   ],
+   "aciklama": "Gilbert ve Wilson; duygusal tahmin hatalarından doğan kötü seçimler için."
+  },
+  {
+   "soru": "Araba ve haftalık kulüp karşılaştırmasındaki kritik fark nedir?",
+   "secenekler": [
+    "Arabanın daha pahalı olması",
+    "Kulüp hep dikkat ister, araba istemez",
+    "Kulübe zamanla dikkat edilmemesi",
+    "Kulübün başlangıçta hiç heyecan vermemesi"
+   ],
+   "aciklama": "İkisi de başta heyecanlıdır; ama arabayı sürerken ona dikkat etmeyi bırakırsın, sosyal etkileşime ise her zaman dikkat edersin."
+  },
+  {
+   "soru": "Beklenti teorisinde süre ihmali hangi biçimde ortaya çıkar?",
+   "secenekler": [
+    "Kayıplar kazançlardan büyük görünür",
+    "Olasılıklar doğrusal tartılır",
+    "Sonuçlar toplam servetle değerlendirilir",
+    "Bir durum ona geçişle temsil edilir"
+   ],
+   "aciklama": "Piyango kazanmanın karar faydası, kazanma haberine verilecek tepkinin yoğunluğuna karşılık gelir; yeni duruma uyum ihmal edilir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Şekil 16 (evlilik grafiği)",
+   "arka": "Alman Sosyo-Ekonomik Paneli: yaşam doyumu evlilik yılında zirve yapıp sert düşüyor."
+  },
+  {
+   "on": "Duygusal tahmin hatası (affective forecasting)",
+   "arka": "Gelecekteki duyguları yanlış tahmin etmek (Gilbert ve Wilson)."
+  },
+  {
+   "on": "Evlilik grafiğinin dikkat okuması",
+   "arka": "Hayatı sorulunca evliliği düşünme olasılığı; yenilik azaldıkça düşer."
+  },
+  {
+   "on": "Flört sayısı sorusu",
+   "arka": "Önce flört sayısı sorulan öğrenciler mutluluklarını sanki tek önemli şey flörtmüş gibi bildirdi."
+  },
+  {
+   "on": "Bozuk para deneyi (Schwarz)",
+   "arka": "Fotokopi makinesinde 10 sent bulanlar hayatlarından daha memnun olduklarını söyledi."
+  },
+  {
+   "on": "Ruh hâli sezgiseli (mood heuristic)",
+   "arka": "Yaşam doyumu sorusuna o anki ruh hâliyle yanıt vermek."
+  },
+  {
+   "on": "Yaşam puanını ne belirler?",
+   "arka": "Alanların dikkatli tartımı değil, küçük ve erişilebilir bir fikir örneklemi."
+  },
+  {
+   "on": "Evlilik ve deneyim (DRM)",
+   "arka": "Ortalamada fark yok: daha az yalnızlık ve daha çok seks, ama daha az arkadaş ve daha çok ev işi."
+  },
+  {
+   "on": "Mizacın kalıtımı",
+   "arka": "İyi oluş eğilimi boy ya da zekâ kadar kalıtsal (ayrı büyüyen ikizler)."
+  },
+  {
+   "on": "Yükseköğretim hedef çalışması",
+   "arka": "1976'da başlayan ~12.000 kişi; 18 yaşındaki para hedefi 20 yıl sonraki geliri ve doyumu öngördü."
+  },
+  {
+   "on": "Para hedefi ve doyum",
+   "arka": "Parayı vazgeçilmez görenlerde gelir etkisi 0,57; önemsiz görenlerde 0,12 (5 puanlık ölçek)."
+  },
+  {
+   "on": "En az umut verici gençlik hedefi",
+   "arka": "“Bir sahne sanatında başarılı olmak.”"
+  },
+  {
+   "on": "Hibrit iyi oluş görüşü",
+   "arka": "Hem ne istediğimizi (hatırlayan) hem nasıl yaşadığımızı (deneyimleyen) hesaba katmak."
+  },
+  {
+   "on": "Odaklanma yanılsaması (focusing illusion)",
+   "arka": "“Hayatta hiçbir şey, onu düşünürken sandığın kadar önemli değildir.”"
+  },
+  {
+   "on": "California araştırması",
+   "arka": "Kahneman ve Schkade: yaşam doyumunda fark yok, ama herkes Californialıları daha mutlu sanıyor."
+  },
+  {
+   "on": "Araba sorusu",
+   "arka": "Arabandan yalnızca onu düşündüğünde zevk alırsın; “ne kadar” sorusu “düşündüğümde ne kadar”a dönüşür."
+  },
+  {
+   "on": "On ayak parmağı",
+   "arka": "Uzun süreli bir koşul: güzel ama üzerine pek düşünülmez."
+  },
+  {
+   "on": "Karşıtlık ve belirginlik",
+   "arka": "Karşıt bir alternatif erişilebilirse bir yön belirginleşir (yeni taşınan kişi)."
+  },
+  {
+   "on": "Uyumun olmadığı istisnalar",
+   "arka": "Kronik ağrı, sürekli gürültü, ağır depresyon."
+  },
+  {
+   "on": "Uyum nedir?",
+   "arka": "Yeni durumu giderek daha az düşünmek; uzun süreli koşullar yarı zamanlı durumlardır."
+  },
+  {
+   "on": "Beruria Cohn bulgusu",
+   "arka": "1 yıl sonra: felçli tanıyanlar %41, tanımayanlar %68 kötü ruh hâli tahmin etti."
+  },
+  {
+   "on": "Kolostomi paradoksu",
+   "arka": "Deneyim normal; ama hastalar kolostomisiz kısa hayat için yıllar vermeye razı."
+  },
+  {
+   "on": "Yanlış istemek (miswanting)",
+   "arka": "Duygusal tahmin hatasından doğan kötü seçim (Gilbert ve Wilson)."
+  },
+  {
+   "on": "Odakçılık (focalism)",
+   "arka": "Gilbert ve Wilson'ın odaklanma yanılsamasına verdiği ad."
+  },
+  {
+   "on": "Araba mı kulüp mü?",
+   "arka": "Araba zamanla dikkat çekmez; haftalık kulüp hep dikkat ister. Arabanın faydası abartılır."
+  },
+  {
+   "on": "Geçişle temsil",
+   "arka": "Beklenti teorisinde bir durum ona geçişle temsil edilir; uyum ve zaman ihmal edilir."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Grafik, büyük bir yaşam olayının (0. yıl) çevresinde aynı kişilerin bildirdiği yaşam doyumunu gösteriyor. Kahneman'ın alternatif yorumuna göre 0. yıl çevresindeki tepe en iyi neyi yansıtır?",
+   "secenekler": [
+    "Soru sorulunca bu olayın akla gelme olasılığını",
+    "Kalıcı olarak yükselen ve hiç inmeyen gerçek bir mutluluğu",
+    "Katılımcıların ankete giderek daha dürüst yanıt vermesini",
+    "Gelirdeki geçici bir artışın doğrudan sonucunu"
+   ],
+   "aciklama": "Bu evlilik grafiğidir. Kahneman'a göre grafik, hayat sorulduğunda evliliği düşünme olasılığını izler; yenilik kayboldukça bu düşünce belirginliğini yitirir."
+  },
+  {
+   "soru": "Bu yaşam doyumu grafiği bir evlilik çevresinde çizilmiştir. Gilbert ve Wilson'ın terimiyle, evlenen çiftlerin bu tabloyu öngörememesi hangi hatanın örneğidir?",
+   "secenekler": [
+    "Ortalamaya gerileme yanılgısı",
+    "Duygusal tahmin hatası",
+    "Çapa etkisi",
+    "Kayıptan kaçınma"
+   ],
+   "aciklama": "Evlilik kararı birçok kişi için büyük bir duygusal tahmin (affective forecasting) hatasını yansıtır; çiftler istatistiklerin kendilerine uymadığına inanır."
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "id": "ci04",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 2 — Karşılıklılık (Reciprocation)",
+ "baslik": "İstenmeyen Borçlar ve Adaletsiz Takaslar",
+ "alt": "Almak zorunluluğu, çöpten toplanan çiçekler ve küçük iyiliğe büyük bedel",
+ "ozet": "Karşılıklılık kuralı, istemediğimiz bir iyilik için bile bizi borçlu hissettirir; çünkü almak da toplumsal bir yükümlülüktür. Üstelik kural, küçük bir ilk iyiliğin karşılığında çok daha büyük bir geri ödeme yapmamıza yol açabilir. Bu modül bu iki özelliği, nedenleriyle (borçluluğun içsel rahatsızlığı ve dışsal ayıplanma) ve hediyeyi reddetmenin ne zaman mantıklı olduğunu anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "Davetsiz iyilik de borçlandırır: adres etiketleri",
+   "metin": "Kuralın gücünün yanında, sevmediğimiz ya da tanımadığımız kişilere bile kapı açan ikinci bir özelliği var: İstemediğimiz bir iyilik de borç duygusu yaratır. Kural yalnızca bize yapılanın benzerini yapmamızı söyler; borçlu hissetmek için o iyiliği istemiş olmamızı şart koşmaz. Amerikan Engelli Gaziler örgütü (Disabled American Veterans) bunu rakamlarla gösteriyor: Sade bir posta bağış çağrısı yaklaşık yüzde 18 yanıt alıyor. Zarfa istenmemiş küçük bir hediye, kişiye özel yapışkanlı adres etiketleri eklenince başarı oranı neredeyse ikiye katlanıp yüzde 35'e çıkıyor. Yazar, istediğimiz bir iyiliği geri ödeme zorunluluğunu daha güçlü hissedebileceğimizi kabul ediyor; ama borçlanmak için istemek gerekmiyor.",
+   "noktalar": [
+    "Borçlu hissetmek için iyiliği istemiş olmak gerekmez",
+    "Sade posta çağrısı: yaklaşık yüzde 18 yanıt",
+    "Adres etiketi hediyesiyle: yüzde 35",
+    "İstenen iyilik daha güçlü borç yaratabilir ama şart değildir"
+   ]
+  },
+  {
+   "baslik": "Neden böyle? Mauss'un üç yükümlülüğü",
+   "metin": "Kuralın toplumsal amacını düşününce bunun nedeni anlaşılıyor. Kural, bir kişinin kaybetme korkusu olmadan karşılıklı bir ilişki başlatabilmesi için gelişti. Bu amaca hizmet edebilmesi için, istenmemiş bir ilk iyiliğin de yükümlülük yaratabilmesi gerekir. Karşılıklı ilişkileri teşvik eden kültürler büyük avantaj elde ettiği için, kuralın bu amaca hizmet etmesini sağlayan güçlü baskılar da vardır. Etkili Fransız antropolog Marcel Mauss, hediyeleşmeyi saran toplumsal baskıları şöyle özetliyor: Vermek zorunluluğu, almak zorunluluğu ve geri ödemek zorunluluğu vardır.",
+   "noktalar": [
+    "Kural, ilişkiyi kayıp korkusu olmadan başlatmak için var",
+    "Bu yüzden istenmemiş ilk iyilik de borç yaratmalı",
+    "Mauss: vermek, almak ve geri ödemek zorunluluğu",
+    "Kültürler bu işleyişi güçlü baskılarla korur"
+   ]
+  },
+  {
+   "baslik": "Almak zorunluluğu ve “Jujitsu Joe”nun asimetrisi",
+   "metin": "Geri ödeme zorunluluğu kuralın özü; ama kuralı sömürmeyi kolaylaştıran, almak zorunluluğu. Almak zorunda hissetmek, kime borçlanacağımızı seçme gücümüzü azaltır ve bu gücü başkalarının eline verir. Regan deneyine dönelim: Bilet satışını ikiye katlayan kola, katılımcıların istediği bir şey değildi; Joe kendiliğinden gidip bir tane kendine, bir tane katılımcıya almıştı. Tek bir katılımcı bile kolayı reddetmedi. Reddetmek tuhaf olurdu: Joe parasını harcamıştı, kola duruma uygun bir ikramdı, kendisi de içiyordu ve geri çevirmek kabalık sayılırdı. Yazarın dikkat çektiği asimetri şu: Gerçekten özgür olan bütün seçimler Joe'nundu. İlk iyiliğin biçimini de, karşılığın biçimini de o seçti. Katılımcı teorik olarak iki teklife de “hayır” diyebilirdi; ama bu, “Jujitsu Joe”nun kendini hizaladığı güçlü kültürel güçlere karşı çıkmak demekti.",
+   "noktalar": [
+    "Kuralın özü geri ödemek; sömürüyü kolaylaştıran almak zorunluluğu",
+    "Almak zorunluluğu, kime borçlanacağımızı seçme gücünü elimizden alır",
+    "Hiçbir katılımcı Joe'nun kolasını reddetmedi",
+    "İlk iyiliği de karşılığı da Joe seçti: asimetri",
+    "“Hayır” demek kültürel güçlere karşı gelmek demekti"
+   ]
+  },
+  {
+   "baslik": "Havalimanında çiçek sahnesi",
+   "metin": "İstenmeyen bir hediyenin bile borç yaratabildiğini en iyi Krishnaların havalimanı yöntemi gösteriyor. Yazar sistemli gözlemlerinde sık tekrarlanan bir sahneyi anlatıyor. Aceleyle kalabalıkta yürüyen bir iş adamının önüne bir Krishna üyesi çıkıp çiçek uzatıyor; adam şaşkınlıkla alıyor. Hemen geri vermeye çalışıyor ve istemediğini söylüyor. Üye bunun derneğin hediyesi olduğunu, onun olduğunu söylüyor; ama derneğin iyi işlerine bir bağış memnuniyetle karşılanır. Adam tekrar “İstemiyorum, alın” diyor; üye yine “Size hediyemiz efendim” diye reddediyor. Adamın yüzünde, sonra da bedeninde çatışma görülüyor: Uzaklaşmak için geriye eğiliyor, kuralın çekimiyle geri dönüyor, yine eğiliyor ama kopamıyor. Sonunda teslim olmuş bir baş sallamasıyla cebinden bir iki dolar çıkarıyor. Artık özgürce yürüyebilir; ilk çöp kutusuna gelince de çiçeği atıyor.",
+   "noktalar": [
+    "Çiçek şaşkınlık anında ele tutuşturulur",
+    "Geri verme girişimleri “hediyemiz” denerek reddedilir",
+    "Çatışma önce yüzde, sonra beden duruşunda görülür",
+    "Bir iki dolar bağışla “borç” kapatılır",
+    "Çiçek ilk çöp kutusuna atılır"
+   ]
+  },
+  {
+   "baslik": "O'Hare'deki çöp rotası",
+   "metin": "Yazar, Krishnaların hediyelerinin ne kadar sık istenmediğini çok iyi bildiğini tamamen tesadüfen gördüğü bir sahneyle anlatıyor. Chicago O'Hare Havalimanı'nda bir gün boyunca bir Krishna grubunu gözlemlerken, üyelerden birinin sık sık merkezden ayrılıp arkadaşlarına yeni çiçeklerle döndüğünü fark ediyor. Mola verdiği bir sırada onu takip ediyor. Kadının rotası bir çöp rotası çıkıyor: Bölgenin dışındaki çöp kutularını tek tek dolaşıp hedef kişilerin attığı bütün çiçekleri topluyor. Kim bilir kaç kez döngüden geçmiş bu çiçekleri arkadaşlarına dağıtıyor ve çiçekler karşılıklılık sürecinde kârlı biçimde yeniden dolaşıma giriyor. Yazarı en çok etkileyen şu: Atılan çiçeklerin çoğu, onları atan kişilerden bağış getirmişti. İlk fırsatta atılacak kadar istenmeyen bir hediye bile etkili ve sömürülebilir olmuştu.",
+   "noktalar": [
+    "Bir üye çöp kutularından atılmış çiçekleri topluyordu",
+    "Çiçekler defalarca yeniden dağıtılıyordu",
+    "Atılan çiçeklerin çoğu yine de bağış getirmişti",
+    "İstenmeyen hediye bile borç yaratır"
+   ]
+  },
+  {
+   "baslik": "Posta kutusundaki hediyeler: hediye mi, mal mı?",
+   "metin": "İstenmemiş hediyelerin borç yaratma gücünü Krishnalar dışında pek çok kuruluş da biliyor. Kişiye özel adres etiketleri, tebrik kartları, anahtarlıklar gibi küçük hediyeleri bağış isteyen bir notla birlikte postayla almışızdır. Yazar yalnızca son bir yılda beş tane almış: ikisi engelli gazi gruplarından, diğerleri misyoner okullarından ya da hastanelerden. Hepsinde ortak bir mesaj var: Gönderilen şey kuruluşun hediyesi; göndereceğimiz para ise ödeme değil, karşılık olarak yapılan bir bağış. Bir misyoner programının mektubuna göre tebrik kartları doğrudan ödenmek için değil, “iyiliğinizi teşvik etmek” için gönderilmişti. Vergi avantajı bir yana, kuruluşun kartları mal değil hediye olarak sunmasının nedeni açık: İstenmeyen bir hediyeyi bile karşılıklandırmak için güçlü bir kültürel baskı var; istenmeyen bir ticari ürünü satın almak için ise böyle bir baskı yok.",
+   "noktalar": [
+    "Adres etiketi, kart, anahtarlık: postayla gelen küçük hediyeler",
+    "Yazar bir yılda beş tane aldı",
+    "Para “ödeme” değil “karşılık bağış” diye sunulur",
+    "Hediyeyi karşılıklandırma baskısı var, ürünü satın alma baskısı yok"
+   ]
+  },
+  {
+   "baslik": "Adaletsiz takas: Regan'ın yüzde 500 kârı",
+   "metin": "Kuralın sömürülmesini sağlayan bir başka özellik paradoksal: Eşit takasları teşvik etmek için gelişen kural, eşit olmayan sonuçlar da doğurabilir. Kural, bir eylemin benzer türden bir eylemle karşılanmasını ister: İyiliğe iyilik; ihmal ya da saldırı değil. Ama bu sınırlar içinde büyük bir esneklik var ve küçük bir ilk iyilik çok daha büyük bir karşılık için yükümlülük doğurabilir. Regan deneyine dönersek: Çalışma 1960'ların sonunda yapılmıştı, bir kola on sentti. On sentlik içecek alan ortalama katılımcı Joe'dan 25 sentlik iki bilet aldı; bazıları yediye kadar çıktı. Yalnızca ortalamaya bakınca bile Joe'nun yatırımından yüzde 500 getiri elde ettiği görülüyor; elli sent ama oran olarak çok büyük.",
+   "noktalar": [
+    "Kural eşit takas için gelişti ama eşitsizlik doğurabilir",
+    "İyiliğe iyilik gerekir; ama miktar esnektir",
+    "1960'ların sonu: kola 10 sent, bilet 25 sent",
+    "Ortalama iki bilet, bazıları yedi bilet aldı",
+    "Ortalama getiri yüzde 500 (50 sent)"
+   ]
+  },
+  {
+   "baslik": "Akü takviyesi ve hurdaya dönen araba",
+   "metin": "Kural gerçekten büyük farklar yaratabilir mi? Yazar bir öğrencisinin hikâyesini aktarıyor. Bir yıl önce arabası çalışmamış; otoparktaki bir genç gelip akü takviyesiyle çalıştırmış. Öğrenci teşekkür etmiş, ayrılırken de bir gün bir iyiliğe ihtiyacı olursa uğramasını söylemiş. Bir ay sonra genç kapısını çalıp kendi arabası serviste olduğu için onun arabasını iki saatliğine ödünç istemiş. Öğrenci biraz borçlu ama tedirgin hissetmiş; araba oldukça yeniymiş ve genç çok genç görünüyormuş. Sonradan gencin reşit olmadığını ve sigortası olmadığını öğrenmiş. Yine de arabayı vermiş; genç arabayı hurdaya çevirmiş. Zeki bir genç kadının yeni arabasını, bir ay önceki küçük bir iyilik yüzünden neredeyse yabancı birine vermesi, küçük ilk iyiliklerin neden büyük karşılıklar doğurduğu sorusunu ortaya koyuyor.",
+   "noktalar": [
+    "Küçük iyilik: akü takviyesi",
+    "Öğrenci “bir iyiliğe ihtiyacın olursa uğra” dedi",
+    "Bir ay sonra büyük istek: arabayı iki saat ödünç vermek",
+    "Genç reşit değildi, sigortasızdı; araba hurdaya döndü",
+    "Küçük iyilik, orantısız büyük bir karşılık getirdi"
+   ]
+  },
+  {
+   "baslik": "Neden fazlasını öderiz? 1: Borçluluğun içsel rahatsızlığı",
+   "metin": "Küçük iyiliklerin büyük karşılıklar doğurmasının önemli bir nedeni, borçluluk duygusunun açıkça rahatsız edici olması. Çoğumuz borçlu olma hâlini çok tatsız buluruz; üzerimize çöker ve kaldırılmayı ister. Bunun kaynağını bulmak zor değil: Karşılıklı düzenlemeler insan toplumları için hayati olduğu için borçlu kalmaktan rahatsız olmaya şartlanmışızdır. Birinin ilk iyiliğini umursamadan geçiştirseydik, karşılıklı bir zinciri orada keser ve iyilik yapanın gelecekte yine iyilik yapma olasılığını düşürürdük; ikisi de toplumun işine gelmez. Bu yüzden çocukluktan itibaren yükümlülüğün eyeri altında duygusal olarak huzursuz olmaya eğitiliriz. Yalnızca bu nedenle bile, borcun psikolojik yükünden kurtulmak için aldığımızdan daha büyük bir iyiliği yapmaya razı olabiliriz.",
+   "noktalar": [
+    "Borçlu olmak tatsız bir histir ve kaldırılmak ister",
+    "Bu rahatsızlığa toplumsal olarak şartlanmışızdır",
+    "Borcu geçiştirmek karşılıklı zinciri koparır",
+    "Yükten kurtulmak için daha büyük bir iyilik yapmaya razı oluruz"
+   ]
+  },
+  {
+   "baslik": "Neden fazlasını öderiz? 2: Dışsal ayıplanma ve Pittsburgh çalışması",
+   "metin": "İkinci neden dışarıdan geliyor: İyilikleri karşılıksız kabul edip geri ödemeye çalışmayan kişi grup tarafından açıkça sevilmez. İstisna, kişinin koşullar ya da gücü yetmediği için geri ödeyememesi. Ama genel olarak kurala uymayanlara karşı gerçek bir hoşnutsuzluk var; beleşçi ve borcundan kaçan gibi etiketlerden özenle kaçınırız. Bu etiketler o kadar istenmeyen şeyler ki bazen onlardan kurtulmak için eşit olmayan bir takasa razı oluruz. İçsel rahatsızlık ve dışsal utanç olasılığı birleşince ağır bir psikolojik bedel ortaya çıkar. Bu bedel düşünülünce, karşılıklılık adına aldığımızdan fazlasını vermemiz şaşırtıcı değil. Pittsburgh Üniversitesi'nde yapılan bir deneyin gösterdiği gibi, insanların geri ödeyemeyecekleri durumda ihtiyaç duydukları bir iyiliği istemekten bile kaçınması da şaşırtıcı değil: Psikolojik bedel, maddi kaybı aşabiliyor.",
+   "noktalar": [
+    "Karşılık vermeyen kişi grupça sevilmez",
+    "İstisna: koşullar ya da güç yetmediği için ödeyememek",
+    "Etiketlerden kaçmak için eşitsiz takasa razı oluruz",
+    "İçsel rahatsızlık + dışsal utanç = ağır psikolojik bedel",
+    "Pittsburgh: ödeyemeyecek olan, ihtiyaç duyduğu iyiliği bile istemez"
+   ]
+  },
+  {
+   "baslik": "Bazı hediyeleri reddetmek: pahalı akşam yemekleri ve içkiler",
+   "metin": "Başka kayıp türleri de insanları bazı hediye ve yararları reddetmeye ikna edebilir. Kadınlar, kendilerine pahalı bir hediye alan ya da pahalı bir akşam yemeği ısmarlayan bir erkeğin iyiliğine karşılık verme yönünde rahatsız edici bir yükümlülük hissedebildiklerini sık sık söylüyor. Bir içkinin parası kadar küçük bir şey bile borç duygusu yaratabilir. Yazarın bir öğrencisi ödevinde bunu açıkça yazmış: Zor yoldan öğrendikten sonra kulüpte tanıştığı erkeklerin içkisini ödemesine artık izin vermiyor; çünkü ikisinin de onun cinsel olarak borçlu olduğunu hissetmesini istemiyor. Araştırmalar bu kaygının bir temeli olduğunu gösteriyor: İçkilerini kendisi ödemek yerine bir erkeğin ödemesine izin veren kadın, hem erkekler hem kadınlar tarafından o erkeğe karşı cinsel olarak daha “müsait” algılanıyor. Burada önemli bir not: Bu bulgu bir algıyı anlatıyor; bir içki ya da yemek kimseye hiçbir hak doğurmaz. Rıza borçla ödenmez; ısmarlanan bir şeyi karşılıksız kabul etmek tamamen meşrudur.",
+   "noktalar": [
+    "Pahalı hediye ve yemekler rahatsız edici bir yükümlülük hissi yaratabilir",
+    "Bir içki bile borç duygusu doğurabilir",
+    "Öğrenci: içkisini erkeklere ödetmiyor, borçlu görünmek istemiyor",
+    "Araştırma: içkisini ödetene karşı daha “müsait” algılanıyor",
+    "Algı böyle olsa da ısmarlamak hiçbir hak doğurmaz; rıza borçla ödenmez"
+   ]
+  }
+ ],
+ "puf": [
+  "Postayla gelen istenmemiş bir hediye (kart, etiket, anahtarlık) için para göndermek zorunda değilsin; onu bir pazarlama aracı olarak görmek borç hissini çözer.",
+  "Eline bir şey tutuşturulduğunda şaşkınlıkla almadan önce bir saniye dur; almak zorunluluğu kuralın en kolay sömürülen kısmıdır.",
+  "Bir iyilik aldıktan sonra “Bir şeye ihtiyacın olursa söyle” demeden önce düşün; bu açık çek, orantısız bir talebe kapı açabilir.",
+  "Küçük bir iyiliğe karşılık büyük bir istek geldiğinde iki şeyin büyüklüğünü açıkça kıyasla: “Bu borcu bu kadar büyük bir şeyle mi ödemeliyim?”",
+  "Bir iyiliği geri ödemek istiyorsan miktarı ve biçimi sen seç; karşı tarafın belirlediği karşılığı otomatik kabul etmek zorunda değilsin.",
+  "Bir iyilik yaptığında karşılığını sen belirleme; gerçek iyilik karşı tarafa seçim özgürlüğü bırakır ve uzun vadede daha çok güven yaratır.",
+  "Geri ödeyemeyeceğin düşüncesiyle gerçekten ihtiyaç duyduğun yardımı istemekten kaçınıyorsan bunun bir psikolojik bedel olduğunu fark et; birçok insan karşılık beklemeden yardım eder.",
+  "İlk buluşmada hesabı bölüşmek ya da kendi içkini ödemek borç algısını baştan engeller; ama ısmarlanan bir şeyi kabul etmek de kimseye hiçbir hak vermez.",
+  "Birine bir şey ısmarladığında bunun bir yatırım değil bir jest olduğunu kendine hatırlat; karşılık beklentisi ilişkiyi zehirler.",
+  "Hediyeyle gelen bağış çağrılarında, bağışı hediye yüzünden değil kuruluşun işini desteklemek istediğin için yap.",
+  "Bir yerde insanların sıklıkla hediye “attığını” görüyorsan, o hediyenin ödeme değil baskı aracı olarak tasarlandığını düşün."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Posta kutuna bir yardım kuruluşundan adına basılmış adres etiketleri ve bir bağış formu geldi. Etiketleri hiç istememiştin.",
+   "soru": "Kitabın bakış açısına göre en sağlıklı tepki hangisi?",
+   "secenekler": [
+    "Etiketleri kullandığın için bağış yapmayı borç bilmek",
+    "Kuruluşu destekleyip desteklemediğine bakarak karar vermek",
+    "Etiketleri hemen geri postalayıp masrafı kendin karşılamak",
+    "Etiketleri kullanmadan saklayıp suçluluk duymaya devam etmek"
+   ],
+   "aciklama": "Etiketler gerçek hediye değil, karşılıklılık baskısı yaratmak için tasarlanmış bir araçtır. Bağış kararını kuruluşun kendisine göre vermek gerekir."
+  },
+  {
+   "durum": "Bir arkadaşının arkadaşı, geçen ay sana taşınmada bir saat yardım etti. Şimdi senden 20.000 lira borç istiyor.",
+   "soru": "Adaletsiz takas konusundaki bilgiye göre ne yapmalısın?",
+   "secenekler": [
+    "Taşınmaya yardım ettiği için borç vermeyi zorunlu saymak",
+    "Yardımı unutup onunla iletişimi tamamen kesmek",
+    "Borç istemesine bozulup yardımını yüzüne vurmak",
+    "İki iyiliğin büyüklüğünü kıyaslayıp sınırını korumak"
+   ],
+   "aciklama": "Küçük bir iyilik büyük bir karşılık için baskı yaratabilir. Kural iyiliğe iyilik ister ama miktarı belirleme hakkı sende kalmalı."
+  },
+  {
+   "durum": "Aküsü biten arabanı bir yabancı takviyeyle çalıştırdı. Teşekkür ederken ağzından “Bir şeye ihtiyacın olursa kapım açık” çıkmak üzere.",
+   "soru": "Kitaptaki öğrenci hikâyesinden çıkan ders ne?",
+   "secenekler": [
+    "Sıcak bir teşekkür edip açık uçlu bir söz vermekten kaçınmak",
+    "Ona hemen para verip borcu orada kapatmak",
+    "Hiç teşekkür etmeden hızla oradan uzaklaşmak",
+    "Adresini verip her isteğine hazır olduğunu söylemek"
+   ],
+   "aciklama": "Öğrenci açık uçlu bir söz verdi; bir ay sonra arabasını reşit olmayan sigortasız bir gence verdi. İçten bir teşekkür yeterlidir."
+  },
+  {
+   "durum": "Bir şirkette satış temsilcisisin. Müşteri adayına küçük bir hediye göndermeyi düşünüyorsun.",
+   "soru": "Karşılıklılığı etik biçimde kullanmak için hangisi doğru yaklaşımdır?",
+   "secenekler": [
+    "Hediyeyi gönderip ertesi gün satış için ısrarla aramak",
+    "Hediyeyi “ödemesi gereken bir borç” olarak hatırlatmak",
+    "Gerçekten yararlı bir şey verip kararı ona bırakmak",
+    "Hediyeyi geri alamayacağı şekilde zorla bırakmak"
+   ],
+   "aciklama": "Kitaba göre kuralı sömüren, hediyeyi baskı aracına çevirendir. Yararlı bir değer sunup kararı karşı tarafa bırakmak dürüst bir ilişki kurar."
+  },
+  {
+   "durum": "İlk buluşmada karşındaki kişi pahalı bir yemeğin hesabını ödedi. Gece sonunda eve gelmek istediğini söylüyor; sen istemiyorsun.",
+   "soru": "Kitaptaki bulgular ve rıza ilkesi açısından doğru yaklaşım hangisi?",
+   "secenekler": [
+    "Yemeği o ödediği için isteğini kabul etmek zorunda hissetmek",
+    "Yemeğin hiçbir hak doğurmadığını bilip nazikçe hayır demek",
+    "Hesabın yarısını hemen ödeyip ondan özür dilemek",
+    "Kırılmasın diye belirsiz cevaplar verip geçiştirmek"
+   ],
+   "aciklama": "Kitap, ısmarlanan şeylerin borç algısı yaratabildiğini anlatır. Ama rıza borçla ödenmez; istemediğin bir şeye net ve nazik bir hayır demek hakkındır."
+  },
+  {
+   "durum": "Bir arkadaşın, maddi durumu kötü olduğu hâlde “geri ödeyemem” diye ailesinden yardım istemekten kaçınıyor.",
+   "soru": "Pittsburgh çalışmasının ışığında ona ne söylemek yerinde olur?",
+   "secenekler": [
+    "“Haklısın, ödeyemeyeceksen hiç isteme.”",
+    "“Yardım alırsan hayatın boyunca onlara borçlu kalırsın.”",
+    "“Bu kaçınma bir psikolojik bedel; yardım istemek meşru.”",
+    "“Sadece ödeyebileceğin kadar küçük şeyler iste.”"
+   ],
+   "aciklama": "Pittsburgh çalışmasına göre insanlar geri ödeyemeyecekse gerekli yardımı bile istemekten kaçınır; psikolojik bedel maddi kaybı aşabilir. Bunu fark etmek seçeneği açar."
+  },
+  {
+   "durum": "Bir AVM'de bir kişi koluna bir bileklik takıp geri almayı reddediyor ve “hediye ama bağış yaparsanız seviniriz” diyor.",
+   "soru": "Krishna örneğini bilen biri ne yapabilir?",
+   "secenekler": [
+    "Bilekliği takılı tuttuğu için bağış yapmayı borç bilmek",
+    "Bilekliği çıkarıp kibarca yanına bırakarak yürümek",
+    "Kişiyle uzun bir tartışmaya girip bağırmak",
+    "Bağış yapıp bilekliği hemen ilk çöpe atmak"
+   ],
+   "aciklama": "Krishna örneğinde insanlar bağış yapıp çiçeği çöpe attı. Hediyeyi bir baskı aracı olarak görüp nazikçe geri bırakmak, ne kabalık ne de boyun eğmedir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Disabled American Veterans'ın sade posta çağrısı yaklaşık yüzde kaç yanıt alıyordu?",
+   "secenekler": [
+    "Yüzde 8",
+    "Yüzde 18",
+    "Yüzde 35",
+    "Yüzde 50"
+   ],
+   "aciklama": "Sade çağrı yaklaşık yüzde 18; adres etiketi hediyesiyle yüzde 35 yanıt aldı."
+  },
+  {
+   "soru": "Adres etiketleri eklendiğinde yanıt oranı ne oldu?",
+   "secenekler": [
+    "Hiç değişmedi",
+    "Biraz düştü",
+    "Yüzde 35'e çıktı",
+    "Yüzde 90'ın üstüne çıktı"
+   ],
+   "aciklama": "İstenmemiş hediye eklenince oran neredeyse ikiye katlanarak yüzde 35'e çıktı."
+  },
+  {
+   "soru": "Karşılıklılık kuralına göre borçlu hissetmek için ne gerekir?",
+   "secenekler": [
+    "İyiliği önceden açıkça istemiş olmak",
+    "İyiliği yapan kişiyi sevmek",
+    "İyiliğin pahalı bir şey olması",
+    "Yalnızca bir iyilik almış olmak"
+   ],
+   "aciklama": "Kural, iyiliği istemiş olmamızı şart koşmaz; istenmemiş bir iyilik de borç yaratır."
+  },
+  {
+   "soru": "Marcel Mauss'a göre hediyeleşmeyi saran üç zorunluluk hangileridir?",
+   "secenekler": [
+    "Vermek, almak ve geri ödemek",
+    "Vermek, saklamak ve unutmak",
+    "İstemek, almak ve teşekkür etmek",
+    "Almak, satmak ve paylaşmak"
+   ],
+   "aciklama": "Mauss: vermek zorunluluğu, almak zorunluluğu ve geri ödemek zorunluluğu."
+  },
+  {
+   "soru": "Yazara göre kuralı sömürmeyi asıl kolaylaştıran hangisidir?",
+   "secenekler": [
+    "Vermek zorunluluğu",
+    "Geri ödemek zorunluluğu",
+    "Almak zorunluluğu",
+    "Teşekkür etme zorunluluğu"
+   ],
+   "aciklama": "Almak zorunluluğu, kime borçlanacağımızı seçme gücümüzü elimizden alıp başkalarına verir."
+  },
+  {
+   "soru": "İstenmemiş bir ilk iyiliğin neden borç yaratabilmesi gerekir?",
+   "secenekler": [
+    "Toplum hediyeleri vergilendirmek istediği için",
+    "İlişkiyi başlatanın kaybetme korkusu olmaması için",
+    "İnsanlar hediyeleri genelde istemediği için",
+    "Hediyeler yasal olarak bağlayıcı sözleşme sayıldığı için"
+   ],
+   "aciklama": "Kural, birinin kayıp korkusu olmadan karşılıklı bir ilişki başlatabilmesi için gelişti."
+  },
+  {
+   "soru": "Regan deneyinde kaç katılımcı Joe'nun kolasını reddetti?",
+   "secenekler": [
+    "Hiçbiri",
+    "Yaklaşık yarısı",
+    "Dörtte biri",
+    "Çoğunluğu"
+   ],
+   "aciklama": "Tek bir katılımcı bile kolayı reddetmedi; reddetmek kabalık sayılırdı."
+  },
+  {
+   "soru": "Yazarın Regan deneyinde işaret ettiği “asimetri” nedir?",
+   "secenekler": [
+    "Joe'nun katılımcılardan daha yaşlı olması",
+    "Kolanın biletten daha pahalı olması",
+    "Bütün özgür seçimlerin Joe'ya ait olması",
+    "Katılımcıların Joe'dan daha çok bilgi sahibi olması"
+   ],
+   "aciklama": "İlk iyiliğin biçimini de karşılığın biçimini de Joe seçti; katılımcının “hayır”ı ise kültürel güçlere karşı gelmek demekti."
+  },
+  {
+   "soru": "Krishna çiçek sahnesinde iş adamı bağıştan sonra çiçeğe ne yapıyor?",
+   "secenekler": [
+    "Ceketinin yakasına takıyor",
+    "Krishna üyesine geri veriyor",
+    "Eve götürüp vazoya koyuyor",
+    "İlk çöp kutusuna atıyor"
+   ],
+   "aciklama": "Bir iki dolar verip özgürleşen adam çiçeği ilk çöp kutusunda atıyor."
+  },
+  {
+   "soru": "Yazar O'Hare Havalimanı'nda takip ettiği Krishna üyesinin ne yaptığını gördü?",
+   "secenekler": [
+    "Bağışları gizlice cebine koyduğunu",
+    "Atılan çiçekleri çöplerden topladığını",
+    "Yeni çiçekleri bir çiçekçiden aldığını",
+    "Havalimanı görevlileriyle pazarlık ettiğini"
+   ],
+   "aciklama": "Üye çöp kutularını dolaşıp atılmış çiçekleri topluyor ve yeniden dağıtılmak üzere getiriyordu."
+  },
+  {
+   "soru": "O'Hare gözleminde yazarı en çok etkileyen şey neydi?",
+   "secenekler": [
+    "Atılan çiçeklerin çoğunun yine de bağış getirmesi",
+    "Çiçeklerin her gün taze olarak satın alınması",
+    "Krishnaların bağış toplamayı çoktan bırakmış olması",
+    "Yolcuların çiçekleri eve götürmeyi tercih etmesi"
+   ],
+   "aciklama": "İlk fırsatta atılacak kadar istenmeyen bir hediye bile bağış getirmişti."
+  },
+  {
+   "soru": "Kuruluşlar postayla gönderdikleri kartları neden “mal” değil “hediye” olarak sunar?",
+   "secenekler": [
+    "Kartların üretimi çok ucuz olduğu için",
+    "Postayla ticari mal göndermek yasak olduğu için",
+    "Hediyeye karşılık verme baskısı daha güçlü olduğu için",
+    "Alıcılar hediyeleri daha uzun süre sakladığı için"
+   ],
+   "aciklama": "İstenmeyen hediyeye karşılık verme baskısı vardır; istenmeyen ürünü satın alma baskısı yoktur."
+  },
+  {
+   "soru": "Misyoner programının mektubuna göre tebrik kartlarının amacı neydi?",
+   "secenekler": [
+    "“İyiliğinizi teşvik etmek”",
+    "“Size bir indirim sunmak”",
+    "“Ürünlerimizi tanıtmak”",
+    "“Bağış makbuzu yerine geçmek”"
+   ],
+   "aciklama": "Kartlar doğrudan ödenmek için değil, “iyiliğinizi teşvik etmek” için gönderilmişti."
+  },
+  {
+   "soru": "Regan deneyinin yapıldığı dönemde bir kola kaç sentti?",
+   "secenekler": [
+    "5 sent",
+    "10 sent",
+    "25 sent",
+    "50 sent"
+   ],
+   "aciklama": "Deney 1960'ların sonunda yapıldı; kola on sent, bilet 25 sentti."
+  },
+  {
+   "soru": "Joe'nun ortalama katılımcıdan elde ettiği getiri yüzde kaçtı?",
+   "secenekler": [
+    "Yüzde 50",
+    "Yüzde 100",
+    "Yüzde 250",
+    "Yüzde 500"
+   ],
+   "aciklama": "On sentlik kolaya karşılık ortalama iki bilet (50 sent) alındı: yüzde 500 getiri."
+  },
+  {
+   "soru": "Akü takviyesi hikâyesinde öğrencinin arabası ne oldu?",
+   "secenekler": [
+    "Hiç geri getirilmedi",
+    "Hurdaya döndü",
+    "Polis tarafından el konuldu",
+    "Hasarsız geri getirildi"
+   ],
+   "aciklama": "Reşit olmayan ve sigortası olmayan genç arabayı hurdaya çevirdi."
+  },
+  {
+   "soru": "Küçük iyiliklerin büyük karşılıklar doğurmasının içsel nedeni nedir?",
+   "secenekler": [
+    "Borçlu olma hâlinin tatsız ve rahatsız edici olması",
+    "İnsanların doğuştan cömert olması",
+    "Büyük iyiliklerin daha kolay unutulması",
+    "Karşılığın her zaman para olarak ödenmek zorunda olması"
+   ],
+   "aciklama": "Borçluluk üzerimize çöker; yükten kurtulmak için daha büyük bir iyiliği yapmaya razı oluruz."
+  },
+  {
+   "soru": "Yazara göre kurala uymayanların sevilmemesinin istisnası nedir?",
+   "secenekler": [
+    "Kişinin çok zengin ve güçlü olması",
+    "Kişinin yakın aileden biri olması",
+    "Kişinin tanımadığımız bir yabancı olması",
+    "Kişinin koşullar yüzünden ödeyememesi"
+   ],
+   "aciklama": "Koşullar ya da güç yetmediği için geri ödeyemeyen kişi bu hoşnutsuzluktan muaf tutulur."
+  },
+  {
+   "soru": "Pittsburgh Üniversitesi'ndeki deney ne gösterdi?",
+   "secenekler": [
+    "İnsanların aldığı her iyiliği hemen geri ödediğini",
+    "Ödeyemeyecek olanın gerekli yardımı istemediğini",
+    "Hediyelerin ilişkileri her zaman bozduğunu",
+    "İnsanların borçlarını kolayca unuttuğunu"
+   ],
+   "aciklama": "Geri ödeyemeyecek konumdaki insanlar, ihtiyaç duydukları bir iyiliği istemekten bile kaçınabiliyor."
+  },
+  {
+   "soru": "Kitapta aktarılan araştırmaya göre içkisini bir erkeğe ödeten kadın nasıl algılanıyor?",
+   "secenekler": [
+    "Daha bağımsız ve kendinden emin biri olarak",
+    "Daha cömert ve sosyal biri olarak",
+    "O erkeğe karşı cinsel açıdan daha “müsait”",
+    "Daha mesafeli ve ilgisiz biri olarak"
+   ],
+   "aciklama": "Hem erkekler hem kadınlar tarafından böyle algılanıyor. Bu bir algıdır; ısmarlamak kimseye hiçbir hak doğurmaz."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Davetsiz iyilik",
+   "arka": "İstemediğimiz bir iyilik de borç duygusu yaratır; kural istemeyi şart koşmaz."
+  },
+  {
+   "on": "DAV adres etiketi çalışması",
+   "arka": "Sade posta çağrısı yaklaşık yüzde 18; adres etiketi hediyesiyle yüzde 35 yanıt."
+  },
+  {
+   "on": "Marcel Mauss",
+   "arka": "Vermek zorunluluğu, almak zorunluluğu ve geri ödemek zorunluluğu."
+  },
+  {
+   "on": "Almak zorunluluğu",
+   "arka": "Kime borçlanacağımızı seçme gücünü elimizden alır; kuralı sömürmeyi kolaylaştırır."
+  },
+  {
+   "on": "Jujitsu Joe'nun asimetrisi",
+   "arka": "İlk iyiliğin ve karşılığın biçimini Joe seçti; tüm özgür seçimler onundu."
+  },
+  {
+   "on": "Kolayı reddeden katılımcı sayısı",
+   "arka": "Sıfır; reddetmek kabalık sayılırdı."
+  },
+  {
+   "on": "Havalimanı çiçek sahnesi",
+   "arka": "Geri verilmek istenen çiçek “hediyemiz” denerek reddedilir; bağış yapılır, çiçek çöpe atılır."
+  },
+  {
+   "on": "O'Hare çöp rotası",
+   "arka": "Bir Krishna üyesi atılan çiçekleri çöplerden toplayıp yeniden dağıtıyordu; çoğu yine de bağış getirmişti."
+  },
+  {
+   "on": "Postayla gelen hediyeler",
+   "arka": "Adres etiketi, kart, anahtarlık; para “ödeme” değil “karşılık bağış” olarak istenir."
+  },
+  {
+   "on": "Neden “mal” değil “hediye”?",
+   "arka": "İstenmeyen hediyeye karşılık verme baskısı var; istenmeyen ürünü satın alma baskısı yok."
+  },
+  {
+   "on": "Adaletsiz takas",
+   "arka": "Eşit takas için gelişen kural, küçük bir iyiliğe karşılık çok büyük bir geri ödeme doğurabilir."
+  },
+  {
+   "on": "Regan: kola ve bilet fiyatı",
+   "arka": "Kola 10 sent, bilet 25 sent; ortalama iki bilet, bazıları yedi bilet aldı."
+  },
+  {
+   "on": "Yüzde 500 getiri",
+   "arka": "10 sentlik kola karşılığında ortalama 50 sentlik bilet satışı."
+  },
+  {
+   "on": "Akü takviyesi hikâyesi",
+   "arka": "Küçük iyiliğe karşılık araba ödünç verildi; genç reşit değildi, sigortasızdı, araba hurdaya döndü."
+  },
+  {
+   "on": "Fazla ödeme nedeni 1",
+   "arka": "Borçluluğun içsel rahatsızlığı: borç üzerimize çöker ve kaldırılmak ister."
+  },
+  {
+   "on": "Fazla ödeme nedeni 2",
+   "arka": "Dışsal ayıplanma: beleşçi ya da borcundan kaçan diye etiketlenme korkusu."
+  },
+  {
+   "on": "Psikolojik bedel",
+   "arka": "İçsel rahatsızlık + dışsal utanç; maddi kaybı aşabilecek kadar ağır."
+  },
+  {
+   "on": "Pittsburgh çalışması",
+   "arka": "Geri ödeyemeyecek kişiler, ihtiyaç duydukları iyiliği istemekten bile kaçınır."
+  },
+  {
+   "on": "İçki ve borç algısı",
+   "arka": "Araştırmaya göre içkisini bir erkeğe ödeten kadın daha “müsait” algılanıyor; ama ısmarlamak hiçbir hak doğurmaz."
+  },
+  {
+   "on": "Öğrencinin kulüp kuralı",
+   "arka": "Kulüpte tanıştığı erkeklerin içkisini ödemesine izin vermiyor; borçlu görünmek istemiyor."
+  }
+ ],
+ "gorsel_sorular": []
+}

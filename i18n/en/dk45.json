@@ -1,0 +1,419 @@
+{
+ "id": "dk45",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "Hostility to Algorithms and the Disciplined Interview",
+ "alt": "Do not blindly trust intuition, but do not throw it away either",
+ "ozet": "The second half of Chapter 21 explains why clinicians and the wine world have been hostile to algorithms, along with the preference for the natural and why the source of an error matters. This module covers the interview system Kahneman built for the Israeli army in 1955, the “close your eyes” lesson, and a step-by-step method you can apply to your own hiring.",
+ "dersler": [
+  {
+   "baslik": "The hostility to algorithms",
+   "metin": "From the very start, clinical psychologists responded to Meehl’s ideas with hostility and disbelief; according to Kahneman, they were in the grip of an illusion of skill about their ability to make long-term predictions. It is easy to see how this illusion arises. In every session, therapists have many hunches about how the patient will respond to an intervention, and most of these are confirmed. The trouble is that the correct judgments are short-term predictions made in the context of the therapy session. The tasks at which they fail are long-term predictions about the patient’s future; these are much harder, even the best formulas do only modestly well, and clinicians have never had the opportunity to learn them, because they would have to wait years for feedback. The line between what they do well and what they cannot do is not obvious, and certainly not to them: they know they are skilled, but they may not know the boundaries of their skill. The debate also had a moral dimension: the statistical method was criticized with adjectives such as “mechanical, artificial, dead, superficial, rigid, blind,” while the clinical method was praised as “dynamic, holistic, deep, genuine, sensitive, living.”",
+   "noktalar": [
+    "Clinicians had an illusion of skill about long-term prediction",
+    "Short-term hunches in the session really are confirmed",
+    "In long-term prediction, feedback is delayed by years",
+    "The skill is real, but its boundaries are invisible",
+    "Statistics was called “mechanical and dead,” clinical judgment “deep and genuine”"
+   ]
+  },
+  {
+   "baslik": "The preference for the natural and the source of the error",
+   "metin": "When a human competes with a machine, whether it is John Henry swinging his hammer on the mountain or Garry Kasparov against the computer Deep Blue, our sympathies lie with the human. The reluctance to let algorithms make decisions that affect people rests on the strong preference many people have for the natural over the artificial. Most people prefer the organic apple even after being told that the two apples taste the same and have the same nutritional value and health effects; beer brewers, too, have found that they can increase sales by putting “All Natural” or “No Preservatives” on the label. The reaction of French wine circles to Ashenfelter’s formula was, according to The New York Times, “somewhere between violent and hysterical”; one wine lover called the findings “ludicrous and absurd,” and another scoffed, “It is like judging movies without actually seeing them.” The prejudice grows when the decisions are important. Meehl and other advocates of algorithms argue that it is unethical to rely on intuitive judgment for important decisions when an algorithm that makes fewer mistakes is available. This is a strong argument, but it runs into a stubborn psychological reality: for most people, the cause of a mistake matters. A child dying because of an algorithm’s error feels more poignant than the same tragedy caused by human error, and this difference in emotional intensity is readily translated into a moral preference.",
+   "noktalar": [
+    "In a human–machine contest, sympathy goes to the human",
+    "The preference for the natural: organic apples, “All Natural” beer",
+    "Wine circles reacted to the formula “between violent and hysterical”",
+    "Advocates: relying on intuition when a less error-prone algorithm exists is unethical",
+    "The source of the error matters: an algorithm’s error feels more painful"
+   ]
+  },
+  {
+   "baslik": "The hostility is softening",
+   "metin": "According to Kahneman, the hostility to algorithms will probably soften as their role in everyday life expands. We appreciate software recommendations when we look for books or music. We take it for granted that decisions about credit limits are made without the direct involvement of human judgment. We increasingly encounter guidelines in the form of simple algorithms, such as the ratio of good to bad cholesterol. The public is now aware that in some critical decisions in the sports world, such as how much a professional team should pay for rookie players or when to punt on fourth down in American football, formulas may do better than humans. As the list of tasks assigned to algorithms grows, the discomfort people feel when they first encounter Meehl’s results should also diminish.",
+   "noktalar": [
+    "Book and music recommendations",
+    "Credit limit decisions without humans",
+    "Simple guidelines such as the cholesterol ratio",
+    "In sports: rookie salaries and fourth-down decisions"
+   ]
+  },
+  {
+   "baslik": "Learning from Meehl: Kahneman’s army interview",
+   "metin": "In 1955, as a twenty-one-year-old lieutenant, Kahneman was assigned to set up an interview system for the entire army; the state of Israel was only seven years old at the time, and someone had to build its institutions. In the existing system, young draftees, most of them women, selected for their high intelligence and interest in dealing with people, formed a general impression of each recruit in 15–20-minute interviews; but follow-up evaluations showed that this method was almost useless. Having read Meehl’s book a year earlier, Kahneman concluded that the system was failing because it allowed the interviewers to focus on what they found most interesting: the dynamics of the interviewee’s mental life. In the new method, the interviewers scored six traits separately, including “responsibility,” “sociability” and “masculine pride.” For each trait he composed factual questions about the recruit’s life before enlistment: how many different jobs he had held, how regular and punctual he had been in his work or studies, how often he saw his friends, his interest in sports, and so on. As a precaution against the halo effect, the traits were assessed in a fixed sequence, each rated on a five-point scale before moving on to the next. Kahneman told the interviewers, “Your function is to provide reliable measurements. Leave the predictive validity to me”; the final score would be computed by a standard formula.",
+   "noktalar": [
+    "1955: a 21-year-old lieutenant, a 7-year-old state",
+    "The old method: a 15–20-minute general impression, almost useless",
+    "Six traits, factual questions, scored separately",
+    "Fixed sequence and a 5-point scale: a precaution against the halo effect",
+    "“Reliable measurement from you, prediction from the formula”"
+   ]
+  },
+  {
+   "baslik": "“Close your eyes”: the value of disciplined intuition",
+   "metin": "The interviewers came close to mutiny; someone hardly older than themselves was ordering them to switch off their intuition and focus on boring factual questions. One of them complained, “You are turning us into robots!” Kahneman compromised: they would carry out the interview exactly as instructed, and when they were done, they would close their eyes, imagine the recruit as a soldier and give him a score from 1 to 5. After several hundred interviews, performance evaluations of the soldiers were collected from their unit commanders. The new method was a big improvement over the old one: the sum of the six ratings predicted performance much better than the old global evaluations, though not perfectly. They had moved from “completely useless” to “moderately useful.” Kahneman’s big surprise was that the “close your eyes” intuition also did just as well as the sum of the six ratings. From this he drew a lesson he never forgot: intuition adds value even in the justly derided selection interview, but only after a disciplined collection of objective information and disciplined scoring of separate traits. In the formula, he gave this intuitive score the same weight as the sum of the six ratings. The more general lesson was this: do not simply trust intuitive judgment, your own or that of others, but do not dismiss it either. Forty-five years later, when he visited his old base after winning the Nobel Prize, the commanding officer described the system and ended with: “And then we tell them, ‘Close your eyes.’”",
+   "noktalar": [
+    "The objection: “You are turning us into robots!”",
+    "The compromise: after the interview, close your eyes and give a 1–5 score",
+    "The result: “completely useless” → “moderately useful”",
+    "After disciplined data collection, intuition added value too",
+    "Do not blindly trust intuition, but do not dismiss it either"
+   ]
+  },
+  {
+   "baslik": "Do it yourself: the Meehl–Dawes method in hiring",
+   "metin": "The chapter’s message applies easily to tasks outside the army; it takes little effort but a lot of discipline. Suppose you need to hire a sales representative for your firm. First, select a few traits that are prerequisites for success in this position, such as technical proficiency, an engaging personality and reliability. Don’t overdo it; six dimensions is a good number. The traits you choose should be as independent of each other as possible, and you should feel that you can assess them reliably with a few factual questions. Next, prepare a list of questions for each trait and think about how you will score it, for example what “very weak” and “very strong” mean on a 1–5 scale. This preparation takes about half an hour. To avoid the halo effect, collect the information for one trait at a time and score it before moving on to the next; do not skip around. Add up the six scores for each candidate. Because you are in charge of the final decision, you should not do a “close your eyes.” Firmly resolve to hire the candidate with the highest score, even if you like another one better; resist the urge to invent “broken legs” to change the ranking. This gives far better results than going in unprepared and choosing by an overall intuition of the “I looked into his eyes and liked what I saw” kind.",
+   "noktalar": [
+    "Choose ~6 independent traits measurable with factual questions",
+    "Prepare questions and a 1–5 scale for each trait (~half an hour)",
+    "Collect one at a time, score each, do not skip around",
+    "Add up the scores; hire the highest scorer",
+    "If you make the final decision, do not “close your eyes”; do not invent broken legs"
+   ]
+  },
+  {
+   "baslik": "Judges and formulas in everyday language (Speaking of Judges vs. Formulas)",
+   "metin": "The example sentences at the end of the chapter carry these ideas into everyday conversation. Whenever we can replace human judgment with a formula, we should at least consider it. For someone who believes his decisions are complex and subtle, a simple combination of scores would probably do better. When evaluating candidates, we should decide in advance how much weight to give to past performance data; otherwise we will give too much weight to the impression we formed in the interview.",
+   "noktalar": [
+    "“Whenever we can replace human judgment by a formula, we should at least consider it.”",
+    "“He thinks his judgments are complex and subtle, but a simple combination of scores could probably do better.”",
+    "“Let’s decide in advance what weight to give to the data we have on the candidates’ past performance. Otherwise we will give too much weight to our impression from the interviews.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Write your interview questions in advance and focus on factual history: how many jobs did they hold, how punctual were they, what did they actually do?",
+  "Assess the traits in a fixed order and do not move to the next until you have scored the current one; this is how you break the halo of the first impression.",
+  "If you make the final decision, hire the candidate with the highest score; do not change the ranking for the candidate you like.",
+  "Do not throw your intuition away: first collect disciplined data, then add your intuition as a separate item.",
+  "If an algorithm’s error feels worse to you than a human error, recognize that this is an emotional reaction and look at the error rates.",
+  "If your team says “you’re turning us into robots,” let them give a separate intuitive score after the structured assessment; you preserve both discipline and motivation.",
+  "Do not assume that because your short-term hunches are often confirmed, you are also skilled at long-term prediction; be careful when feedback is delayed by years.",
+  "Do not consider what is “natural” or “human” superior for that reason alone; look at which method makes fewer errors."
+ ],
+ "senaryolar": [
+  {
+   "durum": "You are hiring a sales representative at a startup. After unprepared 45-minute chats, the team says, “Let’s hire whoever we liked most.”",
+   "soru": "Which approach best fits the method Kahneman recommends?",
+   "secenekler": [
+    "Extending the chat to two hours to sharpen the impression",
+    "Leaving the final decision to the most experienced manager’s intuition",
+    "Scoring six traits one by one with factual questions",
+    "Asking the candidates to rate themselves from 1 to 5"
+   ],
+   "aciklama": "Kahneman recommends choosing about six mutually independent traits, scoring them one by one with factual questions, adding up the scores and hiring the highest-scoring candidate."
+  },
+  {
+   "durum": "After the scoring, candidate A received the highest score, but you liked candidate B more. You want to change the ranking because “B has a hobby that suits the position very well.”",
+   "soru": "According to the chapter, what is the right thing to do?",
+   "secenekler": [
+    "Hire A and resist the urge to invent a broken leg",
+    "Hire B, because intuition always adds value",
+    "Redo the scoring from scratch, including B’s hobby",
+    "Hire both candidates and decide during the probation period"
+   ],
+   "aciklama": "Kahneman advises firmly resolving to hire the highest-scoring candidate, even if you like someone else better, and not inventing broken legs to change the ranking."
+  },
+  {
+   "durum": "A friend of yours works at a hospital and knows that algorithms make fewer errors than humans in diagnostic support; even so, she says, “I couldn’t bear a patient being harmed because of a machine.”",
+   "soru": "How does Kahneman explain this reaction?",
+   "secenekler": [
+    "By algorithms actually making more errors than humans",
+    "By the cause of an error mattering to most people",
+    "By doctors not having received statistical training",
+    "By patients rejecting algorithms"
+   ],
+   "aciklama": "A tragedy caused by an algorithm’s error feels more painful than one caused by human error, and this emotional difference is readily translated into a moral preference."
+  },
+  {
+   "durum": "The interviewing team prefers exploring the candidate’s personality and inner world to asking boring factual questions, and says, “Don’t turn us into robots.”",
+   "soru": "Which solution fits Kahneman’s compromise in the army?",
+   "secenekler": [
+    "Letting the team conduct free-form interviews as it wishes",
+    "Dropping interviews altogether and switching to test scores",
+    "Letting the interviewers also make the final decision themselves",
+    "Taking a separate intuitive score after the structured interview"
+   ],
+   "aciklama": "Kahneman allowed the interviewers, after conducting the interview as instructed, to close their eyes and give an intuitive score from 1 to 5; this score also proved useful."
+  },
+  {
+   "durum": "A hospital board is discussing an algorithm for intensive care prioritization whose error rate is lower than the physicians’. One member says, “We can’t leave such an important decision to a machine.”",
+   "soru": "What is the answer of Meehl and other advocates of algorithms to this objection?",
+   "secenekler": [
+    "Algorithms should never be used in important decisions",
+    "Relying on intuition when a less error-prone tool exists is unethical",
+    "Algorithms should be used only to cut costs",
+    "Physicians should be able to override the algorithm in every case"
+   ],
+   "aciklama": "Meehl and other advocates argue forcefully that it is unethical to rely on intuitive judgment for important decisions when an algorithm that makes fewer mistakes is available."
+  },
+  {
+   "durum": "In an interview, you got a very impressive answer when asking about the candidate’s technical knowledge, and you immediately started taking positive notes about his reliability and communication skills too.",
+   "soru": "According to Kahneman’s method, what should you do here?",
+   "secenekler": [
+    "Carry the impressive answer over to all the traits when scoring",
+    "Cut the interview short and decide right away",
+    "Ask about each trait separately and not move on before scoring it",
+    "Compare him with the other candidates at the same time"
+   ],
+   "aciklama": "To avoid the halo effect, collect information for one trait at a time and score it before moving on to the next; do not skip around."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, why were clinicians hostile to algorithms?",
+   "secenekler": [
+    "Because algorithms never gave correct results",
+    "Because patients did not want algorithms",
+    "Because their hunches in the session were confirmed",
+    "Because algorithms were very expensive"
+   ],
+   "aciklama": "Short-term hunches in the session really are confirmed; but the line between them and the long-term predictions at which they fail is invisible to them."
+  },
+  {
+   "soru": "What does the organic apple example show?",
+   "secenekler": [
+    "That organic products really are more nutritious",
+    "That consumers are insensitive to price",
+    "That differences in taste determine preferences",
+    "That the natural is preferred to the artificial"
+   ],
+   "aciklama": "Even when told that the taste and nutritional value are the same, most people choose the organic one; the reluctance toward algorithms rests on the same preference."
+  },
+  {
+   "soru": "What task did Kahneman give the interviewers in the army interview?",
+   "secenekler": [
+    "To provide reliable measurements and leave prediction to the formula",
+    "To predict the recruit’s fit for the military directly with their own intuition",
+    "To explore the dynamics of the recruit’s inner world",
+    "To compare the recruits with one another and rank them"
+   ],
+   "aciklama": "“Your function is to provide reliable measurements. Leave the predictive validity to me.”"
+  },
+  {
+   "soru": "What was the result of Kahneman’s new interview method?",
+   "secenekler": [
+    "It gave even worse results than the old method",
+    "It provided almost perfect prediction",
+    "It was moderately useful",
+    "It made no difference to prediction"
+   ],
+   "aciklama": "The sum of the six ratings predicted performance much better, but not perfectly."
+  },
+  {
+   "soru": "What lesson did Kahneman draw from the “close your eyes” evaluation?",
+   "secenekler": [
+    "Intuition is always superior to the formula",
+    "It adds value after disciplined data collection",
+    "Intuition adds no value at all in interviews",
+    "Intuition works only for experienced interviewers"
+   ],
+   "aciklama": "Intuition adds value even in the selection interview, but only after a disciplined collection of objective information and separate scoring."
+  },
+  {
+   "soru": "According to Kahneman’s hiring advice, why should you not do a “close your eyes” if you make the final decision yourself?",
+   "secenekler": [
+    "Because intuition is a waste of time",
+    "Because the scoring scale technically does not allow it",
+    "Because the candidates would not find it fair",
+    "You would give too much weight to your own impression"
+   ],
+   "aciklama": "The person making the final decision tends to change the ranking with intuition; so he should firmly resolve to hire the highest-scoring candidate."
+  },
+  {
+   "soru": "What was Kahneman when he was given the task of setting up the army’s interview system?",
+   "secenekler": [
+    "A 21-year-old lieutenant",
+    "A 35-year-old professor",
+    "A 28-year-old captain",
+    "A newly graduated civilian specialist"
+   ],
+   "aciklama": "In 1955 he was a 21-year-old lieutenant; the state of Israel was only seven years old and someone had to build its institutions."
+  },
+  {
+   "soru": "In the old army interview system, who conducted the interviews?",
+   "secenekler": [
+    "Experienced military psychiatrists",
+    "Bright young draftees, most of them women",
+    "Senior officers and commanders",
+    "Civilian human resources specialists"
+   ],
+   "aciklama": "Young draftees selected for their high intelligence and interest in dealing with people, most of them women, who were at the time exempt from combat duty."
+  },
+  {
+   "soru": "To what did Kahneman attribute one reason for the failure of the old interview?",
+   "secenekler": [
+    "The interviews had been kept too short",
+    "The candidates knew all the questions in advance",
+    "The focus was on the interesting inner world",
+    "The interviewers were not trained enough"
+   ],
+   "aciklama": "The interviewers were allowed to focus on what they found most interesting, the dynamics of the interviewee’s mental life; instead, concrete information about his normal life should have been collected."
+  },
+  {
+   "soru": "What precaution did Kahneman take in the interview against the halo effect?",
+   "secenekler": [
+    "Assigning the interviewers to different units every day",
+    "Interviewing candidates briefly and in groups",
+    "Recording all the interviews and watching them again",
+    "Scoring the traits one by one in a fixed sequence"
+   ],
+   "aciklama": "The six traits were assessed in a fixed sequence, each rated on a five-point scale before moving on to the next."
+  },
+  {
+   "soru": "Which of the following is one of the six traits named in the book?",
+   "secenekler": [
+    "Sociability",
+    "Political opinion",
+    "Religious commitment",
+    "Family income"
+   ],
+   "aciklama": "The traits named in the book are “responsibility,” “sociability” and “masculine pride.”"
+  },
+  {
+   "soru": "Which is an example of the factual questions asked in the new interview?",
+   "secenekler": [
+    "What kind of person he sees himself as",
+    "How many different jobs he had held",
+    "What he expects from military service",
+    "What he feared most as a child"
+   ],
+   "aciklama": "Facts about life before enlistment were asked, such as how many jobs he had held, how regular and punctual he was, how often he saw his friends, and his interest in sports."
+  },
+  {
+   "soru": "What weight did Kahneman give the “close your eyes” score in the formula?",
+   "secenekler": [
+    "He gave it no weight",
+    "Half as much weight as the sum",
+    "The same weight as the sum of the six ratings",
+    "A weight that was decisive on its own"
+   ],
+   "aciklama": "Because the intuitive score predicted as well as the sum of the six ratings, he gave it equal weight with that sum."
+  },
+  {
+   "soru": "What did Kahneman learn when he visited his old base forty-five years later?",
+   "secenekler": [
+    "That the system had been completely changed",
+    "That interviews had been dropped in favor of tests",
+    "That the intuitive score had been removed from the formula",
+    "That they still say “Close your eyes”"
+   ],
+   "aciklama": "The system had not changed much, research showed it still worked, and the commanding officer ended with “And then we tell them, ‘Close your eyes.’”"
+  },
+  {
+   "soru": "How many traits (dimensions) does Kahneman recommend choosing for hiring?",
+   "secenekler": [
+    "About six dimensions",
+    "At least twelve dimensions",
+    "A single overall dimension",
+    "Between three and four dimensions"
+   ],
+   "aciklama": "“Don’t overdo it—six dimensions is a good number.” The traits should be as independent of each other as possible."
+  },
+  {
+   "soru": "According to Kahneman, how long does preparing the hiring scoring take?",
+   "secenekler": [
+    "Several full weeks",
+    "About half an hour",
+    "About a full working day",
+    "At least three hours"
+   ],
+   "aciklama": "This small investment of about half an hour can make a significant difference to the quality of the people you hire."
+  },
+  {
+   "soru": "According to The New York Times, how did French wine circles react to Ashenfelter’s formula?",
+   "secenekler": [
+    "Cautious but quite curious and interested",
+    "Somewhere between violent and hysterical",
+    "Silent, uninterested and indifferent",
+    "Enthusiastic and grateful for the formula"
+   ],
+   "aciklama": "The reaction was “somewhere between violent and hysterical”; one wine lover called the findings “ludicrous and absurd,” another said it was like judging movies without actually seeing them."
+  },
+  {
+   "soru": "Which area does Kahneman not list as an example of algorithms becoming widespread?",
+   "secenekler": [
+    "Book and music recommendations",
+    "Credit limit decisions",
+    "Rookie player salaries",
+    "Verdicts in criminal trials"
+   ],
+   "aciklama": "The book lists: book/music recommendations, credit limits, guidelines such as the cholesterol ratio, rookie player pay and the decision to punt on fourth down."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The clinicians’ illusion",
+   "arka": "Short-term hunches in the session are confirmed; in long-term prediction there is no feedback, and the boundary is invisible."
+  },
+  {
+   "on": "The root of hostility to algorithms",
+   "arka": "The preference for the natural (organic apples) and the fact that the source of an error matters."
+  },
+  {
+   "on": "The army interview (1955)",
+   "arka": "Six traits, factual questions, a fixed sequence, a 5-point scale, a final score computed by formula."
+  },
+  {
+   "on": "The “close your eyes” lesson",
+   "arka": "Intuition adds value after disciplined data collection and scoring; do not trust it blindly, but do not dismiss it either."
+  },
+  {
+   "on": "Do it yourself: hiring",
+   "arka": "~6 independent traits, factual questions, a 1–5 scale, score one at a time, add up, hire the highest scorer."
+  },
+  {
+   "on": "Setting the formula’s weights in advance",
+   "arka": "Decide in advance how much weight to give past performance data; otherwise the interview impression wins out."
+  },
+  {
+   "on": "John Henry and Kasparov",
+   "arka": "When a human competes with a machine, our sympathies lie with the human."
+  },
+  {
+   "on": "The organic apple experiment",
+   "arka": "Despite being told the taste, nutritional value and health effects are the same, most choose the organic one: a preference for the natural."
+  },
+  {
+   "on": "The “All Natural” label",
+   "arka": "Brewers were able to increase sales by writing “All Natural” or “No Preservatives.”"
+  },
+  {
+   "on": "The wine world’s reaction",
+   "arka": "“Somewhere between violent and hysterical”; “ludicrous and absurd”; like judging movies without seeing them."
+  },
+  {
+   "on": "The algorithm advocates’ ethical argument",
+   "arka": "When an algorithm that makes fewer mistakes exists, relying on intuition for important decisions is unethical."
+  },
+  {
+   "on": "Why does the source of an error matter?",
+   "arka": "A tragedy caused by an algorithm’s error feels more painful than one caused by a human; this difference becomes a moral preference."
+  },
+  {
+   "on": "The hostility is softening",
+   "arka": "Recommendation software, credit limits without humans, the cholesterol ratio, rookie pay and fourth-down decisions in sports."
+  },
+  {
+   "on": "The flaw of the old army interview",
+   "arka": "Interviewers focused on the dynamics of the recruit’s inner world and did not collect concrete facts about his life."
+  },
+  {
+   "on": "“You are turning us into robots!”",
+   "arka": "The interviewers’ objection; the compromise: follow the instructions, then close your eyes and give a 1–5 intuitive score."
+  },
+  {
+   "on": "The army base 45 years later",
+   "arka": "The system still worked, and the commanding officer said, “And then we tell them, ‘Close your eyes.’”"
+  },
+  {
+   "on": "“If we can use a formula...”",
+   "arka": "Whenever we can replace human judgment with a formula, we should at least consider it."
+  },
+  {
+   "on": "“He thinks his judgments are subtle...”",
+   "arka": "...but a simple combination of scores could probably do better."
+  }
+ ],
+ "gorsel_sorular": []
+}

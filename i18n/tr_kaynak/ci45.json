@@ -1,0 +1,543 @@
+{
+ "id": "ci45",
+ "kitap": "cialdini",
+ "bolum": "7. Bölüm — Kıtlık (Scarcity)",
+ "baslik": "Kıtlık I: Azın Kuralı, Kıtlık Taktikleri ve Psikolojik Tepkisellik",
+ "alt": "Kaybetme ihtimali bir şeyi neden daha değerli gösterir ve özgürlüğümüz kısıtlanınca ne yaparız?",
+ "ozet": "Kitaba göre fırsatlar az bulunur hâle geldikçe bize daha değerli görünür; kaybetme düşüncesi kazanma düşüncesinden daha çok harekete geçirir. Bu modül Mormon tapınağı ve telefon örneklerini, kayıp çerçevesini, koleksiyoncuların “değerli hata”larını, sınırlı sayı ve son tarih taktiklerini, “son ürün” mağaza oyununu, telefon dolandırıcılığını ve “şimdi ya da asla” baskısını anlatıyor. Ardından kıtlığın ikinci güç kaynağı olan psikolojik tepkisellik kuramını; korkunç iki yaşı, ergenlikteki Romeo ve Juliet etkisini ve yasaklara verilen tepkileri ele alıyor.",
+ "dersler": [
+  {
+   "baslik": "Mormon tapınağı ve çalan telefon: Kıtlık ilkesi",
+   "metin": "Cialdini'nin yaşadığı Phoenix bölgesindeki Mesa'da büyük bir Mormon tapınağı vardır ve tapınağın iç bölümüne yalnızca inançlı üyeler girebilir. Tek istisna, yeni inşa edilen bir tapınağın açılıştan sonraki birkaç gün boyunca herkese açılmasıdır. Gazetede, kapsamlı yenilenen Mesa tapınağının “yeni” sayıldığını ve birkaç gün boyunca üye olmayanların da iç bölümü gezebileceğini okuyunca Cialdini hemen gitmeye karar verir. Bir arkadaşı nedenini sorunca dürüstçe itiraf eder: Mormonlukla ilgili bir merakı, mimariye ilgisi ya da özel bir beklentisi yoktur; tek çekicilik, şimdi gitmezse bir daha fırsatı olmamasıdır. Kıtlık ilkesi budur: Fırsatlar sınırlı hâle geldikçe bize daha değerli görünür. Yazar, çok ilginç bir yüz yüze sohbeti bile bilinmeyen bir telefon çaldığında böldüğünü fark eder; çünkü arayanın, karşısındaki kişide olmayan bir özelliği vardır: kaçırılma ihtimali.",
+   "noktalar": [
+    "Kıtlık ilkesi: sınırlı fırsat daha değerli görünür",
+    "Tapınağın tek çekiciliği “bir daha fırsat olmayacak” olmasıydı",
+    "Kendi başına az ilgi çeken şey, kaybolacağı için çekici oldu",
+    "Çalan telefon, kaçırılabileceği için sohbetten öne geçer"
+   ]
+  },
+  {
+   "baslik": "Kaybetme korkusu kazanma isteğinden güçlüdür",
+   "metin": "Kitaba göre olası kayıp fikri karar vermede büyük rol oynar: İnsanlar bir şeyi kaybetme düşüncesiyle, eşit değerde bir şey kazanma düşüncesinden daha çok harekete geçer. Yetersiz yalıtım yüzünden ne kadar para kaybedeceği söylenen ev sahipleri, ne kadar tasarruf edeceği söylenenlere göre evlerini yalıtmaya daha yatkındır. Sağlık araştırmacıları da benzer sonuç buldu: Genç kadınları meme kanseri için kendi kendine muayeneye teşvik eden broşürler, ne kaybedileceğini anlattığında (“Ayda yalnızca beş dakika ayırmazsanız birçok sağlık faydasını kaybedebilirsiniz”) ne kazanılacağını anlattığından (“Ayda beş dakika ayırarak birçok sağlık faydası kazanabilirsiniz”) belirgin şekilde daha başarılıydı.",
+   "noktalar": [
+    "Kayıp düşüncesi, eşit kazanç düşüncesinden daha motive edici",
+    "Yalıtım: “kaybedeceğiniz para” mesajı daha etkili",
+    "Meme muayenesi broşürü: kayıp çerçevesi daha başarılı",
+    "Aynı bilgi, kayıp diliyle daha güçlü"
+   ]
+  },
+  {
+   "baslik": "Koleksiyoncular ve “değerli hata” (precious mistake)",
+   "metin": "Beyzbol kartından antikaya kadar her şeyin koleksiyoncuları kıtlık ilkesinin değeri nasıl belirlediğini çok iyi bilir: Kural olarak nadir ya da nadirleşen şey daha değerlidir. Kitaba göre bunun en öğretici örneği “değerli hata” olgusudur: Bulanık basılmış bir pul ya da iki kez darp edilmiş bir madeni para bazen en değerli parçalar olur. George Washington'ı üç gözlü gösteren bir pul anatomik olarak yanlış, estetik olarak çirkin ama çok aranan bir parçadır. Cialdini buradaki ironiye dikkat çeker: Normalde çöpe gidecek kusurlar, beraberinde kalıcı bir kıtlık getirdiklerinde paha biçilmez hazinelere dönüşür.",
+   "noktalar": [
+    "Nadir ya da nadirleşen şey daha değerlidir",
+    "Bulanık pul, çift darp para: kusur değer kazandırabilir",
+    "Üç gözlü Washington pulu çirkin ama çok aranıyor",
+    "Kusur + kalıcı kıtlık = hazine"
+   ]
+  },
+  {
+   "baslik": "Sınırlı sayı taktiği (limited-number tactic)",
+   "metin": "Kıtlık ilkesinin en doğrudan kullanımı, müşteriye ürünün az kaldığının ve uzun süre bulunacağının garanti edilemeyeceğinin söylendiği sınırlı sayı taktiğidir. Cialdini çeşitli satış organizasyonlarına sızarak araştırma yaptığı dönemde bu taktiği defalarca gördü: “Eyalette bu motorlu üstü açık arabadan beşten fazla kalmadı; bittiğinde bitti, artık üretilmiyor.” “Bu, sitedeki satılmamış iki köşe parselden biri; diğerini istemezsiniz, cephesi kötü.” “Bugün birden fazla koli almayı düşünebilirsiniz; üretim çok gerideyken bir sonrakinin ne zaman geleceği belli değil.” Kitaba göre bu bilgiler bazen doğru, bazen tamamen yanlıştı; ama her durumda amaç müşteriyi ürünün kıt olduğuna inandırıp gözündeki değerini anında artırmaktı.",
+   "noktalar": [
+    "Ürünün az kaldığını ve garanti edilemeyeceğini söylemek",
+    "Örnekler: son beş araba, son iki köşe parsel, gecikmeli üretim",
+    "Bilgi bazen doğru, bazen tamamen yanlış",
+    "Amaç: kıtlık algısıyla değeri anında artırmak"
+   ]
+  },
+  {
+   "baslik": "“Son ürünü az önce sattım”: En kıt anında sattırmak",
+   "metin": "Cialdini'yi en çok etkileyen versiyon, temel yaklaşımı mantıksal uca taşıyıp ürünü en kıt göründüğü anda, artık bulunamaz göründüğünde satmaktı. Stokun yüzde 30-50'sinin sürekli indirimde olduğu bir elektrikli ev aletleri mağazasında, bir indirimli ürünle orta düzeyde ilgilenen bir çift uzaktan izlenir. İlgi işaretleri bellidir: cihazı normalden yakından incelemek, kullanım kılavuzuna göz atmak, cihazın önünde konuşmak ama satıcı aramamak. Satıcı yaklaşır ve “Bu modeli neden beğendiğinizi anlıyorum, harika fiyat; ama ne yazık ki yirmi dakika önce başka bir çifte sattım, yanılmıyorsam son tanesiydi” der. Hayal kırıklığı belirgindir; ulaşılamaz olan cihaz birden daha çekici hâle gelir. Çift depoda kalmış olabilir mi diye sorar; satıcı bakabileceğini, ama bulursa bu fiyattan alacaklarını teyit etmesi gerektiğini söyler. Böylece müşteriler cihaz en az bulunur, yani en çekici göründüğü anda satın almaya söz verir. Satıcı (her zaman) bir tane bulduğu haberiyle ve elinde sözleşmeyle döner; bolluk haberi bazı müşterilerin gözünde cihazı yeniden daha az çekici yapsa bile, verilen söz çoğu kişinin vazgeçmesini engeller.",
+   "noktalar": [
+    "Ürün “son tanesi satıldı” denerek en kıt hâle getirilir",
+    "Müşteri, bulunursa almaya o anda söz verir",
+    "Kıtlık + bağlılık birlikte çalışır",
+    "Ürün bulununca çekicilik azalsa da söz kişiyi tutar"
+   ]
+  },
+  {
+   "baslik": "Son tarih taktiği (deadline tactic)",
+   "metin": "Sınırlı sayıya yakın bir diğer taktik, müşterinin fırsatına resmî bir zaman sınırı koymaktır. Mormon tapınağı deneyiminde olduğu gibi insanlar çoğu zaman özellikle istemedikleri bir şeyi, yapma süresi daraldığı için yaparlar. Usta pazarlamacılar müşteri son tarihlerini düzenleyip duyurarak daha önce olmayan bir ilgi yaratır; kitaptaki gazete ilanı kolajı (Şekil 7-3) bunu gösterir: “Zaman daralıyor... stok da!”, “Son şans”, “Pazar günü bitiyor”, “Yalnızca bir hafta”, “2 gün”, “Son hafta”. Sinema ilanları bu yaklaşımın yoğun örnekleridir. Cialdini, bir sinema sahibinin yalnızca beş kelimelik “Exclusive, limited engagement ends soon!” (Özel, sınırlı gösterim yakında bitiyor!) cümlesinde kıtlık ilkesini üç ayrı kez kullandığını not eder.",
+   "noktalar": [
+    "Fırsata resmî bir zaman sınırı koymak",
+    "Süre daralınca istemediğimiz şeyi bile yaparız",
+    "İlanlar: “son şans”, “pazar bitiyor”, “yalnızca bir hafta”",
+    "Beş kelimede üç kıtlık: özel, sınırlı, yakında bitiyor"
+   ]
+  },
+  {
+   "baslik": "Telefon dolandırıcılığı: “Havucu gösterip geri çekmek” (boiler room)",
+   "metin": "Kitaptaki New York Times haberine (Şekil 7-2) göre 81 yaşındaki emekli Daniel Gulban, telefondaki akıcı konuşan bir satıcıya hayat birikimi olan 18.000 doları kaptırdı; “Son günlerimde hayatımı iyileştirmek istedim” der, gerçeği öğrenince yiyemez, uyuyamaz, on dört kilo verir. Yetkililerin “kazan dairesi” (boiler-room) dediği bu düzenlerde dar bir odaya tıkılmış onlarca satıcı her gün binlerce kişiyi arar; bir Senato alt komitesine göre yılda yüz milyonlarca dolar toplanır. New York başsavcı yardımcısı Orestes Mihaly'ye göre süreç üç aşamalıdır: İlk aramada satıcı etkileyici adlı bir şirketi temsil ettiğini söyler ve yalnızca broşür göndermek ister. İkinci aramada büyük kârları anlatır, sonra artık yatırımın mümkün olmadığını söyler. Üçüncü aramada müşteriye büyük bir aciliyetle yeniden fırsat tanınır; satıcı bazen nefes nefese, “borsa salonundan yeni çıktığını” söyler. Mihaly'nin deyişiyle amaç, havucu gösterip geri çekerek insanı fazla düşünmeden hızla almaya itmektir. Gulban önce gümüş için 1.756 dolar, sonra petrol için 6.000 dolardan fazla, ardından 9.740 dolar daha gönderdi ve hiçbir kâr görmedi.",
+   "noktalar": [
+    "Üç aşama: tanıtım araması, “artık mümkün değil”, acil yeniden teklif",
+    "Havuç gösterilip geri çekilir: kıtlık arzuyu artırır",
+    "Amaç: düşünmeden hızlı karar",
+    "Gulban 18.000 doları, hayat birikimini kaybetti"
+   ]
+  },
+  {
+   "baslik": "“Şimdi ya da asla”: En saf son tarih",
+   "metin": "Yüz yüze çalışan yüksek baskılı satıcılar son tarihin en saf hâlini sever: hemen şimdi. Müşteriye hemen karar vermezse ürünü daha pahalıya alacağı ya da hiç alamayacağı söylenir. Spor salonu üyesi ya da otomobil alıcısına teklifin yalnızca o an için geçerli olduğu, mekândan çıkarsa anlaşmanın biteceği söylenir. Büyük bir çocuk fotoğrafçılığı şirketi, “stok sınırlamaları nedeniyle satılmayan fotoğrafları yirmi dört saat içinde yakmak zorunda olduğunu” söyleyerek ailelerden alabildikleri kadar poz almalarını ister. Kapıdan kapıya dergi satıcısı bölgede yalnızca bir gün olduğunu söyler. Cialdini'nin sızdığı bir elektrik süpürgesi şirketi, satıcılarına “Görmem gereken çok insan var, bir aileyi yalnızca bir kez ziyaret edebilirim; sonradan isteseniz de geri gelip satamam” demeyi öğretiyordu. Bu saçmalıktır; şirket satış işindedir ve arayan her müşteriye seve seve gidilir. Satış müdürünün itirafına göre amaç, müşteriyi sonradan alamayacağına inandırıp korkutarak düşünmesini engellemek ve “şimdi” istemesini sağlamaktı.",
+   "noktalar": [
+    "En saf son tarih: “hemen şimdi”",
+    "Örnekler: tek seferlik teklif, yakılacak fotoğraflar, bir günlük satıcı",
+    "“Bir daha gelemem” iddiası çoğu zaman yalandır",
+    "Amaç: düşünme zamanını ortadan kaldırmak"
+   ]
+  },
+  {
+   "baslik": "Psikolojik tepkisellik (psychological reactance): Kıtlığın iki güç kaynağı",
+   "metin": "Kitaba göre kıtlık ilkesinin gücü iki kaynaktan gelir. Birincisi tanıdıktır: Diğer etki silahları gibi kıtlık da kısa yollara olan zaafımızı kullanır. Elde etmesi zor şeylerin genellikle kolay elde edilenlerden daha iyi olduğunu bildiğimiz için, bir şeyin bulunabilirliğini kalitesine dair hızlı ve çoğunlukla doğru bir ipucu olarak kullanırız. İkinci ve kıtlığa özgü kaynak ise özgürlük kaybıdır: Fırsatlar azaldıkça özgürlüklerimizi kaybederiz ve sahip olduğumuz özgürlükleri kaybetmekten nefret ederiz. Psikolog Jack Brehm'in psikolojik tepkisellik kuramına göre özgür seçim kısıtlandığında ya da tehdit edildiğinde, özgürlüğümüzü koruma ihtiyacı bizi o özgürlüğü ve onunla bağlantılı ürün ve hizmetleri öncekinden çok daha fazla istemeye iter. Kitaba göre bu kuramın kökleri genç aşktan silahlı devrime ve piyasaya kadar uzanır.",
+   "noktalar": [
+    "Kaynak 1: kıt olan genelde daha iyidir (kısa yol)",
+    "Kaynak 2: azalan fırsat = kaybedilen özgürlük",
+    "Brehm: özgürlük kısıtlanınca onu daha çok isteriz",
+    "Tepkisellik aşkta, siyasette ve piyasada görülür"
+   ]
+  },
+  {
+   "baslik": "Korkunç iki yaş (terrible twos) ve pleksiglas deneyi",
+   "metin": "Çocuk psikologları özgürlük kısıtlamalarına karşı koyma eğilimini üçüncü yaşın başına kadar izler; ebeveynlerin “korkunç iki yaş” dediği dönem budur. İki yaşındakiler dış baskıya direnmenin ustasıdır: Bir şey söylersin tersini yaparlar, bir oyuncak verirsin ötekini isterler, istemeden kucağa alırsın inmek için çırpınırlar. Virginia'da ortalama yirmi dört aylık erkek çocuklarla yapılan çalışmada iki eşit çekicilikte oyuncaktan biri şeffaf bir pleksiglas engelin önüne, diğeri arkasına kondu. Engel otuz santim kadar alçakken çocuklar iki oyuncağa eşit hızla dokundu. Engel altmış santim olup arkadaki oyuncağa erişimi gerçekten kısıtladığında ise çocuklar doğrudan engelli oyuncağa gitti ve ona diğerinden üç kat hızlı dokundu. Kitaba göre bu tepkiselliğin iki yaşında ortaya çıkması, çocuğun kendini ilk kez ayrı bir birey olarak tanımasıyla ilgilidir: Bağımsız bir varlık seçim sahibidir ve çocuk sınırlarını test ederek nerede kontrol edileceğini, nerede kontrol edeceğini öğrenir. Yazar, bilge ebeveynin bu yüzden son derece tutarlı bilgi verdiğini söyler.",
+   "noktalar": [
+    "Tepkisellik üçüncü yaşın başında belirginleşir",
+    "İki yaşındakiler tersini yapar, verileni değil ötekini ister",
+    "Yüksek engel: engelli oyuncağa üç kat hızlı yöneliş",
+    "Neden: çocuğun kendini ayrı birey olarak keşfetmesi",
+    "Sınır testi bir bilgi arayışıdır; ebeveyn tutarlı olmalı"
+   ]
+  },
+  {
+   "baslik": "Ergenlik: Romeo ve Juliet etkisi ve Virginia Slims",
+   "metin": "Tepkisellik ömür boyu sürer; ama özellikle isyankâr biçim aldığı ikinci dönem ergenliktir. Bu da bireyselliğin filizlendiği, çocuk rolünden haklar ve görevlerle dolu yetişkin rolüne geçilen bir dönemdir; gençler görevlerden çok haklarına odaklanır ve geleneksel ebeveyn otoritesini dayatmak çoğu zaman ters teper. Ebeveyn baskısının bumerang etkisini en iyi “Romeo ve Juliet etkisi” gösterir: Ailelerinin düşmanlığına rağmen birbirine bağlanan ve ikiz intiharla son bulan bir aşk. Kitaba göre belki de tutkuları ailelerin koyduğu engellerle beyaz sıcaklığa ulaşmıştı; kendi hâllerine bırakılsalar belki bir gençlik hevesinden öteye gitmeyecekti. Colorado'da 140 çiftle yapılan bir çalışma, ebeveyn müdahalesinin çiftlerin birbirini daha eleştirel görmesi gibi bazı sorunlarla bağlantılı olduğunu ama aynı zamanda aşkı ve evlilik isteğini artırdığını gösterdi; müdahale arttıkça aşk da arttı, müdahale azaldıkça romantik duygular soğudu. Daha trajik bir örnek: Virginia Slims sigaralarının on yılı aşan “kadınlar uzun bir yol kat etti” kampanyası boyunca, kitaba göre ABD'de sigara içenlerin oranının arttığı tek demografik grup genç kadınlardı.",
+   "noktalar": [
+    "Ergenlikte tepkisellik isyankâr biçim alır",
+    "Ebeveyn otoritesini dayatmak ters tepebilir",
+    "Colorado, 140 çift: müdahale arttıkça aşk ve evlilik isteği arttı",
+    "Müdahale azalınca romantik duygular soğudu",
+    "Virginia Slims kampanyası: sigarada artan tek grup genç kadınlar"
+   ]
+  },
+  {
+   "baslik": "Yasaklara tepki: Kennesaw silah yasası ve Dade County fosfat yasağı",
+   "metin": "İki yaş ve ergenlik dışındaki çoğumuzda tepkisellik enerjisi sakin durur ama zaman zaman gayzer gibi patlar; bu, yasa koyucuları da ilgilendirir. Georgia'daki Kennesaw kasabası, her yetişkinin silah ve mermi sahibi olmasını zorunlu kılan, aksi hâlde altı ay hapis ve iki yüz dolar ceza öngören bir yasa çıkardı; önemli bir özgürlüğü kısıtladığı ve az kamuoyu katılımıyla geçtiği için kuram, uyumun düşük olacağını öngörür. Silah satışları patladı; ama satın alanlar kasaba sakinleri değil, büyük ölçüde dışarıdan gelen ziyaretçilerdi; bir dükkân sahibi yasaya uymak için yalnızca iki üç yerlinin silah aldığını söyledi. Yasaya yalnızca özgürlüğü kısıtlanmayanlar uydu. Florida'da Miami'yi kapsayan Dade County, fosfatlı deterjanların kullanımını ve bulundurulmasını yasakladı. Bir kısım halk komşu ilçelere “sabun kervanları” düzenleyip kaçakçılığa ve stokçuluğa yöneldi; yirmi yıllık stokuyla övünen aileler oldu. Daha genel tepki ise şuydu: Miamililer, yasaktan etkilenmeyen Tampa sakinlerine göre fosfatlı deterjanları daha nazik, soğuk suda daha etkili, daha iyi beyazlatan, lekede daha güçlü ve hatta daha kolay dökülen ürünler olarak görmeye başladı. Kitaba göre özgürlüğümüz kısıtlanınca arzumuz artar ama bunun tepkisellikten kaynaklandığını fark etmeyiz; arzuyu açıklamak için ürüne olumlu nitelikler yükleriz.",
+   "noktalar": [
+    "Kennesaw: silah zorunluluğuna yerliler uymadı, dışarıdan gelenler aldı",
+    "Yasaya yalnızca özgürlüğü kısıtlanmayanlar uydu",
+    "Dade County: fosfat yasağı kaçakçılık ve stokçuluk doğurdu",
+    "Miamililer yasaklı deterjanı daha iyi bulmaya başladı (Tampa'ya göre)",
+    "Arzuyu açıklamak için ürüne sonradan erdem yükleriz"
+   ]
+  }
+ ],
+ "puf": [
+  "“Son fırsat” ya da “bugüne özel” gördüğünde kendine sor: Bu fırsat süresiz olsaydı yine ister miydim?",
+  "Kendi ürününün gerçekten sınırlı olduğu durumlarda (gerçek stok, gerçek son tarih) bunu açıkça söylemek meşrudur; uydurma kıtlık güveni yakar.",
+  "Sağlık, tasarruf ya da güvenlik mesajı verirken kayıp çerçevesini dene: “Şunu yapmazsan şunu kaybedersin.”",
+  "Biri sana kayıp diliyle konuşuyorsa aynı bilgiyi kazanç diline çevirip yeniden tart.",
+  "“Son tanesini az önce sattım, depoya bakayım mı?” cümlesinden sonra söz verme; önce ürünü ve fiyatı rakiplerle karşılaştır.",
+  "Satıcı “bulursam alacak mısınız?” diye söz istediğinde “Bulursanız bakıp karar veririm” de.",
+  "Telefonda “fırsat kaçtı... ama size son bir şans” diye geri dönen yatırım teklifine para gönderme; kitaptaki kazan dairesi düzeni tam olarak budur.",
+  "“Bir daha gelemem” ya da “mağazadan çıkarsanız teklif biter” diyen satıcıya “O zaman bu teklifi kaçırmayı göze alıyorum” diyebilmek güçlü bir korumadır.",
+  "Çocuğunla tutarlı kurallar koy; kitaba göre tutarsız disiplin tepkiselliği artırır.",
+  "Ergen birine bir şeyi doğrudan yasaklamak onu daha çekici yapabilir; özgürlüğünü tehdit etmeden gerekçe ve seçenek sunmayı dene.",
+  "Ailen bir ilişkine karşı çıktığında duygularının yoğunluğunun bir kısmının bu müdahaleden gelebileceğini düşün.",
+  "Bir şey yasaklandıktan sonra onu birden daha iyi bulmaya başladıysan, bunun ürünün kalitesinden değil kısıtlamadan geldiğini hatırla.",
+  "Bir ekip ya da toplulukta kural koyarken, insanların sahip oldukları bir özgürlüğü alacaksan gerekçeyi açıkla ve katılım sağla."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir e-ticaret sitesinde beğendiğin ayakkabının altında “Son 2 ürün! 14 kişi şu anda bakıyor” yazıyor. Ayakkabıyı aslında birkaç ay sonra almayı düşünüyordun.",
+   "soru": "Kitaba göre en akıllıca tutum hangisi?",
+   "secenekler": [
+    "Süresiz olsa da şimdi alır mıydım diye sormak",
+    "Kaçırmamak için hiç beklemeden hemen satın almak",
+    "Siteyi yalan söylemekle suçlayıp şikâyet etmek",
+    "Aynı ayakkabıdan iki tane alıp birini sonra satmak"
+   ],
+   "aciklama": "Sınırlı sayı taktiği bazen doğru bazen yanlış bilgiye dayanır; asıl soru, kıtlık olmasa da bu ürünü şimdi isteyip istemediğindir."
+  },
+  {
+   "durum": "Bir beyaz eşya mağazasında beğendiğin buzdolabı için satıcı “Az önce son tanesini sattım; depoya bakabilirim ama bulursam bu fiyattan alacağınızdan emin olayım” diyor.",
+   "soru": "Bu taktiğe karşı en sağlıklı cevap hangisi?",
+   "secenekler": [
+    "“Evet, bulursanız mutlaka alırım” demek",
+    "Satıcıya kızıp mağazayı terk etmek",
+    "Başka şubede aramasını istemek ve ona şimdiden söz vermek",
+    "“Bulursanız görüp öyle karar veririm” demek"
+   ],
+   "aciklama": "Taktik, ürün en kıt ve en çekici göründüğü anda söz aldırır; söz verilince bolluk haberi gelse de geri dönmek zorlaşır. Söz vermeden bakmak bu tuzağı boşa çıkarır."
+  },
+  {
+   "durum": "Bir yatırım danışmanı seni arayıp altın fonunda büyük bir fırsatı anlatıyor, ertesi gün “Maalesef kontenjan doldu” diyor. Üçüncü gün nefes nefese arayıp “Borsadan yeni çıktım, sizin için son bir yer açtım, bir saat içinde para göndermelisiniz” diyor.",
+   "soru": "Kitaptaki Gulban vakasına göre bu ne olabilir?",
+   "secenekler": [
+    "Danışmanın sana özel bir iyilik yaptığı gerçek bir fırsat",
+    "Piyasaların çok hızlı değişmesinin doğal bir sonucu",
+    "Havucu gösterip geri çekerek karar aldırma düzeni",
+    "Danışmanın aşırı yorgunluktan kaynaklanan bir karışıklığı"
+   ],
+   "aciklama": "Kazan dairesi düzeninde ikinci arama fırsatı geri çeker, üçüncüsü aciliyetle geri verir; amaç fazla düşünmeden hızlı karar aldırmaktır."
+  },
+  {
+   "durum": "Bir spor salonu danışmanı “Bu indirim yalnızca bugün geçerli; çıkarsanız normal fiyata dönersiniz” diyor. Salonu henüz denemedin.",
+   "soru": "Kitaba göre doğru değerlendirme hangisi?",
+   "secenekler": [
+    "Bu bir “şimdi ya da asla” baskısı; düşünme zamanını kısaltmayı amaçlar",
+    "Teklif tek seferlik olduğu için hemen imzalamak kârlıdır",
+    "Danışman gerçekten başka müşterilere yetişemeyeceği için acele ediyordur",
+    "İndirimli fiyat her zaman normal fiyattan daha iyi bir anlaşmadır"
+   ],
+   "aciklama": "Süpürge şirketi örneğinde de satış müdürü, amacın müşteriyi korkutarak düşünmesini engellemek olduğunu açıkça söylemişti."
+  },
+  {
+   "durum": "On altı yaşındaki kızın, senin hiç onaylamadığın biriyle görüşüyor. Eşin “Ona bunu kesinlikle yasaklayalım” diyor.",
+   "soru": "Romeo ve Juliet etkisine göre en dengeli yaklaşım hangisi?",
+   "secenekler": [
+    "Yasaklayıp telefonunu elinden almak",
+    "Kaygılarını paylaşıp kararına saygı gösteren bir diyalog",
+    "Hiçbir şey söylemeden ilişkiyi gizlice takip etmek",
+    "İlişkiyi bitirmezse harçlığını kesmekle tehdit etmek"
+   ],
+   "aciklama": "Colorado çalışmasında ebeveyn müdahalesi arttıkça aşk ve bağlılık arttı. Özgürlüğü tehdit etmeden kaygıyı paylaşmak tepkiselliği tetiklemez."
+  },
+  {
+   "durum": "Şehrin belediyesi bir ürünü yasakladı. Yasaktan önce pek kullanmadığın bu ürünü şimdi komşu şehirden toplu hâlde almayı ve “eskisinden çok daha iyiydi” diye anlatmayı düşünüyorsun.",
+   "soru": "Dade County örneğine göre bu duygunun en olası açıklaması nedir?",
+   "secenekler": [
+    "Ürünün gerçekten daha kaliteli olduğunu yeni fark etmen",
+    "Yasak yüzünden ürüne sonradan erdem yüklemen",
+    "Ürünün yasaklandıktan sonra formülünün değişmesi",
+    "Komşu şehirdeki ürünün çok daha taze olması"
+   ],
+   "aciklama": "Miamililer yasaklı deterjanı daha iyi beyazlatan ve hatta daha kolay dökülen bir ürün olarak görmeye başladı. Arzu kısıtlamadan doğar, sonra gerekçe uydururuz."
+  },
+  {
+   "durum": "Bir sağlık kampanyası hazırlıyorsun ve insanların yılda bir kez kontrole gitmesini istiyorsun.",
+   "soru": "Kitaptaki araştırmalara göre hangi mesaj daha etkili olabilir?",
+   "secenekler": [
+    "“Yılda bir kontrolle sağlığınızı korur, çok şey kazanırsınız”",
+    "“Herkes kontrole gidiyor, siz de gidin”",
+    "“Kontrolü atlarsanız erken teşhis şansını kaybedersiniz”",
+    "“Doktorunuz yılda bir kontrolü öneriyor”"
+   ],
+   "aciklama": "Meme muayenesi broşürlerinde kayıp çerçevesi, kazanç çerçevesinden belirgin şekilde daha başarılıydı. Mesajı gerçeğe sadık kalarak kayıp diliyle kurmak meşru bir kullanımdır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cialdini'nin Mormon tapınağını gezmek istemesinin tek nedeni neydi?",
+   "secenekler": [
+    "Mimariye duyduğu derin ilgi",
+    "Mormonlukla ilgili cevapsız soruları",
+    "Bir daha fırsat bulamayacak olması",
+    "Arkadaşının uzun süren ısrarı"
+   ],
+   "aciklama": "Yazar dürüstçe itiraf eder: Tek çekicilik, gitmezse bir daha şansı olmamasıydı."
+  },
+  {
+   "soru": "Yazara göre bilinmeyen bir telefon neden ilginç bir yüz yüze sohbeti bölebilir?",
+   "secenekler": [
+    "Telefon daha önemli bilgi taşır",
+    "Telefon daha kibar bir iletişimdir",
+    "Yüz yüze sohbet daha yorucudur",
+    "Arayan kişi kaçırılabilir"
+   ],
+   "aciklama": "Arayanın, karşıdaki kişide olmayan bir özelliği vardır: kaçırılma ihtimali. Her çalışta daha az geri getirilebilir olur."
+  },
+  {
+   "soru": "Kitaba göre insanları en çok hangisi harekete geçirir?",
+   "secenekler": [
+    "Eşit değerde bir şey kazanma düşüncesi",
+    "Uzun vadeli ve büyük bir hedef koyma",
+    "Başkalarının kazancını yakından görme",
+    "Eşit değerde bir şeyi kaybetme düşüncesi"
+   ],
+   "aciklama": "İnsanlar kaybetme düşüncesiyle, eşit değerdeki kazanç düşüncesinden daha çok harekete geçer."
+  },
+  {
+   "soru": "Yalıtım araştırmasında ev sahiplerini en çok hangi mesaj harekete geçirdi?",
+   "secenekler": [
+    "Ne kadar tasarruf edeceklerinin anlatılması",
+    "Ne kadar para kaybedeceklerinin söylenmesi",
+    "Komşularının yalıtım yaptırdığının söylenmesi",
+    "Devletin yalıtımı desteklediğinin duyurulması"
+   ],
+   "aciklama": "Kayıp çerçevesi (“ne kadar kaybedeceksiniz”), tasarruf çerçevesinden daha etkiliydi."
+  },
+  {
+   "soru": "“Değerli hata” (precious mistake) olgusu neyi gösterir?",
+   "secenekler": [
+    "Kusurlu ürünlerin piyasada hep ucuzladığını",
+    "Koleksiyoncuların hataları çoğu zaman fark etmediğini",
+    "Kalıcı kıtlıkla birleşen kusurun değer kazandırdığını",
+    "Estetiğin değeri belirleyen tek etken olduğunu"
+   ],
+   "aciklama": "Üç gözlü Washington pulu çirkin ve hatalıdır ama nadir olduğu için çok aranır."
+  },
+  {
+   "soru": "Kitaba göre sınırlı sayı taktiğinde verilen kıtlık bilgisi genellikle nasıldır?",
+   "secenekler": [
+    "Her zaman doğrudur ve kanıtlıdır",
+    "Her zaman bilerek uydurulmuş yalandır",
+    "Bazen doğru, bazen tamamen yanlıştır",
+    "Tüketici yasalarınca sıkı denetlenir"
+   ],
+   "aciklama": "Cialdini sızdığı organizasyonlarda bilginin bazen doğru, bazen tamamen yanlış olduğunu gördü; amaç her zaman değeri artırmaktı."
+  },
+  {
+   "soru": "“Son tanesini sattım” taktiğinde müşteriden hangi anda söz alınır?",
+   "secenekler": [
+    "Ürün en ulaşılmaz göründüğü anda",
+    "Ürünü mağazada ilk gördüğü anda",
+    "Ürün depoda bulunduktan hemen sonra",
+    "Ödeme yapılıp fatura kesildikten sonra"
+   ],
+   "aciklama": "Ürün ulaşılmaz göründüğünde müşteriye “bulursam alacak mısınız?” diye sorulur; söz o anda verilir."
+  },
+  {
+   "soru": "“Son ürün” taktiğinde ürün bulunduktan sonra müşteriyi satın almaya bağlı tutan nedir?",
+   "secenekler": [
+    "Ürünün hâlâ çok kıt olması",
+    "Satıcının uzman otoritesi ve bilgisi",
+    "Daha önce verdiği söz",
+    "Fiyatın son anda düşürülmesi"
+   ],
+   "aciklama": "Bolluk haberi çekiciliği azaltsa bile, kritik anda kamuya açık verilen söz çoğu kişiyi tutar."
+  },
+  {
+   "soru": "“Exclusive, limited engagement ends soon!” cümlesinde kıtlık ilkesi kaç kez kullanılır?",
+   "secenekler": [
+    "Üç",
+    "İki",
+    "Bir",
+    "Dört"
+   ],
+   "aciklama": "Özel (exclusive), sınırlı (limited) ve yakında bitiyor (ends soon): beş kelimede üç kıtlık."
+  },
+  {
+   "soru": "Kazan dairesi (boiler room) düzeninde ikinci telefon görüşmesinde ne olur?",
+   "secenekler": [
+    "Kârlar anlatılır, sonra fırsatın kapandığı söylenir",
+    "Müşteriye yalnızca broşür göndermek teklif edilir",
+    "Müşteriden hemen ve yüklü bir para istenir",
+    "Müşteriye ilk kâr payı gönderilerek güven kazanılır"
+   ],
+   "aciklama": "Mihaly'ye göre ikinci aramada havuç gösterilip geri çekilir; üçüncü arama aciliyetle yeniden fırsat sunar."
+  },
+  {
+   "soru": "Orestes Mihaly'ye göre kazan dairesi düzeninin amacı nedir?",
+   "secenekler": [
+    "Müşteriyi piyasalar hakkında eğitmek",
+    "Piyasayı istikrara kavuşturmak",
+    "Uzun vadeli ve sadık bir müşteri ilişkisi kurmak",
+    "Kişiyi düşünmeden hızlı almaya itmek"
+   ],
+   "aciklama": "“Amaç birini fazla düşünmeden hızla satın almaya itmektir.”"
+  },
+  {
+   "soru": "Süpürge şirketinin satıcılarına öğrettiği “bir daha gelemem” iddiası hakkında satış müdürü ne itiraf etti?",
+   "secenekler": [
+    "Gerçekten çok yoğun ve yetersiz olduklarını",
+    "Müşterilerin tek ziyareti özellikle talep ettiğini",
+    "Bunun şirket için yasal bir zorunluluk olduğunu",
+    "Müşterinin düşünmesini engellemek istendiğini"
+   ],
+   "aciklama": "Amaç, müşteriyi sonradan alamayacağına inandırıp şimdi istemesini sağlamaktı; şirket arayan her müşteriye seve seve giderdi."
+  },
+  {
+   "soru": "Kitaba göre kıtlık ilkesinin birinci güç kaynağı nedir?",
+   "secenekler": [
+    "Özgürlük kaybına duyulan güçlü tepki",
+    "Kıt olanın genelde iyi olduğu kısa yolu",
+    "Satıcının unvanı ve otoritesi",
+    "Kalabalığın davranışını örnek alma"
+   ],
+   "aciklama": "Elde etmesi zor şeyler genelde daha iyidir; bu yüzden bulunabilirlik kaliteye dair hızlı bir ipucudur."
+  },
+  {
+   "soru": "Psikolojik tepkisellik kuramını kim geliştirmiştir?",
+   "secenekler": [
+    "Jack Brehm",
+    "Stephen Worchel",
+    "Timothy Brock",
+    "James C. Davies"
+   ],
+   "aciklama": "Jack Brehm, azalan kişisel kontrol karşısındaki tepkiyi açıklamak için kuramı geliştirdi."
+  },
+  {
+   "soru": "Tepkisellik kuramına göre özgür seçimimiz kısıtlandığında ne olur?",
+   "secenekler": [
+    "O özgürlüğü giderek daha az önemseriz",
+    "O özgürlüğü daha çok isteriz",
+    "Kısıtlamaya hemen ve sessizce uyum sağlarız",
+    "Hemen başka seçeneklere yöneliriz"
+   ],
+   "aciklama": "Özgürlüğü koruma ihtiyacı, kısıtlanan şeyi öncekinden çok daha fazla istememize yol açar."
+  },
+  {
+   "soru": "Pleksiglas deneyinde iki yaşındaki erkek çocuklar engel yüksekken ne yaptı?",
+   "secenekler": [
+    "İki oyuncağa da eşit hızla dokundular",
+    "Engelli oyuncağa üç kat hızlı yöneldiler",
+    "Engelsiz oyuncağı açıkça tercih ettiler",
+    "Oyuncakların hiçbiriyle ilgilenmediler"
+   ],
+   "aciklama": "Engel gerçek bir kısıtlama olduğunda çocuklar engelli oyuncağa diğerinden üç kat hızlı dokundu."
+  },
+  {
+   "soru": "Kitaba göre tepkisellik neden iki yaş civarında belirginleşir?",
+   "secenekler": [
+    "Çocuk o dönemde yürümeyi ve koşmayı öğrendiği için",
+    "Kardeş kıskançlığı genellikle bu yaşta başladığı için",
+    "Kendini ilk kez ayrı bir birey olarak tanıdığı için",
+    "Ebeveynler bu yaşta daha sert oldukları için"
+   ],
+   "aciklama": "Özerklik kavramı özgürlük kavramını getirir; çocuk seçeneklerinin sınırlarını test eder."
+  },
+  {
+   "soru": "Colorado'daki 140 çift çalışmasına göre ebeveyn müdahalesi arttıkça ne oldu?",
+   "secenekler": [
+    "Aşk ve evlilik isteği arttı",
+    "Çiftler daha çabuk ayrıldı",
+    "Çiftler birbirini daha az eleştirdi",
+    "Hiçbir değişiklik olmadı"
+   ],
+   "aciklama": "Müdahale bazı sorunlarla bağlantılıydı ama aşkı ve evlilik isteğini artırdı; azalınca duygular soğudu."
+  },
+  {
+   "soru": "Virginia Slims kampanyası süresince ABD'de sigara içme oranı hangi grupta arttı?",
+   "secenekler": [
+    "Yaşlı erkeklerde",
+    "Üniversite öğrencisi erkeklerde",
+    "Orta yaşlı kadınlarda",
+    "Genç kadınlarda"
+   ],
+   "aciklama": "Kitaba göre oranın arttığı tek demografik grup genç kadınlardı."
+  },
+  {
+   "soru": "Kennesaw'da silah yasasından sonra silahları kimler satın aldı?",
+   "secenekler": [
+    "Yasaya uymak isteyen kasaba sakinleri",
+    "Çoğunlukla kasaba dışından gelenler",
+    "Yerel kolluk kuvvetleri ve bekçiler",
+    "Kasabadaki işletme sahipleri"
+   ],
+   "aciklama": "Yerliler büyük ölçüde uymadı; yalnızca özgürlüğü kısıtlanmayan dışarıdakiler “yasaya uydu”."
+  },
+  {
+   "soru": "Dade County fosfat yasağından sonra Miamililer fosfatlı deterjanları Tampa sakinlerine göre nasıl değerlendirdi?",
+   "secenekler": [
+    "Daha etkili ve kolay dökülen",
+    "Daha zararlı ve gereksiz ürünler",
+    "Tamamen aynı kalitede ürünler",
+    "Daha pahalı ve kötü kokulu"
+   ],
+   "aciklama": "Yasaklı ürün daha nazik, daha iyi beyazlatan, lekede güçlü ve daha kolay dökülen olarak görüldü."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kıtlık ilkesi",
+   "arka": "Fırsatlar sınırlı hâle geldikçe bize daha değerli görünür."
+  },
+  {
+   "on": "Mormon tapınağı dersi",
+   "arka": "Kendi başına ilgi çekmeyen şey, bir daha fırsat olmayacağı için çekici oldu."
+  },
+  {
+   "on": "Kayıp çerçevesi",
+   "arka": "Kaybetme düşüncesi, eşit değerde kazanma düşüncesinden daha motive edicidir."
+  },
+  {
+   "on": "Meme muayenesi broşürü",
+   "arka": "“Kaybedebilirsiniz” mesajı, “kazanabilirsiniz” mesajından daha başarılıydı."
+  },
+  {
+   "on": "Değerli hata",
+   "arka": "Bulanık pul, çift darp para, üç gözlü Washington pulu: kusur + kıtlık = değer."
+  },
+  {
+   "on": "Sınırlı sayı taktiği",
+   "arka": "“Son beş tane kaldı”: kıtlık bilgisi bazen doğru, bazen tamamen yanlış."
+  },
+  {
+   "on": "“Son tanesini sattım”",
+   "arka": "Ürün en kıt anındayken “bulursam alır mısınız?” sözü aldırma."
+  },
+  {
+   "on": "Son tarih taktiği",
+   "arka": "Fırsata resmî zaman sınırı koyup daha önce olmayan ilgiyi yaratma."
+  },
+  {
+   "on": "Beş kelimede üç kıtlık",
+   "arka": "“Exclusive, limited engagement ends soon!”"
+  },
+  {
+   "on": "Kazan dairesi (boiler room)",
+   "arka": "Tanıtım araması → “artık mümkün değil” → acil yeniden teklif."
+  },
+  {
+   "on": "Mihaly'nin özeti",
+   "arka": "Havucu gösterip geri çek; kişi fazla düşünmeden hızla alsın."
+  },
+  {
+   "on": "“Şimdi ya da asla”",
+   "arka": "Tek seferlik teklif, yakılacak fotoğraflar, “bir daha gelemem”: düşünme zamanını yok etme."
+  },
+  {
+   "on": "Kıtlığın iki güç kaynağı",
+   "arka": "1) Kıt olan genelde iyidir (kısa yol). 2) Azalan fırsat özgürlük kaybıdır (tepkisellik)."
+  },
+  {
+   "on": "Psikolojik tepkisellik (Brehm)",
+   "arka": "Özgür seçim kısıtlanınca o özgürlüğü ve ilişkili şeyleri daha çok isteriz."
+  },
+  {
+   "on": "Korkunç iki yaş",
+   "arka": "Tepkisellik üçüncü yaşın başında belirginleşir; çocuk kendini birey olarak keşfeder."
+  },
+  {
+   "on": "Pleksiglas deneyi",
+   "arka": "Yüksek engel arkasındaki oyuncağa üç kat hızlı yöneliş."
+  },
+  {
+   "on": "Romeo ve Juliet etkisi",
+   "arka": "Ebeveyn müdahalesi arttıkça aşk ve evlilik isteği arttı (140 Colorado çifti)."
+  },
+  {
+   "on": "Virginia Slims",
+   "arka": "Kampanya süresince sigarada artış görülen tek grup genç kadınlar."
+  },
+  {
+   "on": "Kennesaw silah yasası",
+   "arka": "Yerliler uymadı; silahı özgürlüğü kısıtlanmayan dışarıdakiler aldı."
+  },
+  {
+   "on": "Dade County fosfat yasağı",
+   "arka": "Kaçakçılık, stokçuluk ve yasaklı ürünü daha iyi bulma."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Kitaptaki ilan kolajından alınan bu ilan, hangi iki kıtlık taktiğini aynı anda kullanıyor?",
+   "secenekler": [
+    "Sosyal kanıt ve otorite",
+    "Son tarih ve sınırlı sayı",
+    "Karşılıklılık ve tutarlılık",
+    "Sevme ve çağrışım"
+   ],
+   "aciklama": "“Zaman daralıyor... stok da!” hem süreyi (son tarih) hem de miktarı (sınırlı sayı) kısıtlıyor."
+  },
+  {
+   "soru": "Kitaba göre bu tür ilanların hepsinin ortak amacı nedir?",
+   "secenekler": [
+    "Süre baskısıyla yeni bir ilgi yaratmak",
+    "Ürünün teknik üstünlüğünü kanıtlamak",
+    "Müşteriye borç hissi yükleyip karşılık beklemek",
+    "Ünlü desteğiyle ürüne olumlu imaj aktarmak"
+   ],
+   "aciklama": "Şekil 7-3'teki ilanlar son tarih taktiğinin örnekleridir: Süre daralınca, aslında pek istemediğimiz şeyi bile yaparız."
+  }
+ ]
+}

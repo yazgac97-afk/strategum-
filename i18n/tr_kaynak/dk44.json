@@ -1,0 +1,409 @@
+{
+ "id": "dk44",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Sezgiler ve Formüller: Meehl'in Bulgusu",
+ "alt": "Basit bir kural, düşük geçerlilikli ortamlarda uzmanı neden yener?",
+ "ozet": "Bölüm 21'in ilk yarısı, Paul Meehl'in klinik ve istatistiksel tahmin karşılaştırmasıyla başlayıp yaklaşık 200 çalışmanın aynı sonuca vardığını gösteriyor. Ashenfelter'in şarap formülü, uzmanların formüle yenilmesinin iki nedeni (karmaşıklık ve tutarsızlık), Dawes'un eşit ağırlıklı modelleri ve Apgar skoru bu modülde.",
+ "dersler": [
+  {
+   "baslik": "Paul Meehl ve “rahatsız edici küçük kitabı”",
+   "metin": "Paul Meehl, yirminci yüzyılın en çok yönlü psikologlarından biriydi; Minnesota Üniversitesi'nde psikoloji, hukuk, psikiyatri, nöroloji ve felsefe bölümlerinde görev yaptı. İstatistik konusunda çok yetkin, klinik psikolojideki boş iddiaların sert bir eleştirmeniydi; aynı zamanda psikanalist olarak da çalışıyordu. “Clinical vs. Statistical Prediction” adlı ince kitabında, eğitimli profesyonellerin öznel izlenimlerine dayanan klinik tahminlerin, birkaç puanın bir kurala göre birleştirildiği istatistiksel tahminlerden daha isabetli olup olmadığını inceleyen 20 çalışmayı gözden geçirdi. Tipik bir çalışmada danışmanlar, üniversite birinci sınıf öğrencilerinin yıl sonu notlarını tahmin etti. Her öğrenciyle 45 dakika görüştüler, lise notlarına, birkaç yetenek testine ve dört sayfalık kişisel beyana erişebildiler. İstatistiksel algoritma ise bu bilginin yalnızca bir kısmını kullandı: lise notları ve tek bir yetenek testi. Yine de formül, 14 danışmanın 11'inden daha isabetliydi. Benzer sonuçlar şartlı tahliye ihlali, pilot eğitimindeki başarı ve suç tekrarı gibi alanlarda da görüldü.",
+   "noktalar": [
+    "Klinik tahmin: uzmanın öznel izlenimi",
+    "İstatistiksel tahmin: birkaç puanın kurala göre birleşimi",
+    "Formül 14 danışmanın 11'ini geçti",
+    "Formül sadece lise notu + bir yetenek testi kullandı",
+    "Şartlı tahliye, pilot eğitimi, suç tekrarı: benzer sonuçlar"
+   ]
+  },
+  {
+   "baslik": "Yaklaşık 200 çalışma, hep aynı skor",
+   "metin": "Meehl'in kitabı klinik psikologlar arasında şok ve inanmazlık yarattı ve başlattığı tartışma, yayımlanmasından elli yılı aşkın süre sonra bile süren bir araştırma akımı doğurdu. Klinik ve istatistiksel tahmin karşılaştırmalarının sayısı yaklaşık iki yüze ulaştı, ama algoritmalarla insanlar arasındaki skor değişmedi. Çalışmaların yaklaşık %60'ında algoritmalar anlamlı ölçüde daha isabetliydi; geri kalanında beraberlik çıktı. Beraberlik de istatistiksel kuralların zaferi sayılır, çünkü kuralları kullanmak uzman yargısından genellikle çok daha ucuzdur. İkna edici biçimde belgelenmiş bir istisna yoktur. Tahmin edilen sonuçlar kanser hastalarının yaşam süresinden kredi riskine, koruyucu ailelerin uygunluğundan futbol maçlarının kazananına ve Bordeaux şaraplarının gelecekteki fiyatlarına kadar genişledi. Bu alanların her biri ciddi belirsizlik içerir; Kahneman bunlara “düşük geçerlilikli ortamlar” der. Her durumda uzmanların isabetine basit bir algoritma ya denk geldi ya da onu geçti.",
+   "noktalar": [
+    "~200 karşılaştırma, skor değişmedi",
+    "~%60'ında algoritma anlamlı ölçüde üstün",
+    "Kalanı beraberlik = algoritmanın zaferi (daha ucuz)",
+    "İkna edici bir istisna yok",
+    "Düşük geçerlilikli ortamlar: yüksek belirsizlik"
+   ]
+  },
+  {
+   "baslik": "Ashenfelter'in Bordeaux formülü",
+   "metin": "Princeton'lı ekonomist ve şarap meraklısı Orley Ashenfelter, iyi Bordeaux şaraplarının gelecekteki değerini üretildikleri yıl elde olan bilgiyle tahmin etmek istedi. Bu önemli bir soru, çünkü aynı bağdan on iki ay arayla şişelenmiş şarapların değeri 10 kat ya da daha fazla farklılaşabilir ve yatırımcılar şarabı, sanat eseri gibi değer kazanacağı beklentisiyle alır. Rekolte etkisinin yalnızca üzüm yetiştirme mevsimindeki hava koşullarından kaynaklandığı genel kabul görür: en iyi şaraplar yaz sıcak ve kuruyken, ıslak ilkbaharlar ise kaliteyi pek etkilemeden miktarı artırır. Ashenfelter bu bilgiyi üç hava özelliğine dayalı bir formüle dönüştürdü: yaz mevsimindeki ortalama sıcaklık, hasat zamanındaki yağış ve önceki kıştaki toplam yağış. Formül, genç şarapların o anki fiyatlarından çok daha isabetli olarak yıllar, hatta on yıllar sonrasının fiyatını tahmin eder; tahminleriyle gerçek fiyatlar arasındaki korelasyon .90'ın üzerindedir. Bu hem erken fiyatı belirleyen uzmanlara hem de fiyatların hava dahil tüm bilgiyi yansıtması gerektiğini söyleyen ekonomi teorisine meydan okur.",
+   "noktalar": [
+    "Aynı bağda 12 ay arayla değer farkı 10 katı aşabilir",
+    "Üç değişken: yaz ortalama sıcaklığı, hasat yağışı, önceki kış yağışı",
+    "Korelasyon .90'ın üzerinde",
+    "Genç şarabın güncel fiyatından daha isabetli",
+    "Etkin piyasa teorisine de meydan okur"
+   ]
+  },
+  {
+   "baslik": "Uzmanlar neden yeniliyor? 1: Karmaşıklık ve kırık bacak kuralı",
+   "metin": "Meehl'in şüphelendiği nedenlerden biri, uzmanların akıllıca davranmaya, kalıpların dışında düşünmeye ve tahminlerinde karmaşık özellik kombinasyonlarını hesaba katmaya çalışmasıdır. Karmaşıklık ara sıra işe yarayabilir, ama çoğu zaman geçerliliği düşürür; basit kombinasyonlar daha iyidir. Bazı çalışmalar, insan karar vericilerin kendilerine formülün önerdiği puan verildiğinde bile formülden kötü sonuç aldığını gösterdi. Vakayla ilgili ek bilgileri olduğu için formülü geçersiz kılabileceklerini düşünürler, ama çoğu zaman yanılırlar. Meehl'e göre formülün yerine yargıyı koymanın iyi bir fikir olduğu durumlar azdır. Ünlü düşünce deneyinde, birinin bu akşam sinemaya gidip gitmeyeceğini tahmin eden bir formül anlatır: o kişinin bugün bacağını kırdığı öğrenilirse formülü yok saymak doğrudur. “Kırık bacak kuralı” adı buradan gelir. Asıl nokta, kırık bacakların hem çok nadir hem de belirleyici olmasıdır.",
+   "noktalar": [
+    "Uzmanlar zekice ve karmaşık olmaya çalışır",
+    "Karmaşıklık çoğu zaman geçerliliği düşürür",
+    "Formül puanı verilse bile insanlar onu bozar",
+    "Kırık bacak kuralı: sadece nadir ve belirleyici bilgide formülü aş"
+   ]
+  },
+  {
+   "baslik": "Uzmanlar neden yeniliyor? 2: Tutarsızlık ve bağlam",
+   "metin": "İkinci neden, insanların karmaşık bilgiyi özetlerken düzeltilemez biçimde tutarsız olmasıdır. Aynı bilgiyi iki kez değerlendirmeleri istendiğinde sık sık farklı cevaplar verirler. Deneyimli radyologlar aynı göğüs röntgenini farklı zamanlarda gördüklerinde “normal” ya da “anormal” kararında %20 oranında kendileriyle çelişir. İç denetimlerin güvenilirliğini değerlendiren 101 bağımsız denetçide de benzer bir tutarsızlık görüldü. Denetçiler, patologlar, psikologlar ve yöneticilerin yargılarına dair 41 ayrı çalışmanın incelemesi, bir vaka birkaç dakika içinde yeniden değerlendirildiğinde bile bu tutarsızlığın tipik olduğunu gösteriyor. Güvenilmez yargılar hiçbir şeyin geçerli öngörücüsü olamaz. Kahneman'a göre bunun nedeni muhtemelen Sistem 1'in aşırı bağlam bağımlılığıdır: sıcak bir günde serin bir esinti sizi değerlendirdiğiniz şey hakkında biraz daha iyimser yapabilir; şartlı tahliye kurulundaki hâkimlerin yemek molaları arasında geçen süre bir mahkûmun tahliye şansını önemli ölçüde değiştirebilir. Formüller böyle sorunlar yaşamaz; aynı girdiye her zaman aynı cevabı verir.",
+   "noktalar": [
+    "Radyologlar aynı röntgende %20 kendileriyle çelişiyor",
+    "101 denetçi ve 41 çalışma: tutarsızlık tipik",
+    "Güvenilmez yargı geçerli olamaz",
+    "Sistem 1 bağlama aşırı duyarlı: esinti, yemek molası",
+    "Formül: aynı girdi, hep aynı çıktı"
+   ]
+  },
+  {
+   "baslik": "Son kararı formüle bırakmak",
+   "metin": "Araştırmalar şaşırtıcı bir sonuca işaret ediyor: tahmin isabetini en üst düzeye çıkarmak için, özellikle düşük geçerlilikli ortamlarda, son kararlar formüllere bırakılmalıdır. Örneğin tıp fakültesi kabullerinde son kararı çoğu zaman adayla görüşen öğretim üyeleri verir. Kanıtlar parçalı olsa da Kahneman sağlam bir tahminde bulunur: görüşmeyi yapanlar son kabul kararını da veriyorsa, mülakat yapmak seçim sürecinin isabetini muhtemelen düşürür. Görüşmeciler sezgilerine aşırı güvendiği için kişisel izlenimlerine fazla, diğer bilgi kaynaklarına az ağırlık verirler. Benzer şekilde genç şarabın kalitesini değerlendiren uzmanların işleri neredeyse kesin olarak kötüleştiren bir bilgi kaynağı vardır: şarabı tadabilirler. Üstelik hava koşullarının etkisini iyi bilseler bile bir formülün tutarlılığını koruyamazlar.",
+   "noktalar": [
+    "Düşük geçerlilikte son karar formüle bırakılmalı",
+    "Görüşmeci son kararı da veriyorsa mülakat isabeti düşürebilir",
+    "Kişisel izlenime fazla ağırlık verilir",
+    "Şarabı tatmak uzmanın tahminini kötüleştirir"
+   ]
+  },
+  {
+   "baslik": "Dawes: uygunsuz doğrusal modellerin sağlam güzelliği",
+   "metin": "Meehl'den sonraki en önemli gelişme Robyn Dawes'un ünlü makalesi “The Robust Beauty of Improper Linear Models in Decision Making”tir. Sosyal bilimlerde baskın uygulama, tahmin değişkenlerine çoklu regresyon algoritmasıyla ağırlık vermektir; bu yöntem eldeki örneklem için en uygun ağırlıklı formülü bulur. Ancak Dawes, karmaşık istatistiksel algoritmanın çok az değer kattığını ya da hiç katmadığını gözlemledi. Sonucu öngörmede bir miktar geçerliliği olan puanları seçip onları karşılaştırılabilir hâle getirmek (standart puan ya da sıralama kullanarak) ve eşit ağırlıkla birleştirmek, yeni vakaları tahmin etmede genellikle çoklu regresyon kadar isabetlidir. Daha yeni araştırmalar daha da ileri gitti: eşit ağırlıklı formüller örneklem tesadüflerinden etkilenmedikleri için çoğu zaman üstündür. Bunun pratik anlamı büyüktür: önceden istatistiksel araştırma yapmadan da faydalı algoritmalar geliştirilebilir. Dawes'un akılda kalan örneğinde evlilik istikrarı basit bir formülle iyi öngörülür: sevişme sıklığı eksi kavga sıklığı. Kitabın esprisiyle, sonucun negatif çıkmasını istemezsiniz.",
+   "noktalar": [
+    "Çoklu regresyon az değer katar",
+    "Geçerli değişkenleri standartlaştır, eşit ağırlıkla topla",
+    "Eşit ağırlık örneklem tesadüflerinden etkilenmez",
+    "Önceden istatistik araştırması gerekmez",
+    "Zarf arkasına yazılmış formül uzman yargısını geçer"
+   ]
+  },
+  {
+   "baslik": "Apgar skoru: hayat kurtaran basit bir kural",
+   "metin": "Bu yaklaşımın klasik bir uygulaması, yüz binlerce bebeğin hayatını kurtaran basit bir algoritmadır. Doğumdan sonraki birkaç dakika içinde normal nefes almayan bir bebeğin beyin hasarı ya da ölüm riski yüksektir. Anestezi uzmanı Virginia Apgar 1953'te devreye girene kadar doktorlar ve ebeler bebeğin sıkıntıda olup olmadığına klinik yargılarıyla karar veriyordu; kimi nefes sorunlarına, kimi bebeğin ne kadar çabuk ağladığına bakıyordu. Standart bir prosedür olmadığı için tehlike işaretleri sık sık gözden kaçıyor, pek çok yenidoğan ölüyordu. Bir kahvaltıda bir asistan hekim, yenidoğanın sistematik değerlendirmesinin nasıl yapılacağını sordu. Apgar beş değişken (kalp hızı, solunum, refleks, kas tonusu ve renk) ve her biri için belirtinin gücüne göre 0, 1 ya da 2 puan yazdı. Doğumdan bir dakika sonra yapılan bu değerlendirmede toplam 8 ve üstü alan bebek büyük olasılıkla iyi durumdadır; 4 ve altı alan bebeğin acil müdahaleye ihtiyacı vardır. Formül, bebek ölümlerinin azalmasına önemli katkı sağlamakla anılır ve bugün hâlâ her doğumhanede kullanılır. Atul Gawande'nin “A Checklist Manifesto” kitabı kontrol listelerinin ve basit kuralların erdemlerine dair başka örnekler sunar.",
+   "noktalar": [
+    "1953, Virginia Apgar",
+    "5 değişken: kalp hızı, solunum, refleks, kas tonusu, renk",
+    "Her biri 0–1–2 puan, doğumdan 1 dakika sonra",
+    "8 ve üstü: iyi durumda; 4 ve altı: acil müdahale",
+    "Ortak standart tehlike işaretlerinin kaçırılmasını önledi"
+   ]
+  }
+ ],
+ "puf": [
+  "İşe alım, tedarikçi seçimi ya da yatırım taraması gibi tekrarlanan kararlar için 4–6 maddelik basit bir puanlama tablosu hazırla.",
+  "Değişkenleri karmaşık ağırlıklarla uğraşmadan, karşılaştırılabilir hâle getirip eşit ağırlıkla topla; çoğu zaman yeterince iyidir.",
+  "Formülü bozmak istediğinde kendine sor: Bu gerçekten nadir ve belirleyici bir “kırık bacak” mı, yoksa bahane mi?",
+  "Aynı türden bir değerlendirmeyi farklı günlerde tekrarla; kendi tutarsızlığını görmek alçakgönüllülük kazandırır.",
+  "Önemli bir kararı aç, yorgun ya da çok iyi bir ruh hâlindeyken verme; Sistem 1 bağlama çok duyarlıdır.",
+  "Kontrol listesi kullan: Apgar örneği basit bir kuralın uzman dikkatinin kaçırdığını yakaladığını gösterir.",
+  "Yatırımda birkaç geçerli ölçütü (ör. değerleme, borçluluk, nakit akışı) eşit ağırlıklı bir tabloyla tarayıp sezgiyi sonradan ekle.",
+  "Biri “bu iş formüle sığmayacak kadar karmaşık” dediğinde, düşük geçerlilikli ortamlarda basit kuralların neredeyse her zaman uzmana denk ya da üstün çıktığını hatırla."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir kredi uzmanı, kendisine formülün önerdiği risk puanı verilmesine rağmen “müşteriyi tanıyorum” diyerek sık sık formülü geçersiz kılıyor.",
+   "soru": "Araştırmalara göre bu uygulamanın beklenen sonucu nedir?",
+   "secenekler": [
+    "Uzmanın ek bilgisi sayesinde isabet belirgin artar",
+    "Çoğu zaman formülden daha kötü sonuç alır",
+    "Formülün kendisi zamanla daha isabetli hâle gelir",
+    "Sonuçlar formülle tamamen aynı çıkar"
+   ],
+   "aciklama": "Çalışmalar, insan karar vericilerin formülün önerdiği puan kendilerine verildiğinde bile formülden kötü sonuç aldığını gösterir; ek bilgiyle formülü aşabileceklerini sanırlar ama çoğu zaman yanılırlar."
+  },
+  {
+   "durum": "Bir formül, bir müşterinin bu ay abonelik yenileyeceğini %90 olasılıkla öngörüyor. Ama müşterinin bugün şirketini kapattığını resmî kayıtlardan öğrendin.",
+   "soru": "Bu durumda formülü yok saymak hakkında ne söylenebilir?",
+   "secenekler": [
+    "Hiçbir durumda formül yok sayılmamalıdır",
+    "Formülün değişken ağırlıkları yeniden hesaplanmalıdır",
+    "Her ek bilgide formül yok sayılmalıdır",
+    "Haklıdır; bu nadir ve belirleyici bir bilgidir"
+   ],
+   "aciklama": "Meehl'in kırık bacak kuralı: çok nadir ve belirleyici bir bilgi geldiğinde formülü yok saymak doğrudur; asıl nokta bu tür bilgilerin ender olmasıdır."
+  },
+  {
+   "durum": "Şirketin her yıl bayilerine kredi limiti belirliyor. Yöneticiler bunun için kendi gözlemlerine dayanıyor; aynı bayi dosyasına farklı günlerde baktıklarında farklı limitler önerdikleri fark ediliyor.",
+   "soru": "Bu sorunun bölüme göre en iyi çözümü hangisidir?",
+   "secenekler": [
+    "Yöneticilere daha uzun inceleme süresi tanımak",
+    "Kararları yalnızca en kıdemli yöneticiye bırakmak",
+    "Aynı girdiye aynı cevabı veren basit bir formül",
+    "Bayilerle daha uzun yüz yüze görüşmeler yapmak"
+   ],
+   "aciklama": "İnsanlar karmaşık bilgiyi özetlerken tutarsızdır; formüller ise aynı girdiye her zaman aynı cevabı verir. Güvenilmez yargılar geçerli olamaz."
+  },
+  {
+   "durum": "Bir şarap yatırım fonu genç Bordeaux şarapları alacak. Ekipte ünlü bir tadımcı var; ayrıca yaz sıcaklığı ve yağış verilerine dayanan bir fiyat formülü de mevcut.",
+   "soru": "Bölüme göre fon gelecekteki fiyat tahmininde neye öncelik vermeli?",
+   "secenekler": [
+    "Hava verilerine dayanan formüle",
+    "Tadımcının şarabı tattıktan sonraki görüşüne",
+    "Şarabın bugünkü piyasa fiyatına",
+    "Bağ sahiplerinin rekolte beklentisine"
+   ],
+   "aciklama": "Ashenfelter'in formülü genç şarapların güncel fiyatlarından çok daha isabetlidir (korelasyon .90'ın üzerinde); şarabı tatmak ise uzmanın tahminini muhtemelen kötüleştirir."
+  },
+  {
+   "durum": "Bir yüksek lisans programı adayları test puanları, not ortalaması ve mülakatla değerlendiriyor. Son kararı da mülakatı yapan öğretim üyeleri, izlenimlerine göre veriyor.",
+   "soru": "Kahneman'ın tahminine göre bu düzenin olası etkisi nedir?",
+   "secenekler": [
+    "Mülakat, seçimin isabetini belirgin şekilde artırır",
+    "Test puanları zamanla tamamen önemsizleşir",
+    "Mülakat, seçimin isabetini muhtemelen düşürür",
+    "Adaylar arasındaki farklar daha net görünür"
+   ],
+   "aciklama": "Görüşmeciler sezgilerine aşırı güvendiği için kişisel izlenimlerine fazla, diğer bilgilere az ağırlık verir; son kararı da onlar veriyorsa isabet muhtemelen düşer."
+  },
+  {
+   "durum": "Analist ekibin, müşteri kaybını tahmin etmek için on değişkenli karmaşık bir regresyon modeli kurmak üzere aylar harcamayı planlıyor. Elinde zaten geçerli olduğu bilinen beş gösterge var.",
+   "soru": "Dawes'un bulgusuna göre en akılcı başlangıç nedir?",
+   "secenekler": [
+    "Modeli kurmadan önce en az beş yıllık veri toplamak",
+    "Göstergeleri uzmanların sezgisel ağırlıklarıyla birleştirmek",
+    "Kararı formül yerine deneyimli bir yöneticiye bırakmak",
+    "Beş göstergeyi standartlaştırıp eşit ağırlıkla toplamak"
+   ],
+   "aciklama": "Geçerli değişkenleri karşılaştırılabilir hâle getirip eşit ağırlıkla birleştirmek, çoğu zaman optimal regresyon kadar isabetlidir ve önceden istatistiksel araştırma gerektirmez."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Meehl'in incelediği tipik çalışmada formül hangi bilgileri kullandı?",
+   "secenekler": [
+    "Mülakat notları ve dört sayfalık kişisel beyan",
+    "Lise notları ve tek bir yetenek testi",
+    "Tüm testler ve 45 dakikalık mülakat",
+    "Aile geçmişi ve öğretmen görüşleri"
+   ],
+   "aciklama": "Danışmanlar çok daha fazla bilgiye sahipti; formül yalnızca lise notları ve bir yetenek testini kullanarak 14 danışmanın 11'ini geçti."
+  },
+  {
+   "soru": "Meehl'in çalışmasında formül kaç danışmandan daha isabetliydi?",
+   "secenekler": [
+    "14 danışmanın 3'ünden",
+    "14 danışmanın 7'sinden",
+    "14 danışmanın 11'inden",
+    "14 danışmanın hepsinden"
+   ],
+   "aciklama": "Formül, 14 danışmanın 11'inden daha isabetliydi."
+  },
+  {
+   "soru": "Yaklaşık 200 karşılaştırmanın kaçta kaçında algoritmalar anlamlı ölçüde daha isabetliydi?",
+   "secenekler": [
+    "Yaklaşık %30",
+    "%90'dan fazla",
+    "Yaklaşık %45",
+    "Yaklaşık %60"
+   ],
+   "aciklama": "Yaklaşık %60'ında algoritma anlamlı ölçüde üstündü; geri kalanı beraberlikti."
+  },
+  {
+   "soru": "Kahneman neden beraberliği algoritmaların zaferi sayar?",
+   "secenekler": [
+    "Kurallar uzmandan çok daha ucuz olduğu için",
+    "Beraberliklerde uzmanlar sonradan hata yaptığı için",
+    "Algoritmalar her zaman daha hızlı çalıştığı için",
+    "Beraberlik istatistiksel olarak anlamsız olduğu için"
+   ],
+   "aciklama": "İstatistiksel kurallar genellikle uzman yargısından çok daha az maliyetlidir; isabet eşitse kural kazanır."
+  },
+  {
+   "soru": "Ashenfelter'in formülü hangi üç değişkeni kullanır?",
+   "secenekler": [
+    "Bağın yaşı, üzüm türü ve hasat tarihi",
+    "Yaz sıcaklığı, hasat yağışı, önceki kış yağışı",
+    "Şarap uzmanlarının puanı, ilk fiyat ve rekolte miktarı",
+    "Toprak türü, rakım ve güneşlenme süresi"
+   ],
+   "aciklama": "Yaz mevsimi ortalama sıcaklığı, hasat zamanındaki yağış miktarı ve önceki kışın toplam yağışı."
+  },
+  {
+   "soru": "Ashenfelter'in tahminleriyle gerçek fiyatlar arasındaki korelasyon nedir?",
+   "secenekler": [
+    ".50 ile .60 arasında",
+    ".70 civarında",
+    ".90'ın üzerinde",
+    ".30 civarında"
+   ],
+   "aciklama": "Korelasyon .90'ın üzerindedir; formül genç şarapların güncel fiyatlarından çok daha isabetlidir."
+  },
+  {
+   "soru": "Kitaba göre en iyi Bordeaux şarapları hangi koşullarda üretilir?",
+   "secenekler": [
+    "Yaz serin ve yağışlıyken",
+    "İlkbahar kurak, yaz serin olduğunda",
+    "Hasat dönemi yağışlıyken",
+    "Yaz sıcak ve kuruyken"
+   ],
+   "aciklama": "En iyi şaraplar sıcak ve kuru yazlarda üretilir; ıslak ilkbahar kaliteyi pek etkilemeden miktarı artırır."
+  },
+  {
+   "soru": "“Kırık bacak kuralı”nın asıl mesajı nedir?",
+   "secenekler": [
+    "Sadece nadir ve belirleyici bilgide formülü aşmak",
+    "Her yeni bilgi geldiğinde formülü hemen güncellemek",
+    "Formüllerin sağlık kararlarında kullanılmaması",
+    "Uzmanın ek bilgisinin her zaman önce gelmesi"
+   ],
+   "aciklama": "Kırık bacaklar hem çok nadir hem de belirleyicidir; formülün yerine yargıyı koymak ancak böyle durumlarda iyi bir fikirdir."
+  },
+  {
+   "soru": "Deneyimli radyologlar aynı göğüs röntgenini farklı zamanlarda gördüklerinde yüzde kaç oranında kendileriyle çelişir?",
+   "secenekler": [
+    "%5",
+    "%20",
+    "Yaklaşık %50",
+    "%2"
+   ],
+   "aciklama": "“Normal” ya da “anormal” kararında %20 oranında kendileriyle çelişirler."
+  },
+  {
+   "soru": "Kahneman insan yargısındaki tutarsızlığın muhtemel nedenini neye bağlar?",
+   "secenekler": [
+    "Uzmanların yetersiz ve eski usul eğitimine",
+    "Kurumların kötü yönetimine",
+    "Sistem 1'in aşırı bağlam bağımlılığına",
+    "Verilerin eksik toplanmasına"
+   ],
+   "aciklama": "Fark edilmeyen uyaranlar (serin bir esinti, yemek molasına kalan süre) düşüncelerimizi ve kararlarımızı anlık olarak etkiler."
+  },
+  {
+   "soru": "Kahneman'a göre mülakatı yapan öğretim üyeleri son kabul kararını da verirse ne olması muhtemeldir?",
+   "secenekler": [
+    "Seçimin isabeti belirgin şekilde artar",
+    "Seçimin isabeti hiç değişmez",
+    "Kabul süreci daha adil hâle gelir",
+    "Seçimin isabeti muhtemelen düşer"
+   ],
+   "aciklama": "Görüşmeciler sezgilerine aşırı güvendiği için kişisel izlenime fazla, diğer bilgilere az ağırlık verir ve geçerlilik düşer."
+  },
+  {
+   "soru": "Kahneman'a göre genç şarabı değerlendiren uzmanların işini kötüleştiren bilgi kaynağı nedir?",
+   "secenekler": [
+    "Şarabı tadabilmeleri",
+    "Hava durumu verileri",
+    "Geçmiş fiyat listeleri",
+    "Bağ sahipleriyle görüşmeleri"
+   ],
+   "aciklama": "Şarabı tatmak, neredeyse kesin olarak tahminlerini iyileştirmek yerine kötüleştiren bir bilgi kaynağıdır."
+  },
+  {
+   "soru": "Robyn Dawes'un temel bulgusu nedir?",
+   "secenekler": [
+    "Çoklu regresyon her zaman en iyi sonucu verir",
+    "Eşit ağırlıklı formül çoğu kez yeter",
+    "Formüller yalnızca büyük veri setleriyle işe yarar",
+    "Uzmanlar doğru ağırlıkları sezgiyle bulur"
+   ],
+   "aciklama": "Geçerli değişkenleri standartlaştırıp eşit ağırlıkla birleştirmek, yeni vakalarda çoğu zaman çoklu regresyon kadar isabetlidir."
+  },
+  {
+   "soru": "Eşit ağırlıklı formüllerin bazen çoklu regresyondan üstün olmasının nedeni nedir?",
+   "secenekler": [
+    "Daha çok değişken kullanmaları",
+    "Uzmanların görüşünü de ağırlık olarak içermeleri",
+    "Örneklem tesadüflerinden etkilenmemeleri",
+    "Bilgisayarla hesaplanmaları"
+   ],
+   "aciklama": "Optimal ağırlıklar orijinal örneklemin tesadüflerine uyar; eşit ağırlıklar bundan etkilenmez."
+  },
+  {
+   "soru": "Dawes'un evlilik istikrarını öngören formülü nedir?",
+   "secenekler": [
+    "Birlikte geçirilen zaman artı ortak hobiler",
+    "Gelir düzeyi eksi borç miktarı",
+    "Tanışma süresi artı aile onayı",
+    "Sevişme sıklığı eksi kavga sıklığı"
+   ],
+   "aciklama": "Basit, eşit ağırlıklı bir formül: sevişme sıklığı eksi kavga sıklığı; sonucun negatif çıkmasını istemezsiniz."
+  },
+  {
+   "soru": "Apgar skorundaki beş değişken arasında hangisi yoktur?",
+   "secenekler": [
+    "Doğum ağırlığı",
+    "Kalp hızı",
+    "Kas tonusu",
+    "Renk (cilt rengi)"
+   ],
+   "aciklama": "Beş değişken: kalp hızı, solunum, refleks, kas tonusu ve renk. Doğum ağırlığı yoktur."
+  },
+  {
+   "soru": "Apgar skorunda acil müdahale ihtiyacını gösteren eşik hangisidir?",
+   "secenekler": [
+    "6 puan ve altı",
+    "4 puan ve altı",
+    "Yalnızca 0 puan",
+    "7 puan ve daha az"
+   ],
+   "aciklama": "8 ve üstü iyi durumu, 4 ve altı acil müdahale ihtiyacını gösterir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Klinik vs istatistiksel tahmin",
+   "arka": "Klinik: uzmanın öznel izlenimi. İstatistiksel: birkaç puanın bir kurala göre birleşimi."
+  },
+  {
+   "on": "Meehl'in “rahatsız edici küçük kitabı”",
+   "arka": "“Clinical vs. Statistical Prediction”: 20 çalışma; formül çoğu uzmanı geçti."
+  },
+  {
+   "on": "Danışmanlar vs formül",
+   "arka": "45 dk mülakat + tüm testlere rağmen danışmanlar; lise notu + tek testli formül 14 danışmanın 11'ini geçti."
+  },
+  {
+   "on": "~200 çalışmanın skoru",
+   "arka": "~%60 algoritma üstün, gerisi beraberlik (ucuz olduğu için algoritmanın zaferi); ikna edici istisna yok."
+  },
+  {
+   "on": "Düşük geçerlilikli ortam",
+   "arka": "Ciddi belirsizlik ve öngörülemezlik içeren alan; burada basit algoritma uzmana denk ya da üstün."
+  },
+  {
+   "on": "Ashenfelter formülü",
+   "arka": "Yaz ortalama sıcaklığı, hasat yağışı, önceki kış yağışı → Bordeaux fiyatı; korelasyon > .90."
+  },
+  {
+   "on": "Kırık bacak kuralı (broken-leg rule)",
+   "arka": "Formülü yalnızca çok nadir ve belirleyici bir bilgi geldiğinde aş."
+  },
+  {
+   "on": "Uzmanların formüle yenilmesinin 2 nedeni",
+   "arka": "1) Zekice ve karmaşık olmaya çalışmak. 2) Aynı bilgiyi değerlendirirken tutarsız olmak."
+  },
+  {
+   "on": "Radyolog tutarsızlığı",
+   "arka": "Aynı röntgende %20 oranında kendileriyle çelişirler."
+  },
+  {
+   "on": "Sistem 1'in bağlam bağımlılığı",
+   "arka": "Serin esinti iyimserlik verir; hâkimlerin yemek molalarına kalan süre tahliye şansını değiştirir."
+  },
+  {
+   "on": "Formülün tutarlılığı",
+   "arka": "Aynı girdiye her zaman aynı cevap; güvenilmez yargı geçerli olamaz."
+  },
+  {
+   "on": "Mülakat ve son karar",
+   "arka": "Görüşmeci son kararı da veriyorsa mülakat seçimin isabetini düşürebilir."
+  },
+  {
+   "on": "Dawes, “Improper Linear Models”",
+   "arka": "Eşit ağırlıklı, standartlaştırılmış değişkenler çoklu regresyon kadar iyi, hatta çoğu zaman üstün."
+  },
+  {
+   "on": "Zarf arkası algoritma",
+   "arka": "Önceden araştırma yapmadan, sağduyuyla kurulan basit formül çoğu zaman uzman yargısını geçer."
+  },
+  {
+   "on": "Apgar skoru",
+   "arka": "1953; kalp hızı, solunum, refleks, kas tonusu, renk; 0–1–2; ≥8 iyi, ≤4 acil müdahale."
+  }
+ ],
+ "gorsel_sorular": []
+}

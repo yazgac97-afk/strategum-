@@ -1,0 +1,582 @@
+{
+ "id": "dk22",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Çapalar",
+ "alt": "Masadaki her sayı tahminini çeker: çapalama etkisinin iki mekanizması, ölçümü ve savunması",
+ "ozet": "Kahneman, hileli bir çarkıfelekle başlayan deneylerden Alman hâkimlere kadar çapalama etkisini anlatıyor. Çapalama iki yoldan çalışır: Sistem 2’nin yetersiz ayarlaması ve Sistem 1’in hazırlama (priming) etkisi. Etki ölçülebilir, büyüktür ve uzmanları da kapsar; pazarlıkta ve kamu politikasında bilinçli olarak kullanılabilir.",
+ "dersler": [
+  {
+   "baslik": "Hileli çarkıfelek: anlamsız bir sayının gücü (Gandhi ve ev fiyatı)",
+   "metin": "Kahneman ve Amos, 0’dan 100’e kadar numaralı ama sadece 10 ya da 65’te duran bir çarkıfelek yaptırdılar. Oregon Üniversitesi öğrencilerinden çarkın gösterdiği sayıyı yazmalarını, sonra iki soruyu cevaplamalarını istediler: BM üyeleri arasında Afrika ülkelerinin yüzdesi bu sayıdan büyük mü küçük mü, ve en iyi tahmininiz nedir? Çarkın hiçbir bilgi vermediği açıktı, ama katılımcılar onu görmezden gelemedi: 10’u görenlerin ortalama tahmini %25, 65’i görenlerinki %45 oldu. Bu, çapalama etkisidir: bilinmeyen bir nicelik için önce belirli bir değeri düşünen insanların tahmini o sayıya yakın kalır. Yazara göre bu, deneysel psikolojinin en güvenilir ve sağlam bulgularından biridir. Bu deney, çapalamanın saçmalığını ilk kez gösteren çalışmaydı ve Science makalelerinin en bilinen bulgularından biri oldu. Etki her yerdedir: Gandhi öldüğünde 114 yaşından büyük müydü diye sorulursanız, soru 35 yaşını andığındakinden çok daha yüksek bir tahmin yaparsınız. Bir evin istenen fiyatı da, etkisine direnmeye kararlı olsanız bile, aynı evi daha değerli ya da daha değersiz gösterir. Kural: bir tahmin probleminde olası çözüm olarak düşünmeniz istenen her sayı bir çapalama etkisi yaratır.",
+   "noktalar": [
+    "Çark sadece 10 veya 65’te duruyordu",
+    "Soru: BM’deki Afrika ülkelerinin yüzdesi",
+    "Ortalama tahminler: 10 → %25, 65 → %45",
+    "Çapalama: tahmin, önce düşünülen sayıya yakın kalır",
+    "Gandhi 114 mü 35 mi? Liste fiyatı yüksekse ev daha değerli görünür",
+    "Düşünülen her sayı potansiyel çapadır"
+   ]
+  },
+  {
+   "baslik": "Mekanizma 1: ayarlama olarak çapalama (Sistem 2)",
+   "metin": "Amos “çapala ve ayarla” sezgisel yöntemini savunuyordu: bir sayıdan başlarsın, çok mu yüksek çok mu düşük diye bakarsın ve tahminini çapadan zihnen “uzaklaştırarak” ayarlarsın. Ayarlama genellikle erken biter, çünkü insanlar daha ileri gitmeleri gerektiğinden emin olmadıkları noktada dururlar. Bunun kanıtını yıllar sonra, Amos’la erken kariyerlerinde çalışmış Eldar Shafir ve Tom Gilovich öğrencileriyle birlikte buldu; yazar onlara Amos’un “entelektüel torunları” diyor. Kendiniz deneyin: cetvelsiz, sayfanın altından yukarı 2½ inçlik (yaklaşık 6,35 cm) bir çizgi çizin; sonra başka bir sayfada yukarıdan başlayıp alttan 2½ inç kalana kadar aşağı çizin. Büyük ihtimalle ilk çizgi daha kısa olur, çünkü belirsizlik bölgesinin başladığınız taraftaki kenarında durursunuz.",
+   "noktalar": [
+    "Çapala ve ayarla: çapadan başla, yönünü belirle, uzaklaş",
+    "Ayarlama erken biter: emin olmadığın yerde durursun",
+    "Kanıt: Shafir ve Gilovich (Amos’un “entelektüel torunları”)",
+    "2½ inçlik çizgi deneyi: başladığın kenarda durursun"
+   ]
+  },
+  {
+   "baslik": "Yetersiz ayarlama: otoyol çıkışı, yüksek müzik, Everest",
+   "metin": "Robyn Le Boeuf ve Shafir bu mekanizmanın günlük hayattaki örneklerini buldular. Otoyoldan şehir içine çıkınca, özellikle yanınızdakiyle sohbet ediyorsanız, fazla hızlı gitmeniz yetersiz ayarlamadır. Çok yüksek sesle müzik dinleyen iyi niyetli bir genç, ebeveyninin “makul bir ses” isteği üzerine sesi kısar ama yüksek çapadan yeterince uzaklaşamaz ve gerçek uzlaşma çabasının görmezden gelindiğini hisseder. Sürücü de genç de bilerek aşağı ayarlar, ikisi de yeterince ayarlayamaz. George Washington ne zaman başkan oldu ya da Everest’in tepesinde su kaç derecede kaynar diye düşündüğünüzde de önce bir çapa gelir: 1776’dan sonra ve 100°C’nin altında. Doğru yönü bilirsiniz, çapadan uzaklaşmak için gerekçe bulursunuz ve daha ileri gitmekten emin olmadığınız noktada, yani belirsizlik bölgesinin yakın kenarında durursunuz.",
+   "noktalar": [
+    "Otoyoldan çıkınca fazla hızlı sürmek (sohbet ederken daha çok)",
+    "Sesi kısan genç: yüksek çapadan yeterince inemez",
+    "Washington: 1776’dan sonra; Everest: 100°C’nin altı",
+    "Belirsizlik bölgesinin yakın kenarında durulur"
+   ]
+  },
+  {
+   "baslik": "Kafa sallamak, rakam ezberlemek, hafif sarhoşluk",
+   "metin": "Nick Epley ve Tom Gilovich ayarlamanın çapadan uzaklaşmak için bilinçli gerekçe arama çabası olduğunu gösterdiler. Çapayı duyunca reddeder gibi başını iki yana sallaması istenen kişiler çapadan daha çok uzaklaştı; başını onaylar gibi sallayanlarda çapalama güçlendi. Ayarlamanın emek isteyen bir işlem olduğunu da doğruladılar: zihinsel kaynakları tükenmiş insanlar, örneğin hafızaları rakamlarla yüklü olanlar ya da hafif sarhoş olanlar, daha az ayarlıyor yani çapaya daha yakın kalıyordu. Yazarın özeti: yetersiz ayarlama, zayıf ya da tembel bir Sistem 2’nin başarısızlığıdır. Böylece Amos en azından belirli bir yönde bilinçli ayarlama içeren çapalama vakalarında haklı çıktı.",
+   "noktalar": [
+    "Başını “hayır” diye sallayan çapadan daha çok uzaklaşır",
+    "Başını “evet” diye sallayan çapaya daha çok yapışır",
+    "Rakam yükü veya hafif sarhoşluk → daha az ayarlama",
+    "Yetersiz ayarlama = zayıf/tembel Sistem 2"
+   ]
+  },
+  {
+   "baslik": "Mekanizma 2: hazırlama (priming) olarak çapalama (Sistem 1)",
+   "metin": "Kahneman ayarlamanın bilinçli bir etkinlik olduğunu, oysa çoğu çapalama vakasında buna karşılık gelen bir öznel deneyim olmadığını düşünüyordu. “Gandhi öldüğünde 144 yaşından büyük müydü küçük mü?” sorusundan sonra tahmininizi 144’ten aşağı ayarlayarak yapmadınız, ama bu saçma yüksek sayı yine de tahmininizi etkiledi. Yazarın sezgisi çapalamanın bir telkin (suggestion) olduğuydu: “Sol bacağınızda hafif bir uyuşma hissediyor musunuz?” sorusu hep birkaç kişinin bacağının tuhaf hissettiğini söylemesine yol açar. Amos haklı olarak telkini de açıklayamadığımız için bunun pek bir şey açıklamadığını söyledi. Bugün bilmece çözülmüştür: telkin, uyumlu kanıtları seçici olarak çağıran bir hazırlama etkisidir. Gandhi’nin 144 yıl yaşadığına bir an bile inanmadınız, ama çağrışım makineniz çok yaşlı bir insan izlenimi üretti. Sistem 1 cümleleri doğru kılmaya çalışarak anlar ve çapanın gerçek sayı olduğu bir dünya kurmaya çalışır; bu, kitabın ilk kısmındaki çağrışımsal tutarlılığın bir görünümüdür.",
+   "noktalar": [
+    "Çoğu çapalamada bilinçli ayarlama deneyimi yoktur",
+    "Telkin: bir şeyi sadece akla getirerek hissettirmek (sol bacak uyuşması)",
+    "Telkin = uyumlu kanıtları seçici çağıran hazırlama etkisi",
+    "Sistem 1 çapanın doğru olduğu bir dünya kurar",
+    "İkisi de haklıydı: bir mekanizma Sistem 2’de, biri Sistem 1’de"
+   ]
+  },
+  {
+   "baslik": "Mussweiler ve Strack: yaz kelimeleri, kış kelimeleri, Mercedes ve Volkswagen",
+   "metin": "Alman psikologlar Thomas Mussweiler ve Fritz Strack çağrışımsal tutarlılığın çapalamadaki rolünü en ikna edici biçimde gösterdiler. Katılımcılara Almanya’nın yıllık ortalama sıcaklığının 20°C’den (68°F) ya da 5°C’den (40°F) yüksek mi düşük mü olduğu soruldu. Ardından kısa süre gösterilen kelimeleri tanımaları istendi. Yüksek çapa “güneş”, “plaj” gibi yaz kelimelerini, düşük çapa “don”, “kayak” gibi kış kelimelerini tanımayı kolaylaştırdı. Yüksek ve düşük sayılar hafızada farklı fikir kümelerini harekete geçirir, tahminler de bu yanlı fikir örneklerinden beslendiği için yanlı olur. Alman arabalarının ortalama fiyatı sorulduğunda da yüksek çapa lüks markaları (Mercedes, Audi), düşük çapa kitlesel markaları (Volkswagen) hazırladı. Telkin ve çapalama Sistem 1’in aynı otomatik işlemiyle açıklanır.",
+   "noktalar": [
+    "Almanya sıcaklığı: 20°C mi 5°C mi?",
+    "Yüksek çapa → yaz kelimeleri (güneş, plaj) daha kolay tanınır",
+    "Düşük çapa → kış kelimeleri (don, kayak)",
+    "Araba fiyatı: yüksek çapa Mercedes/Audi, düşük çapa Volkswagen",
+    "Sayılar hafızada farklı fikirleri seçici olarak harekete geçirir"
+   ]
+  },
+  {
+   "baslik": "Çapalama endeksi: sekoya ağacı ve emlakçılar",
+   "metin": "Çapalama, ölçülebilen nadir psikolojik etkilerden biridir. San Francisco Exploratorium ziyaretçilerine en uzun sekoya ağacının 1.200 feet’ten uzun mu kısa mı olduğu soruldu; diğer gruba düşük çapa olarak 180 feet verildi. Çapalar arasındaki fark 1.020 feet’ti. Ortalama tahminler 844 ve 282 feet oldu; fark 562 feet. Çapalama endeksi bu iki farkın oranıdır: 562/1.020 = %55. Çapayı köle gibi benimseyenler için endeks %100, onu tamamen görmezden gelenler için sıfır olur; %55 tipik bir değerdir. Gerçek dünyada da güçlüdür: satıştaki bir evi gezen ve istenen fiyatı içeren ayrıntılı bir dosya okuyan emlakçıların yarısı fiyatın çok üstünde, yarısı çok altında bir rakam gördü. Emlakçılar istenen fiyatı dikkate almadıklarını gururla söylediler ama çapalama etkisi %41’di. Gayrimenkul deneyimi olmayan işletme öğrencilerinde endeks %48’di. Tek fark, öğrencilerin etkilendiklerini kabul etmesi, profesyonellerin inkâr etmesiydi.",
+   "noktalar": [
+    "Sekoya: çapalar 1.200 ve 180 feet (fark 1.020)",
+    "Tahminler 844 ve 282 feet (fark 562) → endeks %55",
+    "Endeks %100 = çapayı aynen almak; %0 = tamamen yok saymak",
+    "Emlakçılar %41, işletme öğrencileri %48",
+    "Profesyoneller etkiyi inkâr etti, öğrenciler kabul etti"
+   ]
+  },
+  {
+   "baslik": "Paradaki çapalar: deniz kuşları, Marsilya, “hemen al” fiyatı",
+   "metin": "Exploratorium ziyaretçilerine petrol tankerlerinin Pasifik’teki çevre zararı anlatıldı ve “50.000 kıyı deniz kuşunu küçük petrol sızıntılarından kurtarmak” için yıllık ne kadar bağış yapacakları soruldu. Bu soru yoğunluk eşleştirmesi (intensity matching) ister: duygunun şiddetine denk düşen dolar miktarını bulmak. Çapa verilmeyenler ortalama 64 dolar dedi. “5 dolar öder miydiniz?” diye çapalananlar ortalama 20 dolar, oldukça abartılı 400 dolarla çapalananlar 143 dolar söyledi. Yüksek ve düşük çapa grupları arasındaki fark 123 dolardı; etki %30’un üzerindeydi, yani ilk talebi 100 dolar artırmak ortalama bağış isteğinde 30 dolar getiriyordu. Yoğun kirliliğe maruz Marsilya bölgesinde, daha temiz bir bölgede yaşamak için kabul edilecek yaşam maliyeti artışı sorulduğunda etki %50’nin üzerindeydi. Aynı ürünün farklı “hemen al” fiyatlarıyla satıldığı çevrimiçi ticarette ve sanat müzayedelerindeki “tahmini değer”de de çapalama görülür; tahmini değer ilk teklifi etkiler.",
+   "noktalar": [
+    "Çapasız: 64$; 5$ çapa: 20$; 400$ çapa: 143$",
+    "Fark 123$; etki %30’un üzerinde (100$ → 30$)",
+    "Yoğunluk eşleştirmesi: duyguya denk düşen tutarı bulmak",
+    "Marsilya kirlilik çalışması: etki %50’nin üzerinde",
+    "“Hemen al” fiyatları ve müzayede tahmini değeri de çapadır"
+   ]
+  },
+  {
+   "baslik": "Rastgele çapalar da işe yarar: zar atan hâkimler",
+   "metin": "Bazen çapaya tutunmak makul görünebilir: Kaliforniya ağaçları hakkında hiçbir şey bilmiyorsanız, 1.200 feet sorusunu gerçeği bilen birinin hazırladığını düşünüp sayıyı ipucu sayabilirsiniz. Ama çapalama araştırmasının temel bulgusu, açıkça rastgele olan çapaların bilgi taşıyabilecek çapalar kadar etkili olabildiğidir. Çarkıfelekli BM deneyinde endeks %44’tü. Sosyal güvenlik numarasının son haneleri çapa olarak kullanıldığında da (ör. şehirdeki doktor sayısını tahmin ederken) benzer büyüklükte etkiler görüldü. Daha rahatsız edici bir deneyde, ortalama on beş yıldan fazla deneyimi olan Alman hâkimler mağazadan hırsızlık yapan bir kadının dosyasını okudu, sonra hep 3 ya da 9 gelecek şekilde hileli zarlar attı. Zarı 9 gelenler ortalama 8 ay, 3 gelenler 5 ay hapis verdi; çapalama etkisi %50’ydi. Sonuç açık: çapalar, insanlar onları bilgilendirici sandığı için etkili değildir.",
+   "noktalar": [
+    "Bilgi taşıyabilecek çapa “saman çöpü” olabilir ama şart değil",
+    "Çarkıfelek deneyi: endeks %44",
+    "Sosyal güvenlik numarası son haneleri de çapa olur",
+    "Hâkimler (15+ yıl): zar 9 → 8 ay, zar 3 → 5 ay; etki %50",
+    "Çapalar bilgi sanıldıkları için değil, otomatik olarak etkiler"
+   ]
+  },
+  {
+   "baslik": "Çapanın kullanımı ve kötüye kullanımı: çorba kutuları ve pazarlık",
+   "metin": "Iowa’nın Sioux City kentinde süpermarket müşterileri Campbell çorbasında yaklaşık %10 indirimle karşılaştı. Bazı günler rafta “kişi başı en fazla 12”, bazı günler “sınır yok” yazıyordu. Sınır varken müşteriler ortalama 7 kutu aldı; bu, sınır yokken aldıklarının iki katıydı. Tek açıklama çapalama değildir; sınır, ürünün kapış kapış gittiğini ve stok yapmak gerektiğini de ima eder. Ama 12 sayısının olası bir alım miktarı olarak anılması, rulet çarkından çıkmış olsa bile çapalama yaratırdı. Aynı strateji ev pazarlığında satıcının liste fiyatını koyarak ilk hamleyi yapmasında görülür; fiyatın tek konu olduğu pazarlıklarda ilk hamle avantajdır. Kahneman’ın müzakere öğrencilerine tavsiyesi: karşı taraf fahiş bir teklif yaparsa aynı derecede fahiş bir karşı teklifle cevap vermeyin; aradaki uçurum sonra kapanmaz. Bunun yerine tepki gösterin, masadan kalkın ya da kalkmakla tehdit edin ve o rakam masadayken müzakereye devam etmeyeceğinizi hem kendinize hem karşı tarafa netleştirin.",
+   "noktalar": [
+    "Keyfi tayınlama: “en fazla 12” → ortalama 7 kutu (iki kat)",
+    "Sınırın bir de “ürün tükeniyor” aciliyeti etkisi var",
+    "Tek konulu pazarlıkta ilk hamle avantajdır",
+    "Fahiş teklife fahiş karşı teklifle cevap verme",
+    "Tepki göster / masadan kalk; o rakamla devam etmeyeceğini netleştir"
+   ]
+  },
+  {
+   "baslik": "Çapaya karşı savunma ve tazminat tavanı paradoksu",
+   "metin": "Adam Galinsky ve Thomas Mussweiler müzakerede çapaya direnmenin daha incelikli yollarını önerdi: dikkatini odaklayıp hafızanda çapaya karşı argümanlar aramak. Sistem 2’yi harekete geçirme talimatı işe yaradı. Örneğin ikinci hamleyi yapan taraf, rakibin kabul edeceği asgari teklife ya da anlaşma olmazsa rakibin katlanacağı maliyetlere odaklandığında çapalama azaldı ya da yok oldu. Genel olarak bilerek “tersini düşünmek”, bu etkiyi doğuran yanlı düşünce toplamayı etkisizleştirdiği için iyi bir savunma olabilir. Kamu politikası örneği: hastaneler ve kimya şirketleri gibi sık dava edilen işletmeler kişisel yaralanma tazminatlarına tavan konmasını ister. Ama tazminatlara 1 milyon dolarlık tavan konduğunu düşünün: daha büyük tazminatlar ortadan kalkar, fakat çapa aksi hâlde çok daha küçük olacak birçok tazminatı yukarı çeker. Yazara göre bu kural büyük olasılıkla ciddi kusurlulara ve büyük firmalara küçüklerden çok daha fazla yarar sağlar.",
+   "noktalar": [
+    "Çapaya karşı argüman ara: Sistem 2’yi devreye sok",
+    "Karşı tarafın kabul edeceği asgari teklife odaklan",
+    "Anlaşmazlığın karşı tarafa maliyetine odaklan",
+    "“Tersini düşünmek” iyi bir savunmadır",
+    "1 milyon $ tavan: küçük tazminatları yukarı çekebilir"
+   ]
+  },
+  {
+   "baslik": "Çapalama ve iki sistem; “Çapalar üzerine konuşurken”",
+   "metin": "Çapalama, sonunda Sistem 2’nin tamamladığı yargı ve seçim görevlerinde incelenir. Ama Sistem 2, Sistem 1’in otomatik ve istemsiz biçimde hafızadan getirdiği verilerle çalışır; bu yüzden bazı bilgileri getirmeyi kolaylaştıran çapaların etkisine açıktır, üstelik bu etki üzerinde ne kontrolü ne bilgisi vardır. Saçma çapalara (Gandhi 144) maruz kalanlar etkilenmediklerini kendinden emin biçimde söyler ve yanılırlar. WYSIATI gereği, yaralı bir dağcının kahramanca kurtarılması hikâyesi haber de olsa film özeti de olsa çağrışım hafızasına benzer etki yapar; rastgele çapa bunun uç örneğidir. Hazırlama araştırmalarının ana dersi de buydu: düşünce ve davranışlarımız anlık çevreden bildiğimizden çok daha fazla etkilenir. Pek çok insan bu sonuçlara inanmaz, çünkü öznel deneyime uymaz; bazıları da özerklik ve irade duygusunu tehdit ettiği için rahatsız olur: alakasız bir bilgisayardaki ekran koruyucunun içeriği, farkında olmadan yabancılara yardım etme isteğinizi etkileyebiliyorsa ne kadar özgürsünüz? Çapalama da benzer biçimde tehdit edicidir. Çapayı her zaman fark edersiniz ama onun düşüncenizi nasıl yönlendirdiğini bilemezsiniz, çünkü çapa farklı olsaydı nasıl düşüneceğinizi hayal edemezsiniz. Yazarın tavsiyesi: masadaki her sayının sizi çapaladığını varsayın ve risk yüksekse Sistem 2’yi seferber edin. Bölüm sonu cümleleri: satın alacağımız firmanın gelir beklentisini kenara koyalım; planlar en iyi senaryodur, planın nasıl ters gidebileceğini düşünmek çapadan kurtarır; müzakerede amacımız onları bu sayıya çapalamak; davalı avukatları gülünç derecede düşük bir tazminat rakamı anarak hâkimi buna çapaladı.",
+   "noktalar": [
+    "Sistem 2, Sistem 1’in getirdiği verilerle çalışır; etkiyi göremez",
+    "Çapayı görürüz ama yönlendirmesini göremeyiz",
+    "Masadaki her sayı seni çapaladı say; risk yüksekse Sistem 2’yi çağır",
+    "“Hedef şirketin gelir planını kenara koyalım”",
+    "“Planlar en iyi senaryodur; nasıl ters gidebileceğini düşünelim”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir şirketin kendi gelir projeksiyonunu ya da iş planını okumadan önce kendi tahminini yaz; sonra karşılaştır.",
+  "Analist hedef fiyatı, halka arz fiyat aralığı veya “eski zirve” gibi sayıların seni çapaladığını varsay ve bağımsız bir değerleme yap.",
+  "Pazarlıkta fiyat tek konuysa ilk teklifi sen yap; ilk rakam masadaki çapa olur.",
+  "Karşı taraf fahiş bir rakamla açarsa fahiş bir karşı teklif verme; o rakamla görüşmeye devam etmeyeceğini net biçimde söyle.",
+  "Çapaya karşı “tersini düşün”: rakamın neden yanlış olabileceğine dair gerekçeleri bilinçli olarak sırala.",
+  "Müzakerede karşı tarafın kabul edeceği asgari teklife ve anlaşma olmazsa onun katlanacağı maliyetlere odaklan.",
+  "Plan ve bütçeleri en iyi senaryo kabul et; tahmin yaparken planın nasıl ters gidebileceğini ayrıca düşün.",
+  "Yorgunken, aklın başka işle meşgulken ya da hafif alkollüyken önemli rakam kararları verme; ayarlama zayıflar.",
+  "“Kişi başı en fazla X adet” gibi sınırlar gördüğünde alacağın miktarı önceden belirle.",
+  "İndirimli fiyatı değerlendirirken “eski fiyat”ı değil, ürünün sana gerçek değerini sor.",
+  "Bir sayıyı reddediyorsan bunu içinden de net yap; araştırmaya göre “hayır” tavrı çapadan uzaklaşmayı artırıyor.",
+  "Önemli kararlarda “bu sayı hiç söylenmeseydi ne derdim?” sorusunu yazılı olarak cevapla.",
+  "Uzman olmak seni korumaz: emlakçılar etkiyi inkâr etti ama %41 çapalandı; kendine de aynı şüpheyle bak."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir şirketi satın almayı değerlendiriyorsunuz. Hedef şirket, gelecek üç yıl için çok iddialı bir gelir planı göndermiş ve ekibiniz değerlemeyi doğrudan bu rakamlardan başlatmak istiyor.",
+   "soru": "Bölümdeki tavsiyeye en uygun yaklaşım hangisi?",
+   "secenekler": [
+    "Planı temel alıp sadece küçük bir iskonto uygulamak",
+    "Plandaki rakamları kenara koyup bağımsız tahmin yapmak",
+    "Planı daha da yükselterek rekabette rakiplerin önüne geçmek",
+    "Planın rakamlarını sektör ortalamasıyla birleştirip ortalamak"
+   ],
+   "aciklama": "Bölüm sonundaki cümle: hedef şirketin beklediği gelir rakamı düşüncemizi etkilememeli, kenara koyalım. Küçük bir iskonto uygulamak yetersiz ayarlamanın tam örneğidir."
+  },
+  {
+   "durum": "Bir pazarda satıcı, değeri yaklaşık 2.000 TL olduğunu düşündüğünüz bir halı için 15.000 TL istiyor.",
+   "soru": "Kahneman’ın müzakere öğrencilerine verdiği tavsiyeye göre ne yapmalısınız?",
+   "secenekler": [
+    "Aynı derecede uç bir rakamla, örneğin 500 TL ile karşılık vermek",
+    "15.000’den başlayıp yavaş yavaş inmesi için pazarlık etmek",
+    "Bu rakamla görüşmeyeceğinizi net söyleyip gerekirse kalkmak",
+    "İki rakamın ortası olan 7.750 TL’yi hemen teklif etmek"
+   ],
+   "aciklama": "Fahiş teklife fahiş karşı teklif aradaki uçurumu kapanmaz hale getirir. Yazar tepki göstermeyi, kalkmayı ya da kalkmakla tehdit etmeyi ve o rakam masadayken devam etmeyeceğinizi netleştirmeyi öneriyor. Ortayı bulmak da çapaya teslim olmaktır."
+  },
+  {
+   "durum": "Bir yatırımcı, aylar önce 120 TL’den aldığı hissenin bugün 60 TL olduğunu, “en azından 120’ye dönünce satarım” diyerek bekliyor.",
+   "soru": "Bölüm açısından buradaki sorun ne?",
+   "secenekler": [
+    "Alış fiyatı, değer hakkındaki yargıyı çapalıyor",
+    "Hisse mutlaka 120 TL’ye dönecektir, beklemesi doğru",
+    "Satış kararı tamamen şirketin temettüsüne bağlıdır",
+    "Uzun vadeli yatırımcı fiyatı hiç takip etmemelidir"
+   ],
+   "aciklama": "Masadaki her sayı bir çapadır; alış fiyatı da şirketin bugünkü değerine dair tahmini kendine çeker. Bölümün tavsiyesi bu sayının etkilediğini varsayıp yargıyı bağımsız yeniden kurmaktır."
+  },
+  {
+   "durum": "Bir arkadaşın kirada oturduğu evi satın almak istiyor. Ev sahibi “Bu sitede evler 9 milyondan aşağı gitmiyor” diyerek konuşmayı açtı. Arkadaşın ikinci hamleyi yapacak.",
+   "soru": "Galinsky ve Mussweiler’in önerisine en yakın strateji hangisi?",
+   "secenekler": [
+    "Ev sahibinin söylediği rakama hemen yakın bir teklif vermek",
+    "Satışın olmamasının ev sahibine maliyetine odaklanmak",
+    "Rakamı duymamış gibi yapıp konuyu tamamen değiştirmek",
+    "Komşulara sorup aynı rakamı onaylatmaya çalışmak"
+   ],
+   "aciklama": "Araştırmaya göre ikinci hamleyi yapan taraf, rakibin kabul edeceği asgari teklife ya da anlaşma olmamasının rakibe maliyetine odaklanınca çapalama azalıyor veya yok oluyor."
+  },
+  {
+   "durum": "Proje ekibi, yönetime sunulacak tamamlanma tahminini hazırlarken başlangıçtaki iyimser planı baz alıp “biraz pay ekleyelim” diyor.",
+   "soru": "Bölümdeki “konuşurken” cümlelerinden hangisi bu duruma uyar?",
+   "secenekler": [
+    "“Planı aşabilmek için ekibe şimdiden daha fazla baskı yapalım.”",
+    "“Plan tutarsa prim verelim, tutmazsa da ceza keselim.”",
+    "“Planı açıklamadan önce rakiplerin hamlesini bekleyelim.”",
+    "“Planlar en iyi senaryodur; ters gidebilecekleri düşünelim.”"
+   ],
+   "aciklama": "Kitaptaki cümle: Planlar en iyi senaryolardır; gerçek sonuçları tahmin ederken planlara çapalanmayalım; planın nasıl ters gidebileceğini düşünmek bunun bir yoludur."
+  },
+  {
+   "durum": "Bir e-ticaret sitesi aynı kulaklığı bir hafta “hemen al: 4.000 TL, şimdi 2.500 TL”, ertesi hafta sadece “2.500 TL” diye sunuyor.",
+   "soru": "Bölüme göre ilk sunumun etkisini en iyi ne açıklar?",
+   "secenekler": [
+    "4.000 TL, ürünün değeri hakkındaki tahmini yukarı çeker",
+    "Müşteriler indirimli ürünleri neredeyse her zaman kalitesiz bulur",
+    "Fiyat gösterimi yalnızca deneyimsiz müşterileri etkiler",
+    "Yüksek rakam görülünce müşteri satın almaktan vazgeçer"
+   ],
+   "aciklama": "Kitap çevrimiçi ticarette farklı “hemen al” fiyatlarının çapa etkisi yarattığını söylüyor. Uzmanların da etkilendiğini emlakçı deneyi gösterir."
+  },
+  {
+   "durum": "Bir hukuk bürosunda çalışıyorsunuz. Karşı tarafın avukatları duruşmada önemsiz bir emsale atıfla gülünç derecede düşük bir tazminat rakamı andılar ve hâkimin kararı bu rakama yakın çıktı.",
+   "soru": "Bu olayı bölümle en iyi hangi ifade açıklar?",
+   "secenekler": [
+    "Hâkim emsali hukuken bağlayıcı bulduğu için uydu",
+    "Düşük rakam ciddiye alınmasa bile hâkimi çapaladı",
+    "Hâkimler deneyimli olduğu için bu etki rastlantıdır",
+    "Rakam bilgilendirici olduğu için hâkim onu kullandı"
+   ],
+   "aciklama": "Bölüm sonundaki örnek cümle tam olarak budur. Alman hâkimlerin zar deneyi, deneyimin rastgele çapalara karşı korumadığını gösterir; çapalar bilgilendirici sanıldıkları için etkili değildir."
+  },
+  {
+   "durum": "Bir hayır kurumu bağış formuna seçenek olarak “100 TL / 250 TL / 500 TL / Diğer” yazıyor. Siz önceden 50 TL vermeyi düşünüyordunuz.",
+   "soru": "Bölümdeki deneylere göre ne olması beklenir?",
+   "secenekler": [
+    "Seçenekler kararınızı hiç etkilemez, çünkü niyetiniz belliydi",
+    "Formdaki rakamlar, bağış niyetinizi yukarı doğru çekebilir",
+    "Yüksek rakamlar bağış yapma isteğinizi tamamen yok eder",
+    "Sadece çevre konularındaki bağışlarda böyle bir etki olur"
+   ],
+   "aciklama": "Deniz kuşu deneyinde 5 dolarlık çapa ortalamayı 20 dolara indirdi, 400 dolarlık çapa 143 dolara çıkardı. Bağış isteği tutarlar çapalara çok duyarlıdır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Hileli çarkıfelek deneyinde çark hangi sayılarda duruyordu?",
+   "secenekler": [
+    "5 ve 50",
+    "10 ve 65",
+    "20 ve 80",
+    "15 ve 100"
+   ],
+   "aciklama": "Çark 0-100 arası numaralıydı ama sadece 10 ya da 65’te duracak şekilde yapılmıştı."
+  },
+  {
+   "soru": "Çarkıfelek deneyinde 10 ve 65 görenlerin BM’deki Afrika ülkeleri oranı için ortalama tahminleri neydi?",
+   "secenekler": [
+    "%15 ve %55",
+    "%20 ve %50",
+    "%25 ve %45",
+    "%30 ve %40"
+   ],
+   "aciklama": "10’u görenler ortalama %25, 65’i görenler %45 tahmin etti."
+  },
+  {
+   "soru": "Kitaba göre çapalamanın iki mekanizması hangileridir?",
+   "secenekler": [
+    "Sistem 1’de bilinçli ayarlama, Sistem 2’de hazırlama",
+    "İkisi de Sistem 2’de: ayarlama ve bilinçli hesaplama",
+    "Sistem 2’de ayarlama, Sistem 1’de hazırlama etkisi",
+    "İkisi de Sistem 1’de: telkin ve anlık duygu tepkisi"
+   ],
+   "aciklama": "Bilinçli ayarlama Sistem 2’nin, hazırlama (priming) yoluyla çapalama Sistem 1’in işidir. Amos da Kahneman da haklı çıktı."
+  },
+  {
+   "soru": "Yetersiz ayarlamada insanlar neden erken durur?",
+   "secenekler": [
+    "Daha ileri gitmeleri gerektiğinden artık emin olmadıkları için",
+    "Doğru cevabı bildikleri hâlde açıkça söylemekten çekindikleri için",
+    "Çapanın doğru olduğuna bilinçli olarak inandıkları için",
+    "Ayarlamanın yönünü hiçbir zaman kestiremedikleri için"
+   ],
+   "aciklama": "Ayarlama, belirsizlik bölgesinin yakın kenarında, daha ileri gitmekten emin olunmayan noktada biter."
+  },
+  {
+   "soru": "2½ inçlik çizgi alıştırmasında genellikle ne olur?",
+   "secenekler": [
+    "Yukarıdan aşağı çizilen çizgi daha kısa kalır",
+    "Aşağıdan yukarı çizilen çizgi daha kısa olur",
+    "İki çizgi de neredeyse tam olarak 2½ inç çıkar",
+    "İki çizgi de belirgin şekilde uzun çıkar"
+   ],
+   "aciklama": "Sayfanın altından başlayınca belirsizlik bölgesinin alt kenarında, üstten başlayınca üst kenarında durursunuz; bu yüzden ilk tahmin genellikle daha kısadır."
+  },
+  {
+   "soru": "Epley ve Gilovich’in deneyinde çapayı duyunca başını onaylar gibi sallayanlarda ne oldu?",
+   "secenekler": [
+    "Çapadan çok daha fazla uzaklaştılar",
+    "Çapalama etkisi tamamen ortadan kalktı",
+    "Tahminleri rastgele dağılmaya başladı",
+    "Çapalama etkisi daha da güçlendi"
+   ],
+   "aciklama": "Başını “evet” der gibi sallayanlarda çapalama arttı; “hayır” der gibi sallayanlar çapadan daha çok uzaklaştı."
+  },
+  {
+   "soru": "Hangi durumda insanlar daha az ayarlama yapar (çapaya daha yakın kalır)?",
+   "secenekler": [
+    "Hafızaları rakam dizileriyle yüklüyken",
+    "Konunun gerçek uzmanı olduklarında",
+    "Çapanın rastgele olduğunu bildiklerinde",
+    "Para ödülü vaat edildiği zamanlarda"
+   ],
+   "aciklama": "Zihinsel kaynakları tükenmiş olanlar (rakam yükü, hafif sarhoşluk) daha az ayarlar; yetersiz ayarlama zayıf ya da tembel Sistem 2’nin başarısızlığıdır."
+  },
+  {
+   "soru": "Mussweiler ve Strack’ın deneyinde yüksek sıcaklık çapası (20°C) ne yaptı?",
+   "secenekler": [
+    "Kış kelimelerini tanımayı kolaylaştırdı",
+    "Sadece tahmini etkiledi, kelimeleri etkilemedi",
+    "Kelime tanıma hızını genel olarak düşürdü",
+    "Yaz kelimelerini tanımayı kolaylaştırdı"
+   ],
+   "aciklama": "Yüksek çapa güneş, plaj gibi yaz kelimelerini; düşük çapa don, kayak gibi kış kelimelerini tanımayı kolaylaştırdı."
+  },
+  {
+   "soru": "Kahneman’ın çapalama için ilk sezgisi hangi kavramdı?",
+   "secenekler": [
+    "Kayıptan kaçınma etkisi",
+    "Telkin (suggestion)",
+    "Bilişsel uyumsuzluk",
+    "Sosyal kanıt etkisi"
+   ],
+   "aciklama": "Yazar çapalamanın bir telkin örneği olduğunu sezmişti; bugün telkinin uyumlu kanıtları seçici olarak çağıran bir hazırlama etkisi olduğu biliniyor."
+  },
+  {
+   "soru": "Sekoya deneyinde çapalama endeksi nasıl hesaplandı?",
+   "secenekler": [
+    "562 / 1.020 = %55",
+    "282 / 180 = %157",
+    "844 / 1.200 = %70",
+    "1.020 / 1.380 = %74"
+   ],
+   "aciklama": "Tahminler arası fark (844−282=562) çapalar arası farka (1.200−180=1.020) bölünür: %55."
+  },
+  {
+   "soru": "Çapalama endeksi %100 olsaydı bu ne anlama gelirdi?",
+   "secenekler": [
+    "İnsanlar çapayı tamamen görmezden gelmeyi başarıyor",
+    "Yüksek ve düşük çapa aynı sonucu veriyor",
+    "Çapa, doğru cevaba tam olarak eşit çıkıyor",
+    "İnsanlar çapayı aynen tahmin olarak benimsiyor"
+   ],
+   "aciklama": "%100, çapayı köle gibi benimseyenleri; sıfır, onu tamamen yok sayabilenleri gösterir."
+  },
+  {
+   "soru": "Emlakçı deneyinde profesyoneller ile işletme öğrencileri arasındaki tek fark neydi?",
+   "secenekler": [
+    "Öğrenciler etkiyi kabul etti, uzmanlar inkâr etti",
+    "Profesyonellerin endeksi öğrencilerinkinden çok düşüktü",
+    "Profesyoneller liste fiyatını hiçbir zaman görmedi",
+    "Öğrenciler evi hiç gezmeden yalnızca dosyadan tahmin yaptı"
+   ],
+   "aciklama": "Endeksler %41 (emlakçı) ve %48 (öğrenci) ile birbirine yakındı; fark, kabul ve inkârdaydı."
+  },
+  {
+   "soru": "Emlakçıların çapalama endeksi kaçtı?",
+   "secenekler": [
+    "%21",
+    "%33",
+    "%41",
+    "%55"
+   ],
+   "aciklama": "Emlakçılar liste fiyatından etkilenmediklerini söylese de etki %41’di."
+  },
+  {
+   "soru": "Deniz kuşu bağış deneyinde 400 dolarlık çapa verilen grubun ortalama bağış isteği neydi?",
+   "secenekler": [
+    "64 dolar",
+    "100 dolar",
+    "143 dolar",
+    "200 dolar"
+   ],
+   "aciklama": "Çapasız 64$, 5$ çapayla 20$, 400$ çapayla 143$."
+  },
+  {
+   "soru": "Deniz kuşu deneyinde etki “%30’un üzerinde” deniyor. Bu pratikte ne demek?",
+   "secenekler": [
+    "Bağışçıların yaklaşık %30’u çapa rakamını aynen yazdı",
+    "Çapasız gruba göre bağışlar ortalama %30 düştü",
+    "Çapa verilen grupların %30’u bağıştan vazgeçti",
+    "İlk talebi 100$ artırmak ortalamayı ~30$ artırdı"
+   ],
+   "aciklama": "Yüksek ve düşük çapa grupları arasındaki fark 123$’dı; ilk talepteki 100$’lık artış ortalama 30$ getiriyordu."
+  },
+  {
+   "soru": "Alman hâkimlerle yapılan zar deneyinde zarı 9 gelen hâkimler ortalama kaç ay hapis verdi?",
+   "secenekler": [
+    "8 ay",
+    "6 ay",
+    "5 ay",
+    "9 ay"
+   ],
+   "aciklama": "Zarı 9 gelenler ortalama 8 ay, 3 gelenler 5 ay verdi; etki %50’ydi."
+  },
+  {
+   "soru": "Çapalama araştırmasının temel bulgularından biri hangisidir?",
+   "secenekler": [
+    "Sadece bilgi taşıyan çapalar tahmini etkiler",
+    "Açıkça rastgele çapalar da benzer güçte etkiler",
+    "Uzmanlar rastgele çapalardan hiç etkilenmez",
+    "Çapanın etkisi yalnızca laboratuvar ortamında görülür"
+   ],
+   "aciklama": "Çarkıfelek (%44) ve sosyal güvenlik numarası örnekleri, çapaların bilgilendirici sanıldıkları için etkili olmadığını gösterir."
+  },
+  {
+   "soru": "Sioux City’deki Campbell çorbası promosyonunda “kişi başı en fazla 12” yazısı varken ne oldu?",
+   "secenekler": [
+    "Ortalama 7 kutu alındı, sınırsız günlerin iki katı",
+    "Satışlar sınırsız günlere göre yarı yarıya azaldı",
+    "Müşterilerin çoğu sınır olan tam 12 kutuyu aldı",
+    "Sınırlı ve sınırsız günler arasında hiçbir fark görülmedi"
+   ],
+   "aciklama": "Sınır varken ortalama 7 kutu alındı; bu, sınır olmadığı günlerin iki katıydı."
+  },
+  {
+   "soru": "Galinsky ve Mussweiler müzakerede çapaya karşı ne önerdi?",
+   "secenekler": [
+    "Karşı tarafın rakamını aynen kabul edip görüşmeyi hızla bitirmek",
+    "Müzakereyi her zaman ve yalnızca yazılı ortamda yürütmek",
+    "Hiç rakam konuşmadan yalnızca duygulara hitap etmek",
+    "Hafızada çapaya karşı argüman arayarak Sistem 2’yi çalıştırmak"
+   ],
+   "aciklama": "Çapaya karşı argüman aramak, rakibin kabul edeceği asgari teklife ya da anlaşmazlığın ona maliyetine odaklanmak etkiyi azaltır veya yok eder."
+  },
+  {
+   "soru": "Kişisel yaralanma tazminatlarına 1 milyon dolar tavan konmasının yazara göre olası yan etkisi nedir?",
+   "secenekler": [
+    "Büyük firmaların ödediği tazminatları ciddi ölçüde artırması",
+    "Küçük tazminatları yukarı çekip büyük firmalara yaraması",
+    "Mahkemelerin tazminat davalarını toptan reddetmeye başlaması",
+    "Hastanelerin sigorta primlerini birkaç katına çıkarması"
+   ],
+   "aciklama": "Tavan büyük tazminatları kaldırır ama çapa olarak birçok küçük tazminatı yukarı çeker; ciddi kusurlulara ve büyük firmalara daha çok yarar."
+  },
+  {
+   "soru": "Yazar çapalamaya karşı genel tavsiye olarak ne söylüyor?",
+   "secenekler": [
+    "Rakam içeren her teklifi baştan ve peşinen reddetmek",
+    "Masadaki her sayının seni çapaladığını varsaymak",
+    "Sadece uzman görüşü alındıktan sonra karar vermek",
+    "Rakamlara bakmadan sezgiyle karar vermek"
+   ],
+   "aciklama": "Masadaki her sayının çapa etkisi yaptığını varsay; risk yüksekse Sistem 2’yi seferber et."
+  },
+  {
+   "soru": "Sanat müzayedelerinde çapa işlevi gören şey nedir?",
+   "secenekler": [
+    "Eserin boyutu ve malzemesi",
+    "Salonun büyüklüğü ve yeri",
+    "Sanatçının yaşı ve ünü",
+    "Katalogdaki tahmini değer"
+   ],
+   "aciklama": "Kitaba göre müzayedelerdeki tahmini değer ilk teklifi etkileyen bir çapadır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Çapalama etkisi",
+   "arka": "Bilinmeyen bir niceliği tahmin etmeden önce belirli bir değeri düşünmek, tahmini o değere yakın tutar."
+  },
+  {
+   "on": "Çarkıfelek deneyi",
+   "arka": "Çark 10 ya da 65’te durdu; BM’deki Afrika ülkeleri tahmini: %25 ve %45. Endeks %44."
+  },
+  {
+   "on": "Gandhi soruları",
+   "arka": "114 ya da 144 gibi saçma yüksek çapalar, Gandhi’nin ölüm yaşı tahminini yukarı çeker; 35 aşağı."
+  },
+  {
+   "on": "Çapala ve ayarla (anchor and adjust)",
+   "arka": "Çapadan başlayıp zihnen uzaklaşmak; ayarlama erken biter. Sistem 2 mekanizması (Amos’un görüşü)."
+  },
+  {
+   "on": "Hazırlama olarak çapalama",
+   "arka": "Çapa uyumlu fikirleri seçici olarak çağırır; Sistem 1 çapanın doğru olduğu bir dünya kurar (Kahneman’ın görüşü)."
+  },
+  {
+   "on": "2½ inçlik çizgi",
+   "arka": "Alttan yukarı çizince daha kısa, üstten aşağı çizince daha uzun: belirsizlik bölgesinin yakın kenarında durulur."
+  },
+  {
+   "on": "Le Boeuf ve Shafir örnekleri",
+   "arka": "Otoyoldan çıkınca fazla hızlı sürmek; yüksek müziği yeterince kısmayan genç."
+  },
+  {
+   "on": "Epley ve Gilovich",
+   "arka": "Baş sallama “hayır” → daha çok ayarlama; “evet” → daha çok çapalama. Rakam yükü/sarhoşluk ayarlamayı azaltır."
+  },
+  {
+   "on": "Telkin (suggestion)",
+   "arka": "Bir şeyi sadece akla getirerek hissettirmek (“sol bacağında uyuşma var mı?”); aslında bir hazırlama etkisi."
+  },
+  {
+   "on": "Mussweiler ve Strack",
+   "arka": "20°C çapası yaz kelimelerini, 5°C kış kelimelerini kolaylaştırdı; araba fiyatında Mercedes/Audi ↔ Volkswagen."
+  },
+  {
+   "on": "Çapalama endeksi",
+   "arka": "(Tahminler arası fark) / (çapalar arası fark). Sekoya: 562/1.020 = %55. %100 = aynen benimseme, %0 = yok sayma."
+  },
+  {
+   "on": "Sekoya deneyi rakamları",
+   "arka": "Çapalar 1.200 ve 180 feet; ortalama tahminler 844 ve 282 feet."
+  },
+  {
+   "on": "Emlakçı deneyi",
+   "arka": "Emlakçılar %41, işletme öğrencileri %48 çapalandı; profesyoneller etkiyi inkâr etti."
+  },
+  {
+   "on": "Deniz kuşu bağışı",
+   "arka": "Çapasız 64$, 5$ çapa → 20$, 400$ çapa → 143$. Fark 123$; etki %30’un üstünde."
+  },
+  {
+   "on": "Yoğunluk eşleştirmesi (intensity matching)",
+   "arka": "Duygunun şiddetine denk düşen bir tutarı (ör. bağış) bulmak; çapalara çok açıktır."
+  },
+  {
+   "on": "Marsilya çalışması",
+   "arka": "Daha az kirli bölgede yaşamak için kabul edilen maliyet artışında çapalama etkisi %50’nin üstünde."
+  },
+  {
+   "on": "Zar atan hâkimler",
+   "arka": "15+ yıl deneyimli Alman hâkimler; hileli zar 9 → 8 ay, 3 → 5 ay hapis. Etki %50."
+  },
+  {
+   "on": "Sosyal güvenlik numarası",
+   "arka": "Son haneler çapa olarak kullanılınca (ör. doktor sayısı tahmini) benzer büyüklükte etki."
+  },
+  {
+   "on": "Keyfi tayınlama",
+   "arka": "Campbell çorbası: “en fazla 12” → ortalama 7 kutu, sınırsız günlerin iki katı."
+  },
+  {
+   "on": "Pazarlıkta ilk hamle",
+   "arka": "Fiyat tek konuysa ilk hamle avantajdır; ilk rakam güçlü bir çapa olur."
+  },
+  {
+   "on": "Fahiş teklife cevap",
+   "arka": "Fahiş karşı teklif verme; tepki göster, kalk ya da kalkmakla tehdit et; o rakamla devam etmeyeceğini netleştir."
+  },
+  {
+   "on": "Tersini düşünmek",
+   "arka": "Çapaya karşı argüman aramak; rakibin asgari kabul edeceği teklif ya da anlaşmazlığın ona maliyeti üzerine odaklanmak."
+  },
+  {
+   "on": "Tazminat tavanı paradoksu",
+   "arka": "1 milyon $ tavan büyük tazminatları kaldırır ama küçükleri yukarı çeker; büyük firmalara yarar."
+  },
+  {
+   "on": "Çapa ve özgürlük",
+   "arka": "Çapayı görürüz ama etkisini göremeyiz; çapa farklı olsaydı nasıl düşüneceğimizi hayal edemeyiz."
+  },
+  {
+   "on": "Konuşurken: iş planı",
+   "arka": "“Satın almak istediğimiz firmanın gelir beklentisi düşüncemizi etkilemesin. Kenara koyalım.”"
+  },
+  {
+   "on": "Konuşurken: planlar",
+   "arka": "“Planlar en iyi senaryodur. Gerçek sonuçları tahmin ederken planlara çapalanmayalım.”"
+  },
+  {
+   "on": "Konuşurken: müzakere",
+   "arka": "“Müzakerede amacımız onları bu sayıya çapalamak.”"
+  },
+  {
+   "on": "Konuşurken: düşük tazminat",
+   "arka": "“Davalı avukatları gülünç derecede düşük bir tazminat rakamı anıp hâkimi ona çapaladı!”"
+  }
+ ],
+ "gorsel_sorular": []
+}

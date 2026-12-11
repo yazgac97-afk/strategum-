@@ -1,0 +1,570 @@
+{
+ "id": "dk25",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Tom W’s Specialty",
+ "alt": "The representativeness heuristic, base-rate neglect, and disciplining intuition with Bayesian logic",
+ "ozet": "The Tom W puzzle shows that when asked a question about probability, people judge similarity to a stereotype (representativeness) and neglect base rates. Kahneman describes the two “sins” of representativeness: an excessive willingness to predict low-base-rate events, and insensitivity to the quality of evidence. The remedy is Bayesian discipline: anchor on a plausible base rate and question the diagnosticity of the evidence.",
+ "dersler": [
+  {
+   "baslik": "Puzzle 1: the base rate when there is no information",
+   "metin": "Tom W is a graduate student at the main university in your state. You are asked to rank nine fields of specialization (business administration, computer science, engineering, humanities and education, law, medicine, library science, physical and life sciences, social science and social work) by the likelihood that Tom is studying in each. This question is easy: Tom was picked at random, like a single marble drawn from an urn, and the key to the answer is the relative size of enrollment in the fields. To know whether a marble is more likely to be red or green, you need to know how many marbles of each color are in the urn. The proportion of a particular kind is called the base rate; the base rate of humanities and education is the proportion of students in that field among all graduate students. With no other information, you go by the base rates and guess that Tom is more likely to be in humanities and education than in computer science or library science.",
+   "noktalar": [
+    "Tom W is a randomly chosen graduate student",
+    "Base rate: the proportion of a kind in the whole population",
+    "With no information, the sensible move is to use the base rate",
+    "The most populated fields: humanities/education, social science/social work"
+   ]
+  },
+  {
+   "baslik": "Puzzle 2: the personality sketch and the similarity ranking",
+   "metin": "Next comes a task that has nothing to do with base rates. You read a description of Tom written during his senior year in high school by a psychologist, on the basis of psychological tests of uncertain validity: he is of high intelligence, although lacking in true creativity; he has a need for order and clarity, and for neat and tidy systems in which every detail finds its appropriate place. His writing is rather dull and mechanical, occasionally enlivened by somewhat corny puns and flashes of imagination of the sci-fi type. He has a strong drive for competence. He seems to have little feel and little sympathy for other people and does not enjoy interacting with others. Self-centered, he nonetheless has a deep moral sense. This time you rank the fields by how similar the description is to the typical student in each. In the early 1970s the average ranking was: computer science, engineering, business administration, physical and life sciences, library science, law, medicine, humanities and education, social science and social work. “Corny puns” points to the nerd stereotype and “neat and tidy systems” to engineering; “little sympathy” does not fit social work. According to the author, professional stereotypes have changed little in nearly forty years.",
+   "noktalar": [
+    "The description: written in his senior year of high school, from tests of uncertain validity",
+    "First in the similarity ranking: computer science, then engineering",
+    "Last places: humanities/education and social science/social work",
+    "The ranking requires System 2, but the hints evoke System 1 stereotypes",
+    "Stereotypes have changed little in ~40 years"
+   ]
+  },
+  {
+   "baslik": "The “anti-base-rate” character and the prediction task",
+   "metin": "Tom W was deliberately designed as an “anti-base-rate” character: he fit the stereotypes of small fields (computer science, library science, engineering) well and the most populated fields poorly. The critical third task was given to graduate students in psychology: rank the fields by the likelihood that Tom is now studying in each. This group knew the relevant statistics: both the base rates of the fields and the fact that the source of the description was not highly trustworthy. Nevertheless, the researchers expected them to focus exclusively on the similarity of the description to the stereotypes — that is, on representativeness — ignoring both the base rates and the doubts about the accuracy of the description.",
+   "noktalar": [
+    "Tom W is a character who fits small fields and not large ones",
+    "The prediction group: psychology graduate students who knew statistics",
+    "They knew: the base rates and the unreliability of the source",
+    "Representativeness: similarity to the stereotype"
+   ]
+  },
+  {
+   "baslik": "Robyn Dawes’s sly smile and the 114 students",
+   "metin": "In Eugene, Kahneman sometimes stayed in the office through the night; he finished the Tom W description in the early morning hours of such a night. The first person to show up was his colleague Robyn Dawes, both a sophisticated statistician and a skeptic about the validity of intuitive judgment. If anyone would see the relevance of the base rate, it would be him. Kahneman gave him the question and asked him to guess Tom’s profession. With a sly smile, Dawes said tentatively, “computer scientist?” According to the author, this was a happy moment: even the mighty had fallen. Dawes recognized his mistake as soon as “base rate” was mentioned, but he had not thought of it spontaneously. They then collected answers from 114 graduate students in psychology at three major universities, all of whom had taken several statistics courses. Their rankings by probability did not differ from their rankings by similarity to the stereotype. Substitution was perfect: the easy similarity question had been answered in place of the hard probability question. This is a serious mistake, because judgments of similarity and probability are not constrained by the same logical rules; it is acceptable for similarity to be unaffected by base rates, but anyone who ignores base rates and the quality of evidence in assessing probability will certainly make mistakes.",
+   "noktalar": [
+    "Dawes: a statistician and skeptic of intuition; still, “computer scientist?”",
+    "He recognized his mistake as soon as “base rate” was mentioned",
+    "114 students, 3 universities: probability ranking = similarity ranking",
+    "Perfect substitution: similarity instead of probability",
+    "Similarity and probability are not constrained by the same logical rules"
+   ]
+  },
+  {
+   "baslik": "What is probability? The mental shotgun and representativeness",
+   "metin": "“The probability that Tom W studies computer science” is not a simple concept; logicians and statisticians disagree about its meaning, and some say it has no meaning at all. For many experts, probability is a subjective degree of belief: we are sure the sun rose this morning, we consider it impossible that the Pacific Ocean should freeze all at once, and to many events, such as your next-door neighbor being a computer scientist, we assign an intermediate degree of belief. For laypeople, probability is a vague notion related to uncertainty, propensity, plausibility and surprise. The author notes that in all his years of asking about probability, no one ever asked, “What do you mean by probability?” — as they would have if he had asked about a strange concept such as “globability.” A question about probability activates a “mental shotgun” and evokes answers to easier questions; one of these is the automatic assessment of representativeness that is routine in understanding language. The (false) statement “Elvis Presley’s parents wanted him to be a dentist” is mildly funny because the discrepancy between the images of Presley and a dentist is detected automatically. We rely on representativeness when we say “She will win the election; you can see she is a winner” or “He won’t go far as an academic; too many tattoos,” and when we judge a candidate’s leadership potential by the shape of his chin or the forcefulness of his speeches.",
+   "noktalar": [
+    "For experts, probability = a subjective degree of belief",
+    "For laypeople, probability is vague: uncertainty, plausibility, surprise",
+    "A probability question evokes easier questions, like a mental shotgun",
+    "Elvis and the dentist: the discrepancy is detected automatically",
+    "Examples of representativeness: “you can see she is a winner,” “too many tattoos,” the shape of the chin"
+   ]
+  },
+  {
+   "baslik": "Moneyball and the virtues of representativeness",
+   "metin": "Prediction by representativeness is common, but it is not statistically optimal. Michael Lewis’s bestselling book Moneyball tells the story of the inefficiency of this mode of prediction. Professional baseball scouts traditionally forecast the success of players partly by their build and look. The book’s hero, Billy Beane, manager of the Oakland A’s, made the decision to overrule his scouts and select players by the statistics of past performance. The players he chose were inexpensive, because other teams had rejected them for not looking the part; the team soon achieved excellent results at low cost. Still, representativeness has virtues: the intuitive impressions it produces are usually more accurate than chance guesses. People who act friendly are usually in fact friendly; a very tall, thin professional athlete is much more likely to play basketball than football; people with a PhD are more likely to subscribe to The New York Times than people who ended their education after high school; young men are more likely than elderly women to drive aggressively. Stereotypes contain some truth; but when they are false, or when they lead to neglect of the base rate, they mislead, and exclusive reliance on this heuristic comes with grave sins against statistical logic.",
+   "noktalar": [
+    "Moneyball: scouts looked at build and appearance",
+    "Billy Beane (Oakland A’s): past performance statistics → a cheap, successful team",
+    "Representativeness is usually better than chance (friendly people, tall basketball players…)",
+    "Stereotypes may contain some truth",
+    "But base-rate neglect and false stereotypes lead to serious errors"
+   ]
+  },
+  {
+   "baslik": "The first sin: an excessive willingness to predict low-base-rate events",
+   "metin": "You see a stranger reading The New York Times on the New York subway. Which is the better bet: she has a PhD, or she does not have a college degree? Representativeness tells you to bet on the PhD, but this may not be wise; there are many more nongraduates than PhDs on the subway. If you must guess whether a female student described as “a shy poetry lover” studies Chinese literature or business administration, you should choose business; even if every female student of Chinese literature were shy and loved poetry, it is almost certain that there are more bashful poetry lovers in the much larger population of business students. People without training in statistics can use base rates under some conditions: in the first version of the Tom W problem, with no details at all, everyone goes by the base rate. But once a personality is described, concern for base rates disappears.",
+   "noktalar": [
+    "The NYT reader on the subway: more likely to be a nongraduate than a PhD",
+    "“Shy poetry lover” → business is the better bet (the larger group)",
+    "With no information, the base rate is used",
+    "Once an individual description arrives, the base rate is forgotten"
+   ]
+  },
+  {
+   "baslik": "Think like a statistician, frown: laziness or ignorance?",
+   "metin": "Kahneman and Amos originally believed that base rates would always be neglected when information about the individual case was available; that conclusion was too strong. In many experiments where the base rate is explicitly provided, many participants are influenced by it, although information about the individual case almost always gets more weight than mere statistics. Norbert Schwarz and his colleagues showed that the instruction to “think like a statistician” increased the use of base rates, while the instruction to “think like a clinician” had the opposite effect. An experiment with Harvard undergraduates surprised the author: greater activation of System 2 significantly improved predictive accuracy in the Tom W problem. Half the students were told to puff out their cheeks during the task (an emotionally neutral expression), and the other half to frown. Frowning generally increases the vigilance of System 2 and reduces overconfidence and reliance on intuition. The cheek-puffers replicated the original results; the frowners showed some sensitivity to the base rates. According to the author, when an incorrect intuitive judgment is made, both systems are to blame: System 1 suggests the incorrect intuition and System 2 endorses it. There are two possible reasons for System 2’s failure: ignorance or laziness. Since frowning makes a difference, the explanation, at least for Harvard undergraduates, is laziness; their System 2 “knows” that base rates matter but applies that knowledge only when it invests special effort.",
+   "noktalar": [
+    "An explicitly provided base rate has an effect, but case information weighs more",
+    "“Think like a statistician” → more use of base rates; “like a clinician” → less",
+    "Harvard: frowners were somewhat sensitive to the base rate, cheek-puffers were not",
+    "System 1 suggests, System 2 endorses: both are to blame",
+    "The explanation for base-rate neglect: laziness, not ignorance"
+   ]
+  },
+  {
+   "baslik": "The second sin: insensitivity to the quality of evidence",
+   "metin": "The second sin of representativeness is insensitivity to the quality of evidence. Recall System 1’s rule: WYSIATI. In the Tom W example, what activates your associative machinery is a description that may or may not be accurate. The statement that Tom “has little feel and little sympathy for people” probably convinced you that he is very unlikely to be a student of social science or social work — yet you were explicitly told that the description should not be trusted! In principle you understand that worthless information should not be treated differently from no information at all, but WYSIATI makes this very hard to apply. Unless you decide immediately to reject the evidence (for example, by determining that it came from a liar), System 1 automatically processes the available information as if it were true. There is one thing you can do when you doubt the quality of the evidence: let your judgments of probability stay close to the base rate. This discipline is not easy; it requires a significant effort of self-monitoring and self-control. This is also the correct answer to the Tom W puzzle: stay very close to your prior beliefs, slightly lowering the initially high probabilities of the well-populated fields and slightly raising those of the rare specialties (library science, computer science). The base rates should dominate your estimates.",
+   "noktalar": [
+    "WYSIATI: the available information is processed as if true",
+    "Worthless information = no information; but this is hard to apply",
+    "If you doubt the evidence, keep the probability close to the base rate",
+    "The correct Tom W answer: stay very close to prior beliefs, make small adjustments"
+   ]
+  },
+  {
+   "baslik": "Disciplining intuition: the logic of probability and Bayes’s rule",
+   "metin": "Your probability that it will rain tomorrow is your subjective degree of belief, but you should not believe whatever comes to mind; your beliefs should be constrained by the logic of probability. If you think there is a 40% chance it will rain sometime tomorrow, you must think there is a 60% chance it will not, and you cannot believe there is a 50% chance that it will rain tomorrow morning. If candidate X has a 30% chance of being elected and an 80% chance of being reelected if he wins the first time, you must believe that the chance of his being elected twice in a row is 24%. The rules for cases such as Tom W are provided by Bayesian statistics, named after the eighteenth-century English minister Thomas Bayes. Bayes’s rule specifies how prior beliefs (in this chapter, base rates) should be combined with the diagnosticity of the evidence — the degree to which it favors the hypothesis over the alternative. If you believe that 3% of graduate students are in computer science and that Tom’s description is 4 times more likely for a student in that field than in other fields, then by Bayes’s rule the probability that Tom is a computer scientist is now 11%. If the base rate had been 80%, the new degree of belief would be 94.1%.",
+   "noktalar": [
+    "40% rain ⇒ 60% no rain; tomorrow morning cannot be 50%",
+    "30% elected × 80% reelected = 24%",
+    "Bayes’s rule: prior belief combined with the diagnosticity of the evidence",
+    "Base rate 3%, evidence 4 times as likely → 11%",
+    "Base rate 80%, evidence 4 times as likely → 94.1%"
+   ]
+  },
+  {
+   "baslik": "The two keys to Bayesian thinking and “Speaking of Representativeness”",
+   "metin": "The mathematical details are not the subject of this book; there are two ideas to keep in mind. First: base rates matter even when there is evidence about the case at hand; this is often not intuitively obvious. Second: intuitive impressions of the diagnosticity of evidence are often exaggerated; the combination of WYSIATI and associative coherence makes us believe the stories we spin for ourselves. The keys to disciplined Bayesian reasoning, in short: anchor your judgment of the probability of an outcome on a plausible base rate; question the diagnosticity of your evidence. Both are simple, but the author says it came as a shock to realize that he had never been taught how to apply them, and that even now he finds it unnatural to do so. The chapter’s closing sentences: the lawn is well trimmed, the receptionist looks competent and the furniture is attractive, but this doesn’t mean it is a well-managed company — I hope the board does not go by representativeness. This start-up looks as if it could not fail, but the base rate of success in the industry is extremely low; how do we know this case is different? They keep making the same mistake: predicting rare events from weak evidence; when the evidence is weak, one should stick with the base rates. This report is damning and may be based on solid evidence, but how sure are we? We must allow for that uncertainty in our thinking.",
+   "noktalar": [
+    "1) Base rates matter even when there is evidence",
+    "2) The diagnosticity of evidence is intuitively exaggerated",
+    "Key: anchor on a plausible base rate",
+    "Key: question the diagnosticity of your evidence",
+    "“The start-up looks as if it could not fail, but the industry’s base rate of success is very low”"
+   ]
+  }
+ ],
+ "puf": [
+  "Before investing in a start-up, first find out the base rate of success in the industry; then answer the question “why is this case different?” with evidence.",
+  "When you see an impressive office, a well-kept garden or a good presentation, remember that this is weak evidence that the company is well managed.",
+  "If the evidence is weak or its source is doubtful, do not move your estimate far from the base rate.",
+  "If you notice you are judging a candidate or manager as “the perfect leader type,” look at past performance data for people in the same role (the Moneyball lesson).",
+  "When deciding, instruct yourself to “think like a statistician”; research suggests this increases the use of base rates.",
+  "For an important probability judgment, deliberately slow down and focus; base-rate neglect is often due to laziness, not ignorance.",
+  "Check whether your probability estimates are consistent with each other: if you say 40% for something, you must say 60% for its opposite; multiply sequential events.",
+  "When you start believing a very detailed and coherent story, consider that you may be exaggerating the diagnosticity of the evidence.",
+  "When predicting someone’s profession or behavior from a few adjectives describing them, first ask how large that group is.",
+  "Even when reading a report full of damning accusations, ask “how sure are we?” and leave room for uncertainty.",
+  "If you find yourself predicting a rare event (bankruptcy, a huge return, fraud) from weak signals, stop and go back to the base rate.",
+  "Treat worthless information as if there were no information at all; everything you read automatically gets a “true” label in System 1."
+ ],
+ "senaryolar": [
+  {
+   "durum": "An investment committee is evaluating a start-up with a very charismatic founder and a flawless pitch. One member says, “This start-up can’t fail.” Yet the proportion of start-ups in the industry that survive their first five years is very low.",
+   "soru": "Which of the chapter’s “Speaking of” sentences fits here?",
+   "secenekler": [
+    "“The founder’s charisma is the most reliable indicator of success.”",
+    "“If the pitch is flawless, there is no need for industry statistics.”",
+    "“The base rate of success is very low; why is this case different?”",
+    "“A team this brilliant certainly won’t fail.”"
+   ],
+   "aciklama": "The sentence in the book: This start-up looks as if it could not fail, but the base rate of success in the industry is extremely low. How do we know this case is different?"
+  },
+  {
+   "durum": "Across from you on the subway sits someone in a suit reading a financial newspaper. Your friend says, “He’s definitely an investment banker.”",
+   "soru": "According to the chapter’s warning about the first sin, what should you think?",
+   "secenekler": [
+    "Investment bankers are few; he more likely has another profession",
+    "A suit and a financial newspaper show the profession for certain",
+    "It is impossible for an investment banker to be on the subway",
+    "Appearance never gives any information and should be ignored completely"
+   ],
+   "aciklama": "As in the NYT reader example: representativeness tells us to bet on the narrow, small group, but far more people from much larger groups wear that outfit and read that paper. Appearance gives some information, but the base rate should weigh more."
+  },
+  {
+   "durum": "Board members touring a facility before acquiring a company were very impressed by the well-kept garden, the competent-looking receptionist and the stylish furniture.",
+   "soru": "According to Kahneman’s closing sentence, which is the correct attitude?",
+   "secenekler": [
+    "These impressions are strong evidence that the company is well managed",
+    "The furniture should be appraised before the acquisition",
+    "Companies that look bad are better managed",
+    "Appearance does not prove good management; let’s not be swayed by representativeness"
+   ],
+   "aciklama": "“The lawn is well trimmed, the receptionist looks competent, and the furniture is attractive, but this doesn’t mean it is a well-managed company. I hope the board does not go by representativeness.”"
+  },
+  {
+   "durum": "There are two candidates for a job. One is “the perfect sales manager type” in the interview: energetic and self-confident. The other is calm but regularly exceeded sales targets in his previous three jobs.",
+   "soru": "According to the Moneyball lesson, which approach is more accurate?",
+   "secenekler": [
+    "Prefer the candidate whose appearance and energy best fit the role",
+    "Give more weight to past performance data",
+    "Decide between the candidates by tossing a coin",
+    "Decide only on the basis of reference letters"
+   ],
+   "aciklama": "Billy Beane overruled his scouts’ appearance-based predictions, selected players by past performance statistics, and achieved excellent results at low cost."
+  },
+  {
+   "durum": "An analyst read an anonymous user’s online claim that a little-known company “will be acquired soon” and estimated the probability of its acquisition at 70%. The annual acquisition rate for similar companies is about 2%.",
+   "soru": "According to the chapter’s advice about the second sin, what should he do?",
+   "secenekler": [
+    "Keep the estimate at 70% because the claim is interesting and detailed",
+    "Ignore the base rate completely and rely only on the rumor",
+    "Keep the estimate close to the base rate because the evidence is doubtful",
+    "Raise the probability to 100% and immediately buy a large position"
+   ],
+   "aciklama": "When you doubt the quality of the evidence, keep your probability judgments close to the base rate. Worthless information should be treated as if there were no information at all."
+  },
+  {
+   "durum": "A teammate sees a 60% chance that a project will be finished this quarter and, if it is finished, a 50% chance that the client will approve it immediately; but she says, “the chance it is finished and approved this quarter is 55%.”",
+   "soru": "According to the logic of probability, what should the correct value be?",
+   "secenekler": [
+    "55%",
+    "30%",
+    "50%",
+    "110%"
+   ],
+   "aciklama": "For sequential events, probabilities are multiplied: 60% × 50% = 30%. In the book’s example, 30% elected × 80% reelected = 24%."
+  },
+  {
+   "durum": "A manager makes a difficult hiring decision at midnight, tired and distracted; he looks only at the candidate’s “profile” and gives no thought to success rates in the position.",
+   "soru": "According to the Harvard experiment, what is the most likely explanation of this mistake?",
+   "secenekler": [
+    "System 2’s laziness; it doesn’t apply what it knows without effort",
+    "The manager has never heard of the concept of a base rate",
+    "Base rates really are unimportant in hiring decisions",
+    "The candidate’s profile overrides the base rate"
+   ],
+   "aciklama": "The fact that frowners were more sensitive to the base rate shows that neglect stems more from laziness than ignorance: System 2 knows base rates matter but applies this only when it makes an effort."
+  },
+  {
+   "durum": "An audit report very harshly accuses a manager. Everyone on the team is talking as if the manager is certainly guilty.",
+   "soru": "Which approach best fits the sentence at the end of the chapter?",
+   "secenekler": [
+    "Since the report is damning, a definite verdict should be reached",
+    "The decision should be based only on the manager’s past performance",
+    "Since the report is harsh, it should be ignored completely",
+    "The report may be solid, but room must be left for uncertainty"
+   ],
+   "aciklama": "“I know this report is absolutely damning, and it may be based on solid evidence, but how sure are we? We must allow for that uncertainty in our thinking.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What is a base rate?",
+   "secenekler": [
+    "The proportion of a kind within the whole population",
+    "The level of confidence a person has in their own judgment",
+    "The percentage of correct results a test gives",
+    "The growth rate of a field over the years"
+   ],
+   "aciklama": "The proportion of a particular kind is the base rate; e.g., the proportion of humanities and education students among all graduate students."
+  },
+  {
+   "soru": "How was the Tom W description written?",
+   "secenekler": [
+    "At university, using tests of high validity",
+    "After graduation, through a long structured interview",
+    "In his senior year of high school, using tests of uncertain validity",
+    "As a detailed résumé written by Tom himself"
+   ],
+   "aciklama": "The description was written by a psychologist during Tom’s senior year in high school, on the basis of psychological tests of uncertain validity."
+  },
+  {
+   "soru": "Which field was first in the similarity ranking of the early 1970s?",
+   "secenekler": [
+    "Engineering",
+    "Business administration",
+    "Library science",
+    "Computer science"
+   ],
+   "aciklama": "The average ranking began with computer science, followed by engineering and business administration."
+  },
+  {
+   "soru": "Which field was last in the similarity ranking?",
+   "secenekler": [
+    "Physical and life sciences",
+    "Library science",
+    "Humanities and education",
+    "Social science/social work"
+   ],
+   "aciklama": "Because of the phrase “little sympathy for other people,” social science and social work came last; humanities and education was second to last."
+  },
+  {
+   "soru": "Why was Tom W designed as an “anti-base-rate” character?",
+   "secenekler": [
+    "Because he fit small fields well and the most populated fields poorly",
+    "Because he fit the most populated fields well and small fields poorly",
+    "Because he was written so as to fit no field at all",
+    "Because he was written to fit every field equally"
+   ],
+   "aciklama": "Tom W fit small fields such as computer science, library science and engineering well and the most populated fields poorly; this pitted representativeness against the base rate."
+  },
+  {
+   "soru": "What answer did Robyn Dawes give to the Tom W question?",
+   "secenekler": [
+    "“He’s studying humanities?”",
+    "“Could he be a librarian?”",
+    "“Computer scientist?”",
+    "“We need to look at the base rate.”"
+   ],
+   "aciklama": "Dawes, a sophisticated statistician, said with a sly smile, “computer scientist?”; when “base rate” was mentioned, he recognized his mistake at once."
+  },
+  {
+   "soru": "What was the result of the study with 114 psychology graduate students?",
+   "secenekler": [
+    "They used the base rates correctly and consistently",
+    "Their rankings came out completely random and inconsistent",
+    "They found the description unreliable and chose to disregard it",
+    "Their probability rankings did not differ from their similarity rankings"
+   ],
+   "aciklama": "Substitution was perfect: the probability rankings were the same as the rankings by similarity to the stereotype."
+  },
+  {
+   "soru": "Why does Kahneman consider making a probability judgment instead of a similarity judgment a “serious mistake”?",
+   "secenekler": [
+    "Because similarity judgments are always wrong",
+    "Because the two are not constrained by the same logical rules",
+    "Because a probability judgment takes much longer than similarity",
+    "Because similarity applies only to visual objects"
+   ],
+   "aciklama": "It is acceptable for similarity to be unaffected by base rates; but ignoring the base rate and the quality of evidence in probability certainly produces mistakes."
+  },
+  {
+   "soru": "According to the author, what does probability express for most experts?",
+   "secenekler": [
+    "A subjective degree of belief",
+    "An objective physical property",
+    "A long-run frequency",
+    "The precision of a forecast"
+   ],
+   "aciklama": "For many experts, probability is a measure of subjective degree of belief."
+  },
+  {
+   "soru": "Why is the sentence “Elvis Presley’s parents wanted him to be a dentist” mildly funny?",
+   "secenekler": [
+    "Because the sentence is historically documented, true information",
+    "Because dentistry is seen as a funny profession",
+    "Because the discrepancy between the images is detected automatically",
+    "Because Presley could never agree with his family on anything"
+   ],
+   "aciklama": "System 1 automatically detects, without intending to, the discrepancy between the images of Presley and a dentist; this is an assessment of representativeness."
+  },
+  {
+   "soru": "In Moneyball, on what basis did Billy Beane select players?",
+   "secenekler": [
+    "The scouts’ assessment of physical appearance",
+    "Other teams’ transfer preferences",
+    "The players’ popularity in the media",
+    "The statistics of past performance"
+   ],
+   "aciklama": "Beane overruled his scouts and selected players by the statistics of past performance; the players were cheap and the results were excellent."
+  },
+  {
+   "soru": "What is the first “sin” of representativeness?",
+   "secenekler": [
+    "Insensitivity to the quality of evidence",
+    "An excessive willingness to predict rare events",
+    "Excessive sensitivity to sample size",
+    "Giving far more weight to anchors than necessary"
+   ],
+   "aciklama": "The first sin is an excessive willingness to predict the occurrence of unlikely (low-base-rate) events; the second is insensitivity to the quality of evidence."
+  },
+  {
+   "soru": "For a female student described as “shy and a poetry lover,” which is the better bet?",
+   "secenekler": [
+    "Business administration, because that group is much larger",
+    "Chinese literature, because the description fits it better",
+    "They are equal, because the information is insufficient",
+    "Chinese literature, because business students are never shy"
+   ],
+   "aciklama": "Even if every female student of Chinese literature were shy and loved poetry, there are more bashful poetry lovers in the much larger group of business students."
+  },
+  {
+   "soru": "According to Schwarz and his colleagues, which instruction increases the use of base rates?",
+   "secenekler": [
+    "“Think like a clinician.”",
+    "“Always trust your first impression.”",
+    "“Think like a statistician.”",
+    "“Decide as quickly as possible.”"
+   ],
+   "aciklama": "“Think like a statistician” increased the use of base rates; “think like a clinician” had the opposite effect."
+  },
+  {
+   "soru": "In the Harvard experiment, which group showed some sensitivity to base rates?",
+   "secenekler": [
+    "Those who puffed out their cheeks",
+    "Those who closed their eyes",
+    "Those who smiled slightly",
+    "Those who frowned"
+   ],
+   "aciklama": "Frowning increases the vigilance of System 2; the frowners showed some sensitivity to base rates, while the cheek-puffers replicated the original result."
+  },
+  {
+   "soru": "According to the Harvard experiment, what is the most fitting explanation of base-rate neglect?",
+   "secenekler": [
+    "Ignorance: not knowing the concept of a base rate at all",
+    "Laziness: not bothering to apply what one knows",
+    "Emotion: liking the person described",
+    "Memory: being unable to remember the base rate"
+   ],
+   "aciklama": "Since frowning made a difference, System 2 “knows” the importance of base rates; it applies this only when it invests special effort."
+  },
+  {
+   "soru": "What does the author recommend when you doubt the quality of the evidence?",
+   "secenekler": [
+    "Keep the probability judgment close to the base rate",
+    "Give even more weight to the doubtful evidence",
+    "Ignore the evidence completely and make a random guess",
+    "Make no decision until other evidence is found"
+   ],
+   "aciklama": "If the evidence is doubtful, probability judgments should stay close to the base rate; this is not easy and requires serious self-control."
+  },
+  {
+   "soru": "According to the author, what is the correct answer to the Tom W puzzle?",
+   "secenekler": [
+    "Put computer science clearly and indisputably in first place",
+    "Ignore the description completely and rank at random",
+    "Stay very close to prior beliefs and make a small adjustment",
+    "Give all nine fields equal probability"
+   ],
+   "aciklama": "Slightly lower the high probabilities of the populated fields and slightly raise those of the rare fields; because the evidence is untrustworthy, the base rates should dominate."
+  },
+  {
+   "soru": "If you think there is a 40% chance it will rain sometime tomorrow, which of the following can you not believe?",
+   "secenekler": [
+    "That there is a 60% chance it will not rain",
+    "That there is a 10% chance it will rain tomorrow morning",
+    "That there is about a 20% chance it will rain tomorrow morning",
+    "That there is a 50% chance it will rain tomorrow morning"
+   ],
+   "aciklama": "Rain tomorrow morning is a subset of rain sometime tomorrow; it cannot be greater than 40%. 50% is inconsistent."
+  },
+  {
+   "soru": "If a candidate has a 30% chance of being elected and, if elected, an 80% chance of being reelected, what is the chance of being elected twice in a row?",
+   "secenekler": [
+    "24%",
+    "50%",
+    "55%",
+    "110%"
+   ],
+   "aciklama": "30% × 80% = 24%."
+  },
+  {
+   "soru": "If the base rate is 3% and the description is 4 times more likely for a computer scientist, what is the probability according to Bayes’s rule?",
+   "secenekler": [
+    "7%",
+    "11%",
+    "12%",
+    "25%"
+   ],
+   "aciklama": "According to the book, the new degree of belief is 11% (with the same evidence and a base rate of 80%, it would be 94.1%)."
+  },
+  {
+   "soru": "According to the book, what are the two keys to disciplined Bayesian reasoning?",
+   "secenekler": [
+    "Anchor on a plausible base rate and question diagnosticity",
+    "Decide quickly and always trust your first impression",
+    "Choose the most striking evidence and forget the base rate entirely",
+    "Consult experts and always follow the majority view"
+   ],
+   "aciklama": "Anchor your judgment of the probability of an outcome on a plausible base rate; question the diagnosticity of your evidence."
+  },
+  {
+   "soru": "After whom is Bayes’s rule named?",
+   "secenekler": [
+    "The 19th-century French mathematician Pierre Bayes",
+    "The 17th-century Dutch philosopher Jan Bayes",
+    "The 18th-century English minister Thomas Bayes",
+    "The 20th-century American statistician John Bayes"
+   ],
+   "aciklama": "Bayesian statistics is named after the Reverend Thomas Bayes, an eighteenth-century English minister credited with the first major contribution to the logic of how people should change their minds in the light of evidence."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Base rate",
+   "arka": "The proportion of a kind within the whole population; the starting point for an estimate when there is no information."
+  },
+  {
+   "on": "Representativeness",
+   "arka": "Judging probability by how similar a case is to a stereotype."
+  },
+  {
+   "on": "The Tom W description",
+   "arka": "Intelligent but not creative, loves order and neat and tidy systems, corny puns, little sympathy, a deep moral sense; written from tests of uncertain validity."
+  },
+  {
+   "on": "Similarity ranking (1970s)",
+   "arka": "Computer science, engineering, business administration, physical/life sciences, library science, law, medicine, humanities/education, social science/social work."
+  },
+  {
+   "on": "The anti-base-rate character",
+   "arka": "Tom W was designed to fit small fields well and the most populated fields poorly."
+  },
+  {
+   "on": "Robyn Dawes",
+   "arka": "A statistician and skeptic of intuition; he said “computer scientist?” — “even the mighty had fallen.”"
+  },
+  {
+   "on": "The 114-student result",
+   "arka": "Probability ranking = similarity ranking; perfect substitution."
+  },
+  {
+   "on": "What is probability?",
+   "arka": "For experts, a subjective degree of belief; for laypeople, a vague notion related to uncertainty, propensity, plausibility and surprise."
+  },
+  {
+   "on": "The mental shotgun",
+   "arka": "A probability question evokes answers to easier questions; one is the automatic assessment of representativeness."
+  },
+  {
+   "on": "Elvis and the dentist",
+   "arka": "The discrepancy between the images is detected automatically; representativeness is routine in understanding language."
+  },
+  {
+   "on": "Moneyball",
+   "arka": "Billy Beane (Oakland A’s) selected by past performance statistics instead of looks; cheap players, excellent results."
+  },
+  {
+   "on": "The virtue of representativeness",
+   "arka": "Usually better than chance: friendly people, the tall thin basketball player, the PhD who reads the NYT, the aggressive young driver."
+  },
+  {
+   "on": "The first sin",
+   "arka": "An excessive willingness to predict low-base-rate events (does the NYT reader on the subway have a PhD?)."
+  },
+  {
+   "on": "The shy poetry lover",
+   "arka": "Business administration, not Chinese literature, is the better bet: the large group contains more bashful poetry lovers."
+  },
+  {
+   "on": "Think like a statistician",
+   "arka": "Schwarz: this instruction increases the use of base rates; “think like a clinician” reduces it."
+  },
+  {
+   "on": "The Harvard cheek/frown experiment",
+   "arka": "Frowners were somewhat sensitive to the base rate; the cause of neglect is laziness, not ignorance."
+  },
+  {
+   "on": "The second sin",
+   "arka": "Insensitivity to the quality of evidence; because of WYSIATI, worthless information is processed as if true."
+  },
+  {
+   "on": "The rule for doubtful evidence",
+   "arka": "Keep probability judgments close to the base rate."
+  },
+  {
+   "on": "The correct Tom W answer",
+   "arka": "Stay very close to prior beliefs; lower the populated fields slightly, raise the rare fields slightly."
+  },
+  {
+   "on": "The logic of probability",
+   "arka": "40% rain ⇒ 60% no rain; tomorrow morning cannot be 50%. 30% × 80% = 24%."
+  },
+  {
+   "on": "Bayes’s rule",
+   "arka": "Prior belief (base rate) + diagnosticity of the evidence. 3% and 4 times → 11%; 80% and 4 times → 94.1%."
+  },
+  {
+   "on": "The two Bayesian keys",
+   "arka": "Anchor on a plausible base rate; question the diagnosticity of the evidence."
+  },
+  {
+   "on": "Speaking of: the well-kept office",
+   "arka": "“The lawn is well trimmed, the receptionist looks competent, and the furniture is attractive, but this doesn’t mean it is a well-managed company. I hope the board does not go by representativeness.”"
+  },
+  {
+   "on": "Speaking of: the start-up",
+   "arka": "“This start-up looks as if it could not fail, but the base rate of success in the industry is extremely low. How do we know this case is different?”"
+  },
+  {
+   "on": "Speaking of: weak evidence",
+   "arka": "“They keep making the same mistake: predicting rare events from weak evidence. When the evidence is weak, one should stick with the base rates.”"
+  },
+  {
+   "on": "Speaking of: the damning report",
+   "arka": "“I know this report is absolutely damning, and it may be based on solid evidence, but how sure are we? We must allow for that uncertainty in our thinking.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

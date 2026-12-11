@@ -1,0 +1,464 @@
+{
+ "id": "ci23",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 3 — Bağlılık ve Tutarlılık: Zihnin Cinleri",
+ "baslik": "Kamusal ve Emek İsteyen Bağlılık: Herkesin Önünde ve Zor Yoldan",
+ "alt": "Neden açıkça söylediğimiz ve bedelini ödediğimiz şeylere daha sıkı sarılırız?",
+ "ozet": "Cialdini'ye göre bağlılık, başkalarının önünde yapıldığında ve emek gerektirdiğinde çok daha kalıcı olur. Bu modülde Deutsch ve Gerard'ın çizgi deneyini, jüri oylamalarını, sigarayı bırakmak için kartlar dağıtan kadının hikâyesini ve inisiyasyon törenlerinin neden bu kadar sert olduğunu öğreniyorsun. Aronson ve Mills'in klasik çalışması, zorlukla kazandığımız şeye neden daha çok değer verdiğimizi açıklıyor.",
+ "dersler": [
+  {
+   "baslik": "Kamusal bağlılık kalıcı bağlılıktır",
+   "metin": "Yazılı beyanların kişiyi gerçekten değiştirmesinin bir nedeni, kolayca herkese açık hale getirilebilmeleridir. Kore'deki Çinliler, kamusal bağlılıkların kalıcı olduğunu iyi biliyordu. Beğendikleri bir siyasi deneme yazan esirin denemesi kampın her yerine asılabiliyor, bir tartışma grubunda okutulabiliyor, hatta kamp radyosunda yayınlanabiliyordu. Onlar için ne kadar kamusal, o kadar iyiydi. Nedeni şu: Başkalarının görebileceği bir tavır aldığımızda, tutarlı biri gibi görünmek için o tavrı sürdürme isteği doğar. Tutarsız biri dönek, kararsız ya da dengesiz görülürken tutarlı biri güvenilir ve sağlam görülür; bu yüzden bir tavır ne kadar kamusalsa onu değiştirmeye o kadar isteksiz oluruz.",
+   "noktalar": [
+    "Kamusal tavırlar daha zor değişir",
+    "Çinliler denemeleri asar, okutur, yayınlardı",
+    "Sebep: tutarlı görünme ihtiyacı",
+    "Ne kadar görünür, o kadar katı"
+   ]
+  },
+  {
+   "baslik": "Deutsch ve Gerard'ın çizgi deneyi",
+   "metin": "Sosyal psikologlar Morton Deutsch ve Harold Gerard, üniversite öğrencilerinden gösterilen çizgilerin uzunluğunu tahmin etmelerini istedi. Bir grup tahminini yazıp imzalayarak deneyciye teslim etti: kamusal bağlılık. İkinci grup tahmini bir “sihirli yazı tahtasına” yazdı ve kimse görmeden plastik kapağı kaldırıp sildi: özel bağlılık. Üçüncü grup tahminini yalnızca aklında tuttu. Ardından hepsine ilk tahminlerinin yanlış olduğunu düşündüren yeni bilgiler verildi ve tahminlerini değiştirme fırsatı tanındı. Hiç yazmayanlar ilk tahminlerine en az sadık kalanlardı. Bir an için yazıp silenler bile anlamlı ölçüde daha direnç gösterdi. En inatçılar ise tahminlerini kamusal olarak kaydedenlerdi.",
+   "noktalar": [
+    "Üç grup: kamusal, özel (sihirli tahta), hiç yazmayan",
+    "Hiç yazmayanlar en kolay fikir değiştirdi",
+    "Anonim yazmak bile direnci artırdı",
+    "Kamusal bağlılık en inatçı tutumu yarattı"
+   ]
+  },
+  {
+   "baslik": "Jürilerde el kaldırma mı, gizli oy mu?",
+   "metin": "Bu inatçılık, doğruluğun tutarlılıktan önemli olması gereken durumlarda bile görülür. Bir çalışmada, çekişmeli bir davaya karar veren altı ya da on iki kişilik deneysel jürilerde, jüri üyeleri görüşlerini el kaldırarak açıkladığında, gizli oyla açıklamalarına göre anlaşmazlıkla sonuçlanan (karar veremeyen) jüriler anlamlı ölçüde daha sık görüldü. İlk görüşünü herkesin önünde söyleyen üyeler, yine herkesin önünde fikir değiştirmeye yanaşmıyordu. Cialdini'nin pratik önerisi şu: Böyle bir jürinin başkanı olursan, açık oylama yerine gizli oylama seçerek kilitlenme riskini azaltabilirsin.",
+   "noktalar": [
+    "El kaldırma → daha çok kilitlenen jüri",
+    "Kamusal görüş, kamusal fikir değişimini zorlaştırır",
+    "Gizli oylama esnekliği korur",
+    "Doğruluk önemliyken bile tutarlılık ağır basabilir"
+   ]
+  },
+  {
+   "baslik": "Kilo verme klinikleri: hedefini herkese göster",
+   "metin": "Deutsch ve Gerard'ın bulgusu kötü alışkanlıklardan kurtulmak için iyi bir şekilde kullanılabilir. Birçok kilo verme kliniği, kişinin özel olarak verdiği kilo verme kararının pastane vitrinleri, mutfaktan gelen kokular ve gece yarısı tatlı reklamları karşısında çok zayıf kalabileceğini bilir. Bu yüzden kararı kamusal bağlılıkla destekler: danışanlardan acil bir kilo verme hedefini yazmalarını ve bu hedefi olabildiğince çok arkadaşa, akrabaya ve komşuya göstermelerini isterler. Klinik işletmecilerine göre bu basit teknik, çoğu zaman başka her şeyin başarısız olduğu yerde işe yarar.",
+   "noktalar": [
+    "Özel karar, ayartmalar karşısında zayıf kalır",
+    "Hedefi yaz ve herkese göster",
+    "Kamusal bağlılık iradeye destek olur",
+    "Basit ama çoğu zaman etkili"
+   ]
+  },
+  {
+   "baslik": "Sigarayı bırakan San Diegolu kadın: kartlarla verilen söz",
+   "metin": "Kamusal bağlılığı müttefik yapmak için klinik gerekmez. San Diegolu bir kadın, sigaranın kansere yol açtığına dair yeni bir çalışmadan sonra her seferinde bırakmaya karar verip başaramadığını anlatır. Gururlu biri olduğu ve başkalarının gözünde kötü görünmek onu rahatsız ettiği için bu gururu kullanmaya karar verir. Saygısını kazanmak istediği kişilerin listesini yapar, boş kartvizitlerin arkasına “Sana söz veriyorum, bir daha asla sigara içmeyeceğim” yazar ve bir hafta içinde babasına, kardeşine, patronuna, en yakın arkadaşına, eski eşine imzalı kart verir. En son, çok etkilendiği ve aynı binada çalışan sevgilisine kartı uzatıp hiçbir şey söylemeden uzaklaşır. Binlerce kez sigara isteği duyduğunda listedekilerin ona nasıl bakacağını düşünür ve bir daha tek nefes bile çekmez. Sonradan o adamın hiç de değerli biri olmadığını fark eder ama hayatını kurtardığı için ona bir bakıma minnettardır.",
+   "noktalar": [
+    "Saygı duyduğun kişilere yazılı ve imzalı söz ver",
+    "Gurur, kamusal bağlılıkla birleşince güçlü bir müttefik olur",
+    "İstek geldiğinde verilen sözü ve o kişileri hatırla",
+    "Kişinin kendisi değil, ona verilen söz işi gördü"
+   ]
+  },
+  {
+   "baslik": "Emek bağlılığı güçlendirir: Thonga inisiyasyonu",
+   "metin": "Yazılı bağlılıkların etkili olmasının bir başka nedeni sözlü olanlardan daha fazla emek gerektirmesidir; kanıtlar, bir bağlılığa ne kadar emek verilirse kişinin tutumlarını o kadar çok etkilediğini gösterir. Güney Afrika'daki Thonga kabilesinde her erkek çocuğun kabilenin bir erkeği sayılabilmesi için ağır bir inisiyasyon töreninden geçmesi gerekir. Antropologlar Whiting, Kluckhohn ve Anthony'nin anlatımına göre 10 ile 16 yaş arasındaki çocuklar her 4-5 yılda bir yapılan “sünnet okuluna” gönderilir ve yaklaşık üç ay boyunca “gizemler avlusu”nda tutulur. Bu süre boyunca altı büyük sınava maruz kalırlar: dayak, soğuğa maruz kalma, susuzluk, iğrenç yiyecekler yeme, cezalandırma ve ölüm tehdidi.",
+   "noktalar": [
+    "Daha çok emek → daha güçlü tutum değişimi",
+    "Thonga: 10–16 yaş, yaklaşık üç aylık tören",
+    "Altı sınav: dayak, soğuk, susuzluk, iğrenç yiyecek, ceza, ölüm tehdidi",
+    "Amaç: kabileye tam üyelik"
+   ]
+  },
+  {
+   "baslik": "Cehennem Haftası (Hell Week): aynı altı sınav",
+   "metin": "Cialdini, bu kabile ritüellerinin üniversite kardeşlik derneklerinin geleneksel “Cehennem Haftası” ile ilke ve ayrıntı bakımından şaşırtıcı biçimde benzediğini söyler. Aday üyeler fiziksel yorgunluk, psikolojik baskı ve sosyal utanç sınırlarını zorlayan etkinliklerden geçer; dayanabilenler tam üyeliğe kabul edilir. Yazar gazete haberlerinden Thonga'nın altı sınavının her birinin bu ritüellerde de karşılığı olduğunu gösterir: dövülerek iç yaralanma geçiren bir lise öğrencisi, ince kıyafetlerle dağda bırakılıp soğuktan ölen bir öğrenci, yalnızca tuzlu yiyecekle günlerce susuz bırakılan adaylar, yağa batırılmış çiğ ciğeri yutmaya zorlanıp boğularak ölen bir genç, ritüel ezberini unuttuğu için ayakları kırılan bir aday ve “kendi mezarını kazması” istenip toprak çökünce boğulan bir başka aday. Bu örnekler, ritüellerin çoğu zaman yalnızca yorgunlukla bitse de bazen ne kadar ciddi sonuçlar doğurabildiğini gösterir.",
+   "noktalar": [
+    "Kardeşlik dernekleri ve kabile törenleri aynı yapıda",
+    "Altı sınavın her birinin gazete haberlerinde karşılığı var",
+    "Bazı ritüeller ölümle sonuçlandı",
+    "Dayanan aday tam üye olur"
+   ]
+  },
+  {
+   "baslik": "Bu ritüeller ölmez: yasaklara ve “Yardım Haftası”na direnç",
+   "metin": "Kabile ve kardeşlik törenlerinin bir ortak özelliği daha vardır: ortadan kaldırılamazlar. Sömürge yönetimleri ya da üniversite yönetimleri tehdit, sosyal baskı, dava, uzaklaştırma, rüşvet ve yasak denedi; hiçbiri başarılı olmadı. Otorite yakından izlerken bir değişiklik görülse bile bu çoğunlukla görünüştedir; sert sınavlar baskı geçene kadar gizlice sürer. Bazı kampüslerde tehlikeli ritüelleri kamu hizmetine dayalı bir “Yardım Haftası” (Help Week) ile değiştirme ya da törenleri doğrudan denetleme girişimleri ya kurnazca atlatıldı ya da açık direnişle karşılandı. Güney Kaliforniya Üniversitesi'ndeki ölümden sonra rektör, tüm aday etkinliklerinin önceden onaylanmasını ve törenlerde yetişkin danışmanlar bulunmasını şart koşunca, bir derginin yazdığına göre çıkan isyan polis ve itfaiyenin kampüse girmekten korktuğu kadar şiddetliydi. Bazı yöneticiler pes edip ritüelin seks ya da alkol gibi yasaklanamayacağını, yasaklanırsa yeraltına ineceğini söyledi.",
+   "noktalar": [
+    "Yasak, ceza, rüşvet — hiçbiri işe yaramadı",
+    "Denetim varken görünüşte değişim, sonra gizlice devam",
+    "“Yardım Haftası” ikamesi reddedildi",
+    "USC'deki yeni kurallar isyana yol açtı"
+   ]
+  },
+  {
+   "baslik": "Sorun kişilerde değil, törende",
+   "metin": "Bazıları bu grupların başkalarına zarar vermekten hoşlanan sapkın kişilerden oluştuğunu öne sürdü; ama kanıtlar bunu desteklemiyor. Kardeşlik derneği üyeleri üzerine yapılan kişilik çalışmaları, onların psikolojik uyum açısından diğer öğrencilerden biraz bile daha sağlıklı olduğunu gösteriyor. Dernekler topluma yararlı projelere katılmaya da istekli; ama bu projeleri inisiyasyon törenlerinin yerine koymaya istekli değiller. Washington Üniversitesi'ndeki bir ankette incelenen derneklerin çoğunda bir tür Yardım Haftası geleneği vardı, fakat bu Cehennem Haftası'na ek olarak yapılıyordu; yalnızca bir örnekte hizmet doğrudan inisiyasyonla ilişkiliydi. Ortaya çıkan tablo şu: Normal, dengeli, topluma duyarlı insanlar, yalnızca yeni üye kabulünden hemen önce grup olarak anormal derecede sertleşiyor. Demek ki suçlu törenin kendisi; sertliğinin grup için hayati bir işlevi olmalı.",
+   "noktalar": [
+    "Üyeler psikolojik olarak ortalamadan biraz daha sağlıklı",
+    "Yardım projeleri var ama törenin yerine geçmiyor",
+    "Sertlik yalnızca üye kabulü öncesinde ortaya çıkıyor",
+    "Sertliğin grup için bir işlevi var"
+   ]
+  },
+  {
+   "baslik": "Aronson ve Mills (1959): zorlukla kazanılan daha değerlidir",
+   "metin": "Cialdini'ye göre cevap, 1959'da Elliot Aronson ve Judson Mills'in çalışmasında yatıyor. Araştırmacılar, bir şeye ulaşmak için çok zahmet ya da acı çekenlerin ona, aynı şeye az emekle ulaşanlardan daha çok değer verdiğini test etmek istedi ve bunun için en uygun yer olarak inisiyasyon törenini seçti. Bir cinsellik tartışma grubuna girmek için çok utandırıcı bir törene katlanan üniversiteli kadınlar, grup üyeleri olabildiğince “değersiz ve sıkıcı” olacak şekilde önceden prova ettirilmiş olsa bile, yeni gruplarının ve tartışmalarının son derece değerli olduğuna kendilerini ikna etti. Hafif bir tören yaşayanlar ya da hiç tören yaşamayanlar grubu belirgin biçimde daha az olumlu değerlendirdi. Utanç yerine acı kullanılan ek araştırmada da sonuç aynıydı: Tören sırasında ne kadar çok elektrik şoku alındıysa, kadın grubunu o kadar ilginç, zeki ve arzu edilir buldu. Ayrıca elli dört kabile kültürü üzerine yapılan bir çalışma, en sert inisiyasyon törenlerine sahip kültürlerin grup dayanışması en güçlü kültürler olduğunu buldu.",
+   "noktalar": [
+    "Zorlu tören → grubun değeri gözde artar",
+    "Sıkıcı grup bile değerli bulundu",
+    "Daha çok şok → daha çekici grup",
+    "54 kültür: en sert tören = en güçlü dayanışma",
+    "Sertlik sadizm değil, grubun hayatta kalma aracı"
+   ]
+  },
+  {
+   "baslik": "Askerî eğitim: Styron'un anlatımı ve West Point'ten atılan öğrenci",
+   "metin": "Askerî kurumlar da bu süreçlerin dışında değildir. Eski bir deniz piyadesi olan romancı William Styron, güneşin altında saatlerce süren talimi, aşağılamaları ve eğitim çavuşlarının sertliğini acı bir dille anlatır; ama tanıdığı hiçbir eski deniz piyadesinin bu eğitimi, daha dayanıklı ve cesur çıktıkları bir pota olarak görmediğini söylemez. Bir yazara neden inanalım diye sorulabilir. Cialdini gerçek bir örnek verir: West Point öğrencisi John Edwards 1988'de akademiden atıldı. Edwards bin yüz kişilik sınıfında akademik olarak en üst sıralardaydı; ritüele dayanamamış ya da yeni öğrencilere aşırı acımasız davranmış değildi. Suçu, yeni gelenleri “saçma ve insanlık dışı” bulduğu muameleye maruz bırakmayı reddetmesiydi. Yazara göre kalıcı dayanışma ve ayrıcalık duygusu yaratmak isteyen gruplar, zorlu inisiyasyonun sağladığı bu avantajdan ne onu almak istemeyenler ne de vermek istemeyenler için kolayca vazgeçer.",
+   "noktalar": [
+    "Askerî kamp: zorlu ama dayanışma yaratan bir pota",
+    "Styron: eğitimi daha dayanıklı çıkılan bir deneyim olarak görür",
+    "John Edwards (1988): sertliği uygulamayı reddettiği için atıldı",
+    "Gruplar zorlu inisiyasyondan kolay vazgeçmez"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir alışkanlığı bırakmak ya da bir hedefe ulaşmak istiyorsan kararını yaz ve saygı duyduğun birkaç kişiye göster; kamusal bağlılık iradeni destekler.",
+  "Bir toplantıda herkesin önünde fikir belirtmeden önce, sonradan yeni bilgi gelirse fikir değiştirmenin daha zor olacağını hesaba kat.",
+  "Grup kararlarında kilitlenmeyi önlemek için ilk turda gizli oylama ya da yazılı, anonim görüş toplama yöntemini kullan.",
+  "Bir müzakerede karşı tarafı herkesin önünde kesin bir tavra itme; onu geri adım atamayacağı bir köşeye sıkıştırırsın.",
+  "Kendi fikrini değiştirmekte zorlanıyorsan “Bunu sadece daha önce herkese söylediğim için mi savunuyorum?” diye sor.",
+  "Bir kulübe, programa ya da ilişkiye çok emek verdiysen, onun değerini abartıyor olabileceğini aklında tut; emek değeri şişirir.",
+  "Bir işe alım sürecinin ya da üyeliğin gereğinden fazla zorlu olması, sonradan o kurumu olduğundan daha iyi görmene yol açabilir.",
+  "Ekip kültürü kurarken zorluk değil anlamlı emek kullan: ortak, gönüllü ve değerli bir çaba bağlılık yaratır; aşağılama ise zarar verir.",
+  "Biri senden açık bir söz istiyorsa (“Herkesin önünde söyle”), bunun seni daha sıkı bağlayacağını bil ve ona göre karar ver.",
+  "Kendi faydana: zor bir değişiklik için verdiğin sözü, görüşüne değer verdiğin insanlara yazılı olarak ilet; zor anda onların bakışını düşün.",
+  "Bir gruba katılmak için ağır bedeller ödenmesi isteniyorsa, bunun grup sadakatini yapay olarak artırmaya yönelik olabileceğini fark et.",
+  "Zorluğun değeri gösterdiğini sanma; Aronson ve Mills'in deneyinde son derece sıkıcı bir grup bile zor bir törenden sonra değerli bulundu."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Ekip toplantısında yöneticin yeni bir proje önerisi için “Herkes elini kaldırarak görüşünü söylesin” diyor. Önerinin bazı riskleri olduğunu düşünüyorsun ama ekibin çoğu destekliyor görünüyor. Daha sonra yeni veriler gelecek.",
+   "soru": "Deutsch–Gerard ve jüri çalışmalarına göre daha sağlıklı bir karar süreci için ne önerebilirsin?",
+   "secenekler": [
+    "Kararın bir an önce kesinleşmesi için herkesin hemen el kaldırması",
+    "Görüşlerin gizli toplanıp veriler gelince yeniden bakılması",
+    "Yöneticinin tek başına karar verip ekibe bildirmesi",
+    "Görüşlerin imzalı olarak yazılıp dosyaya kaldırılması"
+   ],
+   "aciklama": "Kamusal ve imzalı tavırlar insanları ilk görüşlerine kilitler. Gizli oylama, yeni veriler geldiğinde fikir değiştirmeyi kolaylaştırır ve kilitlenmeyi azaltır."
+  },
+  {
+   "durum": "Bir arkadaşın aylardır sigarayı bırakmaya çalışıyor ama her seferinde birkaç gün sonra yeniden başlıyor. Senden somut bir öneri istiyor.",
+   "soru": "Bu bölümdeki örneğe göre en etkili öneri hangisi?",
+   "secenekler": [
+    "Kararını kimseye söylemeden sessizce denemeye devam etmesi",
+    "Bırakma tarihini sürekli ileri bir tarihe ertelemesi",
+    "Saygı duyduğu kişilere imzalı, yazılı bir söz vermesi",
+    "Yalnızca sigaranın zararlarını okumaya odaklanması"
+   ],
+   "aciklama": "San Diegolu kadın, saygısını kazanmak istediği kişilere imzalı kartlar vererek bıraktı. Gurur ve kamusal bağlılık birleşince zor anlarda güçlü bir destek oluşturdu."
+  },
+  {
+   "durum": "Bir şirkette çalışmak için altı tur mülakattan, zorlu bir vaka çalışmasından ve hafta sonu süren bir değerlendirme kampından geçtin. Şirkete girdikten sonra bazı ciddi sorunlar görüyorsun ama içinden “Burası harika bir yer” demeye devam ediyorsun.",
+   "soru": "Aronson ve Mills'in bulgusuna göre bu hissi nasıl değerlendirmelisin?",
+   "secenekler": [
+    "Harcanan emek, şirketin değerini gözünde şişiriyor olabilir",
+    "Bu kadar zor süreç şirketin gerçekten mükemmel olduğunu kanıtlar",
+    "Sorunlar önemsizdir çünkü seçilmiş olmak her şeyden önemlidir",
+    "Hissin tamamen nesneldir ve sorgulanmasına gerek yoktur"
+   ],
+   "aciklama": "Bir şeye ulaşmak için çok emek veren insanlar ona daha çok değer biçer; sıkıcı bir grup bile zor bir törenden sonra değerli bulundu. Sorunları bu farkındalıkla, ayrı ayrı değerlendirmek gerekir."
+  },
+  {
+   "durum": "Bir spor takımının kaptanısın ve takıma yeni katılanların bağlılığını artırmak istiyorsun. Bazı eski oyuncular yenilere sert şakalar ve aşağılayıcı “gelenekler” uygulamayı öneriyor.",
+   "soru": "Bu bölümdeki bilgiler ışığında en sorumlu yaklaşım hangisi?",
+   "secenekler": [
+    "Gelenek olduğu için aşağılayıcı uygulamaları sürdürmek",
+    "Hiçbir çaba istemeden herkesi hemen tam üye saymak",
+    "Yenilere zor ama anlamlı, gönüllü ortak hedefler sunmak",
+    "Sert uygulamaları yasaklayıp gizlice devam etmelerine göz yummak"
+   ],
+   "aciklama": "Kitap, emeğin bağlılığı artırdığını gösterir; ama Hell Week örnekleri aşağılama ve tehlikenin ölümle sonuçlanabildiğini de gösterir. Emek, aşağılama olmadan, anlamlı ve gönüllü bir çabayla yaratılabilir."
+  },
+  {
+   "durum": "Bir pazarlıkta karşı taraf, toplantının başında herkesin önünde “Bu fiyatın altına asla inmeyiz” diyor. Sen de bir anlaşma yapmak istiyorsun.",
+   "soru": "Kamusal bağlılık bilgisi burada sana nasıl yardım eder?",
+   "secenekler": [
+    "Onu herkesin önünde sözünü geri almaya zorlamaya çalışmak",
+    "Kamusal açıklamayı ciddiye almayıp aynı baskıyla karşılık vermek",
+    "Görüşmeyi derhal sonlandırıp masadan kalkmak",
+    "Yüzünü kurtaracak, yeni koşullara dayalı bir çıkış yolu sunmak"
+   ],
+   "aciklama": "Kamusal tavır alan kişi tutarsız görünmemek için ondan dönmekte zorlanır. Yeni koşullar (farklı paket, ödeme planı) sunmak, onun tutarlı kalarak esneyebilmesini sağlar."
+  },
+  {
+   "durum": "Bir kilo verme programına başladın. Danışman, hedefini bir kâğıda yazıp yakın çevrene göstermeni öneriyor. Bu sana biraz utanç verici geliyor.",
+   "soru": "Kitaba göre bu önerinin mantığı nedir?",
+   "secenekler": [
+    "Kamusal bağlılık özel karardan daha kalıcıdır",
+    "Çevrenin sana diyet tarifleri vermesi beklenir",
+    "Hedefi göstermek motivasyonu azaltır ama gelenektir",
+    "Yazılı hedefler yalnızca danışmanın kaydı içindir"
+   ],
+   "aciklama": "Kilo verme klinikleri özel kararların ayartmalara yenik düştüğünü bilir; hedefi yazıp çevreye göstermek kamusal bağlılık yaratır ve klinik işletmecilerine göre çoğu zaman başka her şeyin başarısız olduğu yerde işe yarar."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Çinliler beğendikleri bir esir denemesini genellikle ne yapardı?",
+   "secenekler": [
+    "Gizli tutup özenle arşivlerdi",
+    "Kampta asar, okutur, yayınlardı",
+    "Esire geri verip yok etmesini isterlerdi",
+    "Yalnızca subaylara gösterirlerdi"
+   ],
+   "aciklama": "Çinliler için ne kadar kamusal o kadar iyiydi; denemeler asılır, gruplarda okutulur, hatta radyoda yayınlanırdı."
+  },
+  {
+   "soru": "Deutsch ve Gerard deneyinde ilk tahminine en az sadık kalan grup hangisiydi?",
+   "secenekler": [
+    "Tahminini imzalayıp teslim edenler",
+    "Sihirli yazı tahtasına yazıp silenler",
+    "Tahminini hiç yazmayan öğrenciler",
+    "Tahminini yüksek sesle okuyanlar"
+   ],
+   "aciklama": "Kararları hiç akıllarından çıkmayan öğrenciler, yeni bilgilerden en çok etkilenip fikir değiştirenlerdi."
+  },
+  {
+   "soru": "Deutsch ve Gerard'a göre sihirli tahtaya yazıp silen öğrencilerin durumu neydi?",
+   "secenekler": [
+    "Hiç yazmayanlarla tamamen aynıydı",
+    "Kamusal yazanlardan bile daha inatçıydı",
+    "Hiç yazmayanlardan dirençliydi",
+    "Deneyden çekilmeyi tercih ettiler"
+   ],
+   "aciklama": "En anonim koşulda bile kısa süreli yazmak, hiç yazmamaya göre fikir değiştirmeye karşı anlamlı bir direnç yarattı; en inatçılar ise kamusal yazanlardı."
+  },
+  {
+   "soru": "Deneysel jürilerde hangi durumda karar verilemeyen jüriler daha sık görüldü?",
+   "secenekler": [
+    "Görüşler gizli oyla bildirildiğinde",
+    "Jüri yalnızca altı kişiden oluştuğunda",
+    "Oylar el kaldırarak verildiğinde",
+    "Dava çok açık ve basit olduğunda"
+   ],
+   "aciklama": "Görüşlerini el kaldırarak açıklayan jüri üyeleri, kamusal olarak fikir değiştirmeye yanaşmadı; bu da kilitlenmeyi artırdı."
+  },
+  {
+   "soru": "Kilo verme klinikleri danışanlarından ne yapmalarını ister?",
+   "secenekler": [
+    "Hedeflerini kimseyle paylaşmamalarını",
+    "Hedefi yazıp çevreye göstermelerini",
+    "Her gün sabah tartılıp not almalarını",
+    "Klinikte grup terapisine katılmalarını"
+   ],
+   "aciklama": "Danışanlar acil bir kilo verme hedefini yazıp olabildiğince çok arkadaşa, akrabaya ve komşuya gösterir."
+  },
+  {
+   "soru": "San Diegolu kadın kartları kimlere verdi?",
+   "secenekler": [
+    "Sigara içen bütün tanıdıklarına",
+    "Saygısını istediği kişilere",
+    "Doktoruna ve tedavi ekibine",
+    "Yalnızca kendi ailesine"
+   ],
+   "aciklama": "Saygısını kazanmak istediği kişilerin listesini yaptı: babası, kardeşi, patronu, en yakın arkadaşı, eski eşi ve sevgilisi."
+  },
+  {
+   "soru": "San Diegolu kadın, kartı en son kime ve nasıl verdi?",
+   "secenekler": [
+    "Babasına, uzun bir mektupla",
+    "Patronuna, kalabalık bir toplantıda",
+    "Sevgilisine, tek kelime etmeden",
+    "Eski eşine, telefonda"
+   ],
+   "aciklama": "Çok etkilendiği ve aynı binada çalışan sevgilisine kartı uzatıp hiçbir şey söylemeden uzaklaştı."
+  },
+  {
+   "soru": "Kitaba göre yazılı bağlılıkları güçlü kılan nedenlerden biri hangisi?",
+   "secenekler": [
+    "Daha fazla emek istemeleri",
+    "Kolayca unutulabilmeleri",
+    "Hiç kimse tarafından görülmemeleri",
+    "Her zaman yasal olarak bağlayıcı olmaları"
+   ],
+   "aciklama": "Yazılı bağlılık sözlü olandan daha fazla emek gerektirir ve bir bağlılığa ne kadar emek verilirse tutumları o kadar etkiler."
+  },
+  {
+   "soru": "Thonga inisiyasyonunda çocuklar ne kadar süre “gizemler avlusu”nda kalır?",
+   "secenekler": [
+    "Bir hafta kadar",
+    "Tam bir ay",
+    "Yaklaşık üç ay",
+    "Bir yıl boyunca"
+   ],
+   "aciklama": "Çocuklar yaklaşık üç ay boyunca yalnızca inisiye olmuş kişilerin görebildiği gizemler avlusunda tutulur."
+  },
+  {
+   "soru": "Antropologlara göre Thonga adaylarının geçtiği altı sınav arasında hangisi yoktur?",
+   "secenekler": [
+    "Susuzluk",
+    "Soğuğa maruz kalma",
+    "Uykusuz bırakılma",
+    "Ölüm tehdidi"
+   ],
+   "aciklama": "Altı sınav: dayak, soğuğa maruz kalma, susuzluk, iğrenç yiyecekler yeme, cezalandırma ve ölüm tehdidi."
+  },
+  {
+   "soru": "Güney Kaliforniya Üniversitesi'nde yeni inisiyasyon kuralları getirilince ne oldu?",
+   "secenekler": [
+    "Dernekler kuralları hemen kabul etti",
+    "Çok şiddetli bir isyan çıktı",
+    "Cehennem Haftası tamamen sona erdi",
+    "Kurallar yerine Yardım Haftası başladı"
+   ],
+   "aciklama": "Bir derginin yazdığına göre yeni kurallar, polis ve itfaiyenin kampüse girmekten korktuğu kadar şiddetli bir isyana yol açtı."
+  },
+  {
+   "soru": "Kardeşlik derneği üyelerinin kişilik özellikleri hakkındaki çalışmalar ne gösterdi?",
+   "secenekler": [
+    "Ortalamadan belirgin biçimde daha saldırgan oldukları",
+    "Psikolojik uyumda biraz daha sağlıklı oldukları",
+    "Çoğunun ciddi kişilik bozukluğu taşıdığı",
+    "Topluma yararlı işlere hiç katılmadıkları"
+   ],
+   "aciklama": "Üyeler psikolojik uyum açısından diğer öğrencilerden biraz bile daha sağlıklıydı; sorun kişilerde değil törendeydi."
+  },
+  {
+   "soru": "Washington Üniversitesi anketine göre Yardım Haftası ile Cehennem Haftası arasındaki ilişki nasıldı?",
+   "secenekler": [
+    "Yardım Haftası, Cehennem Haftası'nın yerini almıştı",
+    "İkisi de yönetim kararıyla tamamen kaldırılmıştı",
+    "Yardım Haftası ek olarak yapılıyordu, yerine değil",
+    "Cehennem Haftası yalnızca tek bir dernekte vardı"
+   ],
+   "aciklama": "Derneklerin çoğunda Yardım Haftası vardı ama Cehennem Haftası'na ek olarak; yalnızca bir örnekte hizmet doğrudan inisiyasyonla ilişkiliydi."
+  },
+  {
+   "soru": "Aronson ve Mills çalışmasını hangi yılda yayımladı?",
+   "secenekler": [
+    "1964",
+    "1971",
+    "1988",
+    "1959"
+   ],
+   "aciklama": "Elliot Aronson ve Judson Mills'in çalışması 1959'da yayımlandı."
+  },
+  {
+   "soru": "Aronson ve Mills deneyinde ağır bir utanç töreninden geçen kadınlar sıkıcı grubu nasıl değerlendirdi?",
+   "secenekler": [
+    "Son derece değersiz buldular",
+    "Diğer gruplarla aynı buldular",
+    "Gruptan hemen ayrılmak istediler",
+    "Son derece değerli buldular"
+   ],
+   "aciklama": "Grup üyeleri olabildiğince sıkıcı olacak şekilde prova ettirilmiş olsa da zorlu törenden geçenler grubu son derece değerli buldu."
+  },
+  {
+   "soru": "Ek araştırmada elektrik şoku miktarı ile grubun değerlendirilmesi arasında nasıl bir ilişki bulundu?",
+   "secenekler": [
+    "Daha çok şok, grubu çekici gösterdi",
+    "Şok miktarının hiçbir etkisi görülmedi",
+    "Daha çok şok, gruptan nefret ettirdi",
+    "Yalnızca hafif şok olumlu etki yaptı"
+   ],
+   "aciklama": "Tören sırasında ne kadar çok şok alındıysa, kadın grubunu o kadar ilginç, zeki ve arzu edilir buldu."
+  },
+  {
+   "soru": "Elli dört kabile kültürü üzerine yapılan çalışma neyi buldu?",
+   "secenekler": [
+    "Törensiz kültürlerin çok daha uyumlu olduğunu",
+    "En sert törenin en güçlü dayanışmayla geldiğini",
+    "Tören sertliğinin dayanışmayla hiç ilgisi olmadığını",
+    "Sert törenlerin zamanla grupları dağıttığını"
+   ],
+   "aciklama": "En dramatik ve katı inisiyasyon törenlerine sahip kültürler, grup dayanışması en güçlü kültürlerdi."
+  },
+  {
+   "soru": "West Point öğrencisi John Edwards neden okuldan atıldı?",
+   "secenekler": [
+    "Ritüele dayanamadığı için",
+    "Yeni öğrencilere aşırı sert davrandığı için",
+    "Akademik olarak başarısız olduğu için",
+    "Sert muameleyi uygulamayı reddettiği için"
+   ],
+   "aciklama": "Sınıfının en üst sıralarındaki Edwards, yeni öğrencileri “saçma ve insanlık dışı” bulduğu muameleye maruz bırakmayı reddettiği için 1988'de atıldı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kamusal bağlılık ilkesi",
+   "arka": "Başkalarının gördüğü tavırlar kalıcıdır; tutarlı görünme isteği o tavrı sürdürtür."
+  },
+  {
+   "on": "Deutsch–Gerard: üç grup",
+   "arka": "1) Yazıp imzalayıp teslim eden (kamusal) 2) Sihirli tahtaya yazıp silen (özel) 3) Hiç yazmayan."
+  },
+  {
+   "on": "Deutsch–Gerard: sonuç",
+   "arka": "Hiç yazmayanlar en kolay fikir değiştirdi; yazıp silenler daha dirençliydi; kamusal yazanlar en inatçıydı."
+  },
+  {
+   "on": "Jüri çalışması",
+   "arka": "El kaldırarak oylayan jürilerde, gizli oya göre daha sık kilitlenme (karar verememe) görüldü."
+  },
+  {
+   "on": "Jüri başkanına Cialdini'nin önerisi",
+   "arka": "Açık oylama yerine gizli oylama seçerek kilitlenme riskini azalt."
+  },
+  {
+   "on": "Kilo verme kliniklerinin yöntemi",
+   "arka": "Hedefi yazdır ve olabildiğince çok arkadaşa, akrabaya, komşuya göstert."
+  },
+  {
+   "on": "San Diegolu kadının kartı",
+   "arka": "“Sana söz veriyorum, bir daha asla sigara içmeyeceğim” — saygısını istediği herkese imzalı olarak verdi."
+  },
+  {
+   "on": "Emek ilkesi",
+   "arka": "Bir bağlılığa ne kadar emek verilirse, kişinin tutumlarını o kadar çok etkiler."
+  },
+  {
+   "on": "Thonga inisiyasyonu",
+   "arka": "10–16 yaş, her 4–5 yılda bir, yaklaşık üç ay “gizemler avlusu”nda."
+  },
+  {
+   "on": "Thonga'nın altı sınavı",
+   "arka": "Dayak, soğuk, susuzluk, iğrenç yiyecekler, ceza, ölüm tehdidi."
+  },
+  {
+   "on": "Cehennem Haftası (Hell Week)",
+   "arka": "Kardeşlik derneklerinde aday üyelerin fiziksel, psikolojik ve sosyal sınırlarını zorlayan inisiyasyon haftası."
+  },
+  {
+   "on": "Yardım Haftası (Help Week)",
+   "arka": "Tehlikeli ritüellerin yerine önerilen kamu hizmeti haftası; dernekler bunu törenin yerine değil ekine koydu."
+  },
+  {
+   "on": "USC'deki tepki",
+   "arka": "Yeni denetim kuralları, polis ve itfaiyenin kampüse girmeye korktuğu bir isyana yol açtı."
+  },
+  {
+   "on": "Kardeşlik üyelerinin kişiliği",
+   "arka": "Psikolojik uyumda diğer öğrencilerden biraz daha sağlıklı; sorun kişilerde değil törende."
+  },
+  {
+   "on": "Aronson–Mills (1959)",
+   "arka": "Utandırıcı tören sonrası, kasten sıkıcı yapılmış grup “son derece değerli” bulundu."
+  },
+  {
+   "on": "Şok çalışması",
+   "arka": "Tören sırasında daha çok elektrik şoku → grup daha ilginç, zeki ve arzu edilir bulundu."
+  },
+  {
+   "on": "54 kabile kültürü çalışması",
+   "arka": "En sert inisiyasyon törenleri = en güçlü grup dayanışması."
+  },
+  {
+   "on": "William Styron",
+   "arka": "Eski deniz piyadesi romancı: askerî eğitimi acımasız ama insanların daha dayanıklı çıktığı bir pota olarak anlatır."
+  },
+  {
+   "on": "John Edwards (West Point, 1988)",
+   "arka": "Sınıfının en iyilerinden; yeni öğrencilere sert muameleyi reddettiği için atıldı."
+  }
+ ],
+ "gorsel_sorular": []
+}

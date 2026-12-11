@@ -1,0 +1,606 @@
+{
+"id": "dk85",
+"kitap": "kahneman",
+"bolum": "Conclusions",
+"baslik": "Conclusions — Two Selves, Econs and Humans, Two Systems",
+"alt": "What are the book's three distinctions good for in real life, in policy and in organizations?",
+"ozet": "In the final chapter Kahneman takes up the book's three distinctions in reverse order: two selves (experiencing and remembering), two species (Econs and Humans) and two systems (System 1 and System 2). He discusses the remembering self's rules that ignore time, the definition of rationality as “coherence,” the debate between the Chicago school and behavioral economics, nudges and libertarian paternalism, and finally what individuals and organizations can do about errors.",
+"dersler": [
+{
+"baslik": "Three distinctions and two selves: why are the remembering self's choices mistaken?",
+"metin": "The book began with two fictitious characters, went on to discuss two species, and ended with two selves. The two characters are the intuitive System 1, which does the fast thinking, and the effortful System 2, which does the slow thinking, monitors System 1 and maintains control as best it can within its limited resources. The two species are the fictitious Econs, who live in the land of theory, and the Humans, who act in the real world. The two selves are the experiencing self, which does the living, and the remembering self, which keeps score and makes the choices. In the final chapter Kahneman reviews the applications of these three distinctions in reverse order, starting with the two selves. The conflict between the interests of the remembering self and the experiencing self turned out to be a harder problem than the author had thought. In the cold-hand experiment, duration neglect and the peak-end rule led to choices that were manifestly absurd: participants left the choice to the remembering self and chose to repeat the trial that left a better memory although it involved more pain. Choosing by the quality of the memory may be justified in extreme cases, for example when there is a possibility of post-traumatic stress; but the cold-hand experience was not traumatic. An objective observer choosing for someone else would choose the short trial; the choices people made for themselves deserve to be described as mistakes. Duration neglect and the peak-end rule seen in the opera and in Jen's life are equally untenable: it makes no sense to evaluate an entire life by its last moments, or to give no weight to duration when deciding which life is more desirable.",
+"noktalar": [
+"Two characters: System 1 (fast) and System 2 (slow, monitoring)",
+"Two species: Econs (theory) and Humans (the real world)",
+"Two selves: experiencing and remembering",
+"The cold-hand choices were manifestly absurd",
+"Choosing by memory may be justified only in extreme cases (risk of PTSD)",
+"An objective observer would choose the short trial"
+]
+},
+{
+"baslik": "Time is the ultimate finite resource: the biases of the remembering self",
+"metin": "The remembering self is a construction of System 2; but the distinctive features of the way it evaluates episodes and lives are characteristics of our memory. Duration neglect and the peak-end rule originate in System 1 and do not necessarily correspond to the values of System 2: we believe duration is important, but our memory tells us it is not. The rules that govern the evaluation of the past are poor guides for decision making, because time does matter; the central fact of our existence is that time is the ultimate finite resource. This pair produces a bias that favors a short period of intense joy over a long period of moderate happiness. The mirror image of the same bias makes us fear a short period of intense but tolerable suffering more than we fear a much longer period of moderate pain. Duration neglect also leads us to accept a long period of mild unpleasantness because the end will be better, and to give up an opportunity for a long happy period if it is likely to have a poor ending. The admonition “Don't do it, you will regret it” sounds wise, because anticipated regret is the verdict of the remembering self; but that perspective is not always correct. An objective observer who looks after the interests of the experiencing self might offer different advice; duration neglect, an exaggerated emphasis on peaks and ends, and susceptibility to hindsight combine to yield distorted reflections of our actual experience.",
+"noktalar": [
+"The remembering self is a construction of System 2; its rules come from System 1",
+"Time is the ultimate finite resource, yet memory ignores it",
+"A tendency to prefer brief intense joy to long moderate happiness",
+"“Don't do it, you will regret it” = the verdict of the remembering self, not always right"
+]
+},
+{
+"baslik": "Duration-weighted well-being and its policy implications",
+"metin": "The duration-weighted conception of well-being treats all moments of life alike, memorable or not. Some moments gain extra weight because they are memorable or important: the time spent dwelling on a memorable moment should be added to its duration. A moment can also gain importance by altering the experience of subsequent moments: an hour spent practicing the violin may enrich many hours of playing or listening to music years later; and a brief awful event that causes PTSD should be weighted by the total duration of the long-term misery it causes. In this perspective we can determine only after the fact that a moment is memorable or meaningful; the statements “I will always remember…” or “this is a meaningful moment” should be taken as promises or predictions, which can be false, and often are, even when uttered with complete sincerity. The logic of duration weighting is compelling, but it cannot be a complete theory, because individuals identify with their remembering self and care about their story; both selves must be considered. The question also bears on medical and welfare policy: should investment in treating blindness, deafness or kidney failure be determined by how much people fear these conditions, by the suffering patients actually experience, or by the intensity of their desire to be relieved and the sacrifices they would make for it? The ranking of blindness and deafness, or of colostomy and dialysis, may differ depending on the measure used. According to the author, it is now conceivable that an index of the amount of suffering in society will someday be included in national statistics, along with measures of unemployment, physical disability and income.",
+"noktalar": [
+"The duration-weighted view treats all moments alike",
+"Violin practice and PTSD: moments that affect later moments gain weight",
+"“I will always remember” = a prediction that is often false",
+"Investment in treatment: fear, suffering experienced, or desire for relief?",
+"An index of suffering in national statistics is conceivable"
+]
+},
+{
+"baslik": "Econs and Humans: rationality is coherence",
+"metin": "In everyday speech we call people reasonable if it is possible to reason with them, if their beliefs are generally in tune with reality, and if their preferences are in line with their interests and their values. The word “rational” conveys an image of greater deliberation, more calculation and less warmth, but in common language a rational person is certainly reasonable. For economists and decision theorists, the word has an altogether different meaning: the only test is not whether beliefs and preferences are reasonable, but whether they are internally consistent. A rational person can believe in ghosts so long as all her other beliefs are consistent with the existence of ghosts; she can prefer being hated over being loved, so long as her preferences are consistent. Rationality is logical coherence, reasonable or not. Econs are rational by this definition; but there is overwhelming evidence that Humans cannot be: an Econ would not be susceptible to priming, WYSIATI, narrow framing, the inside view or preference reversals. Because this definition demands adherence to rules of logic that a finite mind is not able to implement, it is impossibly restrictive. Reasonable people cannot be rational by this definition, but they should not be branded as irrational for that reason. “Irrational” is a strong word that connotes impulsivity, emotionality and a stubborn resistance to reasonable argument; Kahneman cringes when his work with Tversky is described as having shown that human choices are irrational: their research only showed that Humans are not well described by the rational-agent model.",
+"noktalar": [
+"In everyday language, rational = reasonable",
+"In economics, rational = internal consistency, reasonable or not",
+"An Econ is immune to priming, WYSIATI, narrow framing, the inside view and preference reversals",
+"Humans are not irrational; the rational-agent model just doesn't describe them well"
+]
+},
+{
+"baslik": "The Chicago school and the libertarian approach: is freedom free?",
+"metin": "The claim that people are not irrational but often need help to make more accurate judgments and better decisions, and that policies and institutions can sometimes provide that help, may seem innocuous, but it is controversial. As interpreted by the important Chicago school of economics, faith in human rationality is closely linked to an ideology in which it is unnecessary and even immoral to protect people against their choices: rational people should be free, and they should be responsible for taking care of themselves. Milton Friedman, the leading figure of that school, expressed this view in the title of one of his books: Free to Choose. The assumption that agents are rational provides the intellectual foundation for the libertarian approach to public policy: do not interfere with the individual's right to choose, unless the choices harm others. A famous example is the article A Theory of Rational Addiction, which explains how a rational agent with a strong preference for intense and immediate gratification may make the rational decision to accept future addiction. When the Nobel laureate Gary Becker argued, half in jest, that we should consider explaining the so-called obesity epidemic by people's belief that a cure for diabetes will soon become available, he was making a valuable point: when we observe people acting in ways that seem odd, we should first examine whether they have a good reason for what they do, and invoke psychological interpretations only when the reasons become implausible; Kahneman thinks Becker's explanation of obesity probably is implausible. In a nation of Econs, government should keep out of the way: the citizen who rides a motorcycle without a helmet, fails to save for retirement or turns to addictive substances knows what he is doing. For behavioral economists, however, freedom has a cost, which is borne by individuals who make bad choices and by a society that feels obligated to help them. No behavioral economist favors a state that will force its citizens to eat a balanced diet; but for the Chicago school freedom is free of charge, because rational agents do not make mistakes.",
+"noktalar": [
+"The Chicago school: protecting rational people is unnecessary, even immoral",
+"Friedman: Free to Choose; libertarian policy: don't interfere unless there is harm",
+"The theory of rational addiction; Becker's quip about obesity",
+"In behavioral economics freedom has a cost; for Chicago, freedom is free"
+]
+},
+{
+"baslik": "Nudges and libertarian paternalism",
+"metin": "In 2008 the economist Richard Thaler and the jurist Cass Sunstein wrote Nudge, which quickly became an international bestseller and the bible of behavioral economics. The book introduced words such as Econs and Humans into the language and presented a set of solutions to the dilemma of how to help people make good decisions without curtailing their freedom. Thaler and Sunstein advocate libertarian paternalism, in which the state and other institutions are allowed to nudge people to make decisions that serve their own long-term interests. Making enrollment in a pension plan the default option is an example of a nudge: when it is enough to check a box to opt out, it is difficult to argue that automatic enrollment reduces anyone's freedom. The framing of the decision, which Thaler and Sunstein call choice architecture, has a great effect on the outcome. The psychology is sound: the default option is naturally perceived as the normal choice; deviating from it is an act of commission, which requires more effortful deliberation, takes on more responsibility, and is more likely to evoke regret than doing nothing. These are powerful forces that may guide the decision of someone who is otherwise unsure of what to do.",
+"noktalar": [
+"Thaler and Sunstein, Nudge (2008)",
+"Libertarian paternalism: nudging toward good decisions without restricting freedom",
+"The default pension plan: one box is enough to opt out",
+"Choice architecture",
+"Deviating from the default: effort, responsibility, regret"
+]
+},
+{
+"baslik": "Protection against exploitation: fine print and simple contracts",
+"metin": "Humans, more than Econs, also need protection from others who deliberately exploit their weaknesses, especially the quirks of System 1 and the laziness of System 2. Rational agents are assumed to make important decisions carefully and to use all the information provided to them. An Econ will read and understand the fine print of a contract before signing it; Humans usually do not. An unscrupulous firm that designs contracts customers will routinely sign without reading has considerable legal leeway in hiding important information in plain sight. A pernicious implication of the extreme form of the rational-agent model is that customers are assumed to need no protection beyond the disclosure of relevant information; the size of the print and the complexity of the language are considered irrelevant. The recommendations of Nudge, by contrast, require firms to offer contracts sufficiently simple to be read and understood by Human customers. According to the author, it is a good sign that firms whose profits might suffer if their customers were better informed have resisted these recommendations strongly. A world in which firms compete by offering better products is preferable to one in which the winner is the firm that is best at obfuscation.",
+"noktalar": [
+"Humans need protection against deliberate exploitation",
+"An Econ reads the fine print; a Human does not",
+"The extreme model: disclosing information is deemed enough",
+"Nudge: contracts simple enough for Humans to understand"
+]
+},
+{
+"baslik": "Save More Tomorrow, the Nudge Unit and behavioral principles in government",
+"metin": "A remarkable feature of libertarian paternalism is its appeal across a broad political spectrum. The flagship example of behavioral policy, Save More Tomorrow, was sponsored in Congress by an unusual coalition of extreme conservatives and liberals. In this plan, which firms offer their employees, participants allow the employer to increase their contribution to the savings plan by a fixed proportion whenever they receive a raise; the increase continues automatically until the employee gives notice that she wants to opt out. This innovation, proposed by Richard Thaler and Shlomo Benartzi in 2003, has increased the savings rate of millions of workers. Its psychology is sound: because it does not require an immediate change, it avoids the resistance to an immediate loss; by tying savings to raises, it turns losses into foregone gains, which are much easier to bear; and its automaticity aligns the laziness of System 2 with the long-term interests of the workers, all without compelling anyone, and without any deception or manipulation. The approach has been adopted in Britain and South Korea, by groups ranging from the Conservatives to the Democratic administration of President Obama. The British government created a small unit whose official name is the Behavioural Insight Team but which everyone calls the Nudge Unit; Thaler is an adviser to this team. Sunstein was appointed by Obama as administrator of the Office of Information and Regulatory Affairs (OIRA); the 2010 report of the Office of Management and Budget recommended “clear, simple, salient, and meaningful disclosures” and acknowledged that an outcome framed as a loss may have more impact than one presented as a gain. Applications include the framing of fuel-consumption disclosures, automatic enrollment in health insurance, the replacement of the incomprehensible Food Pyramid with the image of a Food Plate loaded with a balanced diet, and a USDA rule that permits “90% fat-free” on the label of meat products only if the statement “10% fat” is also displayed contiguous to it, in lettering of the same color, size and type.",
+"noktalar": [
+"Save More Tomorrow: savings that rise automatically with raises (Thaler and Benartzi, 2003)",
+"No immediate loss, loss → foregone gain, laziness → automaticity",
+"Britain's Nudge Unit (the Behavioural Insight Team)",
+"Sunstein at OIRA; “clear, simple, salient, and meaningful disclosures”",
+"The Food Plate; “10% fat” in equal type next to “90% fat-free”"
+]
+},
+{
+"baslik": "Two systems: System 2 is who we think we are",
+"metin": "The book described the workings of the mind as an uneasy interaction between two fictitious characters, the automatic System 1 and the effortful System 2. But the two systems do not really exist in the brain or anywhere else: “System 1 does X” is a shortcut for “X occurs automatically,” and “System 2 is mobilized to do Y” is a shortcut for “arousal increases, pupils dilate, attention is focused, and activity Y is performed.” The attentive System 2 is who we think we are: it articulates judgments and makes choices, but it often endorses or rationalizes ideas and feelings that were generated by System 1. You may not know that you are optimistic about a project because something about its leader reminds you of your beloved sister, or that you dislike a person who looks vaguely like your dentist; if asked for an explanation, you will search your memory for presentable reasons, will certainly find some, and will believe the story you make up. But System 2 is not merely an apologist for System 1; it also prevents many foolish thoughts and inappropriate impulses from overt expression. The investment of attention improves performance in numerous activities and is essential for tasks such as comparison, choice and orderly reasoning. Still, System 2 is not a paragon of rationality: its abilities are limited, and so is the knowledge to which it has access; we often make mistakes because we do not know any better.",
+"noktalar": [
+"The systems are not real structures in the brain but shorthand expressions",
+"System 2 = who we think we are; it often rationalizes System 1",
+"The sister and dentist example: we don't know the cause, so we invent a story",
+"System 2 also blocks impulses, but it is limited"
+]
+},
+{
+"baslik": "The marvels of System 1 and the limits of intuition",
+"metin": "The book devoted more pages to System 1 and to the intuitive errors attributed to it; but the number of pages is a poor indicator of the balance between the marvels and the flaws of intuitive thinking. System 1 is the origin of much that we do wrong, but it is also the origin of most of what we do right, which is most of what we do. One of its marvels is the rich and detailed model of our world maintained in associative memory: it distinguishes surprising from normal events in a fraction of a second, immediately generates an idea of what was expected instead of a surprise, and automatically searches for some causal interpretation of surprises. Memory also holds the vast repertory of skills acquired over a lifetime of practice: from walking around a large stone on the path to averting the incipient outburst of a customer. Acquiring skill requires a regular environment, an adequate opportunity to practice, and rapid and unequivocal feedback about the correctness of thoughts and actions; when these conditions are fulfilled, intuitive judgments that come quickly to mind are usually accurate. In the absence of skill, it is sometimes immediately apparent, as with 17 × 24, that System 2 must be called in; but it is rare for System 1 to be dumbfounded. It is not constrained by capacity limits and is profligate in its computations; when searching for an answer to one question, it simultaneously generates answers to related questions, and it may substitute a response that more easily comes to mind for the one that was requested. This heuristic answer is not necessarily simpler, only more accessible; it is often approximately correct and sometimes quite wrong. System 1 registers cognitive ease but generates no warning signal when it becomes unreliable; System 2 has no simple way of distinguishing a skilled response from a heuristic one. Its only recourse is to slow down and attempt to construct an answer on its own, which it is reluctant to do because it is indolent, as in the bat-and-ball problem. Features such as WYSIATI, intensity matching and associative coherence give rise to predictable biases such as anchoring, nonregressive predictions and overconfidence.",
+"noktalar": [
+"System 1 is also the origin of (most of) what we do right",
+"Skill: a regular environment + practice + rapid, clear feedback",
+"The heuristic answer is not simpler, only more accessible",
+"System 1 gives no warning when it is unreliable; System 2 is lazy"
+]
+},
+{
+"baslik": "What can be done about biases? Individuals and organizations",
+"metin": "The short answer: little can be achieved without a considerable investment of effort. Kahneman knows from experience that System 1 is not readily educable; except for some effects he attributes mostly to age, his intuitive thinking is just as prone to overconfidence, extreme predictions and the planning fallacy as it was before. He has improved only in his ability to recognize situations in which errors are likely: “This number will be an anchor…,” “The decision could change if the problem is reframed…”; and he has made much more progress in recognizing the errors of others than his own. The way to block errors that originate in System 1 is simple in principle: recognize the signs that you are in a cognitive minefield, slow down, and ask for reinforcement from System 2. When you see the lines with fins pointing in different directions in the Müller-Lyer illusion, you know not to trust your impression of length. Unfortunately, this sensible procedure is least likely to be applied when it is needed most: there is no warning bell that rings when you are about to make a serious error, cognitive illusions are generally more difficult to recognize than perceptual ones, and questioning your intuitions is unpleasant when you face the stress of a big decision. It is much easier to identify a minefield when you observe others wandering into it than when you are about to do so yourself; observers are less cognitively busy and more open to information than actors. That was the author's reason for writing a book oriented to critics and gossipers rather than to decision makers. Organizations are better than individuals at avoiding errors: they naturally think more slowly and have the power to impose orderly procedures. They can institute and enforce checklists, reference-class forecasting and the premortem, and by providing a distinctive vocabulary they can encourage a culture in which people watch out for one another as they approach minefields.",
+"noktalar": [
+"System 1 is not readily educable; even Kahneman remains prone to overconfidence",
+"The method: recognize the minefield, slow down, call in System 2",
+"Errors are easier to spot in others: the book is for critics and gossipers",
+"Organizations: checklists, reference-class forecasting, the premortem"
+]
+},
+{
+"baslik": "The decision factory, meetings and watercooler gossip",
+"metin": "Whatever else it produces, an organization is a factory that manufactures judgments and decisions. Every factory must have ways to ensure the quality of its products in the initial design, in fabrication, and in final inspection. The corresponding stages in the production of decisions are the framing of the problem to be solved, the collection of relevant information leading to a decision, and reflection and review. An organization that seeks to improve its decision product should routinely look for efficiency improvements at each of these stages; the operative concept is routine. Constant quality control is an alternative to the wholesale reviews of processes that organizations commonly undertake in the wake of disasters. There is much to be done; one example is the remarkable absence of systematic training for the essential skill of conducting efficient meetings. Ultimately, a richer language is essential to the skill of constructive criticism. As in medicine, the identification of judgment errors is a diagnostic task that requires a precise vocabulary: the name of a disease is a hook to which all that is known about the disease is attached. Similarly, labels such as “anchoring effects,” “narrow framing” or “excessive coherence” bring together in memory everything we know about a bias, its causes, its effects and what can be done about it. There is a direct link from more precise gossip at the watercooler to better decisions: decision makers are sometimes better able to imagine the voices of present gossipers and future critics than to hear the hesitant voice of their own doubts. They will make better choices when they trust their critics to be sophisticated and fair, and when they expect their decision to be judged by how it was made, not only by how it turned out.",
+"noktalar": [
+"An organization = a factory of judgments and decisions",
+"Three stages: framing, information gathering, review",
+"Routine quality control is better than post-disaster reviews",
+"A precise vocabulary = a hook for diagnosis",
+"A decision should be judged by how it was made, not only by its outcome"
+]
+}
+],
+"puf": [
+"When you hear the advice “Don't do it, you'll regret it,” stop and ask: does this serve my remembering self, or the days I will actually live?",
+"When you say “I'll always remember this moment,” know that it is a prediction; base your decisions not on such promises but on duration and actual experience.",
+"If you are about to give up a long, calm happiness for a brief, intense pleasure, check whether duration neglect is steering you.",
+"When designing choices for a team or for customers, set the default option according to their long-term interests, but keep opting out as easy as a single click.",
+"If you find it hard to save, apply the Save More Tomorrow logic to yourself: raise your savings rate automatically with every pay raise.",
+"Don't sign a contract without reading its fine print or having it read; according to the book, Humans usually don't read it, and this can be exploited.",
+"Write your own contracts and offers so simply that the customer can really understand them; compete with a better product, not by confusing people.",
+"When you hear an important number, say “This could be an anchor”; when a problem is presented, ask “Would my decision change if it were framed differently?”",
+"In big decisions, rather than trusting your intuition, imagine someone watching you from the outside; a minefield is easier to see when someone else is walking into it.",
+"Add routines such as checklists, reference-class forecasting and premortems to your organization's decision processes.",
+"Audit decisions at three stages: Was the problem framed correctly? Was the relevant information gathered? Was there a review at the end?",
+"Treat running meetings as a skill and develop it; the book stresses that there is almost no systematic training for it.",
+"Build a shared language for biases in your team (anchor, narrow framing, excessive coherence); naming them makes it easier to look out for one another.",
+"Evaluate your team's decisions not only by their outcomes but by how they were made; this steers people toward better processes."
+],
+"senaryolar": [
+{
+"durum": "A company wants to increase employee participation in its pension plan. One manager proposes compulsory participation; another proposes automatic enrollment, with anyone who wishes able to opt out by checking a single box.",
+"soru": "According to the book, which option fits libertarian paternalism?",
+"secenekler": [
+"Automatic enrollment with an easy opt-out",
+"Compulsory participation, because that is in everyone's interest",
+"No intervention at all, because employees are rational",
+"A pay deduction for those who do not participate"
+],
+"aciklama": "Automatic enrollment as the default is a nudge; no one's freedom is reduced, because checking a box is enough to opt out."
+},
+{
+"durum": "A friend wants to give up a calm and satisfying five-year job for a very exciting two-year startup offer that will most likely end badly, saying, “If I don't, I'll regret it for the rest of my life.”",
+"soru": "According to Kahneman's conclusions, what warning can be given about this reasoning?",
+"secenekler": [
+"Anticipated regret is always the most reliable criterion for decisions",
+"Anticipated regret is the verdict of the remembering self",
+"Duration is irrelevant; only the intensity of the experience should count",
+"Every opportunity that will end badly should be rejected, whatever its duration"
+],
+"aciklama": "The author says that advice of the “Don't do it, you will regret it” type is the verdict of the remembering self, and that an observer looking after the interests of the experiencing self might advise differently. The book does not impose a choice; it recommends also taking duration and experience into account."
+},
+{
+"durum": "An investment committee is discussing an investment that turned out badly. Some members blame the analyst who made the decision purely on the basis of the outcome, although the analysis, data and process had been handled meticulously.",
+"soru": "According to the book's last paragraph, what should the committee evaluate to get better decisions?",
+"secenekler": [
+"Only the outcome, because the outcome shows everything",
+"How the decision was made, as well as its outcome",
+"The analyst's past number of successes",
+"The general mood of the market that day"
+],
+"aciklama": "Decision makers make better choices when they know their decisions will be judged by how they were made, not only by how they turned out."
+},
+{
+"durum": "A consumer-credit company states its interest terms in small print in the middle of a 20-page contract and says, “We've disclosed the information anyway.”",
+"soru": "According to the book, what is wrong with this approach?",
+"secenekler": [
+"Nothing; as long as information is disclosed, the customer is protected",
+"Interest rates should not appear in the contract at all",
+"The only problem is that the contract is not written in English",
+"Humans don't read the fine print; simple contracts are needed"
+],
+"aciklama": "The extreme form of the rational-agent model treats disclosure of information as sufficient; the recommendations of Nudge call for contracts simple enough for Humans to read and understand."
+},
+{
+"durum": "A project manager is very optimistic when estimating the duration of his own project. He has read Kahneman's book and says, “Now that I know my biases, I won't make this mistake.”",
+"soru": "According to the Conclusions, how realistic is this expectation?",
+"secenekler": [
+"Completely realistic; knowing about a bias eliminates it",
+"Realistic; System 2 always corrects System 1",
+"Not realistic; System 1 is not readily educable, and knowing is not enough",
+"Not realistic; the planning fallacy occurs only in teams"
+],
+"aciklama": "Kahneman says his own intuitive thinking is still prone to the planning fallacy; he has improved only in recognizing risky situations. Organizational procedures (reference-class forecasting, premortems) are more effective."
+},
+{
+"durum": "A city council is debating whether to allow meat labels that say only “90% fat-free.”",
+"soru": "What does the USDA rule described in the book stipulate on this point?",
+"secenekler": [
+"It allows it if “10% fat” appears in equal type",
+"It bans the phrase “90% fat-free” entirely",
+"It makes only the phrase “10% fat” compulsory",
+"It bans any percentage on the label"
+],
+"aciklama": "“90% fat-free” may be used, but only if “10% fat” is also displayed contiguous to it, in the same color, size and type and on the same background. This is a safeguard against the framing effect."
+},
+{
+"durum": "A financial institution wants to reduce errors in major investment decisions. The options: ask every analyst to be more careful, or add a mandatory checklist, reference-class forecasting and a premortem to the decision process.",
+"soru": "According to the book, which will be more effective, and why?",
+"secenekler": [
+"Asking analysts to be careful; individuals easily correct themselves",
+"Both are ineffective; biases cannot be reduced in any way",
+"Organizational procedures; organizations think slowly and can impose order",
+"Telling analysts to trust their intuitions more"
+],
+"aciklama": "Organizations are better than individuals at avoiding errors: they naturally think more slowly and can enforce orderly procedures."
+}
+],
+"sorular": [
+{
+"soru": "According to Kahneman, when may choosing by the quality of the memory be justified?",
+"secenekler": [
+"Always, because the remembering self makes the decisions",
+"In extreme cases such as the possibility of post-traumatic stress",
+"Only in short experiments such as the cold hand",
+"It can never be justified"
+],
+"aciklama": "It may be justified in extreme cases, for example when there is a risk of PTSD; but the cold-hand experience was not traumatic."
+},
+{
+"soru": "Which statement about the remembering self is true?",
+"secenekler": [
+"It is a construction of System 2; its rules come from System 1",
+"Both it and its rules are products of System 1",
+"Both it and its rules are products of System 2",
+"It is a separate structure, independent of both systems"
+],
+"aciklama": "The remembering self is a construction of System 2; duration neglect and the peak-end rule, however, are features of memory, that is, of System 1."
+},
+{
+"soru": "According to the book, what is the central fact of our existence?",
+"secenekler": [
+"That time is the ultimate finite resource",
+"That memories matter more than anything",
+"That happiness is genetic",
+"That money determines happiness"
+],
+"aciklama": "Time is the ultimate finite resource, but the remembering self ignores this fact."
+},
+{
+"soru": "What bias does the combination of duration neglect and the peak-end rule produce?",
+"secenekler": [
+"Preferring long moderate happiness to brief intense joy",
+"Giving equal weight to every experience",
+"Preferring brief intense joy to long happiness",
+"Looking only at the average"
+],
+"aciklama": "A bias that favors a short period of intense joy over a long period of moderate happiness; its mirror image is fearing brief intense pain more than long moderate pain."
+},
+{
+"soru": "Why does the advice “Don't do it, you will regret it” sound wise?",
+"secenekler": [
+"Because it is the verdict of the remembering self",
+"Because it is the voice of the experiencing self",
+"Because it is always statistically correct",
+"Because it rests on System 2's careful calculation"
+],
+"aciklama": "Anticipated regret is the verdict of the remembering self, and we are inclined to accept such verdicts as final; but that perspective is not always correct."
+},
+{
+"soru": "In the duration-weighted view, why might an hour of violin practice gain extra weight?",
+"secenekler": [
+"Because it is very memorable",
+"Because it is an expensive and time-consuming activity",
+"Because it enriches the music of later years",
+"Because it is a peak moment"
+],
+"aciklama": "A moment can gain importance by altering the experience of subsequent moments; likewise a brief event that causes PTSD should be weighted by the long misery it causes."
+},
+{
+"soru": "According to the book, how should the statement “I will always remember this” be regarded?",
+"secenekler": [
+"As a prediction that often turns out false",
+"As a certain fact",
+"As a definitive and reliable verdict of the experiencing self",
+"As a meaningless cliché"
+],
+"aciklama": "Even when uttered sincerely, it is a prediction that often proves false; many things we say we will always remember are forgotten ten years later."
+},
+{
+"soru": "According to Kahneman, which treatment-related question may yield different results depending on which self is taken as the basis?",
+"secenekler": [
+"Setting drug prices",
+"Deciding where to build new hospitals",
+"Setting doctors' salaries",
+"Ranking blindness against deafness"
+],
+"aciklama": "The ranking of these conditions may change depending on whether they are measured by fear, by the suffering experienced, or by the desire for relief."
+},
+{
+"soru": "For economists and decision theorists, what is the only test of rationality?",
+"secenekler": [
+"Whether beliefs fit reality",
+"Internal consistency",
+"Emotional calm",
+"Social benefit"
+],
+"aciklama": "Rationality is logical coherence, reasonable or not; even a belief in ghosts can count as rational if it is consistent."
+},
+{
+"soru": "What does Kahneman say his research showed?",
+"secenekler": [
+"That people are irrational",
+"That people are completely rational",
+"That emotions alone completely determine every decision",
+"That the rational-agent model does not fit Humans"
+],
+"aciklama": "“Irrational” is a strong word connoting impulsivity and stubbornness; the research only showed that the rational-agent model does not describe Humans well."
+},
+{
+"soru": "Which of these is NOT listed in the book among the things an Econ would not be susceptible to?",
+"secenekler": [
+"Priming",
+"Budget constraints",
+"Narrow framing",
+"Preference reversals"
+],
+"aciklama": "The book lists priming, WYSIATI, narrow framing, the inside view and preference reversals; a budget constraint is not a bias."
+},
+{
+"soru": "What is the title of the book in which Milton Friedman expressed his view?",
+"secenekler": [
+"Free to Choose",
+"Nudge",
+"A Theory of Rational Addiction",
+"The Wealth of Nations"
+],
+"aciklama": "Free to Choose; it reflects the libertarian outlook of the Chicago school."
+},
+{
+"soru": "What valuable lesson does Kahneman draw from Gary Becker's quip about obesity?",
+"secenekler": [
+"That one should first look for a good reason behind odd behavior",
+"That obesity is purely psychological",
+"That a cure for diabetes will soon be found",
+"That economists should stay out of health and nutrition entirely"
+],
+"aciklama": "Psychological interpretations should be invoked only when the reasons become implausible; Kahneman thinks Becker's explanation of obesity probably is implausible."
+},
+{
+"soru": "According to the book, why is freedom “free” for the Chicago school?",
+"secenekler": [
+"Because the state provides no services",
+"Because taxes are low",
+"Because rational agents do not make mistakes",
+"Because the market always wins"
+],
+"aciklama": "For behavioral economists, the cost of freedom is borne by those who choose badly and by society; for the Chicago school there is no such problem, because rational agents do not make mistakes."
+},
+{
+"soru": "Who wrote the book Nudge?",
+"secenekler": [
+"Kahneman and Tversky",
+"Milton Friedman and Gary Becker",
+"Thaler and Sunstein",
+"Thaler and Benartzi"
+],
+"aciklama": "The economist Richard Thaler and the jurist Cass Sunstein, 2008."
+},
+{
+"soru": "According to the book, why is it hard to deviate from the default option?",
+"secenekler": [
+"Because it is legally prohibited",
+"Because deviating brings effort, responsibility and regret",
+"Because it is always more expensive",
+"Because people never notice that a default exists"
+],
+"aciklama": "The default is perceived as the normal choice; deviating from it requires more effortful deliberation, takes on responsibility and evokes more regret than doing nothing."
+},
+{
+"soru": "In the Save More Tomorrow plan, when does the savings rate increase?",
+"secenekler": [
+"By a fixed amount every month",
+"Only at the end of the year",
+"Every time a raise is received",
+"When the company makes a profit"
+],
+"aciklama": "It rises automatically by a fixed proportion with each raise, until the employee gives notice of opting out."
+},
+{
+"soru": "How does Save More Tomorrow overcome resistance to an immediate loss?",
+"secenekler": [
+"By giving the employee an extra bonus",
+"By tying the increase to future raises",
+"By making saving a legal requirement for everyone",
+"By raising interest rates"
+],
+"aciklama": "There is no immediate change; because the increases come with raises, losses become foregone gains, which are easier to bear."
+},
+{
+"soru": "What is the official name of the British government unit known as the “Nudge Unit”?",
+"secenekler": [
+"Office of Information and Regulatory Affairs",
+"Choice Architecture Office",
+"Rational Policy Unit",
+"Behavioural Insight Team"
+],
+"aciklama": "The Behavioural Insight Team; Thaler is an adviser to the team. OIRA is the US office that Sunstein headed."
+},
+{
+"soru": "According to the book, what is the statement “System 1 does X” a shortcut for?",
+"secenekler": [
+"“The left half of the brain does X”",
+"“X is chosen consciously”",
+"“X is done with emotion”",
+"“X occurs automatically”"
+],
+"aciklama": "The systems are not real structures in the brain; “System 1 does X” means “X occurs automatically.”"
+},
+{
+"soru": "According to the book, which statement about System 2 is true?",
+"secenekler": [
+"It is a paragon of rationality",
+"It is merely System 1's apologist",
+"It has unlimited knowledge, capacity and always-correct logic",
+"It is who we think we are, and it often endorses System 1"
+],
+"aciklama": "System 2 articulates judgments and makes choices, but it often rationalizes System 1's ideas; still, it blocks impulses, and it is limited."
+},
+{
+"soru": "What are the three conditions for acquiring skill given in the book?",
+"secenekler": [
+"Intelligence, motivation, a good teacher",
+"A regular environment, practice, rapid feedback",
+"Long experience, high pay and a strongly competitive environment",
+"Innate talent, patience, luck"
+],
+"aciklama": "When these conditions are met, intuitive judgments are usually accurate."
+},
+{
+"soru": "According to the book, what is the essential feature of a heuristic answer?",
+"secenekler": [
+"It is always simpler than the original question",
+"It is always wrong",
+"It is generated at random",
+"It is more accessible"
+],
+"aciklama": "A heuristic answer is not necessarily simpler or more frugal, only more accessible; it is often approximately correct."
+},
+{
+"soru": "Why does Kahneman say he wrote his book for critics and gossipers rather than decision makers?",
+"secenekler": [
+"Because decision makers don't read books",
+"Because gossipers are smarter",
+"Because errors are easier to see in others",
+"Because critics and commentators buy more books"
+],
+"aciklama": "Observers are less cognitively busy and more open to information than actors; it is easier to see an error in someone else than in oneself."
+},
+{
+"soru": "According to the book, what are the three stages of decision production?",
+"secenekler": [
+"Framing, information gathering, review",
+"Idea, vote, implementation",
+"Budgeting, board approval, internal audit and reporting",
+"Analysis, presentation, approval"
+],
+"aciklama": "They correspond to the design, fabrication and final inspection stages in a factory."
+}
+],
+"kartlar": [
+{
+"on": "The book's three distinctions",
+"arka": "Two systems (1 and 2), two species (Econs and Humans), two selves (experiencing and remembering)."
+},
+{
+"on": "The cold-hand choices",
+"arka": "Manifestly absurd; an objective observer would choose the short trial. People's choices for themselves are “mistakes.”"
+},
+{
+"on": "The origin of the remembering self",
+"arka": "A construction of System 2; but duration neglect and the peak-end rule come from System 1 (memory)."
+},
+{
+"on": "The place of time",
+"arka": "The central fact of existence: time is the ultimate finite resource; the remembering self ignores it."
+},
+{
+"on": "The biases of duration neglect",
+"arka": "Preferring brief intense joy to long moderate happiness; fearing brief intense pain more; accepting long unpleasantness because it will end well."
+},
+{
+"on": "“Don't do it, you will regret it”",
+"arka": "The verdict of the remembering self; an observer looking after the experiencing self might advise differently."
+},
+{
+"on": "Duration-weighted well-being",
+"arka": "Treats all moments alike; a moment gains weight by being dwelt upon or by affecting later moments."
+},
+{
+"on": "“I will always remember”",
+"arka": "A promise or prediction; even when sincere, it often proves false."
+},
+{
+"on": "The two selves and health policy",
+"arka": "The ranking of blindness/deafness or colostomy/dialysis may change depending on fear, suffering experienced or desire for relief."
+},
+{
+"on": "Rationality (in economics)",
+"arka": "Internal consistency, reasonable or not. Even belief in ghosts is rational if consistent."
+},
+{
+"on": "The word “irrational”",
+"arka": "The wrong label, according to Kahneman; Humans are simply not well described by the rational-agent model."
+},
+{
+"on": "The Chicago school",
+"arka": "Protecting rational people against their own choices is unnecessary, even immoral; Friedman: Free to Choose."
+},
+{
+"on": "The theory of rational addiction",
+"arka": "A rational agent who prefers intense immediate gratification may knowingly accept future addiction (Becker and colleagues)."
+},
+{
+"on": "Becker's lesson",
+"arka": "Look first for a good reason behind odd behavior; invoke psychology only when the reasons become implausible."
+},
+{
+"on": "The cost of freedom",
+"arka": "In behavioral economics it is paid by those who choose badly and by society; for Chicago, freedom is free."
+},
+{
+"on": "Libertarian paternalism",
+"arka": "Nudging people toward their long-term interests without restricting their freedom (Thaler and Sunstein)."
+},
+{
+"on": "Choice architecture",
+"arka": "The framing of a decision; it has a great effect on the outcome."
+},
+{
+"on": "The power of the default",
+"arka": "It is perceived as the normal choice; deviating brings effort, responsibility and regret."
+},
+{
+"on": "Save More Tomorrow",
+"arka": "Thaler and Benartzi (2003): savings rise automatically with every raise; a foregone gain instead of a loss."
+},
+{
+"on": "Nudge Unit",
+"arka": "Britain's Behavioural Insight Team; its adviser is Thaler."
+},
+{
+"on": "OIRA and Sunstein",
+"arka": "Sunstein headed this office under Obama; “clear, simple, salient, and meaningful disclosures.”"
+},
+{
+"on": "The 90% fat-free rule",
+"arka": "USDA: allowed if “10% fat” is displayed contiguous to it, in the same color, size and type."
+},
+{
+"on": "Are the systems real?",
+"arka": "No; “System 1 does X” is shorthand for “X occurs automatically.”"
+},
+{
+"on": "The role of System 2",
+"arka": "Who we think we are; it often rationalizes System 1, but it also blocks impulses."
+},
+{
+"on": "The conditions for acquiring skill",
+"arka": "A regular environment, adequate practice, rapid and unequivocal feedback."
+},
+{
+"on": "The heuristic answer",
+"arka": "Not simpler, but more accessible; often approximately right, sometimes quite wrong."
+},
+{
+"on": "The minefield rule",
+"arka": "Recognize the signs, slow down, ask System 2 for reinforcement (the Müller-Lyer example)."
+},
+{
+"on": "Organizational tools",
+"arka": "Checklists, reference-class forecasting, the premortem, a shared vocabulary."
+},
+{
+"on": "The decision factory",
+"arka": "Framing, information gathering, review; routine quality control."
+},
+{
+"on": "Watercooler gossip",
+"arka": "More precise gossip → better decisions; decisions should also be judged by how they were made."
+}
+],
+"gorsel_sorular": []
+}

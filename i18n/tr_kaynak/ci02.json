@@ -1,0 +1,502 @@
+{
+ "id": "ci02",
+ "kitap": "cialdini",
+ "bolum": "Giriş ve Bölüm 1 — Etki Silahları",
+ "baslik": "Taklitçiler, Jujitsu ve Karşıtlık İlkesi",
+ "alt": "Tetikleyicileri taklit edenler, zahmetsiz manipülasyon ve “önce pahalısı” kuralı",
+ "ozet": "Doğada başka türlerin tetikleyicilerini taklit edip onları sömüren canlılar var; insan dünyasında da otomatik tepkilerimizi tetikleyip kullanan “sömürücüler” bulunuyor. Bu modül, etki silahlarının ortak bileşenlerini, jujitsu benzetmesini ve satıcıların en sevdiği araçlardan karşıtlık ilkesini (contrast principle) ev, takım elbise ve otomobil satışı örnekleriyle anlatıyor; bölümün okur raporu olan Sharon'un mektubuyla bitiyor.",
+ "dersler": [
+  {
+   "baslik": "Taklitçiler (mimics): Photuris ateşböceğinin ölümcül hilesi",
+   "metin": "Davranış bantlarını tetiklemeyi keşfedenler yalnızca kayıtlı “cik-cik” sesleri ve renkli tüylerle deney yapan etologlar değil. Doğada “taklitçi” denen bir grup canlı, başka hayvanların tetikleyici özelliklerini kopyalayarak onların doğru bandı yanlış zamanda çalmasını sağlıyor ve bu uygunsuz tepkiyi kendi çıkarı için kullanıyor. En sert örnek, Photuris cinsi ateşböceklerinin dişileri: Photinus cinsinin erkekleri bu kana susamış dişilerden uzak durur. Ama dişiler avlarının zayıf noktasını bulmuş: Photinus türünün “çiftleşmeye hazırım” anlamına gelen özel yanıp sönme kodu. Bu ışık kodunu taklit eden dişi, kur bandı tetiklenen erkekleri aşkın değil ölümün kucağına çekip yiyor.",
+   "noktalar": [
+    "Taklitçi: başka türün tetikleyicisini kopyalayan canlı",
+    "Amaç: doğru bandı yanlış zamanda çaldırıp sömürmek",
+    "Photuris dişileri, Photinus erkeklerinin kur ışığını taklit eder",
+    "Böcekler avlarının otomatikliğini en sert sömürenlerdir"
+   ]
+  },
+  {
+   "baslik": "Kılıç dişli horozbina (saber-toothed blenny) ve temizlikçi balık",
+   "metin": "Daha az acımasız bir sömürü örneği denizde. İki balık türü ilginç bir işbirliği kurmuş: iri bir orfoz (grouper) ile ona temizlikçilik yapan çok daha küçük bir balık. Temizlikçi, büyük balığın dişlerine ve solungaçlarına yapışan mantar ve parazitleri toplamak için ağzına bile girebilir; büyük balık temizlenir, küçüğü de kolay bir yemek bulur. Orfoz normalde yaklaşan her küçük balığı yer; ama temizlikçi kendine özgü dalgalı bir dans yapınca tamamen durur ve ağzı açık hâlde hareketsiz bekler. Bu dans, büyük balığın edilgenliğini tetikleyen özellik. Kılıç dişli horozbina bu dansı taklit ederek yaklaşır, orfozu uyuşmuş gibi hareketsiz bırakır, sonra etinden bir lokma koparıp kurban toparlanamadan kaçar.",
+   "noktalar": [
+    "Orfoz ile temizlikçi balık karşılıklı yarar ilişkisinde",
+    "Temizlikçinin dalgalı dansı orfozu hareketsizleştirir",
+    "Horozbina dansı taklit edip bir lokma koparır",
+    "Sömürü her zaman ölümcül olmak zorunda değil"
+   ]
+  },
+  {
+   "baslik": "İnsan ormanında otomatik etki silahları (weapons of influence)",
+   "metin": "Yazara göre insan dünyasında da üzücü bir paralel var: Bizim otomatik tepki biçimlerimizin tetikleyicilerini taklit eden sömürücüler. Hayvanların çoğunlukla içgüdüsel bantlarından farklı olarak bizim bantlarımız genellikle öğrenip kabul ettiğimiz psikolojik ilkelerden ve klişelerden gelişir. Bu ilkelerin bazıları insan davranışını yönlendirmede muazzam bir güce sahip. Onlara hayatımızın çok erken bir döneminden beri maruz kaldığımız için güçlerini nadiren fark ederiz. Oysa başkalarının gözünde her biri hazır bekleyen bir silah: otomatik etkinin silahı. Bu silahları iyi bilen insanlar bir sosyal karşılaşmadan ötekine geçip başarıyla “evet” toplar; bazen doğru seçilmiş tek bir kelime, içimizdeki bir bandı başlatmaya yeter.",
+   "noktalar": [
+    "İnsan bantları çoğunlukla öğrenilmiş ilke ve klişelerden gelir",
+    "Bu ilkelere erken yaşta alıştığımız için güçlerini fark etmeyiz",
+    "Başkaları için her ilke hazır bir silahtır",
+    "Bazen tek bir doğru kelime bandı başlatır"
+   ]
+  },
+  {
+   "baslik": "Kuyumcu arkadaş artık bilerek yapıyor: “İndirimli” etiketi",
+   "metin": "Turkuaz hikâyesindeki dükkân sahibi ilk seferinde kazara kazandı; ama “pahalı = iyi” klişesini düzenli ve kasıtlı olarak kullanmaya başlaması uzun sürmedi. Artık turizm sezonunda zor satılan bir ürünü hızlandırmak için önce fiyatını ciddi biçimde yükseltiyor. Bunun çok kârlı olduğunu söylüyor: Hazırlıksız turistlerde işe yaradığında, ki sık sık yarıyor, kâr marjı muazzam oluyor. İlk anda işe yaramasa bile ürünü “…'dan indirildi” diye etiketleyip orijinal fiyatına satabiliyor ve yine de şişirilmiş rakamın yarattığı “pahalı = iyi” etkisinden yararlanıyor. Böylece hem kalite arayanlar hem de indirim avcıları aynı klişeyle yakalanıyor.",
+   "noktalar": [
+    "Kazara keşfedilen etki kasıtlı taktiğe dönüştü",
+    "Zor satılan ürünün önce fiyatı yükseltiliyor",
+    "Olmazsa “…'dan indirildi” etiketiyle orijinal fiyata satılıyor",
+    "Şişirilmiş rakam hâlâ “pahalı = iyi” algısı yaratıyor"
+   ]
+  },
+  {
+   "baslik": "Drubeck kardeşler: “kulağı ağır” satıcı",
+   "metin": "Yazar ve kültür tarihçisi Leo Rosten, 1930'larda büyüdüğü mahallede erkek terzi dükkânı işleten Drubeck kardeşleri, Sid ve Harry'yi anlatıyor. Satıcı Sid, yeni bir müşteri üç kanatlı aynanın önünde takım denerken kulaklarının iyi duymadığını söyler ve konuşma boyunca müşteriden daha yüksek sesle konuşmasını isterdi. Müşteri beğendiği takımın fiyatını sorunca Sid, arka tarafta çalışan baş terzi kardeşine seslenirdi: “Harry, bu takım kaç?” Harry, gerçek fiyatı fazlasıyla abartarak “O güzel saf yün takım için kırk iki dolar” diye cevap verirdi. Sid duymamış gibi elini kulağına götürüp tekrar sorar, Harry yine “Kırk iki dolar” derdi. Sonra Sid müşteriye dönüp “Yirmi iki dolar diyor” derdi. Pek çok müşteri, zavallı Sid “hatayı” fark etmeden bu “pahalı = iyi” kelepiriyle dükkândan koşarak çıkardı.",
+   "noktalar": [
+    "Kaynak: Leo Rosten, 1930'lar",
+    "Sid ağır işittiğini söylüyor, Harry fiyatı abartıyor",
+    "“Kırk iki dolar” müşteriye “yirmi iki dolar” diye aktarılıyor",
+    "Müşteri hem kaliteli mal hem kelepir aldığını sanıyor"
+   ]
+  },
+  {
+   "baslik": "Jujitsu benzetmesi: manipülasyon görünmeden manipülasyon",
+   "metin": "Etki silahlarının çoğunda ortak birkaç bileşen var. İlk ikisini gördük: gücün neredeyse mekanik biçimde harekete geçmesi ve bu gücün tetiklemeyi bilen herkes tarafından sömürülebilmesi. Üçüncüsü, silahın gücünü kullanana nasıl ödünç verdiği. Bu silahlar, birini zorla boyun eğdirmek için kullanılan ağır sopalar gibi göze batan bir cephanelik değil. Süreç çok daha incelikli: Durumda zaten var olan büyük etki kaynaklarını tetikleyip hedefe yöneltmek yeterli. Yazar bunu jujitsuya benzetiyor: Jujitsu yapan bir kadın kendi gücünü çok az kullanır, yerçekimi, kaldıraç, momentum ve eylemsizlik gibi doğal ilkeleri kullanarak daha güçlü bir rakibi yenebilir. Bunun sömürücüye sağladığı en büyük ek avantaj şu: Manipülasyon gibi görünmeden manipüle edebilmek. Kurbanlar bile itaatlerini kâr eden kişinin planına değil, doğal güçlere bağlar.",
+   "noktalar": [
+    "Bileşen 1: gücün neredeyse mekanik biçimde devreye girmesi",
+    "Bileşen 2: tetiklemeyi bilen herkesin bunu sömürebilmesi",
+    "Bileşen 3: güç kullanıcıya zahmetsizce ödünç verilir",
+    "Jujitsu: rakibin değil doğanın gücünü kullanmak",
+    "Kurban bile manipüle edildiğini fark etmez"
+   ]
+  },
+  {
+   "baslik": "Karşıtlık ilkesi (contrast principle)",
+   "metin": "Örnek olarak yazar algıdaki karşıtlık ilkesini anlatıyor: Art arda sunulan iki şey arasındaki farkı algılama biçimimizi etkiler. Kısaca, ikinci şey birincisinden epey farklıysa onu olduğundan daha da farklı görürüz. Önce hafif bir nesne, sonra ağır bir nesne kaldırırsak ikincisini tek başına kaldırdığımızdan daha ağır sanırız. İlke psikofizikte iyi bilinir ve ağırlık dışında her türlü algıya uygulanır. Bir kokteylde güzel bir kadınla konuşurken yanımıza daha az çekici bir kadın gelirse, ikinciyi olduğundan daha az çekici buluruz. Arizona State ve Montana State üniversitelerindeki çalışmalara göre medyanın gerçek dışı güzellikteki modelleri, kendi sevgilimizin görünüşünden daha az memnun olmamıza bile yol açabilir: Popüler dergilerdeki reklamlara bakan öğrenciler ortalama görünümlü bir karşı cins fotoğrafını daha az çekici buldu; Charlie'nin Melekleri dizisini izlerken olası bir kör randevunun fotoğrafını puanlayan yurt sakini erkekler de kadını, başka bir program izleyenlere göre daha az çekici değerlendirdi.",
+   "noktalar": [
+    "İkinci şey ilkinden farklıysa fark olduğundan büyük algılanır",
+    "Önce hafif, sonra ağır nesne: ikincisi daha ağır gelir",
+    "İlke ağırlık dışındaki algılara da uygulanır",
+    "Dergi reklamlarından sonra ortalama yüzler daha az çekici bulundu",
+    "Charlie'nin Melekleri izleyenler kör randevuyu daha düşük puanladı"
+   ]
+  },
+  {
+   "baslik": "Üç kova deneyi",
+   "metin": "Psikofizik laboratuvarlarında öğrencilere ilkeyi bizzat yaşatmak için güzel bir gösteri yapılır. Öğrencinin önünde üç kova su vardır: biri soğuk, biri oda sıcaklığında, biri sıcak. Öğrenci bir elini soğuk suya, öbürünü sıcak suya koyar; sonra iki elini birden ılık suya daldırır. Yüzündeki şaşkın gülümseme her şeyi anlatır: İki el aynı kovada olduğu hâlde, soğuk sudan gelen el suyu sıcak, sıcak sudan gelen el ise soğuk hisseder. Ders şu: Aynı şey, burada oda sıcaklığındaki su, kendisinden önce gelen şeye göre çok farklı algılanabilir. Satışta bu, aynı fiyatın önce gösterilen fiyata göre yüksek ya da düşük görünebileceği anlamına geliyor.",
+   "noktalar": [
+    "Üç kova: soğuk, ılık, sıcak",
+    "Elleri önce soğuk ve sıcak suya, sonra ılık suya koyulur",
+    "Aynı ılık su bir ele sıcak, öbürüne soğuk gelir",
+    "Algı, öncesinde gelen deneyime göre değişir"
+   ]
+  },
+  {
+   "baslik": "Önce takım, sonra kazak: hazır giyim mağazası",
+   "metin": "Karşıtlık ilkesinin büyük avantajı yalnızca işe yaraması değil, neredeyse fark edilmemesi; kullanan kişi durumu kendi lehine kurmuş gibi görünmeden kazanç sağlar. Bir adam şık bir erkek giyim mağazasına girip üç parçalı bir takım ve bir kazak almak istediğini söylüyor. Sağduyu, önce ucuz olanı göstermeyi önerebilir; adam takıma çok para verince kazağa fazla harcamak istemeyebilir. Ama mağazalar satış personeline önce pahalı ürünü satmayı öğretir. Adam 95 dolarlık bir kazak fikrine karşı çıkabilir; ama az önce 495 dolarlık bir takım aldıysa 95 dolar fazla gelmez. Aynısı gömlek, ayakkabı, kemer gibi aksesuarlar için de geçerli. Satış motivasyonu analistleri Whitney, Hubin ve Murphy'ye göre, takım almak için gelen bir adam bile aksesuarları takımdan sonra alırsa neredeyse her zaman daha fazla öder. Tersini yapmak ise ilkeyi aleyhe çevirir: Önce ucuz ürün gösterilirse pahalısı daha da pahalı görünür.",
+   "noktalar": [
+    "Karşıtlık ilkesi işe yarar ve neredeyse fark edilmez",
+    "Önce pahalı ürün: 495 dolarlık takımdan sonra 95 dolarlık kazak",
+    "Aksesuarlar takımdan sonra satılınca daha çok harcanır",
+    "Kaynak: Whitney, Hubin ve Murphy",
+    "Önce ucuzu göstermek pahalıyı daha pahalı gösterir"
+   ]
+  },
+  {
+   "baslik": "Emlakçı Phil'in “hazırlık evleri” (setup properties)",
+   "metin": "Yazar, emlak şirketlerinin taktiklerini gizlice incelerken bir hafta sonu boyunca bir satış danışmanına, adına Phil diyelim, ev gösterimlerinde eşlik ediyor. Phil'in her yeni müşteri grubuna önce birkaç kötü evle başladığını fark ediyor. Sorduğunda Phil gülüyor: Bunlar “hazırlık” evleri. Şirket listesinde şişirilmiş fiyatlarla bir iki harap ev tutuyor; bu evler satılmak için değil, gösterilmek için orada, böylece gerçek portföy karşılaştırmada parlıyor. Bütün danışmanlar bunu kullanmıyor ama Phil kullanıyor. Asıl satmak istediği evi harap evlerden sonra gösterdiğinde müşterilerin “gözlerinin parladığını” görmekten hoşlandığını söylüyor.",
+   "noktalar": [
+    "Önce şişirilmiş fiyatlı harap evler gösterilir",
+    "Bu evler satılmak için değil karşılaştırma için listededir",
+    "Asıl ev, kötülerin ardından çok daha iyi görünür",
+    "Tüm danışmanlar değil, bazıları kullanır"
+   ]
+  },
+  {
+   "baslik": "Otomobil bayisi: ekstralar birer birer",
+   "metin": "Otomobil bayileri de karşıtlık ilkesini kullanır: Yeni arabanın fiyatı pazarlıkla belirlenene kadar bekler, sonra eklenebilecek seçenekleri tek tek önerirler. On beş bin dolarlık bir anlaşmanın ardından FM radyo gibi bir incelik için gereken yüz dolar kadar para, karşılaştırıldığında neredeyse önemsiz görünür. Füme camlar, çift yan ayna, beyaz yanaklı lastikler ya da özel döşeme gibi sırayla önerilen ekstralar için de aynısı geçerli. Hile, ekstraları birbirinden bağımsız gündeme getirmekte; böylece her küçük fiyat, çoktan belirlenmiş büyük fiyatın yanında önemsiz kalır. Deneyimli alıcıların bildiği gibi pek çok bütçe dostu fiyat bu “küçük” seçeneklerle şişer. Müşteri elinde imzalı sözleşmeyle ne olduğunu düşünürken bayi bir jujitsu ustasının bilmiş gülümsemesiyle bekler.",
+   "noktalar": [
+    "Önce araba fiyatı kesinleşir, sonra ekstralar gelir",
+    "15.000 dolardan sonra 100 dolarlık radyo önemsiz görünür",
+    "Ekstralar birbirinden bağımsız ve tek tek önerilir",
+    "Küçük kalemler toplamda fiyatı şişirir"
+   ]
+  },
+  {
+   "baslik": "Okur Raporu: Sharon'un mektubu",
+   "metin": "Bölümün okur raporu, üniversitedeki kızından mektup alan bir ebeveynden geliyor. Sharon mektuba, okumaya devam etmeden önce oturmalarını isteyerek başlıyor. Ardından yurtta çıkan yangında pencereden atladığını, kafatası kırığı ve beyin sarsıntısı geçirdiğini, olayı gören benzin istasyonu görevlisinin yanına taşındığını, ona âşık olduğunu, hamile olduğunu ve sevgilisinden kaptığı enfeksiyon yüzünden evlilik testlerini geçemediklerini anlatıyor. Sonra hepsinin uydurma olduğunu açıklıyor: yangın, hastane, hamilelik, nişan, enfeksiyon, sevgili, hiçbiri yok. Gerçek şu: Amerikan tarihinden “D”, kimyadan “F” almış ve ailesinin bu notları “doğru bir perspektiften” görmesini istiyor. Yazarın yorumu: Sharon kimyadan kalıyor olabilir ama psikolojiden “A” alır. Korkunç senaryolardan sonra kötü notlar neredeyse iyi haber gibi görünüyor; karşıtlık ilkesinin saf hâli.",
+   "noktalar": [
+    "Önce uydurma felaketler, sonra gerçek kötü haber",
+    "Gerçek: tarihten D, kimyadan F",
+    "Kötü notlar felaketlerin yanında hafif kalır",
+    "Yazar: “psikolojiden A alır”",
+    "Karşıtlık ilkesi kötü haber verirken de işler"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir satıcı sana önce çok pahalı bir seçenek gösterdiyse, ikinci seçeneğin fiyatını ilk fiyata göre değil kendi bütçene göre değerlendir.",
+  "Mağazada büyük alışverişi yaptıktan sonra gelen aksesuar önerilerini ayrı ayrı tart: “Bunu tek başına gelseydim alır mıydım?”",
+  "Araba ya da ev gibi büyük alımlarda ekstraları baştan bir liste hâlinde iste ve toplam fiyat üzerinden konuş; tek tek öneriler fiyatı şişirir.",
+  "Emlak gezisinde ilk gördüğün evler kötüyse ve fiyatları yüksekse, bunun bir “hazırlık” gösterimi olabileceğini aklında tut.",
+  "“…'dan indirildi” etiketi gördüğünde eski fiyatın gerçekten o fiyattan satılıp satılmadığını sorgula; şişirilmiş rakam da bir etki aracıdır.",
+  "Kötü bir haber vermen gerekiyorsa karşıtlık ilkesini kandırmak için değil, bağlam sunmak için kullan; Sharon gibi sahte felaket uydurmak güveni zedeler.",
+  "Sosyal medyada sürekli kusursuz görüntüler gördükten sonra partnerine ya da kendine bakışının karşıtlıkla bozulabileceğini bil.",
+  "Kendi ürününü sunarken en kapsamlı paketi önce göstermek meşru bir yöntemdir; ama gösterdiğin her seçeneğin gerçek ve satılabilir olmasına dikkat et.",
+  "Bir şeyin fiyatı sana “önemsiz” geldiğinde kendine sor: Önemsiz mi, yoksa az önce gördüğüm büyük rakamın yanında mı küçük görünüyor?",
+  "Manipülasyonun en güçlü hâli manipülasyon gibi görünmeyenidir; “doğal” görünen bir sıralamanın kimin işine yaradığını sor."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir mobilya mağazasında 40.000 liralık koltuk takımını aldın. Satıcı hemen ardından 3.500 liralık bir halı öneriyor ve “bu takımın yanında devede kulak” diyor.",
+   "soru": "Karşıtlık ilkesine karşı kendini korumak için en iyi soru hangisi?",
+   "secenekler": [
+    "“Takım zaten pahalıydı, bu kadarcık da olsun mu?”",
+    "“Halıya bugün tek başına gelseydim bu fiyatı öder miydim?”",
+    "“Başka müşteriler de bu halıyı takımla alıyor mu?”",
+    "“İndirimi ne kadar daha artırabilirsiniz acaba, söyler misiniz?”"
+   ],
+   "aciklama": "Takımdan sonra halı ucuz görünür. Ürünü kendi başına değerlendirmek karşıtlığın etkisini kırar."
+  },
+  {
+   "durum": "Ev bakmaya çıktın. Emlakçı ilk iki dairede seni rutubetli, karanlık ve pahalı evlere götürdü; üçüncüsü ise ferah ve “tam fiyatında”.",
+   "soru": "Bu durumda en akıllıca yaklaşım hangisi?",
+   "secenekler": [
+    "Önceki evlerden çok iyi olduğu için hemen kapora vermek",
+    "Emlakçı seni düşündüğü için iyi evi sona sakladığına inanmak",
+    "Üçüncü evi bölgedeki benzer ilanlarla kıyaslayıp değerlendirmek",
+    "Önceki evler kötü olduğuna göre bu evin fiyatının ucuz olduğunu varsaymak"
+   ],
+   "aciklama": "Phil'in hazırlık evleri tam böyle çalışır. Üçüncü evi önceki kötü evlerle değil, piyasadaki benzerleriyle karşılaştırmak gerekir."
+  },
+  {
+   "durum": "Bir yazılım şirketinde satış yapıyorsun. Müşteriye üç paket sunacaksın: Temel, Profesyonel ve Kurumsal. Hepsi gerçek ve müşterinin ihtiyacına göre seçilebilir.",
+   "soru": "Kitaptaki giyim mağazası örneğine göre sunum sırası nasıl olmalı ve etik sınır nerede?",
+   "secenekler": [
+    "Önce Temel paketi göstermek, sonra yavaş yavaş fiyatı artırmak",
+    "Satılmayacak sahte bir “Ultra” paket uydurup önce onu göstermek",
+    "Yalnızca en ucuz paketi gösterip diğerlerinden hiç söz etmemek",
+    "Önce Kurumsal'ı göstermek ama her paketi dürüstçe anlatmak"
+   ],
+   "aciklama": "Pahalı seçeneği önce göstermek karşıtlıktan yararlanır. Ama satılmayacak sahte bir seçenek uydurmak, Phil'in hazırlık evleri gibi aldatıcıdır."
+  },
+  {
+   "durum": "Galeride araba fiyatında anlaştınız. Satıcı şimdi sırayla cam filmi, paspas, uzatılmış garanti ve kaplama öneriyor; her biri “sadece birkaç bin lira”.",
+   "soru": "Kitaba göre bu taktiğe karşı en etkili savunma hangisi?",
+   "secenekler": [
+    "Ekstraların hepsini isteyip toplam fiyatı yeniden görmek",
+    "Arabanın fiyatı yüksek olduğu için ekstraları da kabul etmek",
+    "Satıcının önerdiği sırayla her birine ayrı ayrı karar vermek",
+    "Satıcıyı kırmamak için en az iki ekstrayı onaylamak"
+   ],
+   "aciklama": "Bayiler ekstraları tek tek önerir ki her biri büyük fiyatın yanında küçük kalsın. Toplamı görmek bu karşıtlığı bozar."
+  },
+  {
+   "durum": "İş yerinde yöneticine projenin bir hafta gecikeceğini söylemen gerekiyor. Bir arkadaşın “Önce batıyoruz de, sonra bir hafta gecikme var de” öneriyor.",
+   "soru": "Hangi yaklaşım hem etkili hem dürüsttür?",
+   "secenekler": [
+    "Önce sahte bir felaket anlatıp sonra gecikmeyi açıklamak",
+    "Gecikmeyi hiç söylemeyip son güne kadar beklemek",
+    "Gecikmeyi gerçek bağlamıyla ve çözüm planıyla sunmak",
+    "Gecikmenin suçunu ekip arkadaşlarına yükleyip anlatmak"
+   ],
+   "aciklama": "Sharon'un mektubu karşıtlığın gücünü gösterir; ama iş hayatında sahte felaket uydurmak güveni yıkar. Gerçek bağlamı vermek meşru bir çerçevelemedir."
+  },
+  {
+   "durum": "Bir giyim mağazasında çalışıyorsun. Müşteri hem takım elbise hem de kravat almak istiyor.",
+   "soru": "Whitney, Hubin ve Murphy'nin gözlemine göre hangi sıra daha çok satış getirir?",
+   "secenekler": [
+    "Önce kravatları gösterip ardından takımları göstermek",
+    "Önce takımı satıp aksesuarları ancak ondan sonra göstermek",
+    "İkisini aynı anda gösterip müşteriye seçimi bırakmak",
+    "Takımları göstermeden yalnızca kravat önermek"
+   ],
+   "aciklama": "Takım alındıktan sonra aksesuar fiyatları karşılaştırmada küçük görünür; analistlere göre müşteri neredeyse her zaman daha fazla öder."
+  },
+  {
+   "durum": "Bir kuyumcuda bir yüzüğün etiketinde üstü çizili yüksek bir fiyat ve altında “indirimli” fiyat var. Satıcı “bugün bu fiyata kaçmaz” diyor.",
+   "soru": "Kitaptaki kuyumcu arkadaş örneğini bilen biri ne düşünmeli?",
+   "secenekler": [
+    "Üstü çizili rakam bu kadar yüksek olduğuna göre yüzük çok değerlidir",
+    "Satıcı indirim yaptığına göre bu fiyattan hemen almalıyım",
+    "Bu kadar indirim varsa dükkân bu satıştan zarar ediyordur",
+    "Üstü çizili rakam şişirilmiş olabilir; gerçek değeri ayrıca araştırmalıyım"
+   ],
+   "aciklama": "Kitaptaki kuyumcu önce fiyatı şişirip sonra “…'dan indirildi” diyerek orijinal fiyata satıyordu. Çizili rakam gerçek değeri göstermeyebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Doğada “taklitçi” (mimic) denen canlılar ne yapar?",
+   "secenekler": [
+    "Başka türlerin tetikleyicilerini kopyalayıp onları sömürür",
+    "Kendi türlerinin davranışlarını yavrularına adım adım öğretir",
+    "Avcılardan saklanmak için çevrenin rengini alır",
+    "Başka türlerle eşit yarar sağlayan işbirliği kurar"
+   ],
+   "aciklama": "Taklitçiler başka hayvanların tetikleyici özelliklerini taklit ederek onların doğru bandı yanlış zamanda çalmasını sağlar."
+  },
+  {
+   "soru": "Photuris dişileri Photinus erkeklerini nasıl avlar?",
+   "secenekler": [
+    "Onların yuvalarına geceleyin gizlice girerek",
+    "Onların kur ışığı kodunu taklit ederek",
+    "Onların yiyeceklerini zehirleyerek",
+    "Onların sesini kayıttan çalarak"
+   ],
+   "aciklama": "Photuris dişisi, Photinus türünün çiftleşmeye hazır olma ışık kodunu taklit eder; kur bandı tetiklenen erkekler ölümüne uçar."
+  },
+  {
+   "soru": "Orfoz, temizlikçi balık yaklaşınca neden hareketsiz kalır?",
+   "secenekler": [
+    "Temizlikçinin rengi onu korkuttuğu için",
+    "Temizlikçinin dalgalı dansı bunu tetiklediği için",
+    "Temizlikçi ondan çok daha büyük olduğu için",
+    "Temizlikçi ona yem getirdiği için"
+   ],
+   "aciklama": "Temizlikçinin dalgalı dansı orfozun edilgenliğini tetikleyen özelliktir; horozbina bu dansı taklit eder."
+  },
+  {
+   "soru": "Kılıç dişli horozbina dansı taklit ettikten sonra ne yapar?",
+   "secenekler": [
+    "Orfozun ağzındaki parazitleri temizler",
+    "Orfozla birlikte yüzerek onu korur",
+    "Orfozun etinden bir lokma koparıp kaçar",
+    "Orfozun yavrularını alıp uzaklaşır"
+   ],
+   "aciklama": "Horozbina dansı taklit edip orfozu hareketsiz bırakır, sonra etinden bir lokma koparıp kaçar."
+  },
+  {
+   "soru": "Yazara göre insanlardaki otomatik bantlar çoğunlukla nereden gelir?",
+   "secenekler": [
+    "Tamamen doğuştan gelen içgüdülerden",
+    "Yalnızca çocukluktaki travmalardan",
+    "Öğrenilmiş psikolojik ilke ve klişelerden",
+    "Rüyalarda kurulan çağrışımlardan"
+   ],
+   "aciklama": "Hayvanların çoğunlukla içgüdüsel bantlarından farklı olarak bizimkiler öğrenip kabul ettiğimiz ilke ve klişelerden gelişir."
+  },
+  {
+   "soru": "Kuyumcu arkadaş, fiyat artışı ilk anda işe yaramazsa ne yapıyor?",
+   "secenekler": [
+    "Ürünü vitrinden kaldırıp bir süre depoda bekletiyor",
+    "“…'dan indirildi” yazıp eski fiyatına satıyor",
+    "Fiyatı bir kez daha ikiye katlayıp vitrine koyuyor",
+    "Ürünü toptancıya geri gönderip parasını alıyor"
+   ],
+   "aciklama": "Şişirilmiş fiyatı “indirim” etiketiyle gösterip orijinal fiyata satıyor; böylece “pahalı = iyi” etkisi yine işliyor."
+  },
+  {
+   "soru": "Drubeck kardeşlerin taktiğinde Sid müşteriye fiyatı nasıl söylüyordu?",
+   "secenekler": [
+    "Harry'nin söylediğinden yüksek söylüyordu",
+    "Harry'nin söylediğinin aynısını söylüyordu",
+    "Fiyatı yazılı olarak bir kâğıtta veriyordu",
+    "Harry'nin söylediğinden düşük söylüyordu"
+   ],
+   "aciklama": "Harry “kırk iki dolar” derdi, Sid müşteriye “yirmi iki dolar diyor” derdi; müşteri hata yapıldığını sanıp kelepir kaçırmamak için hemen alırdı."
+  },
+  {
+   "soru": "Drubeck kardeşler hikâyesini kim aktarıyor?",
+   "secenekler": [
+    "Leo Rosten",
+    "Ellen Langer",
+    "M. W. Fox",
+    "Alfred N. Whitehead"
+   ],
+   "aciklama": "Kültür yazarı Leo Rosten, 1930'larda büyüdüğü mahalledeki terzi dükkânını anlatır."
+  },
+  {
+   "soru": "Yazar etki silahlarının işleyişini neden jujitsuya benzetiyor?",
+   "secenekler": [
+    "Çünkü iki yöntem de yıllarca süren fiziksel antrenman gerektirir",
+    "Çünkü kullanıcı ortamdaki doğal gücü kendi lehine kullanır",
+    "Çünkü ikisi de yalnızca kadınlar tarafından kullanılır",
+    "Çünkü ikisi de rakibi açıkça zorla boyun eğdirmeye dayanır"
+   ],
+   "aciklama": "Jujitsu yerçekimi, kaldıraç, momentum gibi doğal ilkeleri kullanır; sömürücü de durumda zaten var olan etki gücünü yönlendirir."
+  },
+  {
+   "soru": "Jujitsu benzetmesine göre sömürücünün en büyük ek avantajı nedir?",
+   "secenekler": [
+    "Karşı tarafı fiziksel olarak korkutabilmesi",
+    "Yasal sorumluluktan tamamen ve kalıcı olarak kurtulabilmesi",
+    "Manipülasyon gibi görünmeden manipüle edebilmesi",
+    "Aynı kişiyi defalarca kandırabilmesi"
+   ],
+   "aciklama": "Kurbanlar bile itaatlerini sömürücünün planına değil doğal güçlere bağlar."
+  },
+  {
+   "soru": "Karşıtlık ilkesine göre önce hafif, sonra ağır bir nesne kaldırırsak ne olur?",
+   "secenekler": [
+    "Ağır nesneyi gerçekte olduğundan daha ağır sanırız",
+    "Ağır nesneyi olduğundan daha hafif sanırız",
+    "İki nesneyi de aynı ağırlıkta sanırız",
+    "Hafif nesneyi daha ağır hatırlarız"
+   ],
+   "aciklama": "İkinci nesne birinciden epey farklıysa farkı olduğundan büyük algılarız."
+  },
+  {
+   "soru": "Charlie'nin Melekleri çalışmasında ne bulundu?",
+   "secenekler": [
+    "Diziyi izleyenler kör randevuyu daha çekici buldu",
+    "Diziyi izleyenler kör randevu adayını daha az çekici buldu",
+    "İzlenen program öğrencilerin puanlarını hiç etkilemedi",
+    "Yalnızca kadın öğrenciler etkilendi"
+   ],
+   "aciklama": "Dizideki yıldızların sıra dışı güzelliği, kör randevu adayının daha az çekici görünmesine yol açtı."
+  },
+  {
+   "soru": "Üç kova deneyinde sıcak sudan ılık suya geçen el ne hisseder?",
+   "secenekler": [
+    "Suyu yine sıcak hisseder",
+    "Suyu soğuk hisseder",
+    "Hiçbir fark hissetmez",
+    "Suyu çok sıcak hisseder"
+   ],
+   "aciklama": "Aynı ılık su, sıcaktan gelen ele soğuk, soğuktan gelen ele sıcak gelir."
+  },
+  {
+   "soru": "Giyim mağazaları satış personeline hangi sırayı öğretir?",
+   "secenekler": [
+    "Önce ucuz ürünü, sonra pahalı ürünü satmayı",
+    "Ürünleri müşterinin istediği sırayla göstermeyi",
+    "Önce pahalı ürünü, sonra ucuz ürünü satmayı",
+    "Pahalı ürünü hiç önermeden beklemeyi"
+   ],
+   "aciklama": "Önce takım satılır; sonra kazak ya da aksesuar fiyatı karşılaştırmada küçük görünür."
+  },
+  {
+   "soru": "Kitaptaki örnekte 95 dolarlık kazak hangi alımdan sonra fazla görünmüyor?",
+   "secenekler": [
+    "195 dolarlık bir ceketten sonra",
+    "295 dolarlık bir paltodan sonra",
+    "395 dolarlık bir ayakkabıdan sonra",
+    "495 dolarlık bir takımdan sonra"
+   ],
+   "aciklama": "495 dolarlık takımı yeni almış biri için 95 dolarlık kazak aşırı görünmez."
+  },
+  {
+   "soru": "Önce ucuz ürünü, sonra pahalıyı göstermek neden satıcının aleyhine işler?",
+   "secenekler": [
+    "Pahalı ürün karşıtlıkla daha da pahalı görünür",
+    "Müşteri ucuz ürünü almaktan da hemen vazgeçmiş olur",
+    "Mağaza yasal olarak bunu yapamaz",
+    "Müşteri satıcının bilgisiz olduğunu düşünür"
+   ],
+   "aciklama": "Karşıtlık iki yönlüdür; ucuzdan sonra gösterilen pahalı ürün daha da pahalı algılanır."
+  },
+  {
+   "soru": "Phil'in “hazırlık evleri” ne işe yarıyordu?",
+   "secenekler": [
+    "Müşterilere ucuza satılıp hızlı kâr getiriyordu",
+    "Şirketin vergi yükünü azaltmak için tutuluyordu",
+    "Gerçek evlerin karşılaştırmada parlamasını sağlıyordu",
+    "Yeni danışmanların ev gösterme pratiği yapması için kullanılıyordu"
+   ],
+   "aciklama": "Harap ve şişirilmiş fiyatlı evler satılmak için değil, gerçek portföyü daha iyi göstermek için listede tutuluyordu."
+  },
+  {
+   "soru": "Otomobil bayilerinin ekstra satışındaki hile nedir?",
+   "secenekler": [
+    "Ekstraları pazarlıktan önce paket hâlinde sunmak",
+    "Ekstraları fiyat belirlendikten sonra tek tek önermek",
+    "Ekstraları yalnızca nakit ödemede vermek",
+    "Ekstraları ücretsiz verip aracın fiyatını gizlice artırmak"
+   ],
+   "aciklama": "Her ekstra bağımsız önerildiğinde, kesinleşmiş büyük fiyatın yanında önemsiz görünür."
+  },
+  {
+   "soru": "Sharon'un mektubunun ders verdiği ilke hangisidir?",
+   "secenekler": [
+    "Karşılıklılık",
+    "Sosyal kanıt",
+    "Kıtlık",
+    "Karşıtlık"
+   ],
+   "aciklama": "Uydurma felaketlerden sonra D ve F notları hafif görünür; algı karşıtlığı."
+  },
+  {
+   "soru": "Sharon mektubun sonunda gerçek olarak neyi itiraf ediyor?",
+   "secenekler": [
+    "Okulu bırakıp evlenmeye karar verdiğini",
+    "Kimyadan F, Amerikan tarihinden D aldığını",
+    "Yurt yangınında hafifçe yaralandığını",
+    "Bir benzin istasyonunda çalışmaya başladığını"
+   ],
+   "aciklama": "Yangın, hastane, hamilelik, nişan hepsi uydurmaydı; gerçek kötü haber notlarıydı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Taklitçi (mimic)",
+   "arka": "Başka bir türün tetikleyici özelliğini kopyalayıp onun otomatik tepkisini kendi çıkarına kullanan canlı."
+  },
+  {
+   "on": "Photuris – Photinus",
+   "arka": "Photuris dişileri, Photinus erkeklerinin kur ışığı kodunu taklit ederek onları avlar."
+  },
+  {
+   "on": "Kılıç dişli horozbina (saber-toothed blenny)",
+   "arka": "Temizlikçi balığın dansını taklit edip hareketsizleşen orfozdan bir lokma koparan balık."
+  },
+  {
+   "on": "Orfozun hareketsizliğini tetikleyen şey",
+   "arka": "Temizlikçi balığın dalgalı dansı."
+  },
+  {
+   "on": "Otomatik etki silahı",
+   "arka": "Bizi düşünmeden harekete geçiren, başkalarının elinde silaha dönüşebilen psikolojik ilke."
+  },
+  {
+   "on": "Kuyumcunun kasıtlı taktiği",
+   "arka": "Zor satılan ürünün fiyatını yükseltmek; olmazsa “…'dan indirildi” diye eski fiyata satmak."
+  },
+  {
+   "on": "Drubeck kardeşler",
+   "arka": "Sid “ağır işitiyor”, Harry 42 dolar diyor, Sid müşteriye 22 dolar diyor; müşteri kelepir sanıp alıyor."
+  },
+  {
+   "on": "Etki silahlarının üç ortak bileşeni",
+   "arka": "Mekanik tetiklenme, tetiklemeyi bilen herkesin sömürebilmesi, gücün kullanıcıya zahmetsizce ödünç verilmesi."
+  },
+  {
+   "on": "Jujitsu benzetmesi",
+   "arka": "Kendi gücünü değil yerçekimi, kaldıraç, momentum, eylemsizlik gibi doğal güçleri kullanmak."
+  },
+  {
+   "on": "Manipülasyon görünmeden manipülasyon",
+   "arka": "Kurban, itaatini sömürücünün planına değil doğal güçlere bağlar."
+  },
+  {
+   "on": "Karşıtlık ilkesi (contrast principle)",
+   "arka": "Art arda gelen iki şey epey farklıysa aradaki farkı olduğundan büyük algılarız."
+  },
+  {
+   "on": "Medya ve çekicilik çalışmaları",
+   "arka": "Arizona State ve Montana State: dergi reklamları ve Charlie'nin Melekleri, ortalama yüzleri daha az çekici gösterdi."
+  },
+  {
+   "on": "Üç kova deneyi",
+   "arka": "Soğuk ve sıcak sudan gelen iki el aynı ılık suyu biri sıcak, biri soğuk hisseder."
+  },
+  {
+   "on": "Takım ve kazak",
+   "arka": "495 dolarlık takımdan sonra 95 dolarlık kazak fazla görünmez; önce pahalı olan satılır."
+  },
+  {
+   "on": "Whitney, Hubin ve Murphy",
+   "arka": "Aksesuarlar takımdan sonra alınınca neredeyse her zaman daha fazla ödendiğini belirten satış analistleri."
+  },
+  {
+   "on": "Hazırlık evleri (setup properties)",
+   "arka": "Gerçek evleri iyi göstermek için şişirilmiş fiyatla listede tutulan harap evler."
+  },
+  {
+   "on": "Otomobil ekstraları",
+   "arka": "15.000 dolarlık anlaşmadan sonra tek tek önerilen 100 dolarlık kalemler önemsiz görünür ama toplamı şişirir."
+  },
+  {
+   "on": "Sharon'un mektubu",
+   "arka": "Uydurma felaketlerden sonra gerçek kötü haber (D ve F notları) hafif görünür."
+  }
+ ],
+ "gorsel_sorular": []
+}

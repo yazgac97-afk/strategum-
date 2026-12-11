@@ -1,0 +1,485 @@
+{
+ "id": "dk43",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Yanılsamayı Besleyenler ve Uzman Yorumcular",
+ "alt": "Kirpiler, tilkiler ve öngörülemeyen bir dünya",
+ "ozet": "Bölüm 20'nin ikinci yarısı, beceri ve geçerlilik yanılsamalarının neden bu kadar inatçı olduğunu, yorumcuların geçmişi kolayca açıklamasının geleceği bilinebilir gösterdiğini anlatıyor. Philip Tetlock'un 284 uzman ve 80.000'i aşkın tahminle yaptığı çalışma, kirpi ve tilki ayrımı ve bölümün iki ana dersi bu modülde.",
+ "dersler": [
+  {
+   "baslik": "Bilişsel yanılsamalar görsel olanlardan inatçıdır",
+   "metin": "Müller-Lyer illüzyonunu öğrenmek çizgileri görme biçimimizi değiştirmez ama davranışımızı değiştirir: uçlarına ok eklenmiş çizgilerin uzunluğu sorulduğunda gördüğümüz yanılsamayı değil, bildiğimizi söyleriz. Kahneman ordudaki deneyimde durumun böyle olmadığını anlatır: liderlik testlerinin düşük geçerliliğini zihnen kabul ettiler ama bu ne duygularını ne sonraki davranışlarını etkiledi. Finans firmasındaki tepki daha da uçtu; Thaler'le verdikleri mesaj yöneticilerin ve portföy yöneticilerinin belleğinde zarar vermeyeceği karanlık bir köşeye anında kaldırıldı. Peki ekonomi teorisini kabul eden amatör ve profesyonel yatırımcılar, kişisel deneyimlerini tarafsız değerlendirince öğrenebilecekleri şeye rağmen piyasayı yenebileceklerine neden inatla inanır? Cevapta önceki bölümlerin pek çok teması yeniden karşımıza çıkar.",
+   "noktalar": [
+    "Görsel yanılsamayı bilmek davranışı değiştirir",
+    "Bilişsel yanılsamada bilgi çoğu zaman davranışa yansımaz",
+    "Ordu: düşük geçerlilik kabul edildi ama hiçbir şey değişmedi",
+    "Finans firması: mesaj belleğin karanlık köşesine kaldırıldı"
+   ]
+  },
+  {
+   "baslik": "Gerçek beceri, yanlış soru: hisse seçicinin bilgisizliği",
+   "metin": "Yanılsamanın en güçlü psikolojik nedeni, hisse seçenlerin gerçekten üst düzey beceriler kullanmasıdır. Ekonomik verilere ve tahminlere bakar, gelir tablolarını ve bilançoları inceler, üst yönetimin kalitesini ve rekabeti değerlendirirler. Bu, kapsamlı eğitim gerektiren ciddi bir iştir ve yapanlar bu becerileri kullandıklarını doğrudan, haklı olarak deneyimler. Ne yazık ki bir şirketin iş beklentilerini değerlendirme becerisi, başarılı hisse alım satımı için yeterli değildir. Burada kilit soru, şirket hakkındaki bilginin zaten hisse fiyatına yansıyıp yansımadığıdır. Yatırımcılar bu soruyu yanıtlayacak beceriden yoksun görünür, ama bilgisizliklerinden habersizdirler. Askerlerde olduğu gibi öznel güven bir yargı değil, bir duygudur; bilişsel kolaylık ve çağrışımsal tutarlılık onu Sistem 1'e yerleştirir.",
+   "noktalar": [
+    "Analistler gerçekten zor beceriler kullanır",
+    "Şirketi değerlendirmek ≠ hisseyle kazanmak",
+    "Kilit soru: bilgi zaten fiyatta mı?",
+    "Bilgisizliklerinden habersizdirler",
+    "Öznel güven Sistem 1'de doğan bir duygudur"
+   ]
+  },
+  {
+   "baslik": "Mesleki kültürün gücü",
+   "metin": "Geçerlilik ve beceri yanılsamalarını destekleyen son etken güçlü bir mesleki kültürdür. İnsanlar, aynı şeye inanan bir topluluk tarafından desteklendiklerinde ne kadar saçma olursa olsun herhangi bir önermeye sarsılmaz bir inanç besleyebilir. Finans dünyasının mesleki kültürü düşünüldüğünde, o dünyada pek çok kişinin, başkalarının yapamayacağına inandıkları şeyi yapabilen seçilmiş azınlıktan olduğuna inanması şaşırtıcı değildir.",
+   "noktalar": [
+    "Benzer düşünenler topluluğu inancı sarsılmaz kılar",
+    "Saçma önermeler bile toplulukla ayakta kalır",
+    "Finansta herkes kendini “seçilmiş azınlık” sanabilir"
+   ]
+  },
+  {
+   "baslik": "Geçmişin kolay açıklanması ve “tarihin yürüyüşü”",
+   "metin": "Geleceğin öngörülemez olduğu fikri, geçmişin kolayca açıklanabilmesiyle her gün zayıflar. Taleb'in de belirttiği gibi geçmişe dair tutarlı anlatılar kurup onlara inanma eğilimimiz tahmin yeteneğimizin sınırlarını kabul etmemizi zorlaştırır. Sonradan bakınca her şey anlamlıdır; finans yorumcuları her akşam günün olaylarına ikna edici açıklamalar sunarak bunu kullanır. Sık kullanılan “tarihin yürüyüşü” imgesi de düzen ve yön ima eder: yürüyüş, gezintiden farklı olarak rastgele değildir. Oysa büyük tarihî olayların şansla belirlendiği fikri derinden sarsıcı olsa da kanıtlanabilir biçimde doğrudur. Kahneman'ın örneğinde, döllenmeden hemen önce Hitler olacak embriyonun kız olma şansı yüzde ellidir. Hitler, Stalin ve Mao için bu üç olayı birleştirince, bu üç büyük kötü adamın hiçbirinin olmadığı bir yirminci yüzyılın olasılığı sekizde birdir. Bu da uzun vadeli gelişmelerin öngörülebilir olduğu fikrini bir şakaya çevirir.",
+   "noktalar": [
+    "Geçmişi açıklamanın kolaylığı geleceği bilinebilir gösterir",
+    "Finans yorumcuları her akşam bunu kullanır",
+    "“Tarihin yürüyüşü” sahte bir düzen ima eder",
+    "Hitler, Stalin, Mao: üçünün de olmaması olasılığı 1/8",
+    "Büyük olaylarda şansın rolü sarsıcı ama gerçek"
+   ]
+  },
+  {
+   "baslik": "Tetlock'un yirmi yıllık çalışması",
+   "metin": "Pennsylvania Üniversitesi'nden psikolog Philip Tetlock, 2005'te yayımladığı “Expert Political Judgment: How Good Is It? How Can We Know?” kitabında yirmi yıllık bir çalışmayı anlattı. Geçimini siyasi ve ekonomik eğilimler hakkında yorum ya da tavsiye vererek sağlayan 284 kişiyle görüştü. Onlardan hem uzman oldukları hem de daha az bildikleri bölgelerde yakın gelecekteki olayların olasılıklarını tahmin etmelerini istedi: Gorbaçov bir darbeyle devrilecek miydi, ABD Basra Körfezi'nde savaşa girecek miydi, bir sonraki büyük gelişmekte olan piyasa hangisi olacaktı? Her durumda üç sonuca olasılık verdiler: mevcut durumun sürmesi, bir şeyin (siyasi özgürlük ya da ekonomik büyüme gibi) artması ya da azalması. Toplam 80.000'den fazla tahmin toplandı. Tetlock ayrıca nasıl sonuca vardıklarını, yanıldıklarında nasıl tepki verdiklerini ve görüşlerini desteklemeyen kanıtı nasıl değerlendirdiklerini de sordu.",
+   "noktalar": [
+    "284 profesyonel yorumcu",
+    "80.000'den fazla tahmin",
+    "Üç seçenek: aynı kalır / artar / azalır",
+    "Hem uzmanlık alanında hem dışında tahmin",
+    "Yanılınca verilen tepkiler de incelendi"
+   ]
+  },
+  {
+   "baslik": "Dart atan maymunlardan kötü: sonuçlar",
+   "metin": "Sonuçlar yıkıcıydı. Uzmanlar, üç olası sonuca eşit olasılık verselerdi alacaklarından daha kötü performans gösterdi. Yani zamanını ve geçimini belirli bir konuyu incelemeye adayan insanlar, seçeneklere eşit dağıtım yapan dart atan maymunlardan daha kötü tahmin yaptı. En iyi bildikleri bölgede bile uzman olmayanlardan anlamlı ölçüde iyi değillerdi. Daha çok bilenler, daha az bilenlerden çok az daha iyi tahmin yaptı; ama en çok bilenler çoğu zaman daha az güvenilirdi. Nedeni, daha çok bilgi edinen kişinin becerisine dair yanılsamasının büyümesi ve gerçekçi olmayan biçimde aşırı güvenli hâle gelmesidir. Tetlock'a göre bilginin tahmine katkısında azalan getiri noktasına şaşırtıcı hızla ulaşılır; saygın dergilerin yazarları, The New York Times'ı dikkatle okuyan gazetecilerden ya da okurlardan daha iyi değildir. Ayrıca tahmincinin şöhreti arttıkça tahminleri daha gösterişli hâle gelir; ilgi gören uzmanlar, gözlerden uzak meslektaşlarından daha aşırı güvenliydi.",
+   "noktalar": [
+    "Uzmanlar eşit olasılık vermekten kötü yaptı",
+    "Kendi bölgelerinde bile uzman olmayanlardan belirgin iyi değillerdi",
+    "En çok bilenler çoğu zaman daha az güvenilir",
+    "Bilginin tahmine katkısı hızla tükenir",
+    "Ünlü uzman = daha gösterişli ve aşırı güvenli tahmin"
+   ]
+  },
+  {
+   "baslik": "Yanılmayı kabul etmemek: uzmanların bahaneleri",
+   "metin": "Tetlock uzmanların yanıldıklarını kabul etmeye direndiklerini de buldu. Hatayı kabul etmek zorunda kaldıklarında geniş bir bahane koleksiyonları vardı: yalnızca zamanlamada yanılmışlardı, öngörülemeyen bir olay araya girmişti ya da yanılmışlardı ama doğru nedenlerle. Kahneman'ın yorumuyla uzmanlar da sonuçta insandır: kendi parlaklıklarından gözleri kamaşır ve yanılmaktan nefret ederler. Tetlock'a göre uzmanları yoldan çıkaran neye inandıkları değil, nasıl düşündükleridir.",
+   "noktalar": [
+    "Bahane 1: “Sadece zamanlamada yanıldım”",
+    "Bahane 2: “Öngörülemeyen bir olay araya girdi”",
+    "Bahane 3: “Yanıldım ama doğru nedenlerle”",
+    "Sorun inançlarda değil düşünme biçiminde"
+   ]
+  },
+  {
+   "baslik": "Kirpi ve tilki (The Hedgehog and the Fox)",
+   "metin": "Tetlock, Isaiah Berlin'in Tolstoy üzerine yazdığı “Kirpi ve Tilki” denemesinin terimlerini kullanır. Kirpiler “tek bir büyük şey bilir”: dünya hakkında bir teorileri vardır, tekil olayları tutarlı bir çerçeveye yerleştirir, kendileri gibi düşünmeyenlere sabırsızlanır ve tahminlerinden emindirler. Hatayı kabul etmeye de özellikle isteksizdirler; onlara göre tutmayan tahmin neredeyse her zaman “sadece zamanlamada şaşmış” ya da “neredeyse doğru”dur. Fikir sahibi ve net oldukları için televizyon yapımcılarının tam aradığı kişilerdir; karşı karşıya gelen iki kirpi iyi bir şov çıkarır. Tilkiler ise karmaşık düşünürlerdir. Tarihin yürüyüşünü tek bir büyük şeyin yönettiğine inanmazlar; örneğin Reagan'ın Sovyetler'e kafa tutarak Soğuk Savaş'ı tek başına bitirdiği görüşünü pek kabul etmezler. Gerçekliğin kör şans dahil pek çok aktör ve gücün etkileşiminden doğduğunu bilirler. Tetlock'un çalışmasında en iyi skoru tilkiler aldı, ama performansları yine de çok zayıftı; televizyon tartışmalarına davet edilme ihtimalleri de kirpilerden düşüktür.",
+   "noktalar": [
+    "Kirpi: tek büyük teori, kesin tahmin, hatayı kabul etmez",
+    "Tilki: çok etken, şansın rolü, karmaşık düşünce",
+    "Televizyon kirpileri sever",
+    "Tilkiler en iyisiydi ama yine de zayıftı",
+    "Isaiah Berlin'in Tolstoy denemesinden"
+   ]
+  },
+  {
+   "baslik": "Uzmanın suçu değil, dünya zor: bölümün iki dersi",
+   "metin": "Kahneman'a göre bölümün ana fikri, geleceği tahmin etmeye çalışanların çok hata yaptığı değildir; bu zaten bellidir. Birinci ders, dünya öngörülemez olduğu için tahmin hatalarının kaçınılmaz olmasıdır. İkinci ders, yüksek öznel güvenin isabet göstergesi olarak güvenilmemesi gerektiğidir; düşük güven daha bilgilendirici olabilir. Kısa vadeli eğilimler tahmin edilebilir; davranış ve başarılar da önceki davranış ve başarılardan makul bir isabetle öngörülebilir. Ama bir engel parkurundaki davranıştan subay eğitimi ve savaş performansını öngörmeyi beklememeliyiz, çünkü hem testteki hem gerçek dünyadaki davranış duruma özgü pek çok etkene bağlıdır. Sekiz kişilik gruptan çok baskın bir üyeyi çıkarırsanız herkesin kişiliği değişmiş gibi görünür; bir keskin nişancı kurşununun birkaç santim kayması bir subayın performansını dönüştürür. Kahneman tüm testlerin geçerliliğini reddetmez: önemli bir sonucu .20 ya da .30 geçerlilikle öngören bir test kullanılmalıdır, ama daha fazlası beklenmemelidir. Piyasadan isabetli olmayı uman hisse seçicilerden çok az ya da hiçbir şey, uzun vadeli tahmin yapan yorumculardan da fazla bir şey beklememeli; yakın gelecek hakkında değerli içgörüleri olabilir. Tahmin edilebilir gelecekle edilemez uzak gelecek arasındaki çizgi henüz çizilmemiştir.",
+   "noktalar": [
+    "Ders 1: Dünya öngörülemez; hata kaçınılmaz",
+    "Ders 2: Yüksek güven isabet göstergesi değil",
+    "Kısa vadeli eğilimler ve geçmiş davranış öngörü sağlar",
+    ".20–.30 geçerlilikli test kullanılmalı ama fazlası beklenmemeli",
+    "Yakın gelecek ile uzak gelecek arasındaki çizgi belirsiz"
+   ]
+  },
+  {
+   "baslik": "Günlük dilde beceri yanılsaması (Speaking of Illusory Skill)",
+   "metin": "Bölüm, kavramları günlük konuşmada kullanmak için örnek cümlelerle biter. Hastalığın seyrinin kayıtlara göre büyük ölçüde öngörülemez olduğunu bilen biri bu vakada nasıl bu kadar emin olabilir? Bu bir geçerlilik yanılsamasına benzer. Bildiği her şeyi açıklayan tutarlı bir hikâyesi olan birini bu tutarlılık iyi hissettirir. Birinin piyasadan akıllı olduğuna neden inandığını sormak, beceri yanılsamasını sorgulamaktır. Her şeyi açıklayan bir teorisi olan kişi bir kirpidir ve bu teori ona dünyayı anladığı yanılsamasını verir. Ve belki en önemlisi: soru, uzmanların iyi eğitimli olup olmadığı değil, dünyalarının öngörülebilir olup olmadığıdır.",
+   "noktalar": [
+    "“Kayıt öngörülemez diyor; bu vakada nasıl bu kadar emin? Geçerlilik yanılsaması.”",
+    "“Her şeyi açıklayan tutarlı bir hikâyesi var; tutarlılık onu iyi hissettiriyor.”",
+    "“Piyasadan akıllı olduğuna onu ne inandırıyor? Beceri yanılsaması mı?”",
+    "“O bir kirpi; her şeyi açıklayan teorisi dünyayı anladığı yanılsamasını veriyor.”",
+    "“Soru uzmanların eğitimi değil, dünyalarının öngörülebilir olup olmadığı.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir uzmanın ne kadar eğitimli olduğundan önce, tahmin ettiği şeyin öngörülebilir olup olmadığını sor.",
+  "Akşam haberlerindeki “piyasa bugün şu yüzden düştü” açıklamalarını bir tahmin becerisi kanıtı sayma.",
+  "Bir yatırım fikrinde “Bu bilgi fiyata zaten yansımış mı?” sorusunu her seferinde sor.",
+  "Herkesin aynı şeye inandığı bir ekipte ya da çevrede, bu ortak inancın kanıtını ayrıca sorgula.",
+  "Televizyondaki en kesin ve en renkli konuşan yorumcuya değil, olasılıklarla ve çekinceyle konuşana daha çok kulak ver.",
+  "Kendi tahminlerin tutmadığında “zamanlama yanlıştı” ya da “neredeyse doğruydu” bahanesine sığınıyor musun, fark et.",
+  "Tek bir büyük teoriyle her şeyi açıklayan birini (kirpi) dinlerken, hesaba katılmayan etkenleri ve şansı düşün.",
+  "Bir konuda çok bilgi edindikçe güvenin artıyorsa, isabetinin de aynı hızla artıp artmadığını kontrol et.",
+  "Kısa vadeli eğilimlere ve geçmiş davranışa dayanan tahminlere, uzun vadeli kehanetlerden daha çok güven.",
+  ".20–.30 geçerliliği olan bir aracı kullan ama ondan mucize bekleme; küçük ama gerçek bir avantajdır.",
+  "Birinin düşük güvenle söylediği bir uyarıyı, yüksek güvenle verilen bir vaatten daha ciddiye alabilirsin."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir televizyon programında iki yorumcu tartışıyor. Biri dünyadaki her gelişmeyi tek bir ekonomik teoriyle açıklıyor ve geçen yılki tahmini tutmadığında “sadece zamanlamada şaştım” diyor.",
+   "soru": "Tetlock'un sınıflandırmasıyla bu yorumcu hangi tiptir?",
+   "secenekler": [
+    "Tilki: çok etkeni ve şansı birlikte hesaba katan tip",
+    "Kirpi: tek teoriye bağlı, hatayı kabul etmeyen",
+    "Temkinli uzman: düşük güvenle konuşan tip",
+    "Bağımsız analist: sadece veriye dayanan tip"
+   ],
+   "aciklama": "Kirpiler “tek büyük şey bilir”, tahminlerinden emindir ve tutmayan tahmini “zamanlamada şaştı” diye açıklar; televizyon da onları sever."
+  },
+  {
+   "durum": "Bir finans analisti, bir şirketin bilançosunu ve yönetimini aylarca inceledi; yaptığı işin zorluğu ve kalitesi onu hisse hakkında çok emin kılıyor.",
+   "soru": "Kahneman'a göre analistin güveninin yanıltıcı olmasının temel nedeni nedir?",
+   "secenekler": [
+    "Analizin gerçekten zor ve emek isteyen bir iş olması",
+    "Şirketin bilançosunun yanlış hazırlanmış olması",
+    "Analistin yeterli eğitime sahip olmaması",
+    "Bilginin zaten fiyatta olup olmadığını bilememesi"
+   ],
+   "aciklama": "Şirketi değerlendirme becerisi gerçektir ama yeterli değildir; kilit soru bilginin zaten fiyata yansıyıp yansımadığıdır ve analistler bu konudaki bilgisizliklerinden habersizdir."
+  },
+  {
+   "durum": "Bir arkadaşın, siyasi gelişmeler üzerine çok kitap okuyup bilgisi arttıkça tahminlerinden çok daha emin olduğunu söylüyor.",
+   "soru": "Tetlock'un bulgusuna göre bu durumda ne beklenir?",
+   "secenekler": [
+    "Bilgisi arttıkça isabeti de aynı oranda artar",
+    "Güveni artar ama isabeti pek artmaz",
+    "Yalnızca uzmanlık alanı dışında hata yapar",
+    "Bilgi arttıkça kendinden şüphe duymaya başlar"
+   ],
+   "aciklama": "Bilginin tahmine katkısında azalan getiriye hızla ulaşılır; daha çok bilen kişinin beceri yanılsaması büyür ve gerçekçi olmayan biçimde aşırı güvenli olur."
+  },
+  {
+   "durum": "Şirketin İK birimi, adayların kişilik testi sonuçlarının iş performansını .25 civarında bir geçerlilikle öngördüğünü belirledi. Bir yönetici “Mükemmel değilse hiç kullanmayalım” diyor.",
+   "soru": "Kahneman'ın görüşüne en uygun yanıt hangisidir?",
+   "secenekler": [
+    "Testi bırakıp sadece mülakata güvenmek gerekir",
+    "Geçerlilik .80'e çıkana kadar test geliştirilmeli",
+    "Test kullanılmalı ama ondan fazlası beklenmemeli",
+    "Test sonuçları tek karar ölçütü yapılmalı"
+   ],
+   "aciklama": "Kahneman'a göre önemli bir sonucu .20 ya da .30 geçerlilikle öngören bir test kullanılmalıdır, ama ondan daha fazlası beklenmemelidir."
+  },
+  {
+   "durum": "Bir yatırım danışmanı, önümüzdeki on yılda hangi ülkenin yükselen yıldız olacağını büyük bir kesinlikle anlatıyor.",
+   "soru": "Bölümün ikinci dersine göre bu kesinliği nasıl değerlendirmelisin?",
+   "secenekler": [
+    "Yüksek güveni isabet göstergesi olarak görmemeli",
+    "Danışmanın kesinliği isabetinin en iyi göstergesidir",
+    "Uzun vadeli tahminler kısa vadelilerden daha güvenilirdir",
+    "Kesin konuşan uzman genelde iyi eğitimlidir"
+   ],
+   "aciklama": "İkinci ders: yüksek öznel güven isabetin göstergesi olarak güvenilmemelidir; üstelik uzun vadeli yorumcu tahminlerinden fazla bir şey beklenmemelidir."
+  },
+  {
+   "durum": "Ekibinde herkes, yıllardır uyguladıkları satış stratejisinin rakiplerinkinden üstün olduğuna inanıyor. Bunu destekleyen bir veri yok; ama herkes aynı şeyi söylediği için kimse sorgulamıyor.",
+   "soru": "Bu durumu en iyi hangi etken açıklar?",
+   "secenekler": [
+    "Ekibin konuyla ilgili verileri gizlemesi",
+    "Stratejinin gerçekten de rakiplerin stratejisinden üstün olması",
+    "Ekibin istatistik eğitimi almamış olması",
+    "Benzer düşünenler topluluğunun inancı desteklemesi"
+   ],
+   "aciklama": "Kahneman'a göre insanlar, benzer düşünen bir topluluk tarafından desteklendiklerinde ne kadar saçma olursa olsun bir önermeye sarsılmaz bir inanç besleyebilir."
+  },
+  {
+   "durum": "Bir yorumcu, tutmayan bir tahmini için “Öngörülemeyen bir olay araya girdi, yoksa haklıydım” diyor.",
+   "soru": "Tetlock'un bulgularına göre bu tepki neyin örneğidir?",
+   "secenekler": [
+    "Uzmanların hata kabul etmemek için kullandığı tipik bir bahane",
+    "Gerçekten öngörülemeyen bir dünyada yapılabilecek tek dürüst açıklama",
+    "Tahminin aslında doğru olduğunun kanıtı",
+    "Uzmanın kendi alanı dışında konuştuğunun işareti"
+   ],
+   "aciklama": "Tetlock'un uzmanlarının bahaneleri: zamanlamada yanılmak, öngörülemeyen bir olayın araya girmesi ve doğru nedenlerle yanılmak."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre Müller-Lyer illüzyonunu öğrenmek neyi değiştirir?",
+   "secenekler": [
+    "Çizgileri gözümüzle görme biçimimizi",
+    "Davranışımızı ve verdiğimiz cevabı",
+    "Hiçbir şeyi değiştirmez",
+    "Sadece görme keskinliğimizi"
+   ],
+   "aciklama": "Çizgileri hâlâ farklı görürüz ama sorulduğunda yanılsamayı değil bildiğimizi söyleriz; bilişsel yanılsamalarda bu bile çoğu zaman olmaz."
+  },
+  {
+   "soru": "Kahneman'a göre hisse seçme becerisi yanılsamasının en güçlü psikolojik nedeni nedir?",
+   "secenekler": [
+    "Yatırımcıların hiç eğitim almamış olması",
+    "Piyasanın tamamen rastgele olması",
+    "Gerçek ve zor beceriler kullanmaları",
+    "Yatırımcıların kayıplarını hiç görmemesi"
+   ],
+   "aciklama": "Ekonomik veri, bilanço, yönetim ve rekabet analizi gerçek becerilerdir; bunları kullanma deneyimi, beceri yanılsamasını besler."
+  },
+  {
+   "soru": "Kahneman'a göre başarılı hisse alım satımında kilit soru nedir?",
+   "secenekler": [
+    "Şirketin önümüzdeki yıl kâr edip etmeyeceği",
+    "Yönetimin ne kadar yetenekli olduğu",
+    "Sektörün büyüme hızının ne olduğu",
+    "Bilginin zaten fiyatta olup olmadığı"
+   ],
+   "aciklama": "Şirketi iyi değerlendirmek yeterli değildir; asıl soru bu bilginin hisse fiyatında zaten olup olmadığıdır."
+  },
+  {
+   "soru": "Kahneman öznel güveni hangi sisteme yerleştirir?",
+   "secenekler": [
+    "Sistem 1",
+    "Sistem 2",
+    "Her iki sisteme eşit",
+    "Hiçbirine"
+   ],
+   "aciklama": "Bilişsel kolaylık ve çağrışımsal tutarlılık anlayışımız, öznel güveni sağlam biçimde Sistem 1'e yerleştirir."
+  },
+  {
+   "soru": "Beceri yanılsamasını destekleyen “son” etken olarak hangisi sayılır?",
+   "secenekler": [
+    "Piyasa düzenlemelerinin zayıflığı",
+    "Güçlü bir mesleki kültür",
+    "Medyanın finansa ilgisizliği",
+    "İşlem maliyetlerinin düşüklüğü"
+   ],
+   "aciklama": "Benzer düşünenler topluluğunun desteği, en saçma önermelere bile sarsılmaz inanç sağlayabilir."
+  },
+  {
+   "soru": "Kahneman “tarihin yürüyüşü” imgesini neden yanıltıcı bulur?",
+   "secenekler": [
+    "Tarihin hep geriye gittiğini ima ettiği için",
+    "Tarihçilerin bu terimi kullanmadığı için",
+    "Düzen ve yön ima ettiği, şansı gizlediği için",
+    "Yalnızca savaşları ve devrimleri öne çıkardığı için"
+   ],
+   "aciklama": "Yürüyüş, gezinti gibi rastgele değildir; imge, büyük olayların şansla belirlendiği gerçeğini gizler."
+  },
+  {
+   "soru": "Kahneman'ın örneğine göre Hitler, Stalin ve Mao'nun üçünün de olmadığı bir yirminci yüzyılın olasılığı nedir?",
+   "secenekler": [
+    "Yaklaşık yarı yarıya",
+    "Dörtte bir",
+    "Onda bir",
+    "Sekizde bir"
+   ],
+   "aciklama": "Her biri için döllenmeden önce embriyonun kız olma şansı yüzde ellidir; üç olayın birleşimi 1/8 eder."
+  },
+  {
+   "soru": "Tetlock çalışmasında kaç kişiyle görüştü?",
+   "secenekler": [
+    "284",
+    "1.200",
+    "80",
+    "28"
+   ],
+   "aciklama": "Geçimini siyasi ve ekonomik eğilimler hakkında yorum ya da tavsiye vererek sağlayan 284 kişi."
+  },
+  {
+   "soru": "Tetlock toplam kaç tahmin topladı?",
+   "secenekler": [
+    "Yaklaşık 8.000",
+    "80.000'den fazla",
+    "Yaklaşık 2.840",
+    "Yarım milyondan fazla"
+   ],
+   "aciklama": "Tetlock 80.000'den fazla tahmin topladı."
+  },
+  {
+   "soru": "Tetlock'un çalışmasında her durum için kaç alternatif sonuç verildi?",
+   "secenekler": [
+    "İki: olur / olmaz",
+    "Beş: çok kötüden çok iyiye",
+    "Üç: aynı kalır / artar / azalır",
+    "Dört: dört farklı ülke senaryosu"
+   ],
+   "aciklama": "Mevcut durumun sürmesi, bir şeyin artması ya da azalması."
+  },
+  {
+   "soru": "Tetlock'un uzmanları, üç sonuca eşit olasılık verme stratejisine göre nasıl performans gösterdi?",
+   "secenekler": [
+    "Biraz daha iyi",
+    "Çok daha iyi",
+    "Tamamen aynı",
+    "Daha kötü"
+   ],
+   "aciklama": "Uzmanlar, eşit olasılık dağıtan “dart atan maymunlardan” bile kötü tahmin yaptı."
+  },
+  {
+   "soru": "Tetlock'a göre en çok bilgiye sahip uzmanlar neden çoğu zaman daha az güvenilirdir?",
+   "secenekler": [
+    "Beceri yanılsamaları büyüdüğü için",
+    "Bilgilerini kasıtlı olarak yanlış kullandıkları için",
+    "Daha az veriyle çalışmayı tercih ettikleri için",
+    "Tahminlerini başkalarına yaptırdıkları için"
+   ],
+   "aciklama": "Daha çok bilgi edinen kişi becerisine dair büyüyen bir yanılsama geliştirir ve gerçekçi olmayan biçimde aşırı güvenli olur."
+  },
+  {
+   "soru": "Tetlock'a göre şöhret ile tahmin arasında nasıl bir ilişki var?",
+   "secenekler": [
+    "Ünlü uzmanlar daha temkinli tahmin yapar",
+    "Ünlülerin tahmini daha gösterişli ve iddialıdır",
+    "Şöhret tahmin isabetini belirgin biçimde artırır",
+    "Şöhret ile tahmin arasında ilişki yoktur"
+   ],
+   "aciklama": "İlgi gören uzmanlar, gözlerden uzak meslektaşlarından daha aşırı güvenliydi."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Tetlock'un uzmanlarının bahanelerinden biri değildir?",
+   "secenekler": [
+    "Sadece zamanlamada yanıldım",
+    "Öngörülemeyen bir olay araya girdi",
+    "Elimdeki veriler eksikti",
+    "Yanıldım ama doğru nedenlerle"
+   ],
+   "aciklama": "Kitapta sayılan bahaneler: zamanlama, öngörülemeyen olay ve doğru nedenlerle yanılmak."
+  },
+  {
+   "soru": "Tetlock'a göre uzmanları yoldan çıkaran nedir?",
+   "secenekler": [
+    "Neye inandıkları",
+    "Ne kadar az bildikleri",
+    "Hangi kurumda çalıştıkları",
+    "Nasıl düşündükleri"
+   ],
+   "aciklama": "Tetlock'a göre uzmanları yoldan çıkaran inançları değil, düşünme biçimleridir."
+  },
+  {
+   "soru": "Kirpi ve tilki ayrımı aslen kimin denemesinden gelir?",
+   "secenekler": [
+    "Isaiah Berlin",
+    "Lev Tolstoy",
+    "Nassim Taleb",
+    "Philip Tetlock'un kendisi"
+   ],
+   "aciklama": "Tetlock, Isaiah Berlin'in Tolstoy üzerine yazdığı “Kirpi ve Tilki” denemesinin terimlerini kullanır."
+  },
+  {
+   "soru": "Tetlock'un çalışmasında hangi grup en iyi skoru aldı?",
+   "secenekler": [
+    "Kirpiler",
+    "Tilkiler",
+    "Televizyon yorumcuları",
+    "Akademik uzmanlar"
+   ],
+   "aciklama": "En iyi skoru tilkiler aldı; ama performansları yine de çok zayıftı."
+  },
+  {
+   "soru": "Kahneman'a göre bölümün birinci dersi nedir?",
+   "secenekler": [
+    "Uzmanlar her zaman yanılır",
+    "Uzun vadeli tahminler eğitimle düzelir",
+    "Dünya öngörülemez, hata kaçınılmaz",
+    "Testler hiçbir şeyi öngöremez"
+   ],
+   "aciklama": "Birinci ders hataların kaçınılmazlığı, ikinci ders yüksek öznel güvenin isabet göstergesi olmamasıdır."
+  },
+  {
+   "soru": "Kahneman neyin makul bir isabetle öngörülebileceğini kabul eder?",
+   "secenekler": [
+    "Uzun vadeli siyasi gelişmelerin",
+    "Bir hissenin gelecek yılki fiyatının",
+    "Engel parkuru davranışından savaştaki performansın",
+    "Önceki davranışlardan sonraki davranışların"
+   ],
+   "aciklama": "Kısa vadeli eğilimler ve önceki davranış ve başarılardan sonraki davranış ve başarılar makul isabetle öngörülebilir."
+  },
+  {
+   "soru": "“Bir keskin nişancı kurşununun birkaç santim kayması” örneği neyi anlatır?",
+   "secenekler": [
+    "Davranışın duruma özgü etkenlere bağlı olduğunu",
+    "Askerlerin atış konusunda yeterince eğitilmediğini",
+    "Savaşın tamamen öngörülebilir olduğunu",
+    "Liderliğin doğuştan geldiğini"
+   ],
+   "aciklama": "Hem testteki hem gerçek dünyadaki davranış, duruma özgü ve öngörülemeyen pek çok etkene bağlıdır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Görsel vs bilişsel yanılsama",
+   "arka": "Görseli bilmek davranışı değiştirir; bilişsel yanılsamada bilgi çoğu zaman ne duyguyu ne davranışı değiştirir."
+  },
+  {
+   "on": "Hisse seçicinin kör noktası",
+   "arka": "Şirketi iyi değerlendirir ama bilginin zaten fiyatta olup olmadığını bilemez — ve bundan habersizdir."
+  },
+  {
+   "on": "Öznel güvenin yeri",
+   "arka": "Sistem 1: bilişsel kolaylık ve çağrışımsal tutarlılıktan doğan bir duygu."
+  },
+  {
+   "on": "Mesleki kültür",
+   "arka": "Benzer düşünenler topluluğu, saçma bir önermeye bile sarsılmaz inanç kazandırabilir."
+  },
+  {
+   "on": "Geçmişin kolay açıklanması",
+   "arka": "Her şey sonradan anlamlıdır; bu, geleceğin de öngörülebilir olduğu sezgisini besler."
+  },
+  {
+   "on": "“Tarihin yürüyüşü”",
+   "arka": "Düzen ve yön ima eden yanıltıcı imge; yürüyüş rastgele değildir, tarih ise şansla şekillenir."
+  },
+  {
+   "on": "Hitler–Stalin–Mao hesabı",
+   "arka": "Her biri için kız olma şansı 1/2; üçünün de olmadığı bir yüzyılın olasılığı 1/8."
+  },
+  {
+   "on": "Tetlock çalışması",
+   "arka": "284 yorumcu, 20 yıl, 80.000'den fazla tahmin; “Expert Political Judgment” (2005)."
+  },
+  {
+   "on": "Tetlock'un yıkıcı bulgusu",
+   "arka": "Uzmanlar, üç sonuca eşit olasılık vermekten (dart atan maymunlar) daha kötü tahmin yaptı."
+  },
+  {
+   "on": "Bilgi ve tahmin",
+   "arka": "Bilginin tahmine katkısı hızla tükenir; en çok bilenler aşırı güven yüzünden çoğu zaman daha az güvenilirdir."
+  },
+  {
+   "on": "Şöhret ve tahmin",
+   "arka": "Ünlü uzmanlar daha gösterişli ve daha aşırı güvenli tahmin yapar."
+  },
+  {
+   "on": "Uzmanların üç bahanesi",
+   "arka": "Zamanlamada yanıldım; öngörülemeyen olay araya girdi; yanıldım ama doğru nedenlerle."
+  },
+  {
+   "on": "Kirpi (hedgehog)",
+   "arka": "Tek büyük şey bilir; her şeyi bir teoriyle açıklar, emindir, hatayı kabul etmez; televizyon onu sever."
+  },
+  {
+   "on": "Tilki (fox)",
+   "arka": "Karmaşık düşünür; gerçeğin pek çok güç ve kör şanstan doğduğunu bilir. En iyi skor, ama yine zayıf."
+  },
+  {
+   "on": "Bölümün iki dersi",
+   "arka": "1) Dünya öngörülemez, hata kaçınılmaz. 2) Yüksek güven isabet göstergesi değil; düşük güven daha bilgilendirici olabilir."
+  },
+  {
+   "on": ".20–.30 geçerlilikli test",
+   "arka": "Önemli bir sonucu öngörüyorsa kullanılmalı; ama ondan fazlası beklenmemeli."
+  },
+  {
+   "on": "Neden engel parkuru savaşı öngörmez?",
+   "arka": "Davranış duruma özgü pek çok etkene bağlıdır; bir üyenin çıkması ya da birkaç santimlik kurşun her şeyi değiştirir."
+  },
+  {
+   "on": "Uzmanlar hakkında doğru soru",
+   "arka": "İyi eğitimli olup olmadıkları değil, dünyalarının öngörülebilir olup olmadığı."
+  }
+ ],
+ "gorsel_sorular": []
+}

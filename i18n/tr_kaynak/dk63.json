@@ -1,0 +1,598 @@
+{
+ "id": "dk63",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Sahiplik Etkisi",
+ "alt": "Sahip olduğumuz şey neden bir anda daha değerli olur?",
+ "ozet": "Kayıtsızlık eğrilerinde eksik olan referans noktasından yola çıkarak statükoyu koruma eğilimini ve sahiplik etkisini (endowment effect) anlatıyor. Profesör R'nin şarapları, kupa deneyi, Satıcı–Seçici–Alıcı farkı, tecrübeli tüccarlar ve yoksulluk altında karar verme bu modülün başlıca konuları.",
+ "dersler": [
+  {
+   "baslik": "Kayıtsızlık eğrileri (indifference curves)",
+   "metin": "İktisada giriş derslerinden tanıdık Şekil 11, bir kişinin iki mal için “kayıtsızlık haritasını” gösterir: dikey eksende yıllık gelir, yatay eksende yıllık tatil günü. Haritadaki her nokta belirli bir gelir–boş zaman bileşimidir. Her kayıtsızlık eğrisi, eşit derecede arzu edilen (aynı faydayı veren) bileşimleri birleştirir. İnsanlar tatil gününü, ne kadar gelirleri ve boş zamanları olursa olsun hep aynı fiyata “satsaydı” eğriler paralel düz çizgilere dönüşürdü. Eğrilerin dışbükey biçimi azalan marjinal faydayı gösterir: ne kadar çok boş zamanınız varsa ek bir güne o kadar az önem verirsiniz; geliriniz arttıkça da ek bir doların değeri azalır ve bir gün boş zaman için vazgeçmeye razı olduğunuz tutar artar. Aynı eğri üzerindeki bütün noktalar eşit derecede çekicidir; A ile B aynı eğrideyse aralarında geçiş yapmak için hiçbir teşvike ihtiyaç duymazsınız.",
+   "noktalar": [
+    "Eksenler: gelir (dolar/yıl) ve boş zaman (gün/yıl)",
+    "Kayıtsızlık eğrisi = aynı faydayı veren bileşimler",
+    "Dışbükey biçim = azalan marjinal fayda",
+    "Aynı eğride A ile B arasında geçiş için teşvik gerekmez (teoride)"
+   ]
+  },
+  {
+   "baslik": "Haritada eksik olan: referans noktası",
+   "metin": "Bu şekil son yüz yılda yazılmış her iktisat kitabında yer aldı ve milyonlarca öğrenci ona baktı; çok azı eksik olanı fark etti. Eksik olan, kişinin şu anki gelir ve boş zaman durumudur. Maaşlı bir çalışansanız iş sözleşmeniz bir maaş ve belli sayıda tatil günü belirler; bu haritada bir noktadır ve sizin referans noktanız, statükonuzdur. Şekil bunu göstermediği için referans noktasının önemsiz olduğuna inanmaya davet eder; Kahneman'a göre bu yine Bernoulli'nin hatasıdır. Bu gösterim, faydanızın yalnızca bugünkü durumunuza bağlı olduğunu, geçmişin önemsiz olduğunu ve olası bir işi mevcut işinizin koşullarından bağımsız değerlendirdiğinizi örtük olarak varsayar. Kahneman bu varsayımların bu örnekte ve pek çok başka örnekte tamamen gerçek dışı olduğunu söylüyor. Referans noktasının açıkça önemli olduğu durumlarla o kadar sık karşılaşırız ki haritadaki bu eksiklik şaşırtıcı bir körlük örneğidir. İşçi–işveren müzakerelerinde iki taraf da referans noktasının mevcut sözleşme olduğunu bilir; müzakere bu noktaya göre karşılıklı taviz talepleri üzerine yürür. Kayıptan kaçınmanın pazarlıktaki rolü de iyi bilinir: taviz vermek acıtır. İş ya da şehir değiştirdiyseniz (hatta yalnızca düşündüyseniz) yeni yerin özelliklerini bulunduğunuz yere göre artı ve eksi olarak kodladığınızı hatırlarsınız; büyük ihtimalle dezavantajlar avantajlardan büyük görünmüştür. Kötüye doğru değişimi kabullenmek zordur. Örneğin işsizlerin yeni bir iş için kabul edeceği en düşük ücret, ortalama olarak önceki ücretlerinin %90'ıdır ve bir yıl içinde %10'dan daha az düşer.",
+   "noktalar": [
+    "Eksik olan: mevcut maaş ve tatil günleri (referans noktası)",
+    "Şekil, geçmişin önemsiz olduğunu örtük varsayar; Bernoulli'nin hatasının tekrarı",
+    "İşçi müzakerelerinde referans = mevcut sözleşme; taviz vermek acıtır",
+    "İş/şehir değişikliğinde artılar–eksiler mevcut yere göre kodlanır",
+    "Dezavantajlar avantajlardan büyük görünür",
+    "İşsizlerin kabul ettiği asgari ücret: önceki ücretin ~%90'ı; bir yılda %10'dan az düşer"
+   ]
+  },
+  {
+   "baslik": "Hedonik ikizler: Albert ve Ben",
+   "metin": "Albert ve Ben aynı zevklere sahip “hedonik ikizler”; ikisi de az gelirli, az boş zamanlı başlangıç işlerinde, Şekil 11'deki 1 noktasında. Şirket onlara iki gelişmiş pozisyon sunar: A'da 10.000 dolar zam, B'de ayda bir gün ek ücretli izin (yılda 12 gün). İkisi de kayıtsız olduğu için yazı-tura atarlar; Albert zammı, Ben ek izni alır. Bir süre sonra şirket isterlerse iş değiştirebileceklerini söyler. Standart teoriye göre tercihler zaman içinde sabittir ve ikizlerin değişmek için pek teşvike ihtiyacı yoktur. Beklenti teorisi ise ikisinin de kesinlikle olduğu yerde kalmayı tercih edeceğini söyler; statükoyu tercih etmek kayıptan kaçınmanın sonucudur. Albert için seçim artık “A'da kal: kazanç da kayıp da yok” ile “B'ye geç: 12 gün ek izin ve 10.000 dolar maaş kesintisi” arasındadır; 10.000 dolarlık kesinti çok kötü bir haberdir ve aynı büyüklükteki izin kazancı onu telafi etmez. Ben de artık değerli hâle gelen boş zamanını kaybetmeyi ek gelire değişmek istemez.",
+   "noktalar": [
+    "Başlangıç: 1 noktası; seçenekler A (+10.000 dolar) ve B (+12 gün izin)",
+    "Yazı-tura: Albert A'yı, Ben B'yi aldı",
+    "Standart teori: geçiş için teşvik gerekmez",
+    "Beklenti teorisi: ikisi de olduğu yerde kalır",
+    "Albert için B = 12 gün izin + 10.000 dolar kesinti"
+   ]
+  },
+  {
+   "baslik": "Statüko yanlılığı: zevkler sabit değildir",
+   "metin": "İkizlerin örneği, standart kayıtsızlık eğrisi modelinin öngörmediği iki şeyi gösterir. Birincisi, zevkler sabit değildir; referans noktasına göre değişir. İkincisi, bir değişikliğin dezavantajları avantajlarından büyük görünür ve bu da statükoyu kayıran bir yanlılık yaratır. Kayıptan kaçınma, durumunuzu hiçbir zaman değiştirmek istemeyeceğiniz anlamına gelmez; bir fırsatın faydaları, abartılmış kayıpları bile aşabilir. Yalnızca seçimlerin referans duruma doğru güçlü biçimde yanlı olduğunu (ve genel olarak büyük değil küçük değişiklikleri kayırdığını) söyler. Geleneksel kayıtsızlık haritaları ile Bernoulli'nin servet durumu gösterimi aynı yanlış varsayımı paylaşır: bir durumun faydası yalnızca o duruma bağlıdır, geçmişinizden etkilenmez. Bu hatayı düzeltmek davranışsal iktisadın başarılarından biri oldu.",
+   "noktalar": [
+    "Zevkler referans noktasına göre değişir",
+    "Değişimin dezavantajları avantajlarından büyük görünür",
+    "Kayıptan kaçınma “asla değişme” demek değildir",
+    "Seçimler küçük değişiklikleri kayırır",
+    "Ortak hata: fayda geçmişten bağımsız sanılır"
+   ]
+  },
+  {
+   "baslik": "Profesör R'nin şarapları ve konser bileti",
+   "metin": "Davranışsal iktisadın başlangıcı kesin olarak belirlenebilir: 1970'lerin başında, Rochester Üniversitesi'nin muhafazakâr iktisat bölümünde lisansüstü öğrencisi olan Richard Thaler “sapkın” düşünceler kurmaya başladı. Rasyonel modelin açıklayamadığı davranışları topluyor, özellikle hocalarındaki irrasyonelliklerden keyif alıyordu. Profesör R (sonradan Richard Rosett olduğu açıklandı; Chicago Üniversitesi işletme okulunun dekanı oldu) standart teoriye inanan bir şarap meraklısıydı. Koleksiyonundan bir şişeyi 100 dolar gibi yüksek bir fiyata (1975 doları!) bile satmaya yanaşmıyor, ama müzayedelerde o kalitede bir şişeye asla 35 dolardan fazla ödemiyordu; 35 ile 100 dolar arasında ne alıyor ne satıyordu. Teoriye göre şişenin onun için tek bir değeri olmalıydı: 50 dolarsa 50'nin üstündeki her fiyata satmalı, 50'ye kadar her fiyata almalıydı. Thaler buna sahiplik etkisi (endowment effect) dedi. Benzer bir örnek: popüler bir grubun kapalı gişe konserine 200 dolara bilet aldınız, 500 dolara kadar ödemeye razıydınız; internette 3.000 dolar teklif edildiğini görüyorsunuz. Çoğu kişi satmaz: en düşük satış fiyatı 3.000'in üstünde, en yüksek alış fiyatı 500 dolardır.",
+   "noktalar": [
+    "Thaler, Rochester'da rasyonel modelin açıklayamadığı davranışları topladı",
+    "Profesör R = Richard Rosett",
+    "Satmak için en az 100 dolar, almak için en çok 35 dolar",
+    "Teoriye göre alış ve satış fiyatı aynı olmalıydı",
+    "Bilet: alış sınırı 500 dolar, satış sınırı 3.000 doların üstü"
+   ]
+  },
+  {
+   "baslik": "Thaler beklenti teorisiyle buluşuyor",
+   "metin": "Tesadüf devreye girdi: Thaler bir konferansta Kahneman ve Tversky'nin eski bir öğrencisiyle tanıştı ve beklenti teorisinin erken bir taslağını edindi. Kayıptan kaçınan değer fonksiyonunun sahiplik etkisini ve koleksiyonundaki başka bulmacaları açıklayabileceğini hemen fark etti. Çözüm, Profesör R'nin belirli bir şişeye sahip olma durumu için tek bir faydası olduğu fikrinden vazgeçmekti. Şişeyi alma ya da satma isteği referans noktasına bağlıdır: şişeye sahipse ondan vazgeçmenin acısını, sahip değilse onu edinmenin hazzını düşünür. Kayıptan kaçınma yüzünden bu değerler eşit değildir; güzel bir şaraptan vazgeçmek, aynı kalitede bir şişe edinmenin verdiği hazdan daha acıdır. Beklenti teorisinin bir iktisadi bulmacaya ilk uygulaması, davranışsal iktisadın gelişiminde önemli bir dönüm noktası oldu. Thaler sonradan Stanford'da Kahneman ve Tversky ile bir yıl geçirdi; yedi yıl sonra Russell Sage Vakfı'nın ilk hibelerinden biriyle Vancouver'da Kahneman ile bir yıl daha çalıştı; burada yerel iktisatçı Jack Knetsch'le birlikte sahiplik etkisi, iktisadi adalet kuralları ve acılı Çin yemeği ortak ilgileri oldu.",
+   "noktalar": [
+    "Thaler beklenti teorisinin erken taslağını tesadüfen okudu",
+    "Sahipken: vazgeçmenin acısı; değilken: edinmenin hazzı",
+    "Kayıptan kaçınma iki değeri eşitsiz kılar",
+    "İktisadi bir bulmacaya ilk uygulama = davranışsal iktisatta dönüm noktası",
+    "Vancouver yılı: Thaler, Kahneman, Jack Knetsch"
+   ]
+  },
+  {
+   "baslik": "Kullanım için mi, değişim için mi? (for use / for exchange)",
+   "metin": "Araştırmanın çıkış noktası, sahiplik etkisinin evrensel olmamasıydı. Biri sizden 5 dolarlık banknotu beş tane 1 dolarlıkla bozmanızı isterse hiçbir kayıp hissetmeden verirsiniz. Ayakkabı alırken de pek kayıptan kaçınma olmaz: satıcı için ayakkabılar her zaman bir müşteriden almayı umduğu paranın hantal bir vekilidir; siz de parayı zaten almak istediğiniz ayakkabının vekili olarak tutuyordunuz. Rutin ticari değişimlerde iki tarafta da kayıptan kaçınma yoktur. Ayırt edici özellik şudur: satıcının ayakkabıları ve sizin ayakkabı bütçeniz “değişim için” tutulur. Şarap ve Super Bowl biletleri gibi mallar ise tüketmek ya da keyfini çıkarmak için, “kullanım için” tutulur. Boş zamanınız ve gelirinizin sağladığı yaşam standardı da satılmak ya da değiştirilmek için tutulmaz.",
+   "noktalar": [
+    "Sahiplik etkisi evrensel değildir",
+    "5 dolar → beş tane 1 dolar: kayıp hissi yok",
+    "Rutin ticarette iki tarafta da kayıptan kaçınma yok",
+    "Değişim için tutulan: satıcının malı, alışveriş bütçesi",
+    "Kullanım için tutulan: şarap, Super Bowl bileti, boş zaman"
+   ]
+  },
+  {
+   "baslik": "Jetonlar ve kupalar deneyi",
+   "metin": "Knetsch, Thaler ve Kahneman, kullanım ve değişim için tutulan mallar arasındaki farkı gösteren bir deney tasarladı; yöntemin bir kısmını deneysel iktisadın kurucusu Vernon Smith'ten aldılar (Kahneman yıllar sonra Nobel'i onunla paylaşacaktı). Smith'in yönteminde bir “piyasada” sınırlı sayıda jeton dağıtılır; deney sonunda jetonu olan onu nakde çevirir ve bu bozdurma değeri kişiden kişiye değişir. Herkes alım-satım tekliflerini açıkça görür; sonuçlar fizik gösterileri kadar düzenlidir: jetonu kendisi için az değerli olanlar onu daha çok değer verene kârla satar. Teori hem oluşacak fiyatı hem el değiştirecek jeton sayısını doğru tahmin eder; katılımcıların yarısına rastgele jeton verildiyse jetonların yarısı el değiştirir. Jeton turları Smith'in bulgusunu kusursuz biçimde tekrarladı. Ardından üniversite amblemli, o zaman yaklaşık 6 dolar değerinde (bugün aşağı yukarı iki katı) bir kahve kupası için piyasa kuruldu; kupalar katılımcıların yarısına rastgele dağıtıldı. Ortalama satış fiyatı ortalama alış fiyatının yaklaşık iki katı çıktı; tahmini işlem sayısı ise standart teorinin öngördüğünün yarısından azdı. Piyasanın büyüsü, sahiplerinin kullanmayı beklediği bir mal için işlemedi.",
+   "noktalar": [
+    "Yöntem Vernon Smith'ten: bozdurma değeri farklı jetonlar",
+    "Jetonlarda işlem sayısı teoriye birebir uydu",
+    "Kupa: o zaman ~6 dolar, katılımcıların yarısına rastgele",
+    "Satış fiyatı alış fiyatının ~2 katı",
+    "İşlem sayısı öngörülenin yarısından az"
+   ]
+  },
+  {
+   "baslik": "Satıcılar, Seçiciler ve Alıcılar",
+   "metin": "Kahneman'ın en sevdiği varyantta Satıcılar ve Alıcılara üçüncü bir grup eklendi: Seçiciler (Choosers). Alıcılar kupayı kendi paralarıyla almak zorundaydı; Seçiciler ise ya kupayı ya da bir miktar para alabiliyor ve kupaya denk gördükleri tutarı belirtiyordu. Sonuçlar: Satıcılar 7,12 dolar, Seçiciler 3,12 dolar, Alıcılar 2,87 dolar. Satıcılar ile Seçiciler arasındaki uçurum dikkat çekicidir, çünkü aslında aynı seçimle karşı karşıyadırlar: ikisi de eve ya kupayla ya parayla döner. Tek fark anın duygusudur; Satıcıların yüksek fiyatı, zaten sahip oldukları bir nesneden vazgeçme isteksizliğini yansıtır. Bu isteksizlik, elinden oyuncağı alınınca büyük huzursuzluk gösteren bebeklerde bile görülür; kayıptan kaçınma Sistem 1'in otomatik değerlendirmelerine yerleşiktir. Alıcılar ile Seçicilerin değerleri birbirine yakındır; bu, Alıcıların kupaya para harcamayı kayıp olarak yaşamadığını gösterir.",
+   "noktalar": [
+    "Satıcılar: 7,12 dolar",
+    "Seçiciler: 3,12 dolar",
+    "Alıcılar: 2,87 dolar",
+    "Satıcı ve Seçici aynı seçimle karşı karşıya; fark anın duygusu",
+    "Alıcı ≈ Seçici: para harcamak kayıp gibi yaşanmıyor"
+   ]
+  },
+  {
+   "baslik": "Beyin görüntüleri, 2:1 oranı ve kalem–çikolata",
+   "metin": "Beyin görüntüleme bu farkı doğrular: normalde kullanılacak malları satmak tiksinti ve acıyla ilişkili beyin bölgelerini harekete geçirir. Satın almak da bu bölgeleri harekete geçirir, ama yalnızca fiyat fazla yüksek algılandığında; özellikle düşük fiyattan satın almak ise hoş bir olaydır. Satıcıların kupaya biçtiği değer, Seçici ve Alıcılarınkinin iki katından biraz fazladır; bu oran riskli seçimdeki kayıptan kaçınma katsayısına çok yakındır. Yaklaşık 2:1'lik oran, hane halklarının fiyat değişimlerine tepkisi dahil pek çok alanda görülmüştür: müşteriler fiyat düşünce yumurta, portakal suyu ya da balık alımlarını artırır, fiyat yükselince azaltır; ama fiyat artışlarının (referans fiyata göre kayıp) etkisi, düşüşlerin etkisinin yaklaşık iki katıdır. Jack Knetsch'in daha basit deneyinde iki sınıfa anket doldurtulup önlerinde duran bir hediye verildi: bir oturumda pahalı bir kalem, diğerinde İsviçre çikolatası. Ders sonunda herkese hediyesini diğeriyle değiştirme imkânı tanındı; katılımcıların yalnızca yaklaşık %10'u değiştirdi.",
+   "noktalar": [
+    "Kullanılacak malı satmak: tiksinti ve acı bölgeleri aktif",
+    "Satın almak: yalnızca fiyat fazla yüksekse bu bölgeler aktif",
+    "Satıcı/Alıcı oranı ≈ 2:1 ≈ kayıptan kaçınma katsayısı",
+    "Fiyat artışının etkisi, düşüşün ~2 katı (yumurta, portakal suyu, balık)",
+    "Kalem–çikolata: yalnızca ~%10 değiştirdi"
+   ]
+  },
+  {
+   "baslik": "Tüccar gibi düşünmek: konutlar, beyzbol kartları",
+   "metin": "Gerçek piyasalardan gözlemler de bu kavramların gücünü gösterir. Bir durgunluk döneminde Boston'daki konut piyasası çalışması, benzer daireleri farklı fiyatlardan almış sahipleri karşılaştırdı. Rasyonel bir ajan için alış fiyatı ilgisiz bir geçmiştir; ama yüksek referans noktası olan ve daha büyük kayıpla yüz yüze gelen sahipler evlerine daha yüksek fiyat koydu, satmak için daha uzun uğraştı ve sonunda daha çok para aldı. Referans noktalarının değişken olduğu, sahiplik etkisinin referans noktası değiştirilerek ortadan kaldırılabileceği de iyi bilinir. Malları gelecekteki değişimlerin taşıyıcısı olarak gören sahiplerde sahiplik etkisi beklenmez. Deneysel iktisatçı John List, beyzbol kartı fuarlarında acemi tüccarların kartlarından ayrılmaya isteksiz olduğunu, bu isteksizliğin tecrübeyle kaybolduğunu buldu. List bir fuarda kısa bir anket karşılığında rastgele kupa ya da eşdeğer bir çikolata verdi ve ayrılırken değiştirme imkânı sundu: tecrübesiz tüccarların yalnızca %18'i değiştirdi, tecrübeli tüccarların ise %48'i. Knetsch de katılımcıların ancak malı bir süre fiziksel olarak ellerinde tuttuktan sonra sahiplik etkisi gösterdiğini buldu. Kahneman, standart görüşteki iktisatçıların bu yüzden Knetsch'in psikologlarla fazla vakit geçirdiğini söyleyebileceğini espriyle not ediyor; deneysel iktisatçılarla psikologların farklı yöntem kaygıları, sahiplik etkisi tartışmasında hâlâ belirgindir. Kahneman'a göre tecrübeli tüccarlar doğru soruyu sormayı öğrenmiştir: “Bu kupaya, yerine alabileceğim başka şeylere kıyasla ne kadar sahip olmak istiyorum?” Ekonların sorusu budur ve bu soruyla sahiplik etkisi oluşmaz.",
+   "noktalar": [
+    "Boston konutları: yüksek alış fiyatı → yüksek istenen fiyat, uzun satış süresi, daha çok para",
+    "Referans noktaları değişkendir; etki ortadan kaldırılabilir",
+    "List: tecrübesizlerin %18'i, tecrübelilerin %48'i değiştirdi",
+    "Knetsch: etki için malın bir süre fiziksel olarak elde tutulması gerekti",
+    "Doğru soru: “Başka seçeneklere kıyasla bunu ne kadar istiyorum?”"
+   ]
+  },
+  {
+   "baslik": "Yoksulluk altında karar verme ve kültürel farklar",
+   "metin": "“Yoksulluk altında karar verme” üzerine yeni çalışmalar, yoksulların da sahiplik etkisinin beklenmediği bir grup olduğunu öne sürüyor. Beklenti teorisinde yoksul olmak, referans noktasının altında yaşamaktır. Yoksulların ihtiyaç duyup karşılayamadığı mallar vardır, bu yüzden hep “kayıp bölgesindedirler”; aldıkları küçük paralar kazanç değil, azalmış bir kayıp olarak algılanır ve değer fonksiyonunun dik kolunda kalırlar. Yoksullar da tüccarlar gibi düşünür ama dinamik farklıdır: tüccarların aksine kazanmak ile vazgeçmek arasındaki farka kayıtsız değillerdir; sorunları bütün seçimlerinin kayıplar arasında olmasıdır. Bir mala harcanan para, yerine alınabilecek başka bir malın kaybıdır; yoksullar için maliyetler kayıptır. Kahneman, nesnel olarak varlıklı olduğu hâlde harcamak kendisine acı veren insanları da hepimizin tanıdığını ekliyor. Paraya ve özellikle süslü bir kupa gibi küçük lükslere harcamaya karşı kültürel farklar da olabilir; ABD'li öğrenci örneklemlerinde alış ve satış fiyatları belirgin şekilde ayrışırken İngiliz öğrencilerde fark çok daha küçüktür. Kahneman'a göre sahiplik etkisi hakkında öğrenilecek çok şey var.",
+   "noktalar": [
+    "Yoksul olmak = referans noktasının altında yaşamak",
+    "Küçük para kazanç değil, azalmış kayıp olarak algılanır",
+    "Yoksullar için maliyetler kayıptır",
+    "Varlıklı olduğu hâlde harcamaktan acı duyanlar var",
+    "Kupa deneyinde ABD'de fark büyük, İngiltere'de küçük"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir şeyi satarken istediğin fiyat, aynı şeyi almak için ödeyeceğin fiyatın çok üstündeyse sahiplik etkisinin devrede olduğunu fark et.",
+  "Elindeki bir şeyi tutup tutmamaya karar verirken tecrübeli tüccarın sorusunu sor: “Bunun yerine alabileceğim şeylere kıyasla bunu ne kadar istiyorum?”",
+  "Bir evi ya da hisseyi “aldığım fiyatın altına satmam” diye bekletiyorsan alış fiyatının ilgisiz bir geçmiş olduğunu hatırla; kayıptan kaçınma çalışıyor.",
+  "İş teklifi değerlendirirken mevcut işini referans aldığını ve dezavantajların avantajlardan büyük görüneceğini baştan kabul et; listeyi bilinçli olarak dengele.",
+  "Pazarlıkta karşı tarafın verdiği tavizi kendi kaybı olarak çok daha acı hissedeceğini unutma; karşılığında anlamlı bir şey sun.",
+  "Fiyat artırırken talebin, aynı oranda indirim yaptığında artacağından yaklaşık iki kat daha sert düşebileceğini hesaba kat.",
+  "Bir malı deneme süresiyle eline vermenin (fiziksel sahiplik) karşı tarafta sahiplik hissi yaratabileceğini bil; sen de böyle tekliflere karşı uyanık ol.",
+  "Rutin ticarette (para bozmak, stoktan satmak) kayıp hissi olmaz; duygusal bağ kurduğun “kullanım” mallarında ise fiyat algın şişer.",
+  "Değişime direnç gördüğünde herkesin statükoyu referans aldığını düşün; küçük adımlarla ilerlemek büyük değişimden daha kolay kabul görür.",
+  "Harcamak sana sürekli acı veriyorsa bunun, her harcamayı bir kayıp olarak kodlamaktan kaynaklanabileceğini fark et.",
+  "Ofis, masa ya da rol dağıtımında karar ilan edildikten sonra değiş-tokuşun zorlaşacağını bil; tercihleri duyurudan önce topla.",
+  "Kısıtlı bütçeyle yaşayan birine yaptığın teklifte, her harcamanın başka bir ihtiyacın kaybı olduğunu göz önünde tut."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir meslektaşın iki ofisten hangisini alacağını umursamadığını söylüyordu. Dağıtım duyurulduktan bir gün sonra ona ofisini değiştirmeyi teklif ettin; kesinlikle istemedi.",
+   "soru": "Bu davranış en iyi hangi kavramla açıklanır?",
+   "secenekler": [
+    "Azalan duyarlılık",
+    "Sahiplik etkisi",
+    "Olasılık etkisi",
+    "Teorinin yol açtığı körlük"
+   ],
+   "aciklama": "Kitaptaki cümle: “Hangi ofisi alacağını umursamıyordu, ama duyurudan bir gün sonra artık değiştirmeye razı değildi. Sahiplik etkisi!”"
+  },
+  {
+   "durum": "Bir arkadaşın evini aldığı fiyatın altına satmayı kesinlikle reddediyor; piyasa düştüğü için ev aylardır satılamıyor.",
+   "soru": "Kahneman'ın bakışıyla bu tutum için hangisi doğrudur?",
+   "secenekler": [
+    "Rasyonel bir ajan için alış fiyatı karar için en önemli bilgidir",
+    "Arkadaşın yalnızca piyasa değerine baktığı için böyle davranıyor",
+    "Bu tutum alıcılar arasında da aynı ölçüde yaygındır ve fiyatı düşürür",
+    "Kayıptan kaçınma çalışıyor; alış fiyatı referans noktası olmuş"
+   ],
+   "aciklama": "Kitaptaki cümle: “Evini aldığından daha ucuza satma fikrinden nefret ediyor. Kayıptan kaçınma iş başında.” Boston çalışması da yüksek referans noktalı sahiplerin daha yüksek fiyat istediğini gösterir."
+  },
+  {
+   "durum": "Bir şirket ürünlerinin fiyatını yükseltti; talep, geçen yıl yapılan aynı oranda indirimin artırdığından çok daha sert düştü.",
+   "soru": "Bölüme göre bu asimetri neden beklenir?",
+   "secenekler": [
+    "Fiyat artışı referans fiyata göre kayıp olarak algılanır",
+    "Müşteriler fiyat artışlarını hiç fark etmez",
+    "İndirimler her zaman fiyat artışından daha güçlü etki yapar",
+    "Talep fiyattan tamamen bağımsızdır"
+   ],
+   "aciklama": "Hane halkı verilerinde fiyat artışlarının (referans fiyata göre kayıp) etkisi düşüşlerin yaklaşık iki katıdır. “Fiyatları artırınca talep kurudu.”"
+  },
+  {
+   "durum": "İki taraf aylardır bir sözleşmeyi yeniden müzakere ediyor; her iki taraf da karşılığında bir şey alacak olsa bile taviz vermekte zorlanıyor.",
+   "soru": "Kitaba göre müzakerenin tıkanma nedeni nedir?",
+   "secenekler": [
+    "Tarafların bilgi eksikliği ve aralarındaki iletişim sorunları",
+    "Kayıplar büyük göründüğü için taviz vermek acıtır",
+    "Taraflardan birinin aşırı risk arayışı",
+    "Sözleşmelerin referans noktası oluşturmaması"
+   ],
+   "aciklama": "Kitaptaki cümle: “Bu müzakereler bir yere varmıyor çünkü iki taraf da karşılığında bir şey alsa bile taviz vermekte zorlanıyor. Kayıplar kazançlardan büyük görünür.”"
+  },
+  {
+   "durum": "Varlıklı bir tanıdığın, en küçük harcamada bile huzursuzlanıyor; harcadığı her lirayı kaybetmiş gibi hissediyor.",
+   "soru": "Bu tutum bölümde nasıl çerçevelenir?",
+   "secenekler": [
+    "Tecrübeli bir tüccarın düşünme tarzıdır",
+    "Yoksulluk altında karar vermenin zorunlu sonucudur",
+    "Her harcamayı kayıp olarak gören cimri tutumudur",
+    "Değişim için tutulan malların doğal sonucudur"
+   ],
+   "aciklama": "Kitaptaki cümle: “O bir cimri; harcadığı her doları kayıp olarak görüyor.” Kahneman nesnel olarak varlıklı olduğu hâlde harcamaktan acı duyan insanları tanıdığımızı söylüyor."
+  },
+  {
+   "durum": "Kapalı gişe bir konser için 200 liraya bilet aldın; aslında 500 liraya kadar ödemeye razıydın. Şimdi biri biletine 3.000 lira teklif ediyor ve satmak istemiyorsun.",
+   "soru": "Bu durum standart iktisat teorisine göre neden bir bulmacadır?",
+   "secenekler": [
+    "Bilet fiyatı enflasyona göre düzeltilmediği için",
+    "Konser biletleri değişim için tutulan mallar olduğu için",
+    "Teoriye göre alış ve satış sınırların aynı olmalıydı",
+    "Teoriye göre bileti 200 liraya satman gerekirdi"
+   ],
+   "aciklama": "Standart teoride bir malın tek bir değeri vardır; en yüksek alış fiyatın 500, en düşük satış fiyatın 3.000'in üstündeyse bu bir sahiplik etkisidir."
+  },
+  {
+   "durum": "Bir fuarda gönüllülere anket karşılığında rastgele bir kupa ya da çikolata verildi; ayrılırken değiştirme imkânı sunuldu. Bir grup tecrübeli kart tüccarı, diğeri acemi.",
+   "soru": "John List'in bulgularına göre ne olur?",
+   "secenekler": [
+    "İki grup da yaklaşık %10 oranında değiştirir",
+    "Tecrübesizlerin %18'i, tecrübelilerin %48'i değiştirir",
+    "Tecrübeliler daha güçlü sahiplik etkisi gösterir",
+    "Tecrübesizlerin %48'i, tecrübelilerin ise yalnızca %18'i değiştirir"
+   ],
+   "aciklama": "List, tecrübesiz tüccarların yalnızca %18'inin, tecrübelilerin ise %48'inin hediyesini değiştirdiğini buldu; ticaretin norm olduğu ortamda tecrübeliler sahiplik etkisi göstermedi."
+  },
+  {
+   "durum": "Bir çalışan şirketin ona 10.000 dolar zam yerine yılda 12 gün ek izin verilen pozisyona geçme imkânı sunduğunu anlatıyor. İlk başta iki seçeneği eşit görmüştü ve zammı seçmişti.",
+   "soru": "Beklenti teorisine göre şimdi ne yapması beklenir?",
+   "secenekler": [
+    "Yazı-tura atarak yeniden seçmesi",
+    "İzin pozisyonuna hemen geçmesi",
+    "Olduğu yerde kalması",
+    "Hem zammı hem izni talep etmesi"
+   ],
+   "aciklama": "Albert örneği: A'ya geçince referans noktası değişir; B'ye geçmek “12 gün izin + 10.000 dolar kesinti” olur ve kesintinin acısı izin kazancından büyük gelir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Şekil 11'deki kayıtsızlık haritasının eksenleri nedir?",
+   "secenekler": [
+    "Servet ve mutluluk",
+    "Gelir ve boş zaman günleri",
+    "Fiyat ve talep miktarı",
+    "Olasılık ve karar ağırlıkları"
+   ],
+   "aciklama": "Harita yıllık gelir (dolar/yıl) ile yıllık boş zaman (gün/yıl) bileşimlerini gösterir."
+  },
+  {
+   "soru": "Kayıtsızlık eğrilerinin dışbükey biçimi neyi gösterir?",
+   "secenekler": [
+    "Kayıptan kaçınma eğilimini",
+    "Olasılık etkisini",
+    "Azalan marjinal faydayı",
+    "Statüko yanlılığını"
+   ],
+   "aciklama": "Ne kadar çok boş zaman varsa ek bir gün o kadar az değerlidir; gelir için de aynısı geçerlidir."
+  },
+  {
+   "soru": "Kahneman'a göre kayıtsızlık haritasında eksik olan nedir?",
+   "secenekler": [
+    "Kişinin mevcut gelir ve izin durumu",
+    "Kişinin zevklerindeki farklılıklar",
+    "Gelir ve izin arasındaki fiyat oranı",
+    "Eğrilerin matematiksel formülü"
+   ],
+   "aciklama": "Eksik olan referans noktası, yani statükodur: mevcut maaş ve tatil günleri."
+  },
+  {
+   "soru": "İşsizlerin yeni bir iş için kabul ettiği en düşük ücret ortalama olarak nedir?",
+   "secenekler": [
+    "Önceki ücretin %50'si",
+    "Önceki ücretin %70'i",
+    "Önceki ücretin %110'u",
+    "Önceki ücretin %90'ı"
+   ],
+   "aciklama": "Ortalama önceki ücretin %90'ıdır ve bir yıl içinde %10'dan az düşer."
+  },
+  {
+   "soru": "Albert ve Ben örneğinde B pozisyonu neyi sunuyordu?",
+   "secenekler": [
+    "Yılda 12 gün ek ücretli izin",
+    "Yılda 10.000 dolar zam",
+    "Haftada bir gün evden çalışma",
+    "Yılda 5.000 dolar zam ve 6 gün izin"
+   ],
+   "aciklama": "A'da 10.000 dolar zam, B'de ayda bir gün (yılda 12 gün) ek ücretli izin vardı."
+  },
+  {
+   "soru": "Albert A pozisyonundayken B'ye geçmeyi düşündüğünde seçimin yapısı nasıl değişir?",
+   "secenekler": [
+    "Geçiş, izin kazancı ve 10.000 dolar kesinti demektir",
+    "B'ye geçmek yalnızca ve yalnızca 12 gün ek izin kazancı demektir",
+    "A'da kalmak 10.000 dolarlık bir kayıp demektir",
+    "İki seçenek de saf kazanç olarak görülür"
+   ],
+   "aciklama": "Referans noktası A olunca B'ye geçmek hem kazanç (izin) hem kayıp (maaş kesintisi) içerir; kayıp ağır basar."
+  },
+  {
+   "soru": "İkizler örneği standart modelin öngörmediği hangi iki şeyi gösterir?",
+   "secenekler": [
+    "Zevkler sabittir ve değişim her zaman kazançtır",
+    "Fiyatlar değişkendir ve piyasa her zaman kendiliğinden dengelenir",
+    "Zevkler referansa göre değişir; dezavantajlar ağır basar",
+    "İnsanlar tatili gelire her zaman tercih eder"
+   ],
+   "aciklama": "Zevkler referans noktasına göre değişir ve değişimin dezavantajları avantajlarından büyük görünür; bu statüko yanlılığı yaratır."
+  },
+  {
+   "soru": "Kayıptan kaçınma statüko ile ilgili ne söyler?",
+   "secenekler": [
+    "İnsanların durumunu asla değiştirmeyeceğini",
+    "Seçimlerin referans duruma doğru güçlü biçimde yanlı olduğunu",
+    "Büyük değişikliklerin küçüklerden çok daha kolay kabul edildiğini",
+    "Avantajların her zaman dezavantajlardan ağır bastığını"
+   ],
+   "aciklama": "Kayıptan kaçınma “asla değişme” demek değildir; seçimlerin referans duruma ve küçük değişikliklere doğru yanlı olduğunu söyler."
+  },
+  {
+   "soru": "Profesör R şarabı için hangi fiyat davranışını gösteriyordu?",
+   "secenekler": [
+    "35 dolara satıyor, müzayedede ise 100 dolara alıyordu",
+    "Her fiyattan hem alıyor hem satıyordu",
+    "Yalnızca müzayedede 100 dolara satıyordu",
+    "Satmak için en az 100, almak için en çok 35 dolar"
+   ],
+   "aciklama": "Profesör R şişeyi 100 dolara bile satmıyor, müzayedede 35 dolardan fazla ödemiyordu; arada ne alıyor ne satıyordu."
+  },
+  {
+   "soru": "“Profesör R” gerçekte kimdir?",
+   "secenekler": [
+    "Richard Thaler",
+    "Richard Rosett",
+    "Jack Knetsch",
+    "Harry Markowitz"
+   ],
+   "aciklama": "Profesör R, sonradan Chicago Üniversitesi işletme okulunun dekanı olan Richard Rosett'tir."
+  },
+  {
+   "soru": "Thaler sahiplik etkisinin açıklamasını nerede buldu?",
+   "secenekler": [
+    "Vernon Smith'in piyasa deneylerinde",
+    "Bernoulli'nin fayda fonksiyonunda",
+    "Beklenti teorisinin değer fonksiyonunda",
+    "Kayıtsızlık eğrilerinin dışbükey biçiminde"
+   ],
+   "aciklama": "Thaler beklenti teorisinin erken taslağını okuyunca kayıptan kaçınan değer fonksiyonunun sahiplik etkisini açıkladığını fark etti."
+  },
+  {
+   "soru": "Kitaba göre hangi durumda sahiplik etkisi BEKLENMEZ?",
+   "secenekler": [
+    "Kapalı gişe bir konserin biletini internette satarken",
+    "Koleksiyondaki şarabı satarken",
+    "5 dolarlık banknotu beş 1 dolarlıkla bozarken",
+    "Kullandığın kupayı satarken"
+   ],
+   "aciklama": "Değişim için tutulan para ve rutin ticari mallarda kayıp hissi yoktur; 5 doları bozmak bunun örneğidir."
+  },
+  {
+   "soru": "Vernon Smith'in jeton piyasasında katılımcıların yarısına rastgele jeton verildiyse teori ne öngörür?",
+   "secenekler": [
+    "Jetonların dörtte biri el değiştirir",
+    "Hiçbir jeton el değiştirmez",
+    "Bütün jetonlar el değiştirir",
+    "Jetonların yarısı el değiştirir"
+   ],
+   "aciklama": "Teori, yarıya rastgele dağıtılmışsa jetonların yarısının el değiştireceğini öngörür; jeton turları bunu doğruladı."
+  },
+  {
+   "soru": "Kupa deneyinde Satıcıların belirttiği ortalama fiyat neydi?",
+   "secenekler": [
+    "2,87 dolar",
+    "3,12 dolar",
+    "7,12 dolar",
+    "12,00 dolar"
+   ],
+   "aciklama": "Satıcılar 7,12, Seçiciler 3,12, Alıcılar 2,87 dolar belirtti."
+  },
+  {
+   "soru": "Satıcılar ile Seçiciler arasındaki fark neden çarpıcıdır?",
+   "secenekler": [
+    "Seçiciler kupayı kendi paralarıyla satın almak zorundaydı",
+    "Satıcılar kupanın gerçek değerini biliyordu",
+    "Seçiciler deneye daha geç katılmıştı",
+    "Aslında ikisi de aynı seçimle karşı karşıyadır"
+   ],
+   "aciklama": "İkisi de eve ya kupayla ya parayla döner; uzun vadeli sonuç aynıdır, tek fark anın duygusudur."
+  },
+  {
+   "soru": "Alıcılar ile Seçicilerin yakın değerler belirtmesi neyi gösterir?",
+   "secenekler": [
+    "Alıcıların para harcamayı kayıp olarak yaşamadığını",
+    "Alıcıların kupaları daha çok sevdiğini",
+    "Seçicilerin kupaya hiç değer vermediğini",
+    "İki grubun da aynı güçte sahiplik etkisi gösterdiğini"
+   ],
+   "aciklama": "Alıcılar para öder, Seçiciler ödemez; buna rağmen değerlerin yakın olması para harcamanın kayıp gibi hissedilmediğini gösterir."
+  },
+  {
+   "soru": "Beyin görüntülemesine göre satın almak tiksinti ve acı bölgelerini ne zaman harekete geçirir?",
+   "secenekler": [
+    "Her satın almada",
+    "Fiyat fazla yüksek algılandığında",
+    "Yalnızca indirimli alımlar yapıldığında",
+    "Yalnızca nakit ödemelerde"
+   ],
+   "aciklama": "Satın alma bu bölgeleri yalnızca fiyat değişim değerinin üstünde algılandığında harekete geçirir; çok düşük fiyattan almak hoş bir olaydır."
+  },
+  {
+   "soru": "Hane halkı verilerinde fiyat artışlarının etkisi düşüşlere göre nasıldır?",
+   "secenekler": [
+    "Yaklaşık yarısı kadar",
+    "Tam olarak eşit",
+    "Yaklaşık iki katı",
+    "Yaklaşık on katı"
+   ],
+   "aciklama": "Yumurta, portakal suyu ve balık gibi ürünlerde fiyat artışlarının etkisi düşüşlerin yaklaşık iki katıdır."
+  },
+  {
+   "soru": "Knetsch'in kalem–çikolata deneyinde katılımcıların ne kadarı hediyesini değiştirdi?",
+   "secenekler": [
+    "Yaklaşık %10'u",
+    "Yaklaşık %50'si",
+    "Yaklaşık %18'i",
+    "Yaklaşık %48'i"
+   ],
+   "aciklama": "Yalnızca yaklaşık %10'u değiştirdi; kalem alan kalemle, çikolata alan çikolatayla kaldı."
+  },
+  {
+   "soru": "Boston konut çalışmasında yüksek fiyattan alan sahipler ne yaptı?",
+   "secenekler": [
+    "Evlerini daha hızlı ve piyasanın altında bir fiyata sattı",
+    "Yüksek fiyat istedi, uzun bekledi, sonunda fazlasını aldı",
+    "Satıştan tamamen vazgeçip evi uzun süreli kiraya verdi",
+    "Piyasa değerini esas alıp diğer sahiplerle aynı fiyatı istedi"
+   ],
+   "aciklama": "Yüksek referans noktalı sahipler daha yüksek fiyat koydu, satmak için daha uzun uğraştı ve sonunda daha çok para aldı."
+  },
+  {
+   "soru": "Knetsch'e göre sahiplik etkisinin ortaya çıkması için ne gerekiyordu?",
+   "secenekler": [
+    "Malın pahalı ve nadir bir ürün olması",
+    "Katılımcıların ekonomi bilmemesi",
+    "Malın bir süre elde tutulması",
+    "Takasın grup önünde yapılması"
+   ],
+   "aciklama": "Katılımcılar ancak malı takas ihtimali söylenmeden önce bir süre fiziksel olarak ellerinde tuttuklarında sahiplik etkisi gösterdi."
+  },
+  {
+   "soru": "Beklenti teorisine göre yoksullar neden sahiplik etkisi göstermez?",
+   "secenekler": [
+    "Hep kayıp bölgesindeler; maliyetler onlar için kayıptır",
+    "Kazanmak ile vazgeçmek arasındaki farka tamamen kayıtsızlar",
+    "Tecrübeli tüccarlar kadar ticaret yapıyorlar",
+    "Değer fonksiyonunun düz kısmında bulunuyorlar"
+   ],
+   "aciklama": "Yoksullar referans noktasının altında, değer fonksiyonunun dik kolunda yaşar; bütün seçimleri kayıplar arasındadır. Tüccarların aksine kazanç ile vazgeçme farkına kayıtsız değillerdir."
+  },
+  {
+   "soru": "Kupa deneyinde ABD ve İngiltere sonuçları nasıl farklılaştı?",
+   "secenekler": [
+    "İngiliz öğrencilerde fark çok daha büyüktü ve belirgindi",
+    "İngiliz öğrencilerde fark çok daha küçüktü",
+    "İki ülkede sonuçlar birebir aynıydı",
+    "İngiltere'de hiç deney yapılmadı"
+   ],
+   "aciklama": "ABD'li öğrencilerde alış ve satış fiyatları belirgin şekilde ayrışırken İngiliz öğrencilerde fark çok daha küçüktü."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kayıtsızlık eğrisi",
+   "arka": "Eşit derecede arzu edilen (aynı faydayı veren) iki mal bileşimlerini birleştiren eğri."
+  },
+  {
+   "on": "Kayıtsızlık haritasında eksik olan",
+   "arka": "Kişinin mevcut durumu, yani referans noktası (statüko)."
+  },
+  {
+   "on": "İşsizlerin asgari kabul ücreti",
+   "arka": "Ortalama önceki ücretin %90'ı; bir yılda %10'dan az düşer."
+  },
+  {
+   "on": "Hedonik ikizler",
+   "arka": "Albert (10.000 dolar zam) ve Ben (12 gün ek izin); ikisi de değişmek istemez, statüko yanlılığı."
+  },
+  {
+   "on": "Statüko yanlılığı",
+   "arka": "Değişimin dezavantajları avantajlarından büyük göründüğü için mevcut durumu kayırma eğilimi."
+  },
+  {
+   "on": "Zevkler sabit mi?",
+   "arka": "Hayır; referans noktasına göre değişir."
+  },
+  {
+   "on": "Sahiplik etkisi (endowment effect)",
+   "arka": "Bir mala sahip olmanın onun değerini artırması; satış fiyatının alış fiyatını çok aşması (Thaler)."
+  },
+  {
+   "on": "Profesör R",
+   "arka": "Richard Rosett; şarabını 100 dolara bile satmayan, 35 dolardan fazla ödemeyen iktisatçı."
+  },
+  {
+   "on": "Konser bileti örneği",
+   "arka": "200 dolara alınan bilet; alış sınırı 500, satış sınırı 3.000 doların üstü."
+  },
+  {
+   "on": "Sahiplik etkisinin beklenti teorisiyle açıklaması",
+   "arka": "Sahipken vazgeçmenin acısı, değilken edinmenin hazzı düşünülür; kayıptan kaçınma ikisini eşitsiz kılar."
+  },
+  {
+   "on": "Değişim için tutulan mallar",
+   "arka": "Satıcının ürünü, alışveriş bütçesi, para; burada kayıptan kaçınma yoktur."
+  },
+  {
+   "on": "Kullanım için tutulan mallar",
+   "arka": "Şarap, Super Bowl bileti, boş zaman, yaşam standardı; sahiplik etkisi burada görülür."
+  },
+  {
+   "on": "Vernon Smith'in jeton piyasası",
+   "arka": "Bozdurma değeri farklı jetonlarla piyasa; teori fiyatı ve işlem sayısını doğru tahmin eder."
+  },
+  {
+   "on": "Kupa deneyi sonucu",
+   "arka": "Satış fiyatı alış fiyatının ~2 katı; işlem sayısı öngörülenin yarısından az."
+  },
+  {
+   "on": "Satıcı / Seçici / Alıcı",
+   "arka": "7,12 / 3,12 / 2,87 dolar."
+  },
+  {
+   "on": "Bebek ve oyuncak",
+   "arka": "Sahip olunan şeyden vazgeçme isteksizliği bebeklerde bile görülür; kayıptan kaçınma Sistem 1'e yerleşiktir."
+  },
+  {
+   "on": "Beyinde satış ve alış",
+   "arka": "Kullanım malını satmak tiksinti/acı bölgelerini açar; almak yalnızca fiyat fazla yüksekse."
+  },
+  {
+   "on": "2:1 oranı",
+   "arka": "Satıcı/Alıcı fiyat oranı ve fiyat artışı/düşüşü tepki oranı; kayıptan kaçınma katsayısına yakın."
+  },
+  {
+   "on": "Kalem–çikolata deneyi (Knetsch)",
+   "arka": "Hediyesini değiştirme imkânı verilenlerin yalnızca ~%10'u değiştirdi."
+  },
+  {
+   "on": "Boston konut çalışması",
+   "arka": "Yüksek fiyattan alanlar daha yüksek fiyat istedi, daha uzun bekledi, sonunda daha çok aldı."
+  },
+  {
+   "on": "John List'in bulgusu",
+   "arka": "Tecrübesiz tüccarların %18'i, tecrübelilerin %48'i hediyesini değiştirdi."
+  },
+  {
+   "on": "Tecrübeli tüccarın sorusu",
+   "arka": "“Bunun yerine alabileceğim başka şeylere kıyasla bunu ne kadar istiyorum?”"
+  },
+  {
+   "on": "Yoksulluk ve değer fonksiyonu",
+   "arka": "Yoksul hep referansın altında, dik kolda; küçük para azalmış kayıp, maliyetler kayıptır."
+  },
+  {
+   "on": "“Speaking of” — fiyat artışı",
+   "arka": "“Fiyatları artırınca talep kurudu.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Albert ve Ben 1 noktasından başlayıp biri A'ya, diğeri B'ye yerleşti. Bir süre sonra yer değiştirme şansı verilirse beklenti teorisi ne öngörür?",
+   "secenekler": [
+    "İkisi de yer değiştirir, çünkü A ve B aynı eğridedir",
+    "İkisi de olduğu yerde kalmayı tercih eder",
+    "Yalnızca B'deki yer değiştirmek ister",
+    "İkisi de 1 noktasına geri dönmek ister"
+   ],
+   "aciklama": "A ve B aynı kayıtsızlık eğrisinde olsa da her biri kendi pozisyonunu referans alır; geçiş bir kayıp içerdiği için kayıptan kaçınma ikisini de yerinde tutar."
+  },
+  {
+   "soru": "Kahneman'a göre bu tür bir grafiğin genel biçiminde (iktisat kitaplarındaki hâliyle) eksik olan en önemli bilgi nedir?",
+   "secenekler": [
+    "Eğrilerin kesin matematiksel denklemi",
+    "Gelir ile izin arasındaki piyasa fiyatı",
+    "Kişinin şu anki maaşı ve izin günleri",
+    "Farklı kişilerin eğrilerinin karşılaştırması"
+   ],
+   "aciklama": "Eksik olan kişinin mevcut durumu, yani referans noktasıdır. Grafik onu göstermediği için referans noktasının önemsiz olduğu izlenimini verir."
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "id": "ed07",
+ "kitap": "ekmanduygu",
+ "bolum": "Bölüm 3 — Neye Duygusallaştığımızı Değiştirmek",
+ "baslik": "Sıcak Tetikleyiciyi Soğutmak: Altı Etken ve Ruh Hâlleri",
+ "alt": "Tim'in alay tetikleyicisi, değişimi zorlaştıran etkenler ve duygu-ruh hâli farkı",
+ "ozet": "Ekman, babasının acımasız alaylarıyla büyüyen Tim örneği üzerinden bir tetikleyiciyi zayıflatmanın ne kadar zor olacağını belirleyen altı etkeni anlatıyor: temaya yakınlık, ilk duruma benzerlik, ne kadar erken öğrenildiği, ilk duygusal yük, yoğunluk ve duygusal üslup. Ardından tetikleyiciyi tanıma, günlük tutma ve yeniden değerlendirme adımlarını öneriyor; son olarak duygu ile ruh hâlini ayırıyor ve ruh hâllerinin soğutulmuş tetikleyicileri nasıl yeniden ısıttığını gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Tim'in hikâyesi",
+   "metin": "Tim adında bir çocuğu düşünelim. Babası şaka gibi görünen ama acımasız bir yanı olan, Tim'in yetersiz performanslarıyla alay eden takılmalar yapıyor. Muhtemelen beş yaşından önce, güçlü bir kişinin onu alayla küçümsediği senaryo Tim'in duygu uyarı veritabanına girdi. Tim büyüdükçe, kötü niyetli olmasa bile her takılmaya neredeyse anında öfkeyle karşılık verdi; bu da babasını eğlendirdi ve onu bir şaka yüzünden sinirlendiği için daha da alaya aldı. Yirmi yıl sonra Tim hâlâ birinin ona takıldığına dair ilk işarette öfkeleniyor. Bu, öfkesiyle her zaman hareket ettiği anlamına gelmiyor; ama biri onunla şakalaştığında karşılık verme dürtüsüyle boğuşmak zorunda olmasa daha iyi olurdu.",
+   "noktalar": [
+    "Babanın acımasız alayları, beş yaşından önce",
+    "Senaryo: güçlü biri alayla küçümsüyor",
+    "Her takılmaya anında öfke",
+    "Yirmi yıl sonra da sürüyor; dürtüyle boğuşma"
+   ]
+  },
+  {
+   "baslik": "Etken 1: Evrimleşmiş temaya yakınlık ve trafik öfkesi",
+   "metin": "Altı etken bir tetikleyicinin sıcaklığını, belirginliğini ve gücünü ne kadar azaltabileceğimizi ve refrakter dönemin uzunluğunu belirler. Birincisi temaya yakınlıktır: öğrenilmiş tetikleyici öğrenilmemiş temaya ne kadar yakınsa gücünü azaltmak o kadar zordur. Ekman bunu bölüm başkanının hikâyesiyle açıklıyor: her sabah üniversiteye giderken iki şeridin birleştiği bir noktada sırayla geçme kuralını çiğneyip önüne kıvrılan sürücülere çok öfkeleniyor, oysa fark yalnızca birkaç saniye. Buna karşın çok emek verdiği ve gerçekten önemsediği bir bölüm planını bir öğretim üyesi yazılı olarak eleştirdiğinde nadiren öfkeleniyor. Çünkü kaba sürücünün davranışı muhtemel evrensel öfke temasına, yani sözle değil fiziksel eylemle bir hedefe ulaşmanın engellenmesine çok daha yakın. Ekman trafik öfkesinin (road rage) hep var olduğunu, eskiden trafik az olduğu için daha seyrek görüldüğünü ve medyanın ona bir ad koymasıyla dikkatin bu yöne kaydığını düşünüyor. Tim için de babasının sözlü alayı, kollarını yanına bastırıp kıpırdatmamak gibi fiziksel bir “şaka”dan temaya daha uzaktır; bu yüzden zayıflatma şansı daha yüksektir.",
+   "noktalar": [
+    "Temaya yakın tetikleyici = zor zayıflar",
+    "Şeride kıvrılan sürücü: fiziksel engellenme → güçlü öfke",
+    "Yazılı eleştiri: sözlü → zayıf öfke",
+    "Trafik öfkesi yeni değil; trafik ve medya adlandırması",
+    "Sözlü alay fiziksel kısıtlamadan daha kolay soğur"
+   ]
+  },
+  {
+   "baslik": "Etken 2: İlk durumla benzerlik",
+   "metin": "İkinci etken, tetikleyiciyi bugün tetikleyen olayın, tetikleyicinin ilk öğrenildiği duruma ne kadar benzediğidir. Tim'e acımasızca takılan kişi babasıydı: güçlü, baskın bir adam. Bir kadının, bir akranın ya da bir astın takılması, üzerinde otoritesi olan bir erkeğin takılması kadar ilk duruma yakın değildir. Bu nedenle Tim'in bu tetikleyiciyi otorite figürü olmayan biri ona takıldığında zayıflatması daha kolay olmalıdır.",
+   "noktalar": [
+    "Bugünkü olay ilk duruma ne kadar benziyor?",
+    "Tim'in ilk durumu: güçlü, baskın, otorite sahibi erkek",
+    "Kadın, akran ya da ast → daha uzak",
+    "Otorite figürü dışındakilerde soğutmak daha kolay"
+   ]
+  },
+  {
+   "baslik": "Etken 3: Ne kadar erken öğrenildi?",
+   "metin": "Üçüncü etken tetikleyicinin hayatta ne kadar erken öğrenildiğidir. Ekman'a göre tetikleyici ne kadar erken öğrenildiyse zayıflatmak o kadar zor olur. Bunun bir nedeni, duygusal tepkileri kontrol etme yeteneğimizin hayatın başında yeterince gelişmemiş olmasıdır; bu yüzden diğer her şey eşitse erken öğrenilen tetikleyicilere daha güçlü tepkiler eşlik eder. Diğer neden, bazı gelişim psikologlarının ve bütün psikanalistlerin öne sürdüğü ve beyin ve duygu çalışmalarından giderek daha çok destek alan görüştür: erken çocukluk kişiliğin ve duygusal hayatın biçimlenmesi için kritik bir dönemdir. O dönemde öğrenilen daha güçlü ve değişime daha dirençlidir; böyle kritik bir dönemde öğrenilen tetikleyiciler daha uzun bir refrakter dönem doğurabilir.",
+   "noktalar": [
+    "Erken öğrenilen = daha zor zayıflar",
+    "Erken dönemde kontrol becerisi gelişmemiş",
+    "Erken çocukluk kritik dönem (psikanaliz ve beyin araştırmaları)",
+    "Kritik dönem tetikleyicileri daha uzun refrakter dönem doğurur"
+   ]
+  },
+  {
+   "baslik": "Etken 4 ve 5: İlk duygusal yük ve yoğunluk (density)",
+   "metin": "Dördüncü etken ilk duygusal yüktür: tetikleyici ilk öğrenildiğinde yaşanan duygular ne kadar güçlüyse etkisini zayıflatmak o kadar zordur. Tim'in alay deneyimi hafif ya da orta düzeydeyse, aşağılanma, değersizlik ve güç kaybına duyulan kırgınlık hisleri güçlü değil hafifse, tetikleyiciyi soğutmak daha kolay olurdu. Beşinci etken deneyimin yoğunluğudur (density): kısa bir süre içinde tekrar tekrar yaşanan, duygu yükü yüksek ve kişiyi bunaltan olaylar. Tim'in acımasızca, şiddetle ve üst üste alaya alındığı bir dönem olduysa bu tetikleyiciyi azaltmak çok zor olur. Ekman'a göre çok güçlü ve çok yoğun bir ilk yük, sonraki tepkilerde uzun bir refrakter döneme yol açar ve kişinin ilk bir-iki saniyede uygunsuz tepki verdiğini fark etmesini zorlaştırır; ilk yük çok güçlüyse, yoğun ya da tekrarlı olmasa bile tek başına refrakter dönemi uzatmaya yetebilir.",
+   "noktalar": [
+    "Etken 4: ilk duygusal yükün gücü",
+    "Tim'in hisleri: aşağılanma, değersizlik, güç kaybına kırgınlık",
+    "Etken 5: yoğunluk = kısa sürede tekrar eden yüklü olaylar",
+    "Güçlü yük + yoğunluk → uzun refrakter dönem",
+    "Tek başına çok güçlü yük de yetebilir"
+   ]
+  },
+  {
+   "baslik": "Etken 6: Duygusal üslup (affective style)",
+   "metin": "Altıncı etken duygusal üsluptur. Hepimiz duygusal tepkilerimizin hızında, gücünde ve bir duygusal olaydan toparlanmamızın ne kadar sürdüğünde farklıyız. Ekman son on yıldaki araştırmalarını bu konulara odakladığını söylüyor ve kitabın sonunda hız, güç ve süreye ek olarak duygusal üslubun dört yönünü daha anlatacağını belirtiyor. Genel olarak daha hızlı ve daha güçlü duygusal tepkileri olan insanlar sıcak bir tetikleyiciyi soğutmakta çok daha fazla zorlanır.",
+   "noktalar": [
+    "Duygusal üslup: hız, güç, toparlanma süresi",
+    "Sonuç bölümünde dört yön daha",
+    "Hızlı ve güçlü tepki verenler daha çok zorlanır"
+   ]
+  },
+  {
+   "baslik": "Adım 1: Tetikleyiciyi ve duyguyu tanımak",
+   "metin": "Tim alay tetikleyicisini nasıl zayıflatabilir? İlk adım onu bu kadar öfkelendiren şeyin ne olduğunu belirlemektir. Baskın biri tarafından alaya alınmanın çok sıcak bir öfke tetikleyicisi olduğunu bilmeyebilir; otomatik değerlendirme bilinçten önce, milisaniyeler içinde çalışır. Belki tetikleyicinin alay olduğunu biliyordur ama bunun üzerinde gücü olan birinden gelmesi gerektiğini bilmiyordur; çocuklukta babasının acımasız alaylarıyla bağlantısını fark etmeyebilir. Tim savunmacı olabilir: öfkelendiğini kabul etmeye ya da babasının acımasız olduğu gerçeğiyle yüzleşmeye hazır olmayabilir. Ekman'a göre en başta gelen adım, öfkelendiğinin farkına varmak, kendi bedenindeki duyumları tanımak (öfke bölümünde bununla ilgili öneriler var) ve başkaları üzerindeki etkisini anlamaktır.",
+   "noktalar": [
+    "Önce: tetikleyiciyi belirlemek",
+    "Tetikleyicinin ayrıntısı (gücü olan birinden gelen alay) fark edilmeyebilir",
+    "Savunmacılık engel olabilir",
+    "İlk adım: öfkeyi ve bedendeki duyumları tanımak",
+    "Başkaları üzerindeki etkiyi görmek"
+   ]
+  },
+  {
+   "baslik": "Adım 2: Öfke günlüğü tutmak",
+   "metin": "Tim zaman zaman gereğinden fazla öfkelendiğini fark etmeye başlar ama ne zaman ve neden olduğunu anlamaz. Sonraki adım öfke anlarının günlüğünü tutmaktır. Kendi fark ettiği ya da başkalarının ona söylediği her öfke anını yazmalı ve öfkelenmeden hemen önceki anlarda neler olduğuna dair olabildiğince çok bilgi kaydetmelidir. Bir arkadaş ya da terapist bu anlatılardan Tim'in sıcak tetikleyicisinin aşağılama olarak yorumlanan alay olduğunu çıkarmasına yardım edebilir. Bunu düşündükçe babasıyla yaşadığı o korkunç sahnelerin, yani taşıdığı senaryonun farkına varabilir. Ekman, senaryoyu zayıflatmak için bunu bilmesinin şart olup olmadığından emin değil; Tim'in alaya aşırı tepki verdiğini, alayı hep aşağılamak amaçlı sayıp tepki verdiğini fark etmesi yetebilir.",
+   "noktalar": [
+    "Her öfke anını yaz: kendin fark ettiğin ya da sana söylenen",
+    "Öfkeden hemen önceki anları ayrıntılı kaydet",
+    "Arkadaş ya da terapist örüntüyü bulmaya yardım eder",
+    "Senaryoyu bilmek şart olmayabilir; aşırı tepkiyi görmek yetebilir"
+   ]
+  },
+  {
+   "baslik": "Adım 3: Kaçmak yerine soğutmak ve yeniden değerlendirmek",
+   "metin": "En basit çözüm alaya alınabileceği her durumdan kaçmak gibi görünebilir; ama bu, takılmaların olduğu şirket yemeklerine hiç gitmemeyi ve diğer alay durumlarını önceden kestirebilmeyi gerektirir. Daha iyi yol tetikleyiciyi soğutmaya çalışmaktır. Tim alayın aslında olmadığı ya da aşağılama amacı taşımadığı durumlarda onu ne sıklıkla algıladığını gözden geçirmeli ve alayın arkasındaki niyeti yeniden değerlendirmeyi öğrenmelidir; bu, tekrar tekrar yapılırsa işe yarayabilir. Önce her alay olayından sonra aşağılanma dışındaki olası açıklamaları dikkatle düşünebilir; zamanla bu yeniden değerlendirmeyi daha erken, durumun içindeyken yapmayı öğrenir. Alay ihtimalini sezip onu hakaret ya da aşağılama girişimi olarak yorumlamamaya kendini önceden hazırlayabilir. En azından tetikleyicinin alay ve onu tetikleyenin amaçlanan aşağılama olduğunu öğrenirse, öfkelendiğinde öfkesini kontrol etmek için daha iyi bir konumda olur.",
+   "noktalar": [
+    "Kaçınmak pratik değil (şirket yemekleri)",
+    "Alayın niyetini tekrar tekrar yeniden değerlendir",
+    "Önce sonradan, zamanla anında",
+    "Alay ihtimaline önceden hazırlan",
+    "En azından öfkeyi kontrol etmek kolaylaşır"
+   ]
+  },
+  {
+   "baslik": "İşe yaramazsa: diğer yollar ve gerçekçi beklenti",
+   "metin": "Bu öneriler işe yaramazsa ve bir tetikleyici kontrol edilmesi zor tepkileri tekrar tekrar doğurmaya devam ederse başka yaklaşımlar da var. Psikoterapi bunlardan biri; ama Ekman'ın deneyimine göre çoğu zaman tetikleyiciyi ve taşınan senaryoyu fark ettirmekle sınırlı kalıyor ve tetikleyiciyi zayıflatmada her zaman yardımcı olmuyor. Davranış terapisi ve meditasyon eğitimi de düşünülebilecek diğer yollar. Şimdi Tim'in tetikleyiciyi belirlediğini, alayı yanlış algıladığı durumları analiz ettiğini, alayı hakaret değil şaka olarak görmeyi çalıştığını varsayalım. Üstelik çocukluğundaki alay olayları az, aylara yayılmış ve kısa sürmüş olsun (düşük yük, düşük yoğunluk) ve çok hızlı ve güçlü bir öfke profili de olmasın. Tim artık biri ona takıldığında öfkeyle nadiren boğuşuyor. Ama bu yine de olabilir ve büyük ihtimalle Tim başka bir nedenle sinirli bir ruh hâlindeyken olur.",
+   "noktalar": [
+    "Psikoterapi: farkındalık sağlar, zayıflatmada sınırlı kalabilir",
+    "Davranış terapisi ve meditasyon da seçenek",
+    "Elverişli koşullarda tetikleyici büyük ölçüde soğur",
+    "Ama sinirli bir ruh hâlinde geri dönebilir"
+   ]
+  },
+  {
+   "baslik": "Duygu ile ruh hâli (mood) arasındaki fark",
+   "metin": "İkisi de his içerse de duygu ve ruh hâli farklıdır. En belirgin fark süredir: ruh hâli bütün bir gün, bazen iki gün sürebilir; duygular dakikalar, bazen saniyeler içinde gelip gider. Ruh hâli hafif ama sürekli bir duygusal duruma benzer. Sinirli (irritable) ruh hâli sürekli hafifçe kızgın ve öfkelenmeye hazır olmaktır; hüzünlü (blue) ruh hâli hafifçe üzgün ve çok üzülmeye hazır olmak; küçümser (disdainful) ruh hâli tiksinti ve küçümsemeyi, coşkulu ya da yüksek (euphoric) ruh hâli heyecan ve hazzı, tedirgin (apprehensive) ruh hâli korkuyu içerir. Ruh hâli belirli duyguları harekete geçirir: sinirliyken öfkelenmek için fırsat ararız, dünyayı öfkelenmemize izin veren, hatta bunu gerektiren biçimde yorumlarız; normalde kızmayacağımız şeylere kızarız ve öfke daha güçlü ve uzun olur. Ruh hâllerinin yüzde ya da seste kendine ait bir sinyali yoktur; biri ruh hâli içindeyse bunu o ruh hâline sinmiş duygunun işaretlerinden anlarız. Ruh hâli esnekliğimizi azaltır, ortamdaki değişen inceliklere daha az duyarlı yapar; duygular da bunu yapar ama refrakter dönem uzamadıkça yalnızca anlık, ruh hâlleri ise saatlerce.",
+   "noktalar": [
+    "Süre: duygu saniye-dakika, ruh hâli saat-gün",
+    "Beş ruh hâli: sinirli, hüzünlü, küçümser, coşkulu, tedirgin",
+    "Ruh hâli ilgili duyguyu kolaylaştırır ve büyütür",
+    "Ruh hâlinin kendine ait yüz/ses sinyali yok",
+    "Esnekliği saatlerce azaltır"
+   ]
+  },
+  {
+   "baslik": "Ruh hâllerinin nedeni, zararı ve tetikleyicileri yeniden ısıtması",
+   "metin": "Ruh hâlinin bir başka farkı nedenidir: bir duygu başladığında ve farkına vardığımızda genellikle ona yol açan olayı gösterebiliriz; ruh hâlinde ise nadiren nedenini biliriz, sanki başımıza gelir. Bir sabah belirli bir ruh hâliyle uyanabilir ya da günün ortasında görünür bir neden yokken huysuz olduğumuzu fark edebiliriz. Ekman ruh hâllerini başlatıp sürdüren özerk, nörokimyasal değişimler olması gerektiğini, ama çok yoğun duygusal deneyimlerin de ruh hâli doğurabileceğini düşünüyor: yoğun öfke sinirli bir ruh hâli, yoğun sevinç coşkulu bir ruh hâli yaratabilir; o zaman nedenini biliriz. Ekman duyguların gerekli olduğunu savunurken ruh hâllerinin işe yaradığından çok daha az emin; evrimin uyumsal oldukları için seçmediği, duygu yapımızın istenmeyen bir yan ürünü olabilirler. Seçeneklerimizi daraltır, düşüncemizi çarpıtır, davranışımızı kontrol etmeyi zorlaştırırlar. Yazar, sinirli ve hüzünlü ruh hâllerinden kurtulmak için coşkulu ruh hâllerinden de seve seve vazgeçeceğini söylüyor; ama kimsenin böyle bir seçeneği yok. Önemli olan şu: emekle soğutulmuş tetikleyiciler, o tetikleyiciyle ilgili bir ruh hâlindeyken yeniden ısınır. Tim sinirliyken alay yine öfkesini tetikleyebilir. LeDoux'nun söylediği gibi yalnızca stres değil, ruh hâli de tetikleyiciyi duyguya yeniden bağlayabilir.",
+   "noktalar": [
+    "Duygunun nedeni bilinir, ruh hâlininki çoğu zaman bilinmez",
+    "Nedenler: nörokimya ya da yoğun duygusal deneyim",
+    "Ekman: ruh hâlleri muhtemelen yararsız bir yan ürün",
+    "Ruh hâli seçenekleri daraltır, düşünceyi çarpıtır",
+    "İlgili ruh hâli soğumuş tetikleyiciyi yeniden ısıtır"
+   ]
+  }
+ ],
+ "puf": [
+  "Trafikte önüne kıvrılan birine aşırı öfkeleniyorsan bunun birkaç saniye için olduğunu hatırla; öfkenin gücü olayın önemiyle değil, fiziksel engellenme temasına yakınlıkla ilgili.",
+  "Seni en çok kim kızdırıyor, not et: tetikleyici ilk öğrendiğin duruma (ör. otorite figürü) ne kadar benzerse o kadar sıcak olur.",
+  "Bir öfke günlüğü tut: her öfke anını ve hemen öncesinde ne olduğunu yaz; birkaç hafta sonra örüntü kendini gösterir.",
+  "Yakınlarından “Şu an kızgın görünüyorsun” geri bildirimini de günlüğe ekle; kendi fark etmediğin anlar en öğretici olanlardır.",
+  "Bir şakaya kızdıktan sonra kendine sor: Bu kişi beni gerçekten aşağılamak mı istedi, yoksa başka bir açıklama olabilir mi?",
+  "Takılmaların olacağını bildiğin ortamlara (kutlamalar, yemekler) gitmeden önce kendine hatırlat: Şaka, hakaret değildir.",
+  "Tetikleyicinden kaçmak yerine onu soğutmayı hedefle; kaçınma uzun vadede pratik değildir.",
+  "Hızlı ve güçlü duygusal tepkilere yatkınsan kendine karşı daha sabırlı ol; Ekman bu üslubun soğutmayı zorlaştırdığını söylüyor.",
+  "Terapiye gidiyorsan tetikleyiciyi fark etmenin ilk adım olduğunu, ama zayıflatmak için davranış terapisi ya da meditasyon gibi ek yolların da var olduğunu bil.",
+  "Sinirli bir gününde önemli konuşmaları ertele; ruh hâli soğuttuğun tetikleyicileri yeniden ısıtır.",
+  "Nedenini bilmediğin bir huysuzluk fark ettiğinde bunu “ruh hâli” olarak adlandır; böylece normalde kızmayacağın şeylere kızma eğilimini önceden fark edersin.",
+  "Yoğun bir öfke ya da üzüntü döneminden sonra birkaç saat sinirli ya da hüzünlü kalabileceğini bil; yoğun duygular ruh hâli doğurabilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın, iş toplantısında yöneticisi ona hafifçe takılınca çok sinirlendiğini, ama aynı şakayı stajyer yapınca hiç takılmadığını anlatıyor. Çocukken otoriter bir babası olmuş.",
+   "soru": "Ekman'ın etkenlerine göre bu fark nasıl açıklanır?",
+   "secenekler": [
+    "Stajyerin şakası evrensel öfke temasına daha yakın",
+    "Arkadaşının duygusal üslubu yalnızca yöneticiyle çalışıyor",
+    "Şakanın içeriği her seferinde tamamen farklıydı",
+    "Yöneticinin şakası ilk öğrenme durumuna daha çok benziyor"
+   ],
+   "aciklama": "İkinci etken: tetikleyen olay ilk öğrenildiği duruma ne kadar benzerse (otorite sahibi erkek) zayıflatmak o kadar zordur."
+  },
+  {
+   "durum": "Tim gibi sen de şakalara aşırı öfkelendiğini fark ettin ama ne zaman ve neden olduğunu tam anlamıyorsun.",
+   "soru": "Ekman'a göre şimdi atman gereken adım hangisi?",
+   "secenekler": [
+    "Öfke anlarını ve öncesini kaydeden bir günlük tutmak",
+    "Öfkeni hissettiğin anda hemen dışa vurmak",
+    "Şaka yapılabilecek bütün ortamlardan uzak durmak",
+    "Şaka yapan herkese bunu bir daha yapmamasını söylemek"
+   ],
+   "aciklama": "Ekman'ın önerdiği sonraki adım, kendinin ya da başkalarının fark ettiği her öfke anını, hemen öncesinde olanlarla birlikte yazmaktır."
+  },
+  {
+   "durum": "İş yerinde her yıl bir “roast” akşamı yapılıyor ve herkes birbirine takılıyor. Sen bu akşamlarda hep çok öfkelendiğin için gitmemeyi düşünüyorsun.",
+   "soru": "Kitabın bakış açısına göre daha iyi yol hangisi?",
+   "secenekler": [
+    "Gidip ilk takılana çok daha sert bir karşılık vermek",
+    "Şakaları yeniden yorumlamaya hazırlanıp gitmek",
+    "Gidip hiç konuşmadan, yüzünü ifadesiz tutarak oturmak",
+    "Gitmemek; kaçınma her zaman en sağlıklı çözümdür"
+   ],
+   "aciklama": "Ekman kaçınmanın pratik olmadığını ve daha iyi yolun tetikleyiciyi soğutmak, alay ihtimaline önceden hazırlanıp onu aşağılama olarak yorumlamamak olduğunu söyler."
+  },
+  {
+   "durum": "Sabah uyandığında nedenini bilmediğin bir huysuzluk var. Öğleden sonra iş arkadaşının küçük bir hatasına normalde vermeyeceğin kadar sert tepki veriyorsun.",
+   "soru": "Bu durumu kitaba göre en iyi açıklayan hangisi?",
+   "secenekler": [
+    "Bu yalnızca kısa bir refrakter dönemdi",
+    "Huysuzluğun yüz ifadesinden kaynaklandı",
+    "Sinirli ruh hâli öfkeyi büyüttü",
+    "İş arkadaşının hatası evrensel bir öfke temasıydı"
+   ],
+   "aciklama": "Ruh hâli belirli duyguları harekete geçirir: sinirliyken normalde kızmayacağımız şeylere kızarız ve öfke daha güçlü ve uzun olur. Ruh hâlinin nedenini çoğu zaman bilmeyiz."
+  },
+  {
+   "durum": "Aylardır çalışarak kıskançlık tetikleyicini epey soğuttun. Ama çok yorucu ve gergin bir haftanın sonunda partnerinin bir arkadaşıyla gülüşmesi seni yine yakıyor.",
+   "soru": "Ekman'a göre bu ne anlama gelir?",
+   "secenekler": [
+    "Bütün çalışman boşa gitti ve tetikleyici hiç değişmedi",
+    "Bu yeni ve tamamen farklı bir tetikleyicidir",
+    "Partnerinin davranışı kesinlikle bir ihanet işaretidir",
+    "Ruh hâli soğumuş tetikleyiciyi ısıttı"
+   ],
+   "aciklama": "Ekman, emekle soğutulmuş tetikleyicilerin ilgili bir ruh hâlinde ya da stres altında yeniden ısındığını söyler; bu, çalışmanın boşa gittiğini göstermez. Partnerinin sinyalini yorumlamadan önce durumunu fark etmek önemlidir."
+  },
+  {
+   "durum": "Bir yakının, önemli bir projesine yapılan sert yazılı eleştiriye sakin kaldığını ama trafikte önüne kıvrılan arabaya bağırıp çağırdığını söylüyor ve kendini anlamıyor.",
+   "soru": "Kitaba göre bunun açıklaması nedir?",
+   "secenekler": [
+    "Fiziksel engellenme öfke temasına daha yakın",
+    "Trafik öfkesi yalnızca son yıllarda ortaya çıkan bir hastalıktır",
+    "Yazılı eleştiri evrensel bir öfke temasıdır",
+    "Projeyi aslında hiç önemsemediği kesin"
+   ],
+   "aciklama": "Ekman'ın bölüm başkanı örneği: sürücünün fiziksel eylemle yolu kesmesi, sözlü ya da yazılı eleştiriden çok daha fazla evrensel öfke temasına benzer."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Tim'in sıcak tetikleyicisi neydi?",
+   "secenekler": [
+    "Trafikte yolunun kesilmesi",
+    "Kalabalık ortamlarda bulunmak",
+    "Güçlü biri tarafından alaya alınmak",
+    "İş yerinde yazılı eleştiri almak ve toplantıda azarlanmak"
+   ],
+   "aciklama": "Babasının acımasız alaylarıyla öğrenilen tetikleyici, güçlü biri tarafından alaya alınmaktı."
+  },
+  {
+   "soru": "Tim'in tetikleyicisi muhtemelen hangi yaşta veritabanına girdi?",
+   "secenekler": [
+    "Yirmi yaşından sonra",
+    "Ergenlikte",
+    "Üniversite yıllarında",
+    "Beş yaşından önce"
+   ],
+   "aciklama": "Ekman bunun muhtemelen beş yaşından önce olduğunu söyler."
+  },
+  {
+   "soru": "Altı etkenin belirlediği şeylerden biri hangisidir?",
+   "secenekler": [
+    "Refrakter dönemin uzunluğu",
+    "Duygu kelimelerinin çevirisi",
+    "Duygunun yüzdeki kas seçimi",
+    "Kişinin zekâ düzeyi"
+   ],
+   "aciklama": "Etkenler tetikleyicinin sıcaklığını, belirginliğini, gücünü ve refrakter dönemin uzunluğunu ne kadar azaltabileceğimizi belirler."
+  },
+  {
+   "soru": "Bölüm başkanının trafikteki öfkesi ile yazılı eleştiriye sakinliği neyi örnekler?",
+   "secenekler": [
+    "İlk duygusal yük etkenini",
+    "Temaya yakınlık etkenini",
+    "Yoğunluk etkenini",
+    "Duygusal üslup etkenini"
+   ],
+   "aciklama": "Fiziksel eylemle engellenme muhtemel öfke temasına daha yakındır; bu birinci etkendir."
+  },
+  {
+   "soru": "Ekman'a göre trafik öfkesi (road rage) neden bugün daha yaygın görünüyor?",
+   "secenekler": [
+    "İnsanlar artık daha az uyuyor",
+    "İnsanların genleri son yüzyılda değişti",
+    "Trafik arttı ve medya ona bir ad koydu",
+    "Arabalar evrimsel bir tema oldu"
+   ],
+   "aciklama": "Ekman bunun hep var olduğunu, trafik az olduğu için seyrek görüldüğünü ve medyanın adlandırmasının dikkati yönelttiğini düşünür."
+  },
+  {
+   "soru": "Tim'in babası alay yerine kollarını kıpırdatamayacak şekilde bastırsaydı tetikleyici için ne olurdu?",
+   "secenekler": [
+    "Hiçbir fark olmazdı",
+    "Zayıflatmak daha kolay olurdu",
+    "Tetikleyici hiç oluşmazdı",
+    "Zayıflatmak daha zor olurdu"
+   ],
+   "aciklama": "Fiziksel kısıtlama öfke temasına sözlü alaydan daha yakındır; bu yüzden zayıflatmak daha zor olurdu."
+  },
+  {
+   "soru": "İkinci etkene göre Tim'in tetikleyicisini en kolay hangi durumda zayıflatması beklenir?",
+   "secenekler": [
+    "Bir akranı ona takıldığında",
+    "Otorite sahibi yaşlı bir erkek takıldığında",
+    "Baskın bir erkek patronu takıldığında",
+    "Babası yeniden takıldığında"
+   ],
+   "aciklama": "Akran, kadın ya da ast, otorite sahibi bir erkekten ilk duruma daha uzaktır."
+  },
+  {
+   "soru": "Erken öğrenilen tetikleyicilerin daha güçlü olmasının nedenlerinden biri hangisidir?",
+   "secenekler": [
+    "Çocukların otomatik değerlendiricilerinin olmaması",
+    "Kontrol becerisinin henüz gelişmemiş olması",
+    "Erken anıların hızla silinmesi",
+    "Çocukların duygularının daha zayıf olması"
+   ],
+   "aciklama": "Erken dönemde duygusal tepkileri kontrol etme yeteneği gelişmemiştir; ayrıca erken çocukluk kritik bir dönem olabilir."
+  },
+  {
+   "soru": "Erken çocukluğun kritik dönem olduğu görüşü kimler tarafından öne sürülür?",
+   "secenekler": [
+    "Yalnızca antropologlar",
+    "Hiçbir araştırmacı bunu savunmaz",
+    "Psikanalistler ve bazı gelişimciler",
+    "Yalnızca evrim biyologları ve etologlar"
+   ],
+   "aciklama": "Bazı gelişim psikologları ve bütün psikanalistler savunur; beyin ve duygu çalışmaları da giderek destekler."
+  },
+  {
+   "soru": "“Yoğunluk” (density) etkeni neyi ifade eder?",
+   "secenekler": [
+    "Tek seferlik, hafif ve kısa süren bir olayı",
+    "Duygunun yüzdeki kas sayısını",
+    "Kişinin hafızasının kapasitesini",
+    "Sık tekrarlanan yüklü olayları"
+   ],
+   "aciklama": "Yoğunluk, kısa sürede tekrar tekrar yaşanan, duygu yükü yüksek ve kişiyi bunaltan olaylardır."
+  },
+  {
+   "soru": "Ekman'a göre refrakter dönemi tek başına uzatmaya yetebilecek etken hangisidir?",
+   "secenekler": [
+    "Çok güçlü ilk yük",
+    "Otorite figürü olmayan biri",
+    "Hafif ve seyrek alaylar",
+    "Temadan uzak bir tetikleyici"
+   ],
+   "aciklama": "İlk yük çok güçlüyse yoğun ya da tekrarlı olmasa bile refrakter dönemi uzatmaya yetebilir."
+  },
+  {
+   "soru": "Duygusal üslubun (affective style) Ekman'ın burada saydığı üç yönü nelerdir?",
+   "secenekler": [
+    "Korku, öfke ve üzüntü",
+    "Hız, güç ve süre",
+    "Tema, varyasyon ve senaryo",
+    "Yüz, ses ve beden"
+   ],
+   "aciklama": "Hız, güç ve toparlanma süresi; sonuç bölümünde dört yön daha anlatılacaktır."
+  },
+  {
+   "soru": "Tetikleyiciyi zayıflatmada Ekman'ın önerdiği en ilk adım hangisidir?",
+   "secenekler": [
+    "Alay edilebilecek her ortamdan kaçınmak",
+    "Meditasyon kampına katılmak",
+    "Öfkesini ve bedensel duyumlarını tanımak",
+    "Babasıyla yüzleşip ondan özür istemek"
+   ],
+   "aciklama": "İlk adım öfkenin farkına varmak, bedendeki duyumları tanımak ve başkaları üzerindeki etkiyi anlamaktır."
+  },
+  {
+   "soru": "Öfke günlüğüne ne kaydedilmelidir?",
+   "secenekler": [
+    "Yalnızca en büyük üç öfke patlaması",
+    "Yalnızca öfkeden sonra hissedilen pişmanlık",
+    "Sadece öfkelenilen kişilerin adları",
+    "Öfke anları ve hemen öncesinde olanlar"
+   ],
+   "aciklama": "Kişinin fark ettiği ya da başkalarının söylediği her öfke anı ve öncesindeki anlar olabildiğince ayrıntılı yazılmalıdır."
+  },
+  {
+   "soru": "Ekman'a göre Tim'in senaryoyu (babasıyla yaşadıkları) bilmesi şart mıdır?",
+   "secenekler": [
+    "Emin değil; fark etmek yetebilir",
+    "Hayır, senaryonun hiçbir etkisi yoktur",
+    "Evet, ama yalnızca terapistle konuşarak",
+    "Evet, bilmeden hiçbir değişim olmaz"
+   ],
+   "aciklama": "Ekman emin değildir; Tim'in alayı hep aşağılama sayıp aşırı tepki verdiğini fark etmesi yeterli olabilir."
+  },
+  {
+   "soru": "Ekman alaydan tamamen kaçınmayı neden en iyi çözüm saymıyor?",
+   "secenekler": [
+    "Kaçınmak senaryoyu güçlendirmez",
+    "Kaçınmak pratik bir çözüm değildir",
+    "Kaçınmak duygusal üslubu değiştirir",
+    "Kaçınmak tetikleyiciyi kalıcı olarak siler"
+   ],
+   "aciklama": "Bu, şirket yemeklerine hiç gitmemeyi ve alay durumlarını önceden bilmeyi gerektirir; daha iyi yol tetikleyiciyi soğutmaktır."
+  },
+  {
+   "soru": "Yeniden değerlendirme becerisinin gelişim sırası nasıldır?",
+   "secenekler": [
+    "Önce durumun içindeyken, sonra olaydan sonra",
+    "Yalnızca olaydan önce",
+    "Önce sonradan, zamanla anında",
+    "Yalnızca terapide"
+   ],
+   "aciklama": "Önce her olaydan sonra alternatif açıklamalar düşünülür; zamanla bu, durumun içindeyken yapılabilir."
+  },
+  {
+   "soru": "Ekman'ın psikoterapi hakkındaki gözlemi nedir?",
+   "secenekler": [
+    "Tetikleyicileri her zaman tamamen siler",
+    "Yalnızca çocuklarda etkilidir",
+    "Duygusal sorunlarda hiçbir işe yaramaz",
+    "Çoğu zaman farkındalıkla sınırlı kalır"
+   ],
+   "aciklama": "Deneyimine göre psikoterapi çoğu zaman tetikleyiciyi ve senaryoyu fark ettirmekle sınırlı kalır; davranış terapisi ve meditasyon da seçenektir."
+  },
+  {
+   "soru": "Duygu ile ruh hâli arasındaki en belirgin fark hangisidir?",
+   "secenekler": [
+    "Süre",
+    "Hangi kültürde görüldükleri",
+    "Sesin tonu",
+    "Yüzdeki ifade"
+   ],
+   "aciklama": "Ruh hâli bir-iki gün sürebilir; duygular saniyeler ya da dakikalar içinde gelip gider."
+  },
+  {
+   "soru": "Küçümser (disdainful) ruh hâli hangi duyguları içerir?",
+   "secenekler": [
+    "Sürekli hafif üzüntü",
+    "Tiksinti ve küçümseme",
+    "Heyecan ve yoğun haz",
+    "Korku ve kaygı"
+   ],
+   "aciklama": "Küçümser ruh hâli tiksinti ve küçümseme duygularını içerir."
+  },
+  {
+   "soru": "Ruh hâllerinin sinyalleri hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Yüzde kendine özgü, kalıcı bir ifadeleri vardır",
+    "Yalnızca seste kendine özgü bir tonları vardır",
+    "Kendi sinyalleri yoktur; duygudan anlaşılır",
+    "Her ruh hâlinin evrensel bir jesti vardır"
+   ],
+   "aciklama": "Ruh hâllerinin yüzde ya da seste kendi sinyali yoktur; onları o ruh hâline sinmiş duygunun işaretlerinden anlarız."
+  },
+  {
+   "soru": "Ekman'a göre duygu ile ruh hâlinin nedenleri açısından farkı nedir?",
+   "secenekler": [
+    "Duygular yalnızca nörokimyasal nedenlerle oluşur",
+    "İkisinin de nedeni hiçbir zaman bilinemez",
+    "Ruh hâlinin nedeni her zaman bilinir",
+    "Duygunun nedeni bilinir, ruh hâlininki nadiren"
+   ],
+   "aciklama": "Duygu başladığında ona yol açan olayı genellikle gösterebiliriz; ruh hâlinin nedenini ise nadiren biliriz."
+  },
+  {
+   "soru": "Ekman'a göre bir ruh hâlini nedeni bilinir biçimde ne doğurabilir?",
+   "secenekler": [
+    "Çok yoğun duygusal deneyimler",
+    "Tek bir hafif duygusal an",
+    "Yalnızca iyi bir uyku",
+    "Yalnızca başka birinin ruh hâli"
+   ],
+   "aciklama": "Yoğun öfke sinirli, yoğun sevinç coşkulu bir ruh hâli doğurabilir; o zaman nedenini biliriz."
+  },
+  {
+   "soru": "Ekman ruh hâllerinin yararı hakkında ne düşünüyor?",
+   "secenekler": [
+    "Yalnızca coşkulu ruh hâlinin yararsız olduğunu",
+    "Muhtemelen yararsız bir yan ürün olduklarını",
+    "Duygulardan daha gerekli olduklarını",
+    "Evrimin özellikle seçtiği uyumsal özellikler olduklarını"
+   ],
+   "aciklama": "Ekman ruh hâllerinin işe yaradığından şüphelidir; duygu yapımızın evrimin seçmediği bir yan ürünü olabilirler."
+  },
+  {
+   "soru": "Soğutulmuş bir tetikleyiciyi yeniden ısıtabilecek iki şey hangileridir?",
+   "secenekler": [
+    "Uyku ve yemek",
+    "Meditasyon ve günlük tutmak",
+    "Stres ve ilgili ruh hâli",
+    "Empati ve hayal gücü"
+   ],
+   "aciklama": "LeDoux'nun söylediği stresin yanında, Ekman'a göre ilgili bir ruh hâli de tetikleyiciyi yeniden ısıtır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Tim",
+   "arka": "Babasının acımasız alaylarıyla “güçlü biri beni alaya alıyor” tetikleyicisini öğrenen örnek kişi."
+  },
+  {
+   "on": "Altı etkenin belirlediği",
+   "arka": "Tetikleyicinin sıcaklığını, gücünü ve refrakter dönemin uzunluğunu ne kadar azaltabileceğimiz."
+  },
+  {
+   "on": "Etken 1",
+   "arka": "Evrimleşmiş temaya yakınlık: yakın olan zor zayıflar."
+  },
+  {
+   "on": "Bölüm başkanı örneği",
+   "arka": "Trafikte öne kıvrılana öfke, yazılı eleştiriye sakinlik."
+  },
+  {
+   "on": "Trafik öfkesi (road rage)",
+   "arka": "Fiziksel engellenme temasına yakın; trafik ve medya adlandırmasıyla belirginleşti."
+  },
+  {
+   "on": "Etken 2",
+   "arka": "Bugünkü olayın ilk öğrenme durumuna benzerliği."
+  },
+  {
+   "on": "Etken 3",
+   "arka": "Ne kadar erken öğrenildiği: erken = daha dirençli."
+  },
+  {
+   "on": "Kritik dönem",
+   "arka": "Erken çocukluk; kişilik ve duygusal hayatın biçimlendiği dönem."
+  },
+  {
+   "on": "Etken 4",
+   "arka": "İlk duygusal yük: güçlü yük = zor soğur."
+  },
+  {
+   "on": "Etken 5",
+   "arka": "Yoğunluk (density): kısa sürede tekrar eden yüklü olaylar."
+  },
+  {
+   "on": "Etken 6",
+   "arka": "Duygusal üslup: hız, güç, toparlanma süresi."
+  },
+  {
+   "on": "Adım 1",
+   "arka": "Öfkeyi, bedendeki duyumları ve başkalarına etkisini fark etmek."
+  },
+  {
+   "on": "Adım 2",
+   "arka": "Öfke günlüğü: her an ve hemen öncesi."
+  },
+  {
+   "on": "Adım 3",
+   "arka": "Alayın niyetini yeniden değerlendirmek; önce sonradan, sonra anında."
+  },
+  {
+   "on": "Kaçınma neden yetersiz?",
+   "arka": "Pratik değil; durumlar her zaman önceden bilinemez."
+  },
+  {
+   "on": "Diğer yaklaşımlar",
+   "arka": "Psikoterapi, davranış terapisi, meditasyon."
+  },
+  {
+   "on": "Duygu süresi",
+   "arka": "Saniyeler-dakikalar."
+  },
+  {
+   "on": "Ruh hâli süresi",
+   "arka": "Saatler; bir-iki gün."
+  },
+  {
+   "on": "Sinirli ruh hâli",
+   "arka": "Hafif ve sürekli kızgınlık; öfkeye hazır olmak."
+  },
+  {
+   "on": "Hüzünlü ruh hâli",
+   "arka": "Hafif üzüntü; çok üzülmeye hazır olmak."
+  },
+  {
+   "on": "Coşkulu ruh hâli",
+   "arka": "Heyecan ve haz."
+  },
+  {
+   "on": "Tedirgin ruh hâli",
+   "arka": "Korku."
+  },
+  {
+   "on": "Ruh hâlinin sinyali",
+   "arka": "Kendine ait yok; içerdiği duygunun işaretleriyle anlaşılır."
+  },
+  {
+   "on": "Ruh hâlinin nedeni",
+   "arka": "Çoğu zaman bilinmez; nörokimya ya da yoğun duygusal deneyim."
+  },
+  {
+   "on": "Ekman ruh hâlleri hakkında",
+   "arka": "Muhtemelen yararsız; seçenekleri daraltır, düşünceyi çarpıtır."
+  },
+  {
+   "on": "Ruh hâli ve tetikleyici",
+   "arka": "İlgili ruh hâli soğumuş tetikleyiciyi yeniden ısıtır."
+  }
+ ],
+ "gorsel_sorular": []
+}

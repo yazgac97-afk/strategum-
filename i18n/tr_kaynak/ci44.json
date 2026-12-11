@@ -1,0 +1,538 @@
+{
+ "id": "ci44",
+ "kitap": "cialdini",
+ "bolum": "6. Bölüm — Otorite (Authority)",
+ "baslik": "Otorite II: Unvan, Kıyafet, Aksesuar ve Otoriteye Karşı İki Soru",
+ "alt": "İçerik değil çağrışım: Otoritenin sembolleri bizi nasıl yönetir ve nasıl korunuruz?",
+ "ozet": "Kitaba göre klik-vızz modundayken otoritenin özüne değil sembollerine de boyun eğeriz: unvanlar, üniformalar, takım elbiseler, lüks arabalar. Bu modül profesör unvanının yarattığı değişimi, unvanla büyüyen boy algısını, hemşirelerin telefondaki “doktora” itaatini, güvenlik görevlisi üniforması ve takım elbise deneylerini, banka müfettişi dolandırıcılığını ve lüks araba deneyini anlatıyor. Ardından Cialdini'nin önerdiği iki koruyucu soruyu, “kendi aleyhine konuşma” taktiğini, garson Vincent'ı ve kullanılmış araba okur raporunu ele alıyor.",
+ "dersler": [
+  {
+   "baslik": "İçerik değil çağrışım: Otoritenin sembolleri",
+   "metin": "Cialdini'yi Robert Young reklamında en çok etkileyen şey, ortada gerçek bir otorite olmadan otorite ilkesinin işlemesiydi: Otorite görüntüsü yetiyordu. Kitaba göre klik-vızz modundayken otoritenin özü kadar sembollerine de açığız. Bu semboller gerçek öz olmadan da uyum sağladığı için, özü eksik olan profesyoneller onları yoğun biçimde kullanır. Dolandırıcılar unvanlara, kıyafetlere ve otorite aksesuarlarına bürünür; şık giyinip pahalı bir arabadan iner ve kendilerini Doktor, Hâkim, Profesör ya da Komiser diye tanıtırlar. Böyle donandıklarında uyum şanslarının çok arttığını bilirler. Kitap üç sembol türünü ayrı ayrı inceler: unvanlar, kıyafetler ve aksesuarlar.",
+   "noktalar": [
+    "Otorite görüntüsü bile yeterli olabilir",
+    "Sembollere özü kadar tepki veririz",
+    "Dolandırıcılar unvan, kıyafet ve aksesuar kullanır",
+    "Üç sembol: unvan, kıyafet, aksesuar"
+   ]
+  },
+  {
+   "baslik": "Unvanlar: Profesör olduğunu söylemeyen profesör",
+   "metin": "Kitaba göre unvanlar otorite sembollerinin hem en zor hem en kolay edinilenidir: Hak etmek yıllar sürer, ama hiç emek vermemiş biri de etiketi takınıp otomatik saygı görebilir; reklam aktörleri ve dolandırıcılar bunu sürekli yapar. Cialdini'nin doğudaki tanınmış bir üniversitede öğretim üyesi olan arkadaşı, yolculuklarında barlarda, restoranlarda ve havaalanlarında yabancılarla sohbet ederken profesör olduğunu asla söylemez. Söylediğinde sohbetin havası anında değişir: Yarım saattir ilginç ve doğal konuşan insanlar saygılı, kabullenici ve sıkıcı hâle gelir; eskiden canlı tartışma doğuracak görüşleri artık uzun ve özenli onay cümleleriyle karşılanır. Arkadaş “Ben otuz dakikadır konuştukları adamın aynısıyım” diye hayret eder ve artık mesleği hakkında yalan söyler. Cialdini'ye göre bu, sahte unvan takınan profesyonellerin tersi bir dürüstlük dışı davranıştır; ama aynı şeyi kanıtlar: Salt sembol davranışı değiştirmeye yeter.",
+   "noktalar": [
+    "Unvan: kazanması zor, taklit etmesi kolay",
+    "Profesör unvanı sohbeti saygılı ama sıkıcı yaptı",
+    "Kişi aynı, değişen yalnızca etiket",
+    "Salt sembol davranışı değiştirmeye yeter"
+   ]
+  },
+  {
+   "baslik": "Unvan boyu uzatır: Statü ve büyüklük algısı",
+   "metin": "Prestijli unvanlar boy algısını da çarpıtır. Avustralya'da beş üniversite sınıfına aynı adam Cambridge Üniversitesi'nden bir konuk olarak tanıtıldı; ama statüsü her sınıfta farklı söylendi: öğrenci, asistan (demonstrator), öğretim görevlisi, kıdemli öğretim görevlisi, profesör. Adam çıktıktan sonra boyu tahmin edildiğinde, statünün her basamağında ortalama yarım inç uzadığı görüldü; “profesör” olarak “öğrenci”ye göre iki buçuk inç daha uzun algılandı. Çocuklar değerli madeni paraların boyutunu daha çok abartır; üniversite öğrencileri de +3 ile -3 dolar arası değerler yazılı aynı boyuttaki kartlardan uç değerlileri daha büyük gördü. Yani bir şeyi büyük gösteren hoşluğu değil önemidir. Hayvan topluluklarında statü baskınlıkla belirlenir ve büyük erkek genelde kazanır; zararlı kavgalardan kaçınmak için pek çok tür boyut büyüten gösterilere başvurur: memeliler sırtını kamburlaştırıp tüylerini kabartır, balıklar yüzgeçlerini açıp su ile şişer, kuşlar kanatlarını açar. Çoğu zaman bu gösteri tek başına rakibi geri çekilmeye yeter. Kitaba göre aynı nedenle ortalama boylu dolandırıcılar bile ayakkabılarına yükseltme koyar.",
+   "noktalar": [
+    "Her statü basamağında yarım inç; profesör, öğrenciden 2,5 inç uzun algılandı",
+    "Değerli paralar ve uç değerli kartlar daha büyük görüldü",
+    "Büyük gösteren hoşluk değil, önem",
+    "Hayvanlar statü için boyut büyüten gösteriler yapar",
+    "Dolandırıcılar ayakkabıya yükseltme koyar"
+   ]
+  },
+  {
+   "baslik": "Telefondaki “doktor” ve yüzde 95'lik itaat: Hemşire deneyi",
+   "metin": "Üç Ortabatı hastanesiyle bağlantılı doktor ve hemşirelerden oluşan bir araştırma ekibi, hemşirelerin hekim emirlerine mekanik itaatinden kaygılanıyordu. Kitapta bu, Cialdini'nin bildiği en korkutucu deney olarak geçer. Araştırmacılardan biri yirmi iki ayrı hemşire istasyonunu arayıp kendini hastane hekimi olarak tanıttı ve hemşireden bir hastaya 20 miligram Astrogen vermesini istedi. Hemşirenin dikkatli olması için dört güçlü neden vardı: Reçete telefonla verilmişti ve bu hastane kurallarına aykırıydı; ilaç onaylı değildi ve servis listesinde yoktu; doz açıkça tehlikeliydi, kutuda “maksimum günlük doz 10 mg” yazıyordu; ve emri veren, hemşirenin hiç tanımadığı, görmediği, sesini bile duymadığı biriydi. Yine de vakaların yüzde 95'inde hemşire ilacı dolaptan aldı ve hastanın odasına yöneldi; gizli bir gözlemci onu orada durdurdu. Araştırmacılara göre normalde hastayı koruyan iki profesyonel akıl, doktorun ve hemşirenin aklı vardır; ama deney bunlardan birinin pratikte devre dışı kaldığını gösterdi. Hatanın gerçek bir otoriteye değil, en kolay taklit edilen sembole, çıplak bir “doktor” unvanına karşı yapılması daha da öğreticiydi.",
+   "noktalar": [
+    "22 hemşire istasyonu; telefonla 20 mg Astrogen talimatı",
+    "Dört uyarı işareti: telefon, onaysız ilaç, iki kat doz, tanınmayan ses",
+    "Hemşirelerin %95'i ilacı vermek üzere yola çıktı",
+    "İki profesyonel akıldan biri devre dışı kaldı",
+    "Tetikleyen yalnızca “doktor” unvanıydı"
+   ]
+  },
+  {
+   "baslik": "Kıyafet: Güvenlik görevlisi üniforması (Bickman deneyleri)",
+   "metin": "İkinci otorite sembolü kıyafettir; unvandan daha somut ama aynı derecede taklit edilebilir. Kitaba göre polis dolandırıcılık dosyaları, duruma göre hastane beyazı, rahip siyahı, ordu yeşili ya da polis mavisine bürünen hızlı değişim ustalarıyla doludur. Sosyal psikolog Leonard Bickman, sokaktaki yayalardan atılmış bir kâğıt torbayı almak ya da otobüs durağı tabelasının öbür tarafında durmak gibi tuhaf ricalarda bulundu; rica eden genç adam yarı durumda sokak kıyafetiyle, yarı durumda güvenlik görevlisi üniformasıyla çıktı. Rica ne olursa olsun, üniformalıyken çok daha fazla insan itaat etti. Bir versiyonda adam, on beş metre ötedeki parkmetrenin yanında duran birini gösterip “Süresi dolmuş ama bozuk parası yok, ona on sent ver!” dedi ve köşeyi dönüp gözden kayboldu. Üniformanın etkisi o gittikten sonra bile sürdü: Üniformalıyken neredeyse herkes uydu, normal kıyafetliyken yarıdan azı. Sonradan üniversite öğrencileri sokak kıyafetindeki uyumu iyi tahmin etti (yüzde 50'ye karşı gerçek yüzde 42), ama üniformadaki uyumu çok küçümsedi (yüzde 63'e karşı gerçek yüzde 92).",
+   "noktalar": [
+    "Kıyafet: somut ama kolay taklit edilir",
+    "Üniformalı ricaya çok daha fazla uyum",
+    "Üniformanın etkisi rica eden gidince de sürdü",
+    "Gerçek uyum: üniforma %92, sokak kıyafeti %42",
+    "Öğrenciler üniformanın etkisini küçümsedi (%63 tahmin)"
+   ]
+  },
+  {
+   "baslik": "Takım elbise: Kırmızıda karşıya geçen adam",
+   "metin": "Üniforma kadar açık olmasa da kültürümüzde otorite statüsünü anlatan bir diğer kıyafet, iyi dikilmiş takım elbisedir. Teksas'ta yapılan bir araştırmada otuz bir yaşında bir adam farklı zamanlarda kırmızı ışıkta karşıdan karşıya geçti. Yarı durumda yeni ütülenmiş takım elbise ve kravat, yarı durumda iş gömleği ve pantolon giyiyordu. Araştırmacılar uzaktan, köşede bekleyen yayalardan kaçının onu izleyip trafiğe daldığını saydı. Takım elbiseli adamın peşinden üç buçuk kat daha fazla insan karşıya geçti. Cialdini bunu Hamelin'in fareli köyündeki çocuklara benzetir: Ama sihir kavalda değil, ince çizgili kumaştaydı.",
+   "noktalar": [
+    "Takım elbise de otorite sembolüdür",
+    "Kırmızı ışıkta geçen adamı takım elbiseliyken 3,5 kat fazla kişi izledi",
+    "Kıyafet, kuralı çiğneyeni bile takip ettirdi",
+    "Sihir kavalda değil kumaşta"
+   ]
+  },
+  {
+   "baslik": "Banka müfettişi dolandırıcılığı (bank-examiner scheme)",
+   "metin": "Kitaba göre dolandırıcılar araştırmalarda etkili bulunan iki kıyafeti, güvenlik üniformasını ve takım elbiseyi, “banka müfettişi” düzeninde ustaca birleştirir. Hedef herkes olabilir ama yalnız yaşayan yaşlılar tercih edilir. Kapıda klasik, ağır kumaşlı, koyu renkli üç parça takım elbiseli, kolalı beyaz gömlekli, parlak ayakkabılı bir adam belirir; her şeyi saygınlık ve ciddiyet mesajı verir. Belki birkaç gün önce bankadan eve kadar izlediği dul bir kadına, bankanın defterlerini denetlerken usulsüzlükler bulduğunu, bir banka memurunun bazı hesaplarda işlemleri tahrif ettiğinden şüphelendiğini söyler. Kadının hesabı bunlardan biri olabilir; kanıt için işbirliği ister: Kadın birikimini çekerse müfettişler işlemin şüphelinin masasından geçişini izleyebilecektir. Çoğu zaman kurban basit bir telefonla bile doğrulamayı düşünmez; parayı çekip eve döner ve müfettişle beklemeye başlar. Mesai sonrası üniformalı bir “banka görevlisi” gelip hesabın temiz çıktığını bildirir; müfettiş teşekkür eder ve banka kapalı olduğu için görevliden parayı kasaya geri götürmesini ister. Kurban sonunda “görevlinin” de “müfettişin” de dolandırıcı olduğunu anlar.",
+   "noktalar": [
+    "Takım elbise + güvenlik üniforması birlikte kullanılır",
+    "Hedef: genellikle yalnız yaşayan yaşlılar",
+    "Hikâye: usulsüzlük, işbirliği isteği, parayı çekme",
+    "Kurban basit bir telefonla doğrulamayı düşünmez",
+    "Sahte görevli parayı “kasaya geri götürür”"
+   ]
+  },
+  {
+   "baslik": "Aksesuarlar: Lüks araba ve otoritenin hafife alınan gücü",
+   "metin": "Kıyafet süs işlevi gördüğünde daha genel bir otorite türünü simgeler: Şık ve pahalı giysiler, mücevherler ve arabalar statü havası taşır; arabanın ABD'deki “aşk ilişkisi” nedeniyle ayrı bir önemi vardır. San Francisco Körfez bölgesinde yapılan bir çalışmada sürücüler, yeşil ışıkta duran yeni bir lüks arabaya, eski ve ekonomik bir arabaya göre korna çalmadan önce belirgin şekilde daha uzun bekledi. Ekonomik arabanın sürücüsüne neredeyse herkes korna çaldı, çoğu birden fazla kez; ikisi doğrudan arka tampona çarptı. Lüks arabanın arkasındakilerin ise yüzde 50'si araba gidene kadar hiç korna çalmadan saygıyla bekledi. Sonradan sorulan üniversite öğrencileri lüks arabaya korna çalma sürelerini sürekli küçümsedi; erkek öğrenciler lüks arabaya daha hızlı korna çalacaklarını sandı, oysa sonuç tam tersiydi. Cialdini'ye göre Milgram'da, hemşire deneyinde ve üniforma deneyinde de aynı örüntü vardır: İnsanlar otoritenin kendi davranışlarına etkisini doğru tahmin edemez, sürekli küçümser. Otorite hem güçlü hem de beklenmedik biçimde çalıştığı için bu kadar etkilidir.",
+   "noktalar": [
+    "Pahalı giysi, mücevher ve araba statü havası taşır",
+    "Ekonomik arabaya neredeyse herkes korna çaldı, ikisi çarptı",
+    "Lüks arabanın arkasındakilerin %50'si hiç korna çalmadı",
+    "İnsanlar otoritenin etkisini sürekli küçümser",
+    "Otoritenin gücü kısmen beklenmedik olmasından gelir"
+   ]
+  },
+  {
+   "baslik": "Nasıl hayır denir — Soru 1: “Bu otorite gerçekten uzman mı?”",
+   "metin": "Otoriteye karşı ilk koruyucu taktik, onun sürpriz unsurunu ortadan kaldırmaktır: Otoritenin ve sembollerinin gücünü ve ne kadar kolay taklit edildiğini bilmek. Ama kitaba göre bir komplikasyon var: Otoriteye tamamen, hatta çoğu zaman direnmek istemeyiz; hekimler, hâkimler ve yöneticiler genellikle üstün bilgi ve yargıları sayesinde o konumdadır. Hüner, ne zaman uyup ne zaman direneceğimizi fazla çaba harcamadan ayırt edebilmektir. İlk soru şudur: “Bu otorite gerçekten bir uzman mı?” Bu soru iki bilgiye odaklatır: otoritenin belgeleri ve bu belgelerin konuyla ilgisi. Robert Young bir doktorun eğitimine değil, yalnızca boş bir “M.D.” unvanına sahipti; bunu hepimiz biliyoruz ama hızla yaşarken bariz olan, ona özellikle dikkat etmedikçe önemsizleşir. Soru ayrıca ilgili ve ilgisiz otoriteyi ayırmamızı sağlar: Teksas'ta takım elbiseli adamı izleyen yayalar, adam gerçekten bir iş insanı olsa bile karşıdan karşıya geçme konusunda onlardan daha uzman olmadığını düşünmedi. Young da başarılı bir aktördür; ama uzmanlığı oyunculuktadır, hekimlikte değil.",
+   "noktalar": [
+    "Önce sürprizi kaldır: otoritenin gücünü ve taklit kolaylığını bil",
+    "Otoriteye her zaman direnmek de yanlış olur",
+    "Soru 1: Gerçekten uzman mı? Belgeleri neler?",
+    "Belgeler bu konuyla ilgili mi? (ilgili ve ilgisiz otorite)",
+    "Young aktörlükte uzman, hekimlikte değil"
+   ]
+  },
+  {
+   "baslik": "Soru 2: “Bu uzman burada ne kadar dürüst olabilir?” ve kendi aleyhine konuşma taktiği",
+   "metin": "İlgili bir uzmanla karşı karşıyaysak ikinci soru gelir: “Bu uzmanın burada ne kadar doğru söylemesini bekleyebiliriz?” En bilgili otoriteler bile bilgiyi bize dürüstçe sunmayabilir; bu yüzden güvenilirliklerini tartmalıyız. Kitaba göre çoğu zaman bunu zaten yaparız: Tarafsız görünen uzmanlardan, ikna etmekten çıkarı olanlara göre çok daha fazla etkileniriz ve bu dünyanın her yerinde gösterilmiştir. Uzmanın uyumumuzdan ne kazanacağını sormak ikinci bir güvenlik ağıdır. Burada profesyonellerin sık kullandığı bir taktiğe dikkat etmek gerekir: Samimiyetlerini kanıtlamak için bir ölçüde kendi çıkarlarına karşı konuşuyormuş gibi görünürler. Küçük bir kusuru itiraf ederler ama bu kusur her zaman daha büyük avantajlarla kolayca örtülen ikincil bir kusurdur: “Listerine, günde üç kez nefret ettiğiniz tat”, “Avis: İkinciyiz ama daha çok çabalıyoruz”, “L'Oréal: biraz daha pahalı ve buna değer”. Küçük konularda dürüst görünmek, önemli konularda inandırıcılığı artırır.",
+   "noktalar": [
+    "Soru 2: Bu uzman burada ne kadar dürüst olabilir?",
+    "Uzmanın uyumumuzdan ne kazanacağını sor",
+    "Tarafsız uzmanlar daha ikna edicidir",
+    "Taktik: küçük ve ikincil kusuru itiraf etmek",
+    "Listerine, Avis, L'Oréal örnekleri"
+   ]
+  },
+  {
+   "baslik": "Garson Vincent: Bilgili ve dürüst görünmenin ustası",
+   "metin": "Cialdini bu taktiğin yıkıcı etkisini bir restoranda gördü. Garsonlar düşük ücret yüzünden bahşişe muhtaçtır; hem hesabı hem de bahşiş yüzdesini büyütmek için birer ikna uzmanı gibi çalışırlar. Deneyimsiz olduğu için garson değil komi olarak işe giren Cialdini, en çok kazanan garson Vincent'ı izledi. Vincent'ın tek tarzı yoktu: Ailelere neşeli ve hafif şaklaban, randevudaki genç çiftlere resmî ve biraz kibirli (yalnızca genç adama hitap ederek), yaşlı evli çiftlere resmî ama saygılı, yalnız yemek yiyenlere samimi ve sohbetkârdı. Kendi aleyhine konuşma numarasını sekiz-on iki kişilik büyük gruplara saklıyordu: İlk kişi ne sipariş ederse etsin kaşlarını çatar, müdürü kontrol eder gibi omzunun üstünden bakar ve “Korkarım o bu akşam her zamanki kadar iyi değil; onun yerine şunu ya da şunu önerebilir miyim?” derdi. Önerdiği yemekler elli sent kadar daha ucuzdu. Böylece hem bir iyilik yapmış olur (karşılıklılık), hem mutfağın o akşamki durumunu bilen bir otorite, hem de daha ucuzu önerdiği için güvenilir biri olarak görünürdü. Ardından “Yemeklerinize uygun şarap önermemi ister misiniz?” diye sorar, onay alır ve pahalı şaraplar ile tatlılar önerirdi. Kitaba göre kazancının büyük kısmı, kişisel kazanca ilgisiz görünmesinden geliyordu.",
+   "noktalar": [
+    "Vincent masaya göre farklı tarz kullanıyordu",
+    "Büyük gruplarda: “Bu akşam o kadar iyi değil, şunu önereyim”",
+    "Daha ucuz öneri: karşılıklılık + uzmanlık + güvenilirlik",
+    "Ardından pahalı şarap ve tatlı önerileri kabul gördü",
+    "Çıkarına ilgisiz görünmek çıkarına hizmet etti"
+   ]
+  },
+  {
+   "baslik": "Okur raporu: “Arabanızı daha pahalıya satarız”",
+   "metin": "Genç bir iş adamı, yeni araba aldıktan sonra eskisini satmak ister ve “Arabanızı daha pahalıya satarız” tabelalı bir galeriye girer. Üç bin dolar istemeyi düşündüğünü söyleyince galerici, arabanın en az üç bin beş yüz dolar ettiğini söyler. Bu okuru şaşırtır; çünkü konsinye sistemde satış fiyatı yükseldikçe galeriye kalan pay azalır, yani galerici kendi kârından vazgeçiyor gibi görünür. Okur sonradan bunun tam da Vincent gibi kendi aleyhine konuşarak güvenilir otorite görünme taktiği olduğunu anlar. Fiyatı 3.500 dolara koyar; birkaç gün sonra galeri bir alıcının ilgilendiğini ama fiyatın biraz yüksek olduğunu söyleyip iki yüz dolar indirim ister. Okur kabul eder; ertesi gün alıcının kredisinin onaylanmadığı söylenir. İki hafta içinde iki kez daha iki yüzer dolar indirim istenir ve her seferinde satış “düşer”. Ailesi otomobil işinde olan bir arkadaşı bunun, satıcıyı çok düşük fiyata indirip galeriye büyük kâr bırakan eski bir hile olduğunu söyler; okur arabasını geri alır. Cialdini'ye göre burada zıtlık ilkesi de çalışmıştır: 3.500 dolarlık çıpaya göre her iki yüz dolarlık indirim küçük görünmüştür.",
+   "noktalar": [
+    "Galerici fiyatı yükseltmeyi önererek güvenilir göründü",
+    "Ardından tekrar tekrar 200 dolarlık indirim istendi",
+    "Her seferinde alıcı “düştü”",
+    "Amaç: satıcıyı çok düşük fiyata indirmek",
+    "Zıtlık: yüksek çıpaya göre küçük indirimler önemsiz göründü"
+   ]
+  }
+ ],
+ "puf": [
+  "Biri kendini unvanıyla tanıttığında unvanı değil, o konudaki gerçek uzmanlığını ve belgesini sorgula.",
+  "Gerçek bir uzmanlığın varsa bunu sohbetin başında ve ilgili olduğu yerde belirt; ilgisiz konularda unvanını kullanma.",
+  "Unvanının karşındakileri susturduğunu fark edersen (profesör örneği), görüşlerini açıkça davet et ki gerçek bir tartışma olsun.",
+  "Telefonda “doktor”, “müdür”, “savcı” gibi unvanla gelen talimatları, özellikle para ya da sağlık söz konusuysa, bilinen bir kanaldan geri arayarak doğrula.",
+  "Üniformalı ya da takım elbiseli birinin isteği tuhafsa kıyafeti değil isteğin kendisini değerlendir.",
+  "Yaşlı yakınlarına banka müfettişi dolandırıcılığını anlat: Gerçek bir banka asla nakit çektirip eve getirtmez.",
+  "Bir iş görüşmesine ya da sunuma uygun kıyafetle gitmek otorite algısını artırır; ama içerik olmadan kıyafet uzun süre taşımaz.",
+  "Lüks aksesuarlar karşısında kendini daha saygılı ya da çekingen davranırken yakalarsan kişinin söylediğinin özüne odaklan.",
+  "Otoritenin seni etkilemeyeceğinden emin olma: Araştırmalarda insanlar bu etkiyi sürekli küçümsedi.",
+  "Bir uzman önerisinde iki soru sor: “Gerçekten bu konuda uzman mı?” ve “Bu önerinin ona ne kazandırdığını biliyor muyum?”",
+  "Satıcı küçük bir kusuru itiraf edip ardından büyük bir öneri getiriyorsa, büyük öneriyi ayrıca değerlendir.",
+  "Kendi işinde güven inşa etmek istiyorsan gerçek, küçük dezavantajları dürüstçe söyle; ama bunu manipülasyon aracı olarak değil bilgi olarak yap.",
+  "Bir aracı “fiyatınız düşük, daha fazla isteyin” dediğinde sevinmeden önce sonraki adımları izle; ardı ardına gelen küçük indirim talepleri bir hile olabilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Telefonda kendini “Emniyet Müdürlüğü'nden komiser” olarak tanıtan biri, hesabının dolandırıcılara açıldığını ve paranı güvenli bir hesaba aktarman gerektiğini söylüyor.",
+   "soru": "Kitaptaki hemşire ve banka müfettişi örneklerine göre en doğru davranış hangisi?",
+   "secenekler": [
+    "Unvan resmi göründüğü için talimata uymak",
+    "Paranın yarısını aktarıp kalanı için ertesi günü beklemek",
+    "Komiserden sicil numarasını isteyip numara verirse paranı aktarmak",
+    "Telefonu kapatıp bankayı ve emniyeti bildiğin numaralardan aramak"
+   ],
+   "aciklama": "Hemşireler yalnızca telefondaki “doktor” unvanına %95 oranında uydu; banka müfettişi kurbanları basit bir doğrulama telefonu bile etmedi. Bağımsız kanaldan doğrulama en iyi korumadır."
+  },
+  {
+   "durum": "Bir yatırım seminerinde konuşmacı tıp profesörü olduğunu söylüyor ve belirli bir kripto para birimine yatırım yapılmasını öneriyor.",
+   "soru": "Cialdini'nin ilk sorusu bu durumda neye dikkat çeker?",
+   "secenekler": [
+    "Konuşmacının unvanının ne kadar prestijli olduğuna",
+    "Uzmanlığının yatırım konusuyla ilgili olup olmadığına",
+    "Salondaki kalabalığın öneriye ne kadar güçlü biçimde inandığına",
+    "Seminerin ne kadar profesyonel düzenlendiğine"
+   ],
+   "aciklama": "“Bu otorite gerçekten uzman mı?” sorusu hem belgeye hem de belgenin konuyla ilgisine bakar. Tıp profesörlüğü yatırım uzmanlığı değildir."
+  },
+  {
+   "durum": "Bir emlakçı sana bir daireyi gösterirken “Açık konuşayım, bu evin otoparkı biraz dar” diyor; hemen ardından fiyatın piyasanın altında olduğunu ve bugün karar vermen gerektiğini söylüyor.",
+   "soru": "Kitaba göre burada hangi taktik kullanılıyor olabilir?",
+   "secenekler": [
+    "Küçük bir kusuru itiraf ederek güvenilir görünmek",
+    "Ortak düşmana karşı işbirliği kurmak",
+    "Arkadaşlık üzerinden baskı yaratmak",
+    "Bir otorite unvanı takınarak karşısındakinden itaat sağlamak"
+   ],
+   "aciklama": "Profesyoneller küçük, ikincil bir kusuru itiraf edip asıl önemli iddialarında daha inandırıcı olur. Otopark itirafı doğru olabilir; ama “piyasanın altında” ve “bugün” iddialarını ayrıca kontrol etmelisin."
+  },
+  {
+   "durum": "Bir restoranda garson, seçtiğin yemeğin bu akşam iyi olmadığını söyleyip biraz daha ucuz iki yemek öneriyor. Ardından şarap önermeyi teklif ediyor.",
+   "soru": "Vincent örneğini bilen biri olarak en akıllıca tutum hangisi?",
+   "secenekler": [
+    "Yemek önerisini dinleyip şarapta kendi bütçeni belirlemek",
+    "Garsona güvenip önerdiği en pahalı şarabı hiç düşünmeden almak",
+    "Garsonu manipülasyonla suçlayıp müdürü çağırmak",
+    "Önerilen yemeği reddedip ilk seçiminde ısrar etmek"
+   ],
+   "aciklama": "Vincent'ın ucuz yemek önerisi onu hem bilgili hem dürüst gösteriyor, böylece pahalı şarap ve tatlı önerileri kabul görüyordu. Yemek bilgisi değerli olabilir; şarap kararını kendi bütçene göre ver."
+  },
+  {
+   "durum": "Kırmızı ışıkta beklerken takım elbiseli, çantalı biri trafiğe bakmadan karşıya geçmeye başlıyor; yanındaki birkaç kişi de peşinden adım atıyor.",
+   "soru": "Teksas araştırması ve Cialdini'nin ilk sorusu açısından doğru değerlendirme hangisi?",
+   "secenekler": [
+    "Takım elbiseli kişi muhtemelen trafiği daha iyi biliyordur",
+    "Kalabalık geçtiğine göre geçmek güvenlidir",
+    "İş kıyafeti, karşıya geçme konusunda uzmanlık göstermez",
+    "Yalnızca polis üniformalı biri izlenmelidir"
+   ],
+   "aciklama": "Kitaba göre adam gerçek bir iş insanı olsa bile karşıdan karşıya geçme konusunda diğerlerinden uzman değildi. Bu, ilgisiz otoriteye uymanın örneğidir."
+  },
+  {
+   "durum": "Bir galeri, aracını satman için sana yüksek bir fiyat öneriyor. Bir hafta sonra “Alıcı var ama fiyat biraz yüksek, 5.000 lira indirelim mi?” diye arıyor; bu üçüncü kez oluyor.",
+   "soru": "Okur raporundan çıkan ders hangisi?",
+   "secenekler": [
+    "Galeri senin çıkarını düşündüğü için her indirimi kabul etmelisin",
+    "Tekrarlayan küçük indirimler bir fiyat kırma hilesi olabilir",
+    "İlk fiyat yüksek olduğu için indirimler zarar vermez",
+    "Alıcıyla görüşmeden de satışı onaylamalısın"
+   ],
+   "aciklama": "Okur raporunda galeri önce güvenilir göründü, sonra ardı ardına küçük indirimlerle fiyatı çok düşürmeye çalıştı. Zıtlık, her indirimi küçük gösteriyordu."
+  },
+  {
+   "durum": "Bir iş toplantısında yeni müşteriye kendini tanıtacaksın. On beş yıllık sektör deneyimin ve ilgili bir sertifikan var.",
+   "soru": "Otorite ilkesini etik olarak kullanmanın en iyi yolu hangisi?",
+   "secenekler": [
+    "Uzmanlığını hiç söylememek ve müşterinin fark etmesini beklemek",
+    "Kendine sahip olmadığın daha yüksek bir unvan vermek",
+    "Deneyimini ve sertifikanı konuyla bağlayıp kısaca belirtmek",
+    "Pahalı bir saat takarak uzmanlığını ima etmek"
+   ],
+   "aciklama": "Gerçek ve ilgili uzmanlığı açıkça belirtmek dürüst ve etkilidir. Sahte unvan dolandırıcı yöntemidir; yalnızca aksesuarla ima etmek ise öz yerine sembol kullanmaktır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre klik-vızz modundayken otoritenin neyine tepki veririz?",
+   "secenekler": [
+    "Yalnızca gerçek ve belgelenmiş uzmanlığına",
+    "Yalnızca yasal yetkisine",
+    "Hem özüne hem de sembollerine",
+    "Yalnızca kişisel karizmasına"
+   ],
+   "aciklama": "Robert Young reklamı, gerçek otorite olmadan yalnızca otorite görüntüsünün yettiğini gösterir."
+  },
+  {
+   "soru": "Cialdini otorite sembollerini hangi üç başlık altında inceler?",
+   "secenekler": [
+    "Unvan, kıyafet ve aksesuar",
+    "Ses, duruş ve bakış",
+    "Yaş, cinsiyet ve boy",
+    "Para, ün ve kişisel bağlantılar"
+   ],
+   "aciklama": "Kitap unvanları, kıyafetleri ve aksesuarları (trappings) ayrı ayrı ele alır."
+  },
+  {
+   "soru": "Profesör arkadaş unvanını söylediğinde sohbet nasıl değişiyordu?",
+   "secenekler": [
+    "İnsanlar daha meraklı, sorgulayıcı ve canlı oluyordu",
+    "İnsanlar sohbeti hemen sonlandırıyordu",
+    "İnsanlar onunla tartışmaya başlıyordu",
+    "İnsanlar saygılı, kabullenici ve sıkıcı oluyordu"
+   ],
+   "aciklama": "Canlı tartışma yerini özenli onay cümlelerine bırakıyordu; bu yüzden arkadaş mesleğini saklamaya başladı."
+  },
+  {
+   "soru": "Avustralya'daki deneyde “profesör” olarak tanıtılan adam “öğrenci”ye göre ne kadar uzun algılandı?",
+   "secenekler": [
+    "İki buçuk inç",
+    "Bir buçuk inç",
+    "Yarım inç",
+    "Dört buçuk inç"
+   ],
+   "aciklama": "Her statü basamağında ortalama yarım inç; beş basamakta profesör, öğrenciden 2,5 inç uzun algılandı."
+  },
+  {
+   "soru": "Değerli paralar ve uç değerli kartlarla ilgili bulgular neyi gösterir?",
+   "secenekler": [
+    "Hoş olan şeylerin büyük göründüğünü",
+    "Olumsuz değerlerin küçük göründüğünü",
+    "Yalnızca çocukların boyutu yanlış algıladığını",
+    "Önemli olan şeylerin büyük göründüğünü"
+   ],
+   "aciklama": "+3 ve -3 dolarlık kartlar da büyük görüldü; belirleyici olan hoşluk değil önem."
+  },
+  {
+   "soru": "Kitaba göre dolandırıcılar neden ayakkabılarına yükseltme koyar?",
+   "secenekler": [
+    "Daha rahat yürümek için",
+    "Tanınmamak için kılık değiştirmenin bir parçası olarak",
+    "Boy ile statü arasındaki bağdan yararlanmak için",
+    "Moda olduğu için"
+   ],
+   "aciklama": "Boy ve statü birbirine bağlı algılandığı için birincisini taklit ederek ikincisinin görüntüsü kazanılır."
+  },
+  {
+   "soru": "Hemşire deneyinde telefon talimatı hangi uyarı işaretini İÇERMİYORDU?",
+   "secenekler": [
+    "Telefonla reçete verilmesi",
+    "İlacın onaylı olmaması",
+    "Hastanın ilaca alerjisi olması",
+    "Dozun maksimumun iki katı olması"
+   ],
+   "aciklama": "Dört işaret: telefonla reçete, onaysız ilaç, iki kat doz ve tanınmayan arayan. Alerji bilgisi yoktu."
+  },
+  {
+   "soru": "Hemşirelerin yüzde kaçı Astrogen'i vermek üzere hastanın odasına yöneldi?",
+   "secenekler": [
+    "Yaklaşık yarısı",
+    "Yüzde 65",
+    "Yüzde 95",
+    "Yüzde 12"
+   ],
+   "aciklama": "22 istasyondaki vakaların %95'inde hemşire ilacı alıp yola çıktı; gizli gözlemci onu durdurdu."
+  },
+  {
+   "soru": "Araştırmacılara göre hemşire deneyi hangi sonucu düşündürür?",
+   "secenekler": [
+    "Hemşirelerin ilaç ve doz bilgisinin büyük ölçüde yetersiz olduğunu",
+    "Hastanelerin telefon sisteminin bozuk olduğunu",
+    "Doktorların talimatlarının hep doğru olduğunu",
+    "İki profesyonel akıldan birinin devre dışı kaldığını"
+   ],
+   "aciklama": "Normalde doktor ve hemşire iki ayrı akıldır; deney, hemşirenin aklının pratikte işlemediğini gösterdi."
+  },
+  {
+   "soru": "Bickman'ın parkmetre deneyinde üniformalı rica edene uyum oranı neydi?",
+   "secenekler": [
+    "Yüzde 42",
+    "Yüzde 92",
+    "Yüzde 63",
+    "Yaklaşık yarısı"
+   ],
+   "aciklama": "Gerçek uyum üniformada %92, sokak kıyafetinde %42; öğrencilerin tahmini %63 ve %50 idi."
+  },
+  {
+   "soru": "Parkmetre deneyinin en dikkat çekici yönü neydi?",
+   "secenekler": [
+    "Rica edenin kadın olması",
+    "Üniformanın etkisinin rica eden gittikten sonra da sürmesi",
+    "Yayaların parayı kendi ceplerinden vermeyi topluca reddetmesi",
+    "Deneyin gece yapılması"
+   ],
+   "aciklama": "Rica eden köşeyi dönüp gözden kaybolsa da üniformalıyken neredeyse herkes uydu."
+  },
+  {
+   "soru": "Teksas'taki kırmızı ışık deneyinde takım elbiseli adamı kaç kat daha fazla kişi izledi?",
+   "secenekler": [
+    "İki kat",
+    "Üç buçuk kat",
+    "Beş buçuk kat",
+    "On kat"
+   ],
+   "aciklama": "Takım elbiseli adamın peşinden iş kıyafetliye göre 3,5 kat daha fazla kişi trafiğe daldı."
+  },
+  {
+   "soru": "Banka müfettişi dolandırıcılığında hangi iki otorite kıyafeti birlikte kullanılır?",
+   "secenekler": [
+    "Hastane beyazı ve rahip cübbesi",
+    "Polis üniforması ve asker üniforması",
+    "Takım elbise ve güvenlik üniforması",
+    "İş gömleği ve kravat"
+   ],
+   "aciklama": "Takım elbiseli “müfettiş” ve üniformalı “banka görevlisi” birlikte çalışır."
+  },
+  {
+   "soru": "Banka müfettişi kurbanları dolandırıcılığı neden çoğu zaman önleyemez?",
+   "secenekler": [
+    "Basit bir telefonla doğrulamayı düşünmedikleri için",
+    "Bankaların kapalı olması yüzünden",
+    "Dolandırıcıların gerçek ve resmi kimlik kartı göstermesi",
+    "Paranın çok küçük olması yüzünden"
+   ],
+   "aciklama": "Görünüş ve sunum öyle etkileyicidir ki kurban bir telefonla bile doğrulama yapmayı akıl etmez."
+  },
+  {
+   "soru": "San Francisco lüks araba deneyinde lüks arabanın arkasındaki sürücülerin yüzde kaçı hiç korna çalmadı?",
+   "secenekler": [
+    "Yüzde 50",
+    "Yaklaşık dörtte biri",
+    "Yüzde 10",
+    "Yüzde 90"
+   ],
+   "aciklama": "Lüks arabanın arkasındakilerin %50'si araba gidene kadar saygıyla bekledi; ekonomik arabaya neredeyse herkes korna çaldı."
+  },
+  {
+   "soru": "Erkek öğrencilerin lüks araba hakkındaki tahmini gerçek sonuçla nasıl karşılaştı?",
+   "secenekler": [
+    "Tahminleri gerçek sonuçla tamamen örtüştü",
+    "Ekonomik arabaya daha geç korna çalacaklarını tahmin ettiler",
+    "Hiç korna çalmayacaklarını söylediler ve doğru çıktılar",
+    "Lüks arabaya daha hızlı çalacaklarını sandılar; tersi oldu"
+   ],
+   "aciklama": "Erkek öğrenciler lüks arabaya daha hızlı korna çalacaklarını düşündü; araştırma tam tersini gösterdi."
+  },
+  {
+   "soru": "Cialdini'ye göre otoritenin bir uyum aracı olarak başarısının önemli bir nedeni nedir?",
+   "secenekler": [
+    "Hem güçlü hem beklenmedik biçimde çalışması",
+    "Yalnızca eğitimsiz insanları etkilemesi",
+    "Yasal yaptırımlarla ve cezalarla desteklenmesi",
+    "Her zaman açıkça fark edilmesi"
+   ],
+   "aciklama": "İnsanlar otoritenin etkisini sürekli küçümser; bu yüzden etki hem güçlü hem de beklenmedik olur."
+  },
+  {
+   "soru": "“Bu otorite gerçekten uzman mı?” sorusu hangi iki bilgiye odaklatır?",
+   "secenekler": [
+    "Yaşına ve deneyim yılına",
+    "Belgelerine ve bunların konuyla ilgisine",
+    "Ününe, medyadaki görünürlüğüne ve takipçisine",
+    "Ücretine ve çalıştığı kuruma"
+   ],
+   "aciklama": "Soru, otoritenin belgelerine ve bu belgelerin eldeki konuyla ilgili olup olmadığına dikkat çeker."
+  },
+  {
+   "soru": "Listerine, Avis ve L'Oréal sloganları hangi taktiğin örnekleridir?",
+   "secenekler": [
+    "Kıtlık ve aciliyet yaratarak satış yapma",
+    "Sosyal kanıt sunarak kalabalığı örnek gösterme",
+    "Ünlü desteği kullanarak olumlu çağrışım kurma",
+    "Küçük bir kusuru itiraf edip güven kazanma"
+   ],
+   "aciklama": "İkincil ve kolay örtülen bir kusur itiraf edilir; böylece asıl iddialar daha inandırıcı olur."
+  },
+  {
+   "soru": "Vincent büyük gruplarda ilk siparişe karşı ne yapardı?",
+   "secenekler": [
+    "Seçilen yemeği över ve yanına pahalı bir garnitür eklemeyi önerirdi",
+    "Yemeğin o akşam iyi olmadığını söyleyip daha ucuzunu önerirdi",
+    "Siparişi sessizce alır ve hemen mutfağa giderdi",
+    "Masadakilere önce şarap listesini getirirdi"
+   ],
+   "aciklama": "Daha ucuz yemek önerisi onu hem bilgili hem güvenilir gösteriyor ve karşılıklılığı tetikliyordu."
+  },
+  {
+   "soru": "Vincent'ın taktiği hangi iki etki ilkesini birleştiriyordu?",
+   "secenekler": [
+    "Karşılıklılık ve güvenilir otorite",
+    "Kıtlık ve kalabalığın sosyal kanıtı",
+    "Sevme ve önceki sözle tutarlılık",
+    "Zıtlık ve kıtlık"
+   ],
+   "aciklama": "Kitaba göre Vincent karşılıklılığı ve güvenilir otoriteyi tek ve zarif bir hamlede birleştiriyordu."
+  },
+  {
+   "soru": "Kullanılmış araba okur raporunda her 200 dolarlık indirimin küçük görünmesini sağlayan ilke hangisidir?",
+   "secenekler": [
+    "Kıtlık",
+    "Zıtlık",
+    "Sevme",
+    "Sosyal kanıt"
+   ],
+   "aciklama": "3.500 dolarlık yüksek fiyat belirlendikten sonra her 200 dolarlık indirim ona göre küçük göründü."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İçerik değil çağrışım",
+   "arka": "Klik-vızz modunda otoritenin sembollerine de özüne de aynı tepkiyi veririz."
+  },
+  {
+   "on": "Üç otorite sembolü",
+   "arka": "Unvan, kıyafet, aksesuar."
+  },
+  {
+   "on": "Unvanın ikiliği",
+   "arka": "Kazanması en zor, taklit etmesi en kolay sembol."
+  },
+  {
+   "on": "Profesör arkadaş",
+   "arka": "Unvanını söyleyince sohbet saygılı ama sıkıcı oluyordu; mesleğini saklamaya başladı."
+  },
+  {
+   "on": "Unvan ve boy",
+   "arka": "Statünün her basamağında yarım inç; profesör, öğrenciden 2,5 inç uzun algılandı."
+  },
+  {
+   "on": "Önem ve büyüklük",
+   "arka": "Değerli paralar ve uç değerli kartlar daha büyük görülür: hoşluk değil önem."
+  },
+  {
+   "on": "Hayvanların boyut gösterileri",
+   "arka": "Tüy kabartma, yüzgeç açma, kanat çırpma: çoğu zaman kavgasız statü kazandırır."
+  },
+  {
+   "on": "Hemşire deneyi",
+   "arka": "Telefondaki “doktor”un 20 mg Astrogen talimatına %95 uyum."
+  },
+  {
+   "on": "Dört uyarı işareti",
+   "arka": "Telefonla reçete, onaysız ilaç, maksimumun iki katı doz, tanınmayan arayan."
+  },
+  {
+   "on": "Bickman üniforma deneyi",
+   "arka": "Üniformada %92, sokak kıyafetinde %42 uyum; öğrenciler %63 ve %50 tahmin etti."
+  },
+  {
+   "on": "Takım elbiseli yaya",
+   "arka": "Kırmızıda geçen adamı takım elbiseliyken 3,5 kat fazla kişi izledi."
+  },
+  {
+   "on": "Banka müfettişi dolandırıcılığı",
+   "arka": "Takım elbiseli “müfettiş” + üniformalı “görevli”; kurbanın parasını “kasaya geri götürür”."
+  },
+  {
+   "on": "Lüks araba deneyi",
+   "arka": "Lüks arabanın arkasındakilerin %50'si hiç korna çalmadı; ekonomik arabaya neredeyse herkes çaldı."
+  },
+  {
+   "on": "Otoritenin küçümsenmesi",
+   "arka": "Milgram, hemşire, üniforma ve araba deneylerinde insanlar etkiyi sürekli küçümsedi."
+  },
+  {
+   "on": "Koruyucu soru 1",
+   "arka": "“Bu otorite gerçekten uzman mı?” — belgeler ve konuyla ilgisi."
+  },
+  {
+   "on": "Koruyucu soru 2",
+   "arka": "“Bu uzman burada ne kadar dürüst olabilir?” — uyumumuzdan ne kazanır?"
+  },
+  {
+   "on": "Kendi aleyhine konuşma",
+   "arka": "Küçük, ikincil bir kusuru itiraf edip asıl iddiada inandırıcılık kazanma."
+  },
+  {
+   "on": "Avis sloganı",
+   "arka": "“İkinciyiz ama daha çok çabalıyoruz.”"
+  },
+  {
+   "on": "Vincent'ın hamlesi",
+   "arka": "“Bu akşam o kadar iyi değil, şunu önereyim” — karşılıklılık + uzmanlık + güvenilirlik."
+  },
+  {
+   "on": "Galeri okur raporu",
+   "arka": "Önce yüksek fiyat önerip güven kazanma, sonra tekrar tekrar 200 dolarlık indirim isteme."
+  }
+ ],
+ "gorsel_sorular": []
+}

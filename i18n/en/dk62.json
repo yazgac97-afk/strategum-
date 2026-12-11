@@ -1,0 +1,552 @@
+{
+ "id": "dk62",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Prospect Theory",
+ "alt": "Reference point, diminishing sensitivity and loss aversion",
+ "ozet": "How Kahneman and Tversky exposed Bernoulli’s central error by defining outcomes as gains and losses rather than states of wealth. This module covers the three principles of prospect theory, the S-shaped value function, the loss aversion ratio, Rabin’s theorem, and the theory’s own blind spots (disappointment and regret).",
+ "dersler": [
+  {
+   "baslik": "Measuring wealth in pennies, and Markowitz’s idea",
+   "metin": "In a book chapter Tversky recommended, Kahneman read that distinguished researchers had measured the utility of money by asking people to choose among gambles in which they could win or lose a few pennies. The utility of wealth was being measured through changes of less than a dollar; Kahneman questioned whether it was plausible that people evaluate gambles by tiny differences in their wealth. He was puzzled because he did not know utility theory well enough to be blinded by respect for it. When he described this the next day as a vague thought, Tversky did not set him straight; on the contrary, he immediately saw the relevance of modern psychophysics. He remembered a theory by the economist Harry Markowitz (who later won the Nobel Prize for his work on finance) that attached utility to changes of wealth rather than states of wealth, an idea that had attracted little attention for a quarter of a century. The pair decided their theory should define outcomes as gains and losses, not as states of wealth. Kahneman says that knowledge of perception and ignorance of decision theory together produced a big step forward; they were amused to realize they could not even assess their own wealth within tens of thousands of dollars.",
+   "noktalar": [
+    "Earlier experiments measured the utility of wealth through changes of pennies",
+    "Kahneman’s “ignorance” protected him from being blinded by the theory",
+    "Markowitz: utility is attached to changes of wealth",
+    "The new theory: outcomes = gains and losses",
+    "A theoretical advance: no longer being able to understand the old mistake"
+   ]
+  },
+  {
+   "baslik": "In utility theory, gains and losses differ only in sign",
+   "metin": "In utility theory, the utility of a gain is found by comparing the utilities of two states of wealth. For someone with $1 million, the utility of getting an extra $500 is the difference between the utility of $1,000,500 and the utility of $1 million. If you own the larger amount, the disutility of losing $500 is again the difference between the two states. So in this theory the utilities of gains and losses can differ only in their sign (+ or −). There is no way to represent the fact that the pain of losing $500 could be greater than the pleasure of winning the same amount, though of course it is. Because of theory-induced blindness, these differences were neither expected nor studied.",
+   "noktalar": [
+    "Utility of a gain = the utility difference between two states of wealth",
+    "The $1,000,500 versus $1 million example",
+    "Gains and losses differ only in sign (+/−)",
+    "That losses hurt more cannot be represented in the theory"
+   ]
+  },
+  {
+   "baslik": "“How about losses?” — Problems 1 and 2",
+   "metin": "One day Tversky made a casual suggestion: “How about losses?” When the focus shifted to losses, their familiar risk aversion was replaced by risk seeking. Problem 1: $900 for sure, or a 90% chance to get $1,000? The great majority of people are risk averse, because the subjective value of gaining $900 is certainly more than 90% of the value of gaining $1,000. Problem 2: lose $900 for sure, or a 90% chance to lose $1,000? Most people choose the gamble. The explanation is the mirror image of the first: the (negative) value of losing $900 is much more than 90% of the value of losing $1,000; the sure loss is very aversive, so the risk is taken. Kahneman notes that the evaluation of probabilities (90% versus 100%) also contributes to both preferences, as we will see later.",
+   "noktalar": [
+    "A sure gain of 900 vs 1,000 with 90%: the majority choose the sure thing",
+    "A sure loss of 900 vs a 90% chance of losing 1,000: the majority choose the gamble",
+    "Risk aversion for gains, risk seeking for losses",
+    "The evaluation of probabilities also contributes to both preferences"
+   ]
+  },
+  {
+   "baslik": "The pair of problems that refuted Bernoulli: Problems 3 and 4",
+   "metin": "Problem 3: In addition to whatever you own, you have been given $1,000; now choose between a 50% chance to win $1,000 and getting $500 for sure. Problem 4: You have been given $2,000; now choose between a 50% chance to lose $1,000 and losing $500 for sure. In terms of final wealth, the two problems are identical: either you are richer by $1,500 for sure, or you have equal chances of being richer by $1,000 or $2,000. Yet in the first problem a large majority chose the sure thing, and in the second a large majority chose the gamble. This was a decisive counterexample to the key idea of Bernoulli’s theory: if only the utility of wealth mattered, these two statements of the same problem should produce the same choice. The reference point is $1,000 above current wealth in Problem 3 and $2,000 above it in Problem 4; being richer by $1,500 is a gain in the first and a loss in the second.",
+   "noktalar": [
+    "Problem 3: given 1,000; +1,000 with 50%, or a sure +500?",
+    "Problem 4: given 2,000; −1,000 with 50%, or a sure −500?",
+    "Final wealth is the same, preferences are opposite",
+    "What makes the difference: the reference point",
+    "The same structure as the story of Anthony and Betty"
+   ]
+  },
+  {
+   "baslik": "The missing variable: the reference point",
+   "metin": "How much attention did you pay to the $1,000 or $2,000 you were “given” before choosing? Like most people, probably almost none, because the gift is included in the reference point, and reference points are generally ignored. You know something utility theorists do not: your attitude to risk would not change if your net worth were a few thousand dollars higher or lower (unless you are abjectly poor). The reason you like gaining $100 and dislike losing it is not that these amounts change your wealth; you simply like winning and dislike losing, and you almost certainly dislike losing more than you like winning. Bernoulli’s theory is too simple and lacks a moving part: the reference point. Prospect theory is therefore more complex; in science, complexity is a cost and must be justified by new, interesting predictions that the existing theory cannot explain.",
+   "noktalar": [
+    "The gift is absorbed into the reference point and goes unnoticed",
+    "Risk attitudes do not change with a few thousand dollars of wealth",
+    "We like winning, and dislike losing even more",
+    "The missing moving part: the reference point",
+    "Complexity must be justified by new predictions"
+   ]
+  },
+  {
+   "baslik": "Principle 1 — Evaluation relative to a neutral reference point",
+   "metin": "Kahneman says that although the pair were not working with the two-systems model at the time, the three cognitive features at the heart of prospect theory should be seen as operating characteristics of System 1. First: evaluation is relative to a neutral reference point, sometimes called an “adaptation level.” An easy demonstration: place three bowls of water in front of you, with ice water on the left, warm water on the right, and room-temperature water in the middle. Keep your hands in the cold and warm water for about a minute, then dip both into the middle bowl; you will feel the same temperature as heat in one hand and cold in the other. For financial outcomes, the reference point is usually the status quo, but it can also be the outcome you expect, or the outcome you feel entitled to, for example the raise or bonus your colleagues receive. Above the reference point are gains; below it are losses.",
+   "noktalar": [
+    "The three principles are operating characteristics of System 1",
+    "Adaptation level = the neutral reference",
+    "Three bowls of water: the same water feels hot in one hand, cold in the other",
+    "Reference: the status quo, the expected outcome, or the outcome one feels entitled to",
+    "Above the reference are gains, below it losses"
+   ]
+  },
+  {
+   "baslik": "Principle 2 — Diminishing sensitivity",
+   "metin": "The second principle is diminishing sensitivity, which applies both to sensory dimensions and to the evaluation of changes of wealth. Turning on a weak light has a large effect in a dark room; the same increment of light may be undetectable in a brightly lit room. The same holds for money: the subjective difference between $900 and $1,000 is much smaller than the difference between $100 and $200. This principle operates on both the gain side and the loss side. The S shape of the value function represents this diminishing sensitivity.",
+   "noktalar": [
+    "In a dark room, a small light has a large effect",
+    "In a bright room, the same increment may go unnoticed",
+    "The 900→1,000 difference feels smaller than 100→200",
+    "Applies to both gains and losses; it creates the S shape"
+   ]
+  },
+  {
+   "baslik": "Principle 3 — Loss aversion and the value function",
+   "metin": "The third principle is loss aversion: when directly compared or weighted against each other, losses loom larger than gains. This asymmetry between positive and negative expectations has an evolutionary history; organisms that treat threats as more urgent than opportunities have a better chance to survive and reproduce. Kahneman says that if prospect theory had a flag, Figure 10 would be drawn on it. The graph shows the psychological value of gains and losses; whereas in Bernoulli’s model the carriers of value were states of wealth, here they are gains and losses. The graph has two separate parts, to the right and left of the neutral reference point; its S shape shows diminishing sensitivity on both sides. The two limbs are not symmetrical: the slope changes abruptly at the reference point, and the response to losses is stronger than the response to corresponding gains.",
+   "noktalar": [
+    "Losses loom larger than gains",
+    "Evolutionary origin: treating threats as more urgent than opportunities keeps you alive",
+    "The carriers of value: gains and losses",
+    "S shape = diminishing sensitivity in both directions",
+    "The slope breaks at the reference point: the loss side is steeper"
+   ]
+  },
+  {
+   "baslik": "Mixed gambles and the loss aversion ratio",
+   "metin": "Many of the options we face in life are “mixed”: there is both a risk of loss and an opportunity for gain. Investors evaluating a start-up, lawyers considering whether to file a lawsuit, generals weighing an offensive, and politicians deciding whether to run for office all face such choices. Problem 5: a coin toss; tails you lose $100, heads you win $150. Although the expected value is clearly positive, most people dislike this gamble; rejecting it is an act of System 2, but the critical inputs are emotional responses generated by System 1. To measure your own ratio, ask: what is the smallest gain I need to balance an equal chance of losing $100? For many people the answer is about $200; in experiments the loss aversion ratio has usually been found to be between 1.5 and 2.5. This is an average; professional risk takers in the financial markets are more tolerant of losses, probably because they do not respond emotionally to every fluctuation. In one experiment, when participants were told to “think like a trader,” their loss aversion decreased and their emotional reaction to losses (measured by physiological arousal) dropped sharply.",
+   "noktalar": [
+    "Mixed gamble: both a loss and a gain are possible",
+    "Most people reject the −100 / +150 coin toss",
+    "The required gain is usually ~$200 (twice the loss)",
+    "The loss aversion ratio is usually 1.5–2.5",
+    "The instruction to “think like a trader” reduces loss aversion"
+   ]
+  },
+  {
+   "baslik": "Measure your own coefficient; there is no contradiction",
+   "metin": "Kahneman asks you to answer the following questions, setting social considerations aside and focusing only on the subjective impact of the possible loss and the gain that offsets it. In a 50–50 gamble in which you can lose $10, what is the smallest gain that makes the gamble attractive? If you say $10, you are indifferent to risk; less means risk seeking, more means loss aversion. Ask the same question for losses of $500 and $2,000. Most people find that the coefficient rises as the stakes grow, but not dramatically. If the possible loss is ruinous or threatens your lifestyle, the coefficient becomes very large, even infinite; there are risks you will not accept no matter how many millions you could win. Kahneman also notes that two of his claims may seem contradictory: in mixed gambles, loss aversion leads to extremely risk-averse choices; in bad choices, where a sure loss is compared with a larger but merely probable loss, diminishing sensitivity leads to risk seeking. There is no contradiction: in the mixed case, the loss looms twice as large as the gain because of the slopes; in the bad case, the bending of the curve produces risk seeking. These two insights are the essence of prospect theory.",
+   "noktalar": [
+    "Ask for the offsetting gain for losses of $10, $500 and $2,000",
+    "Asking for more than 10 = loss aversion",
+    "The coefficient rises with the stakes, but not dramatically",
+    "For ruinous losses the coefficient can be infinite",
+    "Mixed gamble → loss aversion; bad options → diminishing sensitivity"
+   ]
+  },
+  {
+   "baslik": "Rabin’s theorem and the “ex-hypothesis”",
+   "metin": "Figure 10 shows an abrupt change of slope at the reference point because there is considerable loss aversion even when the amount at risk is minuscule relative to wealth. Is it plausible that attitudes to states of wealth could explain this extreme reluctance toward small risks? According to Kahneman, the fact that this obvious flaw went unnoticed for more than 250 years is a striking example of theory-induced blindness. In 2000 the behavioral economist Matthew Rabin proved mathematically that attempts to explain loss aversion by the utility of wealth are absurd and doomed to fail. According to the theorem, anyone who rejects a favorable gamble with small stakes is mathematically committed to a foolish level of risk aversion for some larger gamble. Most people reject a gamble with a 50% chance to lose $100 and a 50% chance to win $200; according to utility theory, someone who rejects it should also reject a gamble with a 50% chance to lose $200 and a 50% chance to win $20,000, which no one in their right mind would do. Referring to the Monty Python sketch in which a customer trying to return a dead parrot says “this is an ex-parrot,” Rabin and Thaler wrote that expected utility is an “ex-hypothesis”; many economists considered this little short of blasphemy.",
+   "noktalar": [
+    "There is considerable loss aversion even for small amounts",
+    "Rabin (2000): the utility of wealth cannot explain loss aversion",
+    "Whoever rejects −100/+200 should, by utility theory, also reject −200/+20,000",
+    "The Monty Python dead parrot sketch: the “ex-hypothesis”",
+    "This flaw went unnoticed for more than 250 years"
+   ]
+  },
+  {
+   "baslik": "Blind spots of prospect theory: disappointment and regret",
+   "metin": "For balance, Kahneman also discusses the theory’s weaknesses. He finds it reasonable that prospect theory is absent from introductory economics textbooks: the basic concepts are most easily taught by assuming Econs do not make foolish mistakes, and the failure of rationality is irrelevant to most economic predictions; still, in some contexts Humans are guided by the immediate emotional impact of gains and losses rather than by long-term wealth. One flaw of the theory is that it assigns the reference point a value of zero. Consider three prospects: A) one chance in a million to win $1 million; B) a 90% chance to win $12 and a 10% chance to win nothing; C) a 90% chance to win $1 million and a 10% chance to win nothing. Winning nothing is a nonevent in the first two but an intense disappointment in the third; the high probability sets up a tentative new reference point. The theory also fails to allow for regret: in Problem 6 you choose between a 90% chance of $1 million and $50 for sure, and in Problem 7 between a 90% chance of $1 million and $150,000 for sure; in the second, choosing the gamble and losing also brings regret over your “greedy” decision. Theories of regret and disappointment have been less influential because they make few striking predictions that distinguish them from prospect theory. According to Kahneman, scientists use theories as a bag of working tools; prospect theory was accepted not because it is “true” but because the concepts of the reference point and loss aversion yielded new predictions that turned out to be true.",
+   "noktalar": [
+    "Its absence from introductory texts is reasonable: basic tools come first",
+    "Flaw 1: the value of the reference point is always taken as zero",
+    "Missing out on a 90% chance of 1 million = great disappointment",
+    "Flaw 2: regret (Problems 6–7: a sure $50 vs $150,000)",
+    "The theory was accepted not because it is “true” but for its useful predictions"
+   ]
+  }
+ ],
+ "puf": [
+  "When weighing a loss against a gain, ask yourself: “am I rejecting this offer because of the numbers, or because of the fear of losing?”",
+  "Before rejecting a favorable mixed opportunity, write down the expected value; your loss aversion coefficient is most likely around 2, and this makes you more cautious than necessary.",
+  "Do not react emotionally to every fluctuation over small amounts; the instruction to “think like a trader” measurably reduces loss aversion.",
+  "Measure your own coefficient: note how much gain you would need to offset losses of $10, $500 and $2,000 in a 50–50 gamble.",
+  "If you feel the urge to gamble rather than accept a sure loss, remember that you may be under the influence of diminishing sensitivity.",
+  "If the same option is presented as a “gain” in one place and a “loss” in another, pay attention to where the reference point has been set; calculate the final state.",
+  "Your reference point is often the status quo, but your expectations and what you feel entitled to can also serve as the reference (e.g., a colleague’s bonus).",
+  "It is natural for loss aversion to rise sharply for risks that are ruinous or threaten your lifestyle; do not evaluate them with the same logic as small gambles.",
+  "When you are preparing for something you will most likely win, account for the risk of disappointment as well; a high probability sets up a tentative new reference point.",
+  "If you are about to reject an attractive sure offer and choose the gamble, think in advance about the regret you would feel if you lost.",
+  "If you have a large fortune but react strongly to trivial gains and losses, recognize that this does not make sense.",
+  "We use a theory not because it is “true” but because it produces useful predictions; judge your own mental models by the same standard."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A friend offers you a coin toss: if it comes up tails you give him $100, if it comes up heads he gives you $150. Your gut tells you to refuse.",
+   "soru": "According to Kahneman, what is the source of this reluctance?",
+   "secenekler": [
+    "The gamble’s expected value is actually negative",
+    "The fear of losing is stronger than the hope of winning",
+    "Suspecting that the coin toss might be rigged",
+    "People tend to seek risk with small amounts"
+   ],
+   "aciklama": "Problem 5: although the expected value is positive, most people reject the gamble because the fear of losing is more intense than the hope of winning. Rejecting it is an act of System 2, but the inputs come from System 1."
+  },
+  {
+   "durum": "On an investment committee, one member keeps rejecting opportunities with quite high expected returns simply because there is some chance of a loss.",
+   "soru": "According to the chapter’s “Speaking of” lines, how is this described?",
+   "secenekler": [
+    "Rational caution; in the long run it is always the best strategy",
+    "Risk seeking caused by diminishing sensitivity",
+    "Extreme loss aversion; it makes him turn down very favorable opportunities",
+    "Treating the value of the reference point as zero"
+   ],
+   "aciklama": "The line from the book: “He suffers from extreme loss aversion, which makes him turn down very favorable opportunities.”"
+  },
+  {
+   "durum": "A company is in trouble: it can either write off a sure loss of $900,000 now, or continue with a venture that has a 90% chance of a $1 million loss and a 10% chance of no loss. The board is inclined to continue.",
+   "soru": "How does prospect theory best explain this inclination?",
+   "secenekler": [
+    "Because of diminishing sensitivity, the sure loss feels very aversive",
+    "Loss aversion makes mixed gambles even more attractive",
+    "The board has correctly calculated the expected value",
+    "The reference point has fallen below current wealth"
+   ],
+   "aciklama": "The structure of Problem 2: the pain of losing 900 is more than 90% of the pain of losing 1,000, so the gamble is chosen over the sure loss. This is risk seeking among bad options."
+  },
+  {
+   "durum": "A very wealthy executive gets extremely upset over price differences of a few hundred dollars and small losses, and dwells on them for days.",
+   "soru": "From Kahneman’s perspective, what can be said about this reaction?",
+   "secenekler": [
+    "Perfectly reasonable given his wealth; the rich pay attention to every penny",
+    "It shows that loss aversion disappears as wealth grows",
+    "According to Rabin’s theorem, it is exactly the expected behavior",
+    "Considering the size of his wealth, this emotional reaction makes no sense"
+   ],
+   "aciklama": "The line from the book: “Considering her vast wealth, her emotional response to trivial gains and losses makes no sense.” This shows that reactions depend on change, not on wealth."
+  },
+  {
+   "durum": "In a contest you are choosing between a gamble with a 90% chance of winning $1 million and a sure $150,000. You think about how you would feel if you chose the gamble and lost.",
+   "soru": "Which blind spot of prospect theory does this thought point to?",
+   "secenekler": [
+    "Diminishing sensitivity not operating for losses",
+    "Failing to allow for regret",
+    "Probabilities being equal to decision weights",
+    "Treating the loss aversion ratio as constant"
+   ],
+   "aciklama": "Problem 7: rejecting the sure $150,000 and losing produces regret over a “greedy” decision. Because prospect theory and utility theory evaluate options independently of each other, they do not allow for regret."
+  },
+  {
+   "durum": "You have noticed that a friend weighs losses about twice as much as gains, and you wonder whether this is a problem.",
+   "soru": "According to the book, how should this be assessed?",
+   "secenekler": [
+    "It is a serious decision disorder that definitely needs professional help",
+    "It is seen only in finance professionals",
+    "It is normal; the loss aversion ratio is usually between 1.5 and 2.5",
+    "This ratio appears only for ruinous losses"
+   ],
+   "aciklama": "The line from the book: “He weighs losses about twice as much as gains, which is normal.” In experiments the ratio is usually between 1.5 and 2.5."
+  },
+  {
+   "durum": "Two options are presented. In the first, you are first given $1,000 and asked whether you want a 50% chance to win another $1,000 or $500 for sure. In the second, you are first given $2,000 and asked whether you want a 50% chance to lose $1,000 or to lose $500 for sure.",
+   "soru": "Why are these two problems a decisive counterexample to Bernoulli?",
+   "secenekler": [
+    "Final wealth is the same, yet people make opposite choices",
+    "In the second problem the gamble’s expected value is much higher",
+    "In the first problem the gamble’s payoff is larger",
+    "People always choose the gamble in both problems"
+   ],
+   "aciklama": "In both problems the options are a sure +$1,500 or an equal chance of +$1,000/+$2,000. Yet the majority choose the sure thing in the first and the gamble in the second; the difference lies in the reference point."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In the earlier experiments that puzzled Kahneman, how was the utility of wealth measured?",
+   "secenekler": [
+    "With differences in wealth of millions",
+    "With gains and losses of a few pennies",
+    "With the effect of long-term salary increases",
+    "With changes in house prices"
+   ],
+   "aciklama": "Researchers measured utility with changes of less than a dollar, through gambles involving a few pennies."
+  },
+  {
+   "soru": "Who had proposed the theory that attaches utility to changes of wealth rather than states of wealth?",
+   "secenekler": [
+    "Matthew Rabin",
+    "Gustav Fechner",
+    "Harry Markowitz",
+    "Daniel Bernoulli"
+   ],
+   "aciklama": "Tversky remembered this idea of Markowitz’s, which had attracted little attention for a quarter of a century."
+  },
+  {
+   "soru": "In utility theory, what is the difference between winning and losing $500?",
+   "secenekler": [
+    "The loss always carries twice the weight",
+    "The gain always has a larger impact",
+    "The difference varies with the person’s age",
+    "Only their signs (+/−) differ"
+   ],
+   "aciklama": "In utility theory, the utilities of a gain and a loss differ only in sign; the fact that a loss hurts more cannot be represented."
+  },
+  {
+   "soru": "Between “Lose $900 for sure” and “90% chance to lose $1,000,” what do most people choose?",
+   "secenekler": [
+    "The gamble",
+    "The sure loss",
+    "One of them at random",
+    "Neither"
+   ],
+   "aciklama": "In Problem 2 most people choose the gamble; because the sure loss is very aversive, the risk is taken."
+  },
+  {
+   "soru": "What explains the preference for the sure $900 in Problem 1?",
+   "secenekler": [
+    "The value of gaining 900 is more than 90% of the value of gaining 1,000",
+    "People often misperceive a 90% probability as if it were 50%",
+    "The gamble’s expected value is lower than $900",
+    "For gains, the loss aversion ratio doubles"
+   ],
+   "aciklama": "The subjective value of gaining $900 is certainly more than 90% of the value of gaining $1,000; this produces risk aversion."
+  },
+  {
+   "soru": "In Problems 3 and 4, what are the options in terms of final wealth?",
+   "secenekler": [
+    "A sure +500 or an equal chance of 0/+1,000 dollars",
+    "A sure +2,000 or an equal chance of a +1,000/+3,000 dollar gain",
+    "A sure +1,500 or an equal chance of +1,000/+2,000 dollars",
+    "A sure +1,000 or an equal chance of +500/+1,500 dollars"
+   ],
+   "aciklama": "In both problems you are either richer by $1,500 for sure, or richer by $1,000 or $2,000 with equal chances."
+  },
+  {
+   "soru": "Why do people pay little attention to the gift given in Problems 3 and 4?",
+   "secenekler": [
+    "Because the gift amount is very small",
+    "Because the gift is included in the reference point",
+    "Because they think the gift will be taken back",
+    "Because they count the gift as part of the gamble"
+   ],
+   "aciklama": "The gift is included in the reference point, and reference points are generally ignored."
+  },
+  {
+   "soru": "Which principle does the three-bowls-of-water experiment illustrate?",
+   "secenekler": [
+    "The principle of loss aversion",
+    "The strength and limits of diminishing sensitivity",
+    "The strength of the possibility effect",
+    "Evaluation relative to a reference"
+   ],
+   "aciklama": "Hands held in cold and warm water feel the same water in the middle bowl as hot in one and cold in the other: evaluation is relative to the adaptation level."
+  },
+  {
+   "soru": "According to the book, which of the following CANNOT be the reference point for financial outcomes?",
+   "secenekler": [
+    "The current situation (the status quo)",
+    "The expected outcome",
+    "The outcome one feels entitled to",
+    "The logarithm of absolute wealth"
+   ],
+   "aciklama": "The reference point can be the status quo, the expected outcome, or the outcome one feels entitled to (e.g., colleagues’ raises); the logarithm of wealth is Bernoulli’s approach."
+  },
+  {
+   "soru": "According to diminishing sensitivity, which difference feels subjectively larger?",
+   "secenekler": [
+    "Between $900 and $1,000",
+    "Both feel exactly equal",
+    "It varies randomly with the person’s wealth",
+    "Between $100 and $200"
+   ],
+   "aciklama": "The difference between $100 and $200 feels much larger than the difference between $900 and $1,000."
+  },
+  {
+   "soru": "What is the evolutionary explanation of loss aversion?",
+   "secenekler": [
+    "Those who did not miss opportunities lived longer and healthier lives",
+    "Those who treated threats as urgent had a better chance of survival",
+    "Because losses are processed in the brain later than gains",
+    "Because early humans attached great importance to property and land"
+   ],
+   "aciklama": "Organisms that treat threats as more urgent than opportunities have a better chance to survive and reproduce."
+  },
+  {
+   "soru": "In prospect theory, what are the “carriers” of value?",
+   "secenekler": [
+    "States of wealth",
+    "Gains and losses",
+    "Probability weights",
+    "Utility points"
+   ],
+   "aciklama": "In Bernoulli’s model, states of wealth are the carriers of value; in prospect theory, gains and losses are."
+  },
+  {
+   "soru": "What does the abrupt change of slope at the reference point of the value function show?",
+   "secenekler": [
+    "Diminishing sensitivity",
+    "The possibility effect",
+    "Loss aversion",
+    "That the reference point is zero"
+   ],
+   "aciklama": "The slope is steeper on the loss side: the response to losses is stronger than the response to equivalent gains."
+  },
+  {
+   "soru": "In experiments, in what range is the loss aversion ratio usually found?",
+   "secenekler": [
+    "1.0 to 1.2",
+    "5.0 to 10.0",
+    "3 to 5",
+    "1.5 to 2.5"
+   ],
+   "aciklama": "The loss aversion ratio is usually between 1.5 and 2.5; many people want ~$200 to offset a $100 loss."
+  },
+  {
+   "soru": "What happened when participants were told to “think like a trader”?",
+   "secenekler": [
+    "They became more loss averse",
+    "Loss aversion decreased and the emotional reaction dropped",
+    "Only their emotional reaction to gains increased",
+    "No change was seen in their decisions"
+   ],
+   "aciklama": "Loss aversion decreased and their emotional reaction to losses (physiological arousal) dropped sharply."
+  },
+  {
+   "soru": "In a 50–50 gamble, how would you describe a person who says $8 is enough to offset a $10 loss?",
+   "secenekler": [
+    "Loss averse",
+    "Indifferent to risk",
+    "Risk seeking",
+    "Regret averse"
+   ],
+   "aciklama": "Someone who says $10 is indifferent to risk; someone who says less is risk seeking; someone who asks for more is loss averse."
+  },
+  {
+   "soru": "What are the sources of the different behavior in mixed gambles and in bad options?",
+   "secenekler": [
+    "Diminishing sensitivity in mixed gambles, loss aversion in bad options",
+    "Only probability weights in both",
+    "Loss aversion in mixed gambles, diminishing sensitivity in bad options",
+    "Only the location of the reference point in both"
+   ],
+   "aciklama": "In mixed gambles loss aversion produces extreme caution; in bad options the bending of the curve (diminishing sensitivity) produces risk seeking. There is no contradiction."
+  },
+  {
+   "soru": "According to Rabin’s theorem, what else must someone who rejects a 50% −$100 / 50% +$200 gamble also reject according to utility theory?",
+   "secenekler": [
+    "A 50% −$200 / 50% +$20,000 gamble",
+    "A smaller 50% −$50 / 50% +$150 gamble",
+    "A 90% chance of winning $1,000",
+    "A sure gift of $100"
+   ],
+   "aciklama": "Rabin showed that, according to utility theory, someone who rejects a small favorable gamble must also reject an obviously favorable gamble such as −200/+20,000."
+  },
+  {
+   "soru": "By referring to which sketch did Rabin and Thaler call expected utility an “ex-hypothesis”?",
+   "secenekler": [
+    "Monty Python’s dead parrot sketch",
+    "Monty Python’s silly walks sketch",
+    "Chaplin’s factory scene",
+    "The Marx Brothers’ stateroom scene"
+   ],
+   "aciklama": "The customer trying to return a dead parrot says “this is an ex-parrot”; Rabin and Thaler called expected utility an “ex-hypothesis.”"
+  },
+  {
+   "soru": "Why can prospect theory not explain the pain of missing out on a 90% chance of winning $1 million?",
+   "secenekler": [
+    "Because it does not take loss aversion into account",
+    "Because it always assigns a value of zero to winning nothing",
+    "Because it converts probabilities into decision weights",
+    "Because it ignores small probabilities"
+   ],
+   "aciklama": "The theory takes the value of the reference point to be zero; yet a high probability sets up a tentative new reference point, and winning nothing is experienced as a large loss. The theory cannot deal with disappointment."
+  },
+  {
+   "soru": "Why have theories of regret and disappointment been less influential than prospect theory?",
+   "secenekler": [
+    "Because they make few distinguishing predictions",
+    "Because these emotions are not real",
+    "Because they could never be tested experimentally",
+    "Because they remained only in psychology journals"
+   ],
+   "aciklama": "The emotions are real, but these theories produce few striking predictions that distinguish them from prospect theory, which is simpler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Markowitz’s idea",
+   "arka": "Utility is attached not to states of wealth but to changes of wealth (gains/losses)."
+  },
+  {
+   "on": "“How about losses?”",
+   "arka": "Tversky’s question; when the focus switches to losses, risk aversion is replaced by risk seeking."
+  },
+  {
+   "on": "Problem 1",
+   "arka": "$900 for sure vs a 90% chance of $1,000 → the majority choose the sure thing (risk aversion)."
+  },
+  {
+   "on": "Problem 2",
+   "arka": "A sure loss of $900 vs a 90% chance of losing $1,000 → the majority choose the gamble (risk seeking)."
+  },
+  {
+   "on": "Problems 3 and 4",
+   "arka": "The final states of wealth are the same (a sure +1,500 or +1,000/+2,000), but one is a gain frame and the other a loss frame; the preferences are opposite."
+  },
+  {
+   "on": "Reference point",
+   "arka": "The earlier state relative to which gains and losses are evaluated; the missing “moving part” in Bernoulli’s theory."
+  },
+  {
+   "on": "Adaptation level",
+   "arka": "Another name for the neutral reference point; illustrated by the three-bowls-of-water experiment."
+  },
+  {
+   "on": "Diminishing sensitivity",
+   "arka": "The same increment feels large at a low level and small at a high level (100→200 > 900→1,000)."
+  },
+  {
+   "on": "Loss aversion",
+   "arka": "Losses loom larger than equivalent gains; it has an evolutionary origin."
+  },
+  {
+   "on": "The three features of the value function",
+   "arka": "A reference point, an S shape in both directions (diminishing sensitivity), and a steeper slope on the loss side."
+  },
+  {
+   "on": "Problem 5",
+   "arka": "Tails −$100, heads +$150; the expected value is positive, but most people reject it."
+  },
+  {
+   "on": "Loss aversion ratio",
+   "arka": "Usually 1.5–2.5; many people offset a $100 loss with a ~$200 gain."
+  },
+  {
+   "on": "The “think like a trader” experiment",
+   "arka": "It reduced loss aversion and the physiological emotional response to losses."
+  },
+  {
+   "on": "The coefficient for ruinous losses",
+   "arka": "It becomes very large, even infinite; there are risks that will not be accepted for any reward."
+  },
+  {
+   "on": "The two essentials of prospect theory",
+   "arka": "In mixed gambles, loss aversion → extreme caution; in bad options, diminishing sensitivity → risk seeking."
+  },
+  {
+   "on": "Rabin’s theorem (2000)",
+   "arka": "According to utility theory, someone who rejects a small favorable gamble is committed to absurd risk aversion in larger gambles."
+  },
+  {
+   "on": "“Ex-hypothesis”",
+   "arka": "The name Rabin and Thaler gave expected utility, inspired by Monty Python’s dead parrot sketch."
+  },
+  {
+   "on": "The disappointment blind spot",
+   "arka": "The theory always gives winning nothing a value of zero; it cannot explain the pain of missing out on a 90% chance of 1 million."
+  },
+  {
+   "on": "The regret blind spot",
+   "arka": "Options are evaluated independently; the regret over a rejected sure $150,000 does not enter the calculation."
+  },
+  {
+   "on": "Theories are a bag of tools",
+   "arka": "Prospect theory was accepted not because it is “true” but because it produced new predictions that were confirmed."
+  },
+  {
+   "on": "Why is prospect theory absent from introductory textbooks?",
+   "arka": "Basic economic concepts are most easily taught under the assumption of Econs; Kahneman finds this reasonable."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "In this graph, what does it represent that the left (negative) limb of the curve is much steeper than the right limb just next to the reference point?",
+   "secenekler": [
+    "The principle of diminishing sensitivity",
+    "Loss aversion",
+    "The possibility effect",
+    "The certainty effect"
+   ],
+   "aciklama": "The abrupt change of slope at the reference point and the steeper loss side show that the response to losses is stronger than to equivalent gains, that is, loss aversion."
+  },
+  {
+   "soru": "What does the flattening of the curve at both ends as it moves away from the reference point (the S shape) show?",
+   "secenekler": [
+    "Loss aversion",
+    "That the value of the reference point is zero",
+    "Diminishing sensitivity",
+    "The feeling of regret"
+   ],
+   "aciklama": "The S shape represents diminishing sensitivity for both gains and losses: the difference between 900 and 1,000 feels smaller than the difference between 100 and 200."
+  }
+ ]
+}

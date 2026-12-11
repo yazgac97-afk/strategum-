@@ -1,0 +1,471 @@
+{
+ "id": "ci24",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 3 — Bağlılık ve Tutarlılık: Zihnin Cinleri",
+ "baslik": "İçsel Seçim ve Düşük Top: Kendi Ayakları Üzerinde Duran Kararlar",
+ "alt": "Büyük ödül ve tehdit neden işe yaramaz; kararlar nasıl kendi gerekçelerini üretir?",
+ "ozet": "Cialdini'ye göre bağlılık etkin, kamusal ve emek isteyen olduğunda güçlüdür; ama hepsinden önemlisi kişinin onu kendi seçimi olarak sahiplenmesidir. Bu modülde büyük ödül ve tehdidin neden kalıcı değişim yaratmadığını Freedman'ın robot deneyiyle öğreniyorsun. Ardından kararların kendi destek ayaklarını nasıl ürettiğini ve bunu sömüren “düşük top” (lowball) taktiğini, araba bayilerinden Iowa'daki enerji tasarrufu çalışmasına kadar inceliyoruz.",
+ "dersler": [
+  {
+   "baslik": "Etkili bağlılığın dördüncü ve en önemli özelliği",
+   "metin": "Çin kampları ve kardeşlik dernekleri üzerine yapılan inceleme, bağlılıkların etkin (aktif), kamusal ve emek isteyen olduklarında benlik imajını ve gelecekteki davranışı en çok değiştirdiğini gösterdi. Cialdini'ye göre bir özellik daha var ve bu, diğer üçünün toplamından daha önemli: içsel sorumluluk. Bunu anlamak için iki bilmeceyi çözmek gerekir. Birincisi: Kardeşlik dernekleri neden kamu hizmetini inisiyasyona dahil etmiyor? Hastane ve huzurevi işleri de yeterince zahmetli ve tatsız; üstelik bir ankete göre Cehennem Haftası hakkındaki her olumlu habere karşılık beş olumsuz haber çıkıyordu, yani halkla ilişkiler açısından bile mantıklı olurdu. İkincisi: Çinliler deneme yarışmalarına çok katılım istiyorsa neden sıcak giysi, mektup ayrıcalığı ya da kampta serbest dolaşım gibi büyük ödüller yerine birkaç sigara ya da biraz meyve veriyordu?",
+   "noktalar": [
+    "Etkili bağlılık: etkin, kamusal, emek isteyen",
+    "En önemlisi: içsel sorumluluk",
+    "Bilmece 1: Kamu hizmeti neden törende yok?",
+    "Bilmece 2: Ödüller neden bu kadar küçük?",
+    "Her olumlu Hell Week haberine karşı beş olumsuz haber"
+   ]
+  },
+  {
+   "baslik": "Cevap: Eylemi sahiplenmek (inner responsibility)",
+   "metin": "İki bilmecenin cevabı aynı: Hem dernekler hem Çinliler, insanların yaptıkları şeyi sahiplenmesini istiyordu. Hiçbir bahane, hiçbir kaçış yolu bırakılmamalıydı. Ağır bir inisiyasyona katlanan biri bunu hayır amaçlı yaptığını düşünememeliydi; denemesine Amerikan karşıtı birkaç cümle ekleyen bir esir de bunu büyük bir ödül uğruna yaptığını söyleyip geçiştirememeliydi. Bu anlayış sürüyor: 1989'daki Tiananmen Meydanı katliamından sonra yalnızca Pekin'de dokuz devlet gazetesi ve televizyon kanalı, “karşı devrimci isyanın bastırılması” üzerine deneme yarışmaları düzenledi ve ödülleri belirtmedi. Sosyal bilimcilere göre bir davranışı güçlü dış baskı olmadan seçtiğimizi düşündüğümüzde onun içsel sorumluluğunu üstleniriz. Büyük bir ödül de, güçlü bir tehdit de dış baskıdır: anlık uyum sağlatabilir ama uzun vadeli bağlılık yaratmaz.",
+   "noktalar": [
+    "Amaç: kişinin eylemi kendisininmiş gibi sahiplenmesi",
+    "Bahane ve kaçış yolu bırakılmaz",
+    "Tiananmen sonrası: 9 kurum, ödülsüz deneme yarışması",
+    "Büyük ödül ve güçlü tehdit = dış baskı",
+    "Dış baskı uyum sağlar, bağlılık sağlamaz"
+   ]
+  },
+  {
+   "baslik": "Freedman'ın robot deneyi: tehditle ve tehditsiz yasak",
+   "metin": "Jonathan Freedman, ikinci ile dördüncü sınıf arasındaki erkek çocukların, altı hafta önce yanlış olduğunu söylediği büyüleyici bir oyuncakla oynamasını engelleyip engelleyemeyeceğini merak etti. Oyuncak pahalı, pilli bir robottu; diğer oyuncaklar ucuz bir plastik denizaltı, topsuz bir çocuk beyzbol eldiveni, boş bir oyuncak tüfek ve bir oyuncak traktördü. İlk gruptaki 22 çocuğa “Robotla oynamak yanlış. Oynarsan çok kızarım ve bir şey yapmak zorunda kalırım” diye tehdit edildi; Freedman odadan çıkınca 22 çocuğun 21'i robota dokunmadı. İkinci gruptaki 22 çocuğa ise yalnızca “Robotla oynamak yanlış” denildi, tehdit eklenmedi; yine yalnızca bir çocuk robota dokundu. Yani kısa vadede iki yöntem de aynı derecede işe yaradı.",
+   "noktalar": [
+    "Her grupta 22 çocuk",
+    "Tehditli grup: 22'den 21'i dokunmadı",
+    "Tehditsiz grup: yine yalnızca 1 çocuk dokundu",
+    "Kısa vadede fark yok"
+   ]
+  },
+  {
+   "baslik": "Altı hafta sonra: yüzde 77'ye karşı yüzde 33",
+   "metin": "Asıl fark altı hafta sonra ortaya çıktı. Freedman'la bağlantısı hiç söylenmeyen genç bir kadın okula gelip çocukları tek tek aynı odaya götürdü, bir çizim testi verdi ve puanlarken istedikleri oyuncakla oynayabileceklerini söyledi. Tehdit edilmiş gruptaki çocuklardan oyuncakla oynayanların yüzde 77'si yasaklı robotu seçti; tehdit, ceza verecek kimse kalmayınca etkisini neredeyse tamamen yitirmişti. Tehdit edilmemiş gruptakilerin ise yalnızca yüzde 33'ü robotla oynadı, oysa robot açık ara en cazip oyuncaktı. Cialdini'nin yorumu şu: Tehdit çocuklara robotla oynamanın yanlış olduğunu değil, yalnızca yakalanma ihtimali varken akılsızca olduğunu öğretti. Tehdit edilmeyen çocuklar ise robota kendi istemedikleri için dokunmadıklarına karar verdiler; içsel olarak değişmişlerdi.",
+   "noktalar": [
+    "Tehditli grup: %77 robotla oynadı",
+    "Tehditsiz grup: yalnızca %33",
+    "Tehdit “yanlış”ı değil “yakalanma riskini” öğretti",
+    "Dış neden yoksa kişi davranışı kendine mal eder"
+   ]
+  },
+  {
+   "baslik": "Çocuk yetiştirmede ders: “ancak yetecek kadar” gerekçe",
+   "metin": "Bu bulgu çocuk yetiştirme için önemli: Gerçekten inanmasını istediğimiz şeyleri çocuklara büyük rüşvet ya da ağır tehditle yaptırmamalıyız; bunlar yalnızca geçici uyum getirir. Örneğin bir anne baba kızlarına yalan söylemenin yanlış olduğunu öğretmek istiyorsa sert bir tehdit, onlar varken işe yarayabilir ama kızın yalanı yanlış bulduğu için istememesini sağlamaz. Bunun için çocuğu çoğu zaman dürüst davranmaya yöneltecek kadar güçlü, ama dürüstlüğünün apaçık nedeni olarak görünmeyecek kadar zayıf bir gerekçe gerekir. Bu gerekçe çocuktan çocuğa değişir: Biri için basit bir rica (“Umarım yapmazsın”) yeter; bir diğeri için “yaparsan hayal kırıklığına uğrarım” eklemek; bir üçüncüsü için hafif bir uyarı gerekebilir. Ne kadar az fark edilen dış baskı, o kadar iyi; bu, kısa ömürlü uyum ile uzun vadeli bağlılık arasındaki farktır.",
+   "noktalar": [
+    "Büyük ödül/tehdit → geçici uyum",
+    "Gerekçe davranışı başlatacak kadar güçlü olmalı",
+    "Ama davranışın apaçık nedeni olmayacak kadar zayıf",
+    "Doğru gerekçe çocuktan çocuğa değişir"
+   ]
+  },
+  {
+   "baslik": "Kararlar kendi ayaklarını büyütür",
+   "metin": "Uyum profesyonelleri içsel değişim yaratan bağlılıkları sever, çünkü bu değişim hem ilgili pek çok duruma yayılır hem de kalıcıdır. Bir de şu avantajı vardır: Bu bağlılıklar kendi ayaklarını büyütür. Kendini kamu yararını gözeten biri olarak görmeye başlayan kişi, daha önce fark etmediği gerçeklere dikkat eder, daha önce duymadığı argümanları dinler ve onları daha ikna edici bulur. Tutarlılık ihtiyacı, onu seçiminin doğru olduğuna kendiliğinden ikna eder. Önemli olan, bu yeni gerekçelerin gerçekten yeni olmasıdır: ilk neden ortadan kalksa bile, yeni bulunan nedenler kararı tek başına ayakta tutabilir.",
+   "noktalar": [
+    "İçsel değişim yayılır ve kalıcıdır",
+    "Bağlılık kendi gerekçelerini üretir",
+    "Yeni gerekçeler gerçekten yenidir",
+    "İlk neden çekilse de karar ayakta kalabilir"
+   ]
+  },
+  {
+   "baslik": "Düşük top atmak (throwing a lowball): araba bayisindeki hile",
+   "metin": "Cialdini bu tekniği bir Chevrolet bayisinde satış stajyeri kılığında gözlemledi. Bazı müşterilere rakiplerden belki dört yüz dolar ucuz, çok iyi bir fiyat verilir; ama bu teklif gerçek değildir, tek amacı müşteriye satın alma kararı verdirmektir. Karar verilince müşterinin bağlılığını artıran işlemler başlar: formlar doldurulur, kredi koşulları ayarlanır, bazen arabayı bir gün kullanması önerilir. Sonra bir şey olur: bir hesap “hatası” bulunur, örneğin klimanın fiyatı eklenmemiştir; şüphe çekmemek için hatayı bazen krediyi veren banka bulur. Ya da satıcının müdürü “zarar ederiz” diye anlaşmayı iptal eder. En sinsi biçiminde eski araca şişirilmiş bir takas değeri verilir, sonra ikinci el müdürü bunu dört yüz dolar düşürüp gerçek değere çeker. Yazar, böyle bir müşterinin satıcıdan özür dilediğine bile tanık oldu.",
+   "noktalar": [
+    "Sahte bir avantajla satın alma kararı verdirilir",
+    "Formlar, kredi, deneme sürüşü bağlılığı derinleştirir",
+    "Sonra avantaj “hata” ya da “müdür onayı” ile geri alınır",
+    "Takas değeri hilesi en sinsi biçimdir"
+   ]
+  },
+  {
+   "baslik": "Düşük topun ortak dizilimi ve neden işe yaradığı",
+   "metin": "Hangi türü kullanılırsa kullanılsın sıra aynıdır: Önce lehte bir satın alma kararı verdiren bir avantaj sunulur; karar verildikten sonra ama anlaşma mühürlenmeden önce bu avantaj ustaca geri çekilir. Herkeste işe yaramasa da pek çok bayide standart bir yöntem olacak kadar etkilidir. Bayiler, kişisel bir bağlılığın kendi destek sistemini, yani yeni gerekçeleri ürettiğini bilir. Satıcı “Seçtiğiniz araba bu, değil mi?” diye hatırlatır; dört yüz dolar binlerce dolarlık bir anlaşmada küçük görünür. Karar o kadar çok yeni ayak üzerinde durur ki satıcı yalnızca ilk ayağı çektiğinde çökmez. Alıcının aklına, bu ek gerekçelerin seçim yapılmasaydı belki hiç var olmayacağı gelmez.",
+   "noktalar": [
+    "Sıra: avantaj → karar → avantajın geri çekilmesi",
+    "Geri çekme, anlaşma kesinleşmeden önce olur",
+    "Karar yeni gerekçelerle ayakta kalır",
+    "Ek gerekçeler kararın ürünüdür, nedeni değil"
+   ]
+  },
+  {
+   "baslik": "Sara yeniden: ilişkide düşük top",
+   "metin": "Cialdini'ye göre düşük topun etkileyici yanı, insanı kötü bir seçimden memnun kılabilmesidir; bu yüzden elinde yalnızca kötü seçenekler olanlar onu çok sever ve iş, sosyal ve kişisel durumlarda kullanır. Komşusu Tim bunun ustasıdır: Değişeceği sözüyle Sara'ya düğününü iptal ettirmiş, onu geri kazanmıştır. Tim sözlerini tutmamıştır ama Sara ona her zamankinden fazla bağlıdır ve onda daha önce görmediği pek çok olumlu özellik gördüğünü söyler. Yazar, araba bayisinde müşterilerin “ver ve sonra geri al” stratejisine düşmesini izlediği gibi Sara'nın da aynı tuzağa düştüğünü izlediğini söyler. Sara'ya bunu hiç söylememiştir; genel olarak daha çok bilginin daha iyi olduğuna inansa da, bir kelime ederse Sara'nın ondan nefret edeceğinden emindir.",
+   "noktalar": [
+    "Düşük top, kötü bir seçimi memnun edici kılabilir",
+    "Tim'in vaatleri: ilk ayak; sonra geri çekildi",
+    "Sara yeni gerekçeler buldu (ya da yarattı)",
+    "Taktik ilişkilerde de kullanılır"
+   ]
+  },
+  {
+   "baslik": "İyilik için düşük top: Pallak'ın Iowa enerji çalışması",
+   "metin": "Teknikler iyi amaçlar için de kullanılabilir. Dr. Michael Pallak'ın ekibi, Iowa kışının başında doğalgazla ısınan hanelere enerji tasarrufu ipuçları verip tasarruf etmelerini istedi; hepsi denemeyi kabul etti ama sayaçlar hiçbir tasarruf göstermedi. İkinci gruba aynı ipuçlarına ek olarak, tasarruf edenlerin adlarının gazetede kamu yararını gözeten vatandaşlar olarak yayınlanacağı söylendi. Bir ay sonra bu haneler ortalama 422 fit küp doğalgaz tasarruf etmişti, yani ilk ayda yüzde 12,2. Sonra araştırmacılar halıyı çekti: Her haneye adların yayınlanamayacağını bildiren bir mektup gönderildi. Haneler eski alışkanlıklarına dönmedi; kışın geri kalanında tasarruf oranını yüzde 15,5'e çıkardılar. Yaz aylarında klimalı evlerde yapılan tekrarda gazete sözü verilenler Temmuz'da elektrik kullanımını yüzde 27,8 azalttı; söz iptal edilince Ağustos'ta tasarruf yüzde 41,6'ya çıktı.",
+   "noktalar": [
+    "Sadece bilgi + iyi niyet: tasarruf yok",
+    "Gazete sözü: ilk ay %12,2 (ort. 422 fit küp)",
+    "Söz iptal edilince: kışın geri kalanı %15,5",
+    "Yaz tekrarı: %27,8 → %41,6"
+   ]
+  },
+  {
+   "baslik": "Neden tasarruf arttı? Yeni ayaklar ve dış nedenin kalkması",
+   "metin": "Cialdini'nin açıklaması şu: Haneler gazete sözüyle bir tasarruf bağlılığına düşük topla sokulmuştu. Bağlılık kendi desteklerini üretmeye başladı: yeni enerji alışkanlıkları edindiler, kamu yararına çaba göstermekten hoşnut oldular, dışa bağımlılığı azaltmanın önemine inandılar, faturalarındaki tasarruftan memnun kaldılar, kendilerini kontrol edebildikleri için gurur duydular ve en önemlisi kendilerini tasarruf bilincine sahip insanlar olarak görmeye başladılar. Tasarrufun neden arttığına dair yazarın en sevdiği yorum ise şu: Gazete sözü, tek dış gerekçeydi ve hanelerin “Buna inandığım için yapıyorum” demesini engelliyordu. Mektup bu engeli kaldırınca tam anlamıyla enerji bilinçli vatandaş imajı onları daha da ileri itti. Yazar bu yorumun kesin olmadığını, ama tekrar çalışmasının bu gizli faydanın tesadüf olmadığını gösterdiğini belirtir.",
+   "noktalar": [
+    "Bağlılık yeni gerekçeler üretti: alışkanlık, gurur, tasarruf, kimlik",
+    "Gazete sözü tek dış gerekçeydi",
+    "Dış gerekçe kalkınca davranış tamamen sahiplenildi",
+    "Yorum kesin değil ama tekrar çalışma destekliyor"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir çocuğa ya da çalışana kalıcı bir davranış kazandırmak istiyorsan büyük ödül veya ağır tehdit yerine davranışı başlatacak kadar küçük bir gerekçe kullan.",
+  "Ekibinin bir değeri sahiplenmesini istiyorsan, onu yalnızca prim için yaptıklarını düşünmelerine yol açacak büyük teşvikler koyma.",
+  "Bir satın alma kararından sonra fiyat ya da koşullar “bir hata yüzünden” değişirse, kendine “Bu koşullarla baştan karar verir miydim?” diye sor.",
+  "Araba ya da ev gibi büyük alımlarda, imzadan önce tüm kalemlerin (klima, vergi, takas değeri) yazılı ve kesin olduğundan emin ol.",
+  "Satıcı “Seçtiğiniz araba bu, değil mi?” diye hatırlatıyorsa, onun senin bağlılığını kullanmaya çalıştığını fark et.",
+  "Eski aracına beklenmedik derecede yüksek bir takas değeri verilirse sevinmeden önce bunun sonradan düşürülebileceğini hesaba kat.",
+  "Bir karar verdikten sonra aklına gelen yeni gerekçelerin bir kısmının kararın nedeni değil, sonucu olduğunu unutma.",
+  "Bir ilişkide verilen vaatler gerçekleşmediği halde bağlılığın artıyorsa, bağlılığını hangi gerekçelerin taşıdığını dürüstçe gözden geçir.",
+  "Kendi alışkanlıklarını değiştirirken küçük bir başlangıç teşviki kullanabilirsin; sonra teşvik kalksa da yeni gerekçeler davranışı taşıyabilir.",
+  "Toplum yararına bir kampanya yürütüyorsan, Pallak örneğindeki gibi başlangıçta bir tanınma fırsatı sunmak katılımı başlatabilir; ama verdiğin sözleri dürüstçe yönet.",
+  "Bir pazarlıkta karşı taraf anlaşma kesinleşmeden önce bir avantajı geri çekerse masadan kalkmayı bir seçenek olarak açıkça düşün.",
+  "Bir davranışı ödül ya da ceza olmadan yaptığında onu daha çok sahiplenirsin; kendini motive ederken de iç gerekçelerine yer bırak."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir bayide çok iyi bir fiyata araba almaya karar verdin, formları doldurdun, kredi koşullarını ayarladın ve arabayı bir gün evde tuttun. İmzadan önce satıcı “Müdür bu fiyatı onaylamadı, ama sadece dört yüz dolar fark var. Sonuçta seçtiğiniz araba bu, değil mi?” diyor.",
+   "soru": "Cialdini'ye göre burada en işe yarar soru hangisi?",
+   "secenekler": [
+    "“Arabayı zaten beğendim, fark gerçekten önemli mi?”",
+    "“Bu fiyatla baştan gelseydim yine seçer miydim?”",
+    "“Satıcıyı kırmamak için kabul etsem mi?”",
+    "“Formları bir kez doldurdum, vazgeçersem ayıp olmaz mı?”"
+   ],
+   "aciklama": "Düşük topta karar sonradan bulunan gerekçelerle ayakta durur. Asıl soru, geri çekilen avantaj olmadan aynı kararı verip vermeyeceğindir; diğer şıklar tam da tutarlılık tuzağının sesleri."
+  },
+  {
+   "durum": "Yedi yaşındaki çocuğunun oyuncaklarını toplamasını ve bunu sen yokken de yapmasını istiyorsun.",
+   "soru": "Freedman'ın deneyine göre en kalıcı sonucu hangi yaklaşım verir?",
+   "secenekler": [
+    "Toplamazsa bütün oyuncaklarının atılacağını söyleyerek sert tehdit etmek",
+    "Her toplayışta ona büyük ve pahalı bir hediye almak",
+    "Kısa ve yumuşak bir gerekçe verip kendi seçmesine alan bırakmak",
+    "Toplayana kadar başında durup her adımı denetlemek"
+   ],
+   "aciklama": "Tehditli çocuklar denetim kalkınca yüzde 77 oranında yasağı çiğnedi; tehditsiz çocuklarda bu oran yüzde 33'te kaldı. Ancak yetecek kadar gerekçe, çocuğun davranışı kendine mal etmesini sağlar."
+  },
+  {
+   "durum": "Bir yönetici olarak ekibinin müşteri memnuniyetini gerçekten önemsemesini istiyorsun. İnsan kaynakları, her olumlu müşteri yorumu için yüksek bir prim önermeyi düşünüyor.",
+   "soru": "Bu bölümdeki bilgilere göre büyük primin olası riski nedir?",
+   "secenekler": [
+    "Davranışı içselleştirmek yerine primle açıklamaları",
+    "Çalışanların müşterilere karşı kaba davranmaya başlaması",
+    "Primin yasal olarak hiçbir şekilde uygulanamaması",
+    "Müşterilerin yorum yazmayı tamamen bırakması"
+   ],
+   "aciklama": "Büyük ödül güçlü bir dış baskıdır: davranışı başlatabilir ama kişinin onu içsel olarak sahiplenmesini engeller. Prim kalkınca davranış da kalkabilir."
+  },
+  {
+   "durum": "Eski arabanı satmak için bir bayiye gittin. Satıcı arabana piyasa değerinin çok üstünde bir takas fiyatı söylüyor ve sen yeni arabayı almaya karar veriyorsun. İmzadan önce ikinci el müdürü “Arkadaşımız değeri dört yüz dolar yüksek söylemiş” deyip fiyatı düşürüyor.",
+   "soru": "Kitaba göre bu sahnede neyi fark etmelisin?",
+   "secenekler": [
+    "Satıcının iyi niyetli bir hata yaptığını ve özür dilemen gerektiğini",
+    "Yeni fiyatın adil olduğu için kararın hâlâ tamamen doğru olduğunu",
+    "Müdürün sana aslında iyilik yapıp seni koruduğunu",
+    "Yüksek teklifin seni karara bağlamak için kullanılmış olabileceğini"
+   ],
+   "aciklama": "Cialdini bunu düşük topun en sinsi biçimi olarak anlatır: Müşteri düşürülmüş teklifin adil olduğunu görür, hatta suçluluk duyup özür diler; oysa yüksek teklif kararı verdirmek için kullanılmıştır."
+  },
+  {
+   "durum": "Bir arkadaşın, sevgilisinin içkiyi bırakacağı ve evlenecekleri sözüyle başka bir ilişkiyi bitirdi. Aradan iki yıl geçti; sözler tutulmadı ama arkadaşın “Onda daha önce görmediğim çok güzel yönler keşfettim” diyor.",
+   "soru": "Cialdini'nin Sara örneğine göre bu durumu en doğru açıklayan hangisi?",
+   "secenekler": [
+    "Seçim yeni gerekçeler üretip kendi başına ayakta kalıyor",
+    "Arkadaşın gerçekte ilişkiden hiçbir şekilde memnun değil ve rol yapıyor",
+    "Sevgilisi sözlerini aslında gizlice yerine getirmiş",
+    "Bu durumun bağlılık ve tutarlılıkla hiçbir ilgisi yok"
+   ],
+   "aciklama": "Sara da Tim'in vaatleri gerçekleşmediği halde ona daha bağlı hale geldi; karar kendi destek ayaklarını büyüttü. Bu, onun memnuniyetinin sahte olduğu anlamına gelmez, ama gerekçeleri sorgulamaya değer."
+  },
+  {
+   "durum": "Belediyede çalışıyorsun ve vatandaşları su tasarrufuna teşvik edecek bir kampanya tasarlıyorsun. Sadece bilgi broşürü dağıtmanın işe yaramadığını görmüşsün.",
+   "soru": "Pallak'ın çalışmasından çıkarılabilecek en uygun fikir hangisi?",
+   "secenekler": [
+    "Tasarruf etmeyenlere yüksek para cezası kesmek",
+    "Daha uzun ve ayrıntılı broşürler basmak",
+    "Başta tanınma fırsatı sunup bağlılığı başlatmak",
+    "Tasarrufu tamamen zorunlu ve denetimli hale getirmek"
+   ],
+   "aciklama": "Iowa'da yalnızca bilgi ve iyi niyet işe yaramadı; gazetede tanınma sözü tasarrufu başlattı ve söz kalkınca bile tasarruf arttı. Ama verilen sözleri dürüstçe yönetmek, etik açıdan önemlidir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cialdini'ye göre etkili bağlılığın diğer üç özelliğinin toplamından daha önemli olan özelliği hangisi?",
+   "secenekler": [
+    "Herkese açık olması",
+    "Emek istemesi",
+    "İçsel sorumluluk",
+    "Yazıyla yapılması"
+   ],
+   "aciklama": "Etkin, kamusal ve emek isteyen bağlılık güçlüdür; ama kişinin eylemi kendi seçimi olarak sahiplenmesi bunların toplamından önemlidir."
+  },
+  {
+   "soru": "Kitaba göre Cehennem Haftası hakkında her olumlu gazete haberine karşılık kaç olumsuz haber çıkıyordu?",
+   "secenekler": [
+    "İki",
+    "Beş",
+    "Yirmi",
+    "Üç"
+   ],
+   "aciklama": "Bir ankete göre her olumlu habere karşılık beş olumsuz haber vardı; yine de dernekler kamu hizmetini törene katmadı."
+  },
+  {
+   "soru": "Çinliler deneme yarışmalarında neden büyük ödüller yerine küçük ödüller kullandı?",
+   "secenekler": [
+    "Kamplarda büyük ödül bulunmadığı için",
+    "Yazdıklarını ödüle bağlamasınlar diye",
+    "Büyük ödüller esirleri kıskandıracağı için",
+    "Yarışmalara az kişi katılsın diye"
+   ],
+   "aciklama": "Büyük ödül, esirin “bunu ödül için yazdım” diyerek eylemini geçiştirmesine izin verirdi; Çinliler esirlerin yazdıklarını sahiplenmesini istiyordu."
+  },
+  {
+   "soru": "1989 Tiananmen olaylarından sonra Pekin'de düzenlenen deneme yarışmalarının ödülleri nasıldı?",
+   "secenekler": [
+    "Çok yüksek para ödülleriydi",
+    "Yurt dışı seyahatiydi",
+    "Ödüller belirtilmemişti",
+    "Yalnızca sertifika verildi"
+   ],
+   "aciklama": "Dokuz devlet gazetesi ve televizyonu yarışma düzenledi; hükümet, ödülleri önemsizleştirme geleneğine uygun olarak ödülleri belirtmedi."
+  },
+  {
+   "soru": "Sosyal bilimcilere göre bir davranışın içsel sorumluluğunu ne zaman üstleniriz?",
+   "secenekler": [
+    "Dış baskı olmadan seçtiğimizi sandığımızda",
+    "Davranış için büyük bir ödül aldığımızda",
+    "Davranışı yapmamız için tehdit edildiğimizde",
+    "Davranışı bir amirin emriyle yaptığımızda"
+   ],
+   "aciklama": "Büyük ödül de güçlü tehdit de dış baskıdır; içsel sorumluluk ancak bunlar olmadan seçtiğimizi hissettiğimizde oluşur."
+  },
+  {
+   "soru": "Freedman'ın deneyinde tehdit edilen 22 çocuğun kaçı, Freedman odada yokken robota dokunmadı?",
+   "secenekler": [
+    "11",
+    "16",
+    "Hepsi (22)",
+    "21"
+   ],
+   "aciklama": "Tehdit edilen 22 çocuğun 21'i Freedman odadan çıktığında robota dokunmadı."
+  },
+  {
+   "soru": "Altı hafta sonra, tehdit edilmiş gruptan oyuncakla oynayanların yüzde kaçı robotu seçti?",
+   "secenekler": [
+    "Yüzde 33",
+    "Yüzde 77",
+    "Yaklaşık yüzde 50",
+    "Yüzde 21"
+   ],
+   "aciklama": "Ceza verecek kimse kalmayınca tehdidin etkisi kayboldu; oyuncakla oynayanların yüzde 77'si yasaklı robotu seçti."
+  },
+  {
+   "soru": "Altı hafta sonra, tehdit edilmemiş gruptan oyuncakla oynayanların yüzde kaçı robotu seçti?",
+   "secenekler": [
+    "Yüzde 33",
+    "Yüzde 77",
+    "Yaklaşık yüzde 50",
+    "Yüzde 10"
+   ],
+   "aciklama": "Robot en cazip oyuncak olmasına rağmen tehdit edilmeyen çocukların yalnızca yüzde 33'ü onunla oynadı."
+  },
+  {
+   "soru": "Cialdini'ye göre tehdit çocuklara aslında ne öğretti?",
+   "secenekler": [
+    "Robotla oynamanın ahlaken yanlış olduğunu",
+    "Diğer oyuncakların daha eğlenceli olduğunu",
+    "Yetişkinlerin her zaman haklı olduğunu",
+    "Yakalanma riski varken oynamamayı"
+   ],
+   "aciklama": "Tehdit, robotla oynamanın yanlış olduğunu değil, ceza ihtimali varken oynamanın akıllıca olmadığını öğretti."
+  },
+  {
+   "soru": "Altı hafta sonraki testi kim yaptı?",
+   "secenekler": [
+    "Freedman'ın kendisi, aynı odada",
+    "Çocukların kendi sınıf öğretmeni",
+    "Bağlantısı gizli genç bir kadın",
+    "Çocukların ebeveynleri, evde"
+   ],
+   "aciklama": "Freedman'la bağlantısı hiç söylenmeyen genç bir kadın çocuklara çizim testi verdi ve oyuncakla oynamalarına izin verdi."
+  },
+  {
+   "soru": "Kitaba göre çocuk yetiştirmede ideal gerekçe nasıl olmalıdır?",
+   "secenekler": [
+    "Olabildiğince sert ve korkutucu olmalı",
+    "Ancak yetecek kadar güçlü olmalı, fazlası değil",
+    "Her zaman somut bir maddi ödüle bağlı olmalı",
+    "Tüm çocuklar için tamamen aynı olmalı"
+   ],
+   "aciklama": "Gerekçe çocuğu çoğu zaman doğru davranışa yöneltecek kadar güçlü, ama davranışın apaçık nedeni olmayacak kadar hafif olmalı; doğru düzey çocuktan çocuğa değişir."
+  },
+  {
+   "soru": "Cialdini'ye göre içsel değişim yaratan bağlılıkların uyum profesyonelleri için ek bir cazibesi nedir?",
+   "secenekler": [
+    "Kendi destek gerekçelerini üretmeleri",
+    "Sürekli pahalı pekiştirme gerektirmeleri",
+    "Yalnızca tek bir durumla sınırlı kalmaları",
+    "Kısa sürede kendiliğinden sönmeleri"
+   ],
+   "aciklama": "Bu bağlılıklar “kendi ayaklarını büyütür”; tutarlılık baskısı yeni gerekçeler üretir, sürekli pekiştirmeye gerek kalmaz."
+  },
+  {
+   "soru": "Cialdini düşük top tekniğini ilk kez nerede gözlemledi?",
+   "secenekler": [
+    "Bir emlak ofisinde",
+    "Bir Chevrolet bayisinde",
+    "Bir sigorta şirketinde",
+    "Bir ansiklopedi şirketinde"
+   ],
+   "aciklama": "Yazar bir Chevrolet bayisinde satış stajyeri kılığında eğitim aldı ve düşük topu orada gözlemledi."
+  },
+  {
+   "soru": "Düşük topta avantaj ne zaman geri çekilir?",
+   "secenekler": [
+    "Müşteri bayiye adım atmadan önce",
+    "Karardan sonra, imzadan önce",
+    "Sözleşme imzalanıp araba teslim edilince",
+    "İlk görüşmede, fiyat konuşulurken"
+   ],
+   "aciklama": "Önce kararı verdiren avantaj sunulur; karar verildikten sonra ama anlaşma kesinleşmeden önce avantaj ustaca geri çekilir."
+  },
+  {
+   "soru": "Kitaba göre düşük topun “en sinsi” biçimi hangisidir?",
+   "secenekler": [
+    "Klima fiyatının hesaba katılmaması",
+    "Müdürün anlaşmayı son anda iptal etmesi",
+    "Şişirilmiş takas değerinin düşürülmesi",
+    "Bankanın kredi hesabında hata bulması"
+   ],
+   "aciklama": "Şişirilmiş takas değeri sonradan gerçek değere düşürülür; müşteri yeni teklifin adil olduğunu görüp kabul eder, hatta suçluluk duyabilir."
+  },
+  {
+   "soru": "Pallak'ın çalışmasında yalnızca tasarruf ipuçları verilip tasarruf istenen haneler ne kadar tasarruf etti?",
+   "secenekler": [
+    "Yaklaşık yüzde 12,2",
+    "Yaklaşık yüzde 15,5",
+    "Anlamlı tasarruf yok",
+    "Yaklaşık yüzde 27,8"
+   ],
+   "aciklama": "Hepsi denemeyi kabul etti ama sayaçlar gerçek bir tasarruf göstermedi; iyi niyet ve bilgi yetmedi."
+  },
+  {
+   "soru": "Pallak'ın kış çalışmasında gazete sözü iptal edildikten sonra tasarruf oranı ne oldu?",
+   "secenekler": [
+    "%12,2'den %15,5'e çıktı",
+    "Hızla sıfıra düştü",
+    "%12,2'de sabit kaldı",
+    "Kademeli olarak %41,6'ya çıktı"
+   ],
+   "aciklama": "İlk ay gazete beklentisiyle yüzde 12,2 tasarruf edildi; mektuptan sonra kışın geri kalanında yüzde 15,5'e çıktı."
+  },
+  {
+   "soru": "Pallak'ın yaz tekrarında, gazete sözü iptal edildikten sonra Ağustos'taki elektrik tasarrufu ne oldu?",
+   "secenekler": [
+    "Yüzde 27,8'de sabit kaldı",
+    "Yüzde 15,5'e geriledi",
+    "Tamamen ortadan kalktı",
+    "Yüzde 41,6'ya çıktı"
+   ],
+   "aciklama": "Temmuz'da yüzde 27,8 olan tasarruf, söz iptal edilince Ağustos'ta yüzde 41,6'ya yükseldi."
+  },
+  {
+   "soru": "Cialdini, gazete sözü kalkınca tasarrufun artmasını en çok neyle açıklar?",
+   "secenekler": [
+    "Hanelerin araştırmacılara öfkelenmesiyle",
+    "Kış aylarının beklenenden ılık geçmesiyle",
+    "Tek dış gerekçenin ortadan kalkmasıyla",
+    "Enerji fiyatlarının aniden yükselmesiyle"
+   ],
+   "aciklama": "Gazete sözü tek dış gerekçeydi ve hanelerin “inandığım için yapıyorum” demesini engelliyordu; o kalkınca enerji bilinçli kimlik onları daha ileri itti."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Etkili bağlılığın 4 özelliği",
+   "arka": "Etkin (aktif), kamusal, emek isteyen ve en önemlisi içsel sorumlulukla sahiplenilmiş."
+  },
+  {
+   "on": "İki bilmece",
+   "arka": "1) Dernekler neden kamu hizmetini törene katmıyor? 2) Çinliler neden küçük ödül veriyordu? Cevap: insanlar eylemi sahiplensin diye."
+  },
+  {
+   "on": "İçsel sorumluluk (inner responsibility)",
+   "arka": "Bir davranışı güçlü dış baskı olmadan seçtiğimizi düşündüğümüzde onu kendimize mal etmemiz."
+  },
+  {
+   "on": "Büyük ödül ve güçlü tehdit",
+   "arka": "İkisi de dış baskıdır: anlık uyum getirir, uzun vadeli bağlılık getirmez."
+  },
+  {
+   "on": "Tiananmen sonrası yarışmalar (1989)",
+   "arka": "Pekin'de 9 devlet gazetesi ve televizyonu deneme yarışması düzenledi; ödüller belirtilmedi."
+  },
+  {
+   "on": "Freedman robot deneyi — kısa vade",
+   "arka": "Tehditli grupta 22'den 21'i, tehditsiz grupta yine 22'den 21'i robota dokunmadı."
+  },
+  {
+   "on": "Freedman robot deneyi — 6 hafta sonra",
+   "arka": "Tehdit edilenlerin %77'si robotla oynadı; tehdit edilmeyenlerin yalnızca %33'ü."
+  },
+  {
+   "on": "Robot dışındaki oyuncaklar",
+   "arka": "Ucuz plastik denizaltı, topsuz beyzbol eldiveni, boş oyuncak tüfek, oyuncak traktör."
+  },
+  {
+   "on": "Tehdidin öğrettiği şey",
+   "arka": "“Yanlış” olduğunu değil, yakalanma riski varken oynamanın akılsızca olduğunu."
+  },
+  {
+   "on": "Ancak yetecek kadar gerekçe",
+   "arka": "Davranışı başlatacak kadar güçlü, ama davranışın apaçık nedeni sayılmayacak kadar hafif gerekçe."
+  },
+  {
+   "on": "Kendi ayaklarını büyüten bağlılık",
+   "arka": "Karar sonrası kişi yeni gerekçeler bulur; ilk neden kalksa da karar yeni ayaklar üzerinde durur."
+  },
+  {
+   "on": "Düşük top (lowball) dizilimi",
+   "arka": "Sahte avantaj → satın alma kararı → bağlılığı artıran işlemler → avantajın anlaşmadan önce geri çekilmesi."
+  },
+  {
+   "on": "Düşük topun üç bayi versiyonu",
+   "arka": "1) Hesap “hatası” (ör. klima) 2) Müdürün iptali (“zarar ederiz”) 3) Şişirilmiş takas değerinin düşürülmesi."
+  },
+  {
+   "on": "“Seçtiğiniz araba bu, değil mi?”",
+   "arka": "Satıcının, müşterinin bağlılığını hatırlatıp avantaj kaybını küçük gösterme cümlesi."
+  },
+  {
+   "on": "Sara ve düşük top",
+   "arka": "Tim'in vaatleri ilk ayaktı; geri çekildi ama Sara'nın kararı yeni gerekçelerle ayakta kaldı."
+  },
+  {
+   "on": "Pallak — kış çalışması",
+   "arka": "Gazete sözü: ilk ay %12,2 (ortalama 422 fit küp). Söz iptal edilince kışın kalanı: %15,5."
+  },
+  {
+   "on": "Pallak — yaz çalışması",
+   "arka": "Gazete sözü: Temmuz'da %27,8 elektrik tasarrufu. İptalden sonra Ağustos: %41,6."
+  },
+  {
+   "on": "Pallak'ta tasarrufun yeni gerekçeleri",
+   "arka": "Yeni alışkanlıklar, kamu yararı hissi, dışa bağımlılık kaygısı, fatura tasarrufu, öz denetim gururu, tasarruf bilinçli kimlik."
+  }
+ ],
+ "gorsel_sorular": []
+}

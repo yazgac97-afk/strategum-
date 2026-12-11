@@ -1,0 +1,426 @@
+{
+ "id": "ci26",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 4 — Sosyal Kanıt: Doğrular Biziz",
+ "baslik": "Sosyal Kanıt İlkesi: Başkaları Ne Yapıyorsa Doğru Odur",
+ "alt": "Hazır kahkahadan bahşiş kavanozuna, köpek korkusunu yenen çocuklara",
+ "ozet": "Cialdini'ye göre neyin doğru olduğuna karar verirken başvurduğumuz yollardan biri, başkalarının neyi doğru bulduğuna bakmaktır. Bu modülde herkesin nefret ettiği hazır kahkahanın (canned laughter) neden işe yaradığını, bahşiş kavanozlarının neden önceden “tohumlandığını” ve sosyal kanıtın fobileri ve çekingenliği tedavi etmek için nasıl kullanıldığını öğreniyorsun. İlkenin hem en büyük gücü hem de en büyük zayıflığı aynı yerden gelir.",
+ "dersler": [
+  {
+   "baslik": "Kimse hazır kahkahayı sevmez, ama televizyon onu bırakmaz",
+   "metin": "Cialdini bir gün ofisine gelen öğrencilere, telefon tamircilerine, profesörlere ve hademeye hazır kahkaha (canned laughter) hakkında ne düşündüklerini sorar; tepki istisnasız olumsuzdur: aptalca, sahte, bariz. Peki halkın istediğini vermekte usta olan televizyon yöneticileri neden izleyicilerin hoşlanmadığı ve en yetenekli yönetmen, yazar ve oyuncuların bile bazen kaldırılması için savaştığı kahkaha efektlerini ısrarla kullanır? Cevap basit: Araştırmaların ne dediğini bilirler. Deneyler hazır kahkahanın izleyiciyi daha uzun ve daha sık güldürdüğünü ve malzemeyi daha komik bulmasını sağladığını gösteriyor. Bazı kanıtlara göre hazır kahkaha en çok kötü esprilerde işe yarıyor. Bu yüzden zayıf durum komedileriyle dolu televizyonun hazır kahkahayla dolu olması şaşırtıcı değil.",
+   "noktalar": [
+    "İzleyiciler hazır kahkahayı sevmediğini söylüyor",
+    "Yine de daha çok ve daha uzun güldürüyor",
+    "Malzeme daha komik bulunuyor",
+    "En çok kötü esprilerde etkili"
+   ]
+  },
+  {
+   "baslik": "Sosyal kanıt ilkesinin tanımı",
+   "metin": "Asıl tuhaf olan yöneticiler değil, izleyicinin davranışıdır: Sahteliği apaçık olan, bir teknisyenin düğmeyle ürettiği kahkaha bizi neden güldürür? Cialdini bunu sosyal kanıt ilkesiyle (social proof) açıklar: Neyin doğru olduğuna karar vermenin yollarından biri, başkalarının neyi doğru bulduğunu öğrenmektir. İlke özellikle doğru davranışın ne olduğuna karar verirken geçerlidir: Bir davranışı, başkalarını onu yaparken gördüğümüz ölçüde o durumda daha doğru buluruz. Sinemada boş patlamış mısır kutusunu ne yapacağımız, belirli bir yolda ne hızla gideceğimiz ya da bir yemekte tavuğu nasıl yiyeceğimiz gibi sorularda çevremizdekilerin davranışı belirleyicidir.",
+   "noktalar": [
+    "Sosyal kanıt: başkalarının doğru bulduğuna bakarak doğruyu belirlemek",
+    "Özellikle “doğru davranış” sorularında etkili",
+    "Ne kadar çok kişi yapıyorsa o kadar doğru görünür",
+    "Gündelik örnekler: çöp, hız, sofra adabı"
+   ]
+  },
+  {
+   "baslik": "Gücü de zayıflığı da aynı yerden: kestirme ve sahte kanıt",
+   "metin": "Başkaları yaparken bir davranışı daha uygun görme eğilimi genelde işe yarar: Kural olarak sosyal kanıta uyarak, ona karşı gelmekten daha az hata yaparız; çok sayıda insan bir şeyi yapıyorsa genellikle doğrusu odur. Bu özellik ilkenin hem en büyük gücü hem de en büyük zayıflığıdır. Diğer etki silahları gibi nasıl davranacağımızı belirlemek için kullanışlı bir kestirme sunar, ama kestirmeyi kullananı yol kenarında bekleyen fırsatçılara açık bırakır. Hazır kahkahada sorun, başkalarının kahkahasına bakmamız değil; bunu açıkça sahte bir kahkahaya da otomatik olarak yapmamızdır. Mizahın kopuk bir parçası, yani yalnızca ses, mizahın özü gibi işler.",
+   "noktalar": [
+    "Çoğunluğu izlemek genellikle daha az hata demek",
+    "Kestirme = güç + zayıflık",
+    "Sorun ilkeyi kullanmak değil, sahte kanıta da tepki vermek",
+    "Yalnızca ses, mizahın yerine geçiyor"
+   ]
+  },
+  {
+   "baslik": "Hindi ile kokarca: sesin özün yerine geçmesi",
+   "metin": "Cialdini birinci bölümdeki örneğe döner: Anne hindiler, yavrularına özgü “cip-cip” sesine göre annelik davranışı gösterir ya da göstermez. Bu yüzden içinden kaydedilmiş “cip-cip” sesi çalan doldurulmuş bir kokarcaya bile annelik yapılabildi. Yazara göre ortalama izleyici ile kahkaha efekti kullanan televizyon yöneticisi arasındaki ilişki rahatsız edici biçimde buna benzer. Başkalarının gülme tepkilerini neyin gülünç olduğuna dair kanıt saymaya o kadar alışmışızdır ki biz de gerçek şeyin özüne değil sesine tepki verecek hale getirilebiliriz. Yöneticiler kestirmelere olan düşkünlüğümüzü sömürür: onların kasetleri bizim kasetlerimizi çalıştırır; tık, vızz.",
+   "noktalar": [
+    "Anne hindi “cip-cip” sesine tepki verir",
+    "Ses çalan doldurulmuş kokarcaya bile annelik yapıldı",
+    "Hazır kahkaha = insan için “cip-cip”",
+    "Kısmi kanıta otomatik tepki: tık, vızz"
+   ]
+  },
+  {
+   "baslik": "Kâr için sosyal kanıt: bahşiş kavanozu, kilise sepeti, sahne arkası",
+   "metin": "Barmenler akşamın başında bahşiş kavanozlarına birkaç dolar koyarak önceki müşterilerin kâğıt para bıraktığı izlenimini yaratır; bu, barda kâğıt parayla bahşiş vermenin uygun davranış olduğunu düşündürür. Kilise görevlileri de aynı nedenle bağış sepetlerini önceden “tuzlar” ve gelir artar. Evanjelik vaizlerin, belirli bir anda öne çıkıp tanıklık edecek ve bağış yapacak şekilde prova ettirilmiş “sahte katılımcılar” yerleştirdiği bilinir. Billy Graham organizasyonuna sızan Arizona State Üniversitesi ekibine göre Graham şehre gelip davetini yaptığında, kendiliğinden bir kitlesel coşku izlenimi yaratmak için farklı aralıklarla öne çıkma talimatı almış altı bin kişilik bir ordu hazırda bekliyordu.",
+   "noktalar": [
+    "Bahşiş kavanozu önceden doldurulur",
+    "Bağış sepetleri önceden “tuzlanır”",
+    "Prova ettirilmiş sahte katılımcılar (ringers)",
+    "Graham organizasyonu: 6.000 kişilik hazır kitle"
+   ]
+  },
+  {
+   "baslik": "Reklamlar, telethonlar, diskolar ve satış eğitimi",
+   "metin": "Reklamcılar bir ürünün “en hızlı büyüyen” ya da “en çok satan” olduğunu söylemeyi sever; çünkü ürünün iyi olduğunu doğrudan kanıtlamak yerine pek çok kişinin öyle düşündüğünü söylemek yeterlidir. Hayır amaçlı telethonların yapımcıları, bağış sözü veren izleyicileri durmadan sıralamaya çok zaman ayırır; kararsızlara verilen mesaj açıktır: “Bak ne kadar çok insan bağış yapmaya karar verdi, doğrusu bu olmalı.” Disko çılgınlığının zirvesinde bazı kulüp sahipleri, içeride bolca yer varken dışarıda uzun kuyruklar oluşturarak kalitelerine dair görünür bir sosyal kanıt üretti. Satıcılara konuşmalarını ürünü satın almış kişilerin hikâyeleriyle süslemeleri öğretilir. Satış danışmanı Cavett Robert'ın tavsiyesi ilkeyi özetler: İnsanların yüzde 95'i taklitçi, yalnızca yüzde 5'i başlatıcı olduğundan, insanlar sunabileceğimiz kanıtlardan çok başkalarının davranışlarıyla ikna olur.",
+   "noktalar": [
+    "“En çok satan” = çok kişi beğeniyor mesajı",
+    "Telethon: bağış yapanların listesi okunur",
+    "Diskolar: içerisi boşken dışarıda kuyruk",
+    "Cavett Robert: %95 taklitçi, %5 başlatıcı"
+   ]
+  },
+  {
+   "baslik": "Bandura: köpek korkusunu izleyerek yenmek",
+   "metin": "Araştırmacılar da sosyal kanıta dayalı yöntemleri, bazen şaşırtıcı sonuçlarla kullandı. Psikolog Albert Bandura ve meslektaşları, fobileri olan insanların bu aşırı korkulardan çok basit bir yolla kurtulabileceğini gösterdi. Erken bir çalışmada köpekten çok korkan anaokulu çağındaki çocuklar, her gün yirmi dakika boyunca küçük bir çocuğun bir köpekle mutlu mutlu oynamasını izledi. Yalnızca dört gün sonra bu çocukların yüzde 67'si bir köpekle birlikte oyun parkına girip herkes odadan çıktığında bile orada kalarak köpeği sevmeye istekliydi. Bir ay sonra yeniden ölçüldüğünde iyileşmenin kaybolmadığı, hatta çocukların köpeklerle etkileşime her zamankinden daha istekli olduğu görüldü.",
+   "noktalar": [
+    "Günde 20 dakika, köpekle oynayan bir çocuğu izlemek",
+    "4 gün sonra çocukların %67'si köpekle oyun parkında kaldı",
+    "Bir ay sonra etki sürüyordu, hatta artmıştı",
+    "Model olmak, korkuyu azaltır"
+   ]
+  },
+  {
+   "baslik": "Filmle de olur ve çok kişi daha iyidir",
+   "metin": "Köpekten aşırı korkan çocuklarla yapılan ikinci bir çalışma önemli bir pratik bulgu ortaya koydu: Korkuyu azaltmak için başka bir çocuğun köpekle oynadığını canlı göstermek gerekmiyordu; film kesitleri de aynı etkiyi yarattı. En etkili kesitler ise tek bir çocuğu değil, köpekleriyle etkileşen çeşitli çocukları gösterenlerdi. Cialdini'ye göre bu, sosyal kanıt ilkesinin en iyi, kanıt pek çok başka insanın davranışıyla sunulduğunda işlediğini gösterir.",
+   "noktalar": [
+    "Canlı gösterim şart değil; film de işe yarar",
+    "Tek model yerine birçok model daha etkili",
+    "Sosyal kanıt, kanıt sayısı arttıkça güçlenir",
+    "Pratik: ölçeklenebilir terapi"
+   ]
+  },
+  {
+   "baslik": "O'Connor: çekingen çocuklar için 23 dakikalık film",
+   "metin": "Psikolog Robert O'Connor, akranlarının oyunlarının kıyısında tek başına duran, çok çekingen anaokulu çocuklarıyla çalıştı. Erken yaşta oluşan bu yalnızlık örüntüsünün yetişkinliğe kadar sürecek sosyal rahatsızlık yaratacağından endişeleniyordu. Bir anaokulu ortamında geçen on bir farklı sahneden oluşan bir film hazırladı: Her sahnede yalnız bir çocuk önce süren bir sosyal etkinliği izliyor, sonra etkinliğe katılıyor ve herkes bundan keyif alıyordu. Dört anaokulundan en içine kapanık çocukları seçip filmi gösterdi. Çocuklar hemen akranlarıyla normal çocuklar düzeyinde etkileşime girmeye başladı. Altı hafta sonra döndüğünde filmi izlemeyen çekingen çocuklar hâlâ yalnızdı; izleyenler ise okullarında sosyal etkinlikte en önde gelenler arasındaydı. Yazara göre bir kez izlenen yirmi üç dakikalık bir film, ömür boyu sürebilecek bir örüntüyü tersine çevirmeye yetmişti.",
+   "noktalar": [
+    "11 sahne: yalnız çocuk izler, sonra katılır, herkes mutlu",
+    "Dört anaokulundan en çekingen çocuklar",
+    "Hemen normal düzeyde etkileşim",
+    "6 hafta sonra: sosyal etkinlikte en öndeler",
+    "Tek gösterim, 23 dakika"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir şeyin “çok satan” ya da “en popüler” olarak sunulması, senin için doğru olduğu anlamına gelmez; kendi ihtiyacınla karşılaştır.",
+  "Bahşiş kavanozunda, bağış kutusunda ya da yorum bölümünde gördüğün kalabalığın önceden yerleştirilmiş olabileceğini hatırla.",
+  "Bir mekânın önündeki kuyruk kaliteyi gösterebilir ama yapay da olabilir; içerideki doluluğa ve gerçek yorumlara da bak.",
+  "Bir şeyi neden komik ya da iyi bulduğunu sorgula: Gerçekten mi, yoksa çevrendekiler öyle tepki verdiği için mi?",
+  "Etik ikna için: Bir ürünü ya da fikri gerçekten benimsemiş kişilerin deneyimlerini paylaşmak güçlü bir sosyal kanıttır; uydurma tanıklıklara asla başvurma.",
+  "Birinin bir korkuyu aşmasına yardım etmek istiyorsan, ona aynı korkuyu aşan başka insanların örneklerini göster; Bandura'nın yöntemi budur.",
+  "Tek bir başarı hikâyesi yerine farklı insanlardan birden fazla örnek göstermek ikna gücünü artırır.",
+  "Çekingen bir çocuğa ya da yeni bir çalışana, gruba katılıp keyif alan benzer kişileri göstermek, uzun nutuklardan daha etkili olabilir.",
+  "Kendi sosyal kaygın için: Senin gibi birinin bir sohbete katıldığını ve iyi karşılandığını izlemek cesaret verebilir; bu tür modelleri bilinçli ara.",
+  "Bir satıcı sürekli başka müşterilerin hikâyelerini anlatıyorsa, bunun bir satış tekniği olduğunu bil ve somut bilgileri ayrıca iste.",
+  "Telethon ya da kampanyada “binlerce kişi katıldı” mesajı kararını hızlandırıyorsa bir an dur ve amacın kendisini değerlendir.",
+  "Sosyal kanıtı tamamen reddetme; çoğu zaman işe yarar. Asıl beceri, kanıtın sahte ya da kısmi olduğu anları fark etmektir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Yeni açılmış bir restoranın önünden geçiyorsun. Kapıda uzun bir kuyruk var ama camdan bakınca içeride birçok boş masa görüyorsun.",
+   "soru": "Cialdini'nin anlattıklarına göre bu durumu nasıl yorumlamalısın?",
+   "secenekler": [
+    "Kuyruk, restoranın kesinlikle çok iyi olduğunu kanıtlar",
+    "Kuyruk yapay olabilir; başka bilgilere de bakmak gerekir",
+    "Boş masalar mutfağın yetersiz olduğunu kesin olarak gösterir",
+    "Uzun kuyruk olan yerlerden her zaman uzak durmak gerekir"
+   ],
+   "aciklama": "Disko çılgınlığında bazı kulüp sahipleri içeride yer varken dışarıda kuyruk oluşturarak kalite izlenimi yarattı. Kuyruk bilgi olabilir ama tek başına güvenilir bir kanıt değildir."
+  },
+  {
+   "durum": "Küçük bir kafe işletiyorsun ve müşterilerin bahşiş bırakmasını istiyorsun. Bir arkadaşın kavanozu sabah birkaç banknotla doldurmanı öneriyor.",
+   "soru": "Bu bölüm açısından en dürüst ve etkili yaklaşım hangisi?",
+   "secenekler": [
+    "Kavanozu sahte banknotlarla doldurup bunu gizlemek",
+    "Müşterilere bahşiş vermezlerse kaba olduklarını hissettirmek",
+    "Gerçek bahşişleri görünür tutup sahte izlenim yaratmamak",
+    "Bahşiş kavanozunu tamamen kaldırıp konuyu hiç açmamak"
+   ],
+   "aciklama": "Kitap, barmenlerin kavanozları önceden doldurduğunu ve bunun işe yaradığını anlatır. Ama gerçek bahşişleri görünür tutmak, aldatmadan aynı sosyal kanıtı sağlar."
+  },
+  {
+   "durum": "Yeğenin köpeklerden çok korkuyor ve parka gitmek istemiyor. Ailesi onu ikna etmek için ne yapacağını bilmiyor.",
+   "soru": "Bandura'nın çalışmalarına göre en etkili yaklaşım hangisi?",
+   "secenekler": [
+    "Ona köpeklerle mutlu oynayan çeşitli çocukların videolarını izletmek",
+    "Korkusunun saçma olduğunu söyleyip onu köpeğe dokunmaya zorlamak",
+    "Korkusu geçene kadar köpeklerden tamamen uzak tutmak",
+    "Köpeklerin tehlikeli olabileceğini anlatıp dikkatli olmasını söylemek"
+   ],
+   "aciklama": "Köpekle oynayan çocukları izleyen korkulu çocukların yüzde 67'si dört gün sonra köpekle oyun parkında kaldı; filmler de işe yaradı ve birden çok çocuğu gösteren filmler en etkilisiydi."
+  },
+  {
+   "durum": "Bir komedi gösterisini evde kayıttan izliyorsun. Arkadaki seyirci kahkahaları çok yüksek ve sen de kendini sık sık gülerken buluyorsun. Sonradan esprilerin aslında oldukça zayıf olduğunu düşünüyorsun.",
+   "soru": "Kitaba göre bu deneyimi en iyi açıklayan hangisi?",
+   "secenekler": [
+    "Espriler aslında çok iyiydi, sonradan yanlış hatırlıyorsun",
+    "Kahkaha sesi, zayıf esprilerde bile gülmeyi tetikledi",
+    "Kayıttan izlemek her zaman daha komik bir deneyimdir",
+    "Kahkaha sesleri yalnızca çocukları etkiler, yetişkinleri değil"
+   ],
+   "aciklama": "Araştırmalara göre hazır kahkaha izleyiciyi daha çok ve uzun güldürür ve malzemeyi daha komik bulmasını sağlar; bazı kanıtlara göre en çok kötü esprilerde etkilidir."
+  },
+  {
+   "durum": "Bir yazılım ürününü tanıtan web sayfası hazırlıyorsun. Ürünün gerçekten çok sayıda memnun kullanıcısı var.",
+   "soru": "Sosyal kanıt ilkesini etik biçimde kullanmanın yolu hangisi?",
+   "secenekler": [
+    "Gerçek olmayan yüzlerce olumlu yorum satın almak",
+    "Rakiplerin ürünleri hakkında olumsuz yorumlar yazdırmak",
+    "Ürünün en iyisi olduğunu kanıtsız tekrar tekrar söylemek",
+    "Gerçek kullanıcıların deneyimlerini paylaşmak"
+   ],
+   "aciklama": "Sosyal kanıt en çok çok sayıda farklı insanın davranışından geldiğinde işler. Gerçek kullanıcıların deneyimlerini paylaşmak hem etkili hem dürüsttür; sahte yorumlar ise kitabın uyardığı türden sahte kanıttır."
+  },
+  {
+   "durum": "Bir kreşte öğretmensin. Sınıfta oyunlara hiç katılmayan, kenarda tek başına duran bir çocuk var.",
+   "soru": "O'Connor'ın çalışmasından esinlenen en uygun adım hangisi?",
+   "secenekler": [
+    "Çocuğu her gün sınıfın önünde katılmaya zorlamak",
+    "Gruba katılıp keyif alan çocukların sahnelerini izletmek",
+    "Çocuğu tamamen kendi haline bırakıp beklemek",
+    "Ailesine çocuğun ciddi bir sorunu olduğunu söylemek"
+   ],
+   "aciklama": "O'Connor'ın filmi, yalnız çocukların etkinliklere katılıp keyif aldığı on bir sahne gösterdi; bir kez izleyen çekingen çocuklar hemen ve kalıcı biçimde daha sosyal hale geldi."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cialdini'nin ofisinde sorduğu kişiler hazır kahkaha hakkında ne düşünüyordu?",
+   "secenekler": [
+    "Çoğu onu eğlenceli buluyordu",
+    "Hepsi onu olumsuz değerlendirdi",
+    "Yarısı seviyor, yarısı sevmiyordu",
+    "Çoğu fark etmediğini söyledi"
+   ],
+   "aciklama": "Öğrenciler, tamirciler, profesörler ve hademe hazır kahkahayı aptalca, sahte ve bariz bulduklarını söyledi."
+  },
+  {
+   "soru": "Araştırmalara göre hazır kahkaha en çok hangi tür malzemede etkilidir?",
+   "secenekler": [
+    "Kötü esprilerde",
+    "Çok iyi esprilerde",
+    "Siyasi hicivlerde",
+    "Çocuk programlarında"
+   ],
+   "aciklama": "Bazı kanıtlar hazır kahkahanın en çok zayıf esprilerde işe yaradığını gösteriyor."
+  },
+  {
+   "soru": "Sosyal kanıt ilkesi neyi söyler?",
+   "secenekler": [
+    "Doğruyu başkalarına bakarak belirleriz",
+    "Uzman görüşü her zaman çoğunluktan üstündür",
+    "İnsanlar kendine benzemeyenleri taklit eder",
+    "Az bulunan şeyler daha değerli görünür"
+   ],
+   "aciklama": "Neyin doğru olduğuna karar vermenin yollarından biri, başkalarının neyi doğru bulduğunu öğrenmektir."
+  },
+  {
+   "soru": "Kitaba göre sosyal kanıt ilkesinin hem en büyük gücü hem de en büyük zayıflığı nedir?",
+   "secenekler": [
+    "Yalnızca uzman kişilerde işe yaraması",
+    "Doğrudan duygulara hitap etmesi",
+    "Her seferinde uzun düşünme gerektirmesi",
+    "Çoğunluğun genelde haklı olması"
+   ],
+   "aciklama": "Çok kişi bir şeyi yapıyorsa genelde doğrusu odur; bu kullanışlı kestirme aynı zamanda fırsatçılara açık kapı bırakır."
+  },
+  {
+   "soru": "Hindi-kokarca örneği hazır kahkahayla nasıl ilişkilendirilir?",
+   "secenekler": [
+    "İkisinde de hayvanlar kullanılır",
+    "Kısmi bir ses, gerçeğin yerine geçer",
+    "İkisinde de tepki hiç öğrenilmemiştir",
+    "İkisinde de tepki yalnızca bir kez oluşur"
+   ],
+   "aciklama": "Anne hindi “cip-cip” sesine tepki verir; biz de gerçek seyircinin yokluğunda bile kaydedilmiş kahkaha sesine tepki veririz."
+  },
+  {
+   "soru": "Barmenler akşamın başında bahşiş kavanozlarına neden birkaç dolar koyar?",
+   "secenekler": [
+    "Gün içinde bozuk para ihtiyacını karşılamak için",
+    "Kâğıt para bahşişi olağan göstermek için",
+    "Kavanozun boş görünüp çalınmaması için",
+    "Patronlarına ne kadar kazandıklarını göstermek için"
+   ],
+   "aciklama": "Önceki müşterilerin kâğıt para bıraktığı izlenimi, bunun uygun davranış olduğunu düşündürür."
+  },
+  {
+   "soru": "Arizona State ekibine göre Billy Graham'ın davetinde kaç kişilik hazır bir kitle bekliyordu?",
+   "secenekler": [
+    "Altı bin",
+    "Altı yüz",
+    "Yaklaşık bin",
+    "On bin"
+   ],
+   "aciklama": "Kendiliğinden bir kitlesel coşku izlenimi yaratmak için farklı aralıklarla öne çıkma talimatı almış altı bin kişilik bir ordu bekliyordu."
+  },
+  {
+   "soru": "Reklamcılar bir ürünün “en çok satan” olduğunu söylemeyi neden sever?",
+   "secenekler": [
+    "Yasal olarak bunu söylemek zorunlu olduğu için",
+    "Ürünün fiyatını rahatça yükseltebildikleri için",
+    "Rakipleri dolaylı olarak kötülemiş oldukları için",
+    "Ürünün iyi olduğunu kanıtlamaları gerekmediği için"
+   ],
+   "aciklama": "Ürünün iyi olduğunu doğrudan kanıtlamak yerine pek çok kişinin öyle düşündüğünü söylemek yeterli kanıt gibi görünür."
+  },
+  {
+   "soru": "Disko çılgınlığında bazı kulüp sahipleri sosyal kanıt üretmek için ne yaptı?",
+   "secenekler": [
+    "Ünlüleri her gece ücretsiz içeri aldı",
+    "İçerisi boşken dışarıda kuyruk yaptı",
+    "Giriş ücretini birden çok yükseltti",
+    "Kapıda sahte basın mensupları bekletti"
+   ],
+   "aciklama": "İçeride bolca yer varken dışarıda uzun kuyruklar oluşturarak kalitelerine dair görünür bir kanıt ürettiler."
+  },
+  {
+   "soru": "Cavett Robert'a göre insanların yüzde kaçı taklitçidir?",
+   "secenekler": [
+    "Yaklaşık yüzde 50",
+    "Yüzde 75",
+    "Yüzde 95",
+    "Yüzde 5"
+   ],
+   "aciklama": "Robert'a göre insanların yüzde 95'i taklitçi, yalnızca yüzde 5'i başlatıcıdır."
+  },
+  {
+   "soru": "Bandura'nın erken çalışmasında köpekten korkan çocuklar her gün ne kadar süre model izledi?",
+   "secenekler": [
+    "Beş dakika kadar",
+    "Yirmi dakika",
+    "Bir saat",
+    "İki saat"
+   ],
+   "aciklama": "Çocuklar her gün yirmi dakika boyunca küçük bir çocuğun köpekle mutlu mutlu oynamasını izledi."
+  },
+  {
+   "soru": "Bandura'nın çalışmasında dört gün sonra çocukların yüzde kaçı köpekle oyun parkına girmeye istekliydi?",
+   "secenekler": [
+    "Yüzde 33",
+    "Yaklaşık yüzde 50",
+    "Yüzde 67",
+    "Yüzde 90"
+   ],
+   "aciklama": "Yalnızca dört gün sonra çocukların yüzde 67'si köpekle oyun parkına girip herkes çıktığında bile orada kalmaya istekliydi."
+  },
+  {
+   "soru": "Bandura'nın çalışmasında bir ay sonraki ölçüm ne gösterdi?",
+   "secenekler": [
+    "Çocuklar köpeklere daha da istekliydi",
+    "Korkular tamamen geri dönmüştü",
+    "Etki yarı yarıya azalmıştı",
+    "Ölçüm hiç yapılamadı"
+   ],
+   "aciklama": "İyileşme kaybolmamış, çocuklar köpeklerle etkileşime her zamankinden daha istekli hale gelmişti."
+  },
+  {
+   "soru": "Köpek korkusu üzerine ikinci çalışmada en etkili film kesitleri hangileriydi?",
+   "secenekler": [
+    "Tek bir çocuğu gösterenler",
+    "Birçok çocuğu gösterenler",
+    "Yetişkin bir eğitmeni gösterenler",
+    "Yalnızca köpekleri gösterenler"
+   ],
+   "aciklama": "Tek bir çocuk yerine köpekleriyle etkileşen çeşitli çocukları gösteren kesitler en etkiliydi; sosyal kanıt çok kişiden geldiğinde güçlenir."
+  },
+  {
+   "soru": "O'Connor'ın filmi kaç sahneden oluşuyordu?",
+   "secenekler": [
+    "Beş",
+    "Yedi",
+    "On bir",
+    "Yirmi üç"
+   ],
+   "aciklama": "Film, her biri yalnız bir çocuğun etkinliğe katılmasını gösteren on bir sahneden oluşuyordu; toplam süresi yirmi üç dakikaydı."
+  },
+  {
+   "soru": "O'Connor altı hafta sonra döndüğünde filmi izleyen çekingen çocuklar hakkında ne buldu?",
+   "secenekler": [
+    "Eski yalnızlıklarına geri dönmüşlerdi",
+    "Okullarında sosyal etkinlikte en öndeydiler",
+    "Yalnızca öğretmenleriyle konuşuyorlardı",
+    "Diğer çekingen çocuklarla aynı düzeydeydiler"
+   ],
+   "aciklama": "Filmi izlemeyen çekingen çocuklar hâlâ yalnızken izleyenler okullarında sosyal etkinlikte en önde gelenler arasındaydı."
+  },
+  {
+   "soru": "Cialdini'ye göre hazır kahkaha konusunda asıl “aptallık” nedir?",
+   "secenekler": [
+    "Başkalarının kahkahasına hiç bakmamak",
+    "Komedi izlemeyi sevmek",
+    "Açıkça sahte kahkahaya da tepki vermek",
+    "Kahkaha efektlerine karşı yasal mücadele etmek"
+   ],
+   "aciklama": "Başkalarının kahkahasına bakmak ilkeye uygundur; aptallık, bunu açıkça sahte bir kahkahaya da otomatik olarak yapmamızdır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sosyal kanıt ilkesi (social proof)",
+   "arka": "Neyin doğru olduğuna karar verirken başkalarının neyi doğru bulduğuna bakarız; özellikle doğru davranış konusunda."
+  },
+  {
+   "on": "Hazır kahkahanın etkisi",
+   "arka": "Daha uzun ve sık güldürür, malzemeyi daha komik gösterir; en çok kötü esprilerde etkilidir."
+  },
+  {
+   "on": "İlkenin gücü ve zayıflığı",
+   "arka": "Çoğunluk genelde haklıdır (güç); bu kestirme sahte kanıtla kolayca kandırılabilir (zayıflık)."
+  },
+  {
+   "on": "Asıl aptallık",
+   "arka": "Başkalarının tepkisine bakmak değil, açıkça sahte bir tepkiye bile otomatik tepki vermek."
+  },
+  {
+   "on": "Hindi ve kokarca",
+   "arka": "Anne hindi “cip-cip” sesi çalan doldurulmuş kokarcaya annelik yaptı; hazır kahkaha bizim “cip-cip”imiz."
+  },
+  {
+   "on": "Bahşiş kavanozunu tuzlamak",
+   "arka": "Barmenler akşam başında birkaç dolar koyar; kâğıt parayla bahşişin olağan olduğu izlenimi doğar."
+  },
+  {
+   "on": "Sahte katılımcılar (ringers)",
+   "arka": "Vaazlarda belirli anda öne çıkıp tanıklık ve bağış yapmak üzere prova ettirilmiş kişiler."
+  },
+  {
+   "on": "Billy Graham organizasyonu",
+   "arka": "Arizona State ekibine göre kendiliğinden coşku izlenimi için 6.000 kişilik hazır bir kitle bekliyordu."
+  },
+  {
+   "on": "“En hızlı büyüyen / en çok satan”",
+   "arka": "Ürünün iyiliğini kanıtlamak yerine çok kişinin beğendiğini söyleyen reklam dili."
+  },
+  {
+   "on": "Telethonlarda isim okumak",
+   "arka": "Kararsızlara mesaj: “Bak ne kadar çok kişi bağış yaptı, doğrusu bu olmalı.”"
+  },
+  {
+   "on": "Disko kuyrukları",
+   "arka": "İçeride yer varken dışarıda kuyruk oluşturarak kalite izlenimi yaratmak."
+  },
+  {
+   "on": "Cavett Robert'ın sözü",
+   "arka": "İnsanların %95'i taklitçi, %5'i başlatıcı; insanlar kanıttan çok başkalarının davranışıyla ikna olur."
+  },
+  {
+   "on": "Bandura — köpek korkusu",
+   "arka": "Günde 20 dakika köpekle oynayan çocuğu izleyen korkulu çocukların %67'si 4 gün sonra köpekle oyun parkında kaldı."
+  },
+  {
+   "on": "Bandura — bir ay sonra",
+   "arka": "İyileşme sürüyordu; çocuklar köpeklerle her zamankinden istekliydi."
+  },
+  {
+   "on": "Film kesitleri bulgusu",
+   "arka": "Canlı model şart değil; birden çok çocuğu gösteren kesitler en etkiliydi."
+  },
+  {
+   "on": "O'Connor'ın filmi",
+   "arka": "11 sahne, 23 dakika: yalnız çocuk izler, katılır, herkes keyif alır. Dört anaokulunun en çekingen çocuklarına gösterildi."
+  },
+  {
+   "on": "O'Connor — sonuç",
+   "arka": "Hemen normal düzeyde etkileşim; 6 hafta sonra izleyenler sosyal etkinlikte en öndeydi, izlemeyenler hâlâ yalnızdı."
+  }
+ ],
+ "gorsel_sorular": []
+}

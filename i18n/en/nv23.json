@@ -1,0 +1,573 @@
+{
+ "id": "nv23",
+ "kitap": "voss",
+ "bolum": "Chapter 7 — Create the Illusion of Control",
+ "baslik": "Calibrated Questions and the Illusion of Control",
+ "alt": "Getting the other side to find your solution with questions that start with “How” and “What”",
+ "ozet": "The Dos Palmas disaster in the Philippines taught the FBI that negotiation is not about defeating the other side but about persuading them and getting them to propose the solution themselves. In this module you learn how calibrated (open-ended) questions are built, the danger of the question “why,” a list of questions that works in almost any negotiation, a step-by-step collection script, and why no technique works unless you manage your own emotions.",
+ "dersler": [
+  {
+   "baslik": "Dos Palmas: the greatest failure, and a new tool",
+   "metin": "In May 2001 the Abu Sayyaf group kidnapped twenty hostages from the Dos Palmas resort in the Philippines, among them three Americans: the missionary couple Martin and Gracia Burnham, and Guillermo Sobero. The newly elected president, Arroyo, immediately declared “all-out war”; a turf war between the army and the marines, botched raids and rivalry among American agencies made things even worse. When Voss arrived in the area, the military was pouring bullets and rockets into the hospital where the kidnappers were holed up; it is impossible to build a dialogue in the middle of a firefight. That night the kidnappers slipped away with the hostages. Then Sabaya announced that he would behead “one of the whites”; despite a radio negotiation with the government, the atmosphere of distrust and lies could not be repaired, and Sobero was killed. The crisis, which ended in gunfire in June 2002, was the greatest failure of Voss's professional life. But this failure taught the FBI a lasting lesson: negotiation is not about defeating but persuading, not crushing the other side but bringing them over to your side; the real success is when the other side proposes your solution themselves. The tool for this is the calibrated, or open-ended, question. It is as simple as removing the hostility from the statement “You can't leave” and turning it into a question: “What do you hope to achieve by going?”",
+   "noktalar": [
+    "Dos Palmas: Voss's greatest professional failure",
+    "You can't negotiate in a firefight",
+    "The lesson: negotiation is persuasion, not defeat",
+    "The other side should propose your solution themselves",
+    "Calibrated question: “You can't leave” → “What do you hope to achieve by going?”"
+   ]
+  },
+  {
+   "baslik": "There is always a team on the other side (There is always a team on the other side)",
+   "metin": "After 9/11, Abu Sayyaf was linked to al-Qaeda, and a video shot by a journalist showing the emaciated Burnhams shook the United States; the case became a national priority. But according to Voss, all the support in the world won't work if the other side's team is dysfunctional: if your negotiation efforts don't reach past your counterpart into the team behind him, you have a “hope”-based deal, and hope is not a strategy. The kidnappers had changed negotiators; Voss's boss Gary Noesner had pointed out earlier that a change of negotiators by the other side almost always signals that they intend to take a harder line. Sabaya, who had not been accounted for, was the one who broke the deal. A donor provided $300,000, and the new negotiator agreed to a release; but Sabaya, who physically held the hostages, refused to let them go when his own secret side deal fell through. The embarrassed negotiator claimed the payment was $600 short. With no foundation of trust and cooperation, the $300,000 was gone. Two months later, in a botched “rescue” raid, Martin Burnham was killed by friendly fire, hit three times in the chest, and the Filipino nurse Ediborah Yap also lost her life; Sabaya escaped.",
+   "noktalar": [
+    "If you don't influence the team behind your counterpart, the deal rests on “hope”",
+    "Hope is not a strategy",
+    "A change of negotiators usually means a harder line (Noesner)",
+    "Someone not accounted for can break the deal (Sabaya)",
+    "The $300,000 ransom and the “$600 short” excuse"
+   ]
+  },
+  {
+   "baslik": "Avoid a showdown: the fear of reciprocity and proof-of-life questions (Avoid a showdown)",
+   "metin": "Reviewing the files after returning home, Voss found something shocking: Martin Burnham had spoken to someone on the phone. A man working for a corrupt Filipino politician, running a parallel negotiation to embarrass Arroyo, had been able to talk with Martin on the phone, for free. The FBI's one-dimensional mindset was “if I ask for something, I have to give something in return”; because they were sure the Burnhams were alive, they hadn't even asked for proof of life, since they were afraid of going into debt. With kidnappers, an accusation of bad faith can get people killed. They hadn't asked to speak directly with the hostage either, because they feared a “no” and the embarrassment that would come with it. Voss realized that this was not communication but verbal flexing: everything was a showdown. The proof-of-life questions of the time (“What's the name of Martin's first dog?”) were also problematic: they revealed that the police were coaching the family, they put the kidnappers on edge, they required no effort from the other side and they provided no tactical information. Worst of all, because the other side knew it was giving something, they triggered an expectation of reciprocity. Every well-conducted negotiation is an information-gathering process that gets the other side invested in an outcome that serves you.",
+   "noktalar": [
+    "The corrupt politician had talked to Martin for free",
+    "The give-and-take mindset: asking = going into debt",
+    "Fear and pride locked up communication",
+    "Verbal flexing is not communication",
+    "Classic proof-of-life questions are easy, uninformative and create debt",
+    "The goal: communication without triggering reciprocity"
+   ]
+  },
+  {
+   "baslik": "Suspend unbelief: the “How do I know?” question in Pittsburgh (Suspend unbelief)",
+   "metin": "In FBI Pittsburgh, a drug dealer had kidnapped another dealer's girlfriend, and the victimized dealer had asked the FBI for help. Not yet coached on the “correct” proof-of-life question, the man suddenly blurted out in the middle of the conversation: “Hey, dog, how do I know she's all right?” The kidnapper went silent for ten seconds, then said in a much softer tone, “Well, I'll put her on the phone.” For Voss this was a moment of epiphany: it was not a closed question with a single right answer but an open-ended, calibrated question that forced the other side to stop and think about how to solve the problem. A “How” question draws people in, because it asks for help. What's more, the man owed the kidnapper nothing; the kidnapper believed the idea was his own and that he was in control. In his book Split-Second Persuasion, the psychologist Kevin Dutton defines “unbelief” as active resistance to what the other side is saying; negotiations usually start from there. The persuader's job is not to get people believing but just to stop them unbelieving. As the saying goes, the best way to ride a horse is in the direction in which it is going.",
+   "noktalar": [
+    "“How do I know she's all right?” → “I'll put her on the phone”",
+    "A calibrated question forces the other side to think about a solution",
+    "“How” draws people in because it asks for help",
+    "The illusion of control: the other side thinks the idea is theirs",
+    "Dutton: unbelief = active resistance",
+    "The aim is not to make them believe but to stop the unbelief"
+   ]
+  },
+  {
+   "baslik": "The patient who wants to leave, and the best question in a store",
+   "metin": "In a New York Times article written by a medical student, a patient whose biopsy results have been delayed for days has pulled out his IV, packed his bag and is about to leave. A senior doctor arrives; he calmly offers a glass of water, asks whether they can talk for a minute, says he understands why the patient is angry and promises to call the lab. But the move that really suspends unbelief is a calibrated question: he asks why leaving is so important to him. When the patient says he has things he needs to take care of, the doctor offers to connect him with services that can help with them, and the patient decides on his own to stay. The showdown between “I'm going to leave” and “You can't leave” turns into the patient solving his own problem in the way the doctor wanted. As the Washington Post editor Robert Estabrook said, “He who has learned to disagree without being disagreeable has discovered the most valuable secret of negotiation.” The same technique works on price: in a store, instead of saying what you need, describe what you are looking for and ask for suggestions; once you have chosen, say the price is a bit beyond your budget and ask one of the best calibrated questions of all time: “How am I supposed to do that?” What is critical here is that you are genuinely asking for help, and that your voice reflects it.",
+   "noktalar": [
+    "The doctor first acknowledged, then asked a calibrated question",
+    "The patient solved his own problem the way the doctor wanted",
+    "Estabrook: disagreeing without being disagreeable is the most valuable secret",
+    "In a store: describe what you're looking for, ask for suggestions",
+    "“How am I supposed to do that?” in the tone of a genuine request for help",
+    "Turn the showdown into joint problem-solving"
+   ]
+  },
+  {
+   "baslik": "Calibrate your questions: the PR consultant who couldn't collect (Calibrate your questions)",
+   "metin": "A client of Voss's owned a small firm providing public relations services to a large company. The company wasn't paying her invoices and kept stringing her along with promises of lots of work. Voss suggested she summarize the situation and ask, “How am I supposed to do that?” The client was horrified: “If they say I have to, I'm trapped!” She also heard the question as meaning “You're cheating me and it has to stop,” and feared she would be fired. Voss explained that this implication existed in her own mind, and that as long as she stayed calm and avoided any tone of accusation or threat, the other side would hear the question as a problem to be solved. A few days later, when the company asked for new work, she summoned her courage, summarized the situation and asked. The answer: “You're right, you can't and I apologize.” The company had internal problems; she was given a new accounting contact and paid within forty-eight hours. Like softening words such as “perhaps,” “I think” and “it seems,” a calibrated question takes the aggression out of a harsh statement. Because it is open to interpretation, it isn't off-putting; unlike statements, it offers no target to attack, and it teaches the other side what the problem is instead of telling them. But it isn't random: you decide which direction the conversation should go and adjust the question to it, like a gun sight.",
+   "noktalar": [
+    "The PR consultant: “How am I supposed to do that?” → payment within 48 hours",
+    "The feared implication is in the asker's mind; a calm tone is decisive",
+    "A calibrated question offers no target for attack",
+    "It doesn't state the problem; it teaches the other side the problem",
+    "It has a direction: it is adjusted like a gun sight"
+   ]
+  },
+  {
+   "baslik": "The rules of calibrated questions: “What,” “How” and the dangerous “Why”",
+   "metin": "Calibrated questions avoid closed structures that get a yes-or-no answer, the verbs like can, is, are, do and does. Instead they begin with the so-called reporter's questions: who, what, when, where, why and how; these encourage the other side to think and to talk expansively. Voss narrows the list even further: it is best to start with “what,” “how” and sometimes “why.” “Who,” “when” and “where” often just get someone to share a fact without thinking. “Why,” whatever language it is translated into, is accusatory and can backfire. Its only successful use is when the defensiveness it creates supports the change you want them to see: “Why would you ever change from the way you've always done things and try my approach?” or “Why would your company ever change from your long-standing vendor and choose our company?” Here too, a respectful and deferential tone is critical; otherwise, treat “why” like a burner on a hot stove: don't touch it. With just two words you can calibrate almost any question: “Does this look like something you would like?” → “How does this look to you?” or “What about this works for you?”; you can even ask, “What about this doesn't work for you?” Even “Why did you do it?” loses its emotion and accusation when it becomes “What caused you to do it?”",
+   "noktalar": [
+    "Avoid closed structures that produce yes or no (can, is, are, do, does)",
+    "The best openers: “What” and “How”",
+    "“Who, when, where” get information without thought",
+    "“Why” is accusatory in every language; like a hot stove",
+    "Exception: “why” questions where the defensiveness works in your favor",
+    "“Why did you do it?” → “What caused you to do it?”"
+   ]
+  },
+  {
+   "baslik": "Calibrated questions that work in almost any negotiation",
+   "metin": "You should use calibrated questions early and often. One question that works at the beginning of nearly every negotiation is: “What is the biggest challenge you face?” It gives the other side the chance to teach you something about themselves; all negotiation is an information-gathering process. The other questions Voss uses in almost every negotiation, depending on the situation, are in the points below. The implication of any well-designed calibrated question is that you want what the other side wants, but you need their intelligence to overcome the problem. This especially appeals to very aggressive or egotistical counterparts. You have implicitly asked for help, triggering goodwill and less defensiveness, and your formerly recalcitrant counterpart starts spending their mental and emotional resources on overcoming your challenges. It is the first step in the other side internalizing your way, and the obstacles in it, as their own, and it guides them toward designing a solution: your solution.",
+   "noktalar": [
+    "What about this is important to you?",
+    "How can I help to make this better for us?",
+    "How would you like me to proceed? / What is it that brought us into this situation?",
+    "How can we solve this problem?",
+    "What's the objective? / What are we trying to accomplish here?",
+    "How am I supposed to do that?"
+   ]
+  },
+  {
+   "baslik": "The illusion of control: the Harvard program and the steeple",
+   "metin": "As the doctor's persuasion of the patient showed, the key to getting people to see things your way is not to confront them on their ideas (“You can't leave”) but to acknowledge their ideas openly (“I understand why you're pissed off”) and then guide them toward solving the problem (“What do you hope to accomplish by leaving?”). Calibrated questions make the other side feel they are in charge, but you are the one framing the conversation; the other side doesn't even realize how constrained they are by your questions. Voss had negotiated with one of his FBI bosses to attend an executive program at Harvard. The boss had approved the expense, but the day before the trip he called Voss into his office and began questioning whether the trip was necessary. Voss knew he simply wanted to show that he was the boss. After they had talked for a while, he asked: “When you originally approved this trip, what did you have in mind?” The boss relaxed, sat back in his chair and brought his fingertips together in a steeple, a body language that generally means the person feels superior and in charge. “Listen,” he said, “just make sure you brief everyone when you get back.” The question, which acknowledged his power and nudged him toward explaining himself, got Voss exactly what he wanted.",
+   "noktalar": [
+    "Acknowledge the idea, then guide toward a solution",
+    "The other side thinks they are in charge; you draw the frame",
+    "“When you originally approved this trip, what did you have in mind?”",
+    "The steeple: a sense of superiority and control",
+    "A question that acknowledges power dissolves resistance"
+   ]
+  },
+  {
+   "baslik": "How not to get paid: an eight-step collection script",
+   "metin": "The client of a freelance marketing strategist had appointed a new CEO: someone who cut costs by outsourcing everything and didn't like being questioned, especially by a woman. A passive-aggressive struggle started on the conference calls; the strategist sent her invoice of about $7,000 for her last piece of work and politely said the relationship wasn't working. The CEO said the invoice was too high, that he would pay half, and then stopped taking her calls. Together with Voss she prepared a script that acknowledged her mistake and recognized the CEO's power but directed his energy toward solving her problem (the steps are below). According to Voss, scripts like this have a 90 percent success rate, but only if the negotiator stays calm and rational. The first step, the magic email, worked better than expected, and the CEO called within ten minutes. But as soon as she heard his patronizing voice, the strategist's anger flared; her only desire became to show him he was wrong and impose her will. The conversation became a showdown, and in the end she didn't even get half.",
+   "noktalar": [
+    "1) A “No”-oriented email: “Have you given up on settling this amicably?” 2) A statement that invites “That's right”: “It seems that you feel my bill is not justified.”",
+    "3) A calibrated question: “How does this bill violate our agreement?” 4) “No”-oriented questions: “Are you saying I misled you?” / “Are you saying I didn't do as you asked?” / “Are you saying I reneged on our agreement?” / “Are you saying I failed you?”",
+    "5) Label or mirror unacceptable answers: “It seems like you feel my work was subpar.” / “… my work was subpar?” 6) To any offer short of full payment: “How am I supposed to accept that?”",
+    "7) If it still doesn't work, a label that honors his power: you seem like someone who takes pride in the way he does business, expands the pie and makes the ship run efficiently.",
+    "8) A long pause and one last “No” question: “Do you want to be known as someone who doesn't fulfill agreements?”",
+    "Success rate of 90 percent, but only if you stay calm; the strategist who got angry didn't even get half"
+   ]
+  },
+  {
+   "baslik": "Manage your emotions: bite your tongue, don't counterattack",
+   "metin": "The first thing Voss talks about when training new negotiators is self-control: if you can't control your own emotions, how will you influence anyone else's? The most basic rule is to bite your tongue: stay away from knee-jerk, passionate reactions; pause, think, let the passion dissipate. This helps you collect your thoughts and lowers the chance of saying more than you want to. According to the author, Japanese businesspeople negotiating with foreigners use a translator even when they understand the other side perfectly, because the translator gives them time to step back and frame their response. The second rule: when you are verbally assaulted, don't counterattack; instead, disarm the other side with a calibrated question. When people feel they are not in control, they adopt what psychologists call a hostage mentality: they become extremely defensive or lash out. Neurologically, the fight-or-flight mechanism of the reptilian brain or the emotions of the limbic system overwhelm the rational neocortex. So you have to train your neocortex to override the emotions of the other two brains, and reduce the hostage mentality in the other side with a question or an apology (“You're right. That was a bit harsh.”). According to Voss, if you could hook an armed kidnapper surrounded by police up to a cardiac monitor, every calibrated question and apology would lower his heart rate a little.",
+   "noktalar": [
+    "Without self-control, no technique works",
+    "Bite your tongue: pause, think, wait for the anger to dissipate",
+    "Japanese businesspeople: the translator = time to think",
+    "Answer an attack not with an attack but with a calibrated question",
+    "Hostage mentality: feeling out of control produces defensiveness or attack",
+    "Questions and apologies lower the other side's heart rate"
+   ]
+  },
+  {
+   "baslik": "Chapter 7 key lessons (Key Lessons)",
+   "metin": "Voss closes the chapter with a question: who has control in a conversation, the listener or the talker? The answer: the listener. Because while the talker is revealing information, a well-trained listener is directing the conversation toward his own goals and harnessing the talker's energy for his own ends. That is why the skills in this chapter are the listener's tools; they are not for strong-arming the other side into submission but for using their power to reach your objective. Voss calls this “listener's judo.” The chapter's seven key lessons are below.",
+   "noktalar": [
+    "Don't force the other side to admit you are right; aggressive confrontation is the enemy of constructive negotiation",
+    "Avoid questions answered with “Yes” or tiny pieces of information; they require little thought and create an expectation of reciprocity",
+    "Ask calibrated questions starting with “How” or “What”; the implicit request for help gives an illusion of control and gets them talking at length",
+    "Don't start with “Why” unless you want the other side to defend a goal that serves you; “Why” is always an accusation, in any language",
+    "Calibrate your questions to point the other side toward solving your problem",
+    "Bite your tongue: when attacked, pause, don't react with anger, ask a calibrated question",
+    "There is always a team on the other side; if you are not influencing those behind the table, you are vulnerable"
+   ]
+  }
+ ],
+ "puf": [
+  "When you are about to tell someone “You can't do that,” turn the sentence into the question “What do you hope to achieve by doing that?”",
+  "If the other side has changed negotiators, prepare for a harder stance and find out whom the new person answers to.",
+  "When asking for something, use a “How” question instead of a yes-or-no one; that way you get information without going into debt.",
+  "If the price is beyond your budget, ask the seller, in a calm tone of genuinely asking for help, “How am I supposed to do that?”",
+  "With an unpaid invoice, first summarize the situation, then ask without accusing, “How am I supposed to do that?”",
+  "When a “Why” question comes to mind, turn it into “What caused…?” or “How did… happen?”",
+  "At the start of meetings, ask “What is the biggest challenge you face?” and listen carefully to the answer.",
+  "Ask a manager who is flexing their power a question that acknowledges that power: “When you approved this, what did you have in mind?”",
+  "Send someone who isn't answering a short email that invites a “no,” such as “Have you given up on settling this amicably?”",
+  "Before getting on the phone, think about what will trigger your anger; your script only works if you stay calm.",
+  "When you are verbally attacked, don't answer right away; take a breath and respond with a calibrated question.",
+  "In a tense conversation, a short apology (“You're right. That was a bit harsh.”) lowers the other side's defenses.",
+  "Remember that the listener has control in a conversation; tell less, ask more."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Your younger sibling wants to go out of town with friends at night; you think it's risky.",
+   "soru": "Which sentence best fits the calibrated question approach?",
+   "secenekler": [
+    "“No, you can't go; setting off at this hour is irresponsible.”",
+    "“Do you really have to go? Would you please think about it again?”",
+    "“What do you hope to achieve by going tonight?”",
+    "“Why are you always planning things like this every weekend?”"
+   ],
+   "aciklama": "The book's transformation “You can't leave” → “What do you hope to achieve by going?” removes the hostility and leads the other person to think about their own decision. “Why” is accusatory, and a yes-or-no question doesn't make anyone think."
+  },
+  {
+   "durum": "In a store, the jacket you like costs a little more than your budget. The salesperson is attentive and friendly.",
+   "soru": "According to the chapter, what is the most effective move?",
+   "secenekler": [
+    "“This price is too high; give me twenty percent off and I'll buy it right now.”",
+    "“The store across the street has it cheaper; will you match it?”",
+    "Asking “Is there a discount?” and deciding based on the answer",
+    "Asking for help: “It's over my budget; how am I supposed to do that?”"
+   ],
+   "aciklama": "Instead of a hard offer, Voss recommends saying in the store that the price is beyond your budget and asking, in a tone of asking for help, “How am I supposed to do that?”; the salesperson feels in control."
+  },
+  {
+   "durum": "A client hasn't paid you for three months but keeps asking for new work. A new request email has arrived.",
+   "soru": "According to the PR consultant and Kelly examples in the book, what should you do?",
+   "secenekler": [
+    "Firmly refuse the work and send a formal notice through a lawyer",
+    "Do the new work and leave the payment issue until next month",
+    "Calmly summarize the situation and ask, “How am I supposed to do that?”",
+    "Set a firm date: “If you don't pay, I'll stop working”"
+   ],
+   "aciklama": "A calibrated question asked in a calm tone pushes the other side to see the problem without being accused; in the book's example, payment came within 48 hours."
+  },
+  {
+   "durum": "You want to understand why a business partner delayed the project.",
+   "soru": "Which one asks for the same information without falling into the “why” trap?",
+   "secenekler": [
+    "“What caused the delay?”",
+    "“Why did you delay it again? Could you please explain?”",
+    "“Is this delay your fault or your team's?”",
+    "“Are you aware that you delayed it? Have you even thought about it?”"
+   ],
+   "aciklama": "The book recommends calibrating “Why did you do it?” into “What caused you to do it?”; the accusation and emotion are reduced."
+  },
+  {
+   "durum": "You are trying to win over as a client a firm that has worked with a rival supplier for a long time.",
+   "soru": "Which question fits the chapter's single “why” exception?",
+   "secenekler": [
+    "“Why are you still working with that expensive supplier?”",
+    "“Why have you never tried us before? I'm honestly curious; could you tell me?”",
+    "“Why do you make such conservative decisions?”",
+    "“Why would your company ever change from your long-standing vendor and choose our company?”"
+   ],
+   "aciklama": "“Why” only works when the defensiveness it creates supports the change you want them to see; the other side ends up defending the reasons for choosing you."
+  },
+  {
+   "durum": "Your manager, who had already approved a training course, has started questioning it on the last day; he seems to want to show you who's boss.",
+   "soru": "Based on Voss's Harvard example, which question is most appropriate?",
+   "secenekler": [
+    "“You already approved this; why are you backing down now?”",
+    "“When you originally approved this training, what did you have in mind?”",
+    "“Could you tell me what I need to do to attend the training?”",
+    "“Would it be all right if I checked with HR and got back to you?”"
+   ],
+   "aciklama": "This question, which acknowledges his power and leads him to explain himself, gives an illusion of control; Voss's boss relaxed and only asked him to brief everyone when he got back."
+  },
+  {
+   "durum": "You are about to write the first email about your unpaid invoice to a client who hasn't replied for weeks.",
+   "soru": "Which email fits the first step of the eight-step script?",
+   "secenekler": [
+    "“Your invoice is overdue; please pay by Friday at the latest.”",
+    "“Have you given up on settling this amicably?”",
+    "“Did you receive the invoice? Could you confirm the payment date?”",
+    "“I put a lot of effort into this, and I don't think I deserve this.”"
+   ],
+   "aciklama": "The script restarts contact with a question that invites a “no”; in the book's example, the CEO called within ten minutes."
+  },
+  {
+   "durum": "A waiter refuses to admit a mistake on your bill and has started raising his voice.",
+   "soru": "According to the chapter's self-control rules, what is the best reaction?",
+   "secenekler": [
+    "Take a breath and ask, “How can we fix this?”",
+    "Raise my voice too and clearly show that I'm right",
+    "Immediately call the manager and complain about the waiter",
+    "Pay the bill without a word and leave"
+   ],
+   "aciklama": "Answering a verbal attack not with an attack but by biting your tongue and asking a calibrated question changes the tone of the conversation; Voss specifically suggests trying this with waiters."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What was the main lesson the FBI drew from the Dos Palmas disaster?",
+   "secenekler": [
+    "That military force always produces faster and more decisive results in hostage crises",
+    "That the local military should be accepted as the sole counterpart",
+    "That a ransom should always be paid up front",
+    "That negotiation is not about defeating the other side but guiding them to the solution"
+   ],
+   "aciklama": "After Dos Palmas it became clear that negotiation means persuading rather than defeating, and guiding the other side to propose your solution."
+  },
+  {
+   "soru": "According to Voss's boss Gary Noesner, what does it usually signal when the other side changes negotiators?",
+   "secenekler": [
+    "That they are going to take a harder line",
+    "That a deal is now very close",
+    "That an internal conflict has ended",
+    "That the ransom amount will fall"
+   ],
+   "aciklama": "According to Noesner, a change of negotiators almost always shows that the other side will take a tougher stance."
+  },
+  {
+   "soru": "According to the book, if your negotiation efforts don't reach the team behind your counterpart, what kind of deal do you have?",
+   "secenekler": [
+    "A binding but delayed deal",
+    "A deal based on mutual trust",
+    "A “hope”-based deal",
+    "A merely verbal preliminary agreement"
+   ],
+   "aciklama": "Voss: if you are not influencing the team behind them, you have a “hope”-based deal, and hope is not a strategy."
+  },
+  {
+   "soru": "Why had the FBI not asked for proof of life from the Burnhams?",
+   "secenekler": [
+    "Because no phone line could be set up with the kidnappers",
+    "Because they thought the hostages were dead",
+    "Because they were afraid of asking for something and going into debt",
+    "Because the Philippine military didn't allow it"
+   ],
+   "aciklama": "Because of the give-and-take mindset, asking meant going into debt; an unpaid debt could lead to an accusation of bad faith, and that could lead to death."
+  },
+  {
+   "soru": "What was the worst aspect of the classic proof-of-life questions (“What's the name of his first dog?”)?",
+   "secenekler": [
+    "That they triggered an expectation of reciprocity",
+    "That the kidnappers could find the answer online",
+    "That the hostage had trouble remembering the answer",
+    "That answering them often took days"
+   ],
+   "aciklama": "These questions were easy, gave no information and revealed that the police were involved; worst of all, they created a feeling in the kidnappers of being owed something in return."
+  },
+  {
+   "soru": "Why did the Pittsburgh drug dealer's question work?",
+   "secenekler": [
+    "Because it openly threatened the kidnapper",
+    "Because it asked clearly and directly about a single fact the kidnapper knew",
+    "Because it offered the kidnapper money in return",
+    "Because it forced the kidnapper to think about how to solve the problem"
+   ],
+   "aciklama": "“How do I know she's all right?” was an open-ended but calibrated question; the kidnapper stopped to think of a solution and volunteered to put the girl on the phone."
+  },
+  {
+   "soru": "What does Kevin Dutton's concept of “unbelief” refer to?",
+   "secenekler": [
+    "The negotiator's lack of confidence in his own argument",
+    "Active resistance to and rejection of what the other side is saying",
+    "The research done before a negotiation",
+    "The body language of someone who is lying"
+   ],
+   "aciklama": "According to Dutton, unbelief is active resistance to and complete rejection of what the other side is saying; negotiations usually start from there."
+  },
+  {
+   "soru": "According to Dutton, what is the persuader's job?",
+   "secenekler": [
+    "To get people to believe everything he says",
+    "To defeat the other side with logic",
+    "To stop people unbelieving",
+    "To increase the emotional pressure"
+   ],
+   "aciklama": "As the author relates, the job is not to get people believing but just to stop them unbelieving; once that is achieved, the game is half won."
+  },
+  {
+   "soru": "In the example of the patient who wanted to leave, what was the doctor's persuasive move?",
+   "secenekler": [
+    "Saying that insurance wouldn't cover treatment if he left",
+    "Asking why leaving was important and offering help",
+    "Calling security to block the exit",
+    "Reading the biopsy results himself immediately"
+   ],
+   "aciklama": "The doctor first said he understood, then asked a calibrated question and offered services that could take care of the patient's affairs; the patient decided on his own to stay."
+  },
+  {
+   "soru": "What do calibrated questions have in common with softening words like “perhaps” and “I think”?",
+   "secenekler": [
+    "They drag out the conversation and buy time",
+    "They take the aggression out of a harsh statement",
+    "They immediately expose the other side's lie",
+    "They guarantee a definite answer"
+   ],
+   "aciklama": "Both soften an aggressive statement or a closed request; because they are open to interpretation, they are not off-putting."
+  },
+  {
+   "soru": "According to Voss, what is the “real beauty” of calibrated questions?",
+   "secenekler": [
+    "That, unlike statements, they offer no target for attack",
+    "That they bring quick, short answers",
+    "That they are perceived the same way in every culture",
+    "That they force the other side to make a big concession immediately"
+   ],
+   "aciklama": "Calibrated questions offer no target for attack; instead of telling the other side the problem, they educate them on what the problem is."
+  },
+  {
+   "soru": "Calibrated questions avoid starting with which words?",
+   "secenekler": [
+    "Can, is, are, do, does (structures that produce yes or no)",
+    "What, how (open-ended question words)",
+    "Who, when, where",
+    "Softeners such as perhaps, I think, it seems"
+   ],
+   "aciklama": "Closed structures such as can, is, are, do and does, which produce a yes-or-no answer, are not suited to calibrated questions."
+  },
+  {
+   "soru": "Why does Voss see questions starting with “who,” “when” and “where” as limited?",
+   "secenekler": [
+    "Because they are accusatory",
+    "Because they encourage the other side to tell small lies",
+    "Because they often just get someone to share a fact without thinking",
+    "Because they carry an impolite tone"
+   ],
+   "aciklama": "These questions usually result in the other side sharing a fact without thinking; Voss recommends “what” and “how” as the best openers."
+  },
+  {
+   "soru": "What is the only situation in which the question “why” can be used successfully?",
+   "secenekler": [
+    "When it is clear for certain that the other side is lying",
+    "When the other side is more senior than you",
+    "When the defensiveness supports the change you want",
+    "When the conversation takes place in writing"
+   ],
+   "aciklama": "For example, the question “Why would your company ever change from your long-standing vendor and choose our company?” gets the other side to argue the reasons in your favor."
+  },
+  {
+   "soru": "Which is the calibrated version of the question “Why did you do it?”",
+   "secenekler": [
+    "“Are you going to do it again?”",
+    "“What caused you to do it?”",
+    "“Do you admit you did it?”",
+    "“Who made you do it?”"
+   ],
+   "aciklama": "In the book, the transformation “Why did you do it?” → “What caused you to do it?” removes the emotion and reduces the accusation."
+  },
+  {
+   "soru": "According to Voss, which question can be used at the start of almost any negotiation?",
+   "secenekler": [
+    "“Exactly how much budget have you set aside for this?”",
+    "“Have you talked to our competitors?”",
+    "“Can you sign today?”",
+    "“What is the biggest challenge you face?”"
+   ],
+   "aciklama": "This question gives the other side the chance to teach you something about themselves; all negotiation is an information-gathering process."
+  },
+  {
+   "soru": "What is the implicit message of a well-designed calibrated question?",
+   "secenekler": [
+    "Your knowledge is superior to the other side's",
+    "The other side has made a serious mistake and must fix it immediately",
+    "The other side will suffer if there is no deal",
+    "You want the same thing but need their intelligence"
+   ],
+   "aciklama": "This message particularly appeals to aggressive or egotistical people and leads them to design your solution."
+  },
+  {
+   "soru": "When Voss's boss brought his fingertips together in a steeple, what did it show?",
+   "secenekler": [
+    "That he was irritated and his patience had completely run out",
+    "That he felt superior and in charge",
+    "That he wasn't sure about what was being said",
+    "That he wanted to end the conversation"
+   ],
+   "aciklama": "According to the book, the steeple is generally a body language showing that the person feels superior and in charge; the calibrated question had given him the illusion of control."
+  },
+  {
+   "soru": "According to Voss, what is the success rate of scripts like the eight-step collection script, and what is the condition?",
+   "secenekler": [
+    "90 percent, if the negotiator stays calm and rational",
+    "75 percent, if it is conducted in writing",
+    "50 percent, if the other side acts in good faith",
+    "100 percent, if every step is applied completely and in order"
+   ],
+   "aciklama": "From Voss's experience, the success rate is 90 percent, but only if the negotiator stays calm and rational. The strategist in the example didn't even get half because she got angry."
+  },
+  {
+   "soru": "Why do Japanese businesspeople use a translator even when they understand the other side?",
+   "secenekler": [
+    "Because official protocol requires it",
+    "To gain time to step back and frame their response",
+    "So that an experienced translator can catch the other side's lies",
+    "So that the conversation is put on record"
+   ],
+   "aciklama": "Speaking through a translator lets you step back and build your answer thoughtfully; it is a form of biting your tongue."
+  },
+  {
+   "soru": "According to the book, what state do people enter when they feel they have lost control?",
+   "secenekler": [
+    "Hostage mentality",
+    "A flow state and intense focus",
+    "The Certainty Effect",
+    "The similarity principle"
+   ],
+   "aciklama": "In the hostage mentality, a person reacts to powerlessness by becoming extremely defensive or lashing out; calibrated questions and apologies reduce it."
+  },
+  {
+   "soru": "According to Voss, who has control in a conversation?",
+   "secenekler": [
+    "The one who talks the most",
+    "The most senior person",
+    "The one who makes the first offer",
+    "The listener"
+   ],
+   "aciklama": "The talker reveals information, while a well-trained listener directs the conversation toward his own goals. This is called listener's judo."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The lesson of Dos Palmas",
+   "arka": "Negotiation is persuasion, not defeat; the other side should propose your solution themselves."
+  },
+  {
+   "on": "Calibrated question",
+   "arka": "An open-ended question, aimed at a specific goal, that removes aggression and asks for help."
+  },
+  {
+   "on": "The calibrated version of “You can't leave”",
+   "arka": "“What do you hope to achieve by going?”"
+  },
+  {
+   "on": "There is always a team on the other side",
+   "arka": "If you are not influencing those behind your counterpart, you have a “hope”-based deal; hope is not a strategy."
+  },
+  {
+   "on": "A change of negotiators",
+   "arka": "Gary Noesner: almost always a sign of a harder line."
+  },
+  {
+   "on": "Verbal flexing",
+   "arka": "A showdown in which everyone tries to impose their own view; it is not communication."
+  },
+  {
+   "on": "The problems with the classic proof-of-life question",
+   "arka": "It reveals police involvement, requires no effort, gives no information and creates an expectation of reciprocity."
+  },
+  {
+   "on": "The Pittsburgh question",
+   "arka": "“Hey, dog, how do I know she's all right?” → the kidnapper said, “Well, I'll put her on the phone.”"
+  },
+  {
+   "on": "Illusion of control",
+   "arka": "The other side thinks they are in control; you draw the frame with calibrated questions."
+  },
+  {
+   "on": "Unbelief — Kevin Dutton",
+   "arka": "Active resistance to what the other side is saying; the persuader's job is to stop it."
+  },
+  {
+   "on": "Robert Estabrook's saying",
+   "arka": "“He who has learned to disagree without being disagreeable has discovered the most valuable secret of negotiation.”"
+  },
+  {
+   "on": "One of the best calibrated questions of all time",
+   "arka": "“How am I supposed to do that?” — in the tone of a genuine request for help."
+  },
+  {
+   "on": "The PR consultant's result",
+   "arka": "“You're right, you can't and I apologize” → a new contact and payment within 48 hours."
+  },
+  {
+   "on": "Structures avoided in calibrated questions",
+   "arka": "Can, is, are, do, does: closed questions that produce a yes-or-no answer."
+  },
+  {
+   "on": "The best question openers",
+   "arka": "“What” and “How”; sometimes “Why.” “Who, when, where” get information without thought."
+  },
+  {
+   "on": "The danger of “Why”",
+   "arka": "Accusatory in every language; don't touch it, like a hot stove. Exception: when the defensiveness works in your favor."
+  },
+  {
+   "on": "The opening question",
+   "arka": "“What is the biggest challenge you face?”"
+  },
+  {
+   "on": "The steeple",
+   "arka": "Body language showing that the person feels superior and in charge."
+  },
+  {
+   "on": "Collection script, step 1",
+   "arka": "“Have you given up on settling this amicably?” — a “No”-oriented email."
+  },
+  {
+   "on": "Collection script, step 8",
+   "arka": "A long pause + “Do you want to be known as someone who doesn't fulfill agreements?”"
+  },
+  {
+   "on": "Hostage mentality",
+   "arka": "Extreme defensiveness or attack when feeling out of control; fight-or-flight overwhelms the neocortex."
+  },
+  {
+   "on": "Bite your tongue",
+   "arka": "Don't react reflexively: pause, think, let the anger dissipate; answer an attack with a calibrated question."
+  },
+  {
+   "on": "Listener's judo",
+   "arka": "The listener has control: you use the talker's energy for your own goal."
+  }
+ ],
+ "gorsel_sorular": []
+}

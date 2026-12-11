@@ -1,0 +1,419 @@
+{
+ "id": "dk45",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Algoritmalara Direnç ve Disiplinli Mülakat",
+ "alt": "Sezgiye körü körüne güvenme, onu çöpe de atma",
+ "ozet": "Bölüm 21'in ikinci yarısı, klinisyenlerin ve şarap dünyasının algoritmalara neden düşmanca yaklaştığını, doğal olana tercihi ve hatanın kaynağının önemini anlatıyor. Kahneman'ın 1955'te İsrail ordusu için kurduğu mülakat sistemi, “gözlerini kapat” dersi ve kendi işe alımına uygulayabileceğin adım adım yöntem bu modülde.",
+ "dersler": [
+  {
+   "baslik": "Algoritmalara düşmanlık",
+   "metin": "Klinik psikologlar Meehl'in fikirlerine en başından düşmanlık ve inanmazlıkla karşılık verdi; Kahneman'a göre uzun vadeli tahmin yetenekleri konusunda bir beceri yanılsamasının pençesindeydiler. Bu yanılsamanın nasıl oluştuğunu anlamak kolaydır. Terapistler her seansta hastanın bir müdahaleye nasıl tepki vereceğine dair pek çok önseziye sahiptir ve bunların çoğu doğrulanır. Sorun şu ki doğru yargılar, terapi görüşmesi bağlamındaki kısa vadeli tahminlerdir. Başarısız oldukları görevler ise hastanın geleceğine dair uzun vadeli tahminlerdir; bunlar çok daha zordur, en iyi formüller bile ancak orta düzeyde başarılıdır ve klinisyenlerin bunları öğrenme fırsatı olmamıştır, çünkü geri bildirim için yıllarca beklemeleri gerekir. Neyi iyi yapıp neyi yapamadıkları arasındaki çizgi belirgin değildir, onlar için hiç değildir: becerili olduklarını bilirler ama becerilerinin sınırlarını bilmeyebilirler. Tartışmanın ahlaki bir boyutu da vardı: istatistiksel yöntem “mekanik, yapay, ölü, yüzeysel, katı, kör” gibi sıfatlarla eleştirilirken klinik yöntem “dinamik, bütüncül, derin, sahici, duyarlı, yaşayan” diye övüldü.",
+   "noktalar": [
+    "Klinisyenler uzun vadeli tahminde beceri yanılsaması içindeydi",
+    "Kısa vadeli seans önsezileri gerçekten doğrulanır",
+    "Uzun vadeli tahminde geri bildirim yıllarca gecikir",
+    "Beceri var ama sınırları görünmez",
+    "İstatistik “mekanik ve ölü”, klinik yargı “derin ve sahici” diye nitelendi"
+   ]
+  },
+  {
+   "baslik": "Doğala tercih ve hatanın kaynağı",
+   "metin": "İnsan bir makineyle yarıştığında, ister dağda çekiç sallayan John Henry olsun ister Deep Blue bilgisayarına karşı Garry Kasparov, sempatimiz insandan yanadır. İnsanları etkileyen kararları algoritmaların vermesine duyulan isteksizlik, pek çok insanın yapay olana karşı doğal olanı güçlü biçimde tercih etmesine dayanır. Çoğu kişi, iki elmanın tadı, besin değeri ve sağlığa etkisi aynı olduğu söylendikten sonra bile organik elmayı tercih eder; bira üreticileri de etikete “Tamamen Doğal” ya da “Koruyucu İçermez” yazarak satışları artırabildiklerini keşfetti. Ashenfelter'in formülüne Fransız şarap çevrelerinin tepkisi, New York Times'a göre “şiddetli ile histerik arasında” bir yerdeydi; bir şarap uzmanı bulguları “gülünç ve saçma” buldu, bir diğeri “filmleri izlemeden yargılamak gibi” dedi. Önyargı, kararlar önemli olduğunda büyür. Meehl ve algoritma savunucuları, daha az hata yapacak bir algoritma varken önemli kararlarda sezgisel yargıya dayanmanın etik olmadığını savunur. Bu güçlü bir argümandır ama inatçı bir psikolojik gerçekle çatışır: çoğu insan için hatanın nedeni önemlidir. Bir çocuğun algoritma hatası yüzünden ölmesi, aynı trajedinin insan hatasıyla yaşanmasından daha acı verici gelir ve bu duygusal fark kolayca ahlaki bir tercihe dönüşür.",
+   "noktalar": [
+    "İnsan–makine yarışında sempati insandan yana",
+    "Doğal olana tercih: organik elma, “tamamen doğal” bira",
+    "Şarap çevreleri formüle “şiddetli ve histerik” tepki verdi",
+    "Savunucular: daha az hata yapan algoritma varken sezgiye dayanmak etik değil",
+    "Hatanın kaynağı önemli: algoritma hatası daha acı gelir"
+   ]
+  },
+  {
+   "baslik": "Düşmanlık yumuşuyor",
+   "metin": "Kahneman'a göre algoritmaların günlük hayattaki rolü genişledikçe onlara duyulan düşmanlık muhtemelen yumuşayacak. Kitap ya da müzik ararken yazılımın önerilerini takdir ediyoruz. Kredi limitlerine dair kararların doğrudan insan yargısı olmadan verilmesini olağan karşılıyoruz. İyi ve kötü kolesterol oranı gibi basit algoritma biçimindeki yönergelerle giderek daha çok karşılaşıyoruz. Kamuoyu artık spor dünyasında bazı kritik kararlarda, örneğin bir profesyonel takımın çaylak oyunculara ne kadar ödemesi gerektiği ya da Amerikan futbolunda dördüncü denemede ne zaman punt yapılacağı konusunda formüllerin insanlardan iyi olabileceğinin farkında. Algoritmalara verilen görevlerin listesi uzadıkça, Meehl'in sonuçlarıyla ilk karşılaşıldığında duyulan rahatsızlık da azalacaktır.",
+   "noktalar": [
+    "Kitap ve müzik önerileri",
+    "İnsansız kredi limiti kararları",
+    "Kolesterol oranı gibi basit yönergeler",
+    "Sporda çaylak maaşları ve dördüncü deneme kararları"
+   ]
+  },
+  {
+   "baslik": "Meehl'den öğrenmek: Kahneman'ın ordu mülakatı",
+   "metin": "1955'te, yirmi bir yaşında bir teğmenken Kahneman'a bütün ordu için bir mülakat sistemi kurma görevi verildi; İsrail devleti o sırada yalnızca yedi yaşındaydı ve kurumlarını birilerinin inşa etmesi gerekiyordu. Mevcut sistemde, yüksek zekâları ve insanlarla ilgilenmeleri nedeniyle seçilmiş, çoğu kadın genç askerler 15–20 dakikalık mülakatlarla adaylar hakkında genel bir izlenim oluşturuyordu; ama takip değerlendirmeleri bu yöntemin neredeyse işe yaramadığını gösteriyordu. Bir yıl önce Meehl'in kitabını okumuş olan Kahneman, görüşmecilerin en ilginç buldukları şeye, adayın iç dünyasının dinamiklerine odaklanmalarına izin verildiği için sistemin başarısız olduğu sonucuna vardı. Yeni yöntemde görüşmeciler, aralarında “sorumluluk”, “sosyallik” ve “erkeklik gururu”nun da bulunduğu altı özelliği ayrı ayrı puanladı. Her özellik için adayın askerlik öncesi hayatına dair olgusal sorular hazırlandı: kaç farklı işte çalıştığı, işinde ya da okulunda ne kadar düzenli ve dakik olduğu, arkadaşlarıyla ne sıklıkla görüştüğü, spora ilgisi gibi. Hale etkisine karşı özellikler sabit bir sırayla, her biri beş puanlık ölçekte puanlanıp bir sonrakine geçilerek değerlendirildi. Kahneman görüşmecilere “Göreviniz güvenilir ölçümler sağlamak; öngörü geçerliliğini bana bırakın” dedi; son puan standart bir formülle hesaplanacaktı.",
+   "noktalar": [
+    "1955: 21 yaşında teğmen, 7 yaşında bir devlet",
+    "Eski yöntem: 15–20 dk genel izlenim, neredeyse işe yaramaz",
+    "Altı özellik, olgusal sorular, ayrı ayrı puan",
+    "Sabit sıra ve 5'li ölçek: hale etkisine karşı önlem",
+    "“Güvenilir ölçüm sizden, öngörü formülden”"
+   ]
+  },
+  {
+   "baslik": "“Gözlerini kapat”: disiplinli sezginin değeri",
+   "metin": "Görüşmeciler neredeyse isyan etti; kendilerinden pek büyük olmayan biri sezgilerini kapatıp sıkıcı olgusal sorulara odaklanmalarını emrediyordu. Biri “Bizi robota çeviriyorsun!” diye şikâyet etti. Kahneman uzlaştı: mülakatı tam talimata göre yapacaklar, bitince gözlerini kapatıp adayı asker olarak hayal edecek ve ona 1'den 5'e bir puan vereceklerdi. Birkaç yüz mülakattan sonra birlik komutanlarından askerlerin performans değerlendirmeleri toplandı. Yeni yöntem eskisine göre büyük bir gelişmeydi: altı puanın toplamı performansı eski genel değerlendirmelerden çok daha iyi öngördü, mükemmel olmasa da. “Tamamen işe yaramaz”dan “orta derecede yararlı”ya geçmişlerdi. Kahneman'ın asıl sürprizi, “gözlerini kapat” sezgisinin de altı puanın toplamı kadar iyi sonuç vermesiydi. Buradan hiç unutmadığı dersi çıkardı: sezgi, haklı olarak küçümsenen seçim mülakatında bile değer katar; ama ancak nesnel bilginin disiplinli biçimde toplanması ve ayrı özelliklerin disiplinli puanlanmasından sonra. Formülde bu sezgiye altı puanın toplamıyla eşit ağırlık verdi. Daha genel ders şuydu: sezgisel yargıya, kendinizin ya da başkasının, körü körüne güvenmeyin; ama onu bir kenara da atmayın. Kırk beş yıl sonra, Nobel'den sonra eski üssünü ziyaret ettiğinde komutan sistemi anlatıp şöyle bitirdi: “Ve sonra onlara ‘Gözlerinizi kapatın’ diyoruz.”",
+   "noktalar": [
+    "“Bizi robota çeviriyorsun!” itirazı",
+    "Uzlaşma: mülakattan sonra gözünü kapat, 1–5 puan ver",
+    "Sonuç: “tamamen işe yaramaz” → “orta derecede yararlı”",
+    "Disiplinli toplanan bilgiden sonra sezgi de değer kattı",
+    "Sezgiye körü körüne güvenme, onu atma da"
+   ]
+  },
+  {
+   "baslik": "Kendin yap: işe alımda Meehl–Dawes yöntemi",
+   "metin": "Bölümün mesajı ordu dışındaki görevlere de kolayca uygulanır; az emek ama çok disiplin ister. Diyelim ki firmana bir satış temsilcisi alacaksın. Önce bu pozisyonda başarının ön koşulu olan birkaç özellik seç: teknik yeterlilik, ilgi çekici kişilik, güvenilirlik gibi. Abartma; altı boyut iyi bir sayıdır. Seçtiğin özellikler birbirinden olabildiğince bağımsız olmalı ve birkaç olgusal soruyla güvenilir biçimde ölçebileceğini hissetmelisin. Sonra her özellik için soru listesi hazırla ve nasıl puanlayacağını, örneğin 1–5 ölçeğinde “çok zayıf” ve “çok güçlü”nün ne olduğunu düşün. Bu hazırlık yarım saat kadar sürer. Hale etkisinden kaçınmak için bilgiyi her seferinde tek bir özellik için topla ve bir sonrakine geçmeden onu puanla; atlama yapma. Her aday için altı puanı topla. Son kararı sen vereceğin için “gözlerini kapat” yapmamalısın. En yüksek puanı alan adayı, başka birini daha çok sevsen bile işe almaya kesin karar ver; sıralamayı değiştirmek için “kırık bacak” icat etme isteğine direnç göster. Bu, hazırlıksız gidip “Gözlerinin içine baktım ve gördüğümü sevdim” türünden genel bir sezgiyle seçim yapmaktan çok daha iyi sonuç verir.",
+   "noktalar": [
+    "~6 bağımsız, olgusal sorularla ölçülebilir özellik seç",
+    "Her özellik için sorular ve 1–5 ölçeği hazırla (~yarım saat)",
+    "Tek tek topla, her birini puanla, atlama",
+    "Puanları topla; en yüksek puanlıyı al",
+    "Son kararı veren sensen “gözlerini kapat” yapma; kırık bacak icat etme"
+   ]
+  },
+  {
+   "baslik": "Günlük dilde yargıçlar ve formüller (Speaking of Judges vs. Formulas)",
+   "metin": "Bölümün sonundaki örnek cümleler bu fikirleri günlük konuşmaya taşır. İnsan yargısının yerine bir formül koyabildiğimiz her durumda en azından bunu değerlendirmeliyiz. Kararlarının karmaşık ve incelikli olduğunu düşünen birinin yerine, basit bir puan kombinasyonu muhtemelen daha iyisini yapar. Adayları değerlendirirken geçmiş performans verilerine ne ağırlık vereceğimize önceden karar vermeliyiz; yoksa mülakattan edindiğimiz izlenime fazla ağırlık veririz.",
+   "noktalar": [
+    "“İnsan yargısının yerine formül koyabiliyorsak, en azından düşünelim.”",
+    "“Kararlarını incelikli sanıyor; basit bir puan toplamı muhtemelen daha iyi.”",
+    "“Geçmiş performansa ne ağırlık vereceğimize önceden karar verelim; yoksa mülakat izlenimi baskın çıkar.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Mülakatta sorularını önceden yaz ve olgusal geçmişe odaklan: kaç işte çalıştı, ne kadar dakikti, neler yaptı?",
+  "Özellikleri sabit bir sırayla değerlendir ve birini puanlamadan diğerine geçme; ilk izlenimin halesini böyle kırarsın.",
+  "Son kararı sen veriyorsan, en yüksek puanı alan adayı al; sevdiğin aday için sıralamayı değiştirme.",
+  "Sezgini çöpe atma: önce disiplinli veri topla, sonra sezgini ayrı bir kalem olarak ekle.",
+  "Bir algoritma hatası sana insan hatasından daha kötü geliyorsa, bunun duygusal bir tepki olduğunu fark et ve hata oranlarına bak.",
+  "Ekibin “bizi robota çeviriyorsun” derse, yapılandırılmış değerlendirmeden sonra ayrı bir sezgi puanı vermelerine izin ver; disiplini ve motivasyonu birlikte korursun.",
+  "Kısa vadeli önsezilerin sık sık doğrulanıyor diye uzun vadeli tahminde de becerili olduğunu varsayma; geri bildirim yıllarca gecikiyorsa dikkatli ol.",
+  "“Doğal” ya da “insani” olanı sırf bu yüzden üstün sayma; hangi yöntemin daha az hata yaptığına bak."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir startup'ta satış temsilcisi alacaksın. Ekip, hazırlıksız 45 dakikalık sohbetlerden sonra “en çok kimi sevdiysek onu alalım” diyor.",
+   "soru": "Kahneman'ın önerdiği yönteme en uygun yaklaşım hangisidir?",
+   "secenekler": [
+    "Sohbeti iki saate çıkarıp izlenimi netleştirmek",
+    "En deneyimli yöneticinin sezgisine son kararı bırakmak",
+    "Altı özelliği olgusal sorularla tek tek puanlamak",
+    "Adaylardan kendilerini 1–5 arasında puanlamalarını istemek"
+   ],
+   "aciklama": "Kahneman, birbirinden bağımsız yaklaşık altı özellik seçip olgusal sorularla tek tek puanlamayı, puanları toplayıp en yüksek puanlı adayı almayı önerir."
+  },
+  {
+   "durum": "Puanlama sonucunda A adayı en yüksek puanı aldı, ama sen B adayını daha çok sevdin. “B'nin bir hobisi pozisyona çok uygun” diye sıralamayı değiştirmek istiyorsun.",
+   "soru": "Bölüme göre doğru davranış nedir?",
+   "secenekler": [
+    "A'yı almak ve kırık bacak icat etme isteğine direnmek",
+    "B'yi almak, çünkü sezgi her zaman değer katar",
+    "Puanlamayı baştan, B'nin hobisini de katarak yeniden yapmak",
+    "İki adayı da alıp deneme süresinde karar vermek"
+   ],
+   "aciklama": "Kahneman, başka birini daha çok sevsen bile en yüksek puanlı adayı almaya kesin karar vermeyi ve sıralamayı değiştirmek için kırık bacak icat etmemeyi önerir."
+  },
+  {
+   "durum": "Bir arkadaşın hastanede çalışıyor ve algoritmaların teşhis desteğinde insanlardan az hata yaptığını biliyor; yine de “Bir hastanın makine yüzünden zarar görmesine katlanamam” diyor.",
+   "soru": "Kahneman bu tepkiyi neyle açıklar?",
+   "secenekler": [
+    "Algoritmaların aslında insanlardan daha çok hata yapmasıyla",
+    "Çoğu insan için hatanın kaynağının önemli olmasıyla",
+    "Doktorların istatistik eğitimi almamasıyla",
+    "Hastaların algoritmaları reddetmesiyle"
+   ],
+   "aciklama": "Algoritma hatasıyla yaşanan bir trajedi, insan hatasıyla yaşanandan daha acı gelir ve bu duygusal fark kolayca ahlaki bir tercihe dönüşür."
+  },
+  {
+   "durum": "Mülakat yapan ekip, sıkıcı olgusal sorular yerine adayın kişiliğini ve iç dünyasını keşfetmeyi tercih ediyor ve “bizi robota çevirme” diyor.",
+   "soru": "Kahneman'ın ordudaki uzlaşmasına uygun çözüm hangisidir?",
+   "secenekler": [
+    "Ekibin istediği gibi serbest mülakat yapmasına izin vermek",
+    "Mülakatı tamamen kaldırıp test puanlarına geçmek",
+    "Görüşmecilerin son kararı da kendilerinin vermesine izin vermek",
+    "Yapılandırılmış mülakattan sonra ayrı bir sezgi puanı almak"
+   ],
+   "aciklama": "Kahneman, mülakat talimata göre yapıldıktan sonra görüşmecilerin gözlerini kapatıp 1–5 arası sezgisel puan vermesine izin verdi; bu puan da işe yaradı."
+  },
+  {
+   "durum": "Bir hastanenin yönetim kurulu, yoğun bakım önceliklendirmesi için hata oranı hekimlerden düşük olan bir algoritmayı tartışıyor. Bir üye “Bu kadar önemli bir kararı makineye bırakamayız” diyor.",
+   "soru": "Meehl ve algoritma savunucularının bu itiraza cevabı hangisidir?",
+   "secenekler": [
+    "Önemli kararlarda algoritmalar hiç kullanılmamalıdır",
+    "Daha az hata yapan araç varken sezgiye dayanmak etik değildir",
+    "Algoritmalar yalnızca maliyet düşürmek için kullanılmalıdır",
+    "Hekimler algoritmayı her vakada geçersiz kılabilmelidir"
+   ],
+   "aciklama": "Meehl ve diğer savunucular, daha az hata yapacak bir algoritma mevcutken önemli kararlarda sezgisel yargıya dayanmanın etik olmadığını güçlü biçimde savunur."
+  },
+  {
+   "durum": "Bir mülakatta adayın teknik bilgisini sorarken çok etkileyici bir cevap aldın ve hemen güvenilirliği ile iletişim becerisi hakkında da olumlu notlar almaya başladın.",
+   "soru": "Kahneman'ın yöntemine göre burada ne yapmalısın?",
+   "secenekler": [
+    "Etkileyici cevabı tüm özelliklere yansıtıp puanlamak",
+    "Mülakatı kısaltıp kararı hemen vermek",
+    "Her özelliği ayrı ayrı sorup puanlamadan diğerine geçmemek",
+    "Diğer adaylarla aynı anda karşılaştırma yapmak"
+   ],
+   "aciklama": "Hale etkisinden kaçınmak için bilgiyi her seferinde tek bir özellik için toplamalı ve bir sonrakine geçmeden onu puanlamalısın; atlama yapma."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre klinisyenler neden algoritmalara düşmanca yaklaştı?",
+   "secenekler": [
+    "Algoritmaların hiç doğru sonuç vermemesi",
+    "Hastaların algoritmaları istememesi",
+    "Seanstaki önsezileri doğrulandığı için",
+    "Algoritmaların çok pahalı olması"
+   ],
+   "aciklama": "Seanstaki kısa vadeli önseziler gerçekten doğrulanır; ama başarısız oldukları uzun vadeli tahminlerle aradaki çizgi onlara görünmez."
+  },
+  {
+   "soru": "Organik elma örneği neyi gösterir?",
+   "secenekler": [
+    "Organik ürünlerin gerçekten daha besleyici olduğunu",
+    "Tüketicilerin fiyata duyarsız olduğunu",
+    "Tat farkının tercihleri belirlediğini",
+    "Doğal olanın yapay olana tercih edildiğini"
+   ],
+   "aciklama": "Tat ve besin değeri aynı olduğu söylense de çoğunluk organik olanı seçer; algoritmalara isteksizlik de bu tercihe dayanır."
+  },
+  {
+   "soru": "Kahneman'ın ordu mülakatında görüşmecilere verdiği görev neydi?",
+   "secenekler": [
+    "Güvenilir ölçümler sağlamak; öngörüyü formüle bırakmak",
+    "Adayın askerliğe uyumunu kendi sezgisiyle doğrudan tahmin etmek",
+    "Adayın iç dünyasının dinamiklerini keşfetmek",
+    "Adayları birbiriyle karşılaştırıp sıralamak"
+   ],
+   "aciklama": "“Göreviniz güvenilir ölçümler sağlamak; öngörü geçerliliğini bana bırakın.”"
+  },
+  {
+   "soru": "Kahneman'ın yeni mülakat yönteminin sonucu ne oldu?",
+   "secenekler": [
+    "Eski yöntemden de kötü sonuç verdi",
+    "Neredeyse mükemmel bir öngörü sağladı",
+    "Orta derecede yararlı oldu",
+    "Öngörüde hiçbir fark yaratmadı"
+   ],
+   "aciklama": "Altı puanın toplamı performansı çok daha iyi öngördü, ama mükemmel değildi."
+  },
+  {
+   "soru": "“Gözlerini kapat” değerlendirmesinden Kahneman hangi dersi çıkardı?",
+   "secenekler": [
+    "Sezgi her zaman formülden üstündür",
+    "Disiplinli veri toplamadan sonra değer katar",
+    "Sezgi mülakatlarda hiçbir değer katmaz",
+    "Sezgi yalnızca deneyimli görüşmecilerde işe yarar"
+   ],
+   "aciklama": "Sezgi seçim mülakatında bile değer katar, ama ancak nesnel bilginin disiplinli toplanması ve ayrı puanlamadan sonra."
+  },
+  {
+   "soru": "Kahneman'ın işe alım tavsiyesine göre son kararı sen veriyorsan neden “gözlerini kapat” yapmamalısın?",
+   "secenekler": [
+    "Çünkü sezgi zaman kaybıdır",
+    "Çünkü puanlama ölçeği buna teknik olarak izin vermez",
+    "Çünkü adaylar bunu adil bulmaz",
+    "Kendi izlenimine fazla ağırlık verirsin"
+   ],
+   "aciklama": "Son kararı veren kişi sezgisiyle sıralamayı değiştirme eğilimindedir; bu yüzden en yüksek puanlı adayı almaya kesin karar vermelidir."
+  },
+  {
+   "soru": "Kahneman ordunun mülakat sistemini kurma görevini aldığında neydi?",
+   "secenekler": [
+    "21 yaşında bir teğmen",
+    "35 yaşında bir profesör",
+    "28 yaşında bir yüzbaşı",
+    "Yeni mezun sivil bir uzman"
+   ],
+   "aciklama": "1955'te 21 yaşında bir teğmendi; İsrail devleti yalnızca yedi yaşındaydı ve kurumlarını birilerinin kurması gerekiyordu."
+  },
+  {
+   "soru": "Eski ordu mülakat sisteminde görüşmeler kim tarafından yapılıyordu?",
+   "secenekler": [
+    "Deneyimli askeri psikiyatristler",
+    "Zeki, çoğu kadın genç askerler",
+    "Kıdemli subaylar ve komutanlar",
+    "Sivil insan kaynakları uzmanları"
+   ],
+   "aciklama": "Yüksek zekâları ve insanlarla ilgilenmeleri nedeniyle seçilen, çoğu o dönem muharip görevden muaf kadınlar olan genç askerler."
+  },
+  {
+   "soru": "Kahneman eski mülakatın başarısız olmasının bir nedenini neye bağladı?",
+   "secenekler": [
+    "Mülakatlar çok kısa tutulmuştu",
+    "Adaylar tüm soruları önceden biliyordu",
+    "İlgi çekici iç dünyaya odaklanıldı",
+    "Görüşmeciler yeterince eğitimli değildi"
+   ],
+   "aciklama": "Görüşmecilerin en ilginç buldukları şeye, adayın iç dünyasının dinamiklerine odaklanmasına izin veriliyordu; oysa normal hayattaki somut bilgi toplanmalıydı."
+  },
+  {
+   "soru": "Kahneman hale etkisine karşı mülakatta hangi önlemi aldı?",
+   "secenekler": [
+    "Görüşmecileri her gün farklı birliklere dağıtmak",
+    "Adaylarla gruplar hâlinde ve kısa görüşmek",
+    "Mülakatların hepsini kayda alıp tekrar izlemek",
+    "Özellikleri sabit sırayla tek tek puanlamak"
+   ],
+   "aciklama": "Altı özellik sabit bir sırayla, her biri beşli ölçekte puanlanıp bir sonrakine geçilerek değerlendirildi."
+  },
+  {
+   "soru": "Kitapta adı geçen altı özellikten biri hangisidir?",
+   "secenekler": [
+    "Sosyallik",
+    "Siyasi görüş",
+    "Dini bağlılık",
+    "Ailenin geliri"
+   ],
+   "aciklama": "Kitapta adı geçenler “sorumluluk”, “sosyallik” ve “erkeklik gururu”dur."
+  },
+  {
+   "soru": "Yeni mülakatta sorulan olgusal sorulara örnek hangisidir?",
+   "secenekler": [
+    "Kendini nasıl biri olarak gördüğü",
+    "Kaç farklı işte çalıştığı",
+    "Askerlikten neler beklediği",
+    "Çocukken en çok neden korktuğu"
+   ],
+   "aciklama": "Kaç işte çalıştığı, ne kadar düzenli ve dakik olduğu, arkadaşlarıyla ne sıklıkla görüştüğü, spora ilgisi gibi askerlik öncesi hayata dair olgular soruldu."
+  },
+  {
+   "soru": "Kahneman formülde “gözlerini kapat” puanına ne ağırlık verdi?",
+   "secenekler": [
+    "Hiçbir ağırlık vermedi",
+    "Toplamın yarısı kadar ağırlık",
+    "Altı puanın toplamıyla eşit ağırlık",
+    "Tek başına belirleyici bir ağırlık"
+   ],
+   "aciklama": "Sezgisel puan altı puanın toplamı kadar iyi öngördüğü için, ona toplamla eşit ağırlık verdi."
+  },
+  {
+   "soru": "Kırk beş yıl sonra eski üssü ziyaret eden Kahneman ne öğrendi?",
+   "secenekler": [
+    "Sistemin tamamen değiştirildiğini",
+    "Mülakatların kaldırılıp test kullanıldığını",
+    "Sezgisel puanın formülden çıkarıldığını",
+    "Hâlâ “Gözlerinizi kapatın” dendiğini"
+   ],
+   "aciklama": "Sistem pek değişmemişti, araştırmalar hâlâ işe yaradığını gösteriyordu ve komutan sözlerini “Ve sonra onlara ‘Gözlerinizi kapatın’ diyoruz” diye bitirdi."
+  },
+  {
+   "soru": "Kahneman işe alım için kaç özellik (boyut) seçmeyi önerir?",
+   "secenekler": [
+    "Yaklaşık altı boyut",
+    "En az on iki boyut",
+    "Tek bir genel boyut",
+    "Üç ile dört arası boyut"
+   ],
+   "aciklama": "“Abartma; altı boyut iyi bir sayıdır.” Özellikler birbirinden olabildiğince bağımsız olmalı."
+  },
+  {
+   "soru": "Kahneman'a göre işe alım puanlama hazırlığı ne kadar sürer?",
+   "secenekler": [
+    "Birkaç tam hafta",
+    "Yaklaşık yarım saat",
+    "Bir tam iş günü kadar",
+    "En az üç saat"
+   ],
+   "aciklama": "Yarım saat kadar süren bu küçük yatırım, işe alınan kişilerin kalitesinde ciddi fark yaratabilir."
+  },
+  {
+   "soru": "New York Times'a göre Fransız şarap çevrelerinin Ashenfelter'in formülüne tepkisi nasıldı?",
+   "secenekler": [
+    "Temkinli ama oldukça meraklı ve ilgili",
+    "Şiddetli ile histerik arasında",
+    "Sessiz, ilgisiz ve umursamaz",
+    "Coşkulu ve formüle minnettar"
+   ],
+   "aciklama": "Tepki “şiddetli ile histerik arasında” bir yerdeydi; bir uzman bulguları “gülünç ve saçma”, bir diğeri “filmleri izlemeden yargılamak gibi” buldu."
+  },
+  {
+   "soru": "Kahneman'ın algoritmaların yaygınlaştığına örnek olarak saymadığı alan hangisidir?",
+   "secenekler": [
+    "Kitap ve müzik önerileri",
+    "Kredi limiti kararları",
+    "Çaylak oyuncu maaşları",
+    "Ceza davası hükümleri"
+   ],
+   "aciklama": "Kitapta sayılanlar: kitap/müzik önerileri, kredi limitleri, kolesterol oranı gibi yönergeler, çaylak oyuncu ücretleri ve dördüncü denemede punt kararı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Klinisyenlerin yanılsaması",
+   "arka": "Kısa vadeli seans önsezileri doğrulanır; uzun vadeli tahminde geri bildirim yok, sınır görünmez."
+  },
+  {
+   "on": "Algoritmaya düşmanlığın kökü",
+   "arka": "Doğal olana tercih (organik elma) ve hatanın kaynağının önemli olması."
+  },
+  {
+   "on": "Ordu mülakatı (1955)",
+   "arka": "Altı özellik, olgusal sorular, sabit sıra, 5'li ölçek, formülle son puan."
+  },
+  {
+   "on": "“Gözlerini kapat” dersi",
+   "arka": "Sezgi, disiplinli veri toplama ve puanlamadan sonra değer katar; ona körü körüne güvenme, atma da."
+  },
+  {
+   "on": "Kendin yap: işe alım",
+   "arka": "~6 bağımsız özellik, olgusal sorular, 1–5 ölçek, tek tek puanla, topla, en yüksek puanlıyı al."
+  },
+  {
+   "on": "Formüle önceden ağırlık vermek",
+   "arka": "Geçmiş performans verisine ne ağırlık verileceğine önceden karar ver; yoksa mülakat izlenimi baskın çıkar."
+  },
+  {
+   "on": "John Henry ve Kasparov",
+   "arka": "İnsan makineyle yarıştığında sempatimiz insandan yanadır."
+  },
+  {
+   "on": "Organik elma deneyi",
+   "arka": "Tadı, besin değeri ve sağlık etkisi aynı denmesine rağmen çoğunluk organik olanı seçer: doğala tercih."
+  },
+  {
+   "on": "“Tamamen Doğal” etiketi",
+   "arka": "Bira üreticileri “All Natural” ya da “No Preservatives” yazarak satışlarını artırabildi."
+  },
+  {
+   "on": "Şarap dünyasının tepkisi",
+   "arka": "“Şiddetli ile histerik arasında”; “gülünç ve saçma”; “filmleri izlemeden yargılamak gibi”."
+  },
+  {
+   "on": "Algoritma savunucularının etik argümanı",
+   "arka": "Daha az hata yapan bir algoritma varken önemli kararlarda sezgiye dayanmak etik değildir."
+  },
+  {
+   "on": "Hatanın kaynağı neden önemli?",
+   "arka": "Algoritma hatasıyla yaşanan trajedi, insan hatasıyla yaşanandan daha acı gelir; bu fark ahlaki tercihe dönüşür."
+  },
+  {
+   "on": "Düşmanlık yumuşuyor",
+   "arka": "Öneri yazılımları, insansız kredi limitleri, kolesterol oranı, sporda çaylak ücreti ve dördüncü deneme kararları."
+  },
+  {
+   "on": "Eski ordu mülakatının hatası",
+   "arka": "Görüşmeciler adayın iç dünyasının dinamiklerine odaklanıyor, somut yaşam bilgisini toplamıyordu."
+  },
+  {
+   "on": "“Bizi robota çeviriyorsun!”",
+   "arka": "Görüşmecilerin itirazı; uzlaşma: talimata uy, sonra gözünü kapatıp 1–5 sezgi puanı ver."
+  },
+  {
+   "on": "45 yıl sonra ordu üssü",
+   "arka": "Sistem hâlâ işe yarıyordu ve komutan “Ve sonra onlara ‘Gözlerinizi kapatın’ diyoruz” dedi."
+  },
+  {
+   "on": "“Formül koyabiliyorsak...”",
+   "arka": "İnsan yargısının yerine formül koyabildiğimiz her durumda en azından bunu değerlendirmeliyiz."
+  },
+  {
+   "on": "“Kararlarını incelikli sanıyor...”",
+   "arka": "...ama basit bir puan kombinasyonu muhtemelen daha iyisini yapar."
+  }
+ ],
+ "gorsel_sorular": []
+}

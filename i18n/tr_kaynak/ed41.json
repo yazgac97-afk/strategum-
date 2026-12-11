@@ -1,0 +1,521 @@
+{
+ "id": "ed41",
+ "kitap": "ekmanduygu",
+ "bolum": "7. Bölüm — Şaşkınlık ve Korku (Surprise and Fear)",
+ "baslik": "Korku: Bozukluklar, Yüz İşaretleri ve Kullanımı",
+ "alt": "Kaygıdan dehşete: korkuyu kendinde ve başkasında tanımak",
+ "ozet": "Bu modül Şaşkınlık ve Korku bölümünün ikinci yarısını kapsıyor: korkuyla ilişkili ruh hali, kişilik ve bozukluklar; korkuyu kendinde hissetme egzersizi; başkalarının yüzünde şaşkınlık ile korkuyu ayırmanın ince ipuçları. Son olarak Othello hatasına düşmeden iş, aile ve evlilikte endişe ifadesine nasıl yanıt verileceğini öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Korkuyu sevenler, ondan kaçanlar ve kaygı ruh hali",
+   "metin": "Bölümün bu kısmı, bazı insanların korkudan zevk aldığı gözleminin hemen ardından başlıyor. Ekman’a göre bunun tam tersi insanlar da var: korku hissetmek onlara o kadar zehirli gelir ki onu yaşamamak için olağanüstü çaba harcarlar. Yazar bunu her duygu için geçerli bir genelleme olarak sunuyor: bir duyguyu yaşamaktan hoşlananlar, ona hiç tahammül edemeyenler ve arada, onu aramayan ama çoğu zaman zehirli de bulmayan büyük bir kalabalık vardır. Ardından duyguların daha uzun süren ruh hallerine (mood) bağlandığını hatırlatıyor: uzun süren üzüntü “hüzünlü ruh hali”, öfkelenecek şey arama hali “sinirli ruh hali”dir. Korkunun ruh hali ise yazarın deyişiyle kaygıdır (anxiety): endişeleniriz ama nedenini bilmeyiz, tetikleyiciyi gösteremeyiz. Tehlikede gibi hissederiz ama tehdidi tanımlayamadığımız için ne yapacağımızı da bilemeyiz.",
+   "noktalar": [
+    "Her duygu için üç grup: onu sevenler, ona dayanamayanlar, ikisi arasındakiler",
+    "Ekman “kaygı” (anxiety) terimini bir ruh hali için kullanıyor",
+    "Kaygı: endişe var ama tetikleyici belirsiz",
+    "Tehdit tanımlanamayınca ne yapılacağı da bilinemez"
+   ]
+  },
+  {
+   "baslik": "Utangaçlık ve çekingenlik (shyness, timidity)",
+   "metin": "Hüzünlü ruh hali, melankolik kişilik ve depresyon üzüntüyle; sinirli ruh hali, düşmanca kişilik ve patolojik şiddet öfkeyle nasıl ilişkiliyse, korkunun da kaygılı ruh hali, utangaç ya da çekingen kişilikler ve bazı bozuklukları vardır. Kitaba göre aşırı utangaçlık nüfusun yaklaşık yüzde 15’ini tanımlıyor. Bu kişiler sosyal durumlarla baş edemeyecekleri düşüncesiyle meşguldür; sosyal temastan kaçınırlar, öz saygıları düşük, stres hormonları yüksek ve kalp atışları hızlıdır; kalp hastalığı riskleri de artmıştır. Araştırmacı Jerome Kagan, ebeveynlerin genellikle korkuyla ilgili üç özellik ayırdığını söylüyor: insanlardan kaçan çocuğa “utangaç”, tanımadığı durumlardan kaçana “çekingen”, tanımadığı yiyecekten kaçana “seçici/titiz” (finicky) derler. Pek çok araştırmacı ise iki tür utangaçlık ayırır: yabancılara ve yeni durumlara yaklaşmakla kaçmak arasında çatışma yaşayan “öz-bilinçli utangaç” (self-conscious shy) ve bunlardan düpedüz kaçınan “korku temelli utangaç” (fearful shy).",
+   "noktalar": [
+    "Aşırı utangaçlık: nüfusun yaklaşık %15’i (kitaba göre)",
+    "Belirtiler: sosyal kaçınma, düşük öz saygı, yüksek stres hormonu, hızlı kalp",
+    "Kagan: utangaç (insan), çekingen (yeni durum), titiz (yeni yiyecek)",
+    "İki tür: öz-bilinçli utangaç (çatışmalı) ve korku temelli utangaç (kaçınan)",
+    "Aşırı utangaçlarda kalp hastalığı riski artmış"
+   ]
+  },
+  {
+   "baslik": "Korkunun rol oynadığı duygusal bozukluklar",
+   "metin": "Ekman, korkunun başrolde olduğu birkaç bozukluğu sıralıyor. En bilineni fobilerdir: kişiler arası olaylardan ya da durumlardan; ölüm, yaralanma, hastalık ve kandan; hayvanlardan; kalabalık ve kapalı alan gibi mekânlardan duyulan korku. Travma sonrası stres bozukluğu (PTSD), aşırı bir tehlike yaşamanın ardından olayı ısrarla yeniden yaşama ve olayla ilişkili şeylerden kaçınmayla ortaya çıkar; genellikle uyku ve dikkat güçlüğü ile öfke patlamaları eşlik eder. Tekrarlayan panik atakları da endişe ya da dehşet içeren bir bozukluktur; çoğu zaman görünür bir neden olmadan gelir ve kişiyi epey işlevsiz bırakabilir. Son olarak patolojik kaygı, normal kaygılı ruh hallerinden daha sık tekrarlaması, daha kalıcı ve daha yoğun olması, çalışma ve uyuma gibi temel işleri bozmasıyla ayrılır.",
+   "noktalar": [
+    "Fobiler: kişiler arası durumlar, ölüm, yaralanma, hastalık, kan, hayvanlar, kalabalık, kapalı alan",
+    "PTSD: aşırı tehlike → yeniden yaşama + kaçınma; uyku, dikkat sorunu, öfke patlaması",
+    "Panik atak: tekrarlayan, çoğu zaman görünür nedensiz, işlevsizleştirici",
+    "Patolojik kaygı: daha sık, kalıcı, yoğun; iş ve uykuyu bozar"
+   ]
+  },
+  {
+   "baslik": "Korkuyu kendinde tanımak: hatırlama ve yüz egzersizi",
+   "metin": "Yazar, korkunun bedendeki duyumlarını tanımak için kademeli bir yol öneriyor. Önce kamyon şoförünün fotoğrafına bakıp ya da kendini onun yerine koyup oluşan duyumların büyümesine izin vermeyi; işe yaramazsa yoğun, anlık bir tehlike karşısında hiçbir şey yapamadığın bir anı (ör. hava boşluklarına düşen türbülanslı bir uçuş) hatırlamayı söylüyor. Bu da olmazsa korkunun yüz hareketlerini taklit etmeyi öneriyor: üst göz kapaklarını olabildiğince kaldır, mümkünse alt göz kapaklarını hafifçe ger; çeneyi bırak ve dudakları yatay olarak kulaklara doğru ger (yapamazsan çeneyi sarkık bırak); üst kapaklar kalkıkken kaşları da olabildiğince kaldır ve bir yandan birbirine yaklaştırmayı dene. Sonra yüzündeki, midendeki, ellerindeki ve bacaklarındaki hislere, nefesine ve ellerinin soğuk mu sıcak mı olduğuna dikkat et. Kitaba göre ellerin soğuyabilir, nefesin derinleşip hızlanabilir, terleyebilir, kol ve bacaklarında titreme ya da gerilme hissedebilir, gövdenin sandalyede geriye kaçtığını fark edebilirsin.",
+   "noktalar": [
+    "Sıra: fotoğraf/empati → anı hatırlama → yüz hareketlerini taklit",
+    "Üst kapaklar en yukarı, alt kapaklar hafif gergin",
+    "Çene düşük, dudaklar yatay olarak kulaklara doğru gerili",
+    "Kaşlar kalkık ve mümkünse birbirine yaklaşmış",
+    "Beklenen duyumlar: soğuyan eller, hızlı derin nefes, terleme, titreme, geri çekilme"
+   ]
+  },
+  {
+   "baslik": "Endişenin daha hafif duyumları",
+   "metin": "Dehşete düştüğümüzde bunu genellikle biliriz; ama tehdidin gelecekte olduğu ve ağır olmadığı hafif endişenin duyumlarına daha yabancı olabiliriz. Ekman bu duyumların dehşete benzediğini ama çok daha zayıf olduğunu düşünüyor; ancak endişe ile dehşetin öznel olarak farklı yaşanıp yaşanmadığına dair henüz araştırma yapılmadığını da açıkça söylüyor. Endişeyi çağırmak için zararlı bir şeyin olacağını beklediğin, felaket olmayan ama kaçınmak isteyeceğin bir durumu hatırlamanı öneriyor: yirmi yaş dişinin çekilmesi, bir kolonoskopi, yazdığın raporun beklediğin kadar beğenilip beğenilmeyeceği ya da matematik finalinde nasıl yaptığın gibi. Önemli olan, olayın gelecekte olması ve şu an onu önlemek için bir şey yapamamandır. Bu durumu zihninde tutarken yüzünde ve bedeninde ne hissettiğine odaklan; kitaba göre bunlar dehşet duyumlarının çok daha zayıf bir versiyonu olmalı.",
+   "noktalar": [
+    "Endişe: gelecekteki, ağır olmayan tehdit",
+    "Duyumlar dehşetinkine benzer ama çok daha zayıf (yazarın kanısı)",
+    "Endişe ile dehşetin öznel farkı henüz araştırılmamış",
+    "Örnekler: diş çekimi, kolonoskopi, rapor değerlendirmesi, sınav sonucu"
+   ]
+  },
+  {
+   "baslik": "Başkalarında dehşet: O’Connell ve Dedektif Leavelle",
+   "metin": "Ekman iki ünlü fotoğrafla dehşet yüzünü anlatıyor. Life dergisinin 1973’te yayımladığı karede patenli derbi oyuncusu Charlie O’Connell rakibinin sert çarpmasıyla düşerken kamyon şoförüyle aynı dehşet ifadesini taşır: üst göz kapakları sonuna kadar kalkık, kaşlar kalkık ve birbirine yaklaşmış, dudaklar yatay olarak kulaklara doğru gerili, çene geriye çekilmiş. İkinci kare 24 Kasım 1963’te Jack Ruby’nin Lee Harvey Oswald’ı vurduğu anı gösterir. Soldaki Dedektif J. R. Leavelle’in yüzünde iki duygu vardır: kaşlar aşağı inip birbirine yaklaşmış ve kalkık üst kapaklara bastırıyor; bu, 6. bölümde “dik bakış” (glare) denen net öfke işaretidir. Yüzün alt yarısı ve başın duruşu ise korkuyu gösterir: dudaklar yatay gerili, çene geride, baş silah sesinden uzağa eğik. Yazar yüzün yarısını elle kapatarak iki duyguyu ayrı ayrı görmeyi öneriyor. Leavelle’in silahın kendisine dönebileceği korkusunu ve görevi Oswald’ı korumak olduğu için Ruby’ye öfkesini aynı anda yaşaması mantıklıdır; tehdit altında öfke ve korkuyu birlikte yaşamak sık görülür.",
+   "noktalar": [
+    "Dehşet: üst kapaklar maksimum, kaşlar kalkık+yakın, dudaklar yatay gerili, çene geride",
+    "Leavelle: üst yüzde öfke (glare), alt yüzde korku",
+    "Glare: inik ve çatık kaşların kalkık üst kapaklara bastırması",
+    "Yüzün yarısını kapatma alıştırması karışık ifadeyi çözmeye yarar",
+    "Tehdit altında öfke + korku birlikte görülebilir"
+   ]
+  },
+  {
+   "baslik": "Gözler: şaşkınlığı ve korkuyu ayıran kapaklar",
+   "metin": "Göz, hem şaşkınlık hem korku için hem de ikisini ayırmak için çok önemlidir. Kitaba göre üst göz kapağının çok hafif kalkması şaşkınlıktan çok basit bir dikkat ya da ilgi işaretidir. Kapaklar daha fazla kalkınca bu şaşkınlık, endişe ya da korku olabilir; hangisi olduğu yüzün geri kalanına bağlıdır. İfade yalnızca gözlerle sınırlıysa süre belirleyicidir: göz açılması bir iki saniye sürüyorsa şaşkınlık olma ihtimali daha yüksektir. “Gözlerdeki ifade” derken aslında göz küresini değil, kapakların değişimiyle görünen kısmı kastederiz. Kalkık üst kapaklara gergin alt kapaklar eşlik ediyor ve yüzün geri kalanı boşsa bu neredeyse her zaman korkudur; üst kapak ne kadar kalkarsa korku o kadar yoğun görünür. Aşırı üst kapak kalkışı dehşette görülebilir ama bu, kişinin hissini saklamaya çok uğraştığı, son derece kontrollü bir dehşettir.",
+   "noktalar": [
+    "Hafif üst kapak kalkışı → çoğunlukla dikkat/ilgi",
+    "Daha fazla kalkış → şaşkınlık, endişe ya da korku; yüzün geri kalanına bak",
+    "Yalnız gözler + 1-2 saniye → büyük olasılıkla şaşkınlık",
+    "Kalkık üst kapak + gergin alt kapak + boş yüz → neredeyse her zaman korku",
+    "Korkunun şiddeti üst kapağın kalkış miktarıyla artar"
+   ]
+  },
+  {
+   "baslik": "Kaşlar: vurgu, soru işareti ve korku kaşı",
+   "metin": "Sadece kalkık kaşlar belirsiz bir sinyaldir. Çoğu zaman konuşan kişinin bir kelimeyi vurgulamasıdır; o anda vurgulanan kelimenin sesi de yükselir. Soru cümlesinin sonuna yakın “soru işareti” olarak da kullanılabilir. Ekman’ın araştırmaları, soruyu soran kişi cevabı biliyorsa kaşlarını kaldırdığını, bilmiyorsa kaşlarını indirip çattığını düşündürüyor. Kalkık kaşlar ünlem ya da inanmazlık işareti de olabilir, özellikle dinleyen kişide görülürse. Üst kapaklar kalkmadan yalnızca kaşların kalkması nadiren şaşkınlıktır. Buna karşılık kalkık ve birbirine yaklaşmış kaşlar endişe ya da korkunun çok güvenilir bir işaretidir: görülüyorsa korku hissedildiğinden pek şüphe yoktur. Ama tersi geçerli değildir; hiçbir ifade, duygu hissedildiğinde mutlaka görünmez. Kişi ifadeyi bastırıyor olabilir ya da hiçbir kontrol çabası olmadan da herkes her işareti göstermez; yazar bunun nedenini henüz bilmediklerini kabul ediyor.",
+   "noktalar": [
+    "Yalnız kalkık kaş: vurgu, soru işareti, ünlem, inanmazlık; nadiren şaşkınlık",
+    "Cevabı bilerek soran: kaş kaldırır; bilmeden soran: kaş indirip çatar",
+    "Kalkık + çatık kaş = endişe/korkunun çok güvenilir işareti",
+    "Bir işaretin yokluğu duygunun yokluğu demek değildir",
+    "Herkes her duygu işaretini göstermez; nedeni bilinmiyor"
+   ]
+  },
+  {
+   "baslik": "Alt yüz ve tam yüzde şaşkınlık–korku karşılaştırması",
+   "metin": "Yüzün alt kısmında şaşkınlıkta çene aşağı düşer, korkuda ise dudaklar yatay olarak geriye gerilir. Ekman, model Eve’in bu korku dudak hareketini alt kapaklarını germeden yapmakta zorlandığını, bu yüzden bir birleştirme (kompozit) fotoğraf kullandığını not ediyor. Şaşkınlıkta kaşlar kalkar ama birbirine yaklaşmaz ve alt kapaklar gergin değildir; korkuda ise alt kapaklar gergin ve kaşlar çatıktır. Kaş hareketi olmasa bile göz kapakları ile ağız birlikte şaşkınlığı ya da endişeyi gösterebilir. Bir kompozit fotoğraf da kalkık üst kapağın gücünü kanıtlıyor: alt kapaklar gergin değilken ve kaşlarla ağız şaşkınlık hareketlerini yaparken bile üst kapak çok fazla kalkmışsa yüz korku izlenimi verir. Bu iki duygu çok sık karıştırıldığı için yazar, tüm yüze yoğun biçimde yayılmış şaşkınlık ve korku fotoğraflarını yan yana koyarak farkı bir kez daha gösteriyor.",
+   "noktalar": [
+    "Şaşkınlık: çene düşer; korku: dudaklar yatay geriye gerilir",
+    "Şaşkınlık kaşı kalkık ama çatık değil; alt kapak gevşek",
+    "Korku: alt kapak gergin, kaşlar kalkık ve çatık",
+    "Kaş olmadan da kapak + ağız duyguyu gösterebilir",
+    "Aşırı üst kapak kalkışı tek başına korku izlenimi yaratabilir"
+   ]
+  },
+  {
+   "baslik": "Othello hatası (Othello’s error)",
+   "metin": "Ekman şaşkınlığa nasıl karşılık verileceği üzerinde durmuyor; çünkü çoğu zaman bu bir sorun yaratmaz, tek istisna kişinin zaten bilmesi gereken ya da bildiğini iddia ettiği bir şeye şaşırmasıdır. Korkuya geçmeden önce önceki bölümlerdeki uyarıyı yineliyor: duygusal ifadeler nedenlerini söylemez. Nedeni genellikle bağlamdan çıkarırız ama her zaman değil. 3. bölümde anlattığı Othello hatası, başka bir neden olabileceğini düşünmeden duygunun nedenini bildiğini varsaymaktır. Dipnota göre Othello, inanılmama korkusunun zina yaparken yakalanıp cezalandırılma korkusuyla aynı göründüğünü anlamadığı için karısını öldürdü; bu hatayı kıskançlığı yüzünden yaptı. Kendi duygu durumumuz, tutumlarımız, beklentilerimiz, inanmak istediğimiz ve istemediğimiz şeyler yorumumuzu çarpıtır. Ayrıca endişe ifadesi tehdidin şu anda mı yoksa yakında mı olduğunu, korkunun ne kadar yoğun hissedildiğini söylemez; ifade hafif bir duygudan ya da kontrol edilmeye çalışılan güçlü bir duygudan gelebilir.",
+   "noktalar": [
+    "İfade duyguyu gösterir, nedenini göstermez",
+    "Othello hatası: nedeni bildiğini varsayıp alternatifleri düşünmemek",
+    "İnanılmama korkusu ile yakalanma korkusu aynı görünür",
+    "Kendi duygu, beklenti ve arzularımız yorumu çarpıtır",
+    "Endişe yüzü tehdidin zamanını ve korkunun şiddetini söylemez"
+   ]
+  },
+  {
+   "baslik": "İş yerinde korku ifadesi: terfi haberi",
+   "metin": "Yönetici olarak bir çalışana terfi alamadığını ve yerine başkasının terfi ettiğini söylediğini düşün. Endişe ifadesi haberi vermeden önce görünürse başarısızlığı beklediğini; haber sırasında ya da sonrasında görünürse bunun geleceğini nasıl etkileyeceğinden kaygılandığını düşündürür. Ekman algını dile getirmeni önermiyor; ama geleceği tehlikede değilse onu güvence altına almak ya da gelecek planlarını konuşmak için bir neden olabilir. Korku terfiyle hiç ilgili olmayabilir de: tatildeyken hastalık izni aldığını ya da zimmetine para geçirdiğini fark etmenden korkuyor olabilir, aklı bir anlığına yaklaşan doktor randevusuna kaymış olabilir. En temkinli yanıt “Bu konuda konuşmak istediğin başka bir şey var mı?” demek; bir adım ileri gitmek istersen “Konuşmamız gereken başka bir şey olabileceğini seziyorum” diyebilirsin. Tersi durumda, haberi vermeden önce yöneticinde endişe görürsen bu senin tepkinden kaygı, senin için empati ya da aklına gelen bambaşka bir şey olabilir; en azından seni küçümsemediğini ya da sana kızgın olmadığını bilirsin.",
+   "noktalar": [
+    "Haberden önce endişe → başarısızlık beklentisi; sonra → gelecek kaygısı",
+    "Algını açıkça söyleme; uygunsa güvence ver ya da gelecek planlarını konuş",
+    "Korkunun bambaşka bir nedeni olabilir (gizli bir sorun, sağlık kaygısı)",
+    "Temkinli soru: “Konuşmak istediğin başka bir şey var mı?”",
+    "Yöneticideki endişe en azından küçümseme ya da öfke olmadığını gösterir"
+   ]
+  },
+  {
+   "baslik": "Çocuk, arkadaş ve eşte endişe ifadesi",
+   "metin": "On iki yaşındaki kızın ona okulun nasıl geçtiğini sorduğunda ya da bir arkadaşın işlerin nasıl gittiğini sorduğunda bu endişe ifadelerinden birini gösterirse, ilişkin sana çok daha doğrudan olma hakkı verir. Korkunun sana mı yoksa hayatındaki olmuş ya da olacak bir şeye mi yönelik olduğunu bilemezsin; Ekman’ın önerisi “Seni bir şeyin endişelendirdiğini seziyorum; yardım edebileceğim bir şey var mı?” demektir. Eşin, ofiste telefonla ulaşamadığın öğleden sonra nerede olduğunu sorduğunda endişeli görünürse hemen bir yaramazlık peşinde olduğu sonucuna atlama. Yazara göre bu düşünce aklına geldiyse (geçmişte bir aldatma örüntüsü yoksa) aşırı şüpheci biri olabilirsin ve eşinin korkusu, senin nedensiz yere kıskançlaşıp suçlayacak olman olabilir. Belki de bir sağlık kontrolüne gitmiştir, sonucu henüz bilmiyordur ve endişelenmek için nedeni vardır. İfade duruma ya da söylenen sözlere uymuyorsa ne olduğunu merak etmek makuldür; en akıllıcası çocuğa önerilen yolu izleyip onu bir şeyin endişelendirip endişelendirmediğini sormaktır.",
+   "noktalar": [
+    "Yakın ilişkilerde daha doğrudan olabilirsin",
+    "Öneri: “Seni bir şeyin endişelendirdiğini seziyorum; yardım edebilir miyim?”",
+    "Eşteki endişe ≠ aldatma kanıtı; Othello hatasına düşme",
+    "Korku senin olası kıskançlık/suçlamandan da kaynaklanabilir",
+    "İfade sözlere uymuyorsa suçlamak yerine sor"
+   ]
+  }
+ ],
+ "puf": [
+  "Birinin yüzünde korku görünce önce “Neden korkuyor olabilir?” diye en az üç farklı neden say; ilk aklına gelene kilitlenme (Othello hatası).",
+  "Kendi korku duyumlarını tanımak için yüz egzersizini aynada dene: üst kapaklar yukarı, dudaklar yatay, kaşlar kalkık ve çatık; sonra ellerinin ısısına ve nefesine dikkat et.",
+  "Endişeyi erken yakalamak için yaklaşan küçük bir tatsızlığı (diş randevusu, sınav sonucu) düşünüp bedenindeki zayıf dehşet duyumlarını not et.",
+  "Karşındakinin kaşları sadece kalkıyorsa bunu hemen şaşkınlık sanma; çoğu zaman vurgu ya da soru işaretidir, sesin yükselip yükselmediğine bak.",
+  "Kalkık ve birbirine yaklaşmış kaşlar gördüğünde endişeyi ciddiye al; bu kitaba göre korkunun en güvenilir işaretlerinden biri.",
+  "Göz açılması kısa sürüp geçiyorsa şaşkınlık, sürüyorsa ve alt kapaklar gergin ise korku ihtimalini düşün.",
+  "Kötü haber verirken karşı tarafın yüzünü haberden önce de izle; endişenin zamanlaması beklentisi hakkında ipucu verir.",
+  "İş ilişkisinde fark ettiğin korkuyu adlandırma; bunun yerine “Konuşmak istediğin başka bir şey var mı?” gibi açık bir kapı bırak.",
+  "Çocuğunda ya da yakın arkadaşında endişe görürsen doğrudan ama suçlamadan sor: “Seni bir şey endişelendiriyor gibi; yardım edebilir miyim?”",
+  "Eşindeki endişeyi aldatma kanıtı gibi okumadan önce, kendi şüpheciliğinin onu korkutuyor olabileceğini hesaba kat.",
+  "Karışık bir yüzü çözmek için zihninde yüzün üst ve alt yarısını ayrı ayrı oku; Leavelle örneğindeki gibi iki duygu aynı anda olabilir.",
+  "Sende ya da yakınında nedeni belli olmayan, uzun süren bir endişe varsa bunun bir ruh hali (kaygı) olabileceğini düşün; işi ve uykuyu bozuyorsa profesyonel destek konuşulabilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Ekip toplantısında bir çalışanına terfi alamadığını söylemek üzeresin. Daha sen konuşmaya başlamadan yüzünde kalkık ve çatık kaşlarla gergin alt kapaklar beliriyor.",
+   "soru": "Bu zamanlama kitaba göre en çok neyi düşündürür?",
+   "secenekler": [
+    "Haberi zaten duyduğunu ve buna içten içe öfkelendiğini",
+    "Başarısız olacağını önceden beklediğini",
+    "Sana karşı derin bir küçümseme beslediğini",
+    "Habere sevineceğini ama bunu özenle gizlediğini"
+   ],
+   "aciklama": "Ekman’a göre endişe ifadesi haberden önce görünürse kişi başarısızlığı bekliyordur; haberden sonra görünürse geleceğini nasıl etkileyeceğinden kaygılanıyordur."
+  },
+  {
+   "durum": "Terfi haberini verdikten sonra çalışanın yüzünde kısa bir endişe ifadesi görüyorsun. Gelecekte ekibinde önemli bir yeri olduğunu biliyorsun.",
+   "soru": "Kitabın önerisine en uygun tepki hangisi?",
+   "secenekler": [
+    "“Korktuğunu görüyorum, neden bu kadar endişelisin?” diye sormak",
+    "Hiçbir şey söylemeden toplantıyı olabildiğince çabuk bitirmek",
+    "Algını dile getirmeden onun geleceği konusunda güvence vermek",
+    "Korkunun gizli bir hatadan kaynaklandığını varsayıp araştırmak"
+   ],
+   "aciklama": "Yazar algını dile getirmemeyi, ama kişinin geleceği tehlikede değilse onu güvence altına almayı öneriyor. Korkunun nedenini de varsaymamak gerekiyor."
+  },
+  {
+   "durum": "Bir yöneticisin. Çalışanının endişesinin terfiyle ilgisi olmayabileceğini, aklının başka bir şeye kaymış olabileceğini düşünüyorsun.",
+   "soru": "Ekman’ın “en temkinli” olarak nitelediği yanıt hangisi?",
+   "secenekler": [
+    "“Konuşmak istediğin başka bir şey var mı?”",
+    "“Bana bir şeyler saklıyormuşsun gibi geliyor, doğru mu?”",
+    "“Endişelenecek hiçbir şey yok, lütfen rahat ol.”",
+    "“Yüzünden korktuğunu anlıyorum, anlat bakalım.”"
+   ],
+   "aciklama": "En temkinli yol, kapıyı açık bırakan bir sorudur. Bir adım ileri gitmek istersen “Konuşmamız gereken başka bir şey olabileceğini seziyorum” denebilir."
+  },
+  {
+   "durum": "Öğleden sonra ofiste ulaşamadığın eşine nerede olduğunu soruyorsun; yüzünde belirgin bir endişe beliriyor. Geçmişte hiçbir aldatma olayı yaşanmadı.",
+   "soru": "Kitaba göre en sağlıklı yaklaşım hangisi?",
+   "secenekler": [
+    "Endişeyi suçluluğun kanıtı sayıp her ayrıntıyı tek tek istemek",
+    "Hiç önemsemeyip konuyu o an tamamen kapatmak",
+    "Telefonunu gizlice kontrol ederek gerçeği öğrenmeye çalışmak",
+    "Sonuca atlamadan onu neyin endişelendirdiğini sormak"
+   ],
+   "aciklama": "Duygular nedenlerini söylemez. Endişe senin olası kıskançlığından ya da bir sağlık kontrolünden gelebilir. Yazar suçlamak yerine sormayı öneriyor."
+  },
+  {
+   "durum": "On iki yaşındaki kızına okulun nasıl geçtiğini soruyorsun; bir an kaşları kalkıp birbirine yaklaşıyor, dudakları hafifçe geriliyor.",
+   "soru": "Ekman bu durumda nasıl bir yanıt öneriyor?",
+   "secenekler": [
+    "Hiç fark etmemiş gibi davranıp sessizce akşam yemeğine geçmek",
+    "“Seni bir şey endişelendiriyor gibi; yardım edebilir miyim?”",
+    "“Okulda yine bir şey mi yaptın, söyle bakalım?” diye sorgulamak",
+    "Öğretmenini hemen arayıp okulda neler olduğunu öğrenmek"
+   ],
+   "aciklama": "Yakın ilişkiler daha doğrudan olmaya izin verir; ama korkunun nedeni bilinmediği için suçlamadan, yardım teklif eden bir soru öneriliyor."
+  },
+  {
+   "durum": "Bir arkadaşın sana bir haber anlatırken kaşlarını kaldırıyor; tam o anda vurguladığı kelimenin sesi de yükseliyor. Göz kapaklarında bir değişiklik yok.",
+   "soru": "Bu kaş hareketi büyük olasılıkla nedir?",
+   "secenekler": [
+    "Ani ve güçlü bir şaşkınlığın ilk işareti",
+    "Bastırılmaya çalışılan hafif bir korku",
+    "Konuşmadaki bir kelimenin vurgulanması",
+    "Anlattığına kendisinin de inanmadığı"
+   ],
+   "aciklama": "Üst kapaklar kalkmadan yalnızca kaşların kalkması çoğunlukla vurgu işaretidir; vurgulanan kelimenin sesi de yükselir. Nadiren şaşkınlıktır."
+  },
+  {
+   "durum": "Haberi vermeden hemen önce yöneticinin yüzünde bir anlık endişe gördün; ardından terfi alamadığını söyledi.",
+   "soru": "Kitaba göre bu ifadeden en azından ne çıkarabilirsin?",
+   "secenekler": [
+    "Seni küçümsemediğini ya da sana öfkeli olmadığını",
+    "Kararın haksız olduğunu kendisinin de çok iyi bildiğini",
+    "Senin tepkinden korktuğunu ve kendini suçlu hissettiğini",
+    "Bir sonraki dönem seni mutlaka terfi ettireceğini"
+   ],
+   "aciklama": "Endişenin nedeni senin tepkin, empati ya da bambaşka bir şey olabilir; ama küçümseme ya da öfke olmadığı için seni önemsiz görmediğini bilirsin."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Ekman “kaygı” (anxiety) terimini ne için kullanıyor?",
+   "secenekler": [
+    "Ani ve çok yoğun bir tehlikeye verilen anlık tepki için",
+    "Nedeni bilinmeden endişe duyulan ruh hali için",
+    "Korkudan zevk almaya yatkın kişilik özelliği için",
+    "Tehlike geçtikten hemen sonra gelen rahatlama için"
+   ],
+   "aciklama": "Yazar kaygıyı, endişeli olduğumuz ama tetikleyiciyi gösteremediğimiz ruh hali için ayırıyor."
+  },
+  {
+   "soru": "Kitaba göre aşırı utangaçlık nüfusun yaklaşık ne kadarını tanımlıyor?",
+   "secenekler": [
+    "Yüzde 5 kadarını",
+    "Yüzde 25 kadarını",
+    "Yüzde 15 kadarını",
+    "Yüzde 40 kadarını"
+   ],
+   "aciklama": "Ekman aşırı utangaçlığın nüfusun yaklaşık yüzde 15’ini tanımladığını aktarıyor."
+  },
+  {
+   "soru": "Jerome Kagan’a göre ebeveynler tanımadığı yiyecekten kaçınan çocuğa ne der?",
+   "secenekler": [
+    "Utangaç (shy)",
+    "Çekingen (timid)",
+    "Ürkek (fearful)",
+    "Titiz (finicky)"
+   ],
+   "aciklama": "Kagan’ın ayrımı: insanlardan kaçan utangaç, yeni durumdan kaçan çekingen, yeni yiyecekten kaçan titiz."
+  },
+  {
+   "soru": "“Öz-bilinçli utangaç” (self-conscious shy) kişiyi diğer türden ayıran özellik nedir?",
+   "secenekler": [
+    "Yaklaşmakla kaçmak arasında çatışma yaşaması",
+    "Yabancılardan ve yeni durumlardan her zaman kaçması",
+    "Sosyal ortamlardan neredeyse hiç etkilenmemesi",
+    "Yalnızca tanımadığı yiyeceklerden kaçınması"
+   ],
+   "aciklama": "Öz-bilinçli utangaç yaklaşmakla kaçmak arasında kararsızdır; korku temelli utangaç ise düpedüz kaçınır."
+  },
+  {
+   "soru": "Travma sonrası stres bozukluğuna (PTSD) kitaba göre genellikle ne eşlik eder?",
+   "secenekler": [
+    "Aşırı neşe nöbetleri ve sürekli uykusuzluk",
+    "Uyku ve dikkat güçlüğü, öfke patlamaları",
+    "Koku ve tat duyusunun giderek kaybolması",
+    "Belirgin iştah artışı ve sürekli uyuşukluk"
+   ],
+   "aciklama": "PTSD’ye genellikle uyku ve dikkat güçlüğü ile öfke patlamaları eşlik eder."
+  },
+  {
+   "soru": "Patolojik kaygıyı normal kaygılı ruh halinden ayıran nedir?",
+   "secenekler": [
+    "Her zaman belirli ve açık bir tetikleyicisinin olması",
+    "Yalnızca çocukluk ve ergenlik döneminde görülmesi",
+    "Daha sık, kalıcı, yoğun olup işi ve uykuyu bozması",
+    "Her seferinde bir panik ataktan sonra başlaması"
+   ],
+   "aciklama": "Patolojik kaygı daha sık tekrarlar, daha kalıcı ve yoğundur; çalışma ve uyuma gibi temel işleri bozar."
+  },
+  {
+   "soru": "Korku yüz egzersizinde dudaklar için ne yapman isteniyor?",
+   "secenekler": [
+    "Dudakları sıkıca birbirine bastırıp tutmak",
+    "Dudak köşelerini yavaşça aşağı doğru çekmek",
+    "Dudakları öne doğru büzüp hafifçe uzatmak",
+    "Çeneyi bırakıp dudakları yatay germek"
+   ],
+   "aciklama": "Çene düşürülüyor ve dudaklar otobüs şoförünün ağzı gibi yatay olarak kulaklara doğru geriliyor."
+  },
+  {
+   "soru": "Korku egzersizinde kitaba göre hangi bedensel değişimi fark edebilirsin?",
+   "secenekler": [
+    "Ellerin soğuması, nefesin hızlanması",
+    "Ellerin ısınması ve nefesin giderek yavaşlaması",
+    "Yüzün kızarması ve gövdenin öne doğru eğilmesi",
+    "Bütün kasların birden tamamen gevşemesi"
+   ],
+   "aciklama": "Eller soğuyabilir, nefes derinleşip hızlanabilir, terleme, titreme ve geriye çekilme görülebilir."
+  },
+  {
+   "soru": "Dedektif Leavelle’in yüzünde öfke hangi bölgede görülür?",
+   "secenekler": [
+    "Ağızda, dudaklarda ve çenede",
+    "Üst yarıda: kaşlarda ve kapaklarda",
+    "Yalnızca burun kanatlarında ve yanaklarda",
+    "Başın silahtan uzağa eğilme yönünde"
+   ],
+   "aciklama": "Kaşlar inip çatılmış ve kalkık üst kapaklara bastırıyor (glare); korku ise alt yüzde ve baş duruşunda."
+  },
+  {
+   "soru": "Yalnızca üst göz kapaklarının çok hafif kalkması çoğunlukla neyin işaretidir?",
+   "secenekler": [
+    "Bastırılmaya çalışılan dehşetin",
+    "Yeni başlayan hafif bir iğrenmenin",
+    "Basit bir dikkat ya da ilginin",
+    "İçeride saklanan bir öfkenin"
+   ],
+   "aciklama": "Ekman çok hafif üst kapak kalkışını şaşkınlıktan çok dikkat veya ilgi işareti olarak görüyor."
+  },
+  {
+   "soru": "Kalkık üst kapaklar, gergin alt kapaklar ve geri kalanı boş bir yüz neyi gösterir?",
+   "secenekler": [
+    "Neredeyse her zaman korkuyu",
+    "Çoğu durumda basit bir şaşkınlığı",
+    "Genellikle duyulana inanmamayı",
+    "Büyük olasılıkla yoğun bir ilgiyi"
+   ],
+   "aciklama": "Kitaba göre bu kombinasyon neredeyse her zaman korkudur; gergin alt kapak şaşkınlıktan ayıran ipucudur."
+  },
+  {
+   "soru": "İfade yalnızca gözlerle sınırlıysa şaşkınlık ile korkuyu ayırmada ne yardımcı olur?",
+   "secenekler": [
+    "Göz bebeklerinin o anki büyüklüğü",
+    "İfadenin ne kadar sürdüğü",
+    "Gözlerin hangi yöne doğru baktığı",
+    "Dakikadaki göz kırpma sayısı"
+   ],
+   "aciklama": "Göz açılması bir iki saniye sürüp geçiyorsa endişe ya da korkudan çok şaşkınlık olma ihtimali yüksektir."
+  },
+  {
+   "soru": "Ekman’ın araştırmasına göre soruyu soran kişi cevabı BİLMİYORSA hangi kaş hareketi daha olasıdır?",
+   "secenekler": [
+    "Kaşların ikisini birden kaldırmak",
+    "Yalnızca tek kaşı yukarı kaldırmak",
+    "Kaşları indirip birbirine yaklaştırmak",
+    "Kaşları hiç kıpırdatmadan tutmak"
+   ],
+   "aciklama": "Cevabı bilen kaşlarını kaldırır; bilmeyen kaşlarını indirip birbirine yaklaştırır."
+  },
+  {
+   "soru": "Kalkık ve birbirine yaklaşmış kaşlar hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Korku hissedildiği her durumda mutlaka görünür",
+    "Görülürse korku büyük olasılıkla hissediliyordur",
+    "Çoğu zaman sıradan bir şaşkınlıkla karışır",
+    "Yalnızca en uç düzeydeki dehşette ortaya çıkar"
+   ],
+   "aciklama": "Bu kaş çok güvenilir bir endişe/korku işaretidir; ama korku hissedildiğinde her zaman görünmeyebilir."
+  },
+  {
+   "soru": "Yüzün alt kısmında şaşkınlığın işareti nedir?",
+   "secenekler": [
+    "Dudakların yatay olarak gerilmesi",
+    "Dudakların sıkıca birbirine bastırılması",
+    "Bir dudak köşesinin tek taraflı gerilmesi",
+    "Çenenin aşağı doğru düşüp ağzın açılması"
+   ],
+   "aciklama": "Şaşkınlıkta çene düşer; korkuda dudaklar yatay olarak geriye gerilir."
+  },
+  {
+   "soru": "Kompozit fotoğraf O örneği neyi göstermek için hazırlanmış?",
+   "secenekler": [
+    "Aşırı üst kapak kalkışının tek başına korku izlenimi verdiğini",
+    "Şaşkınlık kaşlarının korku ifadesini tümüyle bastırdığını",
+    "Gergin alt kapakların aslında şaşkınlığa ait bir işaret olduğunu",
+    "Ağzın her durumda gözlerden daha belirleyici olduğunu"
+   ],
+   "aciklama": "Alt kapaklar gergin değilken ve kaş-ağız şaşkınlık gösterirken bile çok fazla üst kapak kalkışı korku izlenimi yaratıyor."
+  },
+  {
+   "soru": "Othello hatası nedir?",
+   "secenekler": [
+    "Karşındakinin duygusunu hiç fark etmeden konuşmaya devam etmek",
+    "Kendi yaşadığın duyguyu yanlış bir adla tanımlamak",
+    "Alternatifleri düşünmeden duygunun nedenini bildiğini sanmak",
+    "Korkuyu öfkeyle karıştırıp yanlış tepki vermek"
+   ],
+   "aciklama": "Othello hatası, alternatif nedenleri hesaba katmadan bir duygunun nedenini bildiğini varsaymaktır."
+  },
+  {
+   "soru": "Kitaptaki dipnota göre Othello hangi iki korkuyu birbirinden ayıramadı?",
+   "secenekler": [
+    "Ölüm korkusu ile sevdiği tarafından terk edilme korkusu",
+    "İnanılmama korkusu ile yakalanıp cezalanma korkusu",
+    "Toplum önünde utanma korkusu ile reddedilme korkusu",
+    "Yalnız kalma korkusu ile ihanete uğrama korkusu"
+   ],
+   "aciklama": "İnanılmama korkusu, zina yaparken yakalanıp cezalandırılma korkusuyla aynı görünür; Othello bunu kıskançlığı yüzünden göremedi."
+  },
+  {
+   "soru": "Endişe ifadesi aşağıdakilerden hangisini söylemez?",
+   "secenekler": [
+    "Kişinin bir tehdit algıladığını ve tetikte olduğunu",
+    "Kişinin korku ailesinden bir duygu yaşadığını",
+    "Kişinin bir şeyden kaygılanmakta olduğunu",
+    "Tehdidin şimdi mi yoksa yakında mı olduğunu"
+   ],
+   "aciklama": "Yazara göre endişe yüzü tehdidin anlık mı yaklaşan mı olduğunu ve korkunun ne kadar yoğun olduğunu söylemez."
+  },
+  {
+   "soru": "Ekman neden şaşkınlığa nasıl yanıt verileceği üzerinde durmuyor?",
+   "secenekler": [
+    "Şaşkınlığı hiçbir koşulda bir duygu saymadığı için",
+    "Şaşkınlık insan yüzünde neredeyse hiç görünmediği için",
+    "Çoğu zaman bir sorun ya da ikilem yaratmadığı için",
+    "Şaşkınlık her seferinde korkuya dönüştüğü için"
+   ],
+   "aciklama": "Şaşkınlık genellikle sorun çıkarmaz; istisna, kişinin bilmesi gereken bir şeye şaşırmasıdır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kaygı (anxiety) — Ekman’ın tanımı",
+   "arka": "Endişe duyduğumuz ama nedenini, tetikleyicisini gösteremediğimiz ruh hali."
+  },
+  {
+   "on": "Her duyguya karşı üç tutum",
+   "arka": "Onu yaşamaktan hoşlananlar, ona dayanamayanlar ve ikisinin arasında kalan çoğunluk."
+  },
+  {
+   "on": "Aşırı utangaçlığın yaygınlığı",
+   "arka": "Kitaba göre nüfusun yaklaşık %15’i."
+  },
+  {
+   "on": "Aşırı utangaçlarda görülenler",
+   "arka": "Sosyal kaçınma, düşük öz saygı, yüksek stres hormonu, hızlı kalp atışı, artmış kalp hastalığı riski."
+  },
+  {
+   "on": "Kagan’ın üç etiketi",
+   "arka": "Utangaç: insandan kaçar. Çekingen: yeni durumdan kaçar. Titiz: yeni yiyecekten kaçar."
+  },
+  {
+   "on": "İki utangaçlık türü",
+   "arka": "Öz-bilinçli utangaç (yaklaşma-kaçma çatışması) ve korku temelli utangaç (kaçınır)."
+  },
+  {
+   "on": "Korkuya dayalı bozukluklar",
+   "arka": "Fobiler, PTSD, tekrarlayan panik atakları, patolojik kaygı."
+  },
+  {
+   "on": "Korku yüz egzersizi",
+   "arka": "Üst kapaklar en yukarı, alt kapaklar hafif gergin; çene düşük, dudaklar yatay gerili; kaşlar kalkık ve çatık."
+  },
+  {
+   "on": "Korkunun bedensel duyumları",
+   "arka": "Soğuyan eller, hızlı ve derin nefes, terleme, kol-bacaklarda titreme/gerilme, geriye çekilme."
+  },
+  {
+   "on": "Endişe ile dehşet farkı",
+   "arka": "Endişe gelecekteki ağır olmayan tehdittir; duyumları dehşetinkinin zayıf hali sanılıyor (henüz araştırılmamış)."
+  },
+  {
+   "on": "Dehşet yüzü",
+   "arka": "Üst kapaklar maksimum, kaşlar kalkık ve yakın, dudaklar yatay olarak kulaklara doğru gerili, çene geride."
+  },
+  {
+   "on": "Leavelle fotoğrafı",
+   "arka": "Üst yüzde öfke (glare), alt yüzde ve baş duruşunda korku: tehdit altında iki duygu birlikte."
+  },
+  {
+   "on": "Glare (dik bakış)",
+   "arka": "İnik ve çatık kaşların kalkık üst kapaklara bastırdığı net öfke işareti."
+  },
+  {
+   "on": "Gergin alt kapak",
+   "arka": "Kalkık üst kapakla birlikteyse korkuyu şaşkınlıktan ayıran ipucu."
+  },
+  {
+   "on": "Yalnız kalkık kaşların anlamları",
+   "arka": "Vurgu, soru işareti, ünlem, inanmazlık; nadiren şaşkınlık."
+  },
+  {
+   "on": "Soru sorarken kaş",
+   "arka": "Cevabı biliyorsan kaş kaldırma; bilmiyorsan kaş indirip çatma daha olası."
+  },
+  {
+   "on": "Korkunun güvenilir kaşı",
+   "arka": "Kalkık ve birbirine yaklaşmış kaşlar: görülürse korku hissediliyordur."
+  },
+  {
+   "on": "Şaşkınlık vs korku (alt yüz)",
+   "arka": "Şaşkınlık: çene düşer. Korku: dudaklar yatay geriye gerilir."
+  },
+  {
+   "on": "Othello hatası",
+   "arka": "Başka nedenleri düşünmeden bir duygunun nedenini bildiğini varsaymak."
+  },
+  {
+   "on": "Temkinli iş yeri sorusu",
+   "arka": "“Bu konuda konuşmak istediğin başka bir şey var mı?”"
+  },
+  {
+   "on": "Yakın ilişkide endişe görünce",
+   "arka": "“Seni bir şeyin endişelendirdiğini seziyorum; yardım edebilir miyim?”"
+  }
+ ],
+ "gorsel_sorular": []
+}

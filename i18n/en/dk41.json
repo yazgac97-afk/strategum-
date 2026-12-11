@@ -1,0 +1,519 @@
+{
+ "id": "dk41",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "The Illusion of Understanding",
+ "alt": "The more we believe we understand the past, the more we believe we can know the future",
+ "ozet": "Chapter 19 explains how the coherent stories we build about the past (the narrative fallacy) give us a false sense of understanding. It shows how hindsight bias and outcome bias lead us to judge decision makers unfairly, and why the “recipes for success” in business books are misleading: they ignore luck and regression to the mean.",
+ "dersler": [
+  {
+   "baslik": "The narrative fallacy",
+   "metin": "The concept comes from The Black Swan by the trader-philosopher-statistician Nassim Taleb. Our continuous attempt to make sense of the world leads us to produce flawed stories about the past and to believe them. The explanatory stories we find compelling share clear features: they are simple, concrete rather than abstract, and they assign a larger role to talent, stupidity and intentions than to luck. They also focus on a few striking events that happened and leave out the countless events that failed to happen. Any recent salient event is a candidate to become the kernel of a causal narrative. According to Taleb, we constantly fool ourselves by constructing flimsy accounts of the past and believing they are true.",
+   "noktalar": [
+    "A compelling story: simple, concrete, and dismissive of luck",
+    "It gives too much weight to talent, stupidity and intentions",
+    "It never counts the events that did not happen (nonevents)",
+    "A recent, salient event becomes the kernel of the story"
+   ]
+  },
+  {
+   "baslik": "The Google story, the illusion of inevitability and the skilled rafter",
+   "metin": "A good story creates a sense of inevitability. The transformation of a company founded by two creative graduate students at Stanford into a technology giant is a fine example. A year after founding it, they were willing to sell the company for less than $1 million, but the buyer said the price was too high. According to Kahneman, mentioning this single lucky moment makes it easier to underestimate the many other ways luck shaped the story. The ultimate test of an explanation is whether it would have made the event predictable in advance. No story of Google’s success can pass that test, because no story can include the myriad of events that would have caused a different outcome. Because the critical decisions all turned out well, the record gives the impression of almost flawless prescience, and the halo effect lends an aura of invincibility to the heroes. Watching Google’s rise is as thrilling as watching a skilled rafter avoid one potential calamity after another on the rapids. But there is an instructive difference. The skilled rafter has gone down rapids hundreds of times; he has learned to read the roiling water, anticipate obstacles and make the tiny adjustments of posture that keep him upright. Young people have far fewer opportunities to learn how to build a giant company, or how to avoid hidden rocks such as a competitor’s brilliant innovation. There was certainly a great deal of skill in the Google story, but luck played a bigger role in the real event than in the telling. Kahneman’s rule is clear: the more luck was involved, the less there is to be learned.",
+   "noktalar": [
+    "The test of an explanation: would it have made the event predictable in advance?",
+    "Mentioning one lucky moment hides the overall role of luck",
+    "When decisions turn out well, we see “flawless prescience”",
+    "The halo effect makes the hero look invincible",
+    "Founding a company offers few chances to repeat and learn",
+    "The more luck, the fewer lessons to be learned"
+   ]
+  },
+  {
+   "baslik": "What You See Is All There Is (WYSIATI) and ignoring our ignorance",
+   "metin": "Here too the WYSIATI rule (What You See Is All There Is) is at work: we treat the limited information we have as if it were everything there is to know. We build the best possible story from the information available, and if it is a good story, we believe it. Paradoxically, it is easier to construct a coherent story when we know little, because there are fewer pieces to fit into the puzzle. According to Kahneman, our comforting conviction that the world makes sense rests on a secure foundation: our almost unlimited ability to ignore our ignorance.",
+   "noktalar": [
+    "We use the information we have as if “that is all”",
+    "A coherent story is easier to build with little information",
+    "If the story is good, we believe it, regardless of how much evidence there is",
+    "The world seems to make sense because we ignore our ignorance"
+   ]
+  },
+  {
+   "baslik": "The trap of the word “knew”",
+   "metin": "Kahneman says he has heard of too many people who “knew well before it happened that the 2008 financial crisis was inevitable.” In his view, the objectionable word in that sentence is “knew.” Some people thought a crisis was coming, but they did not know it; now that the crisis has happened, they say they knew. We can know something only if it is both true and knowable. At the time, many intelligent and well-informed people who were closely following the economy did not expect a catastrophe; from this Kahneman concludes that the crisis was not knowable. The real harm is not that some people gain an undeserved reputation for prescience, but that the language implies the world is more knowable than it is. The words “intuition” and “premonition” are likewise reserved for past thoughts that turned out to be true. To think clearly about the future, we need to clean up the language we use to label the beliefs we had in the past.",
+   "noktalar": [
+    "Knowing = being true + being knowable",
+    "“I thought” is not the same as “I knew”",
+    "Fewer people expected the crisis than now remember doing so",
+    "“Premonition” is applied only to predictions that came true",
+    "Language makes the world seem more knowable than it is"
+   ]
+  },
+  {
+   "baslik": "Failing to recall our former beliefs",
+   "metin": "When an unpredicted event occurs, the mind that makes sense of the past immediately adjusts its view of the world to accommodate the surprise. If one of two teams with comparable win-loss records crushes the other, in our revised mental model the winning team is much stronger; our view of both the past and the future changes. A general limitation of the human mind is its imperfect ability to reconstruct past states of knowledge or beliefs that have changed. Psychologists measure attitudes on an issue about which people have not fully made up their minds, such as the death penalty, then show them a persuasive message and measure their attitudes again. When participants are asked to recall their former opinions, most of them report their current opinions instead; this is an instance of substitution. Many cannot believe they ever felt differently.",
+   "noktalar": [
+    "After a surprise, our model of the world updates immediately",
+    "Once we adopt a new view, recalling the old one becomes hard",
+    "Asked for the old view, we report the current one (substitution)",
+    "So we underestimate how surprised we were"
+   ]
+  },
+  {
+   "baslik": "Hindsight bias: the Nixon experiment",
+   "metin": "Baruch Fischhoff demonstrated the “I-knew-it-all-along” effect when he was a student in Jerusalem. Together with Ruth Beyth, before President Nixon’s 1972 visits to China and Russia, he asked participants to assign probabilities to fifteen possible outcomes: Would Mao agree to meet Nixon? Would the United States grant diplomatic recognition to China? After the visit, the same people were asked to recall the probabilities they had assigned. For events that had occurred, they remembered giving higher probabilities than they actually had; for events that had not occurred, they mistakenly believed they had always considered them unlikely. Further experiments showed that people also exaggerate the accuracy of other people’s predictions. Similar results were found for events such as the O. J. Simpson trial and the impeachment of President Clinton.",
+   "noktalar": [
+    "Fischhoff and Beyth: Nixon’s visit, 15 possible outcomes",
+    "The probability of events that occurred is remembered as higher",
+    "Events that did not occur are remembered as “I never expected that”",
+    "Other people’s predictions are also remembered as more accurate"
+   ]
+  },
+  {
+   "baslik": "Outcome bias and agents who decide for others",
+   "metin": "Hindsight distorts how we evaluate decision makers: we judge the quality of a decision not by whether the process was sound but by whether the outcome was good or bad. If an unpredictable accident during a low-risk surgery causes the patient’s death, a jury is prone to believe that the operation was actually risky and that the doctor should have known better. This hits hardest those who make decisions on behalf of others: physicians, financial advisers, third-base coaches in baseball, CEOs, social workers, diplomats, politicians. They are blamed for good decisions that worked out badly and given too little credit for successful moves that appear obvious only after the fact. In Kahneman’s image, the handwriting on the wall was written in invisible ink that became legible only afterward. In the Duluth experiment, 24% of those who saw only the information available at the time of the decision said the city should hire a flood monitor; among those told that debris had blocked the river and caused a flood, the figure rose to 56%, even though they had been explicitly instructed not to let hindsight distort their judgment.",
+   "noktalar": [
+    "A decision is judged by its outcome, not its process",
+    "Agents who decide for others suffer the most",
+    "The handwriting on the wall is written in “invisible ink”",
+    "Duluth: 24% (information at the time) → 56% (those who knew about the flood)",
+    "What looked prudent in foresight can look negligent in hindsight"
+   ]
+  },
+  {
+   "baslik": "The worse the outcome, the bigger the bias: the 9/11 example",
+   "metin": "The worse the consequences, the stronger the hindsight bias. In a catastrophe such as 9/11, we are especially ready to believe that the officials who failed to anticipate it were negligent or blind. On July 10, 2001, the CIA obtained information that al-Qaeda might be planning a major attack against the United States. CIA director George Tenet brought the information not to President Bush but to National Security Adviser Condoleezza Rice. When the facts later emerged, Ben Bradlee, the legendary executive editor of The Washington Post, declared that if you have the story that is going to dominate history, it is elementary that you should go straight to the president. But on July 10, no one knew, or could have known, that this tidbit of intelligence would turn out to dominate history.",
+   "noktalar": [
+    "The bigger the disaster, the stronger the hindsight",
+    "The official who failed to foresee it is branded “blind”",
+    "Bradlee’s criticism rested on what was known only afterward",
+    "At the moment of decision, the importance of the information was unknowable"
+   ]
+  },
+  {
+   "baslik": "Fear of being second-guessed and the reward of the lucky gambler",
+   "metin": "Because adherence to standard operating procedures is difficult to second-guess, decision makers who expect to have their decisions scrutinized with hindsight are driven to bureaucratic solutions and to an extreme reluctance to take risks. As malpractice litigation became more common, physicians began ordering more tests, referring more cases to specialists and applying conventional treatments even when they were unlikely to help. These steps protected the physicians more than they benefited the patients, creating the potential for conflicts of interest; according to Kahneman, increased accountability is a mixed blessing. On the other hand, the same biases bring undeserved rewards to irresponsible risk seekers, such as a general or an entrepreneur who took a crazy gamble and won. Lucky leaders are never punished for having taken too much risk; on the contrary, they are believed to have had the flair and foresight to anticipate success, while the sensible people who doubted them are seen in hindsight as mediocre, timid and weak.",
+   "noktalar": [
+    "Fear of being judged in hindsight → bureaucracy and risk aversion",
+    "Physicians: more tests, more referrals, conventional treatments",
+    "Accountability is a mixed blessing",
+    "The lucky, reckless leader gains a halo of foresight",
+    "The sensible people who doubted him look timid"
+   ]
+  },
+  {
+   "baslik": "Recipes for success, the CEO effect and the halo",
+   "metin": "System 1’s sense-making machinery makes us see the world as more tidy, simple and predictable than it really is; the illusion that we understand the past feeds the illusion that we can control the future. These illusions are comforting because they reduce our anxiety, and many business books are written to meet exactly this need. Leaders do influence company outcomes, but much less than the business press implies. A generous estimate of the correlation between the quality of the CEO and the success of the firm is .30. That means that in pairs of similar firms, the stronger CEO leads the more successful firm about 60% of the time; only 10 percentage points better than a coin toss. Improving the odds from 1:1 to 3:2 is a significant advantage, both at the racetrack and in business, but nobody writes a book about such a CEO that people line up to buy at the airport. According to Philip Rosenzweig’s The Halo Effect, stories of success and failure consistently exaggerate the impact of leadership style. When the firm is doing well, the same CEO is described as flexible, methodical and decisive; when things go badly, as confused, rigid and authoritarian. So we get causality backward: the firm does not fail because the CEO is rigid; the CEO appears rigid because the firm is failing.",
+   "noktalar": [
+    "CEO–firm success correlation, on a generous estimate: .30",
+    "A .30 correlation ≈ the stronger CEO is ahead in about 60% of pairs",
+    "Rosenzweig: two kinds of business writing send misleading messages",
+    "The same CEO looks “flexible” in success and “rigid” in failure",
+    "The halo effect reverses causality"
+   ]
+  },
+  {
+   "baslik": "Built to Last and regression to the mean",
+   "metin": "Jim Collins and Jerry Porras’s Built to Last compares eighteen pairs of competing companies in detail, one more successful than the other in each pair, and suggests that good management practices will be rewarded with good results. According to Kahneman, both messages are exaggerated: the comparison of more and less successful firms is to a significant extent a comparison of firms that were more or less lucky. In the presence of randomness, very regular patterns can only be mirages. In the period following the study, the gap in profitability and stock returns between the outstanding and the less successful firms in the book shrank to almost nothing. The profitability of the companies in In Search of Excellence also dropped sharply within a short time. A study of Fortune’s “Most Admired Companies” found that over a twenty-year period, the firms with the worst ratings earned much higher stock returns than the most admired firms. Explaining this with “the successful firms became complacent” is the wrong way to think: because the gap was largely due to luck, it was bound to close; this is regression to the mean.",
+   "noktalar": [
+    "Built to Last: 18 pairs of competing companies",
+    "Comparing success is largely comparing luck",
+    "A perfect pattern amid randomness = a mirage",
+    "On the Fortune list, the worst-rated firms earned more over 20 years",
+    "The closing gap is not complacency but regression to the mean"
+   ]
+  },
+  {
+   "baslik": "Hindsight in everyday language (Speaking of Hindsight)",
+   "metin": "The chapter ends with sentences showing how these concepts can be used in everyday conversation. When a mistake looks obvious after the fact, it is worth remembering that this is just hindsight and that it could not have been known in advance. Someone who draws many lessons from an overly tidy success story has fallen for the narrative fallacy. Someone who says a firm is badly managed only because its stock has gone down is committing an outcome bias, made up partly of hindsight and partly of the halo effect. Finally, a stupid decision is stupid even if it worked out well; we should not fall for the outcome bias.",
+   "noktalar": [
+    "“The mistake appears obvious, but it is just hindsight. You could not have known in advance.”",
+    "“He’s learning too much from this success story, which is too tidy. He has fallen for a narrative fallacy.”",
+    "“All she knows is that its stock has gone down. This is an outcome bias, part hindsight and part halo effect.”",
+    "“Let’s not fall for the outcome bias. This was a stupid decision even though it worked out well.”"
+   ]
+  }
+ ],
+ "puf": [
+  "When you hear a success story, ask yourself: “Would this explanation have allowed me to predict the event in advance?”",
+  "For important decisions, write down the information you have and your expectations at the moment of decision, with a date; it keeps you from saying “I knew it” later.",
+  "Make a habit of saying “I thought so” instead of “I knew it”; cleaning up your language cleans up your thinking too.",
+  "When evaluating a decision maker, set the outcome aside: what reasonable information was available at the time, and was the process sound?",
+  "If a story feels very coherent, think about the missing pieces and the events that did not happen; little information makes coherence easy.",
+  "In fields where luck plays a large role, do not derive a general rule from a single success; the more luck, the fewer lessons to be learned.",
+  "Before criticizing a decision that turned out badly, ask what you would have said if you had seen the same decision with a good outcome.",
+  "Do not rush to call a reckless but lucky leader a “visionary”; evaluate the risks he took separately.",
+  "Treat the “recipes for success” in business books with skepticism: look at how the selected firms performed afterward.",
+  "When describing a CEO or manager, question whether the adjectives come from the firm’s recent performance (the halo effect).",
+  "When your opinion changes, do not assume you remember your old view; on important issues, writing your views down is the only reliable record.",
+  "If you punish well-intentioned decisions on your team that turned out badly, everyone will retreat into bureaucracy and excessive caution."
+ ],
+ "senaryolar": [
+  {
+   "durum": "After the 2008 crisis, a friend of yours says, “I already knew the crisis was coming.” At the time, he never stated this in writing anywhere.",
+   "soru": "From Kahneman’s perspective, what is the problem with this sentence?",
+   "secenekler": [
+    "Because the crisis happened, he presents a thought as knowledge",
+    "He misdescribes the real causes of the crisis and exaggerates its scale",
+    "He effectively hid his own forecast from other people",
+    "He is not enough of an expert on the subject of the crisis"
+   ],
+   "aciklama": "To know something, it must be both true and knowable. Your friend may have thought something, but he did not know it; the language of “I knew” makes the world seem more knowable than it is."
+  },
+  {
+   "durum": "At your company, a manager made a reasonable investment decision based on the data. Because of an unexpected supply crisis, the investment lost money. The board accuses the manager of “failing to see the signs.”",
+   "soru": "Which error is the board making?",
+   "secenekler": [
+    "Getting stuck on the first figure announced, through anchoring",
+    "Judging the decision by its outcome (outcome bias)",
+    "Neglecting base rates and believing the story",
+    "Exaggerating the risk because of loss aversion"
+   ],
+   "aciklama": "Outcome bias is judging the quality of a decision not by the reasonable information available at the time, but by whether the outcome turned out good or bad."
+  },
+  {
+   "durum": "A business book claims that ten successful companies all share an “obsession with the customer” and that this is the secret of their success. The book presents a consistent pattern without a single exception.",
+   "soru": "According to Kahneman’s advice, how should you approach this pattern?",
+   "secenekler": [
+    "The more consistent the pattern, the more reliable it should be considered",
+    "If the pattern is true, failed firms should be expected to share the same trait",
+    "When randomness is present, be especially skeptical of very consistent patterns",
+    "Looking at the authors’ experience in the industry is enough"
+   ],
+   "aciklama": "Where luck plays a large role, very regular patterns can only be mirages; comparing successful firms is largely comparing lucky firms."
+  },
+  {
+   "durum": "Last year the CEO of a much-admired firm was praised in the press as “flexible and decisive.” This year, after the firm posted a loss, the same person started being described as “rigid and authoritarian.”",
+   "soru": "Which concept best explains this change?",
+   "secenekler": [
+    "The CEO’s personality changing within a year",
+    "The media deliberately and systematically targeting the CEO",
+    "The press misreading the firm’s data",
+    "The halo effect reversing causality"
+   ],
+   "aciklama": "As Rosenzweig showed, the same behaviors look methodical when the firm is doing well and rigid when it is doing badly. The firm does not fail because the CEO is rigid; the CEO looks rigid because the firm is failing."
+  },
+  {
+   "durum": "An investor friend of yours put all his savings into a very risky stock, and the stock tripled. People around him are calling him a “genius” and see those who urged him to be careful as “cowards.”",
+   "soru": "From Kahneman’s perspective, what might be happening here?",
+   "secenekler": [
+    "A lucky gamble is being rewarded with a halo of foresight",
+    "Your friend reads risks better than everyone around him",
+    "The cautious people really were too timid",
+    "A high return is proof that the decision was right"
+   ],
+   "aciklama": "Hindsight and outcome bias bring undeserved rewards to irresponsible risk seekers who took a crazy gamble and won; the sensible people who doubted them look mediocre and timid."
+  },
+  {
+   "durum": "A newly arrived hospital administrator notices that, out of fear of lawsuits, physicians have increased unnecessary tests and referrals.",
+   "soru": "According to the chapter, what is the consequence of this behavior?",
+   "secenekler": [
+    "The quality of the treatment patients receive rises markedly",
+    "It protects the physicians more than the patients and creates conflicts of interest",
+    "The number of medical errors disappears completely",
+    "It completely eliminates hindsight bias"
+   ],
+   "aciklama": "According to Kahneman, these measures protect physicians more than they benefit patients and create the potential for conflicts of interest; increased accountability is a mixed blessing."
+  },
+  {
+   "durum": "In a team meeting, someone sums up a competitor’s success as: “The founder was a real visionary and got every step right.” Nothing is said about the role luck played when the competitor was founded.",
+   "soru": "What is the weakest point of this explanation?",
+   "secenekler": [
+    "It contains none of the competitor’s financial data",
+    "It does not take the founder’s education into account",
+    "It ignores luck and the events that did not happen",
+    "It greatly exaggerates the growth in demand in the industry"
+   ],
+   "aciklama": "In the narrative fallacy, the story gives too much weight to talent and too little to luck, and ignores the countless nonevents that could have led to a different outcome."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Who introduced the concept of the “narrative fallacy”?",
+   "secenekler": [
+    "Philip Rosenzweig",
+    "Nassim Taleb",
+    "Baruch Fischhoff",
+    "Burton Malkiel"
+   ],
+   "aciklama": "The concept comes from Nassim Taleb’s The Black Swan."
+  },
+  {
+   "soru": "According to the book, which of the following is a feature of the explanatory stories we find compelling?",
+   "secenekler": [
+    "They assign a larger role to luck than to talent",
+    "They discuss events that did not happen in detail",
+    "They rely on abstract and statistical concepts",
+    "They assign a larger role to talent and intentions than to luck"
+   ],
+   "aciklama": "Compelling stories are simple and concrete, and assign a larger role to talent, stupidity and intentions than to luck."
+  },
+  {
+   "soru": "According to Kahneman, what is the ultimate test of an explanation?",
+   "secenekler": [
+    "Whether it would have made the event predictable in advance",
+    "How much detail it can give about the event",
+    "Whether experts agree with the explanation",
+    "Whether it correctly reflects the emotional impact of the event"
+   ],
+   "aciklama": "The ultimate test of an explanation is whether it would have made the event predictable in advance; the Google story cannot pass this test."
+  },
+  {
+   "soru": "What happened to Google’s founders a year after founding the company?",
+   "secenekler": [
+    "They refused to sell the company despite a $1 billion offer",
+    "They were willing to sell for less than $1 million; the buyer found it too expensive",
+    "They narrowly avoided losing the company to a large competitor at the last minute",
+    "They lost their first investors and rebuilt the company from scratch"
+   ],
+   "aciklama": "The book mentions this single lucky moment; according to Kahneman, mentioning it makes it easier to underestimate the overall role of luck."
+  },
+  {
+   "soru": "What does Kahneman emphasize with the example of the skilled rafter?",
+   "secenekler": [
+    "That skill is learned at the same speed in every field",
+    "That founding a company is not as risky as rafting",
+    "That the more luck there is, the fewer lessons there are to learn",
+    "That young people should avoid taking risks"
+   ],
+   "aciklama": "The rafter learns by going down the same rapids hundreds of times; building a giant company offers few such opportunities, and the more luck is involved, the less there is to be learned."
+  },
+  {
+   "soru": "According to Kahneman, when is it easier to construct a coherent story?",
+   "secenekler": [
+    "When many sources are available",
+    "When the subject has been thought about long and deeply",
+    "After discussing it with experts",
+    "When little is known and there are few pieces"
+   ],
+   "aciklama": "Paradoxically, it is easy to build a coherent story with little information; there are fewer pieces to fit into the puzzle."
+  },
+  {
+   "soru": "In discussions of the 2008 crisis, which word does Kahneman suggest removing from our vocabulary?",
+   "secenekler": [
+    "Knew",
+    "Guessed",
+    "Feared",
+    "Expected"
+   ],
+   "aciklama": "Those who thought about the crisis beforehand did not know it; they say they “knew” because the crisis happened. Knowing requires something to be both true and knowable."
+  },
+  {
+   "soru": "On what does Kahneman base his conclusion that the crisis was not knowable?",
+   "secenekler": [
+    "On the crisis being an entirely random event",
+    "On no economist having predicted the crisis in writing beforehand",
+    "On many intelligent and well-informed people not expecting a catastrophe",
+    "On the crisis data having been concealed afterward"
+   ],
+   "aciklama": "Many intelligent and well-informed people who were closely following the economy did not believe a catastrophe was imminent; from this Kahneman concludes that the crisis was not knowable."
+  },
+  {
+   "soru": "Which event was the subject of Fischhoff and Beyth’s study?",
+   "secenekler": [
+    "The verdict in the O. J. Simpson murder trial",
+    "Nixon’s 1972 visits to China and Russia",
+    "Bill Clinton’s impeachment process and vote",
+    "Intelligence before the 9/11 attacks"
+   ],
+   "aciklama": "Before the visit, participants assigned probabilities to 15 possible outcomes, and afterward they tried to recall those probabilities."
+  },
+  {
+   "soru": "In the Nixon experiment, what did participants do for the events that had occurred?",
+   "secenekler": [
+    "They remembered giving lower probabilities than they actually had",
+    "They remembered the probabilities they had given accurately",
+    "They forgot whether the events had occurred",
+    "They remembered the probabilities they had given as higher than they were"
+   ],
+   "aciklama": "They exaggerated the probabilities they had assigned to events that occurred, and believed they had always considered the events that did not occur unlikely."
+  },
+  {
+   "soru": "In attitude-change experiments, what did participants asked about their former opinions usually do?",
+   "secenekler": [
+    "They reported their current opinions as if they were their former ones",
+    "They recalled their former opinions perfectly",
+    "They readily and openly admitted that their opinions had changed",
+    "They rejected the persuasive message completely"
+   ],
+   "aciklama": "Reconstructing a former belief is hard; people substitute their current belief for it (substitution) and cannot believe they ever thought differently."
+  },
+  {
+   "soru": "In the Duluth flood monitor experiment, what percentage of the group told about the flood thought the city should have hired a monitor?",
+   "secenekler": [
+    "24%",
+    "40%",
+    "56%",
+    "Over 70%"
+   ],
+   "aciklama": "24% of those who saw the information available at the time of the decision, and 56% of those who learned about the flood, said a monitor should have been hired."
+  },
+  {
+   "soru": "What does Kahneman’s “invisible ink” image describe?",
+   "secenekler": [
+    "That experts deliberately conceal information",
+    "That warnings become legible only after the fact",
+    "That advisers should not keep written records of their decisions",
+    "That bad news is hidden from clients"
+   ],
+   "aciklama": "Clients blame their agents for not seeing the handwriting on the wall, forgetting that it was written in invisible ink that became legible only afterward."
+  },
+  {
+   "soru": "According to the book, what is the relationship between hindsight bias and the severity of the outcome?",
+   "secenekler": [
+    "The bias weakens markedly as the outcome becomes more severe",
+    "There is no relationship between the two",
+    "The bias appears only with positive outcomes",
+    "The worse the outcome, the greater the bias"
+   ],
+   "aciklama": "In catastrophic events, we are especially ready to label the officials who failed to anticipate them as negligent."
+  },
+  {
+   "soru": "According to Kahneman, what is a generous estimate of the correlation between the quality of the CEO and the success of the firm?",
+   "secenekler": [
+    ".30",
+    ".50",
+    ".70",
+    "Below .10"
+   ],
+   "aciklama": "On a very generous estimate, the correlation might be .30; this means the stronger CEO leads the stronger firm in about 60% of pairs."
+  },
+  {
+   "soru": "In pairs of similar firms, a correlation of .30 raises the share of cases in which the stronger CEO leads the more successful firm to approximately what?",
+   "secenekler": [
+    "50%",
+    "60%",
+    "75%",
+    "Over 90%"
+   ],
+   "aciklama": "Only a 10-point improvement over a coin toss (50%); still, going from 1:1 to 3:2 is a significant advantage."
+  },
+  {
+   "soru": "What was the twenty-year result of the study of Fortune’s “Most Admired Companies”?",
+   "secenekler": [
+    "The most admired firms earned much higher stock returns",
+    "There was no meaningful difference between the two groups",
+    "The lowest-rated firms earned much higher returns",
+    "Most of the most admired firms went bankrupt"
+   ],
+   "aciklama": "The firms with the worst ratings earned much higher stock returns than the most admired firms."
+  },
+  {
+   "soru": "After the Built to Last study, what is the correct explanation for the gap between outstanding and ordinary firms closing?",
+   "secenekler": [
+    "The successful firms becoming complacent",
+    "The ordinary firms working harder",
+    "The management teams switching places",
+    "The original gap being largely luck"
+   ],
+   "aciklama": "Kahneman rejects causal explanations: because the original gap was largely due to luck, it was bound to close."
+  },
+  {
+   "soru": "What does the halo effect lead to when evaluating a CEO?",
+   "secenekler": [
+    "Getting causality backward",
+    "CEOs being criticized less",
+    "Firms taking fewer risks",
+    "Share prices rising"
+   ],
+   "aciklama": "We think the firm failed because the CEO is rigid; in fact, the CEO looks rigid because the firm failed."
+  },
+  {
+   "soru": "According to Kahneman, who is harmed most by hindsight bias?",
+   "secenekler": [
+    "Individual investors managing their own money",
+    "Agents who make decisions on behalf of others",
+    "Academic researchers",
+    "Journalists and editors"
+   ],
+   "aciklama": "Those who decide on behalf of others, such as physicians, financial advisers, CEOs and diplomats, are blamed for good decisions that turned out badly."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The narrative fallacy",
+   "arka": "Building simple, coherent but flawed stories about the past and believing them, while ignoring luck and the events that did not happen (Taleb)."
+  },
+  {
+   "on": "The ultimate test of an explanation",
+   "arka": "Whether it would have made the event predictable in advance."
+  },
+  {
+   "on": "The relationship between luck and lessons",
+   "arka": "The more luck was involved, the less there is to be learned."
+  },
+  {
+   "on": "The effect of WYSIATI on stories",
+   "arka": "We build the best story from the information available and believe it if it is a good story; coherence is easier with little information."
+  },
+  {
+   "on": "The foundation of our belief that the world makes sense",
+   "arka": "Our almost unlimited ability to ignore our ignorance."
+  },
+  {
+   "on": "Why not say “I knew it”?",
+   "arka": "To know something, it must be true and knowable; this language makes the world seem more knowable than it is."
+  },
+  {
+   "on": "Hindsight bias",
+   "arka": "The “I-knew-it-all-along” effect: after an event occurs, exaggerating how likely we had considered it beforehand."
+  },
+  {
+   "on": "The Fischhoff and Beyth experiment",
+   "arka": "Probabilities assigned to 15 outcomes before Nixon’s 1972 visits; the outcomes that occurred were later remembered as having been given higher probabilities."
+  },
+  {
+   "on": "The experiment on recalling former opinions",
+   "arka": "After their attitudes change, people asked about their former opinion report their current one (substitution)."
+  },
+  {
+   "on": "Outcome bias",
+   "arka": "Judging a decision not by its process and the information available at the time, but by whether its outcome was good or bad."
+  },
+  {
+   "on": "The Duluth experiment figures",
+   "arka": "24% of those who saw the information available at the time, and 56% of those who learned about the flood, said “a monitor should have been hired.”"
+  },
+  {
+   "on": "Invisible ink",
+   "arka": "The warning on the wall becomes legible only after the event; this is why agents are blamed unfairly."
+  },
+  {
+   "on": "The intelligence of July 10, 2001",
+   "arka": "Tenet took the information to Rice, not to Bush; on that day no one could have known that it would dominate history."
+  },
+  {
+   "on": "The side effect of accountability",
+   "arka": "Bureaucratic solutions and risk aversion; for physicians, more tests and referrals. A mixed blessing."
+  },
+  {
+   "on": "The lucky reckless leader",
+   "arka": "When he wins a crazy gamble, he is seen as farsighted and bold; those who doubted him look timid."
+  },
+  {
+   "on": "The size of the CEO effect",
+   "arka": "A .30 correlation on a generous estimate; in ~60% of pairs, the stronger CEO leads the more successful firm."
+  },
+  {
+   "on": "Rosenzweig, The Halo Effect",
+   "arka": "Stories of success and failure consistently exaggerate the impact of leadership style and management practices."
+  },
+  {
+   "on": "The same CEO, two years",
+   "arka": "In a good year flexible, methodical and decisive; in a bad year confused, rigid and authoritarian. The halo reverses causality."
+  },
+  {
+   "on": "After Built to Last",
+   "arka": "The gap between the outstanding and the ordinary firms shrank to almost nothing: regression to the mean."
+  },
+  {
+   "on": "A perfect pattern amid randomness",
+   "arka": "Where luck plays a large role, very consistent patterns can only be mirages."
+  },
+  {
+   "on": "“It worked out well, but...”",
+   "arka": "Do not fall for the outcome bias: a stupid decision is stupid even if it worked out well."
+  }
+ ],
+ "gorsel_sorular": []
+}

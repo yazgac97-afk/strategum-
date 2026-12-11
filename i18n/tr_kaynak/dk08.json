@@ -1,0 +1,552 @@
+{
+ "id": "dk08",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Sonuca Atlama Makinesi",
+ "alt": "Belirsizliği ihmal, inanma ve doğrulama yanlılığı, hale etkisi, hatayı ilişkisizleştirme ve WYSIATI",
+ "ozet": "Sistem 1 sonuca atlamaya programlı bir makinedir: Belirsizliği fark etmeden çözer, önce inanır, sevdiğimiz kişide her şeyi sever ve yalnızca elindeki bilgiyle hikâye kurar. Bu modülde sonuca atlamanın ne zaman verimli ne zaman riskli olduğunu, Gilbert'in inanma teorisini, doğrulama yanlılığını, hale etkisini, Kahneman'ın not verme yöntemini, “hatayı ilişkisizleştir” ilkesini ve WYSIATI kuralını öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Danny Kaye'in sözü: sonuca atlamak ne zaman doğru, ne zaman riskli?",
+   "metin": "Ünlü komedyen Danny Kaye'in Kahneman'ın ergenliğinden beri aklında kalan bir repliği var; hoşlanmadığı bir kadın için şöyle der: “En sevdiği pozisyon kendinden geçmek, en sevdiği spor da sonuca atlamak.” Kahneman bu sözün Amos Tversky ile istatistiksel sezgilerin rasyonelliği üzerine yaptıkları ilk konuşmada geçtiğini hatırlıyor ve artık Sistem 1'in işleyişini yerinde biçimde tarif ettiğine inanıyor. Sonuca atlamak verimlidir; eğer sonuçların doğru olma olasılığı yüksekse, ara sıra yapılacak bir hatanın maliyeti kabul edilebilirse ve atlamak çok zaman ve çaba kazandırıyorsa. Sonuca atlamak risklidir; eğer durum tanıdık değilse, riskler yüksekse ve daha fazla bilgi toplamaya zaman yoksa. Sezgisel hataların olası olduğu ve Sistem 2'nin bilinçli müdahalesiyle önlenebileceği koşullar bunlardır.",
+   "noktalar": [
+    "Danny Kaye: “En sevdiği spor sonuca atlamak”",
+    "Verimli: sonuç büyük olasılıkla doğru, hata ucuz, zaman kazancı büyük",
+    "Riskli: durum tanıdık değil, riskler yüksek, bilgi toplamaya zaman yok",
+    "Riskli koşullarda Sistem 2'nin bilinçli müdahalesi gerekir"
+   ]
+  },
+  {
+   "baslik": "Belirsizliği ihmal: A B C, 12 13 14 ve bankaya giden Ann",
+   "metin": "Kitaptaki Şekil 6'da üç gösterim var ve hepsinin ortak noktası belirsiz olmaları. Soldakini neredeyse kesinlikle A B C, sağdakini 12 13 14 diye okudun; oysa her ikisinin ortasındaki şekil aynıdır. Bunları A 13 C ya da 12 B 14 diye de okuyabilirdin ama okumadın. Aynı şekil harflerin bağlamında harf, sayıların bağlamında sayı olarak okunur; bütün bağlam her öğenin yorumunu belirler. Şekil belirsizdir ama kimliği hakkında sonuca atlarsın ve çözülen belirsizliğin farkına bile varmazsın. Ortadaki kutuda “Ann bankaya yaklaştı” (Ann approached the bank) yazıyor. Muhtemelen aklında parası olan ve veznedarları, kasaları olan bir binaya yürüyen bir kadın canlandı. Ama cümle belirsizdir: İngilizcede bank hem banka hem nehir kıyısıdır. Önceki cümle “Nehirde yavaşça süzülüyorlardı” olsaydı bambaşka bir sahne hayal ederdin. Açık bir bağlam olmadığında Sistem 1 kendi başına olası bir bağlam üretti. Bunun Sistem 1 olduğunu biliyoruz, çünkü seçimin ya da başka bir yorum olasılığının farkında değildin. Yakın zamanda kano yapmadıysan bankalara muhtemelen nehirde süzülmekten daha çok gidiyorsundur ve belirsizliği buna göre çözdün. Belirsizken Sistem 1 bir cevaba bahse girer ve bahisleri deneyim yönlendirir. Bahis kuralları akıllıcadır: Yakın olaylar ve mevcut bağlam yorumda en çok ağırlığa sahiptir; aklına yakın bir olay gelmiyorsa daha uzak anılar devreye girer. En erken ve en akılda kalıcı deneyimlerinden biri ABC'leri şarkıyla söylemekti; A13C'leri söylemedin. İki örneğin en önemli yanı, kesin bir seçim yapılmış olması ama senin bunu bilmemen: Akla tek bir yorum geldi ve belirsizliğin hiç farkında olmadın. Sistem 1 reddettiği alternatiflerin, hatta alternatif olduğu gerçeğinin bile kaydını tutmaz. Bilinçli şüphe Sistem 1'in repertuvarında yoktur; birbiriyle uyuşmayan yorumları aynı anda akılda tutmayı gerektirir ve bu zihinsel çaba ister. Belirsizlik ve şüphe Sistem 2'nin alanıdır.",
+   "noktalar": [
+    "Aynı şekil harf bağlamında B, sayı bağlamında 13 okunur",
+    "“Ann bankaya yaklaştı”: bank = banka ya da nehir kıyısı",
+    "Sistem 1 bağlam yoksa kendisi olası bir bağlam üretir",
+    "Bahis kuralları: yakın olaylar ve mevcut bağlam en çok ağırlığa sahiptir",
+    "Sistem 1 reddettiği alternatiflerin kaydını tutmaz",
+    "Şüphe ve belirsizlik Sistem 2'nin alanıdır"
+   ]
+  },
+  {
+   "baslik": "İnanmaya yatkınlık: Gilbert ve “dinca bir alevdir”",
+   "metin": "“Mutluluğa Tökezlemek” kitabının yazarı olarak tanınan psikolog Daniel Gilbert, “Zihinsel Sistemler Nasıl İnanır” başlıklı bir makalede, 17. yüzyıl filozofu Baruch Spinoza'ya dayandırdığı bir inanma ve inanmama teorisi geliştirdi. Gilbert'e göre bir ifadeyi anlamak, ona inanma girişimiyle başlamalıdır: Önce fikrin doğru olsaydı ne anlama geleceğini bilmen gerekir; ancak o zaman ona inanmaktan vazgeçip vazgeçmeyeceğine karar verebilirsin. İlk inanma girişimi Sistem 1'in otomatik bir işlemidir ve durumun olabilecek en iyi yorumunun kurulmasını içerir. Gilbert'e göre anlamsız bir ifade bile ilk inancı uyandırır. Onun örneğini dene: “Beyaz balıklar şeker yer.” Çağrışımsal bellek saçmalığı anlamlandıracak bağlar ararken muhtemelen balık ve şeker hakkında belirsiz izlenimlerin farkına vardın. Gilbert inanmamayı Sistem 2'nin bir işlemi olarak görür ve bunu göstermek için zarif bir deney bildirdi: Katılımcılar “bir dinca bir alevdir” gibi anlamsız iddialar gördü; birkaç saniye sonra tek bir kelime geldi: “doğru” ya da “yanlış”. Sonra hangi cümlelerin “doğru” etiketlendiğini hatırlamaları test edildi. Bir koşulda katılımcılardan görev sırasında rakamları akılda tutmaları istendi. Sistem 2'nin bozulması seçici bir etki yaptı: Yanlış cümlelere “inanmamayı” zorlaştırdı. Sonraki bellek testinde tükenmiş katılımcılar yanlış cümlelerin çoğunu doğru sandı. Ders önemli: Sistem 2 başka bir şeyle meşgulken neredeyse her şeye inanırız. Sistem 1 saftır ve inanmaya yatkındır; şüphe etmek ve inanmamak Sistem 2'nin işidir, ama Sistem 2 bazen meşgul, sıklıkla da tembeldir. Nitekim insanların yorgun ve tükenmişken reklamlar gibi boş ikna edici mesajlardan daha çok etkilendiğine dair kanıtlar var.",
+   "noktalar": [
+    "Gilbert (Spinoza'dan): anlamak, önce inanmayı denemekle başlar",
+    "İlk inanma Sistem 1'in otomatik işidir; saçma ifade bile ilk inancı uyandırır",
+    "İnanmamak Sistem 2'nin işidir",
+    "Rakam yükü altındakiler yanlış etiketli cümlelerin çoğunu doğru sandı",
+    "Yorgun ve tükenmişken boş ikna mesajlarından daha çok etkileniriz"
+   ]
+  },
+  {
+   "baslik": "Doğrulama yanlılığı (confirmation bias) ve pozitif test stratejisi",
+   "metin": "Çağrışımsal belleğin işleyişi genel bir doğrulama yanlılığına katkıda bulunur. “Sam arkadaş canlısı mı?” diye sorulduğunda, “Sam soğuk biri mi?” diye sorulduğundakinden farklı davranış örnekleri aklına gelir. Doğrulayıcı kanıtları bilinçli olarak aramak, pozitif test stratejisi (positive test strategy) olarak bilinir ve Sistem 2'nin bir hipotezi test etme biçimi de budur. Hipotezleri çürütmeye çalışarak test etmeyi öğütleyen bilim felsefecilerinin kurallarının aksine, insanlar (ve oldukça sık bilim insanları) mevcut inançlarıyla uyumlu olması muhtemel verileri arar. Sistem 1'in doğrulayıcı yanlılığı önerilerin eleştirisiz kabulünü ve uç, olasılıksız olayların olasılığının abartılmasını destekler. Önümüzdeki otuz yıl içinde Kaliforniya'yı bir tsunaminin vurma olasılığı sorulursa, aklına gelen imgeler muhtemelen tsunami imgeleri olur; tıpkı Gilbert'in “beyaz balıklar şeker yer” gibi saçma ifadeler için önerdiği şekilde. Sonuçta bir felaketin olasılığını abartmaya yatkın olursun.",
+   "noktalar": [
+    "Sorunun çerçevesi hangi anıların geleceğini belirler (Sam arkadaş canlısı mı?)",
+    "Pozitif test stratejisi: hipotezi doğrulayan kanıtı aramak",
+    "Bilim felsefesi çürütmeyi öğütler ama insanlar uyumlu veri arar",
+    "Doğrulama yanlılığı uç ve olasılıksız olayların abartılmasına yol açar (tsunami)"
+   ]
+  },
+  {
+   "baslik": "Abartılmış duygusal tutarlılık: hale etkisi (halo effect)",
+   "metin": "Başkanın politikalarını seviyorsan muhtemelen sesini ve görünüşünü de seversin. Bir kişiyle ilgili, gözlemlemediğin şeyler de dahil her şeyi sevme (ya da sevmeme) eğilimine hale etkisi denir. Terim psikolojide bir asırdır kullanılıyor ama gündelik dile pek girmedi. Kahneman bunu yazık buluyor, çünkü hale etkisi insanlara ve durumlara bakışımızı şekillendirmede büyük rol oynayan yaygın bir önyargının iyi bir adıdır; Sistem 1'in ürettiği dünya temsilinin gerçeğinden daha basit ve daha tutarlı olmasının yollarından biridir. Bir partide Joan adında biriyle tanışıyorsun ve onu sempatik, konuşması kolay biri olarak buluyorsun. Sonra adı bir hayır kurumuna bağış yapması istenebilecek kişiler arasında geçiyor. Joan'ın cömertliği hakkında ne biliyorsun? Doğru cevap: Neredeyse hiçbir şey; çünkü sosyal ortamlarda hoş olan insanların hayır kurumlarına cömert bağışçılar olduğuna inanmak için pek neden yok. Ama Joan'ı seviyorsun ve onu düşününce sevme duygusunu geri çağırıyorsun. Cömertliği ve cömert insanları da seviyorsun. Çağrışım yoluyla Joan'ın cömert olduğuna inanmaya yatkın hale geliyorsun. Ve onun cömert olduğuna inandığın için Joan'ı muhtemelen eskisinden de çok seviyorsun, çünkü hoş özelliklerine cömertliği de eklemiş oluyorsun. Joan hikâyesinde gerçek cömertlik kanıtı yok; boşluk, ona karşı duygusal tepkine uyan bir tahminle dolduruluyor.",
+   "noktalar": [
+    "Hale etkisi: bir kişide gözlemlemediğin şeyler dahil her şeyi sevmek ya da sevmemek",
+    "Sistem 1'in dünya temsili gerçeğinden daha basit ve tutarlıdır",
+    "Joan sempatik → cömert olduğuna dair kanıt yok ama öyle sanılır",
+    "Boşluk duygusal tepkiye uyan bir tahminle doldurulur",
+    "Eklenen olumlu özellik sevgiyi daha da artırır"
+   ]
+  },
+  {
+   "baslik": "Asch'ın Alan ve Ben'i: ilk izlenimin ağırlığı",
+   "metin": "Başka durumlarda kanıtlar yavaş yavaş birikir ve yorum ilk izlenime bağlı duyguyla şekillenir. Psikolojinin kalıcı klasiklerinden birinde Solomon Asch iki kişinin tanımını sundu ve kişilikleri hakkında yorum istedi. Alan: zeki – çalışkan – dürtüsel – eleştirel – inatçı – kıskanç. Ben: kıskanç – inatçı – eleştirel – dürtüsel – çalışkan – zeki. Çoğumuz gibiysen Alan'ı Ben'den çok daha olumlu gördün; oysa altı sıfat aynı, yalnızca sıraları ters. Listedeki ilk özellikler sonraki özelliklerin anlamını değiştirir: Zeki birinin inatçılığı muhtemelen haklı görülür, hatta saygı uyandırabilir; ama kıskanç ve inatçı birindeki zekâ onu daha tehlikeli yapar. Hale etkisi aynı zamanda bastırılmış belirsizliğin de bir örneğidir: “Banka” kelimesi gibi “inatçı” sıfatı da belirsizdir ve bağlamla tutarlı hale gelecek şekilde yorumlanır. Bu araştırma temasının pek çok varyasyonu yapıldı. Bir çalışmada katılımcılar önce Alan'ı tanımlayan ilk üç sıfatı, sonra kendilerine başka birine ait olduğu söylenen son üç sıfatı düşündü. İki kişiyi hayal ettikten sonra, altı sıfatın aynı kişiyi tanımlamasının akla yatkın olup olmadığı soruldu; çoğu bunun imkânsız olduğunu düşündü! Bir kişinin özelliklerini gözlemleme sıramız çoğu zaman tesadüfe bağlıdır. Ama sıra önemlidir, çünkü hale etkisi ilk izlenimlerin ağırlığını artırır; bazen öyle ki sonraki bilgiler büyük ölçüde boşa gider.",
+   "noktalar": [
+    "Alan ve Ben aynı altı sıfata sahip, yalnızca sıra ters",
+    "İlk sıfatlar sonrakilerin anlamını değiştirir: Alan çok daha olumlu görülür",
+    "“İnatçı” gibi belirsiz bir sıfat bağlama göre yorumlanır",
+    "Üçer sıfatı farklı kişilere ait sananlar, altısının tek kişide olmasını imkânsız buldu",
+    "Hale etkisi ilk izlenimin ağırlığını artırır; sonraki bilgi boşa gidebilir"
+   ]
+  },
+  {
+   "baslik": "Kahneman'ın not verme deneyimi: tutarlılık sahteydi",
+   "metin": "Kahneman profesörlüğünün ilk yıllarında öğrencilerin yazılı sınavlarını geleneksel yolla notlandırıyordu: Bir sınav kitapçığını alıyor, o öğrencinin bütün kompozisyonlarını art arda okuyup notluyor, toplamı hesaplayıp bir sonraki öğrenciye geçiyordu. Sonunda her kitapçıktaki notların çarpıcı biçimde benzer olduğunu fark etti ve notlamasında hale etkisi olduğundan, notladığı ilk sorunun genel not üzerinde orantısız bir etkisi olduğundan şüphelendi. Mekanizma basitti: İlk kompozisyona yüksek not verdiyse, sonradan belirsiz ya da muğlak bir ifadeyle karşılaştığında öğrenci lehine yorum yapıyordu. Makul görünüyordu: İlk kompozisyonda bu kadar iyi olan biri ikincisinde aptalca bir hata yapmazdı! Ama ciddi bir sorun vardı: Bir öğrenci biri güçlü biri zayıf iki kompozisyon yazdıysa, hangisini önce okuduğuna göre farklı bir final notu çıkıyordu. Öğrencilere iki kompozisyonun eşit ağırlıkta olduğunu söylemişti ama bu doğru değildi; bu kabul edilemezdi. Yeni bir yöntem benimsedi: Kitapçıkları sırayla okumak yerine bütün öğrencilerin ilk soruya verdiği cevapları okuyup notladı, sonra bir sonraki soruya geçti. İkinci kompozisyonu okurken (bilinçsizce bile) etkilenmemek için bütün notları kitapçığın iç arka sayfasına yazdı. Yeni yönteme geçtikten kısa süre sonra rahatsız edici bir şey fark etti: Notlarına olan güveni eskisinden çok daha düşüktü. Bir öğrencinin ikinci kompozisyonundan hayal kırıklığına uğrayıp düşük not yazmak için arka sayfaya gittiğinde, bazen aynı öğrencinin ilk kompozisyonuna en yüksek notu verdiğini görüyordu. Henüz yazmadığı notu değiştirerek tutarsızlığı azaltma isteği duyuyor ve “asla bu ayartmaya boyun eğme” kuralına uymakta zorlanıyordu. Notlarından daha az memnun ve daha az emindi; ama bunu iyiye işaret saydı. Eski tutarlılık sahteydi: Bilişsel rahatlık yaratıyordu ve tembel Sistem 2 final notunu memnuniyetle kabul ediyordu. Yeni yöntemle ortaya çıkan rahatsız edici tutarsızlık gerçekti: Hem tek bir sorunun öğrencinin bilgisini ölçmede yetersizliğini hem de kendi notlamasının güvenilmezliğini yansıtıyordu.",
+   "noktalar": [
+    "Eski yöntem: bir öğrencinin bütün kompozisyonlarını art arda notlamak",
+    "İlk kompozisyonun notu sonrakileri etkiliyordu (hale etkisi)",
+    "Yeni yöntem: bütün öğrencilerin aynı sorusunu birlikte notla, notları gizle",
+    "Güven azaldı ama bu iyiye işaretti",
+    "Eski tutarlılık sahteydi; yeni tutarsızlık gerçeği yansıtıyordu"
+   ]
+  },
+  {
+   "baslik": "Hatayı ilişkisizleştir! (decorrelate error)",
+   "metin": "Kahneman'ın hale etkisini dizginlemek için benimsediği yöntem genel bir ilkeye uyar: Hatayı ilişkisizleştir! Bu ilkenin nasıl çalıştığını anlamak için çok sayıda gözlemciye bozuk para dolu cam kavanozlar gösterildiğini ve her kavanozdaki para sayısını tahmin etmelerinin istendiğini düşün. James Surowiecki'nin çok satan “Kalabalıkların Bilgeliği” (The Wisdom of Crowds) kitabında açıkladığı gibi, bu tür görevlerde bireyler çok kötü performans gösterir ama bireysel yargıların toplamı dikkat çekici derecede iyidir. Bazı kişiler gerçek sayıyı fazlasıyla abartır, bazıları küçümser; ama çok sayıda yargının ortalaması alınınca ortalama oldukça isabetli olur. Mekanizma basittir: Herkes aynı kavanoza bakar, yani yargıların ortak bir temeli vardır. Öte yandan bireylerin hataları birbirinden bağımsızdır ve (sistematik bir yanlılık yoksa) ortalamada sıfıra yaklaşır. Ama hata azaltmanın sihri ancak gözlemler bağımsız ve hatalar ilişkisiz olduğunda iyi çalışır. Gözlemciler ortak bir yanlılığa sahipse yargıların toplanması onu azaltmaz. Gözlemcilerin birbirini etkilemesine izin vermek, örneklem büyüklüğünü ve onunla birlikte grup tahmininin isabetini fiilen azaltır. Birden çok kanıt kaynağından en yararlı bilgiyi elde etmek için bu kaynakları her zaman birbirinden bağımsız tutmaya çalışmalısın. Bu kural iyi polis usulünün de parçasıdır: Bir olayın birden çok tanığı varsa ifade vermeden önce olayı konuşmalarına izin verilmez. Amaç yalnızca düşmanca tanıkların işbirliğini önlemek değil, tarafsız tanıkların da birbirini etkilemesini önlemektir. Deneyimlerini paylaşan tanıklar ifadelerinde benzer hatalar yapma eğiliminde olur ve sağladıkları toplam bilginin değeri düşer. Bilgi kaynaklarındaki gereksiz tekrarı ortadan kaldırmak her zaman iyi bir fikirdir.",
+   "noktalar": [
+    "Kavanozdaki paralar: bireyler kötü, ortalama şaşırtıcı derecede iyi tahmin eder",
+    "Bağımsız hatalar ortalamada birbirini götürür",
+    "Ortak yanlılık varsa toplama onu azaltmaz",
+    "Gözlemcilerin birbirini etkilemesi isabeti düşürür",
+    "Polis usulü: tanıklar ifade öncesi olayı konuşmaz"
+   ]
+  },
+  {
+   "baslik": "Toplantılarda bağımsız yargı: önce herkes yazsın",
+   "metin": "Bağımsız yargılar (ve ilişkisiz hatalar) ilkesinin, kurumlarda yöneticilerin iş günlerinin büyük kısmını geçirdiği toplantıların yürütülmesine doğrudan uygulamaları vardır. Basit bir kural yardımcı olabilir: Bir konu tartışılmadan önce kurulun bütün üyelerinden kendi pozisyonlarının çok kısa bir özetini yazmaları istenmelidir. Bu yöntem, gruptaki bilgi ve görüş çeşitliliğinin değerinden iyi yararlanır. Standart açık tartışma pratiği ise erken ve kendinden emin konuşanların görüşlerine fazla ağırlık verir ve diğerlerinin onların arkasına dizilmesine yol açar.",
+   "noktalar": [
+    "Tartışmadan önce herkes kendi pozisyonunu kısaca yazar",
+    "Grup çeşitliliğinin değeri korunur",
+    "Açık tartışma erken ve iddialı konuşanlara fazla ağırlık verir",
+    "Diğerleri ilk konuşanların arkasına dizilir"
+   ]
+  },
+  {
+   "baslik": "Ne görüyorsan o vardır (WYSIATI)",
+   "metin": "Kahneman, Amos'la ilk yıllarından en sevdiği anılarından birini anlatıyor: Amos, lisans yıllarında felsefe dersi aldığı bir profesörü kusursuz taklit ederek, koyu Alman aksanıyla İbranice homurdanırdı: “Var Olanın Önceliğini (Primat of the Is) asla unutmamalısın.” Hocanın ne demek istediği ne Kahneman'a ne de muhtemelen Amos'a hiç netleşmedi; ama Amos'un şakaları hep bir noktaya değinirdi. Zihnimizin şu anda mevcut olan bilgiyi ve sahip olmadığımız bilgiyi ele alış biçimi arasındaki dikkat çekici asimetriyle her karşılaştıklarında bu söz akıllarına geliyordu. Çağrışım makinesinin temel tasarım özelliği yalnızca aktive edilmiş fikirleri temsil etmesidir. Bellekten (bilinçsizce bile) geri çağrılmayan bilgi yokmuş gibidir. Sistem 1, o an aktive olmuş fikirleri içeren olabilecek en iyi hikâyeyi kurmada ustadır; ama sahip olmadığı bilgiyi hesaba katmaz (katamaz). Sistem 1 için başarı ölçüsü kurabildiği hikâyenin tutarlılığıdır; hikâyenin dayandığı verinin miktarı ve kalitesi büyük ölçüde önemsizdir. Bilgi kıt olduğunda, ki bu sık görülür, Sistem 1 sonuca atlama makinesi gibi çalışır. Şunu düşün: “Mindik iyi bir lider olur mu? Zeki ve güçlüdür…” Aklına hızla bir cevap geldi: evet. Elindeki çok sınırlı bilgiye göre en iyi cevabı seçtin ama aceleci davrandın. Ya sonraki iki sıfat yozlaşmış ve zalim olsaydı? Ne yapmadığına dikkat et: “Birinin liderliği hakkında fikir oluşturmadan önce neyi bilmem gerekir?” diye sormadın. Sistem 1 ilk sıfattan itibaren kendi kendine çalışmaya başladı: zeki iyidir, zeki ve güçlü çok iyidir. İki sıfattan kurulabilecek en iyi hikâye budur ve Sistem 1 onu büyük bir bilişsel rahatlıkla sundu. Yeni bilgi gelirse hikâye revize edilir ama bekleme ve öznel rahatsızlık yoktur; ilk izlenim lehine bir yanlılık da kalır. Tutarlılık arayan bir Sistem 1 ile tembel bir Sistem 2'nin birleşimi, Sistem 2'nin Sistem 1'in ürettiği izlenimleri yakından yansıtan pek çok sezgisel inancı onaylayacağı anlamına gelir. Elbette Sistem 2 kanıtlara daha sistematik yaklaşabilir, bir karar öncesi işaretlenmesi gereken kutuların listesini izleyebilir; ev alırken olduğu gibi sahip olmadığın bilgiyi bilinçli olarak ararsın. Yine de Sistem 1 en dikkatli kararları bile etkiler; girdisi hiç kesilmez. Kahneman sınırlı kanıta dayanarak sonuca atlamayı o kadar önemli buluyor ki ona hantal bir kısaltma veriyor: WYSIATI, yani “what you see is all there is” (ne görüyorsan o vardır). Sistem 1, izlenimleri ve sezgileri doğuran bilginin hem kalitesine hem miktarına karşı kökten duyarsızdır.",
+   "noktalar": [
+    "Amos'un şakası: “Var Olanın Önceliği”",
+    "Çağrışım makinesi yalnızca aktive olmuş fikirleri temsil eder",
+    "Sistem 1'in başarı ölçüsü hikâyenin tutarlılığıdır, verinin miktarı ya da kalitesi değil",
+    "“Mindik zeki ve güçlü” → hemen “iyi lider” sonucu",
+    "WYSIATI: Ne görüyorsan o vardır",
+    "Sistem 1 bilginin kalitesine ve miktarına kökten duyarsızdır"
+   ]
+  },
+  {
+   "baslik": "Tek taraflı kanıt deneyi: daha az bilgi, daha çok güven",
+   "metin": "Amos ve Stanford'daki iki yüksek lisans öğrencisi, WYSIATI ile doğrudan ilgili bir çalışma bildirdi: Tek taraflı kanıt verilen ve bunu bilen insanların tepkisini gözlemlediler. Katılımcılara şu gibi hukuki senaryolar verildi: 3 Eylül'de 43 yaşındaki sendika temsilcisi davacı David Thornton, Thrifty Drug Mağazası #168'de rutin bir sendika ziyareti yapıyordu. Gelişinden on dakika sonra bir mağaza müdürü onunla yüzleşti ve artık mağaza katında sendikalı çalışanlarla konuşamayacağını, onlarla molalarında arka odada görüşmesi gerektiğini söyledi. Böyle bir talebe sendika sözleşmesi izin veriyordu ama daha önce hiç uygulanmamıştı. Thornton itiraz edince bu şartlara uymak, mağazadan ayrılmak ya da tutuklanmak seçenekleri sunuldu. Thornton, işi aksatmadığı sürece çalışanlarla katta on dakikaya kadar konuşmasına hep izin verildiğini, rutin ziyaret usulünü değiştirmektense tutuklanmayı tercih edeceğini söyledi. Müdür polisi çağırdı ve Thornton izinsiz girişten mağazada kelepçelendi. Kayda alınıp kısa bir süre nezarete konduktan sonra bütün suçlamalar düşürüldü. Thornton haksız tutuklama gerekçesiyle Thrifty Drug'a dava açıyor. Herkesin okuduğu bu arka plana ek olarak farklı gruplar tarafların avukatlarının sunumlarını dinledi. Doğal olarak sendikacının avukatı tutuklamayı bir yıldırma girişimi olarak anlattı; mağazanın avukatı ise mağazada konuşmanın işi aksattığını ve müdürün uygun davrandığını savundu. Bazı katılımcılar, bir jüri gibi, iki tarafı da dinledi. Avukatlar arka plan hikâyesinden çıkarılamayacak yararlı hiçbir bilgi eklemedi. Katılımcılar düzeneğin tamamen farkındaydı ve yalnızca bir tarafı dinleyenler diğer tarafın argümanını kolayca kendileri üretebilirdi. Yine de tek taraflı kanıt sunumunun yargılar üzerinde çok belirgin bir etkisi oldu. Dahası, tek taraflı kanıt görenler iki tarafı da görenlere göre yargılarından daha emindi. Bu, insanların yaşadığı güvenin, eldeki bilgiden kurabildikleri hikâyenin tutarlılığıyla belirlendiği varsayımıyla tam olarak örtüşür. İyi bir hikâye için önemli olan bilginin eksiksizliği değil tutarlılığıdır. Hatta az bilmenin, bildiğin her şeyi tutarlı bir örüntüye oturtmayı kolaylaştırdığını sık sık görürsün.",
+   "noktalar": [
+    "Thornton – Thrifty Drug davası: herkes aynı arka planı okudu",
+    "Bazıları yalnızca bir avukatı, bazıları ikisini dinledi; avukatlar yeni bilgi eklemedi",
+    "Tek taraflı sunum yargıları belirgin biçimde etkiledi",
+    "Tek tarafı dinleyenler kararlarından daha emindi",
+    "Güven, hikâyenin tutarlılığından gelir; bilginin eksiksizliğinden değil"
+   ]
+  },
+  {
+   "baslik": "WYSIATI'nin açıkladığı önyargılar: aşırı güven, çerçeveleme, taban oranı ihmali",
+   "metin": "WYSIATI tutarlılığa ve bir ifadeyi doğru kabul etmemize yol açan bilişsel rahatlığa ulaşmayı kolaylaştırır. Hızlı düşünebilmemizi ve karmaşık bir dünyada kısmi bilgiden anlam çıkarabilmemizi açıklar. Çoğu zaman kurduğumuz tutarlı hikâye makul bir eylemi destekleyecek kadar gerçeğe yakındır. Ama Kahneman WYSIATI'yi uzun ve çeşitli bir yargı ve seçim önyargıları listesini açıklamak için de kullanacak. Bunlardan üçü: Aşırı güven (overconfidence): WYSIATI kuralının ima ettiği gibi kanıtın ne miktarı ne kalitesi öznel güvende pek sayılır. İnsanların inançlarına güveni büyük ölçüde gördükleri şey hakkında anlatabildikleri hikâyenin kalitesine bağlıdır, az görseler bile. Yargımız için kritik olması gereken kanıtın eksik olabileceğini çoğu zaman hesaba katmayız. Üstelik çağrışım sistemimiz tutarlı bir aktivasyon örüntüsüne yerleşip şüpheyi ve belirsizliği bastırma eğilimindedir. Çerçeveleme etkileri (framing effects): Aynı bilginin farklı sunuluş biçimleri farklı duygular uyandırır. “Ameliyattan bir ay sonra hayatta kalma olasılığı yüzde 90” ifadesi, eşdeğer olan “ameliyattan sonraki bir ay içinde ölüm oranı yüzde 10” ifadesinden daha güven vericidir. Benzer şekilde “yüzde 90 yağsız” diye tanıtılan şarküteri ürünleri “yüzde 10 yağlı” diye tanıtılanlardan daha çekicidir. Alternatif ifadelerin eşdeğerliği açıktır ama bir kişi normalde yalnızca birini görür ve gördüğü şey vardır. Taban oranı ihmali (base-rate neglect): Çoğu zaman kütüphaneci sanılan uysal ve düzenli Steve'i hatırla. Kişilik tarifi belirgin ve canlıdır; erkek kütüphanecilerden çok daha fazla erkek çiftçi olduğunu kesinlikle bilsen de, soruyu ilk düşündüğünde bu istatistiksel gerçek neredeyse kesinlikle aklına gelmedi. Gördüğün, var olan her şeydi.",
+   "noktalar": [
+    "WYSIATI hızlı düşünmeyi ve kısmi bilgiden anlam çıkarmayı sağlar",
+    "Aşırı güven: güven, hikâyenin kalitesine bağlıdır; eksik kanıt hesaba katılmaz",
+    "Çerçeveleme: %90 hayatta kalma, %10 ölümden daha güven verici",
+    "“%90 yağsız”, “%10 yağlı”dan daha çekici",
+    "Taban oranı ihmali: Steve'in tarifi canlı, çiftçi sayısı akla gelmez"
+   ]
+  }
+ ],
+ "puf": [
+  "Yabancı bir durumda, riskler yüksekken ve bilgi toplama zamanı yokken ilk sonucuna özellikle şüpheyle yaklaş.",
+  "Bir hipotezi test ederken onu doğrulayan değil, çürütebilecek kanıtı ara: “Yanılıyorsam ne görürdüm?”",
+  "Yorgunken ve dikkatin dağınıkken gelen reklam ya da teklif mesajlarına hemen “evet” deme; Sistem 2 o an inanmamakta zorlanır.",
+  "Biriyle ilgili tek bir olumlu (veya olumsuz) izlenim, hakkında bilmediğin özellikleri de boyamasın; Joan örneğini hatırla.",
+  "Değerlendirme yaparken (sınav, başvuru, mülakat cevapları) her soruyu bütün adaylar için ayrı ayrı notla ve önceki notları gizle.",
+  "Bir değerlendirmede tutarlılık hissin azaldıysa bu kötü değil; sahte tutarlılığın kırıldığını gösterebilir.",
+  "Toplantılarda tartışmadan önce herkesin görüşünü kısaca yazmasını iste; erken ve iddialı konuşanların etkisini azaltır.",
+  "Tahmin toplarken (satış, bütçe, proje süresi) kişilerin birbirinin tahminini görmeden yazmasını sağla: hatayı ilişkisizleştir.",
+  "Karar vermeden önce “Bu konuda bilmediğim ama önemli olabilecek ne var?” sorusunu yaz; WYSIATI'ye karşı en basit panzehir.",
+  "Tek bir danışmanın ya da tek bir raporun sunduğu tutarlı hikâyeye fazla güvenme; tek taraflı bilgi güveni sahte biçimde artırır.",
+  "Bir haberi ya da ürünü değerlendirirken alternatif çerçeveyi kendin kur: “%90 başarı” = “%10 başarısızlık”.",
+  "Canlı bir kişi tarifiyle karşılaştığında taban oranını (o gruptan kaç kişi var?) bilinçli olarak sor."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yönetim kurulu, harika bir sunum yapan bir yönetici adayının yönetim becerileri hakkında hiçbir somut veri olmadan onu çok yetkin bulduğunu söylüyor.",
+   "soru": "Bölümdeki “Speaking of” cümlelerine göre en uygun yorum hangisi?",
+   "secenekler": [
+    "“Sunum iyi olduğuna göre yönetim becerisi de büyük olasılıkla güçlüdür.”",
+    "“Kurul üyelerinin çoğu aynı fikirde olduğu için yargı güvenilirdir.”",
+    "“Yönetim becerisini bilmiyor; iyi sunumun hale etkisine dayanıyor.”",
+    "“Sunum becerisi yöneticilik için en önemli ve yeterli göstergedir.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Bu kişinin yönetim becerileri hakkında hiçbir şey bilmiyor. Tek dayanağı iyi bir sunumdan gelen hale etkisi.” Bir izlenim, gözlemlenmemiş özelliklere de yayılır."
+  },
+  {
+   "durum": "Bir şirket, yeni pazara girme kararını yalnızca tek bir danışmanlık firmasının olumlu raporuna dayanarak veriyor. Yönetim karardan son derece emin.",
+   "soru": "WYSIATI açısından bu güvenin sorunu nedir?",
+   "secenekler": [
+    "Danışmanlık raporları her zaman yanlı ve güvenilmezdir",
+    "Rapor olumlu olduğu için karar kesinlikle yanlıştır",
+    "Tek rapor yeterlidir; asıl sorun kararın gereğinden geç verilmesidir",
+    "Güven, az bilgiye rağmen hikâyenin tutarlılığından geliyor"
+   ],
+   "aciklama": "Kitaptaki cümle: “O büyük kararı tek bir danışmanın iyi raporuna dayanarak verdiler. WYSIATI. Ne kadar az bilgiye sahip olduklarının farkında değillerdi.” Güven, eksiksizlikten değil tutarlılıktan doğar."
+  },
+  {
+   "durum": "Bir yatırım komitesi bir şirketin değerini tahmin etmek için toplanıyor. Başkan toplantıyı kendi yüksek tahminini anlatarak açıyor; diğer üyeler de birbiri ardına benzer tahminler söylüyor.",
+   "soru": "Kahneman'ın önerdiği yöntem hangisidir?",
+   "secenekler": [
+    "Tartışmadan önce herkesin tahminini ayrı ayrı yazmasını sağlamak",
+    "Başkanın tahmininin uzun deneyimine dayandığını kabul edip onaylamak",
+    "En son konuşan üyenin tahminini esas almak",
+    "Tartışmayı uzatarak herkesi tek bir rakamda uzlaştırmak"
+   ],
+   "aciklama": "“Hatayı ilişkisizleştir” ilkesi: Tartışmadan önce herkes pozisyonunu kısaca yazmalı. Açık tartışma erken ve iddialı konuşanlara fazla ağırlık verir; diğerleri onların arkasına dizilir."
+  },
+  {
+   "durum": "Bir trafik kazasının üç tanığı polis gelmeden önce olayı aralarında uzun uzun konuşuyor. Sonra verdikleri ifadeler neredeyse birebir aynı çıkıyor.",
+   "soru": "Bölüme göre bu benzerlik hakkında ne söylenebilir?",
+   "secenekler": [
+    "İfadelerin aynı olması olayın kesinlikle böyle geliştiğini kanıtlar",
+    "Tanıklar birbirini etkilediği için hatalar benzeşmiş olabilir",
+    "Tanıkların konuşması bağımsız gözlemlerin isabetini daima artırır",
+    "Benzer ifadeler yalnızca tanıkların yalan söylediğini gösterir"
+   ],
+   "aciklama": "İyi polis usulünde tanıklar ifade öncesi konuşturulmaz; amaç tarafsız tanıkların da birbirini etkilemesini önlemektir. Deneyim paylaşan tanıklar benzer hatalar yapar ve toplam bilgi değeri düşer."
+  },
+  {
+   "durum": "Bir İK uzmanı, işe alım mülakatlarında adayın ilk sorudaki parlak cevabından sonra diğer cevaplardaki belirsizlikleri hep aday lehine yorumladığını fark ediyor.",
+   "soru": "Kahneman'ın not verme deneyiminden çıkan ders ona ne önerir?",
+   "secenekler": [
+    "İlk cevabın en önemli ve en güvenilir gösterge olduğunu kabul etmek",
+    "Adayların bütün cevaplarını tek bir genel izlenimle puanlamak",
+    "Her soruyu bütün adaylar için ayrı puanlayıp puanları gizlemek",
+    "Mülakatı kısaltıp yalnızca ilk soruyu sormak"
+   ],
+   "aciklama": "Kahneman ilk kompozisyonun notunun sonrakileri etkilediğini fark edince bütün öğrencilerin aynı sorusunu birlikte notlamaya ve notları gizlemeye başladı. Güveni azaldı ama yöntem daha doğruydu."
+  },
+  {
+   "durum": "Bir sigorta şirketi aynı poliçeyi iki farklı broşürle tanıtıyor: Biri “Müşterilerimizin %95'i hasar sürecinden memnun”, diğeri “Müşterilerimizin %5'i hasar sürecinden memnun değil” diyor. Birincisi çok daha fazla satış getiriyor.",
+   "soru": "Bu fark hangi etkiyle açıklanır?",
+   "secenekler": [
+    "Taban oranı ihmali",
+    "Hale etkisi",
+    "Salt maruz kalma etkisi",
+    "Çerçeveleme etkisi"
+   ],
+   "aciklama": "Eşdeğer bilginin farklı sunuluşu farklı duygular uyandırır (%90 hayatta kalma ile %10 ölüm gibi). Kişi normalde yalnızca bir çerçeveyi görür ve WYSIATI devreye girer."
+  },
+  {
+   "durum": "Bir arkadaşın, yeni tanıştığı birinin bir hayır projesi için ideal gönüllü olacağından emin; tek dayanağı onunla bir yemekte çok keyifli sohbet etmiş olması.",
+   "soru": "Joan örneğine göre arkadaşının yargısı hakkında ne söylenebilir?",
+   "secenekler": [
+    "Kanıt yok; boşluk, sempatiye uyan bir tahminle doldurulmuş",
+    "Sohbet becerisi gönüllülüğe isteğin güvenilir bir göstergesidir",
+    "Keyifli insanlar istatistiksel olarak her zaman daha cömerttir",
+    "Yargı doğrudur çünkü ilk izlenimler hiç yanılmaz"
+   ],
+   "aciklama": "Joan'ın cömertliği hakkında neredeyse hiçbir şey bilmeyiz; ama onu sevdiğimiz için cömert olduğuna inanmaya yatkın oluruz. Hale etkisi kanıtsız boşluğu duygusal tepkimize uygun tahminle doldurur."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre sonuca atlamak hangi koşulda risklidir?",
+   "secenekler": [
+    "Sonuç büyük olasılıkla doğru ve olası bir hata ucuzken",
+    "Atlama çok zaman ve çaba kazandırırken",
+    "Durum tanıdık ve zaman bolken",
+    "Durum yabancı, riskler yüksek ve zaman kısıtlıyken"
+   ],
+   "aciklama": "Durum tanıdık değilse, riskler yüksekse ve bilgi toplamaya zaman yoksa sonuca atlamak risklidir; sezgisel hatalar bu koşullarda olasıdır."
+  },
+  {
+   "soru": "Şekil 6'da ortadaki aynı şekil neden bir yerde B, diğer yerde 13 diye okunur?",
+   "secenekler": [
+    "Bağlam, belirsiz öğenin yorumunu belirler",
+    "Okurken soldan sağa doğru dikkatimiz azalır",
+    "Şekiller aslında birbirinden biraz farklıdır",
+    "Harfler her zaman sayılardan önce tanınır"
+   ],
+   "aciklama": "Aynı şekil harf bağlamında harf, sayı bağlamında sayı olarak okunur; belirsizlik fark edilmeden çözülür."
+  },
+  {
+   "soru": "“Ann bankaya yaklaştı” (Ann approached the bank) cümlesinde belirsizlik nedir?",
+   "secenekler": [
+    "Ann'in kim olduğu belli değildir",
+    "“Bank” hem banka hem nehir kıyısı demektir",
+    "Ann'in ne zaman ve neden yaklaştığı belli değildir",
+    "“Approached” fiili iki anlamlıdır"
+   ],
+   "aciklama": "Bank hem banka hem nehir kıyısıdır. Önceki cümle nehirle ilgili olsaydı farklı bir sahne hayal ederdik; bağlam yokken Sistem 1 en olası bağlamı kendisi üretir."
+  },
+  {
+   "soru": "Kitaba göre Sistem 1 belirsizliği çözerken hangi bilgiye en çok ağırlık verir?",
+   "secenekler": [
+    "En uzak çocukluk anılarına",
+    "Mantıksal ve matematiksel olasılık hesabına",
+    "Yakın olaylara ve mevcut bağlama",
+    "Başkalarının görüşlerine"
+   ],
+   "aciklama": "Bahis kuralları akıllıcadır: Yakın olaylar ve mevcut bağlam en çok ağırlığa sahiptir; yakın bir olay yoksa daha uzak anılar devreye girer."
+  },
+  {
+   "soru": "Bilinçli şüphe neden Sistem 1'in repertuvarında yoktur?",
+   "secenekler": [
+    "Çünkü Sistem 1 hiçbir zaman hata yapmaz",
+    "Çünkü Sistem 1 yalnızca görsel ve işitsel bilgiyle çalışır",
+    "Çünkü şüphe yalnızca duygusal bir tepkidir",
+    "Çünkü çelişen yorumları birlikte tutmak çaba ister"
+   ],
+   "aciklama": "Şüphe, birbiriyle uyuşmayan yorumları aynı anda akılda tutmayı gerektirir ve bu zihinsel çaba ister; belirsizlik ve şüphe Sistem 2'nin alanıdır."
+  },
+  {
+   "soru": "Gilbert'in teorisine göre bir ifadeyi anlamak neyle başlar?",
+   "secenekler": [
+    "Ona inanma girişimiyle",
+    "Onu reddetmeye çalışmakla",
+    "Kaynağını sorgulamakla",
+    "Onu bir başkasına anlatmakla"
+   ],
+   "aciklama": "Gilbert'e (Spinoza'dan) göre anlamak, fikrin doğru olsaydı ne anlama geleceğini bilmeyi, yani önce inanmayı gerektirir; inanmamak sonradan gelen bir Sistem 2 işlemidir."
+  },
+  {
+   "soru": "Gilbert'in “dinca bir alevdir” deneyinde rakam tutan katılımcılara ne oldu?",
+   "secenekler": [
+    "Doğru etiketli cümlelerin hepsini yanlış sandılar",
+    "Yanlış etiketli cümlelerin çoğunu doğru sandılar",
+    "Bütün cümleleri unuttular",
+    "Performansları kontrol grubundan daha iyiydi"
+   ],
+   "aciklama": "Sistem 2'nin meşgul olması inanmamayı zorlaştırdı; tükenmiş katılımcılar pek çok yanlış cümleyi doğru sandı."
+  },
+  {
+   "soru": "“Pozitif test stratejisi” nedir?",
+   "secenekler": [
+    "Hipotezi çürütebilecek verileri aramak",
+    "Bütün kanıtları rastgele örneklemek",
+    "Hipotezi doğrulayacak kanıtları aramak",
+    "Kararı başkalarının görüşüne göre vermek"
+   ],
+   "aciklama": "Pozitif test stratejisi doğrulayıcı kanıtları aramaktır; bilim felsefecileri ise hipotezi çürütmeye çalışarak test etmeyi öğütler."
+  },
+  {
+   "soru": "Önümüzdeki 30 yılda Kaliforniya'yı tsunami vurma olasılığı sorulduğunda neden olasılığı abartmaya yatkınız?",
+   "secenekler": [
+    "Çünkü tsunami istatistikleri kamuoyundan gizli tutulur",
+    "Çünkü insanlar doğa olaylarını her zaman küçümser",
+    "Çünkü Kaliforniya'da her yıl tsunami olur",
+    "Çünkü akla gelen tsunami imgeleri olasılığı şişirir"
+   ],
+   "aciklama": "Soru tsunami imgelerini çağırır; Sistem 1'in doğrulayıcı yanlılığı uç ve olasılıksız olayların olasılığının abartılmasına yol açar."
+  },
+  {
+   "soru": "Joan örneğinde Joan'ın cömertliği hakkında aslında ne biliriz?",
+   "secenekler": [
+    "Neredeyse hiçbir şey",
+    "Çok şey; sempatik insanlar cömerttir",
+    "Onun cimri olduğunu",
+    "Bağış geçmişini"
+   ],
+   "aciklama": "Sosyal ortamda hoş olmakla cömert bağışçı olmak arasında bağ olduğuna inanmak için pek neden yoktur; boşluk duygusal tepkiyle doldurulur."
+  },
+  {
+   "soru": "Asch'ın deneyinde Alan ve Ben'in tanımları arasındaki fark nedir?",
+   "secenekler": [
+    "Alan'ın tanımında daha fazla olumlu sıfat vardır",
+    "Sıfatlar aynıdır, yalnızca sıraları terstir",
+    "Ben'in tanımında “zeki” sıfatı yoktur",
+    "Alan bir kadın, Ben bir erkektir"
+   ],
+   "aciklama": "Altı sıfat aynıdır; ama ilk sıfatlar sonrakilerin anlamını değiştirdiği için Alan çok daha olumlu algılanır."
+  },
+  {
+   "soru": "Kahneman'ın not verme yöntemini değiştirdikten sonra notlarına olan güveni nasıl değişti?",
+   "secenekler": [
+    "Arttı, çünkü notlar artık çok daha tutarlı hale geldi",
+    "Değişmedi, çünkü notlar aynı kaldı",
+    "Azaldı; bu da yöntemin iyi olduğuna işaretti",
+    "Arttı, çünkü daha hızlı notlamaya başladı"
+   ],
+   "aciklama": "Güveni azaldı; çünkü aynı öğrencinin kompozisyonları arasındaki gerçek tutarsızlığı görmeye başladı. Eski tutarlılık sahteydi."
+  },
+  {
+   "soru": "Kavanozdaki bozuk para tahminlerinin ortalaması hangi koşulda isabetli olur?",
+   "secenekler": [
+    "Gözlemciler tahminlerini birlikte tartıştığında",
+    "Yalnızca uzmanların tahmini alındığında",
+    "Gözlemcilerin hepsi aynı yanlılığa sahip olduğunda",
+    "Bireysel hatalar bağımsız ve ilişkisiz olduğunda"
+   ],
+   "aciklama": "Hata azaltma sihri, gözlemler bağımsız ve hatalar ilişkisiz olduğunda çalışır; ortak yanlılık ya da karşılıklı etkileşim bunu bozar."
+  },
+  {
+   "soru": "Polis neden tanıkların ifade vermeden önce olayı konuşmasına izin vermez?",
+   "secenekler": [
+    "Tarafsız tanıkların da birbirini etkilemesini önlemek için",
+    "Yalnızca düşmanca tanıkların aralarında işbirliği yapmasını önlemek için",
+    "Tanıkların ayrıntıları unutmasını sağlamak için",
+    "İfade alma sürecini mümkün olduğunca hızlandırmak için"
+   ],
+   "aciklama": "Amaç yalnızca işbirliğini değil, tarafsız tanıkların birbirini etkilemesini de önlemektir; paylaşılan deneyim hataları benzeştirir."
+  },
+  {
+   "soru": "WYSIATI kısaltması neyi ifade eder?",
+   "secenekler": [
+    "Ne düşünüyorsan o olursun",
+    "Ne görüyorsan o vardır",
+    "Ne istersen onu görürsün",
+    "Ne bilirsen o kadar emin olursun"
+   ],
+   "aciklama": "What you see is all there is: Sistem 1 yalnızca eldeki bilgiyle hikâye kurar ve bilginin kalitesine ve miktarına duyarsızdır."
+  },
+  {
+   "soru": "“Mindik iyi bir lider olur mu? Zeki ve güçlüdür…” sorusunda Sistem 1 ne yapar?",
+   "secenekler": [
+    "Daha fazla bilgi gelmesini bekler",
+    "Liderlik için neyin bilinmesi gerektiğini sorar",
+    "İki sıfattan hemen “evet” hikâyesini kurar",
+    "Belirsizliği fark edip şüpheyle yaklaşır"
+   ],
+   "aciklama": "Sistem 1 ilk sıfattan itibaren çalışır: zeki iyi, zeki ve güçlü çok iyi. Sonraki sıfatlar “yozlaşmış ve zalim” olsa bile ilk izlenim lehine bir yanlılık kalır."
+  },
+  {
+   "soru": "Thornton davası deneyinde yalnızca bir tarafın avukatını dinleyen katılımcılar hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Diğer tarafın argümanlarını kendiliğinden ürettiler",
+    "Kararlarında iki tarafı dinleyenler kadar emindiler",
+    "Karar vermeyi reddettiler",
+    "İki tarafı dinleyenlerden daha emindiler"
+   ],
+   "aciklama": "Tek taraflı kanıt yargıyı belirgin biçimde etkiledi ve bu katılımcılar daha emindi; güven hikâyenin tutarlılığından gelir."
+  },
+  {
+   "soru": "Kitaba göre “%90 yağsız” ve “%10 yağlı” ifadeleri hangi önyargıyı örnekler?",
+   "secenekler": [
+    "Çerçeveleme etkisi",
+    "Aşırı güven",
+    "Taban oranlarının ihmali",
+    "Hale etkisi"
+   ],
+   "aciklama": "Eşdeğer bilginin farklı sunumu farklı duygular uyandırır; “%90 yağsız” daha çekicidir. Kişi genellikle yalnızca bir çerçeveyi görür."
+  },
+  {
+   "soru": "WYSIATI aşırı güveni nasıl açıklar?",
+   "secenekler": [
+    "Güven, eldeki kanıtın miktarı ve kalitesiyle doğru orantılıdır",
+    "Güven hikâyenin kalitesine bağlıdır; eksik kanıt sayılmaz",
+    "Güven yalnızca uzmanlıkla artar",
+    "Güven her zaman bilgiyle birlikte azalır"
+   ],
+   "aciklama": "Öznel güvende kanıtın ne miktarı ne kalitesi pek sayılır; az görsek bile anlatabildiğimiz hikâyenin kalitesi güveni belirler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sonuca atlamak ne zaman verimli?",
+   "arka": "Sonuç büyük olasılıkla doğru, ara sıra yapılan hatanın maliyeti kabul edilebilir ve atlamak çok zaman ve çaba kazandırıyorsa."
+  },
+  {
+   "on": "Sonuca atlamak ne zaman riskli?",
+   "arka": "Durum tanıdık değilse, riskler yüksekse ve daha fazla bilgi toplamaya zaman yoksa."
+  },
+  {
+   "on": "A B C / 12 13 14",
+   "arka": "Aynı belirsiz şekil bağlama göre B ya da 13 okunur; belirsizlik fark edilmeden çözülür."
+  },
+  {
+   "on": "Ann bankaya yaklaştı",
+   "arka": "Bank hem banka hem nehir kıyısı; bağlam yoksa Sistem 1 deneyime göre en olası yorumu seçer."
+  },
+  {
+   "on": "Şüphe kimin alanı?",
+   "arka": "Sistem 2'nin. Uyuşmayan yorumları aynı anda tutmak çaba ister; Sistem 1 reddettiği alternatiflerin kaydını tutmaz."
+  },
+  {
+   "on": "Gilbert'in inanma teorisi",
+   "arka": "Anlamak önce inanmayı gerektirir (Sistem 1); inanmamak sonradan gelen bir Sistem 2 işlemidir. “Beyaz balıklar şeker yer.”"
+  },
+  {
+   "on": "“Dinca bir alevdir” deneyi",
+   "arka": "Rakam yükü altındaki katılımcılar yanlış etiketli anlamsız cümlelerin çoğunu sonradan doğru sandı."
+  },
+  {
+   "on": "Doğrulama yanlılığı",
+   "arka": "“Sam arkadaş canlısı mı?” sorusu farklı anıları çağırır; pozitif test stratejisiyle hipotezi doğrulayan veri aranır."
+  },
+  {
+   "on": "Hale etkisi",
+   "arka": "Bir kişide gözlemlenmemiş özellikler dahil her şeyi sevme ya da sevmeme eğilimi; dünya temsilini olduğundan tutarlı yapar."
+  },
+  {
+   "on": "Joan'ın cömertliği",
+   "arka": "Sempatik Joan'ın cömert olduğuna dair kanıt yok; boşluk ona duyulan sevgiye uyan bir tahminle doldurulur."
+  },
+  {
+   "on": "Alan ve Ben (Asch)",
+   "arka": "Aynı altı sıfat, ters sıra: “zeki…kıskanç” Alan, “kıskanç…zeki” Ben'den çok daha olumlu görülür."
+  },
+  {
+   "on": "Not verme deneyimi",
+   "arka": "İlk kompozisyon sonrakileri etkiliyordu; çözüm: her soruyu bütün öğrenciler için ayrı notlamak, notları gizlemek."
+  },
+  {
+   "on": "Hatayı ilişkisizleştir (decorrelate error)",
+   "arka": "Kaynakları bağımsız tut: bağımsız hatalar ortalamada birbirini götürür, birbirini etkileyen gözlemciler isabeti düşürür."
+  },
+  {
+   "on": "Kalabalıkların bilgeliği",
+   "arka": "Surowiecki: Kavanozdaki parayı bireyler kötü tahmin eder, ama bağımsız tahminlerin ortalaması isabetlidir."
+  },
+  {
+   "on": "Toplantı kuralı",
+   "arka": "Tartışmadan önce herkes pozisyonunun kısa özetini yazsın; açık tartışma erken ve iddialı konuşanlara fazla ağırlık verir."
+  },
+  {
+   "on": "WYSIATI",
+   "arka": "What you see is all there is: Ne görüyorsan o vardır. Sistem 1 bilginin kalitesine ve miktarına kökten duyarsızdır."
+  },
+  {
+   "on": "Primat of the Is",
+   "arka": "Amos'un felsefe hocasını taklit ederken söylediği söz; eldeki ve eksik bilgiye zihnin asimetrik yaklaşımını hatırlatır."
+  },
+  {
+   "on": "Thornton / Thrifty Drug deneyi",
+   "arka": "Tek tarafı dinleyenler, avukatlar yeni bilgi eklemediği halde, iki tarafı dinleyenlerden daha emindi."
+  },
+  {
+   "on": "WYSIATI'nin açıkladığı üç önyargı",
+   "arka": "Aşırı güven, çerçeveleme etkileri (%90 hayatta kalma vs %10 ölüm), taban oranı ihmali (Steve)."
+  },
+  {
+   "on": "Söz: “Bu kişinin yönetim becerileri hakkında hiçbir şey bilmiyor. Tek dayanağı iyi bir sunumdan gelen hale etkisi.”",
+   "arka": "Bir izlenim gözlemlenmemiş özelliklere yayılır."
+  },
+  {
+   "on": "Söz: “Tartışmadan önce ayrı ayrı yargılar alarak hataları ilişkisizleştirelim.”",
+   "arka": "Bağımsız değerlendirmeler daha çok bilgi verir."
+  },
+  {
+   "on": "Söz: “O büyük kararı tek bir danışmanın iyi raporuna dayanarak verdiler. WYSIATI.”",
+   "arka": "Ne kadar az bilgiye sahip olduklarının farkında değillerdi."
+  },
+  {
+   "on": "Söz: “Hikâyelerini bozabilecek daha fazla bilgi istemediler. WYSIATI.”",
+   "arka": "Tutarlı hikâye, yeni bilgiye karşı direnç yaratır."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu kutudaki dizinin ortasındaki şekli çoğu insan nasıl okur?",
+   "secenekler": [
+    "13 sayısı olarak",
+    "B harfi olarak",
+    "R harfi olarak",
+    "8 rakamı olarak"
+   ],
+   "aciklama": "Harflerin (A ve C) bağlamında ortadaki belirsiz şekil B harfi olarak okunur. Aynı şekil sayıların arasında 13 diye okunur; bağlam yorumu belirler ve belirsizliği fark etmeyiz."
+  },
+  {
+   "soru": "Bu kutudaki dizinin ortasındaki şekli çoğu insan nasıl okur?",
+   "secenekler": [
+    "B harfi olarak",
+    "1 ve 3 ayrı rakamları olarak",
+    "13 sayısı olarak",
+    "Hiçbir anlamı olmayan bir işaret olarak"
+   ],
+   "aciklama": "12 ve 14'ün arasında aynı şekil 13 olarak okunur. Sistem 1 belirsizliği bağlama göre çözer ve reddettiği alternatifin kaydını tutmaz."
+  },
+  {
+   "soru": "Bu cümleyi okuyunca çoğu insanın aklına ilk ne gelir ve bu neyi gösterir?",
+   "secenekler": [
+    "Nehir kıyısına yürüyen bir kadın; cümlenin tek bir anlamı vardır",
+    "Hiçbir imge oluşmaz; bağlam olmadan cümle anlaşılmaz",
+    "Bir bankta oturan bir kadın; İngilizce bilgisi eksikliği",
+    "Bankaya giden bir kadın; belirsizlik fark edilmeden çözülür"
+   ],
+   "aciklama": "Bank hem banka hem nehir kıyısıdır. Bağlam yokken Sistem 1 deneyime göre en olası yorumu (banka) seçer ve başka bir yorum olasılığının farkına bile varmayız."
+  }
+ ]
+}

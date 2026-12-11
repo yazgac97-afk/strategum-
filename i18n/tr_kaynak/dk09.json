@@ -1,0 +1,547 @@
+{
+ "id": "dk09",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Yargılar Nasıl Oluşur?",
+ "alt": "Temel değerlendirmeler, yüzlerden yetkinlik okumak, ortalama ve toplam, yoğunluk eşleştirme ve zihinsel saçma",
+ "ozet": "Sistem 2 sorular sorar ve cevap arar; Sistem 1 ise niyet olmadan sürekli “temel değerlendirmeler” üretir ve bu değerlendirmeler zor soruların yerine kolayca geçer. Bu modülde Todorov'un yüz çalışmalarını, kümeleri prototiplerle temsil etmenin sonuçlarını (Exxon Valdez kuşları), boyutlar arası yoğunluk eşleştirmeyi (Julie örneği) ve gereğinden fazla hesaplayan “zihinsel saçma”yı öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Sorular Sistem 2'ye, sürekli değerlendirme Sistem 1'e",
+   "metin": "Cevaplayabileceğin soruların, ister başkası sorsun ister sen kendine sor, bir sınırı yoktur; değerlendirebileceğin özelliklerin de. Bu sayfadaki büyük harfleri sayabilir, evinin pencerelerinin yüksekliğini karşıdaki evinkiyle karşılaştırabilir, senatörünün siyasi geleceğini “mükemmel”den “felaket”e uzanan bir ölçekte değerlendirebilirsin. Sorular Sistem 2'ye yöneltilir; Sistem 2 soruları alır ya da üretir ve her iki durumda da cevapları bulmak için dikkati yönlendirip belleği tarar. Sistem 1 farklı çalışır: Zihnin içinde ve dışında olup biteni sürekli izler ve durumun çeşitli yönlerine dair, özel bir niyet olmadan ve çok az ya da hiç çabayla sürekli değerlendirmeler üretir. Bu temel değerlendirmeler sezgisel yargıda önemli rol oynar, çünkü daha zor soruların yerine kolayca geçerler; sezgisel kestirmeler ve önyargılar yaklaşımının temel fikri budur. Sistem 1'in iki özelliği daha bir yargının yerine başkasını koymayı destekler. Biri değerleri boyutlar arasında çevirme yeteneğidir; çoğu insanın kolay bulduğu şu soruyu cevaplarken bunu yaparsın: “Sam zekâsı kadar uzun boylu olsaydı ne kadar uzun olurdu?” Diğeri zihinsel saçmadır (mental shotgun): Sistem 2'nin belli bir soruyu cevaplama ya da belli bir özelliği değerlendirme niyeti, temel değerlendirmeler dahil başka hesaplamaları otomatik olarak tetikler.",
+   "noktalar": [
+    "Sorular Sistem 2'ye gider; o dikkati yönlendirip belleği tarar",
+    "Sistem 1 niyet ve çaba olmadan sürekli temel değerlendirmeler üretir",
+    "Temel değerlendirmeler zor soruların yerine kolayca geçer",
+    "Boyutlar arası çeviri: “Sam zekâsı kadar uzun olsaydı?”",
+    "Zihinsel saçma: bir hesaplama niyeti başka hesaplamaları da tetikler"
+   ]
+  },
+  {
+   "baslik": "Temel değerlendirmeler (basic assessments): ceylan ile şehirli",
+   "metin": "Sistem 1 evrim tarafından, bir organizmanın hayatta kalmak için çözmesi gereken ana sorunları sürekli değerlendirecek şekilde biçimlendirildi: İşler nasıl gidiyor? Bir tehdit ya da büyük bir fırsat var mı? Her şey normal mi? Yaklaşmalı mıyım, kaçınmalı mıyım? Bu sorular şehirdeki bir insan için savanadaki bir ceylana göre belki daha az acildir; ama tehdit düzeyine dair sürekli değerlendirme sağlamak için evrilmiş sinirsel mekanizmaları miras aldık ve kapatılmadılar. Durumlar sürekli olarak iyi ya da kötü, kaçmayı gerektiren ya da yaklaşmaya izin veren durumlar olarak değerlendirilir. İyi ruh hali ve bilişsel rahatlık, güvenlik ve tanıdıklık değerlendirmelerinin insandaki karşılıklarıdır.",
+   "noktalar": [
+    "Evrimsel sorular: İşler nasıl? Tehdit/fırsat var mı? Normal mi? Yaklaş mı kaç mı?",
+    "Tehdit değerlendiren mekanizmalar modern insanda da kapatılmadı",
+    "Durumlar sürekli iyi/kötü, kaç/yaklaş olarak değerlendirilir",
+    "İyi ruh hali ve bilişsel rahatlık = güvenlik ve tanıdıklık değerlendirmesi"
+   ]
+  },
+  {
+   "baslik": "Todorov: bir bakışta baskınlık ve güvenilirlik",
+   "metin": "Temel değerlendirmeye özel bir örnek, dostu düşmandan bir bakışta ayırt etme yeteneğidir. Bu yetenek tehlikeli bir dünyada hayatta kalma şansına katkıda bulunur ve böyle uzmanlaşmış bir yetenek gerçekten evrilmiştir. Kahneman'ın Princeton'dan meslektaşı Alex Todorov, bir yabancıyla etkileşimin ne kadar güvenli olduğuna dair hızlı yargıların biyolojik köklerini araştırdı. Todorov, bir yabancının yüzüne tek bir bakışta onun hakkında iki potansiyel olarak kritik gerçeği değerlendirme yeteneğine sahip olduğumuzu gösterdi: ne kadar baskın (ve dolayısıyla potansiyel olarak tehditkâr) olduğu ve ne kadar güvenilir olduğu, yani niyetlerinin dostça mı düşmanca mı olma olasılığının yüksek olduğu. Yüzün şekli baskınlığı değerlendirmenin ipuçlarını verir: “güçlü” kare bir çene bu ipuçlarından biridir. Yüz ifadesi (gülümseme ya da kaş çatma) yabancının niyetlerini değerlendirmenin ipuçlarını verir. Kare çene ile aşağı dönük bir ağzın birleşimi sorun habercisi olabilir. Yüz okumanın isabeti mükemmel olmaktan uzaktır: Yuvarlak çeneler uysallığın güvenilir bir göstergesi değildir ve gülümsemeler (bir ölçüde) taklit edilebilir. Yine de kusurlu bir yabancı değerlendirme yeteneği bile hayatta kalma avantajı sağlar.",
+   "noktalar": [
+    "Dostu düşmandan bir bakışta ayırma yeteneği evrilmiştir",
+    "Todorov: yüzden baskınlık ve güvenilirlik bir bakışta okunur",
+    "Baskınlık ipucu: yüz şekli (kare çene)",
+    "Niyet ipucu: yüz ifadesi (gülümseme ya da kaş çatma)",
+    "İsabet kusurlu: yuvarlak çene uysallık demek değil, gülümseme taklit edilebilir"
+   ]
+  },
+  {
+   "baslik": "Yüzler ve seçimler: yetkin görünen kazanır",
+   "metin": "Bu eski mekanizma modern dünyada yeni bir işe koşuluyor: İnsanların nasıl oy verdiğini bir ölçüde etkiliyor. Todorov öğrencilerine erkek yüzlerinin fotoğraflarını, bazen saniyenin onda biri kadar kısa süre gösterdi ve yüzleri sevimlilik ve yetkinlik gibi çeşitli özelliklere göre puanlamalarını istedi. Gözlemciler bu puanlarda birbiriyle oldukça uyuştu. Gösterilen yüzler rastgele değildi: Seçimde yarışan politikacıların kampanya portreleriydi. Todorov sonra seçim sonuçlarını, Princeton öğrencilerinin hiçbir siyasi bağlam olmadan, fotoğraflara kısa süre bakarak verdiği yetkinlik puanlarıyla karşılaştırdı. Senatör, temsilci ve vali yarışlarının yaklaşık yüzde 70'inde seçimi kazanan aday, yüzü daha yüksek yetkinlik puanı alan adaydı. Bu çarpıcı sonuç hızla Finlandiya'daki ulusal seçimlerde, İngiltere'deki imar kurulu seçimlerinde ve Avustralya, Almanya ve Meksika'daki çeşitli seçimlerde doğrulandı. Şaşırtıcı biçimde (en azından Kahneman için) Todorov'un çalışmasında yetkinlik puanları oy sonuçlarını sevimlilik puanlarından çok daha iyi öngördü. Todorov, insanların yetkinliği güç ve güvenilirlik boyutlarını birleştirerek yargıladığını buldu: Yetkinlik saçan yüzler güçlü bir çeneyi hafif, kendinden emin görünen bir gülümsemeyle birleştirir. Bu yüz özelliklerinin politikacıların görevde ne kadar iyi performans göstereceğini gerçekten öngördüğüne dair hiçbir kanıt yoktur. Ama kazanan ve kaybeden adaylara beynin tepkisini inceleyen çalışmalar, değer verdiğimiz özelliklerden yoksun adayları reddetmeye biyolojik olarak yatkın olduğumuzu gösteriyor; bu araştırmada kaybedenler daha güçlü (olumsuz) duygusal tepki belirtileri uyandırdı. Kahneman bunu sonraki bölümlerde “yargı sezgisi” diyeceği şeyin bir örneği olarak görüyor: Seçmenler bir adayın görevde ne kadar iyi olacağına dair bir izlenim oluşturmaya çalışırken, hızlı ve otomatik yapılan ve Sistem 2 karar vermek zorunda kaldığında hazır bulunan daha basit bir değerlendirmeye geri dönerler.",
+   "noktalar": [
+    "Yüzler saniyenin onda biri kadar kısa gösterildi; puanlar tutarlıydı",
+    "Yarışların ~%70'inde yüzü daha yetkin bulunan aday kazandı",
+    "Finlandiya, İngiltere, Avustralya, Almanya ve Meksika'da da doğrulandı",
+    "Yetkinlik puanı sevimlilik puanından daha iyi öngörücüydü",
+    "Yetkin yüz = güçlü çene + hafif kendinden emin gülümseme; görev performansını öngörmez"
+   ]
+  },
+  {
+   "baslik": "Bilgisiz ve çok televizyon izleyen seçmen",
+   "metin": "Siyaset bilimciler Todorov'un ilk araştırmasını, Sistem 1'in otomatik tercihlerinin özellikle büyük rol oynama olasılığı olan bir seçmen kategorisini belirleyerek sürdürdü. Aradıklarını siyasi olarak bilgisiz olan ve çok televizyon izleyen seçmenler arasında buldular. Beklendiği gibi, yüzden algılanan yetkinliğin oy üzerindeki etkisi bilgisi az ve televizyona düşkün seçmenlerde, daha iyi bilgilendirilmiş ve daha az televizyon izleyen diğerlerine göre yaklaşık üç kat daha büyüktü. Açıkça görülüyor ki Sistem 1'in oy tercihlerini belirlemedeki görece önemi herkes için aynı değildir. Kahneman bu tür bireysel farklılıkların başka örnekleriyle de karşılaşacağımızı söylüyor.",
+   "noktalar": [
+    "Siyasi olarak bilgisiz ve çok TV izleyen seçmenler",
+    "Yüzden yetkinlik etkisi bu grupta yaklaşık 3 kat daha büyük",
+    "Sistem 1'in oy tercihindeki ağırlığı kişiden kişiye değişir"
+   ]
+  },
+  {
+   "baslik": "Dili anlamak ve her şeyin değerlendirilmediği: bloklar",
+   "metin": "Sistem 1 elbette dili anlar ve anlamak, olayların algılanmasının ve mesajların kavranmasının parçası olarak rutin biçimde yapılan temel değerlendirmelere dayanır. Bu değerlendirmeler benzerlik ve temsil edicilik hesaplamalarını, nedensellik atıflarını ve çağrışımların ve örneklerin kullanılabilirliğinin değerlendirilmesini içerir. Belirli bir görev kümesi olmasa bile yapılırlar ve sonuçları görev talepleri ortaya çıktıkça kullanılır. Temel değerlendirmelerin listesi uzundur ama olası her özellik değerlendirilmez. Kitaptaki Şekil 7'ye kısaca bak: İki kule ve yerde dizili bloklar var. Bir bakış, gösterimin pek çok özelliği hakkında anında izlenim verir: İki kulenin eşit yükseklikte olduğunu ve birbirlerine, soldaki kulenin ortadaki blok dizisine benzediğinden daha çok benzediklerini bilirsin. Ama soldaki kuledeki blok sayısının yerde dizili blok sayısıyla aynı olduğunu hemen bilmezsin ve yerdeki bloklardan kurabileceğin kulenin yüksekliği hakkında hiçbir izlenimin olmaz. Sayıların aynı olduğunu doğrulamak için iki blok kümesini sayıp sonuçları karşılaştırman gerekir; bu, yalnızca Sistem 2'nin yapabileceği bir etkinliktir.",
+   "noktalar": [
+    "Dil anlama; benzerlik, temsil edicilik, nedensellik ve kullanılabilirlik değerlendirmelerine dayanır",
+    "Temel değerlendirmeler görev olmadan da yapılır",
+    "Her özellik değerlendirilmez",
+    "Bir bakışta: iki kule eşit yükseklikte ve birbirine benziyor",
+    "Blok sayılarının eşitliği ancak sayarak (Sistem 2) anlaşılır"
+   ]
+  },
+  {
+   "baslik": "Kümeler ve prototipler: ortalamayı bilir, toplamı bilmez",
+   "metin": "Başka bir örnek için şu soruyu düşün: Şekil 8'deki çizgilerin ortalama uzunluğu nedir? Bu soru kolaydır ve Sistem 1 onu istenmeden cevaplar. Deneyler, bir çizgi dizisinin ortalama uzunluğunu kayda değer bir isabetle kaydetmek için saniyenin bir kesrinin yettiğini gösteriyor. Dahası bu yargıların isabeti, gözlemci bir bellek göreviyle bilişsel olarak meşgulken de bozulmuyor. İnsanlar ortalamayı inç ya da santimetre olarak nasıl tarif edeceklerini mutlaka bilmez, ama başka bir çizginin uzunluğunu ortalamaya eşitlemekte çok isabetlidirler. Bir dizinin uzunluk normu hakkında izlenim oluşturmak için Sistem 2 gerekmez; Sistem 1 bunu çizgilerin rengini ve paralel olmadıklarını kaydettiği gibi otomatik ve zahmetsizce yapar. Bir dizideki nesne sayısı hakkında da anında izlenim oluşturabiliriz: dört ya da daha az nesne varsa kesin olarak, daha fazlaysa kabaca. Şimdi başka bir soru: Şekil 8'deki çizgilerin toplam uzunluğu nedir? Bu farklı bir deneyimdir, çünkü Sistem 1'in sunacak bir önerisi yoktur. Bu soruyu cevaplamanın tek yolu Sistem 2'yi devreye sokmaktır; o da zahmetle ortalamayı tahmin edecek, çizgileri sayacak ya da tahmin edecek ve ortalama uzunluğu çizgi sayısıyla çarpacaktır. Sistem 1'in bir çizgi kümesinin toplam uzunluğunu bir bakışta hesaplayamaması sana bariz gelebilir; bunu yapabileceğini hiç düşünmemiştin. Ama bu aslında o sistemin önemli bir sınırlamasının örneğidir: Sistem 1 kategorileri bir prototip ya da bir dizi tipik örnekle temsil ettiği için ortalamalarla iyi, toplamlarla kötüdür. Kategorinin büyüklüğü, içerdiği örnek sayısı, Kahneman'ın “toplam benzeri değişkenler” dediği şeylere dair yargılarda göz ardı edilme eğilimindedir.",
+   "noktalar": [
+    "Ortalama uzunluk saniyenin bir kesrinde ve meşgulken bile isabetle kaydedilir",
+    "Nesne sayısı: 4 ve altında kesin, fazlasında kaba izlenim",
+    "Toplam uzunluk için Sistem 1'in önerisi yoktur; Sistem 2 hesaplar",
+    "Sistem 1 kategorileri prototiplerle temsil eder: ortalamada iyi, toplamda kötü",
+    "Toplam benzeri değişkenlerde kategori büyüklüğü göz ardı edilir"
+   ]
+  },
+  {
+   "baslik": "Exxon Valdez kuşları: sayı fark etmez, prototip eder",
+   "metin": "Felaketle sonuçlanan Exxon Valdez petrol sızıntısının ardından açılan davaların tetiklediği çok sayıdaki deneyden birinde katılımcılara, göçmen kuşların sık sık boğulduğu petrol göletlerini örtecek ağlar için ne kadar ödemeye razı oldukları soruldu. Farklı gruplar 2.000, 20.000 ya da 200.000 kuşu kurtarmak için ödemeye razı oldukları miktarı belirtti. Kuş kurtarmak ekonomik bir mal ise toplam benzeri bir değişken olmalıdır: 200.000 kuşu kurtarmak 2.000 kuşu kurtarmaktan çok daha değerli olmalıdır. Oysa üç grubun ortalama katkıları sırasıyla 80, 78 ve 88 dolardı. Kuş sayısı çok az fark yarattı. Katılımcıların üç grupta da tepki verdiği şey bir prototipti: kalın petrole bulanmış tüyleriyle boğulan çaresiz bir kuşun korkunç imgesi. Kitaba göre bu tür duygusal bağlamlarda miktarın neredeyse tamamen ihmal edilmesi pek çok kez doğrulandı.",
+   "noktalar": [
+    "2.000 / 20.000 / 200.000 kuş için ödenmek istenen: 80 $ / 78 $ / 88 $",
+    "Kuş sayısı neredeyse hiç fark yaratmadı",
+    "Tepki verilen şey prototipti: petrole bulanmış boğulan kuş imgesi",
+    "Duygusal bağlamlarda miktar ihmali pek çok kez doğrulandı"
+   ]
+  },
+  {
+   "baslik": "Yoğunluk eşleştirme (intensity matching)",
+   "metin": "Mutluluğun, başkanın popülerliği, mali suçluların uygun cezası ve bir politikacının geleceği hakkındaki sorular önemli bir özelliği paylaşır: Hepsi altta yatan bir yoğunluk ya da miktar boyutuna gönderme yapar ve “daha” kelimesinin kullanılmasına izin verir: daha mutlu, daha popüler, daha ağır ya da (bir politikacı için) daha güçlü. Örneğin bir adayın siyasi geleceği “İlk turda elenecek”ten “Bir gün ABD başkanı olacak”a kadar uzanabilir. Burada Sistem 1'in yeni bir yeteneğiyle karşılaşırız: Altta yatan yoğunluk ölçeği farklı boyutlar arasında eşleştirmeye izin verir. Suçlar renk olsaydı cinayet hırsızlıktan daha koyu bir kırmızı olurdu. Suçlar müzik olsaydı toplu katliam fortissimo, ödenmemiş park cezaları biriktirmek ise hafif bir pianissimo çalınırdı. Elbette cezaların yoğunluğu hakkında da benzer hislerin vardır. Klasik deneylerde insanlar bir sesin yüksekliğini suçların ağırlığına, başkaları da yasal cezaların ağırlığına göre ayarladı. Biri suç biri ceza için iki nota duysaydın, biri diğerinden çok daha yüksek olsa bir adaletsizlik hissi duyardın.",
+   "noktalar": [
+    "Pek çok soru altta bir yoğunluk boyutu taşır (“daha” mutlu, popüler, ağır)",
+    "Sistem 1 farklı boyutlar arasında yoğunluk eşleştirebilir",
+    "Cinayet hırsızlıktan daha koyu kırmızı; toplu katliam fortissimo",
+    "Ses yüksekliği suç ve ceza ağırlığına göre ayarlanabilir",
+    "Suç ve ceza yoğunlukları uyuşmazsa adaletsizlik hissedilir"
+   ]
+  },
+  {
+   "baslik": "Julie dört yaşında akıcı okuyordu: eşleştirme oyunu",
+   "metin": "Kahneman ileride tekrar karşılaşacağımız bir örnek veriyor: “Julie dört yaşındayken akıcı okuyordu.” Şimdi Julie'nin çocukluktaki okuma becerisini şu yoğunluk ölçekleriyle eşleştir: Julie ne kadar erken gelişmişse o kadar uzun boylu olan bir adam ne kadar uzundur? 6 fit (yaklaşık 1,83 m) nasıl? Belli ki az. 7 fit (yaklaşık 2,13 m)? Muhtemelen fazla. Dört yaşında okumak kadar dikkat çekici bir boy arıyorsun: oldukça dikkat çekici ama olağanüstü değil. On beş aylıkken okumak olağanüstü olurdu, belki 7 fit 8 inç (yaklaşık 2,34 m) boyunda bir adam gibi. Mesleğinde hangi gelir düzeyi Julie'nin okuma başarısına denk düşer? Hangi suç Julie'nin erken gelişmişliği kadar ağırdır? Bir Ivy League üniversitesinde hangi mezuniyet not ortalaması (GPA) Julie'nin okumasıyla eşleşir? Çok zor değil, değil mi? Üstelik eşleştirmelerinin kendi kültürel çevrendeki diğer insanlarınkine oldukça yakın olacağından emin olabilirsin. Kahneman ileride insanlardan Julie'nin okumayı öğrendiği yaştan yola çıkarak üniversite not ortalamasını tahmin etmeleri istendiğinde, bir ölçekten diğerine çevirip eşleşen not ortalamasını seçtiklerini göreceğimizi söylüyor. Ve eşleştirmeyle tahminin neden istatistiksel olarak yanlış olduğunu da göreceğiz; oysa bu Sistem 1 için tamamen doğaldır ve istatistikçiler dışında çoğu insanın Sistem 2'si için de kabul edilebilirdir.",
+   "noktalar": [
+    "Julie dört yaşında akıcı okuyordu: dikkat çekici ama olağanüstü değil",
+    "Boy eşleştirmesi: 6 fit az, 7 fit fazla; 15 aylıkken okumak ≈ 7 fit 8 inç",
+    "Gelir, suç ve Ivy League not ortalamasıyla da eşleştirilebilir",
+    "Eşleştirmeler aynı kültürdeki insanlar arasında birbirine yakındır",
+    "Eşleştirmeyle tahmin istatistiksel olarak yanlıştır ama Sistem 1'e doğal gelir"
+   ]
+  },
+  {
+   "baslik": "Zihinsel saçma (mental shotgun): VOTE–NOTE, VOTE–GOAT",
+   "metin": "Sistem 1 herhangi bir anda pek çok hesaplama yapar. Bunların bazıları sürekli süren rutin değerlendirmelerdir: Gözlerin açık olduğu sürece beynin görüş alanındakilerin şekilleri, uzaydaki konumları ve kimlikleriyle tam bir üç boyutlu temsilini hesaplar. Bu işlemi ya da beklenti ihlallerinin sürekli izlenmesini başlatmak için hiçbir niyet gerekmez. Bu rutin değerlendirmelerin aksine, diğer hesaplamalar yalnızca gerektiğinde yapılır: Ne kadar mutlu ya da zengin olduğunu sürekli değerlendirmezsin; siyaset bağımlısı olsan bile başkanın geleceğini sürekli değerlendirmezsin. Ara sıra yapılan yargılar gönüllüdür; yalnızca sen niyet ettiğinde olurlar. Okuduğun her kelimenin hecelerini otomatik olarak saymazsın ama istersen sayabilirsin. Ancak amaçlanan hesaplamalar üzerindeki kontrolümüz kesin olmaktan uzaktır: Çoğu zaman istediğimizden ya da ihtiyacımızdan çok daha fazlasını hesaplarız. Kahneman bu fazla hesaplamaya zihinsel saçma diyor: Saçmalı tüfekle tek bir noktaya nişan almak imkânsızdır, çünkü dağılan saçmalar atar; Sistem 1'in de Sistem 2'nin ondan istediğinden fazlasını yapmaması neredeyse o kadar zordur. Bu imgeyi uzun zaman önce okuduğu iki deney düşündürmüş. Birinci deneyde katılımcılar kelime çiftleri dinledi ve kelimelerin kafiyeli olduğunu fark ettikleri anda olabildiğince hızlı bir tuşa basmaları istendi. Şu iki çiftte de kelimeler kafiyelidir: VOTE–NOTE ve VOTE–GOAT. Farkı sen görüyorsun çünkü çiftleri okuyorsun: VOTE ve GOAT kafiyelidir ama farklı yazılır. Katılımcılar kelimeleri yalnızca duydu, ama yazılıştan da etkilendiler: Yazılışlar farklıyken kelimeleri kafiyeli olarak tanımakta belirgin şekilde daha yavaştılar. Talimatlar yalnızca seslerin karşılaştırılmasını gerektirdiği halde katılımcılar yazılışları da karşılaştırdı ve ilgisiz boyuttaki uyumsuzluk onları yavaşlattı. Bir soruyu cevaplama niyeti, yalnızca gereksiz değil ana göreve zararlı da olan başka bir soruyu uyandırdı.",
+   "noktalar": [
+    "Rutin değerlendirmeler sürekli ve niyetsizdir (3 boyutlu görüş, beklenti ihlali)",
+    "Diğer yargılar gönüllüdür ve yalnızca niyet edilince yapılır",
+    "Zihinsel saçma: istediğimizden fazlasını hesaplarız",
+    "VOTE–GOAT çifti, yazılış farklı olduğu için daha yavaş “kafiyeli” bulundu",
+    "Gereksiz hesaplama ana göreve zarar verebilir"
+   ]
+  },
+  {
+   "baslik": "“Bazı işler yılandır”: metaforik doğruluk hesaplaması",
+   "metin": "İkinci çalışmada insanlar bir dizi cümle dinledi ve cümle kelimenin tam anlamıyla doğruysa bir tuşa, değilse başka bir tuşa olabildiğince hızlı basmaları istendi. Şu cümleler için doğru tepkiler nedir? Bazı yollar yılandır. Bazı işler yılandır. Bazı işler hapishanedir. Üç cümle de kelimenin tam anlamıyla yanlıştır. Ama muhtemelen ikinci cümlenin diğer ikisinden daha bariz biçimde yanlış olduğunu fark ettin; deneyde toplanan tepki süreleri de belirgin bir farkı doğruladı. Farkın nedeni, iki zor cümlenin metaforik olarak doğru olabilmesidir (kıvrılan yollar yılana, bunaltıcı işler hapishaneye benzetilebilir). Yine bir hesaplama yapma niyeti başka bir hesaplamayı uyandırdı. Ve yine doğru cevap çatışmada galip geldi, ama ilgisiz cevapla çatışma performansı bozdu. Kahneman bir sonraki bölümde zihinsel saçmanın yoğunluk eşleştirmeyle birleşiminin, çok az şey bildiğimiz pek çok konuda neden sezgisel yargılarımız olduğunu açıkladığını göstereceğini söylüyor.",
+   "noktalar": [
+    "Üç cümle de kelimenin tam anlamıyla yanlıştır",
+    "“Bazı işler yılandır” en bariz yanlıştır; diğer ikisi daha yavaş cevaplanır",
+    "Neden: diğer ikisi metaforik olarak doğru olabilir",
+    "Doğru cevap kazanır ama gereksiz hesaplama performansı bozar",
+    "Zihinsel saçma + yoğunluk eşleştirme = az bildiğimiz konularda bile sezgi"
+   ]
+  }
+ ],
+ "puf": [
+  "Biriyle ilk karşılaşmada “güvenilir mi, baskın mı?” izlenimini otomatik oluşturduğunu bil; bu izlenim kusurludur, kararını tek başına belirlemesin.",
+  "Aday ya da yönetici seçerken “yetkin görünüyor” izlenimini (güçlü çene, kendinden emin gülümseme) somut performans verisinden ayır.",
+  "Bir konuda az bilgin varsa, yüz ve görünüş gibi Sistem 1 ipuçlarının kararını daha çok etkileyeceğini hesaba kat; önce bilgi topla.",
+  "Bağış, sigorta ya da kampanya bütçesinde sayıyı bilinçli olarak hesaba kat: 2.000 ile 200.000 arasındaki fark, duygusal imgede kaybolabilir.",
+  "Bir projenin toplam maliyetini ya da süresini tahmin ederken “ortalama” izlenimine güvenme; parça sayısını ve ortalamayı ayrı ayrı yaz ve çarp.",
+  "Ceza, prim ya da tazminat gibi kararlarda yoğunluk eşleştirme hissinin (“bu suça bu ceza uyar”) bir tahmin yöntemi olarak istatistiksel açıdan kusurlu olabileceğini unutma.",
+  "Bir şirketin finansal sağlamlığını değerlendirirken ürünlerini sevip sevmediğin sorusunu bilinçli olarak ayır (zihinsel saçma).",
+  "Zihinsel saçmanın yavaşlattığı görevlerde (ör. sesli kontrol, hızlı doğrulama) ilgisiz bilgiyi ekrandan ya da masadan kaldır.",
+  "Çekiciliği değerlendirmek otomatik bir temel değerlendirmedir; işe alım ya da değerlendirmede bu etkiyi azaltmak için kör değerlendirme kullan.",
+  "Bir kişinin bir alandaki olağanüstülüğünü başka bir alana çevirirken (ör. çocuklukta erken okuma → üniversite başarısı) bunun eşleştirme mi yoksa gerçek tahmin mi olduğunu sor."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yatırım komitesi üyesine bir şirketin finansal olarak sağlam olup olmadığı soruluyor. Üye, şirketin ürünlerini çok sevdiğini söyleyip olumlu bir değerlendirme yapıyor.",
+   "soru": "Bölüm sonundaki örnek cümlelere göre bu ne tür bir hatadır?",
+   "secenekler": [
+    "Yoğunluk eşleştirmenin isabetli bir kullanımı",
+    "Prototiple toplam benzeri değişkenin doğru ölçülmesi",
+    "Açık bir zihinsel saçma örneği",
+    "Bilinçli bir Sistem 2 analizi"
+   ],
+   "aciklama": "Kitaptaki cümle: “Şirketin finansal olarak sağlam olup olmadığı soruldu, ama ürünlerini sevdiğini unutamadı.” Bir soruyu cevaplama niyeti ilgisiz bir değerlendirmeyi de tetikledi."
+  },
+  {
+   "durum": "Bir yardım kuruluşu iki ayrı kampanya hazırlıyor: Biri “5.000 çocuğu kurtarın”, diğeri “500.000 çocuğu kurtarın” diyor. İki kampanyada da aynı yürek burkan çocuk fotoğrafı kullanılıyor.",
+   "soru": "Exxon Valdez kuş deneyine göre bağış miktarları hakkında ne beklenebilir?",
+   "secenekler": [
+    "İkinci kampanya yaklaşık 100 kat daha fazla bağış toplar",
+    "Bağışlar sayıya kesin olarak orantılı olur",
+    "Büyük sayı inanılmaz geldiği için hiç bağış gelmez",
+    "Bağış miktarları birbirine yakın çıkabilir"
+   ],
+   "aciklama": "2.000, 20.000 ve 200.000 kuş için ortalama ödeme isteği 80, 78 ve 88 dolardı. İnsanlar sayıya değil prototip imgeye tepki verir; duygusal bağlamlarda miktar ihmal edilir."
+  },
+  {
+   "durum": "Bir parti, bir seçim bölgesinde iki aday arasında seçim yapacak. Danışmanlar, fotoğrafı “daha yetkin” görünen adayın seçmenlerin çoğunu kazanacağını söylüyor; bölgede seçmenlerin çoğu siyasetle az ilgili ve çok televizyon izliyor.",
+   "soru": "Todorov ve takip çalışmalarına göre hangisi doğrudur?",
+   "secenekler": [
+    "Bu tür seçmenlerde yüzden yetkinlik etkisi daha büyüktür",
+    "Yüzden yetkinlik görev başarısının güçlü bir göstergesidir",
+    "Sevimlilik puanı yetkinlik puanından daha belirleyicidir",
+    "Yüz etkisi yalnızca ABD seçimlerinde görülmüştür"
+   ],
+   "aciklama": "Yetkinlik etkisi bilgisi az ve televizyona düşkün seçmenlerde yaklaşık üç kat büyüktü. Ama bu yüz özelliklerinin görevdeki performansı öngördüğüne dair kanıt yoktur."
+  },
+  {
+   "durum": "Bir proje yöneticisi 40 görevden oluşan bir işin ne kadar süreceğini tahmin ederken, “görevler ortalama 2 gün sürer gibi geliyor” izlenimiyle hemen “yaklaşık bir ay” diyor ama aslında hiç hesap yapmıyor.",
+   "soru": "Bölüme göre bu tahminde hangi zaaf rol oynar?",
+   "secenekler": [
+    "Sistem 1 ortalamayı hiç sezemez",
+    "Sistem 1 ortalamayı sezer, toplamı sezemez",
+    "Sistem 2 toplam hesaplamada her zaman isabetsizdir",
+    "Görev sayısı arttıkça ortalama izlenimi kaybolur"
+   ],
+   "aciklama": "Sistem 1 kategorileri prototiplerle temsil ettiği için ortalamalarda iyi, toplamlarda kötüdür. Toplam (40 × 2 = 80 iş günü) ancak Sistem 2'nin bilinçli hesabıyla bulunur."
+  },
+  {
+   "durum": "Bir disiplin kurulu, küçük bir kural ihlali için çok ağır bir ceza öneriyor. Kurul üyelerinden biri “bu kulağa yanlış geliyor, sanki biri fısıltı diğeri bağırış gibi” diyor.",
+   "soru": "Bu his kitapta hangi yetenekle açıklanır?",
+   "secenekler": [
+    "Zihinsel saçma",
+    "Salt maruz kalma",
+    "Yoğunluk eşleştirmesi",
+    "Taban oranlarının ihmali"
+   ],
+   "aciklama": "Suçun ve cezanın yoğunluk ölçekleri eşleştirilir; iki nota biri diğerinden çok daha yüksek olsa adaletsizlik hissedilir. Kitaptaki cümle: Ceza, yoğunluğu suça uymazsa adil gelmez."
+  },
+  {
+   "durum": "Bir yönetici, Julie gibi dört yaşında okumaya başlamış bir stajyerin şirkette kesinlikle “üst düzey” performans göstereceğini, bunun da “aynı derecede olağanüstü” olacağını söylüyor.",
+   "soru": "Kitaba göre bu tahmin yöntemi hakkında ne söylenebilir?",
+   "secenekler": [
+    "İstatistiksel olarak kusursuz, güvenilir bir tahmin yöntemidir",
+    "Sistem 2'nin dikkatli hesaplamasının ürünüdür",
+    "Yalnızca istatistikçilerin kullandığı bir yöntemdir",
+    "Ölçekler arası eşleştirme; doğal ama istatistikçe yanlış"
+   ],
+   "aciklama": "Bir ölçekteki olağanüstülüğü başka bir ölçeğe birebir çevirmek eşleştirmedir. Kahneman bunun Sistem 1'e doğal geldiğini ama istatistiksel olarak yanlış olduğunu söyler (ayrıntısı sonraki bölümlerde)."
+  },
+  {
+   "durum": "Bir işe alım uzmanı, çekici bulduğu adayların özgeçmişlerini fark etmeden daha olumlu değerlendirdiğini ve bunu önleyemediğini söylüyor.",
+   "soru": "Bölüm sonundaki ilk örnek cümle bu durumu nasıl açıklar?",
+   "secenekler": [
+    "Çekicilik otomatik bir temel değerlendirmedir ve etkiler",
+    "Çekicilik değerlendirmesi isteğe bağlı bir Sistem 2 hesaplamasıdır",
+    "Çekicilik yalnızca ilk görüşmede etkilidir",
+    "Çekiciliğin değerlendirme üzerinde hiçbir etkisi olamaz"
+   ],
+   "aciklama": "Kitaptaki cümle: “İnsanları çekici olup olmadıklarına göre değerlendirmek temel bir değerlendirmedir. İsteseniz de istemeseniz de otomatik olarak yaparsınız ve sizi etkiler.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre “temel değerlendirmeler”in sezgisel yargıdaki önemi nedir?",
+   "secenekler": [
+    "Yalnızca Sistem 2 tarafından bilinçli olarak yapılırlar",
+    "Her zaman istatistiksel olarak doğrudurlar",
+    "Daha zor soruların yerine kolayca geçerler",
+    "Yalnızca tehlike anlarında üretilirler"
+   ],
+   "aciklama": "Sistem 1 sürekli temel değerlendirmeler üretir ve bunlar zor soruların yerine kolayca geçer; sezgisel kestirmeler ve önyargılar yaklaşımının temel fikri budur."
+  },
+  {
+   "soru": "“Sam zekâsı kadar uzun boylu olsaydı ne kadar uzun olurdu?” sorusu Sistem 1'in hangi yeteneğini gösterir?",
+   "secenekler": [
+    "Ortalamayı hesaplama",
+    "Belleği bilinçli ve sistemli olarak tarama",
+    "Nedensel çıkarım yapma",
+    "Boyutlar arasında çeviri"
+   ],
+   "aciklama": "Sistem 1 değerleri boyutlar arasında çevirebilir (zekâ → boy); bu yetenek ikameyi destekler."
+  },
+  {
+   "soru": "Kitaba göre iyi ruh hali ve bilişsel rahatlık neyin insandaki karşılığıdır?",
+   "secenekler": [
+    "Güvenlik ve tanıdıklık yargısının",
+    "Tehdit ve tehlike düzeyi değerlendirmelerinin",
+    "Merak ve keşif dürtüsünün",
+    "Yorgunluk ve tükenmenin"
+   ],
+   "aciklama": "Evrim Sistem 1'i durumları sürekli değerlendirecek şekilde biçimlendirdi; iyi ruh hali ve rahatlık güvenlik ve tanıdıklık değerlendirmelerinin insandaki karşılığıdır."
+  },
+  {
+   "soru": "Todorov'a göre bir yabancının yüzünden bir bakışta hangi iki özellik değerlendirilir?",
+   "secenekler": [
+    "Zekâ ve eğitim düzeyi",
+    "Baskınlık ve güven",
+    "Yaş ve sağlık",
+    "Zenginlik ve toplumsal statü"
+   ],
+   "aciklama": "Yüzün şekli baskınlığı (kare çene), yüz ifadesi niyeti ve güvenilirliği değerlendirmenin ipuçlarını verir."
+  },
+  {
+   "soru": "Todorov'a göre yüzde baskınlığı değerlendirmenin ipucu nedir?",
+   "secenekler": [
+    "Gözlerin rengi",
+    "Gülümseme ya da kaş çatma",
+    "Yüz şekli (kare çene)",
+    "Ten rengi"
+   ],
+   "aciklama": "Yüzün şekli baskınlık ipucudur (güçlü kare çene); yüz ifadesi ise niyeti değerlendirmenin ipucudur."
+  },
+  {
+   "soru": "Todorov'un çalışmasında senatör, temsilci ve vali yarışlarının yaklaşık yüzde kaçında yüzü daha yetkin bulunan aday kazandı?",
+   "secenekler": [
+    "%50",
+    "%60",
+    "%90",
+    "%70"
+   ],
+   "aciklama": "Yaklaşık %70'inde kazanan, yüzü daha yüksek yetkinlik puanı alan adaydı."
+  },
+  {
+   "soru": "Todorov'un çalışmasında hangi yüz puanı seçim sonuçlarını daha iyi öngördü?",
+   "secenekler": [
+    "Yetkinlik",
+    "Çekicilik",
+    "Sevimlilik",
+    "Yaş"
+   ],
+   "aciklama": "Kahneman'ı da şaşırtan biçimde yetkinlik puanları oy sonuçlarını sevimlilik puanlarından çok daha iyi öngördü."
+  },
+  {
+   "soru": "Todorov'a göre “yetkin” görünen yüz hangi özellikleri birleştirir?",
+   "secenekler": [
+    "Yuvarlak çene ve kocaman, geniş bir gülümseme",
+    "Güçlü çene, hafif ve emin bir gülümseme",
+    "Kare çene ve aşağı dönük bir ağız",
+    "İnce yüz ve ciddi bir ifade"
+   ],
+   "aciklama": "İnsanlar yetkinliği güç ve güvenilirliği birleştirerek yargılar: güçlü çene + hafif, kendinden emin gülümseme. Kare çene ile aşağı dönük ağız ise sorun habercisidir."
+  },
+  {
+   "soru": "Yüzden algılanan yetkinliğin oy üzerindeki etkisi hangi seçmen grubunda yaklaşık üç kat daha büyüktü?",
+   "secenekler": [
+    "Siyasi olarak bilgili ve az TV izleyenlerde",
+    "Yaşlı ve emekli seçmenlerde",
+    "Bilgisiz ve çok TV izleyenlerde",
+    "İlk kez oy kullanan genç seçmenlerde"
+   ],
+   "aciklama": "Etki bilgisi az ve televizyona düşkün seçmenlerde yaklaşık üç kat büyüktü; Sistem 1'in oy kararlarındaki ağırlığı kişiden kişiye değişir."
+  },
+  {
+   "soru": "Şekil 7'deki blokları gördüğünde hemen neyi bilemezsin?",
+   "secenekler": [
+    "İki kulenin eşit yükseklikte olduğunu",
+    "İki kulenin birbirine yerdeki bloklardan daha çok benzediğini",
+    "Blokların farklı konumlarda durduğunu",
+    "Soldaki kule ile yerdeki blok sayısının eşitliğini"
+   ],
+   "aciklama": "Kulelerin eşit yüksekliği ve benzerliği anında görülür; ama blok sayılarının eşitliğini doğrulamak için saymak, yani Sistem 2 gerekir."
+  },
+  {
+   "soru": "Bir çizgi dizisinin ortalama uzunluğunu kaydetmek ne kadar sürer?",
+   "secenekler": [
+    "Saniyenin bir kesri",
+    "Yaklaşık 5 saniye",
+    "Yaklaşık 30 saniye",
+    "Ancak dikkatli ölçümle bulunur"
+   ],
+   "aciklama": "Saniyenin bir kesri yeterlidir ve bu yargı kişi bir bellek göreviyle meşgulken de bozulmaz; Sistem 1 bunu otomatik yapar."
+  },
+  {
+   "soru": "Kitaba göre bir dizideki nesne sayısı hakkında ne zaman kesin bir anlık izlenim oluşturabiliriz?",
+   "secenekler": [
+    "On ya da daha az nesne varsa",
+    "En çok dört nesne varsa",
+    "Nesneler aynı renkteyse",
+    "Nesneler düzenli bir sırayla dizilmişse"
+   ],
+   "aciklama": "Dört ya da daha az nesnede sayı kesin, daha fazlasında kaba bir izlenim oluşur."
+  },
+  {
+   "soru": "Sistem 1 neden ortalamalarla iyi, toplamlarla kötüdür?",
+   "secenekler": [
+    "Çünkü toplamlar her zaman çok büyüktür",
+    "Çünkü sayılarla hiç çalışamaz",
+    "Çünkü kategorileri prototiplerle temsil eder",
+    "Çünkü ortalamalar duygusal olarak çok daha nötrdür"
+   ],
+   "aciklama": "Sistem 1 kategorileri prototiplerle temsil eder; kategorinin büyüklüğü (örnek sayısı) toplam benzeri değişkenlere dair yargılarda göz ardı edilir."
+  },
+  {
+   "soru": "Exxon Valdez deneyinde 2.000, 20.000 ve 200.000 kuş için ortalama ödeme istekleri neydi?",
+   "secenekler": [
+    "20 $, 200 $ ve 2.000 $",
+    "8 $, 78 $ ve 880 $",
+    "80 $, 180 $ ve 880 $",
+    "80 $, 78 $ ve 88 $"
+   ],
+   "aciklama": "Sırasıyla 80, 78 ve 88 dolar: Sayı çok az fark yarattı, çünkü insanlar petrole bulanmış kuş prototipine tepki veriyordu."
+  },
+  {
+   "soru": "Kitaba göre “suçlar müzik olsaydı” benzetmesinde toplu katliam nasıl çalınırdı?",
+   "secenekler": [
+    "Fortissimo (çok güçlü)",
+    "Pianissimo (çok hafif)",
+    "Staccato (kesik kesik, noktalı)",
+    "Adagio (ağır tempoda)"
+   ],
+   "aciklama": "Toplu katliam fortissimo, ödenmemiş park cezaları biriktirmek ise hafif bir pianissimo çalınırdı: yoğunluk eşleştirme."
+  },
+  {
+   "soru": "Julie örneğinde 15 aylıkken okumak hangi boya denk düşer?",
+   "secenekler": [
+    "6 fit",
+    "7 fit 8 inç",
+    "7 fit",
+    "6 fit 6,5 inç"
+   ],
+   "aciklama": "Dört yaşında okumak oldukça dikkat çekici ama olağanüstü değil (6 ile 7 fit arası); 15 aylıkken okumak olağanüstü olurdu, belki 7 fit 8 inç gibi."
+  },
+  {
+   "soru": "Kahneman'a göre Julie'nin not ortalamasını okuma yaşından eşleştirerek tahmin etmek nasıl bir yöntemdir?",
+   "secenekler": [
+    "Hem doğal hem istatistiksel olarak doğru",
+    "İstatistiksel olarak doğru ama Sistem 1'e yabancı",
+    "Sistem 1'e doğal ama istatistiksel olarak yanlış",
+    "Yalnızca istatistikçilerin kullandığı bir yöntem"
+   ],
+   "aciklama": "Eşleştirmeyle tahmin Sistem 1'e tamamen doğaldır ve istatistikçiler dışında çoğu kişinin Sistem 2'si de kabul eder; ama istatistiksel olarak yanlıştır."
+  },
+  {
+   "soru": "Zihinsel saçma (mental shotgun) ne demektir?",
+   "secenekler": [
+    "Dikkatin bir noktaya kilitlenmesi",
+    "Sistem 2'nin Sistem 1'i tamamen bastırması",
+    "Belleğin rastgele anılar üretmesi",
+    "İstenenden fazlasının hesaplanması"
+   ],
+   "aciklama": "Saçmalı tüfekle tek noktaya nişan alınamaz; Sistem 1 de Sistem 2'nin istediğinden fazlasını hesaplar."
+  },
+  {
+   "soru": "VOTE–GOAT çiftini kafiyeli olarak tanımak neden VOTE–NOTE'tan daha yavaştı?",
+   "secenekler": [
+    "Yazılışlar da karşılaştırıldı ve uyumsuzluk yavaşlattı",
+    "GOAT kelimesi katılımcılar tarafından daha az bilinir",
+    "VOTE ve GOAT aslında kafiyeli değildir",
+    "Kelimeler farklı kişilerce, farklı ses tonlarıyla okundu"
+   ],
+   "aciklama": "Yalnızca ses karşılaştırması istendiği halde katılımcılar yazılışları da karşılaştırdı; ilgisiz boyuttaki uyumsuzluk görevi yavaşlattı."
+  },
+  {
+   "soru": "“Bazı yollar yılandır / Bazı işler yılandır / Bazı işler hapishanedir” cümlelerinden hangisi en hızlı “yanlış” diye cevaplanır?",
+   "secenekler": [
+    "Bazı yollar yılandır",
+    "Bazı işler yılandır",
+    "Bazı işler hapishanedir",
+    "Üçü de aynı hızda"
+   ],
+   "aciklama": "Üçü de kelimenin tam anlamıyla yanlıştır; ama diğer ikisi metaforik olarak doğru olabildiği için daha yavaş cevaplanır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Temel değerlendirmeler (basic assessments)",
+   "arka": "Sistem 1'in niyet ve çaba olmadan sürekli ürettiği değerlendirmeler; zor soruların yerine kolayca geçer."
+  },
+  {
+   "on": "Boyutlar arası çeviri",
+   "arka": "“Sam zekâsı kadar uzun boylu olsaydı ne kadar uzun olurdu?” sorusunu kolayca cevaplayabilmek."
+  },
+  {
+   "on": "Evrimsel temel sorular",
+   "arka": "İşler nasıl gidiyor? Tehdit ya da fırsat var mı? Her şey normal mi? Yaklaşmalı mı kaçınmalı mıyım?"
+  },
+  {
+   "on": "Todorov: yüzden iki değerlendirme",
+   "arka": "Baskınlık (yüz şekli, kare çene) ve güvenilirlik (yüz ifadesi: gülümseme ya da kaş çatma)."
+  },
+  {
+   "on": "Yüz okumanın sınırı",
+   "arka": "Yuvarlak çene uysallığın güvenilir göstergesi değildir; gülümseme bir ölçüde taklit edilebilir."
+  },
+  {
+   "on": "Yetkin yüz ve seçimler",
+   "arka": "Yarışların ~%70'inde yüzü daha yetkin bulunan aday kazandı; yetkinlik, sevimlilikten daha iyi öngörücüydü."
+  },
+  {
+   "on": "Yetkin görünen yüz",
+   "arka": "Güçlü çene + hafif, kendinden emin gülümseme. Görevdeki performansı öngördüğüne dair kanıt yok."
+  },
+  {
+   "on": "Bilgisiz ve TV'ye düşkün seçmen",
+   "arka": "Yüzden yetkinlik etkisi bu seçmenlerde yaklaşık üç kat daha büyük."
+  },
+  {
+   "on": "Şekil 7 (bloklar)",
+   "arka": "Kulelerin eşit yüksekliği anında görülür; blok sayısının eşitliği ancak sayarak (Sistem 2) anlaşılır."
+  },
+  {
+   "on": "Şekil 8 (çizgiler)",
+   "arka": "Ortalama uzunluk saniyenin bir kesrinde sezilir; toplam uzunluk Sistem 2'nin hesabını gerektirir."
+  },
+  {
+   "on": "Prototiple temsil",
+   "arka": "Sistem 1 kategorileri tipik örneklerle temsil eder: ortalamalarda iyi, toplamlarda kötü."
+  },
+  {
+   "on": "Toplam benzeri değişkenler",
+   "arka": "Kategori büyüklüğünün önemli olduğu değişkenler; Sistem 1 bu büyüklüğü göz ardı etme eğilimindedir."
+  },
+  {
+   "on": "Exxon Valdez kuşları",
+   "arka": "2.000 / 20.000 / 200.000 kuş için ortalama 80 / 78 / 88 $: sayı değil, petrole bulanmış kuş prototipi."
+  },
+  {
+   "on": "Yoğunluk eşleştirme",
+   "arka": "Farklı boyutlar arasında yoğunluk eşleştirmek: cinayet hırsızlıktan koyu kırmızı, toplu katliam fortissimo."
+  },
+  {
+   "on": "Suç ve ceza notaları",
+   "arka": "Ses yüksekliği suçun ve cezanın ağırlığına göre ayarlanabilir; ikisi uyuşmazsa adaletsizlik hissedilir."
+  },
+  {
+   "on": "Julie dört yaşında okuyordu",
+   "arka": "Boy eşleştirmesi: 6 fit az, 7 fit fazla; 15 aylıkken okumak ≈ 7 fit 8 inç. Not ortalamasını böyle tahmin etmek istatistiksel olarak yanlıştır."
+  },
+  {
+   "on": "Zihinsel saçma (mental shotgun)",
+   "arka": "Bir şeyi hesaplama niyeti başka hesaplamaları da tetikler; istediğimizden fazlasını hesaplarız."
+  },
+  {
+   "on": "VOTE–NOTE / VOTE–GOAT",
+   "arka": "Yalnızca sesler karşılaştırılacakken yazılış da karşılaştırıldı; farklı yazılan çift daha yavaş tanındı."
+  },
+  {
+   "on": "“Bazı işler yılandır”",
+   "arka": "En bariz yanlış cümle; “bazı yollar yılandır” ve “bazı işler hapishanedir” metaforik olarak doğru olabildiği için daha yavaş cevaplanır."
+  },
+  {
+   "on": "Söz: “İnsanları çekici olup olmadıklarına göre değerlendirmek temel bir değerlendirmedir. İsteseniz de istemeseniz de yaparsınız ve sizi etkiler.”",
+   "arka": "Temel değerlendirmeler otomatiktir."
+  },
+  {
+   "on": "Söz: “Beyinde yüzün şeklinden baskınlığı değerlendiren devreler var. Liderlik rolüne uygun görünüyor.”",
+   "arka": "Yüzden baskınlık okuması otomatiktir (ama performansı öngörmez)."
+  },
+  {
+   "on": "Söz: “Ceza, yoğunluğu suça uymazsa adil gelmez; tıpkı bir sesin yüksekliğini bir ışığın parlaklığına eşleştirebildiğin gibi.”",
+   "arka": "Yoğunluk eşleştirme adalet hissini belirler."
+  },
+  {
+   "on": "Söz: “Açık bir zihinsel saçma örneğiydi. Şirketin finansal sağlamlığı soruldu ama ürünlerini sevdiğini unutamadı.”",
+   "arka": "İlgisiz bir değerlendirme yargıya karışır."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu şekle kısa bir bakışta hangi bilgiyi anında edinemezsin?",
+   "secenekler": [
+    "İki kulenin aşağı yukarı aynı yükseklikte olduğunu",
+    "Soldaki kule ile yerdeki blok sayısının eşitliğini",
+    "İki kulenin birbirine yerdeki bloklardan daha çok benzediğini",
+    "Yerdeki blokların kulelerden farklı dizildiğini"
+   ],
+   "aciklama": "Bir bakışta kulelerin eşit yüksekliğini ve benzerliğini görürsün; ama blok sayılarının eşitliği ancak iki kümeyi sayıp karşılaştırarak, yani Sistem 2 ile anlaşılır."
+  },
+  {
+   "soru": "Bu çizgilere bakınca Sistem 1 hangi bilgiyi zahmetsizce ve anında üretir?",
+   "secenekler": [
+    "Çizgilerin toplam uzunluğunu",
+    "Her çizginin santimetre cinsinden uzunluğunu",
+    "Çizgilerin ortalama uzunluğunu",
+    "Çizgilerin toplam uzunluğunun ortalamaya oranını"
+   ],
+   "aciklama": "Ortalama uzunluk saniyenin bir kesrinde ve meşgulken bile isabetle kaydedilir. Toplam uzunluk için Sistem 1'in önerisi yoktur; Sistem 2 ortalamayı sayıyla çarpmalıdır."
+  }
+ ]
+}

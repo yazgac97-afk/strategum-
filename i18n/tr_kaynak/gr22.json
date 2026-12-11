@@ -1,0 +1,611 @@
+{
+ "id": "gr22",
+ "kitap": "greene",
+ "bolum": "Kısım 1 — Baştan Çıkarıcı Karakter",
+ "baslik": "Anti-Baştan Çıkarıcı (The Anti-Seducer)",
+ "alt": "İnsanları iten sekiz tip, altı tarihî örnek ve itici niteliklerin bilinçli kullanımı",
+ "ozet": "Baştan çıkarıcı karşısındakine odaklanmış, kişiye özel bir ilgi gösterir; Anti-Baştan Çıkarıcı ise güvensiz, kendine dönük ve karşısındakinin psikolojisini kavrayamadığı için insanları iter. Bu modül kitaptaki tüm tipleri (Kaba, Boğucu ve Paspas, Ahlakçı, Cimri, Sakar, Geveze, Alıngan, Bayağı), altı örneği (Claudius'tan Gladstone'a) ve anti-seduction'ın savunma olarak kullanılmasını anlatır. Kitabın rızayı hiçe sayan “cesaret” örnekleri (Brantôme alıntısı, Meilcour yorumu) eleştirel biçimde aktarılır.",
+ "dersler": [
+  {
+   "baslik": "Anti-Baştan Çıkarıcı kimdir ve nasıl fark edilir?",
+   "metin": "Kitaba göre Anti-Baştan Çıkarıcıların neredeyse hepsinin ortak noktası, iticiliklerinin kaynağı olan güvensizliktir. Hepimiz güvensiziz; ama baştan çıkarıcı bir etkileşim bizi bu kendine dönüklükten çıkarabilir. Anti-Baştan Çıkarıcılar ise ihtiyaçları, kaygıları ve kendilerini fazla izlemeleri yüzünden bu sürece giremez: en küçük belirsizliği egolarına hakaret, en ufak geri çekilmeyi ihanet sayar ve acı acı şikâyet ederler. Sorun şu ki çoğu ilk bakışta fark edilmez. Kitabın verdiği ipuçları: cömert olmamak, alışılmadık bir inatla tartışmak, aşırı yargılayıcı olmak, hak edilmemiş övgüler yağdırmak, seni tanımadan aşk ilan etmek ve en önemlisi ayrıntılara dikkat etmemek; seni farklı kılanı göremedikleri için seni incelikli bir ilgiyle şaşırtamazlar. Greene, bu niteliklerin bir ikisinin hepimizde gizli durduğunu, onları bilinçli olarak kazıdıkça daha çekici olduğumuzu söyler. Özellikle cömertsizlik, tek kusur olsa bile kişiyi nadiren çekici kılar: para harcayarak verememek genellikle hiç verememek demektir. Castiglione'nin Saray Adamı'ndan aktarılan örnekte, kendisini davet eden büyük bir hanımdan ayrılırken ağlayıp sızlanan, sonra da han parasını ona ödetmeye kalkan “beyefendi” bunun gülünç bir örneğidir. Kitabın tavsiyesi, bu kişilerle “muhtaç dokunaçlarını” sana geçirmeden erkenden bağı kesmektir.",
+   "noktalar": [
+    "Ortak kök: güvensizlik",
+    "Belirsizliği hakaret, geri çekilmeyi ihanet sayarlar",
+    "İpuçları: cimrilik, inatçı tartışma, aşırı yargı, erken aşk ilanı",
+    "En önemli ipucu: ayrıntılara dikkat etmemek",
+    "Bu niteliklerin izi hepimizde var; önce kendinde kazı",
+    "Castiglione örneği: han parasını hanıma ödetmeye kalkan adam"
+   ]
+  },
+  {
+   "baslik": "Kaba (The Brute)",
+   "metin": "Baştan çıkarma bir tören, bir ritüelse, zevkinin bir kısmı da süresinden gelir: zaman alması, beklentiyi artıran bekleyiş. Kitaba göre Kabalar buna sabredemez; yalnızca kendi zevklerini düşünür, seninkini hiç düşünmezler. Sabırlı olmak karşındakini düşündüğünü gösterir ve her zaman etkiler; sabırsızlık ise tersini yapar. Kaba, onunla zaten ilgilendiğini varsayıp beklemeye gerek görmez ve bu bencilliğiyle seni kırar. Greene, bu bencilliğin altında çoğu zaman kemiren bir aşağılık duygusu olduğunu, bu yüzden reddedildiklerinde ya da bekletildiklerinde aşırı tepki verdiklerini söyler. Önerdiği test basittir: Kaba biriyle karşı karşıya olduğundan şüpheleniyorsan onu beklet; tepkisi bilmen gereken her şeyi söyler. Andreas Capellanus'un “Aşk nasıl azalır” metni de aynı noktaya varır: partnerinin utangaçlığını hiçe sayıp yalnızca kendi zevkini düşünen kişi, ona göre “âşık değil hain” diye anılmalıdır; sabırsızlık, gurur, aptalca gevezelik de aşkı azaltır.",
+   "noktalar": [
+    "Baştan çıkarmanın zevki süresinde ve bekleyişte",
+    "Kaba yalnızca kendi zevkini düşünür; sabırsızdır",
+    "Altta çoğu zaman aşağılık duygusu yatar",
+    "Test: onu beklet, tepkisine bak",
+    "Capellanus: karşısındakinin utangaçlığını hiçe sayan “hain”dir"
+   ]
+  },
+  {
+   "baslik": "Boğucu (The Suffocator) ve alt türü Paspas (The Doormat)",
+   "metin": "Boğucular, sen onların varlığının yarı farkındayken bile sana âşık olur. Bu özellik yanıltıcıdır: seni karşı konulmaz bulduklarını sanabilirsin, ama kitaba göre asıl sebep içlerindeki doldurulamaz boşluk, dipsiz bir ihtiyaç kuyusudur. Greene onlarla hiç ilişkiye girmemeyi söyler; travmasız kurtulmak neredeyse imkânsızdır. Sana yapışırlar, sen geri çekilmek zorunda kalınca da seni suçluluk duygusuyla boğarlar. Sevilen kişiyi idealize etmek doğaldır ama aşk zaman alır; Boğucuyu sana ne kadar çabuk taptığından tanırsın. Böyle hayranlık egoyu bir anlığına okşar, ama içten içe bu yoğun duyguların yaptığın hiçbir şeyle ilgili olmadığını sezersin; kitap bu sezgiye güvenmeni öğütler. Boğucunun bir alt türü Paspas'tır (The Doormat): seni kölece taklit eden kişi. Onu erkenden kendi fikri olup olmadığına bakarak fark edersin; seninle hiç aynı fikirde olmayamaması kötü bir işarettir. Kendine uygulama: hızla bağlandığını fark ettiğinde, karşındakini mi yoksa içindeki boşluğu dolduracak birini mi sevdiğini sormak bu tipin seni ele geçirmesini önler.",
+   "noktalar": [
+    "Seni tanımadan âşık olur; kaynak içlerindeki boşluk",
+    "Geri çekilince suçluluk duygusuyla boğar",
+    "İşaret: hayranlığın hızı; duygular yaptığın şeyle ilgisiz",
+    "Paspas (Doormat): seni kölece taklit eder",
+    "Paspas işareti: kendi fikri yok, sana hiç itiraz edemez"
+   ]
+  },
+  {
+   "baslik": "Ahlakçı (The Moralizer)",
+   "metin": "Greene'e göre baştan çıkarma hafif bir yürekle oynanan bir oyundur ve kitap, “aşkta ve baştan çıkarmada her şey mubahtır, ahlak işin içine girmez” diyecek kadar ileri gider. Bu son cümle kitabın genel tutumunu yansıtır; bunu eleştirel okumak gerekir, çünkü karşındakine saygı ve dürüstlük ahlakçılık değildir. Ahlakçının karakteri katıdır: sabit fikirleri izler ve seni kendi standartlarına göre eğmeye çalışır. Seni değiştirmek, daha iyi biri yapmak ister; bu yüzden durmadan eleştirir ve yargılar, hayattaki zevki budur. Kitaba göre bu ahlaki fikirler aslında kendi mutsuzluklarından doğar ve çevrelerindekilere hükmetme arzusunu maskeler. Uyum sağlayamamaları ve hayattan keyif alamamaları onları kolay tanınır kılar; zihinsel katılıklarına bedensel bir sertlik de eşlik edebilir. Eleştirilerini kişisel almamak zor olduğundan Greene onların varlığından ve “zehirli yorumlarından” uzak durmayı önerir. Ayrımı korumak önemli: değer sahibi olmak itici değildir; itici olan, değerlerini başkalarını küçültmek ve yönetmek için kullanmaktır.",
+   "noktalar": [
+    "Katı, sabit fikirli; seni kendi standardına eğmek ister",
+    "Sürekli eleştirir ve yargılar",
+    "Kitaba göre kökü mutsuzluk ve hükmetme arzusu",
+    "Zihinsel katılığa bedensel sertlik eşlik edebilir",
+    "Değer sahibi olmak değil, değerle hükmetmek iticidir"
+   ]
+  },
+  {
+   "baslik": "Cimri (The Tightwad)",
+   "metin": "Kitaba göre cimrilik paradan öte bir sorunu gösterir: kişinin karakterinde bırakmayı, risk almayı engelleyen sıkışmış bir şey vardır. Greene bunu en anti-baştan çıkarıcı özellik sayar ve kendine asla izin vermemeni söyler. Cimrilerin çoğu sorunlarının farkında değildir; birine küçük bir kırıntı verdiklerinde cömert olduklarını sanırlar. Kitap okuru kendine dürüstçe bakmaya davet eder: muhtemelen sandığından daha cimrisindir. Hem paranı hem kendini daha serbestçe vermeyi denediğinde “seçici cömertliğin” (selective generosity) çekiciliğini göreceksin. Ama cömertlik de kontrol altında tutulmalıdır: fazla vermek bir çaresizlik işareti olabilir, sanki birini satın almaya çalışıyormuşsun gibi görünür. Pratikte cömertlik yalnızca hediye değildir; zaman, dikkat ve ilgiyle de ölçülür.",
+   "noktalar": [
+    "Cimrilik karakterdeki bir sıkışmayı, risk alamamayı gösterir",
+    "Kitaba göre en anti-baştan çıkarıcı özellik",
+    "Cimriler kırıntıyı cömertlik sanır",
+    "Seçici cömertlik (selective generosity) çekicidir",
+    "Aşırı vermek çaresizlik, “satın alma” gibi görünür"
+   ]
+  },
+  {
+   "baslik": "Sakar (The Bumbler)",
+   "metin": "Sakarlar kendilerini fazla izler ve bu öz-bilinç senin öz-bilincini de artırır. İlk başta seni o kadar çok düşündüklerini, bu yüzden beceriksizleştiklerini sanabilirsin; kitaba göre aslında yalnızca kendilerini düşünürler: nasıl göründüklerini, girişimin onlar için ne sonuç doğuracağını. Bu endişe bulaşıcıdır; çok geçmeden sen de kendin için endişelenmeye başlarsın. Sakarlar sürecin son aşamalarına nadiren ulaşır, ulaşırlarsa orayı da berbat ederler. Greene, baştan çıkarmada asıl silahın cesaret olduğunu ve “hedefe durup düşünme zamanı tanımamak” gerektiğini yazar. Bu ifade dikkatle okunmalı: karşındakinin düşünmesine fırsat vermemek rızayı zayıflatan bir baskıdır; sağlıklı cesaret, açık ve rahat bir davet yapıp yanıtı karşı tarafa bırakmaktır. Kitaba göre Sakarların zamanlama duygusu yoktur. Onları eğitmek eğlenceli olabilir, ama belli bir yaştan sonra hâlâ Sakarsalar durum muhtemelen umutsuzdur; kendi dışlarına çıkamazlar. Kendin için ders: utangaçlığın çoğu zaman dikkati kendine çevirmekten beslenir; dikkatini karşındakine ve ortama verdiğinde sakarlık azalır.",
+   "noktalar": [
+    "Sakar kendini izler, endişesi karşı tarafa bulaşır",
+    "Seni değil, nasıl göründüğünü düşünür",
+    "Zamanlama duygusu yoktur",
+    "Kitap “durup düşünme zamanı tanıma” der; sağlıklısı açık davet ve karşı tarafa alan",
+    "Çare: dikkati kendinden karşındakine çevirmek"
+   ]
+  },
+  {
+   "baslik": "Geveze (The Windbag)",
+   "metin": "Kitaba göre en etkili baştan çıkarmalar bakışlarla, dolaylı hareketlerle ve fiziksel çekicilikle yürür. Sözlerin bir yeri vardır, ama fazla konuşmak genellikle büyüyü bozar, yüzeysel farklılıkları büyütür ve havayı ağırlaştırır. Çok konuşan insanlar çoğunlukla kendilerinden söz eder. Greene'e göre onlar “Seni sıkıyor muyum?” diye soran iç sesi hiç edinmemişlerdir; Geveze olmak derin köklü bir bencilliktir. Bu tiplerin sözünü kesmemeli ve onlarla tartışmamalısın; bu yalnızca gevezeliklerini körükler. Kitabın en net öğüdü ise kendine yöneliktir: ne pahasına olursa olsun dilini kontrol etmeyi öğren. Uygulamada bu, konuşurken arada bir karşındakinin yüzüne bakıp ilgisini kontrol etmek ve sözü ona bırakmak demektir.",
+   "noktalar": [
+    "Baştan çıkarma bakış ve dolaylı hareketle yürür; fazla söz büyüyü bozar",
+    "Geveze çoğunlukla kendinden söz eder",
+    "Eksik iç ses: “Seni sıkıyor muyum?”",
+    "Sözünü kesme, tartışma: gevezeliği körükler",
+    "Kendine ders: dilini kontrol et"
+   ]
+  },
+  {
+   "baslik": "Alıngan (The Reactor)",
+   "metin": "Alınganlar aşırı hassastır; ama sana karşı değil, kendi egolarına karşı. Her sözünü ve davranışını kibirlerine yönelik bir küçümseme işareti arayarak tararlar. Baştan çıkarmada zaman zaman stratejik olarak geri çekilmek gerektiğinde onlar içlerine kapanır, sonra sana saldırırlar. Sızlanmaya ve şikâyete yatkındırlar; kitaba göre bunlar çok anti-baştan çıkarıcı iki özelliktir. Greene'in testi: onları hedef alan nazik bir şaka ya da hikâye anlat. Hepimiz kendimize biraz gülebilmeliyiz; Alıngan gülemez ve gözlerindeki kırgınlığı okursun. Kendine yönelik öğüt de nettir: karakterindeki tepkisel nitelikleri sil, çünkü bunlar insanları bilinçsizce iter.",
+   "noktalar": [
+    "Hassasiyeti sana değil kendi egosuna",
+    "Her sözde küçümseme arar",
+    "Geri çekilmeye içe kapanma ve saldırıyla yanıt verir",
+    "Sızlanma ve şikâyet çok iticidir",
+    "Test: nazik bir şaka; kendine gülemez"
+   ]
+  },
+  {
+   "baslik": "Bayağı (The Vulgarian)",
+   "metin": "Bayağılar baştan çıkarmada çok önemli olan ayrıntılara dikkat etmez. Bunu dış görünüşlerinde görürsün: kıyafetleri her ölçüye göre zevksizdir. Davranışlarında da görürsün: bazen kendini tutmanın, dürtüye teslim olmamanın daha iyi olduğunu bilmezler. Kamusal ortamda ağızlarına geleni söyler, zamanlama duygusundan yoksundur ve senin zevklerinle nadiren uyum içindedirler. Kitaba göre boşboğazlık Bayağı'nın kesin işaretidir; örneğin ilişkinizi başkalarına anlatmak. Bu dürtüsel görünebilir ama gerçek kaynağı köklü bir bencillik, kendini başkalarının gözünden görememektir. Greene, onlardan kaçınmanın yetmeyeceğini, tam tersi olmayı öğrenmen gerektiğini söyler: incelik (tact), stil ve ayrıntıya dikkat bir baştan çıkarıcının temel gereksinimleridir. Bölümdeki Ovidius alıntısı da aynı fikri bakım üzerinden anlatır: temiz ol, kıyafetin üstüne otursun, nefesine dikkat et, makyaj göze batmasın ve bakım işlerini başkalarının önünde yapma; sonuç güzel olabilir ama süreç itici görünür.",
+   "noktalar": [
+    "Ayrıntıya dikkatsizlik: zevksiz kıyafet, kontrolsüz dürtü",
+    "Kamusal ortamda ağzına geleni söyler",
+    "Kesin işaret: boşboğazlık (ilişkiyi başkalarına anlatmak)",
+    "Kökü: kendini başkalarının gözünden görememek",
+    "Tersi ol: incelik, stil, ayrıntıya dikkat",
+    "Ovidius: bakım görünmesin, sonuç görünsün"
+   ]
+  },
+  {
+   "baslik": "Örnekler 1–3: Claudius, Matta ve Meilcour",
+   "metin": "Claudius gençken aptal sayılır, yeğeni Caligula ona işkence ederdi; MS 41'de askerler Caligula'yı öldürüp onu imparator ilan etti. Yönetimi azat edilmiş kölelere bırakıp yemeye, içmeye ve kumara daldı; Roma'nın en güzel kadınlarından karısı Messalina'ya hiç ilgi göstermedi. Messalina giderek pervasızlaştı, sonunda sevgilisi Gaius Silius'la evlenince Claudius harekete geçti; askerler Messalina'yı öldürdüğünde o yemeğine devam etti, günler sonra imparatoriçenin neden sofraya gelmediğini sordu. Kitabın dersi: uzun süreli ilgisizlik büyüyü bozmakla kalmaz, nefret yaratır; ayrıntılara ve sinyallere körleşmek, yıllardır birlikte olan çiftlerde sık görülür. 1639'da Torino'da Chevalier de Grammont nazik ve esprili bir kurla ilerlerken arkadaşı Matta sabırsızdı: ikinci günde Madame de Senantes'in elini sıkıp arzusunu ilan etti, kocasını ziyaret etmedi, onun renklerini giymedi, atla gezerken tavşan kovaladı, enfiyesini ona ikram etmedi; kadın reddettiğinde de “işi uzatmayıp sadede gelmeye” kızılmaz sandı. Ders: karşındakinin senin olduğunu varsaymak ölümcüldür; acele derinliği değil bencilliği gösterir. Bölümdeki Brantôme alıntısı ise sözlü itirazlarına rağmen bir kadına “cesurca” davranan adamı över; bu, rızayı hiçe saymanın övülmesidir ve öğretilecek bir şey değildir. Üçüncü örnekte, Crébillon fils'in 1738 tarihli romanında genç Meilcour, Madame de Lursay'nin işaretlerini okuyamaz; kadın ona “git” deyince gider. Kitap bunu kendini düşünmenin, cesaret edememenin örneği sayar. Eleştirel not: sözlü bir “git”i bakışlarla geçersiz saymak tehlikeli bir okumadır; gerçek hayatta belirsizlikte doğru hareket, açıkça sormak ve verilen yanıta uymaktır.",
+   "noktalar": [
+    "Claudius: uzun ilgisizlik nefret doğurur",
+    "Matta: acele ve “zaten benimsin” varsayımı ölümcüldür",
+    "Ritüelin kuralları: sabır, ayrıntı, karşındakinin zevki",
+    "Brantôme alıntısı rızayı hiçe sayar; örnek alınmaz",
+    "Meilcour: işaretleri okuyamamak; ama “git”e uymak doğrudur"
+   ]
+  },
+  {
+   "baslik": "Örnekler 4–6: Kaoru, İspanyol kontes ve Gladstone",
+   "metin": "Murasaki Shikibu'nun Genji'nin Hikâyesi'nde Kaoru, Oigimi'ye âşıkken kız kardeşi Nakanokimi'ye kapılır, kararsızca saraya döner; Oigimi ölünce onu sevdiğini anlar. Benzer görünen üçüncü kardeş Ukifune'yi bulur, ama onu sürekli Oigimi'yle kıyaslar, koto dersleriyle “hanımefendiye çevirmeye” çalışır ve aylarca yalnız bırakır; Ukifune sonunda kaybolur. Kitaba göre bu tip ideal aramıyordur, kendinden umutsuzca memnuniyetsizdir: geçmişi kısa ve fırtınalı ilişkilerle doludur, seni başkalarıyla kıyaslar ve yeniden biçimlendirmeye çalışır. 1762'de Casanova, Milano'da Kont A.B.'nin İspanyol karısıyla tanışır; kadın kibirlidir ve tek ilgisi Casanova'nın samur kürklü kırmızı elbisesidir. Casanova elbiseyi zengin arkadaşına 15.000 franka satar, parayı da “karşılıksız” kontese bırakıp gider. Ders: aşırı kibir çoğu zaman aşağılık kompleksinden doğar; açgözlülük ve gizli amaç şüphesi de iticidir. 1868'de Başbakan Gladstone, Kraliçe Victoria'ya ilk görüşmede krallığın nasıl olması gerektiğine dair ders verdi, sonra uzun mektuplar yolladı ve onunla tartışıp onu aptal hissettirdi; Victoria onu ayakta bekletip görüşmeleri kısa tuttu, başını sallayıp onaylar göründü ve bu his kalıcı bir nefrete dönüştü. Parlamentoda Gladstone öfkeyle masaya vurup kalemleri uçurduğunda Disraeli sakince kalktı, “hasar onarılabilir” deyip düşenleri yerine koydu ve ironik sakinliğiyle günü kazandı. Kitaba göre doğruyu bildiğine emin olup başka bakış açısına sabırsız olanlar zorbadır; ahlaki duruş çoğu zaman bir güç oyununu örter. Not: Gladstone'un Disraeli'ye yönelik aşağılayıcı ve önyargılı nitelendirmeleri de onun bu tutumunun parçasıdır.",
+   "noktalar": [
+    "Kaoru tipi: kıyaslar, yeniden biçimlendirir, hiçbir şey tatmin etmez",
+    "İşaret: geçmişte kısa ve fırtınalı ilişkiler",
+    "İspanyol kontes: kibir + açgözlülük",
+    "Gizli amaç şüphesi her zaman iticidir",
+    "Gladstone: vaaz veren, tartışan, karşısındakini aptal hissettiren",
+    "Disraeli: sakin ironi öfkeyi yener"
+   ]
+  },
+  {
+   "baslik": "Sembol: Yengeç — ve anti-seduction'ın kullanımları",
+   "metin": "Bölümün sembolü Yengeç'tir: sert dünyada sertleşmiş kabuğuyla, kıskaçlarının tehdidiyle ve kuma gömülerek hayatta kalır; kimse fazla yaklaşmaya cesaret edemez. Ama düşmanını şaşırtamaz ve az hareket edebilir; savunma gücü aynı zamanda en büyük sınırıdır. Kitaba göre Anti-Baştan Çıkarıcılardan korunmanın en iyi yolu onları hemen tanıyıp uzak durmaktır; ama çoğu zaman bizi yanıltırlar ve onlarla ilişkiden kurtulmak zordur, çünkü ne kadar duygusal tepki verirsen o kadar bağlı görünürsün. Öneri: öfkelenme; bu onları cesaretlendirebilir. Mesafeli ve kayıtsız davran; çoğu zaman en iyi panzehir senin de anti-baştan çıkarıcı olmandır. Octavius (geleceğin İmparator Augustus'u) Kleopatra'nın gücünü bildiği için ona son derece nazik ve kibar davrandı ama ne ilgi ne hoşnutsuzluk gösterdi; onu herhangi bir kadın gibi gördü ve Kleopatra kancasını ona takamadı. Gerçekten “anti-baştan çıkarmak” istersen kitap bölümün başındaki nitelikleri taklit etmeyi önerir: dır dır et, çok ve kendinden konuş, onun zevkine aykırı giyin, ayrıntıya dikkat etme. Tartışmacı Gevezeye karşı ise çok karşılık verme; Kraliçe Victoria stratejisini uygula: başını salla, katılır görün, sonra bir bahaneyle konuşmayı kısa kes. Bölümdeki Kshemendra alıntısı ise bir sevgiliyi kapı dışarı etmek için yalan söylemek, başkalarıyla flört etmek gibi gittikçe kabalaşan yollar sayar. Bunların sağlıklı karşılığı açık ve net bir “hayır”dır; ilgisizlik taktiği, açıkça reddettiğin hâlde peşini bırakmayan biri için bir sınır aracıdır, oyun aracı değil.",
+   "noktalar": [
+    "Yengeç: savunma gücü en büyük sınırıdır",
+    "Duygusal tepki bağı uzatır; öfkelenme",
+    "Panzehir: mesafe ve kayıtsızlık",
+    "Octavius: nazik ama duygusuz; Kleopatra'ya karşı kalkan",
+    "Victoria stratejisi: başını salla, katıl, konuşmayı kısa kes",
+    "Sağlıklı sınır: açık bir “hayır”; Kshemendra'nın yöntemleri örnek değil"
+   ]
+  }
+ ],
+ "puf": [
+  "Kendini dürüstçe tara: kitaptaki sekiz tipten hangisinin izi sende var? Kitaba göre bir iki nitelik hepimizde gizlidir; fark etmek düzeltmenin ilk adımıdır.",
+  "Konuşurken arada bir “seni sıkıyor muyum?” iç sorusunu sor; karşındakinin yüzüne bak, sözü ona bırak.",
+  "Biri seni tanımadan aşkını ilan ediyorsa ya da çok hızlı tapıyorsa dur ve düşün: bu yoğunluk senin yaptığın bir şeyle mi ilgili?",
+  "Yeni tanıştığın kişinin sana hiç itiraz edip etmediğine bak; kendi fikri olmayan biri (Paspas) zamanla seni de tüketir.",
+  "Sabırlı ol: tanışmanın, flörtün ve yakınlaşmanın zaman alması karşındakini düşündüğünün işaretidir.",
+  "Cömertliği para kadar zaman ve dikkatle de göster; ama aşırıya kaçıp birini “satın almaya” çalışıyormuş gibi görünme.",
+  "Kendinle ilgili nazik bir şakaya gülebilmeyi çalış; Alıngan olmamak insanları rahatlatır.",
+  "İlişkini ya da birinin sana anlattığı özel şeyleri başkalarına anlatma; kitaba göre boşboğazlık Bayağı'nın kesin işaretidir.",
+  "Kişisel bakımını göz önünde değil, kendi alanında yap; Ovidius'un dediği gibi sonuç görünsün, süreç görünmesin.",
+  "Uzun ilişkilerde ayrıntılara körleşmemeye çalış: partnerinin söylediği küçük şeyleri, değişikliklerini fark et. Kitaba göre uzun ilgisizlik nefrete dönüşebilir.",
+  "Değerlerini başkalarını eğitmek için değil kendi hayatını yönetmek için kullan; vaaz veren Ahlakçı iter.",
+  "Öfkeli biriyle tartışmada Disraeli gibi sakin kal; sakin ve hafif ironik bir tavır, bağırmaktan daha ikna edicidir.",
+  "Biri “git” ya da “hayır” dediğinde bunu bakışlara göre yorumlamaya çalışma; emin değilsen açıkça sor ve yanıta uy.",
+  "Açıkça reddettiğin hâlde ısrar eden biriyle tartışmaya girme; kısa, net, sakin bir sınır koy ve duygusal tepkiyi azalt."
+ ],
+ "senaryolar": [
+  {
+   "durum": "İki kez buluştuğun biri üçüncü buluşmada sana aşkını ilan ediyor, sonra her gün mesaj atıp hemen yanıt vermezsen alınıyor.",
+   "soru": "Kitabın Boğucu tarifine göre en sağlıklı tepki hangisi?",
+   "secenekler": [
+    "Bu yoğunluğu büyük bir aşkın işareti sayıp hemen karşılık vermek",
+    "Hızı fark edip sakince yavaşlamak istediğini söylemek",
+    "Hiç açıklama yapmadan mesajlarını görmezden gelmeye başlamak",
+    "Onu kıskandırmak için başkalarıyla görüştüğünü ima etmek"
+   ],
+   "aciklama": "Kitaba göre Boğucuyu hayranlığın hızından tanırsın. Dürüst ve sakin bir sınır, hem kendini korur hem karşı tarafa saygı gösterir; kıskandırma oyunu manipülasyondur."
+  },
+  {
+   "durum": "Bir randevuda karşındaki kişi bir saattir işinden ve başarılarından söz ediyor; sana tek soru sormadı.",
+   "soru": "Kendi davranışın için bölümden çıkan ders hangisi?",
+   "secenekler": [
+    "Sözünü kesip kendi başarılarını daha uzun anlatmak",
+    "Onunla her noktada tartışarak dengeyi kurmak",
+    "Konuşurken karşındakinin ilgisini kollamak",
+    "Bir dahaki sefere hiç konuşmadan susup oturmak"
+   ],
+   "aciklama": "Geveze, “seni sıkıyor muyum?” diye soran iç sesten yoksundur. Ders, aynı hatayı yapmamak; kitap Gevezeyle tartışmanın onu körüklediğini de söyler."
+  },
+  {
+   "durum": "Bir partide sohbet ettiğin kişi sıcak bakıyor ama sen yakınlaşmak istediğinde “bence artık gitmelisin” diyor.",
+   "soru": "Meilcour örneğini eleştirel okuyan biri ne yapar?",
+   "secenekler": [
+    "Bakışları sözlerinden önemli sayıp yakınlaşmayı sürdürür",
+    "Sözünü ciddiye alıp nazikçe vedalaşır ve ayrılır",
+    "Neden gitmesi gerektiğini tartışıp onu ikna etmeye çalışır",
+    "Gücendiğini belli edip ona ders verecek bir şey söyler"
+   ],
+   "aciklama": "Kitap Meilcour'un “git”e uymasını cesaretsizlik sayar; bu rızayı hiçe sayan tehlikeli bir okumadır. Sözlü “git” her zaman geçerlidir; belirsizlikte açıkça sormak gerekir."
+  },
+  {
+   "durum": "Yeni bir ilişkide partnerin seni sık sık eski sevgilisiyle kıyaslıyor ve giyimini, konuşmanı “düzeltmeye” çalışıyor.",
+   "soru": "Kitabın Kaoru örneğine göre bu neyin işareti olabilir?",
+   "secenekler": [
+    "Yüksek standartları olan, mükemmeliyetçi bir partnerin",
+    "Seni gerçekten çok sevdiği için emek veren birinin",
+    "Kendinden memnun olmayan, hiç tatmin olmayan birinin",
+    "Senin aslında çok kusurlu biri olduğunun açık kanıtının"
+   ],
+   "aciklama": "Greene, bu tipin mükemmeliyetçi gibi göründüğünü ama aslında kendinden umutsuzca memnuniyetsiz olduğunu, seni kıyaslayıp yeniden biçimlendirmeye çalıştığını söyler."
+  },
+  {
+   "durum": "Bir iş arkadaşın, tanıştığınız her ortamda senin özel hayatından, ilişkinden başkalarına ayrıntılı söz ediyor.",
+   "soru": "Bölüme göre bu davranış hangi tipe işaret eder?",
+   "secenekler": [
+    "Bayağı (Vulgarian)",
+    "Ahlakçı (Moralizer)",
+    "Boğucu (Suffocator)",
+    "Cimri (Tightwad)"
+   ],
+   "aciklama": "Kitaba göre boşboğazlık, özellikle ilişkiyi başkalarına anlatmak, Bayağı'nın kesin işaretidir; kökü kendini başkalarının gözünden görememektir."
+  },
+  {
+   "durum": "Açıkça ilgilenmediğini söylediğin biri her hafta mesaj atmaya, uzun uzun tartışmaya devam ediyor.",
+   "soru": "Bölümün “kullanımlar” kısmından çıkan en sağlıklı yaklaşım hangisi?",
+   "secenekler": [
+    "Her mesajına öfkeyle ve uzun uzun yanıt vermek",
+    "Onu cezalandırmak için yalan söyleyip küçük düşürmek",
+    "Kısa, net bir sınır koyup duygusal tepkiyi azaltmak",
+    "Başkasıyla flört ettiğini gösterip kıskandırmak"
+   ],
+   "aciklama": "Kitaba göre duygusal tepki bağı uzatır; öfkelenmemek ve mesafeli kalmak önerilir. Kshemendra'daki yalan ve kıskandırma yolları ise sağlıklı değildir."
+  },
+  {
+   "durum": "İlk buluşmanda karşındaki kişi biraz geç kaldı. Biraz sinirlendin ama bunun seni ne kadar etkilediğini fark ettin.",
+   "soru": "Kaba (Brute) tarifinden kendine yönelik hangi ders çıkar?",
+   "secenekler": [
+    "Hemen sitem edip saygısızlık yapıldığını söylemek",
+    "Sabrın karşındakine saygı gösterdiğini hatırlamak",
+    "Bir dahaki sefere sen daha geç gelip ona ödeşmek",
+    "Buluşmayı hemen kısa kesip erkenden ayrılmak"
+   ],
+   "aciklama": "Kitaba göre Kaba bekletildiğinde aşırı tepki verir; sabır ise karşındakini düşündüğünü gösterir ve etkiler."
+  },
+  {
+   "durum": "Bir toplantıda bir yönetici bağırarak masaya vuruyor ve seni suçluyor.",
+   "soru": "Gladstone–Disraeli örneği burada neyi düşündürür?",
+   "secenekler": [
+    "Sesini daha da yükseltip aynı sertlikle yanıt vermek",
+    "Hiçbir şey söylemeden toplantıyı terk etmek",
+    "Sakin kalıp ölçülü ve net bir yanıt vermek",
+    "Herkesin önünde ağlayıp mağdur rolüne girmek"
+   ],
+   "aciklama": "Disraeli, Gladstone'un öfkesine sakin ve ironik bir tavırla karşılık verip günü kazandı; sakinlik, öfkeden daha ikna edicidir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre Anti-Baştan Çıkarıcıların neredeyse hepsinde ortak olan kök nedir?",
+   "secenekler": [
+    "Aşırı özgüven",
+    "Derin cehalet",
+    "Güvensizlik",
+    "Sürekli yorgunluk"
+   ],
+   "aciklama": "Greene, iticiliklerinin kaynağının güvensizlik olduğunu söyler."
+  },
+  {
+   "soru": "Kitaba göre bir Anti-Baştan Çıkarıcının en önemli tanıma ipucu hangisidir?",
+   "secenekler": [
+    "Çok sessiz ve içine kapalı olması",
+    "Ayrıntılara dikkat etmemesi",
+    "Her buluşmaya hediye getirmesi",
+    "Geç saatlere kadar çalışması"
+   ],
+   "aciklama": "Seni farklı kılanı göremedikleri için seni incelikli bir ilgiyle şaşırtamazlar; kitap bunu en önemli ipucu sayar."
+  },
+  {
+   "soru": "Castiglione'nin örneğindeki “beyefendi” neyle gülünç duruma düştü?",
+   "secenekler": [
+    "Hanımın adını herkese duyurmasıyla",
+    "Ayrılırken hiç vedalaşmadan gitmesiyle",
+    "Buluşmaya saatlerce geç kalmasıyla",
+    "Han parasını hanıma ödetmesiyle"
+   ],
+   "aciklama": "Ağlayıp sızlanarak ayrılırken, kendisini çağıran hanımın han masrafını ödemesini istedi."
+  },
+  {
+   "soru": "Greene'in Kaba (Brute) tipini anlamak için önerdiği test hangisidir?",
+   "secenekler": [
+    "Ona pahalı bir hediye vermek",
+    "Onu bir süre bekletmek",
+    "Ona nazik bir şaka yapmak",
+    "Onunla açıkça tartışmak"
+   ],
+   "aciklama": "Kaba bekletildiğinde ya da reddedildiğinde aşırı tepki verir; bekletmek onun hakkında bilmen gereken her şeyi gösterir."
+  },
+  {
+   "soru": "Kitaba göre Kaba'nın bencilliğinin altında çoğu zaman ne yatar?",
+   "secenekler": [
+    "Aşırı romantik bir idealizm",
+    "Derin bir ahlaki katılık",
+    "Kemiren bir aşağılık duygusu",
+    "Para kaybetme korkusu ve kaygısı"
+   ],
+   "aciklama": "Greene, egoizmin altında kemiren bir aşağılık duygusu olduğunu, bu yüzden reddedilince aşırı tepki verdiklerini yazar."
+  },
+  {
+   "soru": "Boğucu (Suffocator) tipini en iyi ne ele verir?",
+   "secenekler": [
+    "Sana ne kadar çabuk taptığı",
+    "Sana ne kadar az mesaj attığı",
+    "Seninle ne kadar sık tartıştığı",
+    "Sana ne kadar geç yanıt verdiği"
+   ],
+   "aciklama": "Aşk zaman alır; Boğucu seni tanımadan, çok hızlı bir şekilde taparcasına sever."
+  },
+  {
+   "soru": "Paspas (Doormat) alt türünü erken fark etmek için neye bakılmalı?",
+   "secenekler": [
+    "Ne kadar para harcadığına",
+    "Nasıl ve ne renk giyindiğine",
+    "Kaç yakın arkadaşı olduğuna",
+    "Kendi fikri olup olmadığına"
+   ],
+   "aciklama": "Paspas seni kölece taklit eder; seninle hiç aynı fikirde olmayamaması kötü bir işarettir."
+  },
+  {
+   "soru": "Kitaba göre Ahlakçı'nın ahlaki fikirleri aslında neyi maskeler?",
+   "secenekler": [
+    "Derin bir dini inancı",
+    "Gizli tuttuğu bir aşkı",
+    "Hükmetme arzusunu",
+    "Entelektüel üstünlüğünü"
+   ],
+   "aciklama": "Greene, bu fikirlerin kendi mutsuzluklarından doğduğunu ve çevrelerine hükmetme arzusunu maskelediğini söyler."
+  },
+  {
+   "soru": "Kitap hangi özelliği “en anti-baştan çıkarıcı” özellik olarak niteler?",
+   "secenekler": [
+    "Cimrilik",
+    "Gevezelik",
+    "Sakarlık",
+    "Alınganlık"
+   ],
+   "aciklama": "Cimrilik, karakterde bırakmayı ve risk almayı engelleyen bir sıkışmayı gösterir; kitap onu en anti-baştan çıkarıcı özellik sayar."
+  },
+  {
+   "soru": "Kitaba göre cömertlikte aşırıya kaçmanın riski nedir?",
+   "secenekler": [
+    "Kibirli ve kendini beğenmiş görünmek",
+    "Fazla gizemli ve mesafeli görünmek",
+    "Birini satın almaya çalışır görünmek",
+    "Ölçüsüz ve dağınık biri gibi görünmek"
+   ],
+   "aciklama": "Fazla vermek bir çaresizlik işareti olabilir; sanki birini satın almaya çalışıyormuşsun gibi görünür."
+  },
+  {
+   "soru": "Kitaba göre Sakar (Bumbler) aslında neyi düşünür?",
+   "secenekler": [
+    "Karşısındakinin mutluluğunu",
+    "Ortamın düzenini ve havasını",
+    "Bir sonraki buluşmanın planını",
+    "Kendisinin nasıl göründüğünü"
+   ],
+   "aciklama": "Sakar seni düşündüğü için beceriksizmiş gibi görünür ama aslında kendini, nasıl göründüğünü düşünür."
+  },
+  {
+   "soru": "Gevezenin eksik olan “iç sesi” hangi soruyu sorar?",
+   "secenekler": [
+    "Seni sıkıyor muyum?",
+    "Beni gerçekten seviyor musun?",
+    "Bu konuda haklı mıyım?",
+    "Şu an ne düşünüyorsun?"
+   ],
+   "aciklama": "Greene, Gevezelerin “Seni sıkıyor muyum?” diye soran iç sesi hiç edinmediklerini söyler."
+  },
+  {
+   "soru": "Kitaba göre bir Geveze ile karşılaştığında ne yapmamalısın?",
+   "secenekler": [
+    "Konuşmayı bir bahaneyle kısa kesmek",
+    "Sözünü kesip onunla tartışmak",
+    "Başını sallayıp katılır görünmek",
+    "Bir süre nazikçe dinlemek"
+   ],
+   "aciklama": "Sözünü kesmek ya da tartışmak yalnızca gevezeliğini körükler."
+  },
+  {
+   "soru": "Alıngan (Reactor) tipini anlamak için kitap hangi testi önerir?",
+   "secenekler": [
+    "Onu uzun süre bekletmek",
+    "Ona pahalı bir hediye almak",
+    "Onu arkadaşlarınla tanıştırmak",
+    "Onunla ilgili nazik bir şaka"
+   ],
+   "aciklama": "Hepimiz kendimize biraz gülebilmeliyiz; Alıngan gülemez ve gözlerindeki kırgınlık okunur."
+  },
+  {
+   "soru": "Kitaba göre Bayağı'nın (Vulgarian) kesin işareti hangisidir?",
+   "secenekler": [
+    "Aşırı sessizlik",
+    "Abartılı nezaket",
+    "Boşboğazlık",
+    "Sürekli sabırsızlık"
+   ],
+   "aciklama": "Boşboğazlık, örneğin ilişkiyi başkalarına anlatmak, Bayağı'nın kesin işaretidir."
+  },
+  {
+   "soru": "Claudius örneğinin ana dersi nedir?",
+   "secenekler": [
+    "Kıskançlığın ilişkiyi her zaman güçlendirdiği",
+    "Uzun ilgisizliğin nefrete dönüşebileceği",
+    "Güçlü kişilerin eşlerine daima sadık olduğu",
+    "Evliliğin baştan çıkarmayı kesinlikle bitirdiği"
+   ],
+   "aciklama": "Kitaba göre uzun süreli ilgisizlik büyüyü bozmakla kalmaz, nefret yaratır; aldatmaya giden süreç bazen ilgisizlik örüntüleriyle başlar."
+  },
+  {
+   "soru": "Matta'nın Madame de Senantes ile yaptığı temel hata neydi?",
+   "secenekler": [
+    "Çok utangaç davranıp neredeyse hiç konuşmaması",
+    "Kadının kocasıyla gereğinden fazla vakit geçirmesi",
+    "Ona çok pahalı ve gösterişli hediyeler vermesi",
+    "Ritüeli atlayıp onun hazır olduğunu varsayması"
+   ],
+   "aciklama": "Matta sabırsızdı: kurallara uymadı, ayrıntıları ihmal etti ve kadının reddine rağmen hazır olduğunu varsaydı."
+  },
+  {
+   "soru": "Greene'e göre acele etmek neyi gösterir?",
+   "secenekler": [
+    "Duyguların ne kadar derin olduğunu",
+    "Kişinin kendine dönüklüğünü",
+    "Cesaretin ne kadar büyük olduğunu",
+    "Deneyimin ne kadar fazla olduğunu"
+   ],
+   "aciklama": "Kitaba göre acele, duyguların derinliğini değil bencilliğin derecesini gösterir; sabır ise ilginin derinliğini."
+  },
+  {
+   "soru": "Kaoru tipini kitaba göre geçmişinde ne ele verir?",
+   "secenekler": [
+    "Kısa ve fırtınalı ilişkiler",
+    "Hiç ilişki yaşamamış olması",
+    "Tek, uzun ve sakin bir evlilik",
+    "Sık sık iş ve şehir değiştirmesi"
+   ],
+   "aciklama": "Bu tipin geçmişi kısa ömürlü, fırtınalı romanslarla doludur; seni başkalarıyla kıyaslar ve yeniden biçimlendirmeye çalışır."
+  },
+  {
+   "soru": "Casanova'yı İspanyol kontesten soğutan iki nitelik hangileriydi?",
+   "secenekler": [
+    "Utangaçlık ve sakarlık",
+    "Gevezelik ve dedikoduculuk",
+    "Cimrilik ve kıskançlık",
+    "Kibir ve açgözlülük"
+   ],
+   "aciklama": "Kontes karşılıklı oyuna girmek yerine boyun eğdirmeyi istiyordu (kibir) ve tek ilgisi elbiseydi (açgözlülük)."
+  },
+  {
+   "soru": "Kraliçe Victoria, Gladstone ile görüşmeleri kısa tutmak için ne yapardı?",
+   "secenekler": [
+    "Onu oturtmaz, ayakta bekletirdi",
+    "Görüşmelere bir tercüman getirirdi",
+    "Ona yalnızca yazılı sorular yollardı",
+    "Onu hiçbir zaman huzuruna kabul etmezdi"
+   ],
+   "aciklama": "Onun yaşındaki birinin yorulup çabuk gideceğini umarak huzurunda oturmasına izin vermezdi."
+  },
+  {
+   "soru": "Disraeli, Gladstone'un öfkeli konuşmasına nasıl karşılık verdi?",
+   "secenekler": [
+    "Daha yüksek sesle bağırıp masaya vurarak",
+    "Sakin ve ironik bir tavırla, düzeni onararak",
+    "Salonu hiçbir şey söylemeden terk ederek",
+    "Gladstone'u doğrudan kraliçeye şikâyet ederek"
+   ],
+   "aciklama": "“Hasar onarılabilir” deyip düşenleri topladı; sakin ve ironik konuşması parlamentoyu büyüledi."
+  },
+  {
+   "soru": "Bölümün sembolü Yengeç'in en büyük sınırı nedir?",
+   "secenekler": [
+    "Kabuğunun kolay kırılacak kadar zayıf olması",
+    "Kıskaçlarının kimseyi korkutmayacak kadar küçük olması",
+    "Savunma gücünün aynı zamanda sınırı olması",
+    "Kuma gömülüp saklanmayı becerememesi"
+   ],
+   "aciklama": "Yengeç düşmanını şaşırtamaz ve az hareket eder; savunma gücü en büyük sınırıdır."
+  },
+  {
+   "soru": "Octavius, Kleopatra'nın çekiciliğine karşı kendini nasıl korudu?",
+   "secenekler": [
+    "Onu görmeyi baştan reddederek",
+    "Ona sürekli hakaret ederek",
+    "Ona açıkça aşkını ilan ederek",
+    "Kibar ama duygusuz davranarak"
+   ],
+   "aciklama": "Son derece kibar ama ne ilgi ne hoşnutsuzluk gösterdi; onu herhangi bir kadın gibi gördü."
+  },
+  {
+   "soru": "Tartışmacı bir Gevezeye karşı kitabın önerdiği “Victoria stratejisi” nedir?",
+   "secenekler": [
+    "Her iddiasına karşı tek tek kanıt sunmak",
+    "Katılır görünüp konuşmayı kısa kesmek",
+    "Ondan daha uzun konuşarak onu susturmak",
+    "Onu başkalarının önünde mahcup etmek"
+   ],
+   "aciklama": "Kitap tartışmanın alevi körüklediğini söyler; başını salla, katılır görün ve bir bahaneyle konuşmayı kısa kes."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Anti-Baştan Çıkarıcı (The Anti-Seducer) kimdir?",
+   "arka": "Güvensiz, kendine dönük ve karşısındakinin psikolojisini kavrayamadığı için insanları iten kişi; kendinin farkında değildir."
+  },
+  {
+   "on": "Anti-Baştan Çıkarıcıların ortak kökü",
+   "arka": "Güvensizlik: en küçük belirsizliği hakaret, en ufak geri çekilmeyi ihanet sayarlar."
+  },
+  {
+   "on": "Anti-Baştan Çıkarıcıyı ele veren ipuçları",
+   "arka": "Cömertsizlik, inatçı tartışma, aşırı yargı, hak edilmemiş övgü, erken aşk ilanı ve en önemlisi ayrıntılara dikkatsizlik."
+  },
+  {
+   "on": "Kaba (The Brute)",
+   "arka": "Sabırsız; yalnızca kendi zevkini düşünür. Altında aşağılık duygusu vardır. Test: onu beklet."
+  },
+  {
+   "on": "Boğucu (The Suffocator)",
+   "arka": "Seni tanımadan âşık olur; kaynak içindeki boşluk. Geri çekilince suçlulukla boğar. İşaret: hayranlığın hızı."
+  },
+  {
+   "on": "Paspas (The Doormat)",
+   "arka": "Boğucunun alt türü: seni kölece taklit eder. İşaret: kendi fikri yok, sana hiç itiraz edemez."
+  },
+  {
+   "on": "Ahlakçı (The Moralizer)",
+   "arka": "Katı, sabit fikirli; seni değiştirmek için sürekli eleştirir. Kitaba göre kökü mutsuzluk ve hükmetme arzusu."
+  },
+  {
+   "on": "Cimri (The Tightwad)",
+   "arka": "Cimrilik karakterdeki sıkışmayı, risk alamamayı gösterir; kitaba göre en anti-baştan çıkarıcı özellik."
+  },
+  {
+   "on": "Seçici cömertlik (selective generosity)",
+   "arka": "Parayı ve kendini serbestçe ama ölçülü vermek; aşırısı “satın alma” gibi görünür."
+  },
+  {
+   "on": "Sakar (The Bumbler)",
+   "arka": "Kendini izler; endişesi karşı tarafa bulaşır. Zamanlaması yoktur, kendi dışına çıkamaz."
+  },
+  {
+   "on": "Geveze (The Windbag)",
+   "arka": "Çok ve kendinden konuşur; “Seni sıkıyor muyum?” iç sesi yoktur. Sözünü kesme, tartışma."
+  },
+  {
+   "on": "Alıngan (The Reactor)",
+   "arka": "Hassasiyeti kendi egosuna; her sözde küçümseme arar, sızlanır. Test: nazik bir şaka."
+  },
+  {
+   "on": "Bayağı (The Vulgarian)",
+   "arka": "Ayrıntıya dikkatsiz, zevksiz, kontrolsüz; kesin işareti boşboğazlık. Tersi: incelik, stil, ayrıntı."
+  },
+  {
+   "on": "Capellanus: aşkı ne azaltır?",
+   "arka": "Kolay ulaşılabilirlik, cimrilik, kötü karakter, sabırsızlık, gurur, aptalca gevezelik, partnerin utangaçlığını hiçe saymak."
+  },
+  {
+   "on": "Ovidius'un bakım öğüdü",
+   "arka": "Temiz ve bakımlı ol ama makyaj göze batmasın; bakımı başkalarının önünde yapma, süreç iticidir."
+  },
+  {
+   "on": "Claudius örneğinin dersi",
+   "arka": "Uzun ilgisizlik nefret doğurur; Messalina'nın davranışları ilgisizlikle büyüdü."
+  },
+  {
+   "on": "Matta örneğinin dersi",
+   "arka": "Kadının “zaten benim” olduğunu varsaymak ölümcüldür; ritüeli ve ayrıntıları atlamak (renkleri giymemek, kocayı ziyaret etmemek) iter."
+  },
+  {
+   "on": "Brantôme alıntısı nasıl okunmalı?",
+   "arka": "Sözlü itirazlara rağmen davranan adamı över; rızanın hiçe sayılmasıdır, örnek alınmaz."
+  },
+  {
+   "on": "Meilcour örneği nasıl okunmalı?",
+   "arka": "Kitap “git”e uymasını cesaretsizlik sayar; gerçek hayatta sözlü “git”e uymak doğrudur, belirsizlikte açıkça sor."
+  },
+  {
+   "on": "Kaoru tipi (Genji'nin Hikâyesi)",
+   "arka": "İdeal arıyor görünür ama kendinden memnuniyetsizdir; kıyaslar, yeniden biçimlendirir; geçmişi kısa ve fırtınalı ilişkilerle dolu."
+  },
+  {
+   "on": "İspanyol kontesin iki kusuru",
+   "arka": "Kibir (boyun eğdirme isteği) ve açgözlülük (elbise); gizli amaç şüphesi iticidir."
+  },
+  {
+   "on": "Gladstone örneğinin dersi",
+   "arka": "Vaaz veren, tartışan, karşısındakini aptal hissettiren kişi kısa vadede kazanır ama derin bir nefret biriktirir."
+  },
+  {
+   "on": "Disraeli'nin “hasar onarılabilir” anı",
+   "arka": "Gladstone'un öfkesine sakin ironiyle yanıt verip düşenleri topladı ve günü kazandı."
+  },
+  {
+   "on": "Sembol: Yengeç",
+   "arka": "Sert kabuk ve kıskaçlarla korunur; ama şaşırtamaz ve az hareket eder. Savunma gücü en büyük sınırıdır."
+  },
+  {
+   "on": "Anti-Baştan Çıkarıcıya karşı panzehir",
+   "arka": "Öfkelenme; mesafeli ve kayıtsız ol. Duygusal tepki bağı uzatır."
+  },
+  {
+   "on": "Victoria stratejisi",
+   "arka": "Tartışmacı Gevezeye karşı: başını salla, katılır görün, bir bahaneyle konuşmayı kısa kes."
+  }
+ ],
+ "gorsel_sorular": []
+}

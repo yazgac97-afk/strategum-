@@ -1,0 +1,514 @@
+{
+ "id": "dk48",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Kapitalizmin Motoru: İyimserler ve Girişimciler",
+ "alt": "İyimserlik hem bir nimet hem bir risk",
+ "ozet": "Bölüm 24'ün ilk yarısı, iyimser yanlılığın belki de en önemli bilişsel yanlılık olduğunu anlatıyor. İyimserlerin sağladığı avantajları, girişimcilerin başarı şanslarını nasıl abarttığını, Åstebro'nun mucitler çalışmasını, birleşmelerdeki kibir hipotezini, aşırı iyimser CEO'ları ve motel sahibi çiftin hikâyesini ele alıyor.",
+ "dersler": [
+  {
+   "baslik": "İyimser yanlılık (optimistic bias): en önemli yanlılık mı?",
+   "metin": "Planlama yanılgısı, yaygın bir iyimser yanlılığın görünümlerinden yalnızca biridir. Çoğumuz dünyayı olduğundan daha iyi niyetli, kendi özelliklerimizi olduğundan daha olumlu, benimsediğimiz hedefleri de olduğundan daha ulaşılabilir görürüz. Geleceği tahmin etme yeteneğimizi de abartırız; bu da iyimser aşırı güveni besler. Kahneman'a göre kararlar üzerindeki sonuçları açısından iyimser yanlılık belki de bilişsel yanlılıkların en önemlisidir. İyimser yanlılık hem bir nimet hem bir risk olabildiği için, mizacın iyimserse hem sevinmeli hem tetikte olmalısın.",
+   "noktalar": [
+    "Dünyayı, kendimizi ve hedeflerimizi olduğundan iyi görürüz",
+    "Tahmin yeteneğimizi abartırız → iyimser aşırı güven",
+    "Kararlar açısından belki en önemli yanlılık",
+    "İyimsersen hem sevin hem dikkatli ol"
+   ]
+  },
+  {
+   "baslik": "İyimserlerin avantajları",
+   "metin": "İyimserlik normaldir, ama bazı şanslı insanlar diğerlerinden daha iyimserdir. İyimser bir tutum büyük ölçüde kalıtsaldır ve her şeyin iyi yanını görme eğilimini de içerebilen genel bir iyi oluş eğiliminin parçasıdır. Kahneman, çocuğun için tek bir dilek hakkın olsa iyimserliği ciddi olarak düşünmeni önerir. İyimserler genellikle neşeli ve mutludur, bu yüzden sevilirler; başarısızlık ve zorluklara uyum sağlamada dayanıklıdırlar, klinik depresyon olasılıkları düşüktür, bağışıklık sistemleri daha güçlüdür, sağlıklarına daha iyi bakarlar, kendilerini daha sağlıklı hisseder ve muhtemelen daha uzun yaşarlar. Beklenen yaşam sürelerini aktüeryal tahminlerin ötesinde abartan insanlar üzerine bir çalışma, onların daha uzun saatler çalıştığını, gelecekteki gelirleri konusunda daha iyimser olduğunu, boşandıktan sonra yeniden evlenmeye daha yatkın olduğunu (klasik “umudun deneyime zaferi”) ve tek tek hisselere bahis oynamaya daha eğilimli olduğunu gösterdi. Ama iyimserliğin nimetleri yalnızca hafif yanlı olan ve gerçeklikle bağını kaybetmeden “olumluyu vurgulayabilen” kişilere sunulur.",
+   "noktalar": [
+    "İyimserlik büyük ölçüde kalıtsal",
+    "Mutlu, sevilen, dayanıklı, daha az depresyon, güçlü bağışıklık",
+    "Yaşam süresini abartanlar: uzun çalışır, yeniden evlenir, hisseye bahis oynar",
+    "“Umudun deneyime zaferi”",
+    "Nimetler yalnızca hafif yanlı ve gerçekçi kalanlara"
+   ]
+  },
+  {
+   "baslik": "Hayatımızı şekillendirenler iyimserlerdir",
+   "metin": "İyimser bireyler hayatlarımızı şekillendirmede orantısız bir rol oynar. Kararları fark yaratır: mucitler, girişimciler, siyasi ve askerî liderler onlardır, sıradan insanlar değil. Zorlukların peşine düşerek ve risk alarak bulundukları yere geldiler. Yeteneklidirler ve şanslıydılar; büyük olasılıkla kabul ettiklerinden daha şanslı. Muhtemelen mizaçları gereği iyimserdirler; küçük işletme kurucuları üzerine bir araştırma, girişimcilerin genel olarak hayata orta kademe yöneticilerden daha iyimser baktığı sonucuna vardı. Başarı deneyimleri yargılarına ve olayları kontrol etme yeteneklerine olan inançlarını doğrulamış, özgüvenleri başkalarının hayranlığıyla pekişmiştir. Bu akıl yürütme bir hipoteze varır: başkalarının hayatı üzerinde en büyük etkiye sahip insanların iyimser ve aşırı güvenli olması, farkında olduklarından daha fazla risk alması muhtemeldir.",
+   "noktalar": [
+    "Mucit, girişimci, lider: çoğunlukla iyimserler",
+    "Yetenekli ve kabul ettiklerinden daha şanslı",
+    "Girişimciler orta kademe yöneticilerden daha iyimser",
+    "Başarı ve hayranlık özgüveni pekiştirir",
+    "Hipotez: en etkili insanlar farkında olmadan fazla risk alır"
+   ]
+  },
+  {
+   "baslik": "Risk alanlar ihtimalleri küçümser; ama iyimserliğin faydası da var",
+   "metin": "Kanıtlar, bireyler ya da kurumlar gönüllü olarak önemli riskler üstlendiğinde iyimser yanlılığın bir rol, bazen de baskın rolü oynadığını gösteriyor. Risk alanlar çoğu zaman karşılaştıkları ihtimalleri küçümser ve ihtimallerin ne olduğunu öğrenmek için yeterli çabayı göstermez. Riskleri yanlış okudukları için iyimser girişimciler, aslında öyle olmadıkları hâlde, çoğu zaman tedbirli olduklarına inanırlar. Gelecekteki başarılarına duydukları güven, başkalarından kaynak almalarına, çalışanlarının moralini yükseltmelerine ve galip gelme şanslarını artırmalarına yardım eden olumlu bir ruh hâlini sürdürür. Kahneman'a göre harekete geçmek gerektiğinde iyimserlik, hafif sanrılı türden olsa bile, iyi bir şey olabilir.",
+   "noktalar": [
+    "Gönüllü büyük risklerde iyimserlik baskın rol oynayabilir",
+    "Risk alanlar ihtimalleri öğrenmeye pek çaba göstermez",
+    "İyimser girişimci kendini tedbirli sanır",
+    "Güven; kaynak, moral ve kazanma şansı sağlar",
+    "Eylem gerektiğinde hafif sanrılı iyimserlik bile işe yarayabilir"
+   ]
+  },
+  {
+   "baslik": "Girişimci yanılsamaları: %35 gerçek, %60 ve %81 algı",
+   "metin": "ABD'de küçük bir işletmenin beş yıl ayakta kalma şansı yaklaşık %35'tir. Ama bu işletmeleri açanlar istatistiğin kendileri için geçerli olduğuna inanmaz. Bir araştırmaya göre Amerikalı girişimciler umut verici bir iş kolunda olduklarına inanma eğilimindedir: “sizinki gibi herhangi bir işin” başarı şansı için ortalama tahminleri %60'tı, yani gerçek değerin neredeyse iki katı. Yanlılık, kendi girişimlerinin şansını değerlendirirken daha da belirgindi: girişimcilerin tam %81'i kişisel başarı şansını 10'da 7 ya da daha yüksek gördü ve %33'ü başarısız olma şanslarının sıfır olduğunu söyledi. Yanlılığın yönü şaşırtıcı değil: yeni bir İtalyan restoranı açmış birinin şansını küçümsemesini ya da kendi işletmecilik yeteneğini kötü görmesini beklemezsin. Ama şunu merak etmelisin: ihtimalleri öğrenmek için makul bir çaba gösterseydi ya da öğrenip dikkate alsaydı (yeni restoranların %60'ı üç yıl sonra kapanmış olur) yine de parasını ve zamanını yatırır mıydı? Dış bakışı benimsemek büyük olasılıkla aklına gelmemiştir.",
+   "noktalar": [
+    "Küçük işletmenin 5 yıl yaşama şansı ~%35",
+    "“Sizinki gibi bir iş” için tahmin: %60",
+    "Girişimcilerin %81'i kendi şansını ≥ 7/10 görüyor",
+    "%33'ü başarısızlık şansını sıfır sayıyor",
+    "Yeni restoranların %60'ı üç yılda kapanıyor"
+   ]
+  },
+  {
+   "baslik": "Åstebro'nun mucitleri: kötü habere rağmen sebat",
+   "metin": "İyimser mizacın faydalarından biri engeller karşısında sebatı teşvik etmesidir; ama sebat pahalı olabilir. Thomas Åstebro'nun etkileyici çalışmaları, iyimserler kötü haber aldığında ne olduğunu gösterir. Verileri, küçük bir ücret karşılığında mucitlere fikirlerinin ticari potansiyeli hakkında nesnel bir değerlendirme sunan Kanadalı bir kuruluştan, Mucit Destek Programı'ndan (Inventor's Assistance Program) geldi. Değerlendirmeler, her buluşun ürüne ihtiyaç, üretim maliyeti ve talebin tahmini eğilimi gibi 37 ölçüte göre dikkatle puanlanmasına dayanır. Analistler puanları bir harf notuyla özetler; D ve E başarısızlık öngörür ve bu öngörü inceledikleri buluşların %70'inden fazlası için yapılır. Başarısızlık tahminleri dikkat çekici derecede isabetlidir: en düşük notu alan 411 projeden yalnızca 5'i ticarileşti ve hiçbiri başarılı olmadı. Cesaret kırıcı haber, mucitlerin yaklaşık yarısının başarısızlığı açıkça öngören bir not aldıktan sonra bırakmasına yol açtı. Ama %47'si projelerinin umutsuz olduğu söylendikten sonra bile geliştirmeye devam etti ve bu ısrarcı (ya da inatçı) kişiler bırakmadan önce ilk kayıplarını ortalama iki katına çıkardı. Kötü tavsiyeden sonra sebat, iyimserlik ölçeğinde yüksek puan alan mucitlerde daha yaygındı; mucitler genel olarak bu ölçekte genel nüfustan yüksek puan alıyordu.",
+   "noktalar": [
+    "Mucit Destek Programı: 37 ölçüt, harf notu",
+    "D/E notu buluşların %70'inden fazlasına verilir",
+    "En düşük not alan 411 projeden 5'i ticarileşti, hiçbiri başarılı olmadı",
+    "%47 yine de devam etti ve kayıplarını ikiye katladı",
+    "Sebat, iyimserlik puanı yüksek olanlarda daha yaygın"
+   ]
+  },
+  {
+   "baslik": "İyimserliğin bedeli: buluş ve serbest çalışmanın getirisi",
+   "metin": "Genel olarak özel buluşun getirisi düşüktü; çalışmaya göre “özel sermaye ve yüksek riskli menkul kıymetlerin getirisinden daha düşük.” Daha genel olarak serbest çalışmanın mali faydaları vasattır: aynı niteliklere sahip insanlar, becerilerini işverenlere satarak kendi işlerini kurmaktan daha yüksek ortalama getiri elde eder. Kahneman'a göre kanıtlar iyimserliğin yaygın, inatçı ve pahalı olduğunu gösterir. Psikologlar ayrıca çoğu insanın, istenen özelliklerin çoğunda başkalarının çoğundan üstün olduğuna gerçekten inandığını doğruladı; laboratuvarda bu inançlarına küçük miktarlarda para yatırmaya bile hazırdırlar. Piyasada ise üstünlük inancının ciddi sonuçları olur.",
+   "noktalar": [
+    "Özel buluşun getirisi özel sermaye ve riskli menkul kıymetlerden düşük",
+    "Aynı nitelikte kişi, maaşlı çalışarak daha çok kazanır",
+    "İyimserlik yaygın, inatçı ve pahalı",
+    "Çoğu insan çoğu iyi özellikte kendini üstün sanır"
+   ]
+  },
+  {
+   "baslik": "Birleşmeler ve kibir hipotezi (hubris hypothesis)",
+   "metin": "Büyük şirketlerin liderleri bazen pahalı birleşme ve satın almalarda dev bahisler oynar; başka bir şirketin varlıklarını mevcut sahiplerinden daha iyi yönetebilecekleri yanlış inancıyla hareket ederler. Borsa çoğu zaman satın alan şirketin değerini düşürerek tepki verir, çünkü deneyim büyük firmaları bütünleştirme çabalarının başarılı olmaktan çok başarısız olduğunu göstermiştir. Yanlış yönlendirilmiş satın almalar bir “kibir hipotezi”yle açıklanmıştır: satın alan firmanın yöneticileri sandıklarından daha az yetkindir.",
+   "noktalar": [
+    "Yöneticiler başka şirketi sahiplerinden iyi yöneteceğine inanır",
+    "Borsa çoğu zaman satın alan şirketin değerini düşürür",
+    "Büyük firma entegrasyonları çoğunlukla başarısız olur",
+    "Kibir hipotezi: yöneticiler sandıklarından az yetkin"
+   ]
+  },
+  {
+   "baslik": "Aşırı iyimser CEO'lar ve ödüllü yöneticiler (Malmendier ve Tate)",
+   "metin": "Ekonomistler Ulrike Malmendier ve Geoffrey Tate, iyimser CEO'ları kişisel olarak sahip oldukları şirket hissesi miktarıyla belirledi ve aşırı iyimser liderlerin fazla risk aldığını gözlemledi. Bu CEO'lar hisse ihraç etmek yerine borçlanmayı tercih ediyor ve diğerlerine göre hedef şirketlere fazla ödeme yapıp değer yok eden birleşmelere girmeye daha yatkın oluyordu. Dikkat çekici biçimde, CEO aşırı iyimserse birleşmelerde satın alan şirketin hissesi çok daha fazla zarar gördü; borsa aşırı güvenli CEO'ları tanıyabiliyor gibi görünüyor. Bu gözlem CEO'ları bir suçlamadan aklarken başka biriyle mahkûm eder: kötü bahis oynayan liderler bunu başkalarının parasıyla oynadıkları için yapmaz; tersine, kişisel olarak daha fazla şey riske attıklarında daha büyük risk alırlar. Aşırı güvenli CEO'ların verdiği zarar, iş basını onları ünlü ilan edince katlanır: kanıtlar CEO'ya verilen prestijli basın ödüllerinin hissedarlara pahalıya patladığını gösteriyor. Yazarlara göre ödüllü CEO'ların firmaları sonrasında hem hisse hem faaliyet performansında geride kalıyor; aynı zamanda CEO ücretleri artıyor, CEO'lar kitap yazmak ve başka yönetim kurullarında oturmak gibi şirket dışı işlere daha çok zaman ayırıyor ve kâr yönetimine (earnings management) daha çok başvuruyor.",
+   "noktalar": [
+    "İyimserlik ölçüsü: CEO'nun kişisel hisse miktarı",
+    "Aşırı iyimser CEO: borçlanır, fazla öder, değer yok eden birleşme yapar",
+    "Borsa aşırı güvenli CEO'yu tanıyıp cezalandırır",
+    "Risk başkasının parasıyla değil, kendi payı büyükken artar",
+    "Ödüllü CEO: firma geride kalır, ücret artar, şirket dışı işler, kâr yönetimi"
+   ]
+  },
+  {
+   "baslik": "Motel sahibi çift ve devletin ikilemi",
+   "metin": "Kahneman ve eşi yıllar önce Vancouver Adası'nda tatildeyken, az kullanılan bir yolun üzerinde, ormanın ortasında çekici ama ıssız bir motel buldular. Sahipleri, hikâyelerini anlatmak için pek teşvike ihtiyaç duymayan sevimli genç bir çiftti. Alberta eyaletinde öğretmenlik yapıyorlardı; hayatlarını değiştirmeye karar vermiş ve bütün birikimleriyle on iki yıl önce inşa edilmiş bu moteli almışlardı. Hiç ironi ya da tedirginlik duymadan, moteli ucuza alabildiklerini, çünkü “altı yedi önceki sahibin işi yürütemediğini” anlattılar. Ayrıca yanına bir restoran yapıp moteli daha cazip hâle getirmek için kredi çekme planlarından söz ettiler. Altı yedi kişinin başarısız olduğu yerde neden başaracaklarını açıklama ihtiyacı hissetmiyorlardı. Kahneman'a göre motel sahiplerinden süperstar CEO'lara kadar iş insanlarını ortak bir cesaret ve iyimserlik ipliği bağlar. Girişimcilerin iyimser risk alması, çoğu sonunda hayal kırıklığına uğrasa bile kapitalist bir toplumun ekonomik dinamizmine katkıda bulunur. Ancak London School of Economics'ten Marta Coelho, küçük işletme kurucuları büyük olasılıkla kötü bitecek kararlar için devletten destek istediğinde zor politika sorunları doğduğuna dikkat çeker: devlet, birkaç yıl içinde iflas etmesi muhtemel girişimcilere kredi vermeli midir? Pek çok davranışsal iktisatçı, insanların tasarruf oranını kendi başlarına yapacaklarının ötesine taşımaya yardım eden “liberter paternalist” yöntemlerden memnundur; ama devletin küçük işletmeyi destekleyip desteklememesi sorusunun aynı ölçüde tatmin edici bir cevabı yoktur.",
+   "noktalar": [
+    "Altı yedi önceki sahibin batırdığı motel, “bu yüzden ucuz”",
+    "Çift, neden başaracaklarını açıklama gereği duymadı",
+    "Motel sahibinden CEO'ya ortak iplik: cesaret ve iyimserlik",
+    "İyimser risk alma ekonomik dinamizme katkı sağlar",
+    "Coelho: batması muhtemel girişime devlet kredisi verilmeli mi?"
+   ]
+  }
+ ],
+ "puf": [
+  "Mizacın iyimserse bunu bir avantaj olarak kullan, ama büyük kararlarda mutlaka dış bakışla kontrol et.",
+  "Bir iş kurmadan önce sektörün gerçek hayatta kalma oranlarını öğren: “benim gibi işler”in yüzde kaçı 3–5 yıl yaşıyor?",
+  "Kendi başarı şansını yazdıktan sonra aynı türdeki işler için temel oranla karşılaştır; aradaki fark iyimserlik payındır.",
+  "Nesnel ve olumsuz bir değerlendirme aldığında devam etmeden önce bir durma noktası ve kayıp limiti belirle.",
+  "Sebatı erdem saymadan önce sor: Ortada yeni bir kanıt mı var, yoksa sadece inat mı?",
+  "Serbest çalışmayı düşünüyorsan, aynı niteliklerle maaşlı çalışarak ne kazanacağını da hesaba kat.",
+  "Bir satın alma ya da birleşme değerlendirirken “bu varlığı mevcut sahibinden neden daha iyi yöneteceğiz?” sorusunun somut cevabını iste.",
+  "Basında çok övülen, ödül alan bir CEO'nun şirketine sırf bu yüzden yatırım yapma; kanıtlar ödüllerin hissedarlara pahalıya patlayabildiğini gösteriyor.",
+  "Bir yatırım fırsatı “önceki sahipler batırdığı için ucuz” ise, neden farklı sonuç alacağını yazılı olarak açıkla.",
+  "Kendi kişisel paranı koyduğun işlerde daha temkinli olacağını varsayma; araştırma, kişisel pay büyüdükçe riskin de büyüyebildiğini gösteriyor.",
+  "Ekibin moralini iyimserlikle yüksek tut, ama planlama ve bütçeyi gerçekçi verilere dayandır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın kafe açmak istiyor. Bölgedeki benzer kafelerin çoğunun birkaç yıl içinde kapandığını biliyor, ama “Benim konseptim farklı, başarısız olma şansım neredeyse yok” diyor.",
+   "soru": "Bölüme göre arkadaşının düşüncesi neyin tipik örneğidir?",
+   "secenekler": [
+    "Gerçekçi bir risk değerlendirmesinin",
+    "Girişimcilerin kendi şanslarını abartmasının",
+    "Rekabetin doğru analiz edilmesinin",
+    "Temel oranların dikkatle kullanılmasının"
+   ],
+   "aciklama": "Girişimcilerin %81'i kendi başarı şansını 10'da 7 veya üstü, %33'ü başarısızlık şansını sıfır görüyordu; oysa istatistiğin kendilerine de uyduğunu kabul etmezler."
+  },
+  {
+   "durum": "Bir buluşun ticari potansiyeli bağımsız bir kurum tarafından 37 ölçüte göre değerlendirildi ve “başarısız olacak” anlamına gelen en düşük not verildi. Mucit, “Onlar vizyonumu anlamadı” diyerek birikimini yatırmaya devam etmek istiyor.",
+   "soru": "Åstebro'nun bulgularına göre en olası sonuç nedir?",
+   "secenekler": [
+    "Projenin kısa sürede başarıyla ticarileşmesi",
+    "Değerlendirmenin büyük olasılıkla hatalı çıkması",
+    "Mucidin kayıplarını büyütüp sonunda bırakması",
+    "Yatırımcıların projeye ilgi göstermesi"
+   ],
+   "aciklama": "En düşük notu alan 411 projeden yalnızca 5'i ticarileşti ve hiçbiri başarılı olmadı; devam eden %47 ilk kayıplarını ortalama iki katına çıkarıp bıraktı."
+  },
+  {
+   "durum": "Büyük bir holding, rakip bir şirketi yüksek bir primle satın almayı planlıyor. CEO, “Bu şirketi mevcut yönetiminden çok daha iyi yöneteceğiz” diyor.",
+   "soru": "Kahneman'ın aktardığı bulgulara göre bu durumda ne beklenir?",
+   "secenekler": [
+    "Borsanın satın alan şirketin değerini düşürmesi",
+    "Satın alan şirketin hissesinin hemen yükselmesi",
+    "Entegrasyonun büyük olasılıkla sorunsuz geçmesi",
+    "Hedef şirketin değerinin hemen düşmesi"
+   ],
+   "aciklama": "Borsa genellikle satın alan şirketin değerini düşürerek tepki verir; büyük firma entegrasyonları çoğunlukla başarısız olur. Bu, kibir hipoteziyle açıklanır."
+  },
+  {
+   "durum": "Bir dergi bir CEO'yu “yılın lideri” seçti. Hissedarlar sevinçli; CEO artık kitap yazmaya ve başka şirketlerin yönetim kurullarına katılmaya başladı.",
+   "soru": "Malmendier ve Tate'in bulgularına göre ne olması muhtemeldir?",
+   "secenekler": [
+    "Şirket performansının belirgin biçimde artması",
+    "CEO'nun ücretinin düşmesi",
+    "CEO'nun şirkete daha çok zaman ayırması",
+    "Şirketin hisse ve faaliyet performansında geride kalması"
+   ],
+   "aciklama": "Ödüllü CEO'ların firmaları sonrasında hem hisse hem faaliyet performansında geride kalır; ücretleri artar, şirket dışı işlere daha çok zaman ayırırlar."
+  },
+  {
+   "durum": "Bir çift, önceki altı sahibinin batırdığı bir oteli “ucuz olduğu için” satın aldı ve şimdi yanına restoran yapmak için kredi çekmeyi düşünüyor.",
+   "soru": "Kahneman'ın bakışıyla çiftin eksik yaptığı şey nedir?",
+   "secenekler": [
+    "Otelin ucuz olmasını avantaj saymamak",
+    "Neden başaracaklarını açıklayacak bir neden aramamak",
+    "Restoran için yeterince büyük kredi istememek",
+    "Otelin konumunu yeterince değerlendirmemek"
+   ],
+   "aciklama": "Vancouver Adası'ndaki motel sahipleri de altı yedi kişinin başarısız olduğu yerde neden başaracaklarını açıklama gereği hissetmiyordu; dış bakış akıllarına gelmemişti."
+  },
+  {
+   "durum": "Bir yatırımcı, kendi şirketinde büyük hissesi olan CEO'ların daha temkinli davranacağını, çünkü “kendi parasını riske attıklarını” düşünüyor.",
+   "soru": "Malmendier ve Tate'in bulgusu bu varsayım hakkında ne söyler?",
+   "secenekler": [
+    "Varsayımı tamamen doğrular",
+    "Kişisel pay büyüdükçe riskin de büyüyebildiğini gösterir",
+    "CEO'ların hisse miktarının önemsiz olduğunu gösterir",
+    "Sadece küçük şirketlerde geçerli olduğunu gösterir"
+   ],
+   "aciklama": "Kötü bahis oynayan CEO'lar bunu başkalarının parasıyla oynadıkları için yapmaz; kişisel olarak daha çok şey riske attıklarında daha büyük risk alırlar."
+  },
+  {
+   "durum": "Çok iyimser bir girişimci arkadaşın, yeni şirketi için yatırımcı bulmakta ve ekibini motive etmekte çok başarılı. Ama risklere hiç bakmadığını fark ediyorsun.",
+   "soru": "Bölüme göre bu iyimserlik hakkında en dengeli değerlendirme hangisidir?",
+   "secenekler": [
+    "Tamamen zararlıdır, hemen bastırılmalıdır",
+    "Tamamen faydalıdır, risklere bakmaya gerek yoktur",
+    "Uygulamada faydalı, ama risk değerlendirmesinde tehlikelidir",
+    "Sadece büyük şirketlerde işe yarar"
+   ],
+   "aciklama": "Güven kaynak bulmayı ve morali artırır; eylem gerektiğinde hafif sanrılı iyimserlik bile iyi olabilir. Ama risk alanlar ihtimalleri küçümser ve kendilerini tedbirli sanır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre kararlar üzerindeki sonuçları açısından belki de en önemli bilişsel yanlılık hangisidir?",
+   "secenekler": [
+    "Çapalama etkisi",
+    "İyimser yanlılık",
+    "Erişilebilirlik buluşsalı",
+    "Kayıptan kaçınma"
+   ],
+   "aciklama": "İyimser yanlılık hem nimet hem risk olabildiği için kararlar açısından belki de en önemli yanlılıktır."
+  },
+  {
+   "soru": "Kitaba göre iyimser tutumun kaynağı büyük ölçüde nedir?",
+   "secenekler": [
+    "Eğitim düzeyi",
+    "Ekonomik durum",
+    "Kalıtım",
+    "Çocukluk deneyimleri"
+   ],
+   "aciklama": "İyimser tutum büyük ölçüde kalıtsaldır ve genel bir iyi oluş eğiliminin parçasıdır."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi kitapta iyimserlerin özelliği olarak sayılmaz?",
+   "secenekler": [
+    "Daha güçlü bağışıklık sistemi",
+    "Daha az klinik depresyon",
+    "Daha uzun yaşam olasılığı",
+    "Daha temkinli yatırım tercihleri"
+   ],
+   "aciklama": "Tersine, yaşam sürelerini abartanların tek tek hisselere bahis oynamaya daha yatkın olduğu bulundu."
+  },
+  {
+   "soru": "Yaşam sürelerini abartan insanlar hakkındaki çalışmada hangisi bulundu?",
+   "secenekler": [
+    "Boşandıktan sonra yeniden evlenmeye yatkın",
+    "Daha kısa saatler çalışmayı tercih ediyorlar",
+    "Gelecekteki gelirleri konusunda kötümserler",
+    "Tek tek hisse senetlerinden uzak duruyorlar"
+   ],
+   "aciklama": "Daha uzun çalışıyor, gelirleri konusunda iyimser, yeniden evlenmeye yatkın (“umudun deneyime zaferi”) ve hisseye bahis oynamaya eğilimliler."
+  },
+  {
+   "soru": "Kitaba göre iyimserliğin nimetleri kimlere sunulur?",
+   "secenekler": [
+    "En uç düzeyde ve koşulsuz iyimser olanlara",
+    "Hafif yanlı olup gerçekçi kalanlara",
+    "Kötümserliği hayatında hiç tanımayanlara",
+    "Sadece risk alan girişimcilere"
+   ],
+   "aciklama": "Nimetler yalnızca hafif yanlı olan ve gerçeklik bağını kaybetmeden olumluyu vurgulayabilenlere sunulur."
+  },
+  {
+   "soru": "Küçük işletme kurucuları üzerine yapılan araştırmaya göre girişimciler kime göre daha iyimserdir?",
+   "secenekler": [
+    "Bilim insanlarına",
+    "Devlet memurlarına",
+    "Orta kademe yöneticilere",
+    "Büyük şirket CEO'larına"
+   ],
+   "aciklama": "Girişimciler hayata genel olarak orta kademe yöneticilerden daha iyimser bakar."
+  },
+  {
+   "soru": "Kahneman'ın hipotezine göre başkalarının hayatı üzerinde en çok etkisi olanlar nasıl insanlardır?",
+   "secenekler": [
+    "Temkinli, analitik ve riskten kaçınanlar",
+    "Kötümser ama son derece çalışkan olanlar",
+    "Şanssız ama hedeflerinde ısrarcı olanlar",
+    "İyimser, aşırı güvenli, fazla risk alanlar"
+   ],
+   "aciklama": "Zorlukların peşine düşüp risk alarak yükselmişlerdir; muhtemelen iyimser, aşırı güvenli ve farkında olduklarından fazla risk alan kişilerdir."
+  },
+  {
+   "soru": "ABD'de küçük bir işletmenin beş yıl ayakta kalma şansı yaklaşık ne kadardır?",
+   "secenekler": [
+    "%35",
+    "%60",
+    "%81",
+    "%10"
+   ],
+   "aciklama": "Yaklaşık %35; girişimcilerin “sizinki gibi bir iş” için tahmini ise %60'tı."
+  },
+  {
+   "soru": "Girişimcilerin yüzde kaçı kendi başarı şansını 10'da 7 veya daha yüksek gördü?",
+   "secenekler": [
+    "%33",
+    "%81",
+    "%60",
+    "%47"
+   ],
+   "aciklama": "Tam %81'i; %33'ü ise başarısız olma şansının sıfır olduğunu söyledi."
+  },
+  {
+   "soru": "Kitaba göre yeni restoranların yüzde kaçı üç yıl sonra kapanmış olur?",
+   "secenekler": [
+    "%20",
+    "%40",
+    "%60",
+    "%80"
+   ],
+   "aciklama": "Yeni restoranların %60'ı üç yıl sonra kapanmıştır; İtalyan restoranı açan kişinin bunu öğrenmesi muhtemelen aklına gelmez."
+  },
+  {
+   "soru": "Åstebro'nun verileri nereden geliyordu?",
+   "secenekler": [
+    "ABD patent ofisinin kayıtlarından",
+    "Büyük bir risk sermayesi fonundan",
+    "Bir üniversite teknoparkının arşivinden",
+    "Kanada'daki Mucit Destek Programı'ndan"
+   ],
+   "aciklama": "Küçük bir ücretle buluşların ticari potansiyelini nesnel olarak değerlendiren Kanadalı bir kuruluş."
+  },
+  {
+   "soru": "Mucit Destek Programı buluşları kaç ölçüte göre puanlar?",
+   "secenekler": [
+    "37",
+    "12",
+    "5",
+    "100"
+   ],
+   "aciklama": "Ürüne ihtiyaç, üretim maliyeti ve talep eğilimi gibi 37 ölçüt."
+  },
+  {
+   "soru": "En düşük notu alan 411 projeden kaçı ticarileşti?",
+   "secenekler": [
+    "Hiçbiri",
+    "5",
+    "41",
+    "Yaklaşık yarısı"
+   ],
+   "aciklama": "Yalnızca 5'i ticarileşti ve hiçbiri başarılı olmadı."
+  },
+  {
+   "soru": "Umutsuz denen projelerine devam eden mucitlere ne oldu?",
+   "secenekler": [
+    "Çoğu sonunda büyük başarı elde etti",
+    "Kayıplarını hemen telafi ettiler",
+    "Kayıplarını ikiye katlayıp bıraktılar",
+    "Yatırımcı bularak projeyi devrettiler"
+   ],
+   "aciklama": "%47'si devam etti ve bu ısrarcı kişiler bırakmadan önce ilk kayıplarını ortalama ikiye katladı."
+  },
+  {
+   "soru": "Kötü tavsiyeye rağmen sebat en çok hangi mucitlerde görüldü?",
+   "secenekler": [
+    "Deneyimi en az olan genç mucitlerde",
+    "Maddi durumu en iyi olanlarda",
+    "Yaşça en büyük olan mucitlerde",
+    "İyimserlik puanı yüksek olanlarda"
+   ],
+   "aciklama": "Sebat, iyimserlik ölçeğinde yüksek puan alan mucitlerde daha yaygındı."
+  },
+  {
+   "soru": "Kitaba göre aynı niteliklere sahip insanlar hangi yolla daha yüksek ortalama getiri elde eder?",
+   "secenekler": [
+    "Becerilerini işverenlere satarak",
+    "Kendi bağımsız işlerini kurarak",
+    "Buluşlarının patentlerini satarak",
+    "Bir ortaklık şirketi kurarak"
+   ],
+   "aciklama": "Serbest çalışmanın mali faydaları vasattır; maaşlı çalışmak ortalamada daha çok kazandırır."
+  },
+  {
+   "soru": "Birleşmelerdeki “kibir hipotezi” neyi öne sürer?",
+   "secenekler": [
+    "Hedef şirketlerin değerinin abartıldığını",
+    "Yöneticilerin sandıklarından az yetkin olduğunu",
+    "Borsanın birleşmeleri yanlış değerlendirdiğini",
+    "Birleşmelerin hep başarılı olduğunu"
+   ],
+   "aciklama": "Yanlış yönlendirilmiş satın almalar, yöneticilerin sandıklarından daha az yetkin olmasıyla açıklanır."
+  },
+  {
+   "soru": "Malmendier ve Tate iyimser CEO'ları neye göre belirledi?",
+   "secenekler": [
+    "Uygulanan kişilik testlerinin sonuçlarına göre",
+    "Verdikleri basın röportajlarının tonuna göre",
+    "Kişisel hisse miktarlarına göre",
+    "Aldıkları maaş ve prim düzeylerine göre"
+   ],
+   "aciklama": "Şirket hissesine kişisel olarak ne kadar sahip olduklarına göre ölçtüler."
+  },
+  {
+   "soru": "Aşırı iyimser CEO'lar finansmanda neyi tercih etti?",
+   "secenekler": [
+    "Hisse ihraç etmeyi",
+    "Nakit rezervlerini kullanmayı",
+    "Varlık satmayı",
+    "Borçlanmayı"
+   ],
+   "aciklama": "Hisse ihraç etmek yerine borçlandılar; hedef şirketlere fazla ödeyip değer yok eden birleşmelere girdiler."
+  },
+  {
+   "soru": "Malmendier ve Tate'in bulgusu CEO'ları hangi suçlamadan aklar?",
+   "secenekler": [
+    "Başkalarının parasıyla kumar oynamaktan",
+    "Aşırı güvenli ve iyimser olmaktan",
+    "Değer yok eden birleşmeler yapmaktan",
+    "Kâr yönetimine sık sık başvurmaktan"
+   ],
+   "aciklama": "Kötü bahisleri başkalarının parasıyla oynadıkları için yapmazlar; tersine kişisel payları büyükken daha çok risk alırlar."
+  },
+  {
+   "soru": "Vancouver Adası'ndaki motel sahipleri moteli neden ucuza aldıklarını söyledi?",
+   "secenekler": [
+    "Motel çok eski ve bakımsız olduğu için",
+    "Önceki altı yedi sahip batırdığı için",
+    "Önündeki yol yakında kapanacağı için",
+    "Eski sahipleri acilen nakit istediği için"
+   ],
+   "aciklama": "Hiç ironi duymadan, “altı yedi önceki sahibin işi yürütemediğini” anlattılar."
+  },
+  {
+   "soru": "Marta Coelho hangi politika sorununa dikkat çeker?",
+   "secenekler": [
+    "Vergi oranlarının girişimciliği öldürmesine",
+    "Büyük şirketlere verilen teşviklere",
+    "Batması muhtemel girişime devlet kredisine",
+    "Tasarruf oranlarının düşüklüğüne"
+   ],
+   "aciklama": "Kurucular büyük olasılıkla kötü bitecek kararlar için devletten destek istediğinde zor sorular doğar; tatmin edici bir cevap yoktur."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İyimser yanlılık (optimistic bias)",
+   "arka": "Dünyayı, kendimizi ve hedeflerimizi olduğundan iyi görmek; kararlar açısından belki en önemli yanlılık."
+  },
+  {
+   "on": "İyimser aşırı güven",
+   "arka": "Geleceği tahmin etme yeteneğimizi abartmaktan doğar."
+  },
+  {
+   "on": "İyimserlerin avantajları",
+   "arka": "Mutlu ve sevilen, dayanıklı, daha az depresyon, güçlü bağışıklık, sağlığa özen, daha uzun yaşam."
+  },
+  {
+   "on": "“Umudun deneyime zaferi”",
+   "arka": "Yaşam süresini abartanların boşandıktan sonra yeniden evlenmeye daha yatkın olması."
+  },
+  {
+   "on": "İyimserliğin şartı",
+   "arka": "Nimetler yalnızca hafif yanlı olan ve gerçekle bağını koruyanlara sunulur."
+  },
+  {
+   "on": "En etkili insanlar hipotezi",
+   "arka": "Hayatımızı şekillendirenler büyük olasılıkla iyimser, aşırı güvenli ve farkında olmadan fazla risk alan kişilerdir."
+  },
+  {
+   "on": "İyimser girişimcinin yanılsaması",
+   "arka": "Riskleri yanlış okuduğu için kendini tedbirli sanır."
+  },
+  {
+   "on": "Küçük işletmenin gerçek şansı",
+   "arka": "ABD'de 5 yıl yaşama şansı ~%35; girişimcinin tahmini %60."
+  },
+  {
+   "on": "%81 ve %33",
+   "arka": "Girişimcilerin %81'i kendi şansını ≥7/10, %33'ü başarısızlık şansını sıfır görüyor."
+  },
+  {
+   "on": "Yeni restoranlar",
+   "arka": "%60'ı üç yıl içinde kapanır."
+  },
+  {
+   "on": "Åstebro çalışması",
+   "arka": "Mucit Destek Programı, 37 ölçüt; en düşük not alan 411 projeden 5'i ticarileşti, hiçbiri başarılı olmadı."
+  },
+  {
+   "on": "Kötü habere rağmen sebat",
+   "arka": "Mucitlerin %47'si devam etti, ilk kayıplarını ortalama ikiye katladı; iyimserler daha çok devam etti."
+  },
+  {
+   "on": "Serbest çalışmanın getirisi",
+   "arka": "Vasattır; aynı nitelikle maaşlı çalışmak ortalamada daha çok kazandırır."
+  },
+  {
+   "on": "Üstünlük inancı",
+   "arka": "Çoğu insan çoğu istenen özellikte kendini başkalarının çoğundan üstün sanır."
+  },
+  {
+   "on": "Kibir hipotezi (hubris hypothesis)",
+   "arka": "Satın alan şirket yöneticileri sandıklarından daha az yetkindir; borsa satın alanı cezalandırır."
+  },
+  {
+   "on": "Malmendier ve Tate",
+   "arka": "Kişisel hisse payı yüksek, aşırı iyimser CEO: borçlanır, fazla öder, değer yok eden birleşme yapar."
+  },
+  {
+   "on": "Ödüllü CEO'lar",
+   "arka": "Firma sonra geride kalır; ücret artar, kitap ve dış yönetim kurulları, kâr yönetimi artar."
+  },
+  {
+   "on": "Motel sahibi çift",
+   "arka": "Altı yedi kişinin batırdığı moteli “ucuz” diye aldılar; neden başaracaklarını açıklama gereği duymadılar."
+  },
+  {
+   "on": "İyimser risk almanın topluma etkisi",
+   "arka": "Çoğu risk alan hayal kırıklığına uğrasa da kapitalizmin ekonomik dinamizmine katkı sağlar."
+  },
+  {
+   "on": "Coelho'nun sorusu",
+   "arka": "Devlet, batması muhtemel girişimcilere kredi vermeli mi? Tatmin edici bir cevap yok."
+  }
+ ],
+ "gorsel_sorular": []
+}

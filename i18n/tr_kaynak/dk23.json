@@ -1,0 +1,546 @@
+{
+ "id": "dk23",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Kullanılabilirliğin Bilimi",
+ "alt": "Akla kolay gelen şey sık sanılır: kullanılabilirlik sezgisi, akıcılık ve Schwarz’ın paradoksları",
+ "ozet": "Kullanılabilirlik sezgisi, bir kategorinin sıklığını örneklerin akla gelme kolaylığıyla tahmin etmektir. Kahneman bu kolaylığı sıklık dışında nelerin artırdığını ve bunun hangi önyargıları doğurduğunu anlatıyor. Norbert Schwarz’ın deneyleri ise belirleyici olanın hatırlanan örnek sayısı değil, hatırlamanın beklenenden kolay ya da zor gelmesi olduğunu gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Eugene yılı ve kullanılabilirlik sezgisinin tanımı (availability heuristic)",
+   "metin": "Kahneman ve Amos en verimli yıllarını 1971–72’de Oregon’un Eugene kentinde, Oregon Araştırma Enstitüsü’nün konuğu olarak geçirdiler. Ev sahipleri Amos’un Ann Arbor’dan sınıf arkadaşı Paul Slovic’ti; Slovic sonraları risk araştırmalarının önde gelen psikoloğu oldu. Koşu, mangal ve çocukları basketbol maçlarına götürmenin yanında onlarca deney yaptılar; Kahneman geceleri “Attention and Effort” kitabını yazıyordu. Bu yılın projelerinden biri kullanılabilirlik sezgisiydi. Soru şuydu: İnsanlar “60 yaşından sonra boşananlar” ya da “tehlikeli bitkiler” gibi bir kategorinin sıklığını tahmin etmek istediklerinde gerçekte ne yapar? Cevap: hafızadan örnekler getirilir; getirme kolay ve akıcıysa kategori büyük sanılır. Tanım: sıklığı “örneklerin akla gelme kolaylığına” göre yargılama süreci. O zaman iki sistem yaklaşımı yoktu; bugün her iki sistemin de işin içinde olduğunu biliyoruz.",
+   "noktalar": [
+    "1971–72, Eugene; ev sahibi Paul Slovic",
+    "Tanım: sıklığı örneklerin akla gelme kolaylığıyla yargılamak",
+    "Örnek kategoriler: 60 yaş sonrası boşananlar, tehlikeli bitkiler",
+    "Hem Sistem 1 hem Sistem 2 rol oynar"
+   ]
+  },
+  {
+   "baslik": "Hiç örnek getirmeden bile: XUZONLCJM ve TAPCERHOB",
+   "metin": "Kolaylık izlenimi edinmek için kaç örnek hatırlamak gerekir? Yazara göre cevap: hiç. XUZONLCJM ve TAPCERHOB harf kümelerinden kaç kelime türetilebileceğini düşünün. Tek bir kelime üretmeden, ikinci kümenin çok daha fazla olanak sunduğunu, muhtemelen 10 kat ya da daha fazla, hemen bilirsiniz. Benzer şekilde geçen yıl Belçika, Çin, Fransa, Kongo, Nikaragua, Romanya gibi ülkelerin haberlerde ne sıklıkla geçtiği hakkında belirli haberleri hatırlamadan iyi bir fikriniz olur. Kullanılabilirlik, diğer yargı sezgileri gibi bir soruyu başka bir soruyla değiştirir: bir kategorinin büyüklüğünü ya da bir olayın sıklığını tahmin etmek istersiniz ama örneklerin akla gelme kolaylığına dair izleniminizi bildirirsiniz. Soru ikamesi kaçınılmaz olarak sistematik hatalar üretir.",
+   "noktalar": [
+    "Kolaylık izlenimi için örnek getirmeye gerek yok",
+    "TAPCERHOB, XUZONLCJM’den ~10 kat ya da daha çok kelime verir",
+    "Ülkelerin haberlerdeki sıklığını haber hatırlamadan biliriz",
+    "Kullanılabilirlik = soru ikamesi → sistematik hatalar"
+   ]
+  },
+  {
+   "baslik": "Önyargı kaynakları listesi: dikkat çeken, dramatik, kişisel",
+   "metin": "Yazar sezginin nasıl önyargıya dönüştüğünü bulmak için basit bir yöntem öneriyor: sıklık dışında örnek bulmayı kolaylaştıran etkenleri listele; her etken potansiyel bir önyargı kaynağıdır. Birincisi dikkat çeken (salient) olaylardır: Hollywood ünlülerinin boşanmaları ve politikacıların seks skandalları çok ilgi çeker, örnekler kolay akla gelir ve ikisinin de sıklığını abartırız. İkincisi dramatik olaylardır: medyada geniş yer bulan bir uçak kazası bir süre uçuş güvenliğine dair hislerinizi değiştirir; yol kenarında yanan bir araba görünce bir süre kazalar aklınızdan çıkmaz ve dünya daha tehlikeli görünür. Üçüncüsü kişisel deneyimler, resimler ve canlı örneklerdir: bunlar başkalarının başına gelenlerden, sadece kelimelerden ya da istatistiklerden daha kullanılabilirdir. Sizi doğrudan etkileyen bir adli hata, gazetede okuduğunuz benzer bir olaydan çok daha fazla adalete güveninizi sarsar.",
+   "noktalar": [
+    "Yöntem: sıklık dışındaki kolaylaştırıcıları listele",
+    "Dikkat çeken olaylar: ünlü boşanmaları, politik skandallar",
+    "Dramatik olaylar: uçak kazası, yanan araba (geçici etki)",
+    "Kişisel deneyim, resim, canlı örnek > kelime ve istatistik",
+    "Size olan adli hata, okuduğunuzdan daha çok sarsar"
+   ]
+  },
+  {
+   "baslik": "Önyargıya direnmek: yorucu ama bazen değer",
+   "metin": "Bu kadar çok kullanılabilirlik önyargısına direnmek mümkündür ama yorucudur. İzlenimlerinizi ve sezgilerinizi şu tür sorularla yeniden düşünmeniz gerekir: “Gençlerin hırsızlığının büyük bir sorun olduğu inancımız mahallemizdeki birkaç yeni olaydan mı kaynaklanıyor?” ya da “Geçen yıl tanıdıklarımdan kimse grip olmadığı için mi grip aşısına gerek duymuyorum?” Yazara göre önyargılara karşı uyanık kalmak angarya bir iştir, ama pahalı bir hatadan kaçınma şansı bazen bu çabaya değer.",
+   "noktalar": [
+    "Direnmek mümkün ama yorucu",
+    "Soru: “Bu inanç birkaç yakın olaydan mı geliyor?”",
+    "Soru: “Çevremde kimse yaşamadı diye mi önemsemiyorum?”",
+    "Pahalı hatalarda uyanıklık çabaya değer"
+   ]
+  },
+  {
+   "baslik": "Eşler, ekipler ve %100’ü aşan katkı",
+   "metin": "Ünlü bir çalışmada eşlere “Evi derli toplu tutmaya kişisel katkınız yüzde kaç?” diye soruldu; çöp çıkarma, sosyal etkinlik başlatma gibi işler için de benzer sorular soruldu. Beklendiği gibi eşlerin kendi tahminlerinin toplamı %100’ü aştı. Açıklama basit bir kullanılabilirlik önyargısıdır: her eş kendi çabasını diğerininkinden çok daha net hatırlar, hatırlamadaki fark yargılanan sıklıkta farka dönüşür. Önyargı illa çıkarcı değildir: eşler kavgaları başlatmadaki paylarını da abarttı, ama olumlu sonuçlardaki paylarından daha az. Aynı önyargı, ekip üyelerinin çoğunun payından fazlasını yaptığını ve diğerlerinin yeterince minnettar olmadığını hissetmesine de katkıda bulunur. Kahneman önyargıların kişisel kontrolü konusunda genelde iyimser değil ama bu bir istisna: emeğin takdir edilmediği gerginlikleri tanımak kolaydır ve ortada genellikle %100’den fazla kredi olduğunu hatırlamak çoğu zaman durumu yatıştırmaya yeter.",
+   "noktalar": [
+    "Eşlerin kendi katkı tahminlerinin toplamı %100’ü aşıyor",
+    "Neden: kendi çabanı daha net hatırlarsın",
+    "Çıkarcı değil: kavga başlatma payı da abartılıyor (daha az)",
+    "Ekiplerde herkes payından fazlasını yaptığını hisseder",
+    "Çözüm: “Ortada %100’den fazla kredi var” diye hatırlamak"
+   ]
+  },
+  {
+   "baslik": "Schwarz’ın deneyi: 6 mı 12 mi örnek? Akıcılık sayıyı yener",
+   "metin": "1990’ların başında Norbert Schwarz liderliğindeki Alman psikologlar ilginç bir soru sordu: Belli sayıda örnek listelemek, bir kategorinin sıklığı izlenimini nasıl etkiler? Katılımcılardan önce kendilerini girişken (assertive) davrandıkları altı durumu listelemeleri, sonra ne kadar girişken olduklarını değerlendirmeleri istendi; bazılarından ise on iki durum istendi. Örnek listelemek yargıyı iki yoldan etkileyebilir: getirilen örnek sayısı ve örneklerin akla gelme kolaylığı. On iki örnek istemek bu ikisini çatıştırır: çok sayıda örnek bulmuşsunuzdur ama son birkaçını bulmak zorlanarak olmuştur. Sonuç netti: on iki örnek listeleyenler kendilerini altı listeleyenlerden daha az girişken değerlendirdi. Girişken olmadıkları on iki durumu listeleyenler ise kendilerini oldukça girişken bulmaya başladı. Uysal davranış örneklerini kolayca bulamıyorsanız hiç de uysal olmadığınız sonucuna varırsınız. Öz değerlendirmeyi akla gelme kolaylığı belirledi; akıcı hatırlama deneyimi, hatırlanan sayıdan baskın çıktı.",
+   "noktalar": [
+    "Girişkenlik: 6 örnek vs 12 örnek",
+    "İki yol: örnek sayısı ve akla gelme kolaylığı",
+    "12 örnek listeleyen kendini DAHA AZ girişken buldu",
+    "12 “girişken olmadığım” örnek → kendini girişken buldu",
+    "Akıcılık, hatırlanan sayıyı yendi"
+   ]
+  },
+  {
+   "baslik": "Gülümseyenler ve kaşını çatanlar",
+   "metin": "Aynı gruptaki başka psikologlar akıcılığın rolünü daha doğrudan gösterdi. Tüm katılımcılar altı girişken (ya da girişken olmayan) davranış listeledi, ama bunu belirli bir yüz ifadesini korurken yaptılar. “Gülümseyenler” hafif bir gülümseme oluşturan zigomatik kası kasmaya, “kaş çatanlar” alınlarını kırıştırmaya yönlendirildi. Kaş çatmak normalde bilişsel zorlanmaya eşlik eder ve etki simetriktir: bir görev sırasında kaş çatması istenen insanlar gerçekten daha çok çabalar ve daha fazla zorlanma yaşar. Araştırmacılar kaş çatanların girişken örnekleri bulmakta daha çok zorlanacağını ve kendilerini görece daha az girişken değerlendireceğini öngördüler; öyle de oldu.",
+   "noktalar": [
+    "Gülümseme: zigomatik kas; kaş çatma: bilişsel zorlanma",
+    "Kaş çatmak zorlanmayı artırır (etki simetrik)",
+    "Kaş çatanlar örnek bulmakta zorlandı",
+    "Sonuç: kendilerini daha az girişken değerlendirdiler"
+   ]
+  },
+  {
+   "baslik": "Paradoksal bulgular: bisiklet, argümanlar, araba ve UCLA dersi",
+   "metin": "Psikologlar Schwarz’ın keşfini coşkuyla uyguladı. İnsanlar çok sayıda örnek hatırladıktan sonra bisikletlerini daha az kullandıklarına inanıyor; bir seçimi destekleyen daha fazla argüman üretmeleri istenince o seçimden daha az emin oluyor; bir olayın önlenebileceği daha fazla yol listeledikten sonra olayın önlenebilir olduğundan daha az emin oluyor; bir arabanın birçok avantajını listeledikten sonra arabadan daha az etkileniyor. UCLA’daki bir profesör bu önyargıyı ustaca kullandı: farklı öğrenci gruplarından dersi iyileştirmenin yollarını listelemelerini istedi ve istenen sayıyı değiştirdi. Daha fazla iyileştirme önerisi listeleyen öğrenciler derse daha yüksek puan verdi.",
+   "noktalar": [
+    "Çok örnek hatırla → bisikleti daha az kullandığına inan",
+    "Daha çok argüman üret → seçimden daha az emin ol",
+    "Daha çok önleme yolu listele → önlenebilirliğe daha az inan",
+    "Çok avantaj listele → arabadan daha az etkilen",
+    "UCLA: daha çok iyileştirme listeleyen dersi daha yüksek puanladı"
+   ]
+  },
+  {
+   "baslik": "“Açıklanamayan kullanılamazlık” ve fon müziği",
+   "metin": "Bu araştırmanın belki en ilginç bulgusu paradoksun her zaman ortaya çıkmamasıdır; insanlar bazen kolaylığa değil içeriğe göre karar verir. Bir davranış kalıbını gerçekten anladığınızın kanıtı onu nasıl tersine çevireceğinizi bilmenizdir. Örnekler başta kolay gelir ama hatırlama hızla zorlaşır; katılımcı akıcılığın düşmesini bekler ama altı ile on iki arasındaki düşüş beklediğinden diktir. Katılımcı bir çıkarım yapar: beklediğimden çok daha fazla zorlanıyorsam pek girişken olamam. Bu çıkarım bir sürprize dayanır; bu yüzden yazar sezgiyi “açıklanamayan kullanılamazlık” (unexplained unavailability) sezgisi olarak tanımlamayı daha doğru buluyor. Schwarz ve ekibi, akıcılığa bir açıklama vererek sezgiyi bozdular: katılımcılara hatırlama sırasında fon müziği duyacaklarını ve müziğin performansı etkileyeceğini söylediler. Akıcılığı “açıklanmış” olanlar onu sezgi olarak kullanmadı; müziğin hatırlamayı zorlaştıracağı söylenenler on iki örnekten sonra da altı örnekten sonraki kadar girişken değerlendirdi kendini. Kıvrımlı ya da düz metin kutuları, ekranın arka plan rengi gibi alakasız örtü hikâyeleri de aynı sonucu verdi.",
+   "noktalar": [
+    "Paradoks her zaman çıkmaz; bazen içerik belirleyici olur",
+    "Akıcılık düşüşü beklenenden dik → “demek ki girişken değilim”",
+    "Doğru ad: “açıklanamayan kullanılamazlık” sezgisi",
+    "Fon müziği zorluğu “açıklayınca” etki kayboldu",
+    "Metin kutusu şekli, ekran rengi gibi açıklamalar da işe yaradı"
+   ]
+  },
+  {
+   "baslik": "Sistem 1’in beklentisi ve şapkalı çocuk",
+   "metin": "Bu süreç karmaşık bir akıl yürütme zinciri gibi görünüyor: azalan akıcılık deneyimi, akıcılığın ne hızla düşeceğine dair yanlış beklentiler ve beklenmedik düşüklüğün yargıya dönüşmesi. Otomatik Sistem 1 bunu yapabilir mi? Yazara göre karmaşık akıl yürütmeye gerek yok. Sistem 1’in temel özelliklerinden biri beklenti kurmak ve beklenti bozulunca şaşırmaktır; ayrıca bir sürprizin olası sebebini, genellikle yakın zamandaki sürprizler arasında arar. Sistem 2 de Sistem 1’in beklentilerini anında yeniden ayarlayabilir. Komşunuzun üç yaşındaki oğlunun pusetinde sık sık silindir şapka taktığı size önceden söylenirse, onu şapkayla gördüğünüzde çok daha az şaşırırsınız. Schwarz’ın deneyinde de fon müziği zorluğun olası sebebi olarak anılmıştı; on iki örneği bulmanın zorluğu artık sürpriz değildi ve girişkenlik yargısına daha az karışıyordu.",
+   "noktalar": [
+    "Sistem 1 beklenti kurar ve bozulunca şaşırır",
+    "Sürprizin sebebini yakın sürprizler arasında arar",
+    "Sistem 2 beklentiyi anında yeniden ayarlayabilir",
+    "Şapkalı çocuk: önceden uyarılırsan şaşırmazsın"
+   ]
+  },
+  {
+   "baslik": "Kişisel ilgi içeriği öne çıkarır: kalp sağlığı çalışması",
+   "metin": "Schwarz ve ekibi, yargıyla kişisel olarak ilgili olan insanların hatırlanan örnek sayısını daha çok dikkate aldığını, akıcılığa daha az güvendiğini buldu. Kalp sağlığı risklerine dair bir çalışmaya iki öğrenci grubu katıldı: yarısının ailesinde kalp hastalığı öyküsü vardı ve görevi daha ciddiye alması bekleniyordu. Herkesten rutininde kalp sağlığını etkileyebilecek üç ya da sekiz davranışı hatırlaması istendi; bazılarından riskli, bazılarından koruyucu davranışlar. Aile öyküsü olmayanlar görevi hafife aldı ve kullanılabilirlik sezgisini izledi: sekiz riskli davranış bulmakta zorlananlar kendini görece güvende, güvenli davranış bulmakta zorlananlar risk altında hissetti. Aile öyküsü olanlar tam ters örüntüyü gösterdi: çok sayıda güvenli davranış hatırlayınca daha güvende, çok sayıda riskli davranış hatırlayınca daha çok tehlikede hissettiler. Ayrıca risk değerlendirmesinin gelecekteki davranışlarını etkileyeceğini düşünmeye daha yatkındılar.",
+   "noktalar": [
+    "Aile öyküsü olmayanlar: akıcılığa göre karar (kullanılabilirlik)",
+    "Aile öyküsü olanlar: içeriğe (sayıya) göre karar",
+    "Zor bulunan riskli davranış → “güvendeyim” yanılgısı",
+    "Kişisel ilgi Sistem 2’yi devreye sokar"
+   ]
+  },
+  {
+   "baslik": "Akışa kapılanlar, güç hissi ve “Kullanılabilirlik üzerine konuşurken”",
+   "metin": "Sonuç: örneklerin akla gelme kolaylığı bir Sistem 1 sezgisidir ve Sistem 2 daha çok devredeyken yerini içeriğe odaklanmaya bırakır. Kendini Sistem 1’e bırakan insanlar kullanılabilirlik önyargılarına daha açıktır. Yazar, insanların “akışa kapılıp” içerikten çok kolaylıktan etkilendiği koşulları sıralıyor: aynı anda emek isteyen başka bir işle meşgulken; hayatlarından mutlu bir anı yeni düşündükleri için iyi bir ruh halindeyken; depresyon ölçeğinde düşük puan aldıklarında; konunun gerçek uzmanı değil “bilgili acemisi” olduklarında; sezgiye güven ölçeğinde yüksek puan aldıklarında; güçlü olduklarında ya da güçlü hissettirildiklerinde. Yazarın en ilginç bulduğu sonuncusu: makale George W. Bush’un Kasım 2002’deki “Doğru davranışı bana söylemesi için dünyada anket yaptırmakla vakit harcamam; sadece ne hissettiğimi bilmem gerek” sözüyle açılıyor. Sezgiye güven kısmen kişilik özelliğidir; insanlara güçlü oldukları bir anı hatırlatmak bile sezgilerine güveni artırıyor. Bölüm sonu cümleleri: iki uçak kazası yüzünden trene geçmek kullanılabilirlik önyargısıdır, risk değişmedi; medyada az yer bulduğu için ev içi kirlilik riskini küçümseyen istatistiklere bakmalı; çok casus filmi izleyen her yerde komplo görür; art arda başarıları olan CEO’nun aklına başarısızlık kolay gelmez ve kullanılabilirlik onu aşırı özgüvenli yapar.",
+   "noktalar": [
+    "Kolaylık = Sistem 1; Sistem 2 devredeyken içerik öne çıkar",
+    "Akışa kapılma koşulları: başka zor iş, iyi ruh hali, düşük depresyon puanı",
+    "…bilgili acemi olmak, sezgiye yüksek güven, güçlü hissetmek",
+    "Güç hatırlatması sezgiye güveni artırıyor (Bush alıntısı)",
+    "“İki uçak düştü diye trene geçmek kullanılabilirlik önyargısı”",
+    "“Art arda başarılar CEO’yu aşırı özgüvenli yapıyor”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir riskin ne kadar yaygın olduğunu düşünürken önce “bunu bana bu kadar canlı gösteren şey ne: haber mi, kişisel deneyim mi?” diye sor.",
+  "Büyük bir piyasa çöküşünü ya da dolandırıcılık haberini yeni gördüysen, bir süre risk algının şişmiş olacağını bil ve büyük portföy kararını birkaç gün ertele.",
+  "Ekipte “en çok ben çalışıyorum” hissi oluştuğunda, herkesin aynı hissi taşıyabileceğini ve toplam kredinin %100’ü aştığını hatırla.",
+  "Evde iş bölümü tartışmasında kendi katkını yüzdeyle söylemeden önce eşinin yapıp senin görmediğin işleri listele.",
+  "Bir yatırım kararını teyit etmek için kendine on tane gerekçe yazdırmaya çalışma; zorlandıkça karardan şüpheye düşebilirsin. Gerekçeleri içerik olarak tart.",
+  "Birini (ya da kendini) ikna etmek istiyorsan ondan az sayıda, kolay bulunacak gerekçe istemek daha etkilidir; bu etkiyi fark et ve kötüye kullanma.",
+  "Hatırlamakta zorlandığında bunun konuyla değil, yorgunluk ya da ortamla ilgili olabileceğini düşün; “açıklanmış” zorluk yargını bozmaz.",
+  "Kendini çok güçlü, çok mutlu ya da başka işe dalmış hissederken önemli risk kararlarını iki kez kontrol et; bu koşullarda akıcılığa daha çok kapılırsın.",
+  "Konuyla ilgili kişisel bir bağın varsa (aile öyküsü gibi) içerik odaklı düşünmen kolaylaşır; önemli kararları bu ciddiyetle ele al.",
+  "Medyada az yer bulan riskler (ev içi kirlilik gibi) için hislerine değil istatistiklere bak.",
+  "Art arda başarılardan sonra “başarısızlık nasıl olurdu?” senaryosunu bilinçli olarak yaz; aklına kolay gelmeyecektir.",
+  "Grip aşısı, sigorta gibi kararları “çevremde kimse yaşamadı” hissine göre değil, gerçek sıklıklara göre ver."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Geçen ay iki uçak kazası haberi gören bir arkadaşın, iş seyahatleri için uçak yerine 12 saatlik tren yolculuğunu tercih etmeye başladı.",
+   "soru": "Bölüme göre bu kararı en iyi hangisi açıklar?",
+   "secenekler": [
+    "Uçuş riskinin gerçekten belirgin biçimde arttığı",
+    "Dramatik haberlerin riski akla çok kolay getirmesi",
+    "Tren yolculuğunun istatistiksel olarak daha güvenli olması",
+    "Arkadaşının uçuş korkusunun tamamen kalıtsal olması"
+   ],
+   "aciklama": "Bölüm sonundaki cümle: iki uçağın aynı ay düşmesi tesadüfü yüzünden trene geçmek kullanılabilirlik önyargısıdır; risk gerçekten değişmedi."
+  },
+  {
+   "durum": "Proje bitti ve beş kişilik ekipte herkes ayrı ayrı “işin en az %35’ini ben yaptım, kimse takdir etmedi” diye düşünüyor. Ortam gergin.",
+   "soru": "Kahneman’ın önerdiği yatıştırıcı gözlem hangisi?",
+   "secenekler": [
+    "Katkıları ölçmek için ayrıntılı bir puanlama sistemi kurmak",
+    "En çok çalışanı belirleyip ona açıkça teşekkür etmek",
+    "Herkesin payı toplanınca %100’ü aştığını hatırlatmak",
+    "Gelecek projede ekibi baştan sona yeniden kurmak"
+   ],
+   "aciklama": "Herkes kendi çabasını daha net hatırladığı için tahminlerin toplamı %100’ü aşar. Yazara göre ortada %100’den fazla kredi olduğunu fark etmek bazen durumu yatıştırmaya yeter."
+  },
+  {
+   "durum": "Bir koç, danışanından “kendini başarılı hissettiğin 12 an yaz” istiyor. Danışan ilk dördü kolayca yazıyor, sonrasında çok zorlanıyor ve seans sonunda kendini eskisinden daha başarısız hissediyor.",
+   "soru": "Schwarz’ın bulgularına göre ne oldu?",
+   "secenekler": [
+    "Danışan aslında hiç de başarılı biri olmadığını keşfetti",
+    "Hatırlamanın beklenenden zor gelmesi yargısını düşürdü",
+    "On iki örnek yazmak özgüveni her zaman yükseltir",
+    "Danışan, koçun yöntemine bilinçli olarak direndi"
+   ],
+   "aciklama": "On iki örnek isteyince son örnekler zorlukla gelir; beklenenden dik akıcılık düşüşü “demek ki o kadar da değilim” çıkarımına yol açar. Akıcılık sayıdan baskındır."
+  },
+  {
+   "durum": "Aynı koç bir sonraki danışanına önceden şunu söylüyor: “Bu odada dışarıdan gelen gürültü yüzünden çoğu kişi hatırlamakta zorlanır.” Sonra 12 başarılı an istiyor.",
+   "soru": "Bölüme göre bu açıklamanın beklenen etkisi nedir?",
+   "secenekler": [
+    "Zorluk gürültüye bağlandığı için yargıyı daha az etkiler",
+    "Danışan gürültü yüzünden kendini daha da kötü hisseder",
+    "Önceden yapılan açıklamanın yargıya hiçbir etkisi olmaz",
+    "Danışan hiç örnek yazmayı reddedip seansı yarıda bırakır"
+   ],
+   "aciklama": "Fon müziği deneyindeki gibi, akıcılık deneyimine bir açıklama verildiğinde insanlar onu sezgi olarak kullanmaz; zorluk artık sürpriz değildir."
+  },
+  {
+   "durum": "Yeni bir otomobil almayı düşünen biri, satış danışmanının önerisiyle arabanın 15 avantajını kâğıda yazmaya çalışıyor; on birinciden sonra zorlanıyor.",
+   "soru": "Bölümdeki bulgulara göre sonuç ne olabilir?",
+   "secenekler": [
+    "Arabadan çok daha fazla etkilenir ve hemen alır",
+    "Arabadan eskisine göre daha az etkilenmiş hisseder",
+    "Avantaj sayısı arttıkça satın alma kararı kesinleşir",
+    "Bundan sonra sadece fiyat bilgisine göre karar verir"
+   ],
+   "aciklama": "Kitapta sayılan paradoksal bulgulardan biri: bir arabanın birçok avantajını listeleyenler arabadan daha az etkileniyor."
+  },
+  {
+   "durum": "Ailesinde kalp hastalığı öyküsü olan Ayşe ve olmayan Can’dan, rutinlerindeki sekiz riskli davranışı listelemeleri isteniyor. İkisi de zorlanıyor.",
+   "soru": "Schwarz ve ekibinin bulgularına göre kim kendini daha güvende hisseder?",
+   "secenekler": [
+    "Ayşe, çünkü aile öyküsü onu daha temkinli yapar",
+    "İkisi de tam olarak aynı şekilde güvende hisseder",
+    "İkisi de kendini eskisinden daha riskli bulur",
+    "Can, çünkü zorlanmayı güvende olmaya yoruyor"
+   ],
+   "aciklama": "Aile öyküsü olmayanlar kullanılabilirlik sezgisini izler: riskli davranış bulmakta zorlanınca kendini güvende hisseder. Aile öyküsü olanlar içeriğe (sayıya) odaklanır."
+  },
+  {
+   "durum": "Art arda dört başarılı satın alma yapmış bir CEO, yönetim kuruluna yeni ve çok büyük bir satın almanın “başarısız olması için hiçbir sebep göremediğini” söylüyor.",
+   "soru": "Bölüm sonundaki cümlelerden hangisi bu durumu tarif eder?",
+   "secenekler": [
+    "“Başarısızlık aklına kolay gelmiyor; bu onu aşırı özgüvenli yapıyor.”",
+    "“Dört başarı, beşincinin de kesinlikle başarılı olacağını kanıtlıyor.”",
+    "“CEO çok fazla casus filmi izlediği için komplo görüyor.”",
+    "“Medyada az yer bulduğu için bu riski olduğundan büyük görüyor.”"
+   ],
+   "aciklama": "Kitaptaki cümle: CEO art arda başarılar yaşadı, başarısızlık aklına kolay gelmiyor; kullanılabilirlik önyargısı onu aşırı özgüvenli yapıyor."
+  },
+  {
+   "durum": "Bir yatırım komitesi toplantısından önce yöneticiler büyük bir anlaşmayı kutladıkları için çok iyi bir ruh halinde ve kendilerini güçlü hissediyorlar. Gündemde riskli bir karar var.",
+   "soru": "Bölüme göre bu koşullarda ne beklenir?",
+   "secenekler": [
+    "Kararları içerik odaklı ve her zamankinden daha temkinli olur",
+    "İyi ruh hali risk algısını tamamen ortadan kaldırır",
+    "Akla gelme kolaylığına göre karar verme eğilimi artar",
+    "Güç hissi yalnızca konunun bilgili acemilerini etkiler"
+   ],
+   "aciklama": "İyi ruh hali ve güçlü hissetmek, insanların içerikten çok kolaylığa göre karar verdiği (“akışa kapıldığı”) koşullar arasında sayılıyor; güç hatırlatması sezgiye güveni artırıyor."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kullanılabilirlik sezgisinin kitaptaki tanımı nedir?",
+   "secenekler": [
+    "Sıklığı örneklerin akla gelme kolaylığıyla yargılamak",
+    "Sıklığı resmi istatistik tablolarına bakarak tahmin etmek",
+    "Olasılığı stereotipe benzerliğe göre tahmin etmek",
+    "Değeri ilk duyulan sayıya yakın kalarak belirlemek"
+   ],
+   "aciklama": "Kullanılabilirlik sezgisi, sıklığı “örneklerin akla gelme kolaylığına” göre yargılama sürecidir."
+  },
+  {
+   "soru": "Kahneman ve Amos’un en verimli yılı hangi yıl ve nerede geçti?",
+   "secenekler": [
+    "1969–70, Kudüs (İsrail)",
+    "1979–80, Vancouver (Kanada)",
+    "1974–75, Stanford (ABD)",
+    "1971–72, Eugene (Oregon)"
+   ],
+   "aciklama": "1971–72’yi Eugene’de Oregon Araştırma Enstitüsü’nde geçirdiler; ev sahipleri Paul Slovic’ti."
+  },
+  {
+   "soru": "Kolaylık izlenimi edinmek için kaç örnek hatırlamak gerekir?",
+   "secenekler": [
+    "En az üç farklı örnek",
+    "Tam olarak altı örnek",
+    "En az on iki örnek",
+    "Hiç örnek gerekmez"
+   ],
+   "aciklama": "XUZONLCJM/TAPCERHOB örneğinde olduğu gibi, hiçbir örnek üretmeden hangi kümenin daha çok kelime vereceğini hemen biliriz."
+  },
+  {
+   "soru": "XUZONLCJM ve TAPCERHOB örneğinde ikinci küme yaklaşık ne kadar fazla olanak sunar?",
+   "secenekler": [
+    "Yalnızca iki kat kadar",
+    "Yaklaşık beş kat kadar",
+    "10 kat ya da daha fazla",
+    "Neredeyse aynı sayıda kelime"
+   ],
+   "aciklama": "Yazara göre fark muhtemelen 10 kat ya da daha fazladır."
+  },
+  {
+   "soru": "Kitaba göre Hollywood boşanmalarının sıklığını neden abartırız?",
+   "secenekler": [
+    "Çünkü bu olaylar dikkat çekicidir ve kolay hatırlanır",
+    "Çünkü gerçekten diğer meslek gruplarından çok daha sıktır",
+    "Çünkü istatistikler bu konuda eksik tutulmaktadır",
+    "Çünkü ünlüler boşanmalarını kendileri duyurmaktadır"
+   ],
+   "aciklama": "Dikkat çeken (salient) olaylar hafızadan kolay getirilir; bu da sıklıklarını abartmamıza yol açar."
+  },
+  {
+   "soru": "Yazara göre hangisi bir kullanılabilirlik önyargısı kaynağı DEĞİLDİR?",
+   "secenekler": [
+    "Olayın dikkat çekici olması",
+    "Olayın dramatik biçimde yaşanması",
+    "Olayın kişisel deneyim olması",
+    "Olayın gerçekte sık yaşanması"
+   ],
+   "aciklama": "Önyargı kaynakları sıklık DIŞINDA örnek bulmayı kolaylaştıran etkenlerdir; gerçek sıklık kolaylığın meşru sebebidir."
+  },
+  {
+   "soru": "Eşlerin ev işlerine katkı tahminlerinin toplamı %100’ü neden aşar?",
+   "secenekler": [
+    "Herkes kendi çabasını daha net hatırlar",
+    "Eşler katkılarını bilerek ve isteyerek abartır",
+    "Ev işlerinin miktarı objektif olarak ölçülemez",
+    "Soru katılımcılarca sık sık yanlış anlaşılır"
+   ],
+   "aciklama": "Kendi katkılarını diğerininkinden daha net hatırlamaları, yargılanan sıklıkta farka dönüşür."
+  },
+  {
+   "soru": "Eş çalışmasındaki önyargının çıkarcı olmadığını gösteren bulgu nedir?",
+   "secenekler": [
+    "Eşler kendi katkılarını genelde küçümsedi",
+    "Eşlerin tahminleri neredeyse tamamen birbirine eşitti",
+    "Eşler kavga başlatmadaki paylarını da abarttı",
+    "Eşler katkılarını ayrıntılı biçimde hatırlayamadı"
+   ],
+   "aciklama": "Eşler kavgalara sebep olmadaki paylarını da abarttılar, ancak olumlu sonuçlardaki paylarından daha az."
+  },
+  {
+   "soru": "Schwarz’ın deneyinde 12 girişken davranış listeleyenler kendilerini nasıl değerlendirdi?",
+   "secenekler": [
+    "6 listeleyenlerden daha girişken",
+    "Değerlendirme yapmayı tümüyle reddetti",
+    "6 listeleyenlerle tamamen aynı düzeyde",
+    "6 listeleyenlerden daha az girişken"
+   ],
+   "aciklama": "Son örnekleri bulmak zor geldiği için akıcılık düştü ve kendilerini daha az girişken değerlendirdiler."
+  },
+  {
+   "soru": "Girişken OLMADIKLARI 12 durumu listeleyenlerde ne oldu?",
+   "secenekler": [
+    "Kendilerini oldukça girişken buldular",
+    "Kendilerini oldukça uysal biri olarak gördüler",
+    "Değerlendirmelerinde değişiklik olmadı",
+    "Görevi zorlanıp yarıda bıraktılar"
+   ],
+   "aciklama": "Uysal davranış örneklerini kolayca bulamayınca hiç de uysal olmadıkları sonucuna vardılar."
+  },
+  {
+   "soru": "Gülümseyen ve kaş çatan katılımcılar deneyinde kaş çatanlar neden kendilerini daha az girişken buldu?",
+   "secenekler": [
+    "Kaş çatmak kötü ruh hali yarattığı için",
+    "Kaş çatmak örnek bulmayı zorlaştırdığı için",
+    "Kaş çatanlara daha zor sorular sorulduğu için",
+    "Kaş çatanlar daha az örnek istediği için"
+   ],
+   "aciklama": "Kaş çatmak bilişsel zorlanmaya eşlik eder ve onu artırır; zorlanan katılımcılar örnek bulmakta güçlük çekti."
+  },
+  {
+   "soru": "UCLA’daki profesörün deneyinde dersi iyileştirmek için daha fazla öneri listeleyen öğrenciler ne yaptı?",
+   "secenekler": [
+    "Derse çok daha düşük puan verdi",
+    "Dersi bırakmayı ciddi biçimde düşündü",
+    "Derse daha yüksek puan verdi",
+    "Öneri listelemeyi açıkça reddetti"
+   ],
+   "aciklama": "Çok sayıda iyileştirme bulmak zor geldiği için ders “o kadar da kötü değil” izlenimi verdi ve puanlar yükseldi."
+  },
+  {
+   "soru": "Yazar sezgiyi neden “açıklanamayan kullanılamazlık” sezgisi olarak adlandırmayı daha doğru buluyor?",
+   "secenekler": [
+    "Çünkü katılımcılar örneklerin hiçbirini doğru hatırlayamıyor",
+    "Çünkü çıkarım, akıcılığın beklenenden kötü olmasına dayanıyor",
+    "Çünkü katılımcılar sonuçlarını araştırmacılara açıklamayı reddediyor",
+    "Çünkü deneyin amacı katılımcılardan gizleniyor"
+   ],
+   "aciklama": "Akıcılık düşüşü beklenenden dik olunca “beklediğimden çok zorlanıyorsam o kadar girişken değilim” çıkarımı yapılır; çıkarım bir sürprize dayanır."
+  },
+  {
+   "soru": "Fon müziği deneyinde müziğin hatırlamayı zorlaştıracağı söylenenlerde ne oldu?",
+   "secenekler": [
+    "12 örnek sonrası kendilerini çok daha az girişken buldular",
+    "Kendilerini 6 örnek listeleyenlerden daha uysal buldular",
+    "Müzik yüzünden neredeyse hiç örnek bulamayıp görevi bıraktılar",
+    "12 ve 6 örnek sonrası aynı derecede girişken değerlendirdiler"
+   ],
+   "aciklama": "Akıcılık deneyimi “açıklandığı” için sezgi olarak kullanılmadı; 12 ve 6 örnek sonrası değerlendirmeler eşitti."
+  },
+  {
+   "soru": "Şapkalı çocuk örneği Sistem 1’in hangi özelliğini anlatır?",
+   "secenekler": [
+    "Beklentisinin Sistem 2 ile ayarlanabilmesi",
+    "Yüzleri ve kıyafetleri çok hızlı tanıması",
+    "Gördüğü nesneleri kategorilere ayırması",
+    "Çocuklara karşı içgüdüsel olarak korumacı olması"
+   ],
+   "aciklama": "Önceden söylenen bilgi (Sistem 2) beklentiyi ayarlar; çocuğu şapkayla görünce çok daha az şaşırırsınız."
+  },
+  {
+   "soru": "Kalp sağlığı çalışmasında aile öyküsü olan öğrenciler nasıl davrandı?",
+   "secenekler": [
+    "Kullanılabilirlik sezgisini diğer gruptan daha güçlü uyguladılar",
+    "Görevi diğer gruptan daha çok hafife aldılar",
+    "Hatırladıkları örneklerin içeriğine göre karar verdiler",
+    "Riskli davranışlarını listelemeyi toptan reddettiler"
+   ],
+   "aciklama": "Kişisel ilgisi olanlar örnek sayısını (içeriği) dikkate aldı: çok güvenli davranış hatırlayınca daha güvende, çok riskli davranış hatırlayınca daha tehlikede hissettiler."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi insanların “akışa kapıldığı” koşullardan biri DEĞİLDİR?",
+   "secenekler": [
+    "Aynı anda emek isteyen başka bir işle uğraşmak",
+    "Depresyon ölçeğinde düşük puan almak",
+    "Konunun gerçek ve deneyimli uzmanı olmak",
+    "Kendini güçlü hissettirilmiş olmak"
+   ],
+   "aciklama": "Liste “gerçek uzmanlar”a karşı “bilgili acemiler”i sayar; gerçek uzmanlık akışa kapılma koşulu değildir."
+  },
+  {
+   "soru": "Kitaba göre insanlara güçlü oldukları bir anı hatırlatmanın etkisi nedir?",
+   "secenekler": [
+    "Sezgilerine olan güvenlerini artırır",
+    "Daha çok anket yaptırmalarını sağlar",
+    "Risk algılarını belirgin biçimde yükseltir",
+    "Daha çok örnek hatırlamalarını sağlar"
+   ],
+   "aciklama": "Sezgiye güven kısmen kişilik özelliğidir; güç hatırlatması bile sezgiye güveni artırır."
+  },
+  {
+   "soru": "Bölüm sonundaki cümlelere göre ev içi kirlilik riskini küçümseyen kişi ne yapmalı?",
+   "secenekler": [
+    "Daha çok haber izlemeli",
+    "Kendi deneyimine güvenmeli",
+    "Uzman görüşünü yok saymalı",
+    "İstatistiklere bakmalı"
+   ],
+   "aciklama": "“Medyada az haber çıktığı için riski küçümsüyor; bu kullanılabilirlik etkisi. İstatistiklere bakmalı.”"
+  },
+  {
+   "soru": "Kullanılabilirlik sezgisi hangi genel mekanizmanın bir örneğidir?",
+   "secenekler": [
+    "Kayıptan kaçınma",
+    "Soruların ikamesi",
+    "Sahiplik etkisi",
+    "Çerçeveleme etkisi"
+   ],
+   "aciklama": "Sıklık sorusu yerine “örnekler ne kadar kolay geliyor?” sorusu cevaplanır; ikame sistematik hatalar üretir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kullanılabilirlik sezgisi (availability heuristic)",
+   "arka": "Bir kategorinin sıklığını, örneklerin akla gelme kolaylığıyla yargılamak."
+  },
+  {
+   "on": "Eugene yılı",
+   "arka": "1971–72; Oregon Araştırma Enstitüsü; ev sahibi Paul Slovic. Kahneman geceleri “Attention and Effort”u yazdı."
+  },
+  {
+   "on": "XUZONLCJM / TAPCERHOB",
+   "arka": "Hiç kelime üretmeden ikinci kümenin ~10 kat ya da daha çok olanak sunduğunu biliriz: kolaylık izlenimi için örnek gerekmez."
+  },
+  {
+   "on": "Önyargı bulma yöntemi",
+   "arka": "Sıklık dışında örnek bulmayı kolaylaştıran etkenleri listele; her biri potansiyel bir önyargıdır."
+  },
+  {
+   "on": "Dikkat çeken olaylar",
+   "arka": "Ünlü boşanmaları, politik seks skandalları: kolay hatırlanır, sıklıkları abartılır."
+  },
+  {
+   "on": "Dramatik olaylar",
+   "arka": "Medyada yer bulan uçak kazası ya da yol kenarında yanan araba, kategorinin kullanılabilirliğini geçici olarak artırır."
+  },
+  {
+   "on": "Kişisel deneyim",
+   "arka": "Size olan adli hata, gazetede okuduğunuzdan daha çok adalete güveni sarsar; canlı örnek istatistiği yener."
+  },
+  {
+   "on": "Direnme soruları",
+   "arka": "“Bu inanç birkaç yakın olaydan mı geliyor?” “Tanıdıklarımdan kimse grip olmadı diye mi aşı olmuyorum?”"
+  },
+  {
+   "on": "%100’ü aşan katkı",
+   "arka": "Eşlerin/ekip üyelerinin kendi katkı tahminlerinin toplamı %100’ü aşar; herkes kendi çabasını daha net hatırlar."
+  },
+  {
+   "on": "Önyargı çıkarcı mı?",
+   "arka": "Hayır: eşler kavga başlatmadaki paylarını da abarttı (olumlu sonuçlardakinden daha az)."
+  },
+  {
+   "on": "Schwarz: 6 mı 12 mi?",
+   "arka": "12 girişken davranış listeleyenler kendini daha AZ girişken buldu; akıcılık sayıyı yendi."
+  },
+  {
+   "on": "Tersine örnek",
+   "arka": "12 “girişken olmadığım” an listeleyenler kendini oldukça girişken buldu."
+  },
+  {
+   "on": "Gülümseyen / kaş çatan",
+   "arka": "Kaş çatmak zorlanmayı artırdı; kaş çatanlar örnek bulmakta zorlanıp kendini daha az girişken değerlendirdi."
+  },
+  {
+   "on": "Paradoksal bulgular",
+   "arka": "Çok örnek → bisikleti az kullandığına inan; çok argüman → daha az emin; çok önleme yolu → daha az önlenebilir; çok avantaj → arabadan daha az etkilen."
+  },
+  {
+   "on": "UCLA profesörü",
+   "arka": "Daha çok iyileştirme önerisi listeleyen öğrenciler derse daha yüksek puan verdi."
+  },
+  {
+   "on": "Açıklanamayan kullanılamazlık",
+   "arka": "Belirleyici olan, akıcılığın beklenenden kötü olması (sürpriz). Zorluk açıklanınca etki kaybolur."
+  },
+  {
+   "on": "Fon müziği deneyi",
+   "arka": "Müziğin hatırlamayı zorlaştıracağı söylenenler 12 ve 6 örnek sonrası kendini eşit derecede girişken buldu."
+  },
+  {
+   "on": "Şapkalı çocuk",
+   "arka": "Önceden uyarılırsan şaşırmazsın: Sistem 2, Sistem 1’in beklentilerini anında ayarlayabilir."
+  },
+  {
+   "on": "Kalp sağlığı çalışması",
+   "arka": "Aile öyküsü olmayanlar akıcılığa, olanlar içeriğe göre karar verdi; ilgililer davranışlarının değişeceğini de düşündü."
+  },
+  {
+   "on": "Akışa kapılma koşulları",
+   "arka": "Başka zor iş; iyi ruh hali; düşük depresyon puanı; bilgili acemilik; sezgiye yüksek güven; güçlü (hissettirilmiş) olmak."
+  },
+  {
+   "on": "Güç ve sezgi",
+   "arka": "Bush alıntısıyla açılan makale: güç hatırlatması bile sezgiye güveni artırır."
+  },
+  {
+   "on": "Konuşurken: uçak kazaları",
+   "arka": "“İki uçak düştü diye trene geçti. Saçma; risk değişmedi, bu bir kullanılabilirlik önyargısı.”"
+  },
+  {
+   "on": "Konuşurken: ev içi kirlilik",
+   "arka": "“Medyada az haber olduğu için riski küçümsüyor. İstatistiklere bakmalı.”"
+  },
+  {
+   "on": "Konuşurken: casus filmleri",
+   "arka": "“Son zamanlarda çok casus filmi izledi, her yerde komplo görüyor.”"
+  },
+  {
+   "on": "Konuşurken: CEO",
+   "arka": "“Art arda başarılar yaşadı; başarısızlık aklına kolay gelmiyor. Kullanılabilirlik onu aşırı özgüvenli yapıyor.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

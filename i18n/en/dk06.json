@@ -1,0 +1,555 @@
+{
+ "id": "dk06",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "Cognitive Ease",
+ "alt": "The easy–strained dial, illusions of familiarity and truth, the persuasive message, mere exposure, mood and intuition",
+ "ozet": "One of the dials on System 1's instrument panel is cognitive ease: it moves between “easy” and “strained.” In this module you learn the causes and consequences of ease, illusions of familiarity and truth, the book's suggestions for writing a persuasive message, how a bad font improves thinking, the mere exposure effect, and the relationship between mood and intuition.",
+ "dersler": [
+  {
+   "baslik": "Cockpit dials: easy or strained?",
+   "metin": "Whenever you are conscious, and perhaps even when you are not, your brain is running many computations that keep up to date the answers to some basic questions: Is anything new going on? Is there a threat? Are things going well? Should my attention be redirected? Is more effort needed for this task? You can picture this as a cockpit with a set of dials, each showing the current value of one essential variable. System 1 makes these assessments automatically, and one of its functions is to decide whether extra effort is needed from System 2. One of the dials measures cognitive ease, and its range runs from “easy” to “strained.” Easy is a sign that things are going well: no threats, no major news, no need to redirect attention or mobilize effort. Strained means that a problem exists and that System 2 will need to be mobilized more. Cognitive strain is affected both by the current level of effort and by the presence of unmet demands. What is surprising is that a single dial of cognitive ease is connected to a large and varied network of inputs and outputs. According to Figure 5 in the book, a sentence that is printed in a clear font, has been repeated or has been primed is processed fluently, with cognitive ease. Listening to a speaker while you are in a good mood, or even holding a pencil crosswise in your mouth to make yourself “smile,” also creates ease. Conversely, you experience cognitive strain when you read instructions in a poor font, in faint colors or in complicated language, when you are in a bad mood, and even when you frown.",
+   "noktalar": [
+    "System 1 constantly monitors basic questions: is anything new, is there a threat, are things going well?",
+    "The cognitive ease dial: easy ↔ strained",
+    "Easy = all is well; strained = mobilize System 2",
+    "Causes of ease: repeated experience, clear display, a primed idea, a good mood",
+    "Causes of strain: poor font, faint color, complicated language, bad mood, frowning"
+   ]
+  },
+  {
+   "baslik": "Causes are interchangeable: when at ease and when strained",
+   "metin": "The various causes of ease or strain have interchangeable effects. In a state of cognitive ease you are most likely in a good mood: what you see pleases you, what you hear strikes you as believable, you rely on your gut, and your surroundings feel pleasantly familiar. Your thinking also tends to be fairly relaxed and shallow. Under strain, by contrast, you tend to be on guard and doubtful, you put more effort into the task, you feel less at ease and you make fewer mistakes; the cost is that you are also less intuitive and less creative than you normally are. The right-hand side of Figure 5 summarizes these consequences: in a state of ease, something feels familiar, feels true, feels good and feels effortless.",
+   "noktalar": [
+    "Ease: good mood, liking, believing, trusting intuition, familiarity",
+    "Ease also means casual and superficial thinking",
+    "Strain: vigilant, suspicious, more effort, fewer errors",
+    "The price of strain: less intuitive, less creative",
+    "What is easy feels familiar, true, good and effortless"
+   ]
+  },
+  {
+   "baslik": "Illusions of remembering: “Becoming Famous Overnight”",
+   "metin": "The word illusion brings visual illusions to mind, but memory, and thinking more generally, are also susceptible to illusions. Kahneman makes up a few names: David Stenbill, Monica Bigoutski, Shana Tirana. If you came across them within the next few minutes, you would remember where you had seen them and you would know that these are not the names of minor celebrities. But imagine that a few days from now you are shown a long list that includes some minor celebrities and some “new” names you have never heard of, and you are asked to check every celebrity on the list. There is a substantial probability that you will check David Stenbill as a well-known person, although you will not know whether you know him from movies, sports or politics. Larry Jacoby, the psychologist who first demonstrated this memory illusion in the laboratory, titled his article “Becoming Famous Overnight.” How do you know whether someone is famous? For someone who really is famous (Einstein, Bono, Hillary Clinton), you have a mental file rich with information; for David Stenbill you have only a sense of familiarity: you have seen this name somewhere. According to Jacoby, the experience of familiarity has a simple but powerful quality of “pastness” that seems to indicate that it is a direct reflection of prior experience. This pastness is an illusion: the name seems familiar because you see it more clearly. Words you have seen before become easier to see again; they are recognized better when shown very briefly or masked by noise, and they are read a few hundredths of a second faster. In other words, you experience more cognitive ease in perceiving a word you have seen earlier, and it is this ease that gives the impression of familiarity. If you make an entirely new word easier to see (by unconsciously flashing it a few milliseconds beforehand, or by printing it in sharper contrast), it too becomes more likely to acquire the quality of pastness. The link also works in reverse: among blurry words, one you have seen recently will look clearer than the others. Because the causes are interchangeable, you cannot know exactly where the ease comes from; this is how the illusion of familiarity arises.",
+   "noktalar": [
+    "Made-up names can feel “famous” a few days later (Jacoby)",
+    "For celebrities there is a rich file of information; for a new name only a sense of familiarity",
+    "The “pastness” quality of familiarity is an illusion",
+    "A word seen before is perceived more easily; that ease gives the impression of familiarity",
+    "Showing a new word more clearly makes it feel familiar"
+   ]
+  },
+  {
+   "baslik": "Illusions of truth: what is repeated feels true",
+   "metin": "“New York is a large city in the United States.” “The moon revolves around Earth.” “A chicken has four legs.” As you read these, you quickly retrieved a lot of related information, most of it pointing one way, and you knew quickly that the first two are true and the last one is false. But note: the statement “A chicken has three legs” is more obviously false than “A chicken has four legs.” Your associative machinery slows the judgment of the latter, because it reminds you that many animals have four legs, and perhaps that supermarkets often sell chicken legs in packages of four. Kahneman recalls driving license tests: does a vehicle heavier than three tons require a special license? When he moved to a new state, he would read the rulebook quickly once and hope for the best. He knew some of the answers from long driving experience; but for questions where no good answer came to mind, all he had to go on was cognitive ease: if the answer felt familiar, he assumed it was probably true; if it looked new (or improbably extreme), he rejected it. The impression of familiarity is produced by System 1, and System 2 relies on that impression for a true/false judgment. The lesson of Figure 5: when judgment is based on an impression of cognitive ease or strain, predictable illusions are inevitable. Anything that makes it easier for the associative machine to run smoothly will also bias beliefs. A reliable way to make people believe falsehoods is frequent repetition, because familiarity is not easily distinguished from truth. Authoritarian institutions and marketers have always known this. What psychologists discovered is that you do not have to repeat the entire statement: people who were repeatedly exposed to the phrase “the body temperature of a chicken” were more likely to accept as true the statement that “the body temperature of a chicken is 144°” (or any other arbitrary number). If you cannot remember the source of a statement and cannot relate it to other things you know, you have no option but to go with the sense of cognitive ease.",
+   "noktalar": [
+    "“A chicken has three legs” is more obviously false; “four legs” slows the judgment",
+    "The driving test: an answer that felt familiar was accepted as true",
+    "System 1 produces familiarity; System 2 relies on it for true/false judgments",
+    "Frequent repetition makes falsehoods feel true; familiarity is hard to tell from truth",
+    "Even repeating part of a statement is enough (“the body temperature of a chicken”)"
+   ]
+  },
+  {
+   "baslik": "Writing a persuasive message 1: legibility and simple language",
+   "metin": "Suppose you are writing a message that you want people to believe. Your message will of course be true, but that is not always enough for people to believe it. According to Kahneman, it is entirely legitimate to enlist cognitive ease to work in your favor, and studies of truth illusions offer concrete suggestions. The general principle: anything you can do to reduce cognitive strain will help, so first maximize legibility. Compare two statements: “Adolf Hitler was born in 1892.” and “Adolf Hitler was born in 1887.” Both are false (Hitler was born in 1889), but experiments have shown that the first (printed in bold and more legibly in the book) is more likely to be believed. If your message is to be printed, use high-quality paper to maximize the contrast between characters and background. If you use color, you are more likely to be believed if your text is printed in bright blue or red than in middling shades of green, yellow or light blue. If you care about being thought credible and intelligent, do not use complex language where simpler language will do. Kahneman's Princeton colleague Danny Oppenheimer refuted a myth prevalent among students about the vocabulary that professors find most impressive. In an article titled “Consequences of Erudite Vernacular Utilized Irrespective of Necessity: Problems with Using Long Words Needlessly,” he showed that couching familiar ideas in pretentious language is taken as a sign of poor intelligence and low credibility.",
+   "noktalar": [
+    "Being true is not enough to be believed; using ease is legitimate",
+    "Increase legibility: a statement printed bold and clear is believed more (the Hitler example)",
+    "High-quality paper, high contrast; bright blue or red",
+    "Needlessly complex language gives an impression of low intelligence and low credibility (Oppenheimer)"
+   ]
+  },
+  {
+   "baslik": "Writing a persuasive message 2: rhyme, an easy name and the limits",
+   "metin": "In addition to making your message simple, try to make it memorable. Put your ideas in verse if you can; they will be more likely to be taken as truth. In a much-cited experiment, participants read dozens of unfamiliar aphorisms, such as “Woes unite foes,” “Little strokes will tumble great oaks” and “A fault confessed is half redressed.” Other students read the same sayings in non-rhyming versions (with enemies instead of foes, trees instead of oaks, admitted instead of confessed). The rhyming aphorisms were judged more insightful. Finally, if you quote a source, choose one with a name that is easy to pronounce. In one experiment, participants were asked to evaluate the prospects of fictitious Turkish companies on the basis of reports from two brokerage firms. For each stock, one report came from a firm with an easily pronounced name (e.g., Artan) and the other from a firm with an unfortunate name (e.g., Taahhut), and the reports sometimes disagreed. The best procedure would have been to average the two reports, but that is not what participants did: they gave much more weight to Artan's report than to Taahhut's. System 2 is lazy and mental effort is aversive; if possible, the recipients of your message want to stay away from anything that reminds them of effort, even a source with a complicated name. But one should not overdo it: high-quality paper, bright colors, and rhyming or simple language will not be much use if your message is obviously nonsensical or contradicts facts your audience knows to be true. Psychologists do not believe that people are stupid or infinitely gullible; what they believe is that all of us live much of our lives guided by the impressions of System 1, and that we often do not know the source of these impressions. You feel ease when a statement is strongly linked by logic or association to other beliefs, or when it comes from a source you trust and like; the trouble is that the feeling may also have other causes, such as the quality of the font or the appealing rhythm of the prose, and there is no simple way to trace your feelings to their source. It is difficult but not impossible: with strong motivation, people can overcome some of these superficial factors; but much of the time, the lazy System 2 adopts the suggestions of System 1 and moves on.",
+   "noktalar": [
+    "Rhyming aphorisms are judged more insightful",
+    "An easy-to-pronounce source (Artan) outweighs a hard one (Taahhut)",
+    "The right approach was to average the two reports",
+    "Ease cannot rescue a message that is nonsensical or contradicts known facts",
+    "Tracing the source of a feeling of ease is hard, but possible with strong motivation"
+   ]
+  },
+  {
+   "baslik": "Strain wakes up System 2: a bad font, a better result",
+   "metin": "The symmetry of associative links appears here too: people who are made to “smile” or “frown” by a pencil in the mouth or a ball held between the eyebrows experience the emotions those expressions convey. The same reciprocity holds for cognitive ease. On the one hand, cognitive strain is experienced when the effortful operations of System 2 are engaged. On the other hand, the experience of cognitive strain, whatever its source, mobilizes System 2, shifting people's approach to problems from a casual, intuitive mode to a more engaged and analytic one. Shane Frederick's Cognitive Reflection Test (CRT) consists of the bat-and-ball puzzle and two other questions that evoke immediate but wrong intuitive answers. The first: if it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets? 100 minutes or 5 minutes? The second: in a lake there is a patch of lily pads, and every day the patch doubles in size. If it takes 48 days for the patch to cover the entire lake, how long would it take to cover half the lake? 24 days or 47 days? (In the book the answers are given in a footnote; they can be found by reasoning: since each machine makes one widget in 5 minutes, 100 machines make 100 widgets in 5 minutes as well. Since the patch doubles every day, if it covers the whole lake on day 48, it covers half of it one day earlier, on day 47.) Researchers gave the CRT to 40 Princeton students; half of them saw the questions in a small font in washed-out gray print. The questions were legible, but the font induced cognitive strain. The results are clear: 90% of those who saw the test in a normal font made at least one mistake; with the font that was hard to read, the proportion dropped to 35%. Yes, you read that correctly: performance was better with the bad font. Cognitive strain, whatever its source, mobilizes System 2, which is more likely to reject the intuitive answer suggested by System 1.",
+   "noktalar": [
+    "Strain is both a result of System 2 working and what mobilizes it",
+    "CRT questions: the bat and ball, 5 machines–5 widgets, the lily pad patch",
+    "Correct answers: 5 minutes and 47 days",
+    "Normal font: 90% made at least one error; faint small font: 35%",
+    "Strain makes it easier to reject the intuitive answer"
+   ]
+  },
+  {
+   "baslik": "The pleasure of ease: easy names and the stock market",
+   "metin": "An article titled “Mind at Ease Puts a Smile on the Face” describes the following experiment: participants were shown pictures of objects briefly; some of the pictures were made easier to recognize by showing the outline of the object, too briefly to be noticed, just before the complete picture. Emotional reactions were measured through electrical impulses in facial muscles, which register changes of expression too slight and brief to be detected by observers. As expected, people smiled slightly and relaxed their brows when the pictures were easier to see. The association of cognitive ease with good feelings appears to be a feature of System 1. As expected, easily pronounced words evoke a favorable attitude. According to the book, companies with pronounceable names perform better than others in the first week after their stock is issued, though the effect disappears over time. Stocks with pronounceable trading codes (such as KAR or LUNMOO) outperform those with tongue-twisting codes (such as PXG or RDO), and they appear to retain a small advantage for some time. A study in Switzerland also found that investors believe stocks with fluent names such as Emmi, Swissfirst and Comet will earn higher returns than those with clunky names such as Geberit and Ypsomed.",
+   "noktalar": [
+    "An easily recognized picture produces a slight, unnoticed smile",
+    "Cognitive ease is associated with good feelings",
+    "Easy-to-pronounce company names perform better in the first week (then it fades)",
+    "Easy trading codes (KAR, LUNMOO) outperform hard ones (PXG, RDO)",
+    "Switzerland: higher expected returns for Emmi, Swissfirst and Comet"
+   ]
+  },
+  {
+   "baslik": "The mere exposure effect",
+   "metin": "As we saw in Figure 5, repetition creates cognitive ease and a comforting feeling of familiarity. The famous psychologist Robert Zajonc dedicated much of his career to studying the link between the repetition of an arbitrary stimulus and the mild affection people eventually come to feel for it; he called this the mere exposure effect. One of Kahneman's favorite experiments was carried out in the student newspapers of the University of Michigan and Michigan State University. For several weeks an ad-like box appeared on the front page of the paper, containing one of the following Turkish (or Turkish-sounding) words: kadirga, saricik, biwonjni, nansoma, iktitaf. The words were repeated with different frequencies: one was shown only once, the others two, five, ten or twenty-five times (the words shown most often in one paper were the least frequent in the other). No explanation was offered; readers' queries were answered with the statement that the advertiser wished to remain anonymous. When the mysterious ads ended, the researchers sent questionnaires to the university communities, asking for impressions of whether each word meant something “good” or something “bad.” The results were spectacular: the words presented more frequently were rated much more favorably than those shown only once or twice. The finding has been confirmed in many experiments using Chinese ideographs, faces and randomly shaped polygons. The mere exposure effect does not depend on the conscious experience of familiarity; in fact it does not depend on consciousness at all: it occurs even when the repeated words or pictures are shown so quickly that observers never become aware of having seen them. The effect is actually stronger for stimuli the individual never consciously sees. System 1 can respond to impressions of events of which System 2 is unaware.",
+   "noktalar": [
+    "Zajonc: a mild affection develops for a repeated arbitrary stimulus",
+    "The newspaper experiment: kadirga, saricik, biwonjni, nansoma, iktitaf",
+    "Frequently shown words were judged to mean something more “good”",
+    "Confirmed with Chinese ideographs, faces and polygons",
+    "The effect does not require awareness; it is stronger for stimuli seen unconsciously"
+   ]
+  },
+  {
+   "baslik": "The evolutionary logic of mere exposure: the chick experiment",
+   "metin": "Zajonc argued that the effect of repetition on liking is a profoundly important biological fact, and that it extends to all animals. In a world that is often dangerous, a living creature does well to meet anything new warily, pulling back in fear; an animal that does not distrust the unfamiliar is unlikely to survive for long. Yet if the new thing turns out to be harmless, it pays for that first wariness to wear off. According to Zajonc, the mere exposure effect occurs because the repeated exposure of a stimulus is followed by nothing bad; such a stimulus eventually becomes a safety signal, and safety is good. To show that this argument is not restricted to humans, a colleague of Zajonc's exposed two sets of fertile chicken eggs to different tones. After they hatched, the chicks consistently emitted fewer distress calls when exposed to the tone they had heard while still in the shell. In summing up his research, Zajonc argued that repeated exposure helps an organism get along with the living and nonliving world around it: it lets the organism tell safe things and places from dangerous ones, it is the most basic root of social bonds, and so it underlies social organization and solidarity, which are themselves core sources of psychological and social stability. According to Kahneman, the link between positive emotion and cognitive ease in System 1 has a long evolutionary history.",
+   "noktalar": [
+    "Approaching novelty with caution improves survival",
+    "A repeated stimulus followed by nothing bad becomes a safety signal",
+    "Chicks emitted fewer distress calls to the tone they heard in the shell",
+    "Zajonc: repeated exposure is the most primitive basis of social attachment"
+   ]
+  },
+  {
+   "baslik": "Ease and intuition: the Remote Association Test (RAT)",
+   "metin": "Around 1960, a young psychologist named Sarnoff Mednick thought he had identified the essence of creativity: creativity is associative memory that works exceptionally well. He devised the Remote Association Test (RAT), which is still often used in studies of creativity. An easy example: cottage, Swiss, cake. Can you think of a word associated with all three? The answer: cheese (cottage cheese, Swiss cheese, cheesecake). A harder one: dive, light, rocket. This too has a single correct answer that every speaker of English would recognize, but fewer than 20% of a sample of students found it within 15 seconds: sky (skydive, skylight, sky rocket). Of course, not every triad has a solution: the words dream, ball, book have no shared association that everyone would recognize as valid. In recent years, teams of German psychologists who studied the RAT made remarkable discoveries about cognitive ease. One team asked two questions: can people feel that a triad has a solution before they know what the solution is? How does mood affect performance on this task? First they made some participants happy and others sad by asking them to think for several minutes about happy or sad episodes in their lives. Then they showed a series of triads, half of them linked (such as dive, light, rocket) and half unlinked (such as dream, ball, book), and asked participants to indicate very quickly, by pressing one of two keys, their guess about whether the triad was linked. The 2 seconds allowed for the guess was far too short for the actual solution to come to anyone's mind. The first surprise: people's guesses were much more accurate than chance. Kahneman finds this astonishing: the sense of cognitive ease is apparently generated by a very faint signal from the associative machine, which “knows” that the three words are coherent (share an association) long before the association is retrieved. The role of ease in this judgment was confirmed experimentally by another German team: manipulations that increase cognitive ease (priming, a clear font, pre-exposing the words) all increased the tendency to see the words as linked.",
+   "noktalar": [
+    "Mednick: creativity = associative memory that works exceptionally well",
+    "cottage/Swiss/cake → cheese; dive/light/rocket → sky (fewer than 20% found it in 15 s)",
+    "dream/ball/book: no shared association",
+    "2-second guesses were much more accurate than chance",
+    "Manipulations that increase ease (priming, clear font, pre-exposure) increase seeing a link"
+   ]
+  },
+  {
+   "baslik": "Mood, intuition and the smile of coherence",
+   "metin": "Another remarkable discovery is the powerful effect of mood on this intuitive performance. The researchers computed an “intuition index” to measure accuracy. Putting participants in a good mood before the test by having them think happy thoughts more than doubled accuracy. Even more striking: unhappy participants were completely incapable of performing the intuitive task accurately; their guesses were no better than random. Mood evidently affects the operation of System 1: when we are uncomfortable and unhappy, we lose touch with our intuition. These findings add to the evidence that good mood, intuition, creativity, gullibility and increased reliance on System 1 form a cluster. At the other pole, sadness, vigilance, suspicion, an analytic approach and increased effort go together. A happy mood loosens the control of System 2 over performance: people become more intuitive and more creative, but also less vigilant and more prone to logical errors. This link also makes biological sense: a good mood is a signal that things are generally going well, that the environment is safe and it is all right to let one's guard down; a bad mood indicates that things are not going very well, that there may be a threat and vigilance is required. Cognitive ease is both a cause and a consequence of a pleasant feeling. Glance briefly at two triads: sleep, mail, switch and salt, deep, foam. Had the electrical activity of your facial muscles been measured, you would probably have been seen to smile slightly as you read the second one, because that triad is coherent (the solution: sea). This smile also appears in participants who are told nothing about common associations and are merely asked to read the vertically arranged triad and press the space bar. This evidence is correlational, which need not mean causal; so do good feelings actually lead to intuitions of coherence? Yes: some participants were given a cover story that provided an alternative explanation for their good feelings; they were told that the music playing in their earphones had been “shown in previous research to influence the emotional reactions of individuals.” This story completely eliminated the intuition of coherence. So the brief emotional response that follows the presentation of a triad (pleasant if coherent, unpleasant if not) is in fact the basis of the judgment of coherence. Emotional changes are no longer surprising when they are expected, and they are not causally linked to the words. Kahneman says that the idea that a bad font influences judgments of truth and improves performance would have sounded like science fiction thirty or forty years ago.",
+   "noktalar": [
+    "A good mood more than doubled the intuition index; unhappy participants were at chance",
+    "Cluster 1: good mood, intuition, creativity, gullibility, reliance on System 1",
+    "Cluster 2: sadness, vigilance, suspicion, an analytic approach, effort",
+    "A coherent triad (salt/deep/foam → sea) produces an unnoticed smile",
+    "When a music cover story explained the feeling, the intuition of coherence disappeared"
+   ]
+  }
+ ],
+ "puf": [
+  "When writing an important message, start by increasing legibility: a clear font, high contrast, simple sentences.",
+  "Do not try to impress with complicated words; according to Oppenheimer's finding, needlessly fancy language makes you seem less intelligent and less credible.",
+  "Put the main idea you want people to remember into a short and, if possible, rhythmic or rhyming sentence.",
+  "If a claim seems true because it feels familiar, ask yourself whether you remember its source; familiarity is not truth.",
+  "Do not rule out an investment idea or business plan just because it is hard to read; and do not accept it immediately just because it is easy to read.",
+  "If you want to reduce errors in an important analysis, accept a little strain: ease makes superficial thinking easier.",
+  "If you are making an important decision while in a very good mood, be extra careful; according to the book, System 2 is looser at that moment.",
+  "Hold idea-generation (brainstorming) sessions in a relaxed, positive setting, and do critical evaluation in a separate session.",
+  "Notice the tendency to find a stock or company more trustworthy because its name is easy and familiar; name fluency is no guarantee of returns.",
+  "Do not accept a slogan or claim you hear often as true just because it is repeated; repetition creates familiarity.",
+  "When you meet someone new, it is normal for the initial distance to shrink over time: repeated safe contact increases liking (mere exposure).",
+  "If a teammate has two conflicting reports, weight them by their content, not by how easy the source's name or presentation is."
+ ],
+ "senaryolar": [
+  {
+   "durum": "An investment committee is evaluating the plans of two entrepreneurs. One presentation is clean and elegant; the other is in small type, cluttered and hard to read. Committee members want to eliminate the second plan right away.",
+   "soru": "Based on the book's “Speaking of Cognitive Ease” sentences, what would be appropriate to say?",
+   "secenekler": [
+    "“A plan that is hard to read is most likely a weak plan; let's drop it.”",
+    "“Let's not dismiss their business plan just because the font makes it hard to read.”",
+    "“A clean presentation is always a sign of a sounder business model.”",
+    "“The second plan is definitely wrong because it takes effort to read.”"
+   ],
+   "aciklama": "The sentence from the book: “Let’s not dismiss their business plan just because the font makes it hard to read.” Ease of reading is an indicator of cognitive ease, not of the quality of the content."
+  },
+  {
+   "durum": "A social media claim has been shared everywhere for weeks and now seems to most people like “a fact everyone knows.” No one remembers its source.",
+   "soru": "According to the chapter, what is the likely reason this claim feels true?",
+   "secenekler": [
+    "Frequent repetition creates familiarity, and familiarity is confused with truth",
+    "Widely shared claims have usually been independently verified",
+    "Even if people don't remember the source, they have deliberately tested its accuracy",
+    "Social media algorithms only promote accurate content"
+   ],
+   "aciklama": "A reliable way to make people believe falsehoods is frequent repetition; familiarity is not easily distinguished from truth. If you do not remember the source, you have no choice but to rely on the feeling of ease."
+  },
+  {
+   "durum": "A team leader notices that her team misses calculation errors in reports. The reports are prepared in an elegant template with large, clear type.",
+   "soru": "Based on the CRT font experiment, what might be considered to improve error detection?",
+   "secenekler": [
+    "Making the reports even more elegant, colorful and easy to read",
+    "Asking them to review the reports in less time",
+    "Creating a little strain during review; this wakes up System 2",
+    "Putting the team in an especially cheerful mood before the review"
+   ],
+   "aciklama": "In the normal font 90% of students made at least one error on the CRT, while in the faint small font the figure fell to 35%. Strain mobilizes System 2 and makes it easier to reject the intuitive answer."
+  },
+  {
+   "durum": "An analyst receives conflicting stock reports from two brokerage firms: one is “Artan Investment,” the other the hard-to-pronounce “Xqzhtrv Capital.” Without realizing it, she uses only Artan's forecast.",
+   "soru": "Based on the experiment in the book, what would the best procedure have been?",
+   "secenekler": [
+    "Trusting the easy-to-pronounce source more; an easy name is a sign of trustworthiness",
+    "Averaging the reports and not weighting them by name",
+    "Preferring the hard-to-pronounce source; strain wakes up System 2",
+    "Ignoring both reports entirely because they conflict"
+   ],
+   "aciklama": "In the experiment, the best procedure was to average the two reports; but participants gave much more weight to Artan than to Taahhut. The lazy System 2 avoids anything that reminds it of effort, even a hard name."
+  },
+  {
+   "durum": "A friend who has just moved to a new neighborhood says she was distant toward her neighbors at first, but as she sees the same people every day she has started to feel a warmth toward them; she still has not spoken to any of them.",
+   "soru": "Which effect explains this situation?",
+   "secenekler": [
+    "The halo effect",
+    "The priming effect",
+    "The availability heuristic",
+    "The mere exposure effect"
+   ],
+   "aciklama": "Zajonc's mere exposure effect: a repeated stimulus that is followed by nothing bad becomes a safety signal and evokes a mild affection."
+  },
+  {
+   "durum": "On a day when he received great news, an executive in a very cheerful mood is about to quickly approve a large acquisition contract.",
+   "soru": "Based on the chapter's findings on mood, what could be suggested to him?",
+   "secenekler": [
+    "To approve right away, knowing that a good mood makes intuitions most reliable",
+    "To leave the decision entirely to his intuition and not examine the details at all",
+    "To proceed, knowing that mood does not affect decision quality at all",
+    "To be extra careful, knowing that his System 2 may be looser that day"
+   ],
+   "aciklama": "The sentence from the book: “I’m in a very good mood today, and my System 2 is weaker than usual. I should be extra careful.” A good mood increases intuition and creativity while reducing vigilance and increasing susceptibility to logical errors."
+  },
+  {
+   "durum": "A marketing team is torn between two slogans for a new product: “Less strain, more gain” and “Less fatigue, more satisfaction.”",
+   "soru": "According to the rhyming aphorism experiment, which is more likely to be perceived as “true” and meaningful?",
+   "secenekler": [
+    "The non-rhyming one, because it seems more serious and trustworthy",
+    "Both are perceived the same; rhyme has no effect",
+    "The rhyming one; rhyme makes an idea seem insightful",
+    "The longer one, because it contains more information"
+   ],
+   "aciklama": "In the experiment, the rhyming aphorisms (Woes unite foes) were judged more insightful than their non-rhyming versions (Woes unite enemies). Rhyme increases memorability and cognitive ease."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "When the cognitive ease dial reads “easy,” what does this signal?",
+   "secenekler": [
+    "That there is a problem and System 2 needs to be mobilized",
+    "That things are going well and no extra effort is needed",
+    "That the person is facing a serious threat",
+    "That the mind is overloaded and needs rest"
+   ],
+   "aciklama": "Easy is a sign that things are going well: no threats, no major news, no need to redirect attention or mobilize effort."
+  },
+  {
+   "soru": "According to Figure 5, which of the following is one of the causes of cognitive ease?",
+   "secenekler": [
+    "A bad mood",
+    "Text in faint colors",
+    "Complicated language",
+    "Repeated experience"
+   ],
+   "aciklama": "Causes of ease: repeated experience, clear display, a primed idea, a good mood. The others create strain."
+  },
+  {
+   "soru": "Which of the following is true of someone experiencing cognitive strain?",
+   "secenekler": [
+    "They start thinking more creatively and intuitively",
+    "They believe everything they hear more easily",
+    "They become more suspicious and make fewer errors",
+    "They feel the situation is more familiar"
+   ],
+   "aciklama": "Strain increases vigilance, suspicion and effort and reduces errors; but it also reduces intuition and creativity."
+  },
+  {
+   "soru": "In Larry Jacoby's “Becoming Famous Overnight” experiment, why does a made-up name feel famous?",
+   "secenekler": [
+    "A name seen before is perceived easily, and that ease feels like familiarity",
+    "People never fully remember the names of celebrities",
+    "The name is confused with a real celebrity's name because it is so similar",
+    "Participants deliberately avoid checking names that are not famous"
+   ],
+   "aciklama": "A word seen before is seen more clearly; this cognitive ease creates an impression of familiarity with a quality of “pastness.”"
+  },
+  {
+   "soru": "Why is it slower to recognize the falseness of “A chicken has four legs” than of “A chicken has three legs”?",
+   "secenekler": [
+    "Because the number four is harder to read in writing and speech than three",
+    "Because associations bring four-legged animals to mind",
+    "Because people really think a chicken has four legs",
+    "Because long sentences are always processed more slowly"
+   ],
+   "aciklama": "The associative machine slows the judgment by bringing four-legged animals to mind, and perhaps packs of four chicken legs."
+  },
+  {
+   "soru": "What does the “body temperature of a chicken” experiment show?",
+   "secenekler": [
+    "Scientific facts are learned better the more they are repeated",
+    "Statements containing arbitrary numbers are always judged false",
+    "People confuse units of temperature",
+    "Repeating one part makes the whole statement seem true"
+   ],
+   "aciklama": "People repeatedly exposed to the phrase “the body temperature of a chicken” were more likely to accept as true a statement completed with an arbitrary number."
+  },
+  {
+   "soru": "Why is one of the two false statements about Hitler's year of birth more likely to be believed?",
+   "secenekler": [
+    "Because its number is closer to the truth",
+    "Because it is printed more legibly",
+    "Because it was read earlier",
+    "Because it contains a rounder number"
+   ],
+   "aciklama": "Both are false (the correct year is 1889); experiments showed that the statement printed more legibly in the book was believed more. The principle: maximize legibility."
+  },
+  {
+   "soru": "According to the book, which colors increase the credibility of a printed message?",
+   "secenekler": [
+    "Middling shades of green and yellow",
+    "Light blue and gray",
+    "Bright blue or red",
+    "Pastel pink and lilac"
+   ],
+   "aciklama": "Text printed in bright blue or red is found more credible than text in middling shades of green, yellow or light blue."
+  },
+  {
+   "soru": "According to Danny Oppenheimer's article, how is couching familiar ideas in pretentious language perceived?",
+   "secenekler": [
+    "As a sign of high intelligence and intellectual authority",
+    "As a sign of poor intelligence and low credibility",
+    "As a sign of academic seriousness and rigor",
+    "As a stylistic choice that does not affect perception at all"
+   ],
+   "aciklama": "Contrary to the myth among students, needlessly long words give an impression of poor intelligence and low credibility."
+  },
+  {
+   "soru": "What did the participants do in the Artan and Taahhut experiment?",
+   "secenekler": [
+    "They averaged the two reports",
+    "They trusted Taahhut's report more",
+    "They trusted Artan's report much more",
+    "They ignored both conflicting reports entirely"
+   ],
+   "aciklama": "The right thing would have been to average, but participants gave much more weight to the report from the easily pronounced Artan."
+  },
+  {
+   "soru": "What is the correct answer to the machine question in the CRT? (If 5 machines make 5 widgets in 5 minutes, 100 machines make 100 widgets in...)",
+   "secenekler": [
+    "100 minutes",
+    "20 minutes",
+    "1 minute",
+    "5 minutes"
+   ],
+   "aciklama": "Each machine makes one widget in 5 minutes; 100 machines working at once make 100 widgets in 5 minutes as well. The intuitive answer of 100 minutes is wrong."
+  },
+  {
+   "soru": "If a patch of lily pads doubles every day and covers the lake in 48 days, how many days does it take to cover half the lake?",
+   "secenekler": [
+    "24 days",
+    "47 days",
+    "46 days",
+    "36 days"
+   ],
+   "aciklama": "Because it doubles every day, it covers half the lake one day before day 48, on day 47. 24 days is the intuitive but wrong answer."
+  },
+  {
+   "soru": "In the CRT font experiment, what percentage of those who saw the normal font made at least one error?",
+   "secenekler": [
+    "35%",
+    "50%",
+    "90%",
+    "10%"
+   ],
+   "aciklama": "In the normal font 90% made at least one error; in the faint, small font the figure fell to 35%."
+  },
+  {
+   "soru": "According to the book, when do the stocks of companies with easy-to-pronounce names perform better?",
+   "secenekler": [
+    "In the first week after issue; then it fades",
+    "Only over the long term of ten years, permanently",
+    "Only during market crashes",
+    "There is no measurable difference in any period"
+   ],
+   "aciklama": "Companies with pronounceable names perform better in the first week after their stock is issued; the effect disappears over time."
+  },
+  {
+   "soru": "Which words were used in the newspaper experiment in Michigan?",
+   "secenekler": [
+    "Kadirga, saricik, biwonjni, nansoma",
+    "Stenbill, Bigoutski, Tirana, Artan",
+    "Emmi, Swissfirst, Comet, Geberit",
+    "Cottage, Swiss, cake, dive"
+   ],
+   "aciklama": "In Zajonc's mere exposure experiment, five Turkish or Turkish-sounding words were published with different frequencies."
+  },
+  {
+   "soru": "Which statement about the mere exposure effect is correct?",
+   "secenekler": [
+    "It occurs only with stimuli that are consciously recognized",
+    "It is even stronger for stimuli seen unconsciously",
+    "It occurs only in humans, not in animals",
+    "Liking decreases as the number of repetitions increases"
+   ],
+   "aciklama": "The effect does not depend on consciousness; it is stronger for stimuli the person never consciously sees. The chick experiment shows it occurs in animals too."
+  },
+  {
+   "soru": "According to Zajonc, what is the evolutionary explanation of the mere exposure effect?",
+   "secenekler": [
+    "New stimuli always bring a reward",
+    "A repeated stimulus arouses curiosity",
+    "A repeated harmless stimulus becomes a safety signal",
+    "Repeated stimuli become unimportant because they are boring"
+   ],
+   "aciklama": "Suspicion of novelty improves survival; but caution toward a stimulus that turns out to be safe fades, and the stimulus becomes a safety signal."
+  },
+  {
+   "soru": "In the RAT, what is the shared association of the triad “dive, light, rocket”?",
+   "secenekler": [
+    "Water",
+    "Sky",
+    "Fire",
+    "Space"
+   ],
+   "aciklama": "The answer is sky (skydive, skylight, sky rocket). Fewer than 20% of students found it within 15 seconds."
+  },
+  {
+   "soru": "In the German team's RAT experiment, how accurate were the intuitive guesses of participants put in a sad mood?",
+   "secenekler": [
+    "More accurate than the happy participants",
+    "No better than chance",
+    "The same as the happy participants",
+    "Twice as accurate as chance"
+   ],
+   "aciklama": "Unhappy participants could not perform the intuitive task accurately; their guesses were no better than random. A good mood, by contrast, more than doubled accuracy."
+  },
+  {
+   "soru": "What did the music cover story experiment prove?",
+   "secenekler": [
+    "That music directly increases creativity",
+    "That a good mood completely blocks the intuition of coherence",
+    "That the brief emotional response is the basis of the judgment",
+    "That participants did not notice the music at all"
+   ],
+   "aciklama": "When the feeling was explained by the music, the intuition of coherence disappeared completely; so the brief emotional response to the triad was the basis of the judgment."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The cognitive ease dial",
+   "arka": "A dial on System 1's instrument panel that ranges between “easy” and “strained”; it determines whether extra effort is needed from System 2."
+  },
+  {
+   "on": "Causes of ease (Figure 5)",
+   "arka": "Repeated experience, clear display, a primed idea, a good mood."
+  },
+  {
+   "on": "Consequences of ease (Figure 5)",
+   "arka": "Feels familiar, feels true, feels good, feels effortless."
+  },
+  {
+   "on": "Consequences of strain",
+   "arka": "Vigilance, suspicion, more effort, fewer errors; but less intuition and creativity."
+  },
+  {
+   "on": "Becoming famous overnight (Jacoby)",
+   "arka": "Made-up names (David Stenbill) can be mistaken for celebrities a few days later because of familiarity."
+  },
+  {
+   "on": "Pastness",
+   "arka": "The quality of the feeling of familiarity that seems to reflect prior experience directly; in fact an illusion arising from ease of perception."
+  },
+  {
+   "on": "The illusion of truth",
+   "arka": "Repetition and familiarity create a feeling of truth; repeating part of a statement is enough (“the body temperature of a chicken”)."
+  },
+  {
+   "on": "The persuasive message: legibility",
+   "arka": "A clear font, high-quality paper, high contrast, bright blue or red."
+  },
+  {
+   "on": "Oppenheimer's article",
+   "arka": "Using needlessly long words gives an impression of poor intelligence and low credibility."
+  },
+  {
+   "on": "The rhyme effect",
+   "arka": "Rhyming aphorisms such as “Woes unite foes” are judged more insightful than their non-rhyming versions."
+  },
+  {
+   "on": "Artan and Taahhut",
+   "arka": "The fictitious Turkish companies experiment: much more weight was given to the report from the easily pronounced firm; the right thing was to average."
+  },
+  {
+   "on": "The other two CRT questions",
+   "arka": "5 machines–5 widgets–5 minutes → 100 machines make 100 widgets in 5 minutes. If lily pads doubling daily cover the lake in 48 days, they cover half of it in 47 days."
+  },
+  {
+   "on": "The bad font experiment",
+   "arka": "40 Princeton students: in the normal font 90% made at least one error, in the faint small font 35%. Strain wakes up System 2."
+  },
+  {
+   "on": "A mind at ease smiles",
+   "arka": "Easily recognized pictures produce a smile and relaxed brows too slight for observers to notice."
+  },
+  {
+   "on": "Name fluency and the stock market",
+   "arka": "Easy-to-pronounce companies perform better in the first week; codes like KAR and LUNMOO outperform PXG and RDO (according to the book)."
+  },
+  {
+   "on": "The mere exposure effect (Zajonc)",
+   "arka": "Repeated exposure to an arbitrary stimulus creates a mild affection for it; stronger for stimuli seen unconsciously."
+  },
+  {
+   "on": "The chick experiment",
+   "arka": "Chicks exposed to a tone while in the shell emitted fewer distress calls when they heard that tone after hatching."
+  },
+  {
+   "on": "The Remote Association Test (RAT)",
+   "arka": "Mednick: finding the shared association of three words (cottage/Swiss/cake → cheese; dive/light/rocket → sky)."
+  },
+  {
+   "on": "Mood and intuition",
+   "arka": "A good mood more than doubled intuitive accuracy; sad participants were at chance level."
+  },
+  {
+   "on": "Two clusters",
+   "arka": "Good mood–intuition–creativity–gullibility–System 1 / sadness–vigilance–suspicion–analytic approach–effort."
+  },
+  {
+   "on": "Saying: “Let’s not dismiss their business plan just because the font makes it hard to read.”",
+   "arka": "Ease of reading is not an indicator of content quality."
+  },
+  {
+   "on": "Saying: “We must be inclined to believe it because it has been repeated so often, but let’s think it through again.”",
+   "arka": "Repetition creates familiarity, and familiarity creates a feeling of truth."
+  },
+  {
+   "on": "Saying: “Familiarity breeds liking. This is a mere exposure effect.”",
+   "arka": "A repeated safe stimulus evokes a mild affection."
+  },
+  {
+   "on": "Saying: “I’m in a very good mood today, and my System 2 is weaker than usual. I should be extra careful.”",
+   "arka": "A good mood loosens System 2's control."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "On the left, this diagram shows the inputs that lead to cognitive ease. According to the book, which of the following is NOT one of these inputs?",
+   "secenekler": [
+    "Repeated experience",
+    "Clear display",
+    "A bad mood",
+    "A primed idea"
+   ],
+   "aciklama": "The inputs in Figure 5 are repeated experience, clear display, a primed idea and a good mood. A bad mood, on the contrary, creates cognitive strain."
+  },
+  {
+   "soru": "The right side of the diagram shows the consequences of cognitive ease. Which of the following is NOT one of these consequences?",
+   "secenekler": [
+    "Feels true",
+    "Arouses suspicion",
+    "Feels familiar",
+    "Feels good"
+   ],
+   "aciklama": "In a state of ease, something feels familiar, true, good and effortless. Suspicion and vigilance are consequences of cognitive strain."
+  }
+ ]
+}

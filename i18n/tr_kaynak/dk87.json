@@ -1,0 +1,664 @@
+{
+ "id": "dk87",
+ "kitap": "kahneman",
+ "bolum": "Ekler — Orijinal Makaleler",
+ "baslik": "Ek B — Seçimler, Değerler ve Çerçeveler",
+ "alt": "Kahneman ve Tversky'nin 1984 makalesi: değer fonksiyonu, karar ağırlıkları, çerçeveleme, zihinsel hesap",
+ "ozet": "Bu makale riskli ve risksiz seçimlerin bilişsel ve psikofiziksel belirleyicilerini tartışıyor. Değerin psikofiziği kazançlarda riskten kaçınmaya, kayıplarda risk aramaya; olasılığın psikofiziği ise kesin sonuçların ve düşük olasılıkların fazla tartılmasına yol açıyor. Aynı problem farklı çerçevelenince tercihler değişiyor ve rasyonel seçimin değişmezlik ilkesi çiğneniyor. Zihinsel hesap tüketici davranışındaki tuhaflıkları açıklıyor; olumsuz bir sonucun maliyet mi kayıp mı sayılması kabul edilebilirliği değiştiriyor. Makale karar değeri ile deneyim değeri ayrımıyla bitiyor.",
+ "dersler": [
+  {
+   "baslik": "Normatif ve betimleyici analiz; risk kaçınma ve Bernoulli",
+   "metin": "Karar vermek düzyazı konuşmaya benzer: insanlar bilerek ya da bilmeyerek bunu hep yapar; bu yüzden konu matematikten psikolojiye pek çok disiplinin ortak alanıdır. Normatif analiz rasyonelliğin doğası ve karar mantığıyla, betimleyici analiz ise insanların olması gereken değil olduğu hâliyle inanç ve tercihleriyle ilgilenir; ikisi arasındaki gerilim yargı ve seçim çalışmalarının karakteristiğidir. Şemsiye almak ya da savaşa girmek gibi riskli seçimler, sonuçları önceden bilinmeden yapılır; bu yüzden bir eylemi seçmek, farklı olasılıklarla farklı sonuçlar verebilecek bir kumarı kabul etmek gibi düşünülebilir. Psikofiziksel yaklaşımın kökü Daniel Bernoulli'nin 1738 tarihli denemesidir: insanların neden genelde riskten kaçındığını ve risk kaçınmanın servet arttıkça neden azaldığını açıklamaya çalıştı. %85 olasılıkla 1.000 dolar (%15 hiçbir şey) ile kesin 800 dolar arasında seçim yapan büyük çoğunluk kesin olanı seçer; oysa kumarın beklenen değeri 0,85 × 1.000 = 850 dolardır. Beklenen değeri daha yüksek ya da eşit bir kumar yerine kesin sonucu tercih etmeye risk kaçınma (risk averse), beklenen değeri daha düşük ya da eşit bir kumar için kesin sonucu reddetmeye risk arama (risk seeking) denir. Bernoulli'ye göre insanlar parasal sonuçların değil, öznel değerlerinin (faydanın) beklentisine bakar ve fayda paranın içbükey (concave) bir fonksiyonudur: 200 ile 100 dolarlık faydalar arasındaki fark, 1.200 ile 1.100 arasındakinden büyüktür. Bu yüzden 800 dolarlık kazancın öznel değeri 1.000 dolarınkinin %80'inden fazladır ve kesin 800 dolar, aynı beklenen değere sahip %80 olasılıkla 1.000 dolara tercih edilir.",
+   "noktalar": [
+    "Normatif: olması gereken; betimleyici: olan",
+    "Riskli seçim = bir kumarı kabul etmek",
+    "Kesin 800 $ > %85 olasılıkla 1.000 $ (beklenen 850 $): risk kaçınma",
+    "Bernoulli (1738): fayda paranın içbükey fonksiyonu",
+    "Risk arama: düşük ya da eşit beklenen değerli kumarı kesin sonuca tercih"
+   ]
+  },
+  {
+   "baslik": "Değer fonksiyonu: kazanç-kayıp, S eğrisi ve kayıptan kaçınma",
+   "metin": "Karar analizinde sonuçlar genelde toplam servet cinsinden tanımlanır: adil yazı-turada 20 dolarlık bahis, mevcut servet W ile eşit şansla W + 20 ya da W − 20 arasında bir seçim olarak gösterilir. Yazarlara göre bu psikolojik olarak gerçekçi değildir: insanlar küçük sonuçları servet durumu olarak değil, kazançlar, kayıplar ve statükonun korunması gibi nötr sonuçlar olarak düşünür. Öznel değerin taşıyıcısı nihai servet değil servetteki değişimse, psikofiziksel analiz toplam varlığa değil kazanç ve kayıplara uygulanmalıdır; bu varsayım beklenti teorisinin (prospect theory, 1979) merkezindedir. İçgözlem ve psikofiziksel ölçümler, öznel değerin kazancın büyüklüğünün içbükey bir fonksiyonu olduğunu gösterir; aynısı kayıplar için de geçerlidir: 200 ile 100 dolarlık kayıp arasındaki fark, 1.200 ile 1.100 dolarlık kayıp arasındakinden büyük görünür. İkisi birleştirilince S biçimli bir fonksiyon çıkar (Şekil 1). Bu değer fonksiyonu (a) toplam servet yerine kazanç ve kayıplar üzerinde tanımlıdır, (b) kazançlarda içbükey, kayıplarda dışbükeydir (convex) ve (c) kayıplar için kazançlardan belirgin biçimde daha diktir. Son özellik kayıptan kaçınmadır (loss aversion): X dolar kaybetmek, X dolar kazanmanın çekici olduğundan daha iticidir. Lisans öğrencilerinin çoğu, kazanacakları miktar 30 dolardan azsa yazı-turaya 10 dolar koymayı reddetti. İçbükeylik kazançlarda risk kaçınmayı gerektirdiği gibi dışbükeylik de kayıplarda risk aramayı gerektirir: %85 olasılıkla 1.000 dolar kaybetmek (%15 hiç kaybetmemek) ile kesin 800 dolar kaybetmek arasında büyük çoğunluk kumarı seçer; oysa kumarın beklenen değeri (−850) kesin kayıptan (−800) kötüdür. Kayıplarda risk arama para dışı sonuçlarda da, örneğin acı saatlerinde ve insan hayatı kaybında görülmüştür.",
+   "noktalar": [
+    "İnsanlar servet durumunu değil kazanç ve kayıpları düşünür",
+    "Değer fonksiyonu: kazançta içbükey, kayıpta dışbükey, kayıpta daha dik",
+    "Kayıptan kaçınma: 10 $ riske 30 $'dan az kazanca çoğu hayır der",
+    "Kayıplarda risk arama: kesin −800 $ yerine %85 ile −1.000 $",
+    "Risk arama acı saatleri ve insan hayatında da görülür"
+   ]
+  },
+  {
+   "baslik": "Rasyonel seçimin aksiyomları: geçişlilik, ikame, baskınlık, değişmezlik",
+   "metin": "Kazançlarda riskten kaçınıp kayıplarda risk aramak yanlış mı? Bu tercihler kazanç ve kayıpların öznel değerine dair güçlü sezgilere uyar ve insanların kendi değerlerine hakkı olduğu varsayılır; ama S biçimli değer fonksiyonunun normatif olarak kabul edilemez sonuçları vardır. Modern karar teorisi von Neumann ve Morgenstern'in (1947) rasyonel karar vericinin tercihlerini yönetmesi gereken aksiyomlarıyla başlar. Bunlar arasında geçişlilik (A, B'ye ve B, C'ye tercih ediliyorsa A, C'ye tercih edilir) ve ikame (A, B'ye tercih ediliyorsa, eşit şansla A ya da C, eşit şansla B ya da C'ye tercih edilir) vardır. İnsanların ikame aksiyomuna her zaman uymadığına dair ikna edici kanıt var ve normatif değeri de tartışmalıdır (Allais ve Hagen). Ama bütün rasyonel seçim analizleri iki ilkeyi içerir: baskınlık (dominance) ve değişmezlik (invariance). Baskınlık: A her bakımdan en az B kadar iyi ve en az bir bakımdan daha iyiyse A tercih edilmelidir. Değişmezlik: seçenekler arasındaki tercih sırası, nasıl tarif edildiklerine bağlı olmamalıdır; özellikle, birlikte gösterildiğinde eşdeğer olduğu anlaşılan iki versiyon ayrı ayrı gösterildiğinde de aynı tercihi doğurmalıdır. Yazarlar, ne kadar temel ve masum görünse de değişmezlik şartının genel olarak sağlanamayacağını gösteriyor.",
+   "noktalar": [
+    "Geçişlilik: A > B ve B > C ise A > C",
+    "İkame: A > B ise (A ya da C) > (B ya da C)",
+    "Baskınlık: her bakımdan en az eşit, bir bakımdan iyi olan tercih edilir",
+    "Değişmezlik: tercih, tarif biçimine bağlı olmamalı",
+    "Değişmezlik genel olarak sağlanamaz"
+   ]
+  },
+  {
+   "baslik": "Sonuçların çerçevelenmesi: Asya hastalığı problemi",
+   "metin": "Aynı seçenek farklı biçimlerde çerçevelenebilir; örneğin bir kumarın sonuçları statükoya göre kazanç-kayıp ya da başlangıç servetini içeren varlık durumları olarak tarif edilebilir. Problem 1 (N = 152): ABD'nin 600 kişiyi öldürmesi beklenen olağandışı bir Asya hastalığına hazırlandığını düşünün. Program A seçilirse 200 kişi kurtulacak (%72). Program B seçilirse üçte bir olasılıkla 600 kişi kurtulacak, üçte iki olasılıkla kimse kurtulmayacak (%28). Bu ifade, hastalığın 600 can aldığı bir durumu referans noktası olarak alır; sonuçlar kurtarılan canlarla ölçülen kazançlardır ve tercih beklendiği gibi riskten kaçınır. Problem 2 (N = 155), aynı hikâyeyle: Program C seçilirse 400 kişi ölecek (%22). Program D seçilirse üçte bir olasılıkla kimse ölmeyecek, üçte iki olasılıkla 600 kişi ölecek (%78). C ve D gerçekte A ve B'den ayırt edilemez; ama ikinci versiyon kimsenin ölmediği bir referans durumu varsayar ve seçenekler ölen sayısıyla ölçülen kayıplardır; bu yüzden kesin 400 ölüm yerine kumar tercih edilir. İkinci versiyondaki risk arama, birincideki risk kaçınmadan bile güçlüdür. Değişmezliğin çiğnenmesi yaygın ve sağlamdır: uzmanlarda da saf deneklerde de görülür, aynı kişiler iki soruyu birkaç dakika arayla yanıtlasa da kaybolmaz. Çelişkileri gösterilen katılımcılar şaşırır; problemleri yeniden okuduktan sonra bile “kurtarılan canlar”da riskten kaçınmak, “kaybedilen canlar”da risk aramak ve tutarlı olmak isterler. Çerçeveleme etkileri bu inatçı çekicilikleriyle hesap hatalarından çok algı yanılsamalarına benzer.",
+   "noktalar": [
+    "Problem 1 (kurtarılan): A kesin 200 kurtulur %72; B kumar %28",
+    "Problem 2 (ölen): C kesin 400 ölür %22; D kumar %78",
+    "Seçenekler gerçekte özdeş; yalnızca referans noktası farklı",
+    "Etki uzmanlarda da var ve aynı kişide de sürüyor",
+    "Çerçeveleme etkileri algı yanılsamalarına benzer"
+   ]
+  },
+  {
+   "baslik": "Baskınlığın çiğnenmesi ve değişmezlik sağlanabilir mi?",
+   "metin": "Problem 3 (N = 86): E: %25 olasılıkla 240 dolar kazan, %75 olasılıkla 760 dolar kaybet (%0). F: %25 olasılıkla 250 dolar kazan, %75 olasılıkla 750 dolar kaybet (%100). F'nin E'ye baskın olduğu kolayca görülür ve herkes F'yi seçti. Problem 4 (N = 150), eş zamanlı iki karar: (i) A: kesin 240 dolar kazanç (%84) ya da B: %25 olasılıkla 1.000 dolar kazanç, %75 hiçbir şey (%16). (ii) C: kesin 750 dolar kayıp (%13) ya da D: %75 olasılıkla 1.000 dolar kayıp, %25 hiç kayıp yok (%87). Çoğunluk ilkinde riskten kaçındı, ikincisinde risk aradı; katılımcıların %73'ü A ve D'yi, yalnızca %3'ü B ve C'yi seçti. Gerçekten oynanacak düşük tutarlı bir versiyonda da aynı örüntü görüldü. Ama tercih edilen bileşim reddedilene bağımlı, yani bastırılmıştır: A ile D'yi toplamak %25 ihtimalle 240 kazanç, %75 ihtimalle 760 kayıp verir, bu da tam olarak E'dir; B ile C'yi toplamak da F'dir. Çerçeveye duyarlılık ve S biçimli değer fonksiyonu eş zamanlı kararlarda baskınlığın çiğnenmesine yol açar. Sonuç rahatsız edici: değişmezlik normatif olarak zorunlu, sezgisel olarak ikna edici ve psikolojik olarak uygulanamaz. Yazarlar değişmezliği güvenceye almanın yalnızca iki yolunu görüyor. Birincisi, eşdeğer versiyonları aynı kanonik temsile dönüştürmek; işletme öğrencilerine her kararı kazanç-kayıp yerine toplam varlık cinsinden düşünmeleri öğüdü budur (Schlaifer). Ama bu söylemesi kolay bir öğüttür: iflas ihtimali dışında finansal sonuçları kazanç ve kayıp olarak düşünmek daha doğaldır, eş zamanlı kararları birleştirmek sezgisel hesap kapasitesini aşar ve sağlık ya da yaşam kalitesinde kanonik temsil daha da zordur. İkincisi, seçenekleri psikolojik değil aktüeryal sonuçlarına göre değerlendirmek; bu insan hayatında biraz çekici olsa da finansal seçimlerde açıkça yetersiz, nesnel ölçüsü olmayan sonuçlarda ise tamamen uygulanamazdır. Sonuç: çerçeve değişmezliği beklenemez; bir seçime duyulan güven, başka bir çerçevede aynı seçimin yapılacağını garanti etmez. Tercihlerin sağlamlığını bir problemi bilinçli olarak birden fazla biçimde çerçeveleyerek sınamak iyi bir uygulamadır.",
+   "noktalar": [
+    "Problem 3: F, E'ye baskın; herkes F'yi seçti",
+    "Problem 4: %73 A+D, %3 B+C seçti",
+    "A+D = E, B+C = F: tercih edilen bileşim bastırılmış",
+    "Değişmezlik: normatif olarak zorunlu, psikolojik olarak uygulanamaz",
+    "Öneri: kararı bilinçli olarak birden fazla çerçevede sına"
+   ]
+  },
+  {
+   "baslik": "Olasılıkların psikofiziği: karar ağırlıkları",
+   "metin": "Bernoulli'nin beklenti kuralına göre belirsiz bir seçeneğin değeri, olası sonuçların faydalarının olasılıklarıyla ağırlıklandırılıp toplanmasıyla bulunur. Psikofiziksel sezgiye bakalım: statükonun değeri sıfır, 300 dolarlık bir nakit hediyenin değeri bir olsun. Şimdi yalnızca tek ödülü 300 dolar olan bir piyango bileti verildiğini düşün; biletin değeri kazanma olasılığıyla nasıl değişir? Kumar zevki dışarıda bırakılırsa değer sıfır (olasılık yok) ile bir (kesinlik) arasında olmalıdır. Sezgi, değerin olasılığın doğrusal bir fonksiyonu olmadığını söyler: %0'dan %5'e çıkış, %30'dan %35'e çıkıştan daha etkili görünür; o da %95'ten %100'e çıkıştan küçük görünür. Bu bir kategori sınırı etkisi (category-boundary effect) düşündürür: imkânsızlıktan olasılığa ya da olasılıktan kesinliğe geçiş, ölçeğin ortasındaki benzer bir değişimden daha büyük etki yapar. Şekil 2 bir olaya verilen ağırlığı belirtilen sayısal olasılığın fonksiyonu olarak çizer; en belirgin özelliği karar ağırlıklarının olasılıklara göre gerilemeli (regressive) olmasıdır: uç noktalar dışında olasılıktaki 0,05'lik artış, seçeneğin değerini ödülün %5'inden az artırır. Karar ağırlıkları aralığın çoğunda karşılık gelen olasılıklardan düşüktür. Orta ve yüksek olasılıkların kesin sonuçlara göre düşük tartılması, olumlu kumarları daha az çekici yaparak kazançlarda risk kaçınmaya, olumsuz kumarları daha az itici yaparak kayıplarda risk aramaya katkıda bulunur. Düşük olasılıklar ise fazla tartılır; çok düşük olasılıklar ya fazlasıyla abartılır ya da tamamen yok sayılır, bu yüzden ağırlıklar o bölgede çok kararsızdır. Düşük olasılıkların fazla tartılması örüntüyü tersine çevirir: uzak ihtimallerin değerini artırır, ağır bir kaybın küçük ihtimalini daha itici yapar. Bu yüzden insanlar düşük olasılıklı kazançlarda risk arayıcı, düşük olasılıklı kayıplarda riskten kaçınan olur; karar ağırlıkları hem piyango biletlerinin hem sigortanın çekiciliğine katkıda bulunur.",
+   "noktalar": [
+    "Değer olasılıkla doğrusal artmaz",
+    "Kategori sınırı etkisi: 0→%5 ve %95→%100, %30→%35'ten etkili",
+    "Karar ağırlıkları gerilemeli: çoğu aralıkta olasılıktan düşük",
+    "Düşük olasılıklar fazla tartılır ya da tamamen yok sayılır",
+    "Piyango ve sigortanın birlikte çekiciliği"
+   ]
+  },
+  {
+   "baslik": "Sözde kesinlik etkisi ve olasılıklı sigorta",
+   "metin": "Karar ağırlıklarının doğrusal olmaması kaçınılmaz olarak değişmezliği çiğner. Problem 5 (N = 85): İki aşamalı bir oyun; ilk aşamada %75 olasılıkla oyun hiçbir şey kazanmadan biter, %25 olasılıkla ikinci aşamaya geçersin. İkinci aşamada A: kesin 30 dolar (%74) ya da B: %80 olasılıkla 45 dolar (%26); seçim oyun başlamadan yapılmalı. Problem 6 (N = 81): C: %25 olasılıkla 30 dolar (%42) ya da D: %20 olasılıkla 45 dolar (%58). İkinci aşamaya geçme şansı dörtte bir olduğu için A, 0,25 olasılıkla 30 dolar; B ise 0,25 × 0,80 = 0,20 olasılıkla 45 dolar sunar: iki problem olasılık ve sonuç açısından özdeştir. Ama Problem 5'te çoğunluk küçük miktarın yüksek şansını, Problem 6'da büyük miktarı seçti. Bu sonuçlar gerçek parayla elde edildi ve gerçek ya da varsayımsal ödemelerde, insan hayatıyla ve sıralı olmayan bir sunumla da doğrulandı. Yazarlar bunu olasılıkların çerçevelenmesi ile karar ağırlıklarının doğrusal olmamasının etkileşimine bağlıyor: insanlar kararı ne olursa olsun aynı sonucu veren ilk aşamayı yok sayıp ikinci aşamaya odaklanır; orada da kesin kazanç ile %80 şans vardır. Sıralı versiyondaki seçimler pratikte kesin 30 dolar ile %85 olasılıkla 45 dolar arasındaki seçimlerle aynıdır. Gerçekte belirsiz bir olay kesinmiş gibi tartıldığı için buna sözde kesinlik etkisi (pseudo-certainty effect) denir. Düşük olasılık ucunda da benzeri var: Pahalı olduğu için deprem sigortası almakta tereddüt ederken acente şunu önerir: “Primin yarısına, deprem ayın tek günlerinde olursa tam teminat. Yarı fiyata günlerin yarısından fazlası için korunuyorsun.” Çoğu insan bu olasılıklı sigortayı (probabilistic insurance) cazip bulmaz; çünkü düşük olasılık bölgesinde olasılığı p'den p/2'ye indirmenin karar ağırlığına etkisi, p/2'den sıfıra indirmeninkinden çok daha küçüktür: riski yarıya indirmek primin yarısına değmez. Bu itiraz üç nedenle önemli: birincisi, sigortanın içbükey fayda fonksiyonuyla klasik açıklamasını zayıflatır, çünkü beklenen fayda teorisine göre olasılıklı sigorta tercih edilmeliydi; ikincisi, sağlık kontrolü, yeni lastik ya da hırsız alarmı gibi riski azaltan ama yok etmeyen pek çok koruyucu eylemi temsil eder; üçüncüsü, sigortanın kabul edilebilirliği çerçeveyle değiştirilebilir. Yangını kapsayan ama selin kapsamadığı bir poliçe, belirli bir riske karşı tam koruma ya da toplam mülk kaybı olasılığında bir azalma olarak görülebilir; riskin ortadan kaldırılması, riskin azaltılmasından çok daha çekici gelir. Slovic, Fischhoff ve Lichtenstein'a göre hastalık olasılığını %20'den %10'a indiren varsayımsal bir aşı, “vakaların yarısında etkili” diye anlatıldığında, eşit olasılıklı ve aynı belirtileri veren iki virüs türünden birine karşı “tam etkili” diye sunulduğundan daha az çekici bulundu.",
+   "noktalar": [
+    "Problem 5: kesin 30 $ %74; Problem 6: aynı olasılıklarda %42",
+    "İlk aşama yok sayılır: belirsiz olay kesinmiş gibi tartılır (sözde kesinlik)",
+    "Olasılıklı sigorta: riski yarıya indirmek primin yarısına değmez sanılır",
+    "Riski yok etmek, azaltmaktan çok daha çekici gelir",
+    "Aşı: “yarısında etkili” < “bir türe karşı tam etkili”"
+   ]
+  },
+  {
+   "baslik": "Formülasyon etkileri: mortalite-sağkalım ve nakit indirimi",
+   "metin": "Halk sağlığı problemi, “kurtarılan canlar”dan “kaybedilen canlar”a geçen bir kelime değişikliğinin tercihi riskten kaçınmadan risk aramaya kaydırdığı bir formülasyon etkisidir: denekler sonuçların sorudaki tarifini benimseyip onları kazanç ya da kayıp olarak değerlendirdi. McNeil, Pauker, Sox ve Tversky (1982), hekimlerin ve hastaların akciğer kanseri için varsayımsal tedaviler arasındaki tercihlerinin, olası sonuçlar mortalite ya da sağkalım cinsinden tarif edildiğinde belirgin biçimde değiştiğini buldu. Radyoterapiden farklı olarak ameliyat, tedavi sırasında ölüm riski taşır; bu yüzden istatistikler mortalite cinsinden verildiğinde ameliyat görece daha az çekici oldu. Bir hekim, belki bir başkanlık danışmanı da, bilgiyi çarpıtmadan ya da saklamadan, yalnızca sonuçları çerçeveleyerek hastanın ya da Başkan'ın kararını etkileyebilir. Formülasyon etkileri kimse farkında olmadan tesadüfen oluşabilir, ama seçeneklerin çekiciliğini manipüle etmek için bilerek de kullanılabilir. Thaler (1980), kredi kartı sektörünün lobicilerinin nakit ve kartlı alım arasındaki fiyat farkının “kredi kartı ek ücreti” değil “nakit indirimi” olarak adlandırılmasında ısrar ettiğini belirtti. İki etiket, düşük ya da yüksek fiyatı örtük olarak normal sayarak farkı kazanç ya da kayıp olarak çerçeveler; kayıplar kazançlardan büyük göründüğü için tüketiciler bir ek ücreti kabul etmeye, bir indirimden vazgeçmekten daha az isteklidir. Değerlendirmeler, değer fonksiyonunun doğrusal olmaması ve insanların seçenekleri problemin ifadesinin önerdiği referans noktasına göre değerlendirmesi yüzünden formülasyona açıktır. Dil anlama çalışmaları ise insanların duyduklarını hızla etken-edilgen ayrımını, söylenenle ima edileni ayırt etmeyen soyut bir temsile dönüştürdüğünü gösteriyor; ne yazık ki bu sessiz ve zahmetsiz zihinsel mekanizma, halk sağlığı problemi ya da mortalite-sağkalım istatistiklerinin iki versiyonunu ortak bir soyut biçime dönüştürmeye yetmez.",
+   "noktalar": [
+    "Kelime değişikliği (kurtarılan → kaybedilen) tercihi tersine çevirir",
+    "Akciğer kanseri: mortalite çerçevesinde ameliyat daha az çekici",
+    "Çerçeveleme bilgiyi çarpıtmadan kararı etkileyebilir",
+    "“Nakit indirimi” evet, “kredi kartı ek ücreti” hayır",
+    "Zihin pek çok mesajı soyut temsile çevirir ama çerçeveleri birleştiremez"
+   ]
+  },
+  {
+   "baslik": "Zihinsel hesap (mental accounting): hesap makinesi ve kayıp bilet",
+   "metin": "Yazarlara göre çok özellikli bir seçeneği değerlendirmek için kişi, seçeneğin çok özellikli bir referans durumuna göre avantaj ve dezavantajlarını belirten bir zihinsel hesap açar; seçenek, avantajlarının değeri dezavantajlarınınkini aşarsa kabul edilebilir. Analiz Richard Thaler'ın çalışmalarına çok şey borçludur. Problem 7: 125 dolarlık bir ceket ve 15 dolarlık bir hesap makinesi almak üzeresin; satıcı hesap makinesinin 20 dakika uzaktaki şubede 10 dolara satıldığını söylüyor. Gider misin? Bu seçenek bir zahmet dezavantajını, üç biçimde çerçevelenebilecek bir finansal avantajla birleştirir. Minimal hesap yalnızca seçenekler arasındaki farkları içerir: 5 dolar kazanç. Topikal hesap sonuçları kararın bağlamına göre belirlenen bir referansla ilişkilendirir: konu hesap makinesidir, kazanç fiyatın 15'ten 10 dolara inmesidir. Kapsamlı hesap ceketi ve diğer harcamaları da içerir, örneğin aylık giderler. Yazarlara göre insanlar kendiliğinden topikal hesaplar kurar. Fiyatlar yer değiştirilince (hesap makinesi 125 dolar, öbür şubede 120; ceket 15 dolar) sonuç keskin biçimde değişti: 15 dolarlık hesap makinesinde 5 dolar için yanıtlayanların %68'i (N = 88) gitmeye razıydı, 125 dolarlıkta ise 93 kişinin yalnızca %29'u. Oysa iki versiyon minimal ve kapsamlı hesapta özdeştir. Bir şehirdeki mağazaların aynı ürün için fiyatlarının standart sapması ürünün ortalama fiyatıyla kabaca orantılıdır; yani tüketiciler 150 dolarlık alımda 15 dolar için, 50 dolarlık alımda 5 dolar için harcadıklarından pek fazla çaba harcamaz. İnsanlar araba ya da ev alırken bir araba müzik sistemi ya da İran halısı almayı ayrı ayrı almaktan daha kolay bulur. Problem 8 (N = 200): 10 dolarlık bileti almış ve tiyatroya girerken kaybettiğini fark etmişsin; yeni bilet alır mısın? Evet %46, hayır %54. Problem 9 (N = 183): Bilet 10 dolar; girerken 10 dolarlık bir banknotu kaybettiğini fark etmişsin; yine bilet alır mısın? Evet %88, hayır %12. Tiyatro, bilet bedelinin oyunu izleme deneyimiyle değiş tokuş edildiği bir işlemdir; ikinci bilet oyunun maliyetini kabul edilemez bir düzeye çıkarır, oysa kaybolan para oyunun hesabına yazılmaz. İki problem aynı kişilere sorulduğunda, kayıp para versiyonundan sonra kayıp bileti yerine koyma isteği belirgin biçimde arttı, tersi olmadı. Normatif durum tartışmalıdır: 15 dolarlık alımda 5 dolar kazanmak daha keyifli, aynı bilete iki kez ödemek daha sinir bozucu olabilir; pişmanlık, hayal kırıklığı ve kendinden memnuniyet gibi ikincil sonuçlar meşru sayılırsa tercihler değişmezliği çiğnemiyor olabilir. Ama ikincil sonuçlar düşündükçe değişebilir: 15 dolarlık üründe 5 dolar kazanma sevinci, 200 dolarlık alımda 10 dolar için aynı çabayı göstermeyeceğini fark edince bozulabilir. Yazarlar aynı birincil sonuçlu her problemin aynı biçimde çözülmesini önermiyor; alternatif çerçeveleri sistematik incelemenin yararlı bir düşünme aracı olduğunu söylüyor.",
+   "noktalar": [
+    "Minimal, topikal ve kapsamlı hesap",
+    "15 $'lık üründe 5 $ için %68, 125 $'lıkta %29 gitmeye razı",
+    "Fiyat sapması ortalama fiyatla orantılı; halı ve müzik sistemi örneği",
+    "Kayıp bilet: %46 yeniden alır; kayıp 10 $: %88 bilet alır",
+    "İkincil sonuçlar meşru olabilir; alternatif çerçeveleri incele"
+   ]
+  },
+  {
+   "baslik": "Kayıplar ve maliyetler: statüko, sahiplik etkisi ve ikizler",
+   "metin": "Pek çok karar, statükoyu korumak ile bazı açılardan avantajlı, bazı açılardan dezavantajlı bir alternatifi kabul etmek arasında bir seçimdir. Statüko tüm özellikler için referans düzeyini belirlerse alternatifin avantajları kazanç, dezavantajları kayıp olarak değerlendirilir; kayıplar kazançlardan büyük göründüğü için karar verici statükoyu koruma yönünde önyargılı olur. Thaler (1980), insanların servetlerinin parçası olan varlıklardan ayrılmaktaki isteksizliğine sahiplik etkisi (endowment effect) adını verdi: bir varlıktan vazgeçmek onu elde etmekten daha acı vericiyse, alış fiyatları satış fiyatlarından belirgin biçimde düşük olur. Varsayımsal ve gerçek işlemlerde alış ve satış fiyatları arasında büyük farklar bulundu; standart iktisatta ise bu fiyatlar işlem maliyetleri ve servet etkileri dışında örtüşmelidir. Yazarlar haftalık maaş (S) ve iş yeri sıcaklığı (T) farklı varsayımsal işler arasında da ticaret isteksizliği gözlemledi: (S1, T1) konumuna atananların çoğu bir açıdan iyi, öbür açıdan kötü (S2, T2)'ye geçmek istemedi; (S2, T2)'ye atananların çoğu da (S1, T1)'e. Aynı fark avantaj olarak olduğundan daha büyük bir dezavantaj olarak görünür. Genel olarak kayıptan kaçınma değişim yerine istikrarı kayırır. İki ortamı eşit derecede çekici bulan hedonik olarak özdeş ikizler koşullar gereği ayrılıp bu iki ortama yerleştirilse, yeni durumlarını referans noktası olarak benimsedikleri anda artık kayıtsız olmazlar; ikisi de olduğu yerde kalmayı tercih eder. Tercihlerin istikrarsızlığı istikrar tercihi üretir. Uyum ve kayıptan kaçınmanın birleşimi, vazgeçilmiş alternatiflerin ve başkalarının sahip olduklarının çekiciliğini azaltarak pişmanlık ve kıskançlığa karşı sınırlı bir koruma da sağlar. Ama kayıptan kaçınma rutin ekonomik değişimlerde önemli rol oynamaz: mağaza sahibi tedarikçilere ödenen parayı kayıp, müşteriden alınanı kazanç olarak yaşamaz; bir dönem boyunca maliyet ve gelirleri toplayıp yalnızca bakiyeyi değerlendirir. Tüketicilerin ödemeleri de kayıp olarak değil alternatif alımlar olarak değerlendirilir: para, satın alabileceği mal ve hizmetlerin temsilcisi olarak görülür (“Ya yeni bir kamera alırım ya yeni bir çadır”).",
+   "noktalar": [
+    "Statüko referans olunca dezavantajlar kayıp sayılır: statüko önyargısı",
+    "Sahiplik etkisi: satış fiyatı > alış fiyatı (Thaler)",
+    "Maaş-sıcaklık işleri: iki taraf da olduğu yerde kalmak istedi",
+    "İkizler: tercihlerin istikrarsızlığı istikrar tercihi üretir",
+    "Rutin alışverişte ödeme kayıp değil, alternatif alımdır"
+   ]
+  },
+  {
+   "baslik": "Maliyet ile kayıp farkı ve batık kayıp (dead-loss) etkisi",
+   "metin": "Bazı durumlarda bir dezavantaj ya maliyet ya da kayıp olarak çerçevelenebilir. Sigorta alımı da kesin bir kayıp ile daha büyük bir kaybın riski arasında bir seçim olarak çerçevelenebilir; maliyet-kayıp farkı değişmezliği çiğneyebilir. Slovic, Fischhoff ve Lichtenstein'a göre kesin 50 dolar kayıp ile %25 olasılıkla 200 dolar kayıp arasında deneklerin %80'i risk arayarak kumarı seçti; ama yalnızca %35'i %25'lik 200 dolar kayıp riskine karşı 50 dolarlık sigorta ödemeyi reddetti. Benzer sonuçlar Schoemaker ve Kunreuther ile Hershey ve Schoemaker tarafından da bulundu. Aynı para ilk problemde karşılıksız bir kayıp, ikincisinde korunmanın maliyeti olarak çerçevelendi; kayıplar maliyetlerden daha itici olduğu için tercih tersine döndü. Olumlu alanda da benzeri var: Problem 10: %10 olasılıkla 95 dolar kazanıp %90 olasılıkla 5 dolar kaybettiren bir kumarı kabul eder misin? Problem 11: %10 olasılıkla 100 dolar kazandırıp %90 olasılıkla hiçbir şey kazandırmayan bir piyangoya katılmak için 5 dolar öder misin? Kısa bir dolgu sorusuyla ayrılan iki soruyu 132 lisans öğrencisi yanıtladı; sıra katılımcıların yarısında ters çevrildi. Seçenekler nesnel olarak özdeş olduğu hâlde 55 kişi iki versiyonda farklı tercih belirtti; bunlardan 42'si Problem 10'daki kumarı reddedip Problem 11'deki eşdeğer piyangoyu kabul etti. 5 doları bir ödeme olarak düşünmek, aynı miktarı kayıp olarak düşünmekten daha kabul edilebilirdir. Buradan, olumsuz sonuçları kayıp yerine maliyet olarak çerçevelemenin kişinin öznel durumunu iyileştirebileceği çıkar. Bu, batık kayıp etkisi (dead-loss effect) denebilecek paradoksal davranışı açıklayabilir: Thaler'ın örneğinde bir adam tenis kulübü aidatını ödedikten hemen sonra tenis dirseği olur ve yatırımı boşa gitmesin diye acı içinde oynamaya devam eder. Aidatı ödememiş olsa oynamayacağını varsayarsak, acı içinde oynamak durumunu nasıl iyileştirir? Yazarlara göre acıyla oynamak aidatın bir maliyet olarak değerlendirilmesini sürdürür; oynamayı bırakırsa aidatı batık bir kayıp olarak kabul etmek zorunda kalacak, bu da acı içinde oynamaktan daha itici olabilir.",
+   "noktalar": [
+    "Kesin 50 $ kayıp yerine kumar: %80; aynı tutarda sigortayı reddeden: yalnızca %35",
+    "Kayıplar maliyetlerden daha iticidir",
+    "Problem 10-11: 132 kişiden 55'i farklı seçti, 42'si piyangoyu kabul etti",
+    "Ödeme çerçevesi, kayıp çerçevesinden kabul edilebilir",
+    "Tenis dirseği: oynamak aidatı “maliyet” olarak tutar"
+   ]
+  },
+  {
+   "baslik": "Karar değeri ve deneyim değeri; hedonik koşu bandı",
+   "metin": "Fayda ve değer kavramları iki ayrı anlamda kullanılır: (a) deneyim değeri (experience value), bir sonucun gerçek deneyimindeki haz ya da acı, tatmin ya da ıstırabın derecesi; (b) karar değeri (decision value), beklenen bir sonucun bir seçeneğin genel çekiciliğine ya da iticiliğine katkısı. Karar teorisinde bu ayrım nadiren açıktır, çünkü ikisinin örtüştüğü sessizce varsayılır; bu, gelecekteki deneyimleri mükemmel tahmin edip seçenekleri buna göre değerlendirebilen idealize bir karar verici anlayışının parçasıdır. Sıradan karar vericiler için ise örtüşme mükemmel olmaktan uzaktır (March 1978): deneyimi etkileyen bazı etkenler kolay öngörülmez, kararları etkileyen bazı etkenlerin deneyimde benzer etkisi yoktur. Hedonik psikofiziğin en temel sorunu, olumlu ve olumsuz sonuçları ayıran uyum ya da beklenti düzeyinin belirlenmesidir. Hedonik referans noktası büyük ölçüde nesnel statükoyla belirlenir, ama beklentiler ve sosyal karşılaştırmalar da onu etkiler: ofisteki herkesten daha küçük zam alan bir çalışan, nesnel bir iyileşmeyi kayıp olarak yaşayabilir. Durum değişikliğine eşlik eden haz ya da acı, hedonik uyumun dinamiğine de bağlıdır: Brickman ve Campbell'ın (1971) hedonik koşu bandı (hedonic treadmill) kavramı, hızlı uyumun her nesnel iyileşmenin etkisini kısa ömürlü kılacağı radikal hipotezini öne sürer. Hedonik deneyimin karmaşıklığı karar vericinin sonuçların gerçek deneyimini öngörmesini zorlaştırır: kurt gibi açken yemek sipariş eden pek çok kişi beşinci tabak geldiğinde büyük hata yaptığını kabul etmiştir. Çerçeveleme etkileri ilişkiyi daha da karmaşıklaştırır: akciğer kanseri tedavisi sonuçlarını mortalite ya da sağkalım olarak çerçevelemek deneyimi pek etkilemez ama seçimi güçlü biçimde etkileyebilir. Başka durumlarda ise çerçeve deneyimi de etkiler: bir harcamayı karşılıksız kayıp ya da sigorta bedeli olarak çerçevelemek o sonucun deneyimini muhtemelen değiştirir. Böyle durumlarda karar bağlamındaki değerlendirme deneyimi yalnızca öngörmekle kalmaz, onu şekillendirir de.",
+   "noktalar": [
+    "Deneyim değeri: yaşanan haz ya da acı",
+    "Karar değeri: beklenen sonucun seçimin çekiciliğine katkısı",
+    "Hedonik referans noktası: statüko, beklentiler, sosyal karşılaştırma",
+    "Hedonik koşu bandı (Brickman ve Campbell): uyum iyileşmeyi kısa ömürlü kılar",
+    "Beşinci tabak: deneyimi öngörmek zordur; çerçeve bazen deneyimi de şekillendirir"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir yatırım ya da iş teklifini değerlendirirken sonuçları hem kazanç hem kayıp diliyle yeniden yaz; tercihin değişiyorsa çerçeveye bağlısın demektir.",
+  "Zarardaki bir pozisyonda “kesin kaybı kabul etmek” yerine kumar oynama eğilimini fark et; kayıplarda risk arama değer fonksiyonunun doğal sonucudur.",
+  "Eş zamanlı kararları (portföydeki pozisyonlar, aynı anda verilen teklifler) tek tek değil birleşik sonuçlarıyla değerlendir; aksi hâlde baskın olmayan bir bileşimi seçebilirsin.",
+  "Küçük bir riski tamamen ortadan kaldıran seçeneğe, riski yarıya indiren daha ucuz seçeneğe göre fazla ödüyor olabilirsin; ikisini rakamlarla karşılaştır.",
+  "Çok aşamalı bir teklifte ilk aşamanın olasılığını unutma; ikinci aşamadaki “kesinlik” gerçekte belirsizdir (sözde kesinlik).",
+  "Bir ürünü ya da hizmeti sunarken “%90 başarı” ile “%10 başarısızlık” aynı bilgidir; müşteriye dengeli bilgi vermek için ikisini birlikte göster.",
+  "Fiyat farklarını göreli değil mutlak değerlendir: 5 liralık tasarruf, ürün ister 15 ister 125 lira olsun aynı 5 liradır.",
+  "Büyük bir alımın içine eklenen “küçük” ek ürünlere dikkat et (araba alırken müzik sistemi gibi); topikal hesap onları ucuz gösterir.",
+  "Kaybolan bir bileti kaybolan para gibi düşün; bileti yeniden alıp almamaya bu çerçeveyle karar ver.",
+  "Elindeki bir varlığı (hisse, ev, eşya) satıp satmamaya karar verirken “Bugün sahip olmasaydım bu fiyata alır mıydım?” diye sor; sahiplik etkisini dengeler.",
+  "Mevcut işini, şehrini ya da düzenini sırf statüko olduğu için fazla değerli bulup bulmadığını sorgula; kayıptan kaçınma istikrarı kayırır.",
+  "Sigorta ve koruma harcamalarını kayıp değil korunmanın maliyeti olarak çerçeveleyebilirsin; ama bunun bilinçli bir seçim olduğunu bil.",
+  "Ödenmiş bir aidat ya da bilet yüzünden istemediğin bir şeyi sürdürüyorsan dur: batık kaybı kabul etmek, acı içinde devam etmekten iyi olabilir.",
+  "Gelecekteki bir sonucun seni nasıl hissettireceğini tahmin ederken açken yemek sipariş etme hatasını hatırla; karar değeri ile deneyim değeri farklıdır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir portföy yöneticisi, değeri düşmüş bir hissede iki seçenek arasında: zararı hemen realize edip kesin 80.000 lira kaybetmek ya da beklemek; tahminine göre %85 olasılıkla 100.000 lira kayıp, %15 olasılıkla zararsız kapanış.",
+   "soru": "Makaleye göre çoğu kişi hangisini seçer ve neden?",
+   "secenekler": [
+    "Kesin kaybı; çünkü kayıplarda insanlar riskten kaçınır",
+    "Kesin kaybı; çünkü beklenen değeri daha iyidir ve herkes bunu görür",
+    "Fark etmez; çünkü iki seçeneğin beklenen değeri aynıdır",
+    "Beklemeyi; çünkü değer fonksiyonu kayıplarda dışbükeydir"
+   ],
+   "aciklama": "Kayıplarda risk arama: kesin −800 $ yerine %85 olasılıkla −1.000 $ kumarı tercih edilir, beklenen değeri (−850) daha kötü olsa da. Beklenen değer hesaba göre burada beklemek daha kötü bir seçimdir."
+  },
+  {
+   "durum": "Bir hastane yönetimi yeni bir tedavi programını iki farklı sunumla iki ayrı kurula anlatıyor: birinde “1.000 hastadan 900'ü hayatta kalır”, diğerinde “1.000 hastadan 100'ü ölür” deniyor.",
+   "soru": "Makalenin bulgularına göre ne beklenir?",
+   "secenekler": [
+    "İki kurul da aynı kararı verir, çünkü bilgi aynıdır",
+    "Sağkalım çerçevesi tedaviyi daha çekici gösterir",
+    "Mortalite çerçevesi tedaviyi daha çekici gösterir",
+    "Yalnızca hekim olmayan üyeler çerçeveden etkilenir"
+   ],
+   "aciklama": "McNeil ve arkadaşları, hekim ve hastaların tercihlerinin mortalite-sağkalım çerçevesine göre belirgin biçimde değiştiğini buldu; mortalite çerçevesinde ölüm riski taşıyan ameliyat daha az çekiciydi. Makaleye göre uzmanlar da etkilenir."
+  },
+  {
+   "durum": "Bir sigorta acentesi müşterisine iki ürün öneriyor: deprem riskini tamamen karşılayan tam poliçe ya da yarı fiyatına, riski yarıya indiren kısmi bir poliçe. Müşteri kısmi poliçeyi “saçma” buluyor.",
+   "soru": "Makaleye göre müşterinin tepkisinin nedeni nedir?",
+   "secenekler": [
+    "Kısmi poliçenin beklenen faydası her zaman daha düşüktür",
+    "Müşteri yüksek olasılıkları fazla tartmaktadır",
+    "Riski azaltmak, sıfırlamaktan az değerli görünür",
+    "Kısmi poliçeler yasal olarak geçersizdir ve hiç satılamaz"
+   ],
+   "aciklama": "Düşük olasılık bölgesinde p'den p/2'ye inmenin karar ağırlığına etkisi, p/2'den sıfıra inmeninkinden çok daha küçüktür. Makaleye göre beklenen fayda teorisi aslında olasılıklı sigortanın tercih edilmesini öngörür."
+  },
+  {
+   "durum": "Bir arkadaşın 3.000 liralık bir telefonda 100 lira indirim için 30 dakika uzaktaki mağazaya gitmeyi “değmez” buluyor, ama 200 liralık kulaklıkta aynı 100 lira için hemen yola çıkıyor.",
+   "soru": "Bu davranış makaledeki hangi kavramla açıklanır?",
+   "secenekler": [
+    "Topikal zihinsel hesap (mental accounting)",
+    "Sahiplik etkisi",
+    "Sözde kesinlik etkisi",
+    "Kayıplarda risk arama (değer fonksiyonu)"
+   ],
+   "aciklama": "İnsanlar tasarrufu ürünün fiyatına göre (topikal hesap) değerlendirir: 15 dolarlık hesap makinesinde 5 dolar için %68, 125 dolarlıkta %29 gitmeye razıydı. Mutlak tasarruf aynıdır."
+  },
+  {
+   "durum": "Bir arkadaşın konser biletini (500 lira) kaybetmiş ve “Bir 500 lira daha veremem, iki kat ödemiş olurum” diyor. Aynı arkadaş geçen ay cüzdanından 500 lira kaybettiğinde konsere gitmekten hiç çekinmemişti.",
+   "soru": "Makaleye göre bu farkın açıklaması nedir?",
+   "secenekler": [
+    "Kayıp para daha acı verici olduğu için konser önemsizleşir",
+    "Bilet kaybı yasal olarak telafi edilebildiği için",
+    "İkinci bilet her zaman daha pahalı olduğu için",
+    "Kayıp bilet konser hesabına yazılır; kayıp para yazılmaz"
+   ],
+   "aciklama": "Topikal zihinsel hesap: kaybolan bilet oyunun hesabına yazılır ve maliyeti ikiye katlar; kaybolan para yalnızca biraz daha az zengin hissettirir. Problem 8: %46, Problem 9: %88. Kaybolan bileti kaybolan para gibi düşünmek makul bir yeniden çerçevelemedir."
+  },
+  {
+   "durum": "Bir çalışana iki iş teklif ediliyor. Şu anki işi A (yüksek maaş, kötü ofis); alternatif B (biraz düşük maaş, çok iyi ofis). Başka bir şirkette B konumundaki biri de A'ya geçme teklifini reddediyor.",
+   "soru": "İki kişinin de yerinde kalmasını makale nasıl açıklar?",
+   "secenekler": [
+    "İki kişinin zevkleri tamamen zıttır",
+    "İkisi de maaşı tamamen önemsiz görmektedir",
+    "Fark, dezavantaj olarak daha büyük görünür",
+    "Geçiş maliyetleri ve bürokrasi çok yüksek olduğu için"
+   ],
+   "aciklama": "Maaş-sıcaklık deneyindeki gibi kayıptan kaçınma, mevcut durumu referans yapınca vazgeçilecek özelliği kayıp olarak büyütür; iki taraf da yerinde kalmak ister."
+  },
+  {
+   "durum": "Bir arkadaşın yıllık spor salonu üyeliğine büyük bir ücret ödemiş; sakatlandığı hâlde “Para boşa gitmesin” diye acı içinde antrenmana devam ediyor.",
+   "soru": "Makale bu davranışı nasıl açıklar?",
+   "secenekler": [
+    "Bırakırsa ücreti batık kayıp sayacağıyla",
+    "Spor yapmanın sakatlığı kendiliğinden iyileştirdiği inancıyla",
+    "Kayıplarda riskten kaçınma eğilimiyle",
+    "Antrenörün baskısıyla"
+   ],
+   "aciklama": "Batık kayıp (dead-loss) etkisi: Thaler'ın tenis dirseği örneğinde acıyla oynamak aidatı bir maliyet olarak tutar; bırakmak onu batık kayıp olarak kabul etmek demektir."
+  },
+  {
+   "durum": "Bir perakende zinciri, kartla ödeyenlerden nakit ödeyenlere göre %3 daha fazla almak istiyor. Pazarlama ekibi bunu nasıl adlandıracağını tartışıyor.",
+   "soru": "Makaleye göre tüketicinin daha kolay kabul edeceği çerçeve hangisidir?",
+   "secenekler": [
+    "“Kredi kartı ek ücreti”, çünkü dürüst bir etikettir",
+    "“Nakit indirimi”, fark kazanç kaybı gibi görünür",
+    "İkisi de aynı etkiyi yapar, çünkü fiyat farkı aynıdır",
+    "Hiçbir etiket kullanmamak tüketiciyi daha çok ikna eder"
+   ],
+   "aciklama": "Thaler'ın gözlemi: lobiciler farkın “nakit indirimi” diye adlandırılmasında ısrar etti. Kayıplar kazançlardan büyük göründüğü için insanlar ek ücreti kabul etmeye, indirimden vazgeçmekten daha az isteklidir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "%85 olasılıkla 1.000 dolar ile kesin 800 dolar arasında çoğunluğun kesin olanı seçmesi neyin örneğidir?",
+   "secenekler": [
+    "Risk kaçınma",
+    "Risk arama",
+    "Kayıptan kaçınma ve sahiplik",
+    "Sözde kesinlik etkisi"
+   ],
+   "aciklama": "Beklenen değeri daha yüksek (850 $) kumar yerine kesin sonucu tercih etmek risk kaçınmadır."
+  },
+  {
+   "soru": "Bernoulli risk kaçınmayı nasıl açıkladı?",
+   "secenekler": [
+    "Olasılıkların doğrusal olmayan ağırlıklarıyla",
+    "Faydanın paranın içbükey fonksiyonu olmasıyla",
+    "Kayıpların kazançlardan daha büyük görünmesiyle",
+    "İnsanların kumardan ahlaki olarak hoşlanmamasıyla"
+   ],
+   "aciklama": "Bernoulli'ye göre fayda paranın içbükey bir fonksiyonudur: 800 $'ın faydası 1.000 $'ınkinin %80'inden fazladır."
+  },
+  {
+   "soru": "Yazarlara göre öznel değerin asıl taşıyıcısı nedir?",
+   "secenekler": [
+    "Nihai toplam servet durumu",
+    "Yıllık gelirin büyüklüğü",
+    "Kişinin toplumdaki göreli servet sıralaması",
+    "Servetteki değişimler"
+   ],
+   "aciklama": "İnsanlar küçük sonuçları servet durumu olarak değil kazanç, kayıp ve nötr sonuçlar olarak düşünür; prospect theory bunun üzerine kuruludur."
+  },
+  {
+   "soru": "Hangisi değer fonksiyonunun üç özelliğinden biri DEĞİLDİR?",
+   "secenekler": [
+    "Kazanç ve kayıplar üzerinde tanımlı olması",
+    "Kazançlarda içbükey, kayıplarda dışbükey olması",
+    "Kayıplar için kazançlardan daha dik olması",
+    "Kazançlar için kayıplardan daha dik olması"
+   ],
+   "aciklama": "Fonksiyon kayıplar için daha diktir (kayıptan kaçınma); kazançlar için daha dik değildir."
+  },
+  {
+   "soru": "Kayıptan kaçınmanın kanıtı olarak hangi gözlem veriliyor?",
+   "secenekler": [
+    "Çoğu, kazanç 30 $'dan azsa 10 $ koymadı",
+    "Çoğu, her yazı-tura bahsini düşünmeden hemen kabul etti",
+    "Çoğu, kazanç 11 $ olsa bile 10 $ koydu",
+    "Hepsi, kazanç ne olursa olsun bahsi reddetti"
+   ],
+   "aciklama": "Olası kazancın çekiciliği, olası kaybın iticiliğini telafi etmeye yetmez."
+  },
+  {
+   "soru": "İkame aksiyomu neyi söyler?",
+   "secenekler": [
+    "A > B ve B > C ise A > C",
+    "Tercih, tarif biçimine bağlı olmamalı",
+    "Her bakımdan iyi olan seçenek tercih edilmeli",
+    "A > B ise (A ya da C) > (B ya da C)"
+   ],
+   "aciklama": "İlki geçişlilik, üçüncüsü değişmezlik, dördüncüsü baskınlıktır."
+  },
+  {
+   "soru": "Makaleye göre bütün rasyonel seçim analizlerinin içerdiği iki ilke hangileridir?",
+   "secenekler": [
+    "Geçişlilik ve ikame",
+    "Baskınlık ve değişmezlik",
+    "Risk kaçınma ve kayıptan kaçınma",
+    "Doğrusallık ve toplanabilirlik"
+   ],
+   "aciklama": "İkame aksiyomunun normatif değeri tartışmalı olsa da baskınlık ve değişmezlik bütün analizlerde vardır."
+  },
+  {
+   "soru": "Asya hastalığı Problem 1'de (kurtarılan canlar) kesin seçeneği (A) seçenlerin oranı neydi?",
+   "secenekler": [
+    "%28",
+    "%72",
+    "%22",
+    "%78"
+   ],
+   "aciklama": "A (200 kişi kurtulur) %72, B (kumar) %28. Problem 2'de C (400 kişi ölür) %22, D (kumar) %78."
+  },
+  {
+   "soru": "Problem 4'te A ile D'nin birleşimi neye eşittir?",
+   "secenekler": [
+    "Problem 3'teki E'ye",
+    "Problem 3'teki F seçeneğine",
+    "Kesin 240 dolar kazanca",
+    "Kesin 750 dolar kayba"
+   ],
+   "aciklama": "A + D = %25 ile 240 $ kazanç, %75 ile 760 $ kayıp = E; F'ye bastırılmış bir seçenek."
+  },
+  {
+   "soru": "İşletme öğrencilerine verilen “toplam varlık cinsinden düşün” öğüdü hangi yaklaşımın örneğidir?",
+   "secenekler": [
+    "Aktüeryal değerlendirme",
+    "Topikal hesap",
+    "Sözde kesinlik",
+    "Kanonik temsil"
+   ],
+   "aciklama": "Eşdeğer versiyonları aynı kanonik temsile dönüştürmek değişmezliği güvenceye almanın birinci yoludur (Schlaifer)."
+  },
+  {
+   "soru": "Makaleye göre tercihlerin sağlamlığını sınamak için iyi uygulama nedir?",
+   "secenekler": [
+    "Problemi birden fazla biçimde çerçevelemek",
+    "Kararı hızlı verip sonra asla değiştirmemek",
+    "Yalnızca uzman görüşüne güvenmek",
+    "Her zaman kesin seçeneği seçmek"
+   ],
+   "aciklama": "Bir seçime duyulan güven başka bir çerçevede aynı seçimin yapılacağını garanti etmez; bu yüzden çoklu çerçeve önerilir (Fischhoff, Slovic ve Lichtenstein)."
+  },
+  {
+   "soru": "Kategori sınırı etkisi neyi ifade eder?",
+   "secenekler": [
+    "Uç noktalardaki geçişlerin daha etkili olmasını",
+    "Orta aralıktaki değişimlerin en etkili olmasını",
+    "Olasılıkların her zaman ve her aralıkta doğrusal tartılmasını",
+    "Kazanç ve kayıp kategorilerinin karışmasını"
+   ],
+   "aciklama": "%0→%5 ve %95→%100 değişimleri, %30→%35'ten daha büyük etki yapar."
+  },
+  {
+   "soru": "Sözde kesinlik etkisi (pseudo-certainty) nedir?",
+   "secenekler": [
+    "Kesin bir olayın belirsizmiş gibi düşük tartılması",
+    "Düşük olasılıkların yok sayılması",
+    "Belirsiz olayın kesinmiş gibi tartılması",
+    "Kayıpların maliyet sayılması"
+   ],
+   "aciklama": "İnsanlar ilk aşamayı yok sayar ve ikinci aşamadaki “kesin” 30 doları gerçekten kesin sanır."
+  },
+  {
+   "soru": "Olasılıklı deprem sigortası neden cazip bulunmaz?",
+   "secenekler": [
+    "Primler her zaman tam poliçeden yüksek olduğu için",
+    "Yarıya indirmek, sıfırlamaktan çok az değerli göründüğü için",
+    "İnsanlar depremi imkânsız gördüğü için",
+    "Beklenen fayda teorisi bu tür poliçeleri açıkça yasakladığı için"
+   ],
+   "aciklama": "p'den p/2'ye inmek, p/2'den sıfıra inmekten çok daha az etkili tartılır; oysa beklenen fayda teorisi olasılıklı sigortayı tercih edilir görür."
+  },
+  {
+   "soru": "McNeil ve arkadaşlarının çalışmasında mortalite çerçevesinde hangi tedavi daha az çekici oldu?",
+   "secenekler": [
+    "Ameliyat",
+    "Radyoterapi",
+    "İlaç tedavisi",
+    "Hiçbiri; tercih değişmedi"
+   ],
+   "aciklama": "Ameliyat tedavi sırasında ölüm riski taşıdığı için mortalite çerçevesinde görece daha az çekiciydi."
+  },
+  {
+   "soru": "Problem 7'de 15 dolarlık hesap makinesinde 5 dolar için diğer şubeye gitmeye razı olanların oranı neydi?",
+   "secenekler": [
+    "%29",
+    "%46",
+    "%68",
+    "%88"
+   ],
+   "aciklama": "%68; hesap makinesi 125 dolar olduğunda yalnızca %29."
+  },
+  {
+   "soru": "Hesap makinesi probleminin iki versiyonu hangi hesap türlerinde özdeştir?",
+   "secenekler": [
+    "Minimal ve kapsamlı hesapta",
+    "Yalnızca topikal hesapta",
+    "Yalnızca minimal hesapta",
+    "Hiçbir hesapta özdeş değildir"
+   ],
+   "aciklama": "İki versiyon minimal (5 $) ve kapsamlı hesapta aynıdır; yalnızca topikal hesapta farklıdır."
+  },
+  {
+   "soru": "Sahiplik etkisi (endowment effect) ne öngörür?",
+   "secenekler": [
+    "Alış fiyatlarının satış fiyatlarından yüksek olmasını",
+    "Alış ve satış fiyatlarının işlem maliyeti dışında her zaman eşit olmasını",
+    "Satış fiyatının alış fiyatından yüksek olmasını",
+    "Sahip olunan varlıkların değersiz görülmesini"
+   ],
+   "aciklama": "Bir varlıktan vazgeçmek onu edinmekten daha acı vericiyse, istenen satış fiyatı ödenecek alış fiyatından yüksek olur."
+  },
+  {
+   "soru": "İkizler düşünce deneyinin vardığı sonuç nedir?",
+   "secenekler": [
+    "İkizler zamanla birbirlerinin yerine geçmek ister",
+    "Ortamlar her zaman eşit kalır",
+    "Uyum kıskançlığı artırır",
+    "İstikrarsız tercih istikrar tercihi üretir"
+   ],
+   "aciklama": "Yeni durumu referans alan ikizlerin ikisi de olduğu yerde kalmak ister; uyum ve kayıptan kaçınma pişmanlık ve kıskançlığa karşı da sınırlı koruma sağlar."
+  },
+  {
+   "soru": "Makaleye göre kayıptan kaçınma rutin ekonomik değişimlerde neden önemli rol oynamaz?",
+   "secenekler": [
+    "Mağaza sahipleri riskten hoşlandığı için",
+    "Ödemeler kayıp değil alternatif alım sayıldığı için",
+    "Rutin değişimlerde nakit para hemen hiç kullanılmadığı için",
+    "Devlet düzenlemeleri bunu engellediği için"
+   ],
+   "aciklama": "Tüccar maliyet ve gelirlerin bakiyesine bakar; tüketici parayı alabileceği şeylerin temsilcisi olarak görür."
+  },
+  {
+   "soru": "Problem 10 ve 11'de farklı tercih belirten 55 kişiden kaçı kumarı reddedip piyangoyu kabul etti?",
+   "secenekler": [
+    "13",
+    "55",
+    "42",
+    "132"
+   ],
+   "aciklama": "42 kişi; 5 doları ödeme olarak düşünmek kayıp olarak düşünmekten daha kabul edilebilir."
+  },
+  {
+   "soru": "Tenis dirseği örneğinde adamın acı içinde oynamaya devam etmesinin nedeni nedir?",
+   "secenekler": [
+    "Doktorun oynamasını önermesi",
+    "Kulüp turnuvasına katılmak zorunda olması",
+    "Kayıplarda riskten kaçınması",
+    "Aidatı batık kayıp saymamak"
+   ],
+   "aciklama": "Oynamak aidatın maliyet olarak değerlendirilmesini sürdürür; bırakmak onu batık kayıp yapar (dead-loss etkisi)."
+  },
+  {
+   "soru": "Deneyim değeri ile karar değeri arasındaki fark nedir?",
+   "secenekler": [
+    "Biri riskli, öteki risksiz seçimlerle ilgilidir",
+    "İkisi aynı şeyin farklı adlarıdır",
+    "Biri yaşanan haz, öteki seçime katkıdır",
+    "Biri yalnızca kazançlar, öteki yalnızca kayıplar için kullanılır"
+   ],
+   "aciklama": "Deneyim değeri gerçek deneyimin hazzı ya da acısıdır; karar değeri beklenen sonucun bir seçeneğin çekiciliğine katkısıdır."
+  },
+  {
+   "soru": "Hedonik koşu bandı (hedonic treadmill) kavramını kim önerdi?",
+   "secenekler": [
+    "Richard Thaler ve Shlomo Benartzi",
+    "James March",
+    "Brickman ve Campbell",
+    "Slovic ve Fischhoff"
+   ],
+   "aciklama": "Brickman ve Campbell (1971): hızlı uyum, her nesnel iyileşmenin etkisini kısa ömürlü kılar."
+  },
+  {
+   "soru": "Makaleye göre nesnel bir iyileşme hangi durumda kayıp olarak yaşanabilir?",
+   "secenekler": [
+    "Zam beklenenden büyük olduğunda",
+    "Herkesten küçük zam alındığında",
+    "Zam vergiden tamamen muaf tutulduğunda",
+    "Zam hiç beklenmediğinde"
+   ],
+   "aciklama": "Hedonik referans noktası beklentiler ve sosyal karşılaştırmalarla da belirlenir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Normatif ve betimleyici analiz",
+   "arka": "Normatif: rasyonellik ve olması gereken. Betimleyici: insanların olduğu hâliyle inanç ve tercihleri."
+  },
+  {
+   "on": "Risk kaçınma (risk aversion)",
+   "arka": "Beklenen değeri daha yüksek ya da eşit kumar yerine kesin sonucu seçmek (kesin 800 $ > %85 ile 1.000 $)."
+  },
+  {
+   "on": "Risk arama (risk seeking)",
+   "arka": "Beklenen değeri daha düşük ya da eşit kumarı kesin sonuca tercih etmek (%85 ile −1.000 $ > kesin −800 $)."
+  },
+  {
+   "on": "Bernoulli (1738)",
+   "arka": "Fayda paranın içbükey fonksiyonudur; bu risk kaçınmayı açıklar."
+  },
+  {
+   "on": "Değer fonksiyonu (Şekil 1)",
+   "arka": "Kazanç-kayıp üzerinde tanımlı; kazançta içbükey, kayıpta dışbükey; kayıpta daha dik (S eğrisi)."
+  },
+  {
+   "on": "Kayıptan kaçınma (loss aversion)",
+   "arka": "X kaybetmek, X kazanmanın çekiciliğinden daha iticidir; 10 $ bahse 30 $'dan az kazançla çoğu hayır der."
+  },
+  {
+   "on": "Geçişlilik ve ikame aksiyomları",
+   "arka": "A>B, B>C ise A>C. A>B ise (A ya da C) > (B ya da C)."
+  },
+  {
+   "on": "Baskınlık (dominance)",
+   "arka": "Her bakımdan en az eşit, en az bir bakımdan iyi olan seçenek tercih edilmeli."
+  },
+  {
+   "on": "Değişmezlik (invariance)",
+   "arka": "Tercih sırası tarif biçimine bağlı olmamalı; normatif olarak zorunlu, psikolojik olarak uygulanamaz."
+  },
+  {
+   "on": "Asya hastalığı problemi",
+   "arka": "Kurtarılan: kesin %72, kumar %28. Ölen: kesin %22, kumar %78. Seçenekler özdeş."
+  },
+  {
+   "on": "Problem 3 ve 4",
+   "arka": "Herkes F'yi seçti; ama %73 A+D (= E) seçti. Çerçeve baskınlığı çiğnetti."
+  },
+  {
+   "on": "Kanonik temsil",
+   "arka": "Eşdeğer versiyonları aynı biçime dönüştürmek (toplam varlık); söylemesi kolay, uygulaması zor."
+  },
+  {
+   "on": "Aktüeryal değerlendirme",
+   "arka": "Psikolojik değil nesnel sonuçlara bakmak; finansta yetersiz, ölçüsü olmayan sonuçlarda uygulanamaz."
+  },
+  {
+   "on": "Kategori sınırı etkisi",
+   "arka": "İmkânsızdan olasıya, olasıdan kesine geçiş ortadaki benzer değişimden daha etkili."
+  },
+  {
+   "on": "Karar ağırlıkları (Şekil 2)",
+   "arka": "Gerilemeli: çoğu aralıkta olasılıktan düşük; düşük olasılıklar fazla tartılır ya da yok sayılır. Piyango ve sigortanın birlikte çekiciliğini açıklar."
+  },
+  {
+   "on": "Sözde kesinlik etkisi (pseudo-certainty)",
+   "arka": "Belirsiz bir olayın kesinmiş gibi tartılması: Problem 5'te %74, özdeş Problem 6'da %42."
+  },
+  {
+   "on": "Olasılıklı sigorta",
+   "arka": "“Tek günlerde depreme tam teminat, yarı fiyata”: riski yarıya indirmek primin yarısına değmez sanılır."
+  },
+  {
+   "on": "Riski yok etmek vs azaltmak",
+   "arka": "Yok etmek çok daha çekici; aşı: “bir türe karşı tam etkili” > “yarısında etkili”."
+  },
+  {
+   "on": "Mortalite-sağkalım çerçevesi",
+   "arka": "McNeil ve ark.: mortalite çerçevesinde ameliyat daha az çekici; hekimler de etkilenir."
+  },
+  {
+   "on": "Nakit indirimi vs kart ek ücreti",
+   "arka": "Lobiciler “nakit indirimi” etiketinde ısrar etti; ek ücret kayıp gibi görünür."
+  },
+  {
+   "on": "Zihinsel hesap (mental accounting)",
+   "arka": "Bir seçeneğin avantaj ve dezavantajlarını bir referans durumuna göre tutan zihinsel hesap (Thaler)."
+  },
+  {
+   "on": "Minimal, topikal, kapsamlı hesap",
+   "arka": "Yalnızca fark; kararın konusuna göre referans; tüm harcamalar. İnsanlar kendiliğinden topikal hesap kurar."
+  },
+  {
+   "on": "Hesap makinesi problemi",
+   "arka": "15 $'lık üründe 5 $ için %68, 125 $'lıkta %29 gitmeye razı."
+  },
+  {
+   "on": "Kayıp bilet vs kayıp para",
+   "arka": "Kayıp bilet: %46 yeniden alır. Kayıp 10 $: %88 bilet alır."
+  },
+  {
+   "on": "Statüko önyargısı",
+   "arka": "Statüko referans olunca dezavantajlar kayıp sayılır ve değişim yerine istikrar seçilir."
+  },
+  {
+   "on": "Sahiplik etkisi (endowment effect)",
+   "arka": "Satış fiyatı alış fiyatından yüksek; maaş-sıcaklık işlerinde iki taraf da yerinde kalmak istedi."
+  },
+  {
+   "on": "Maliyet ve kayıp farkı",
+   "arka": "Kesin 50 $ kayıp yerine kumar %80; aynı riske 50 $'lık sigortayı reddeden %35. Kayıplar maliyetlerden iticidir."
+  },
+  {
+   "on": "Batık kayıp (dead-loss) etkisi",
+   "arka": "Tenis dirseğiyle oynamaya devam etmek aidatı maliyet olarak tutar; bırakmak batık kaybı kabul etmektir."
+  },
+  {
+   "on": "Deneyim değeri vs karar değeri",
+   "arka": "Yaşanan haz/acı vs beklenen sonucun seçime katkısı; sıradan karar vericide örtüşmez (March)."
+  },
+  {
+   "on": "Hedonik koşu bandı",
+   "arka": "Brickman ve Campbell: hızlı uyum her nesnel iyileşmeyi kısa ömürlü kılar. Beşinci tabak örneği."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Şekildeki varsayımsal fonksiyonda eğrinin sol alt kolu sağ üst koluna göre daha dik. Bu özellik neyi ifade eder?",
+   "secenekler": [
+    "Kayıptan kaçınmayı",
+    "Kazançlarda risk aramayı",
+    "Düşük olasılıkların fazla tartılmasını",
+    "Servetin içbükey faydasını ve Bernoulli'yi"
+   ],
+   "aciklama": "Değer fonksiyonu kayıplar için kazançlardan daha diktir: X dolar kaybetmek, X dolar kazanmanın çekici olduğundan daha iticidir."
+  },
+  {
+   "soru": "Bu S biçimli eğrinin kayıp tarafındaki dışbükeyliği hangi davranışı öngörür?",
+   "secenekler": [
+    "Kesin kaybı her zaman kumara tercih etmeyi",
+    "Kazançlarda kumarı kesin kazanca tercih etmeyi",
+    "Kesin kayıp yerine kumarı seçmeyi",
+    "Olasılıklara her aralıkta doğrusal ağırlık vermeyi"
+   ],
+   "aciklama": "Dışbükeylik kayıplarda risk aramayı getirir: kesin −800 $ yerine %85 olasılıkla −1.000 $."
+  },
+  {
+   "soru": "Grafikte kesik çizgi karar ağırlığının olasılığa eşit olduğu durumu, kalın eğri ise varsayımsal karar ağırlıklarını gösteriyor. Çok düşük olasılıklarda ne görülür?",
+   "secenekler": [
+    "Ağırlıklar olasılıktan düşüktür",
+    "Ağırlıklar olasılıktan yüksektir",
+    "Ağırlıklar olasılığa tam eşittir",
+    "Ağırlıklar her zaman sıfırdır"
+   ],
+   "aciklama": "Düşük olasılıklar fazla tartılır (eğri kesik çizginin üstünde); bu piyango ve sigortanın çekiciliğine katkıda bulunur. Çok düşük olasılıklar bazen tamamen yok sayılabilir."
+  },
+  {
+   "soru": "Aynı grafikte orta ve yüksek olasılıklarda kalın eğri kesik çizginin altında. Bu, kazanç alanında hangi davranışa katkıda bulunur?",
+   "secenekler": [
+    "Kazançlarda risk aramaya",
+    "Sahiplik etkisine",
+    "Topikal zihinsel hesaba",
+    "Riskten kaçınmaya"
+   ],
+   "aciklama": "Orta ve yüksek olasılıkların kesinliğe göre düşük tartılması olumlu kumarları daha az çekici yapar ve kazançlarda risk kaçınmaya katkıda bulunur."
+  }
+ ]
+}

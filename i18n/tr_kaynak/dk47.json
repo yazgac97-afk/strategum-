@@ -1,0 +1,577 @@
+{
+ "id": "dk47",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Dış Bakış ve Planlama Yanılgısı",
+ "alt": "Kendi projene değil, benzer projelerin akıbetine bak",
+ "ozet": "Bölüm 23, Kahneman'ın ders kitabı projesinde yaşadığı utandırıcı deneyimden üç ders çıkarıyor: iç bakış ile dış bakış ayrımı, planlama yanılgısı ve mantıksız sebat. Gerçek bütçe aşımı örnekleri, Flyvbjerg'in referans sınıfı tahmini yöntemi ve iyimserliğin risk almadaki rolü bu modülde.",
+ "dersler": [
+  {
+   "baslik": "Ders kitabı projesi ve gizli tahminler",
+   "metin": "Amos'la işbirliğinin ilk yıllarında Kahneman, İsrail Eğitim Bakanlığı'ndaki bazı yetkilileri liselerde yargı ve karar verme dersi gerekliliğine ikna etti. Kurduğu ekipte deneyimli öğretmenler, psikoloji öğrencileri ve müfredat geliştirme uzmanı olan Hebrew Üniversitesi Eğitim Fakültesi dekanı Seymour Fox vardı. Yaklaşık bir yıl boyunca her cuma öğleden sonra toplandıktan sonra ayrıntılı bir ders planı çıkarmış, birkaç bölüm yazmış ve sınıfta birkaç örnek ders yapmışlardı; iyi ilerlediklerini düşünüyorlardı. Bir gün belirsiz nicelikleri tahmin etme yöntemlerini konuşurken Kahneman herkesten, bitmiş taslağı bakanlığa teslim etmenin ne kadar süreceğini yazmasını istedi. Bunu, müfredata koymayı planladıkları bir yönteme uyarak yaptı: bir gruptan bilgi almanın doğru yolu açık bir tartışmayla başlamak değil, herkesin yargısını gizlice toplamaktır. Bu yöntem, gruptaki bilgiyi açık tartışmadan daha iyi kullanır. Tahminler iki yıl civarında toplanmıştı; en düşük bir buçuk, en yüksek iki buçuk yıldı.",
+   "noktalar": [
+    "Lise müfredatı ve ders kitabı projesi",
+    "Ekipte müfredat uzmanı Seymour Fox vardı",
+    "Grup bilgisi: önce herkesin tahmini gizlice toplanır",
+    "Tahminler: 1,5–2,5 yıl, ortalama ~2 yıl"
+   ]
+  },
+  {
+   "baslik": "Seymour'un ikinci cevabı: %40 başarısızlık, 7–10 yıl",
+   "metin": "Sonra Kahneman, Seymour'a sıfırdan müfredat geliştiren benzer ekipler düşünüp düşünemeyeceğini sordu; “yeni matematik” gibi pedagojik yeniliklerin yaygın olduğu bir dönemdi ve Seymour pek çoğunu biliyordu. O ekipleri, bizim kadar ilerledikleri noktada düşünmesini ve o noktadan sonra işi bitirmenin ne kadar sürdüğünü sordu. Seymour sustu; sonunda kendi cevabından utanmış gibi, aynı aşamadaki ekiplerin hepsinin işi bitiremediğini, önemli bir kısmının başarısız olduğunu söyledi. Oranı yaklaşık %40 tahmin etti. Bitirenlerin hiçbirinin yedi yıldan kısa sürede bitirdiğini, hiçbirinin de on yıldan uzun sürdüğünü hatırlamıyordu. Kahneman son bir umutla ekiplerini diğerleriyle kıyaslamasını istedi; Seymour fazla tereddüt etmeden “Ortalamanın altındayız ama çok değil” dedi. Bu herkes için, Seymour dahil, tam bir sürprizdi: ilk tahmini grubun iyimser uzlaşmasının içindeydi. Kahneman sorana kadar, diğer ekiplerin geçmişine dair bilgisi ile kendi projelerinin geleceğine dair tahmini arasında zihninde hiçbir bağlantı yoktu.",
+   "noktalar": [
+    "Benzer ekiplerin ~%40'ı bitiremedi",
+    "Bitirenler 7–10 yıl sürdü",
+    "“Ortalamanın altındayız ama çok değil”",
+    "Seymour bilgiye sahipti ama kendi tahmininde kullanmadı"
+   ]
+  },
+  {
+   "baslik": "Bırakmaları gerekirdi: sonuç ve üç ders",
+   "metin": "Hepsi en az yedi yıl ve %40 başarısızlık ihtimalinin, birkaç dakika önce kâğıda yazdıkları rakamlardan daha makul bir tahmin olduğunu “biliyordu”; ama bildiklerini kabul etmediler. Yeni tahmin gerçek dışı geliyordu, çünkü bu kadar yönetilebilir görünen bir projenin neden bu kadar uzun süreceğini hayal edemiyorlardı. Duydukları temel oran bilgisiydi; ondan nedensel bir hikâye çıkarmaları gerekirdi: bu kadar çok ekip başarısız olduysa ve bitirenler bu kadar uzun sürdüyse, müfredat yazmak sandıklarından çok daha zordu. İstatistikler, temel oranlara genellikle davranıldığı gibi not edilip hemen bir kenara kondu. Kahneman'a göre o gün bırakmaları gerekirdi; hiçbiri %40 başarısızlık ihtimali olan bir projeye altı yıl daha yatırım yapmak istemezdi. Birkaç dakikalık isteksiz tartışmadan sonra hiçbir şey olmamış gibi devam ettiler. Kitap sekiz(!) yıl sonra tamamlandı; o zamana kadar Kahneman İsrail'den ayrılmıştı, bakanlığın coşkusu sönmüştü ve kitap hiç kullanılmadı. Kahneman bu deneyimden üç ders çıkardı: iç bakış ile dış bakış arasındaki fark; yaklaşık iki yıllık ilk tahminlerin bir planlama yanılgısı olması; ve projeyi bırakmamaktaki ahmaklık, yani mantıksız sebat (irrational perseverance). Bir seçimle karşılaşınca girişimden değil, rasyonellikten vazgeçtiler.",
+   "noktalar": [
+    "Temel oran not edildi ve bir kenara kondu",
+    "Kitap 8 yıl sonra bitti ve hiç kullanılmadı",
+    "Ders 1: iç bakış vs dış bakış",
+    "Ders 2: planlama yanılgısı (en iyi senaryoya yakın tahmin)",
+    "Ders 3: mantıksız sebat — girişim yerine rasyonellikten vazgeçmek"
+   ]
+  },
+  {
+   "baslik": "İç bakışın cazibesi ve “bilinmeyen bilinmeyenler”",
+   "metin": "Seymour aynı problem hakkında iki yargı vermiş ve çok farklı cevaplara ulaşmıştı. İç bakış (inside view), hepsinin kendiliğinden benimsediği bakıştı: kendi özel koşullarına odaklanıp kendi deneyimlerinde kanıt aradılar. Kabataslak bir planları vardı; kaç bölüm yazacaklarını ve yazdıkları iki bölümün ne kadar sürdüğünü biliyorlardı. Daha temkinlileri hata payı olarak birkaç ay eklemişti. Kahneman'a göre bu tür ekstrapolasyon bir hataydı. Önlerindeki bilgiye göre tahmin yapıyorlardı (WYSIATI); oysa ilk yazılan bölümler muhtemelen diğerlerinden kolaydı ve projeye bağlılıkları o sırada zirvedeydi. Asıl sorun, Donald Rumsfeld'in ünlü deyişiyle “bilinmeyen bilinmeyenleri” hesaba katmamalarıydı. Projeyi bu kadar uzatacak olaylar dizisini o gün öngörmenin yolu yoktu: boşanmalar, hastalıklar, bürokrasiyle koordinasyon krizleri. Bu olaylar yalnızca yazmayı yavaşlatmaz, hiç ilerleme olmayan uzun dönemlere de yol açar. Seymour'un bildiği diğer ekipler için de aynısı geçerliydi; onlar da karşı karşıya oldukları ihtimalleri bilmiyordu. Herhangi bir planın başarısız olması için pek çok yol vardır; çoğu tek başına öngörülemeyecek kadar düşük olasılıklı olsa da büyük bir projede bir şeylerin ters gitme olasılığı yüksektir.",
+   "noktalar": [
+    "İç bakış: kendi koşullarına ve deneyimine odaklanmak",
+    "İlk bölümler kolay, bağlılık zirvede: ekstrapolasyon yanıltır",
+    "Bilinmeyen bilinmeyenler: boşanma, hastalık, bürokrasi",
+    "Bu olaylar ilerlemeyi tamamen durdurabilir",
+    "Her biri düşük olasılıklı ama toplamda bir şeylerin ters gitmesi olası"
+   ]
+  },
+  {
+   "baslik": "Dış bakış, referans sınıfı ve temel tahmin",
+   "metin": "Kahneman'ın ikinci sorusu Seymour'un dikkatini onlardan uzaklaştırıp benzer vakalar sınıfına yöneltti. Seymour bu referans sınıfındaki başarı temel oranını tahmin etti: %40 başarısızlık ve bitirmek için yedi ila on yıl. Gayriresmî taraması bilimsel kanıt standartlarında değildi, ama makul bir temel tahmin (baseline prediction) için yeterli bir dayanaktı: bir vaka hakkında ait olduğu kategori dışında hiçbir şey bilmiyorsan yapacağın tahmin. Temel tahmin, sonraki ayarlamaların çapası olmalıdır. Örneğin hakkında yalnızca New York'ta yaşadığını bildiğin bir kadının boyunu tahmin etmen istenirse, temel tahminin şehirdeki kadınların ortalama boyudur. Sonra oğlunun lise basketbol takımının pivotu olduğunu öğrenirsen tahminini ortalamadan uygun yöne kaydırırsın. Seymour'un ekiplerini diğerleriyle karşılaştırması, sonucun zaten kasvetli olan temel tahminden biraz daha kötü olacağını gösteriyordu. Kahneman, dış bakış tahmininin bu vakadaki çarpıcı isabetinin bir rastlantı olduğunu ve dış bakışın geçerliliğine kanıt sayılmaması gerektiğini vurgular. Dış bakışın lehindeki argüman genel gerekçelere dayanır: referans sınıfı doğru seçilirse dış bakış tahminin hangi aralıkta olması gerektiğini gösterir ve iç bakış tahminlerinin bu aralığa yakın bile olmadığını ortaya koyabilir.",
+   "noktalar": [
+    "Dış bakış: benzer vakalar sınıfının istatistiği",
+    "Temel tahmin: sadece kategori bilinirse yapılacak tahmin",
+    "Temel tahmin çapadır; özel bilgiyle ayarlanır",
+    "New York'taki kadın ve basketbolcu oğul örneği",
+    "Doğru referans sınıfı “doğru aralığı” gösterir"
+   ]
+  },
+  {
+   "baslik": "Neden dış bakışı kullanmayız? “Her dava benzersizdir”",
+   "metin": "Bir psikolog için Seymour'un iki yargısı arasındaki fark çarpıcıdır. Uygun bir referans sınıfının istatistiklerini tahmin etmek için gereken her bilgi kafasındaydı, ama ilk tahminine bu bilgiyi hiç kullanmadan vardı. İç bakışla yaptığı tahmin, aklına hiç gelmemiş olan temel tahminden yapılmış bir ayarlama değildi; çabalarının özel koşullarına dayanıyordu. Tom W deneyindeki katılımcılar gibi, ilgili temel oranı biliyor ama uygulamayı düşünmüyordu. Diğerlerinin dış bakışa erişimi yoktu; ama tahmin yapmak için diğer ekipler hakkında bilgiye ihtiyaç duyduklarını da hissetmediler. Kahneman'ın dış bakış istemesi, kendisi dahil herkesi şaşırttı. Bu yaygın bir kalıptır: bir vaka hakkında bilgisi olanlar, vakanın ait olduğu sınıfın istatistiklerini bilme ihtiyacını nadiren hisseder. Sonunda dış bakışla karşılaştıklarında onu topluca görmezden geldiler. Bu, psikoloji öğretmenin beyhudeliğini düşündüren deneye benzer: Nisbett ve Borgida'nın öğrencileri, hakkında biraz bilgi sahibi oldukları bireyler için tahmin yaparken az önce öğrendikleri genel sonuçları tamamen ihmal etti. “Solgun” (pallid) istatistiksel bilgi, kişisel izlenimlerle çatıştığında rutin olarak atılır; iç bakışla yarışta dış bakışın şansı yoktur. İç bakışa duyulan tercih bazen ahlaki bir ton taşır. Kahneman, seçkin bir avukat olan kuzenine bir referans sınıfı sorusu sordu: “Bu tür davalarda davalının kazanma olasılığı nedir?” Kuzeninin sert cevabı “Her dava benzersizdir” oldu ve bakışından soruyu uygunsuz ve yüzeysel bulduğu anlaşılıyordu. Vakaların benzersizliğine gururla vurgu yapmak tıpta da yaygındır, oysa kanıta dayalı tıptaki son gelişmeler ters yönü gösterir. Tıbbi istatistikler ve temel tahminler hasta–doktor konuşmalarında giderek daha sık yer alıyor. Ama tıp mesleğinde dış bakışa karşı süren kararsızlık, istatistik ve kontrol listeleriyle yönlendirilen prosedürlerin kişisel olmamasına dair kaygılarla ifade ediliyor.",
+   "noktalar": [
+    "Seymour bilgiye sahipti ama kullanmadı (Tom W gibi)",
+    "Vakayı bilen, sınıf istatistiğine ihtiyaç duymaz",
+    "“Solgun” istatistik, kişisel izlenime yenilir",
+    "İç bakışla yarışta dış bakışın şansı yoktur",
+    "Avukat kuzen: “Her dava benzersizdir”",
+    "İtiraz: istatistik ve kontrol listesi “kişisel değil”"
+   ]
+  },
+  {
+   "baslik": "Planlama yanılgısı (planning fallacy) ve korkunç örnekler",
+   "metin": "Kahneman ve Amos, planlama yanılgısı terimini iki özelliği olan plan ve tahminler için ortaya attı: gerçekçi olmayacak kadar en iyi senaryoya yakındırlar ve benzer vakaların istatistiklerine bakılarak iyileştirilebilirler. Örnekler bitmek bilmez. Temmuz 1997'de Edinburgh'daki yeni İskoç Parlamentosu binasının maliyeti 40 milyon sterline kadar tahmin edildi. Haziran 1999'da bütçe 109 milyon, Nisan 2000'de konulan “maliyet tavanı” 195 milyon, Kasım 2001'de istenen “nihai maliyet” 241 milyon sterlindi. Bu rakam 2002'de iki kez yükselip yılı 294,6 milyonla kapattı, 2003'te üç kez daha artıp Haziran'da 375,8 milyona ulaştı; bina 2004'te yaklaşık 431 milyon sterline tamamlandı. 2005'te yapılan bir çalışma, 1969–1998 arasında dünyada üstlenilen raylı sistem projelerini inceledi: vakaların %90'ından fazlasında yolcu sayısı abartılmıştı. Bu açıklar geniş biçimde duyurulmasına rağmen otuz yılda tahminler düzelmedi; planlamacılar yolcu sayısını ortalama %106 abarttı, ortalama maliyet aşımı %45'ti. 2002'de mutfaklarını yenileyen Amerikalı ev sahipleri ortalama 18.658 dolar beklemiş, ortalama 38.769 dolar ödemişti.",
+   "noktalar": [
+    "Tanım: en iyi senaryoya fazla yakın + benzer vakalara bakılarak iyileştirilebilir",
+    "İskoç Parlamentosu: £40 milyon → ~£431 milyon",
+    "Raylı sistemler: %90+ projede yolcu abartıldı; ort. %106 fazla",
+    "Raylı sistemler: ortalama %45 maliyet aşımı, 30 yılda düzelme yok",
+    "Mutfak yenileme: 18.658 $ beklenti → 38.769 $ gerçek"
+   ]
+  },
+  {
+   "baslik": "Aşımın diğer nedenleri: büyüyen istekler ve masum olmayan bütçeler",
+   "metin": "Aşımların tek nedeni planlamacıların iyimserliği değildir. Mutfak yenilemesi ve silah sistemi müteahhitleri, kârlarının çoğunu özgün plana yapılan eklemelerden elde ettiklerini rahatça kabul eder (müşterilerine değil elbette). Bu durumlardaki tahmin hataları, müşterilerin isteklerinin zamanla ne kadar büyüyeceğini hayal edememesini yansıtır; sonunda gerçekçi bir plan yapıp ona bağlı kalsalar ödeyeceklerinden çok daha fazlasını öderler. İlk bütçedeki hatalar her zaman masum da değildir. Gerçekçi olmayan planların yazarları çoğu zaman planı onaylatma arzusuyla hareket eder; projelerin yalnızca maliyet ya da süre aşımı yüzünden yarım bırakılmasının nadir olduğunu bilmek de buna destek olur. Bu gibi durumlarda planlama yanılgısından kaçınma sorumluluğunun büyük kısmı planı onaylayan karar vericilerdedir. Dış bakış ihtiyacını fark etmezlerse planlama yanılgısını onlar işlemiş olur.",
+   "noktalar": [
+    "Müteahhitler kârı eklemelerden yapar",
+    "Müşteri, isteklerinin büyüyeceğini hayal edemez",
+    "Bazı iyimser bütçeler onay almak için bilerek yapılır",
+    "Projeler aşım yüzünden nadiren yarım bırakılır",
+    "Sorumluluk planı onaylayan karar vericidedir"
+   ]
+  },
+  {
+   "baslik": "Çözüm: referans sınıfı tahmini (Flyvbjerg) ve bütçe rezervi",
+   "metin": "Teşhis ve tedavi o cuma öğleden sonradan beri değişmedi, ama uygulama çok yol aldı. Oxford'daki Danimarkalı planlama uzmanı Bent Flyvbjerg'e göre, dağılım bilgisini hafife alma ya da görmezden gelme eğilimi belki de tahmin hatalarının ana kaynağıdır; planlamacılar tahmin problemini mevcut tüm dağılım bilgisini kullanmayı kolaylaştıracak şekilde çerçevelemelidir. Benzer girişimlerden bu dağılım bilgisini kullanmak “dış bakış” almaktır ve planlama yanılgısının ilacıdır. Tedavinin teknik adı artık referans sınıfı tahminidir (reference class forecasting). Flyvbjerg bunu birçok ülkede ulaşım projelerine uyguladı; yüzlerce projenin plan ve sonuçlarını içeren büyük bir veri tabanı, olası maliyet ve süre aşımlarına dair istatistik sağlar. Yöntem üç adımdır: uygun bir referans sınıfı belirle (mutfak yenilemeleri, büyük demiryolu projeleri vb.); referans sınıfının istatistiklerini edin (demiryolunun kilometre başına maliyeti ya da bütçenin yüzde kaç aşıldığı gibi) ve bunlarla temel tahmin üret; bu projede iyimser yanlılığın diğerlerinden daha fazla ya da daha az olmasını bekletecek özel nedenler varsa, vakaya özgü bilgiyle temel tahmini ayarla. Flyvbjerg'in analizleri, kamu projelerini sipariş eden otoritelere benzer projelerdeki aşım istatistiklerini sunarak yol göstermeyi amaçlar. Karar vericilerin bir öneriyi onaylamadan önce maliyet ve faydalarının gerçekçi bir değerlendirmesine ihtiyacı vardır. Aşımlara karşı ayıracakları bütçe rezervini de tahmin etmek isteyebilirler; ama bu önlemler çoğu zaman kendini gerçekleştiren kehanete dönüşür. Bir yetkilinin Flyvbjerg'e söylediği gibi: “Bütçe rezervi müteahhitler için aslanlar için çiğ et gibidir; onu yiyip bitirirler.” Organizasyonlar, kaynak için yarışan yöneticilerin aşırı iyimser planlar sunma eğilimini kontrol etme zorluğuyla karşı karşıyadır. İyi yönetilen bir organizasyon, planlamacıları kusursuz uygulama için ödüllendirir; zorlukları öngörememeleri için ve öngöremeyecekleri zorluklara, yani bilinmeyen bilinmeyenlere, pay bırakmamaları için cezalandırır.",
+   "noktalar": [
+    "Adım 1: uygun referans sınıfını belirle",
+    "Adım 2: sınıfın istatistiğiyle temel tahmin üret",
+    "Adım 3: vakaya özgü bilgiyle ayarla",
+    "“Rezerv, müteahhit için aslana çiğ et gibidir”",
+    "İyi organizasyon: kusursuz uygulamayı ödüllendir",
+    "Bilinmeyen bilinmeyenlere pay bırakmamayı da cezalandır"
+   ]
+  },
+  {
+   "baslik": "Kararlar ve hatalar: iyimserlik risk almanın kaynağı",
+   "metin": "Kahneman, planlama yanılgısını ilk kez Amos'la raporladıktan yaklaşık on beş yıl sonra konuya Dan Lovallo ile döndü. Birlikte, iyimser yanlılığın risk almanın önemli bir kaynağı olduğu bir karar verme teorisi çizdiler. Ekonominin standart rasyonel modelinde insanlar oranlar lehlerine olduğu için risk alır: başarı olasılığı yeterli olduğu için pahalı bir başarısızlık olasılığını kabul ederler. Kahneman ve Lovallo alternatif bir fikir önerdi. Riskli projelerin sonuçlarını tahmin ederken yöneticiler kolayca planlama yanılgısının kurbanı olur. Bu durumda kazançların, kayıpların ve olasılıkların rasyonel tartımına değil, sanrılı iyimserliğe dayanarak karar verirler. Faydaları abartıp maliyetleri küçümser, hata ve yanlış hesap olasılığını göz ardı ederek başarı senaryoları kurarlar. Sonuçta bütçe ve süre içinde kalması, beklenen getiriyi sağlaması, hatta tamamlanması bile olası olmayan girişimlerin peşine düşerler. Bu bakışla insanlar çoğu zaman (her zaman değil) riskli projeleri, karşılaştıkları ihtimaller konusunda aşırı iyimser oldukları için üstlenir; Kahneman'a göre bu, insanların neden dava açtığını, neden savaş başlattığını ve neden küçük işletme kurduğunu açıklamaya katkıda bulunabilir.",
+   "noktalar": [
+    "Standart model: oranlar lehte olduğu için risk alınır",
+    "Kahneman–Lovallo: risk çoğu zaman iyimserlikten alınır",
+    "Faydalar abartılır, maliyetler küçümsenir",
+    "Sonuç: bütçe, süre ve getiri hedefini tutturmayan projeler",
+    "Dava, savaş ve küçük işletmeyi açıklamaya katkı"
+   ]
+  },
+  {
+   "baslik": "Sınavı geçememek: batık maliyet ve uyuşukluk",
+   "metin": "Kahneman uzun yıllar bu hikâyenin asıl dersinin arkadaşı Seymour hakkında öğrendiği şey olduğunu düşündü; anlatısında zeki soru soran ve keskin psikolog rolündeydi. Ancak yakın zamanda aslında baş ahmak ve beceriksiz lider rollerini oynadığını fark etti. Proje onun girişimiydi; mantıklı olmasını ve büyük sorunların ekipçe tartışılmasını sağlamak onun sorumluluğuydu, ama bu sınavı geçemedi. Sorunu artık planlama yanılgısı değildi; Seymour'un istatistik özetini duyar duymaz bundan kurtulmuştu. Üstelense ilk tahminlerin saçma derecede iyimser olduğunu, daha da üstelense yanlış öncüllerle başladıklarını ve en azından yenilgiyi kabul edip evlerine dönme seçeneğini ciddiye almaları gerektiğini kabul ederdi. Ama kimse üstelemedi; tartışma olmadı ve ne kadar süreceğine dair açık bir tahmin yapmadan devam etmeye zımnen karar verdiler. Baştan makul bir temel tahminleri olsaydı işe girişmezlerdi; ama çoktan büyük emek yatırmışlardı. Bu, kitabın sonraki kısmında ele alınacak batık maliyet yanılgısının (sunk-cost fallacy) bir örneğiydi. Vazgeçmek, özellikle Kahneman için utandırıcı olurdu ve hemen bırakmak için acil bir neden de yoktu. Krizde yön değiştirmek daha kolaydır, ama bu bir kriz değil, tanımadıkları insanlara dair yeni olgulardı; dış bakışı görmezden gelmek, kendi çabalarındaki kötü haberi görmezden gelmekten çok daha kolaydı. Durumlarını en iyi bir tür uyuşukluk (lethargy), olanlar hakkında düşünmeye isteksizlik olarak tanımlar. Rasyonellik öğretmeye adanmış bir ekip için özellikle rahatsız edici biçimde, sonrasında hiç rasyonel planlama yapmadılar. Kahneman bugün daha akıllı olduğunu ve dış bakışı arama alışkanlığı edindiğini umuyor; ama bunun hiçbir zaman doğal gelmeyeceğini de ekliyor.",
+   "noktalar": [
+    "Kahneman kendini sonradan “baş ahmak” olarak görür",
+    "Planlama yanılgısından kurtuldu ama tartışma açmadı",
+    "Batık maliyet yanılgısı: emek yatırıldığı için devam etmek",
+    "Krizde yön değiştirmek kolay; yavaş kötü haberde değil",
+    "Uyuşukluk: olanlar hakkında düşünmeye isteksizlik"
+   ]
+  },
+  {
+   "baslik": "Günlük dilde dış bakış (Speaking of the Outside View)",
+   "metin": "Bölüm sonundaki cümleler dış bakışı gündelik konuşmaya taşır. İç bakış alan biri kendi vakasını unutup başka vakalarda ne olduğuna bakmalıdır. En iyi senaryoyu varsayan biri planlama yanılgısının kurbanıdır; planın başarısız olması için çok fazla farklı yol vardır ve hepsini öngöremez. Bir hukuk davasını konuşurken şöyle sorulabilir: Bu dava hakkında hiçbir şey bilmeseydin, sadece bir bireyin bir cerraha karşı açtığı bir hatalı tedavi davası olduğunu bilseydin temel tahminin ne olurdu? Bu tür davaların kaçı mahkemede kazanılır, kaçı uzlaşmayla biter, tutarlar ne kadardır? Görüştüğümüz dava benzerlerinden güçlü mü zayıf mı? Son olarak: başarısızlığı kabul etmek istemediğimiz için ek yatırım yapıyorsak, bu bir batık maliyet yanılgısıdır.",
+   "noktalar": [
+    "“İç bakış alıyor; kendi vakasını unutup diğer vakalara bakmalı.”",
+    "“En iyi senaryoyu varsayıyor; planın başarısız olmasının çok yolu var.”",
+    "“Sadece ‘cerraha karşı hatalı tedavi davası’ olduğunu bilseydin temel tahminin ne olurdu?”",
+    "“Başarısızlığı kabul etmemek için ek yatırım yapıyoruz: batık maliyet yanılgısı.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir projeye süre ya da bütçe biçmeden önce sor: “Benzer projeler genelde ne kadar sürdü, yüzde kaçı bitti?”",
+  "Önce referans sınıfının ortalamasını (temel tahmin) yaz, sonra kendi projenin özelliklerine göre bu rakamı ayarla.",
+  "Ekipten tahmin isterken önce herkesin rakamını gizlice topla, sonra tartış; açık tartışma ilk konuşanın etrafında birleşir.",
+  "İlk bölümlerin ya da ilk ayların hızını tüm projeye yayma; ilk aşamalar genelde kolaydır ve motivasyon zirvededir.",
+  "Planına hastalık, ekipten ayrılma, bürokratik gecikme gibi “bilinmeyen bilinmeyenler” için açık bir pay ekle.",
+  "Mutfak yenilemesi gibi işlerde isteklerinin zamanla büyüyeceğini baştan kabul et ve kapsamı yazılı olarak sabitle.",
+  "Bir öneriyi onaylayan sensen, sunulan planı benzer projelerin aşım istatistikleriyle karşılaştırmak senin sorumluluğun.",
+  "“Her vaka benzersizdir” itirazını duyduğunda bile önce benzer vakaların temel oranını sor.",
+  "Yeni ve kötü bir bilgi geldiğinde projeye devam etme kararını açıkça yeniden ver; sessizce devam etmek mantıksız sebattır.",
+  "Sırf çok emek ve para harcandığı için devam etme; batık maliyet geleceğe dair kararı belirlememeli.",
+  "Yatırım ya da girişim fikrinde iyimser bir senaryo kurduğunda, aynı tür girişimlerin gerçek başarı oranına bak.",
+  "Ekipte planları değerlendirirken sadece hedefe ulaşmayı değil, zorlukları öngörmeyi ve öngörülemeyenlere pay bırakmayı da ödüllendir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Ekibin yeni bir yazılım ürününü 6 ayda bitirebileceğini düşünüyor; ilk iki modül çok hızlı yazıldı. Şirketin geçmişindeki benzer projelerin çoğu ise 12–18 ay sürmüş.",
+   "soru": "Kahneman'ın önerisine göre tahmini nasıl yapmalısın?",
+   "secenekler": [
+    "İlk iki modülün hızını tüm projeye uygulamak",
+    "Ekibin bu sefer daha deneyimli olduğunu varsayıp 6 ayı korumak",
+    "12–18 aylık temel tahminden başlayıp projeye özgü bilgiyle ayarlamak",
+    "Tahmin yapmadan başlayıp ilerledikçe görmek"
+   ],
+   "aciklama": "Referans sınıfı tahmini: önce benzer projelerin istatistiğiyle temel tahmin üret, sonra vakaya özgü bilgiyle ayarla. İlk aşamaların hızı yanıltıcıdır."
+  },
+  {
+   "durum": "Bir toplantıda proje süresini tahmin edeceksiniz. Yönetici ilk sözü alıp “Bence üç ay yeter” diyor ve tartışma bu rakam etrafında dönmeye başlıyor.",
+   "soru": "Bölümde anlatılan yönteme göre bilgiyi nasıl toplamalıydınız?",
+   "secenekler": [
+    "Herkesin tahminini önce gizlice yazıp toplamak",
+    "En kıdemli kişinin tahminini esas almak",
+    "Tahminlerin ortalamasını açık oylamayla bulmak",
+    "Tahmin yapmayı dışarıdan bir danışmana bırakmak"
+   ],
+   "aciklama": "Bir gruptan bilgi almanın doğru yolu açık tartışmayla başlamak değil, herkesin yargısını gizlice toplamaktır; bu, gruptaki bilgiyi daha iyi kullanır."
+  },
+  {
+   "durum": "Mutfağını yenileyeceksin. Usta 20.000 TL'lik bir teklif verdi ve sen de bu rakamı bütçe olarak ayırdın.",
+   "soru": "Bölümdeki bulgulara göre neyi hesaba katmalısın?",
+   "secenekler": [
+    "Ustaların genelde fazladan teklif verdiğini",
+    "Malzeme fiyatlarının hep düşeceğini",
+    "Benzer işlerin bütçeyi ciddi aştığını",
+    "Teklifin her zaman nihai maliyete eşit olduğunu"
+   ],
+   "aciklama": "2002 araştırmasında ev sahipleri ortalama 18.658 dolar bekleyip 38.769 dolar ödedi; müteahhitler kârın çoğunu eklemelerden yapar ve müşteriler isteklerinin büyüyeceğini hayal edemez."
+  },
+  {
+   "durum": "Bir yönetici, projesini onaylatmak için bilerek iyimser bir bütçe sunuyor; projelerin aşım yüzünden nadiren yarıda kesildiğini biliyor.",
+   "soru": "Kahneman'a göre bu durumda planlama yanılgısından kaçınma sorumluluğu kimdedir?",
+   "secenekler": [
+    "Bütçeyi hazırlayan finans ekibinde",
+    "Projeyi yürütecek müteahhitte",
+    "Projeden etkilenecek kullanıcılarda",
+    "Planı onaylayan karar vericide"
+   ],
+   "aciklama": "İlk bütçedeki hatalar her zaman masum değildir; böyle durumlarda en büyük sorumluluk planı onaylayan karar vericilerdedir. Dış bakış ihtiyacını fark etmezlerse planlama yanılgısını onlar işlemiş olur."
+  },
+  {
+   "durum": "İki yıldır süren bir projeye büyük emek harcadınız. Yeni gelen veriler, benzer projelerin çoğunun başarısız olduğunu gösteriyor; ama “Bu kadar emekten sonra bırakmak olmaz” deniyor.",
+   "soru": "Bu düşünce hangi yanılgıya örnektir?",
+   "secenekler": [
+    "Planlama yanılgısı",
+    "Batık maliyet yanılgısı",
+    "Çapalama etkisi",
+    "Erişilebilirlik buluşsalı"
+   ],
+   "aciklama": "Başarısızlığı kabul etmek istemediğimiz ve çok yatırım yaptığımız için devam etmek batık maliyet yanılgısıdır; Kahneman'ın ekibi de aynı nedenle devam etti."
+  },
+  {
+   "durum": "Bir avukat, müvekkilinin davasının kazanma olasılığı sorulduğunda “Her dava benzersizdir, istatistiğe bakılmaz” diyor.",
+   "soru": "Kahneman'ın bakışıyla en iyi yaklaşım nedir?",
+   "secenekler": [
+    "Avukatın deneyimine tamamen güvenmek",
+    "Davanın ayrıntılarını daha uzun dinlemek",
+    "Benzer davaların sonuç istatistiklerini sormak",
+    "Davanın benzersizliğini kabul edip tahmin istememek"
+   ],
+   "aciklama": "Bölüm sonundaki örnekteki gibi önce benzer davaların temel oranını sormalı (kaçı kazanılır, kaçı uzlaşılır, tutarlar ne), sonra bu davanın benzerlerinden güçlü mü zayıf mı olduğuna bakmalı."
+  },
+  {
+   "durum": "Şirketin büyük bir altyapı projesi için bütçeye %30 “beklenmedik giderler rezervi” ekledi. Müteahhitler rezervin varlığını biliyor.",
+   "soru": "Flyvbjerg'e anlatılan deneyime göre ne olabilir?",
+   "secenekler": [
+    "Rezerv kullanılmadan proje erken biter",
+    "Rezerv kendini gerçekleştiren kehanete dönüşüp harcanır",
+    "Müteahhitler maliyetleri düşürmeye çalışır",
+    "Rezerv sayesinde planlama yanılgısı tamamen ortadan kalkar"
+   ],
+   "aciklama": "Bir yetkilinin dediği gibi bütçe rezervi müteahhitler için aslanlar için çiğ et gibidir; onu yiyip bitirirler. Bu tür önlemler sıklıkla kendini gerçekleştiren kehanete dönüşür."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Ekibin ilk tahminleri hangi aralıktaydı?",
+   "secenekler": [
+    "6 ay – 1 yıl",
+    "3 – 5 yıl",
+    "1,5 – 2,5 yıl",
+    "7 – 10 yıl"
+   ],
+   "aciklama": "Tahminler iki yıl civarında toplanmıştı; en düşük 1,5, en yüksek 2,5 yıldı."
+  },
+  {
+   "soru": "Seymour'a göre benzer aşamadaki ekiplerin yaklaşık ne kadarı işi bitiremedi?",
+   "secenekler": [
+    "%10",
+    "%25",
+    "%60",
+    "%40"
+   ],
+   "aciklama": "Yaklaşık %40'ı başarısız oldu; bitirenler de 7–10 yıl sürdü."
+  },
+  {
+   "soru": "Seymour ekiplerini benzerleriyle kıyasladığında ne dedi?",
+   "secenekler": [
+    "“Ortalamanın altındayız ama çok değil”",
+    "“Ortalamanın çok üstündeyiz, merak etme”",
+    "“Tam ortalamadayız diyebilirim”",
+    "“Kıyaslamak mümkün değil, her ekip farklı”"
+   ],
+   "aciklama": "Bu, Seymour dahil herkes için sürprizdi; ilk tahmini grubun iyimser uzlaşmasının içindeydi."
+  },
+  {
+   "soru": "Ders kitabı sonunda ne oldu?",
+   "secenekler": [
+    "İki yılda bitti ve okullarda kullanıldı",
+    "Sekiz yıl sonra bitti ve hiç kullanılmadı",
+    "Hiç bitmedi ve proje iptal edildi",
+    "On iki yıl sonra bitti ve çok satıldı"
+   ],
+   "aciklama": "Kitap sekiz(!) yıl sonra tamamlandı; bakanlığın coşkusu sönmüştü ve kitap hiç kullanılmadı."
+  },
+  {
+   "soru": "Kahneman'ın “mantıksız sebat” (irrational perseverance) ile kastettiği nedir?",
+   "secenekler": [
+    "Zor bir görevde yılmadan ve azimle çalışmaya devam etmek",
+    "Tahminleri sürekli güncellemek",
+    "Girişimden değil rasyonellikten vazgeçmek",
+    "Ekibin moralini yüksek tutmak"
+   ],
+   "aciklama": "Bir seçimle karşılaşınca girişimden değil rasyonellikten vazgeçtiler; projeyi bırakmamak ahmaklıktı."
+  },
+  {
+   "soru": "İç bakışın (inside view) temel özelliği nedir?",
+   "secenekler": [
+    "Benzer vakaların istatistiklerini kullanmak",
+    "Dış uzmanlardan görüş almak",
+    "Rakip projeleri incelemek",
+    "Kendi özel koşullarına ve deneyimine odaklanmak"
+   ],
+   "aciklama": "İç bakışta kişi kendi planına, ilerlemesine ve deneyimine bakarak tahmin yapar."
+  },
+  {
+   "soru": "Kahneman'a göre ilk yazılan bölümlerin hızından ekstrapolasyon yapmak neden hataydı?",
+   "secenekler": [
+    "İlk bölümler kolaydı, bağlılık zirvedeydi",
+    "İlk bölümler aslında en zor bölümlerdi",
+    "Yazarların bir kısmı sonradan değişti",
+    "Bakanlık sonradan daha fazla bölüm istedi"
+   ],
+   "aciklama": "İlk bölümler muhtemelen diğerlerinden kolaydı, projeye bağlılık o sırada zirvedeydi ve bilinmeyen bilinmeyenler hesaba katılmadı."
+  },
+  {
+   "soru": "“Bilinmeyen bilinmeyenler” ifadesi kime aittir?",
+   "secenekler": [
+    "Bent Flyvbjerg",
+    "Donald Rumsfeld",
+    "Dan Lovallo",
+    "Seymour Fox"
+   ],
+   "aciklama": "Donald Rumsfeld'in ünlü deyişidir; kitapta boşanma, hastalık ve bürokrasi krizleri gibi öngörülemeyen olaylar için kullanılır."
+  },
+  {
+   "soru": "Temel tahmin (baseline prediction) nedir?",
+   "secenekler": [
+    "Projenin olabilecek en iyi senaryosu",
+    "Uzmanların görüşlerinin ortalaması",
+    "Sadece kategori bilinirse yapılacak tahmin",
+    "Geçen yılki sonucun aynen tekrarlanması"
+   ],
+   "aciklama": "Bir vaka hakkında ait olduğu kategori dışında hiçbir şey bilmediğinde yapacağın tahmindir; sonraki ayarlamaların çapası olmalıdır."
+  },
+  {
+   "soru": "New York'ta yaşayan kadının boyu örneğinde, oğlunun basketbol takımının pivotu olduğunu öğrenince ne yapılmalı?",
+   "secenekler": [
+    "Temel tahmini tamamen bırakmak",
+    "Şehir ortalamasında ısrar etmek",
+    "Tahmini en uzun boylu kadın düzeyine çıkarmak",
+    "Tahmini ortalamadan uygun yöne kaydırmak"
+   ],
+   "aciklama": "Vakaya özgü bilgi geldiğinde tahmin, temel tahminden uygun yöne doğru ayarlanır."
+  },
+  {
+   "soru": "Kahneman dış bakış tahmininin bu vakadaki çarpıcı isabeti hakkında ne der?",
+   "secenekler": [
+    "Bir rastlantıydı; kanıt sayılmamalı",
+    "Dış bakışın her zaman isabetli olduğunu kanıtlar",
+    "Seymour'un özel yeteneğinden kaynaklandı",
+    "İç bakışın tamamen değersiz olduğunu gösterir"
+   ],
+   "aciklama": "Dış bakışın lehindeki argüman genel gerekçelere dayanır: doğru referans sınıfı doğru aralığı gösterir."
+  },
+  {
+   "soru": "Seymour'un ilk tahmini neden temel tahminden yapılmış bir ayarlama değildi?",
+   "secenekler": [
+    "Temel oranı bilmediği için",
+    "Temel tahmin aklına hiç gelmediği için",
+    "Ekibi kıskandığı için",
+    "Bakanlık farklı bir tarih istediği için"
+   ],
+   "aciklama": "Gereken bilgi kafasındaydı ama kullanmadı; Tom W deneyindeki katılımcılar gibi temel oranı biliyor ama uygulamayı düşünmüyordu."
+  },
+  {
+   "soru": "Kitaba göre “solgun” (pallid) istatistiksel bilgiye ne olur?",
+   "secenekler": [
+    "Kişisel izlenimleri her zaman yener",
+    "Uzmanlar tarafından dikkatle tartılır",
+    "Kişisel izlenimle çatışınca atılır",
+    "Yalnızca akademisyenlerce kullanılır"
+   ],
+   "aciklama": "İç bakışla yarışta dış bakışın şansı yoktur; Nisbett ve Borgida'nın öğrencileri de genel sonuçları tamamen ihmal etmişti."
+  },
+  {
+   "soru": "Kahneman'ın avukat kuzeni referans sınıfı sorusuna ne cevap verdi?",
+   "secenekler": [
+    "“Kazanma şansı yüzde elli”",
+    "“Bunu bir istatistikçiye sor”",
+    "“Bu davayı kesin kazanırız”",
+    "“Her dava benzersizdir”"
+   ],
+   "aciklama": "Cevabına eşlik eden bakış, soruyu uygunsuz ve yüzeysel bulduğunu gösteriyordu; iç bakış tercihi bazen ahlaki ton taşır."
+  },
+  {
+   "soru": "Planlama yanılgısının iki tanımlayıcı özelliği nedir?",
+   "secenekler": [
+    "En iyi senaryoya yakın; benzer vakalarla düzeltilebilir",
+    "Kötümser olmak ve yalnızca uzman görüşüne dayanmak",
+    "Rastgele olmak; hiçbir yöntemle düzeltilememek",
+    "Kısa vadeli olmak; sadece bireylerde görülmek"
+   ],
+   "aciklama": "Plan ve tahminler gerçekçi olmayacak kadar en iyi senaryoya yakındır ve benzer vakaların istatistikleriyle iyileştirilebilir."
+  },
+  {
+   "soru": "İskoç Parlamentosu binasının ilk tahmini ve nihai maliyeti nedir?",
+   "secenekler": [
+    "£40 milyon → £109 milyon",
+    "£40 milyon → yaklaşık £431 milyon",
+    "£109 milyon → £241 milyon",
+    "£195 milyon → £375,8 milyon"
+   ],
+   "aciklama": "1997'de 40 milyon sterline kadar tahmin edilen bina 2004'te yaklaşık 431 milyon sterline tamamlandı."
+  },
+  {
+   "soru": "1969–1998 raylı sistem projeleri çalışmasında planlamacılar yolcu sayısını ortalama ne kadar abarttı?",
+   "secenekler": [
+    "%45",
+    "%25",
+    "%106",
+    "%300"
+   ],
+   "aciklama": "Yolcu sayısı ortalama %106 abartıldı; ortalama maliyet aşımı %45'ti ve otuz yılda tahminler düzelmedi."
+  },
+  {
+   "soru": "2002 mutfak yenileme araştırmasında ev sahipleri ortalama ne bekleyip ne ödedi?",
+   "secenekler": [
+    "10.000 $ bekleyip 12.000 $ ödedi",
+    "25.000 $ bekleyip 30.000 $ ödedi",
+    "38.769 $ bekleyip 18.658 $ ödedi",
+    "18.658 $ bekleyip 38.769 $ ödedi"
+   ],
+   "aciklama": "Ortalama beklenti 18.658 dolar, gerçek ödeme 38.769 dolardı."
+  },
+  {
+   "soru": "Kitaba göre müteahhitler kârlarının çoğunu nereden elde ettiklerini kabul eder?",
+   "secenekler": [
+    "Özgün plana yapılan eklemelerden",
+    "Malzeme alımındaki indirimlerden",
+    "İşçilik maliyetlerinden",
+    "Erken teslim primlerinden"
+   ],
+   "aciklama": "Mutfak ve silah sistemi müteahhitleri kârın çoğunu eklemelerden yapar; müşteriler isteklerinin büyüyeceğini hayal edemez."
+  },
+  {
+   "soru": "Planlama yanılgısının tedavisinin teknik adı nedir?",
+   "secenekler": [
+    "Senaryo analizi",
+    "Referans sınıfı tahmini",
+    "Monte Carlo simülasyonu",
+    "Duyarlılık analizi"
+   ],
+   "aciklama": "Flyvbjerg'in uyguladığı yöntem: referans sınıfı tahmini (reference class forecasting)."
+  },
+  {
+   "soru": "Flyvbjerg'in yönteminde ilk adım nedir?",
+   "secenekler": [
+    "Vakaya özgü bilgiyi ayrıntılı toplamak",
+    "Bütçe rezervini belirlemek",
+    "Uygun bir referans sınıfı belirlemek",
+    "Uzman paneli oluşturmak"
+   ],
+   "aciklama": "Önce referans sınıfı belirlenir, sonra istatistiğiyle temel tahmin üretilir, en son vakaya özgü bilgiyle ayarlanır."
+  },
+  {
+   "soru": "Kitapta bütçe rezervi için hangi benzetme kullanılır?",
+   "secenekler": [
+    "Ateşe dökülen benzin",
+    "Deliğe akan su",
+    "Kasaya konan altın",
+    "Aslanlara atılan çiğ et"
+   ],
+   "aciklama": "“Bütçe rezervi müteahhitler için aslanlar için çiğ et gibidir; onu yiyip bitirirler.”"
+  },
+  {
+   "soru": "Kahneman ve Lovallo'nun teorisine göre insanlar riskli projeleri çoğu zaman neden üstlenir?",
+   "secenekler": [
+    "İhtimaller konusunda aşırı iyimser oldukları için",
+    "Oranlar gerçekten de lehlerine olduğu için",
+    "Çoğunlukla başkalarının parasıyla oynadıkları için",
+    "Kayıptan hiç korkmadıkları için"
+   ],
+   "aciklama": "Standart modelin aksine, sanrılı iyimserlikle faydaları abartıp maliyetleri küçümsedikleri için risk alırlar."
+  },
+  {
+   "soru": "Kahneman yıllar sonra hikâyedeki kendi rolünü nasıl tanımlar?",
+   "secenekler": [
+    "Zeki soru soran psikolog",
+    "Baş ahmak ve beceriksiz lider",
+    "Ekibi kurtaran kahraman",
+    "Tarafsız bir gözlemci"
+   ],
+   "aciklama": "Proje onun girişimiydi ve büyük sorunların tartışılmasını sağlayamadı; bu sınavı geçemedi."
+  },
+  {
+   "soru": "Kahneman ekibin dış bakışı duyduktan sonraki hâlini en iyi nasıl tanımlar?",
+   "secenekler": [
+    "Panik ve telaş",
+    "Öfke ve hayal kırıklığı",
+    "Uyuşukluk (lethargy)",
+    "Coşku ve kararlılık"
+   ],
+   "aciklama": "Olanlar hakkında düşünmeye isteksizlik; krizde yön değiştirmek kolaydır ama bu bir kriz değildi."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Grup tahmini toplamanın doğru yolu",
+   "arka": "Açık tartışmadan önce herkesin yargısını gizlice toplamak."
+  },
+  {
+   "on": "Ders kitabı projesi rakamları",
+   "arka": "İç bakış: ~2 yıl. Dış bakış: %40 başarısızlık, 7–10 yıl. Gerçek: 8 yıl, hiç kullanılmadı."
+  },
+  {
+   "on": "Kahneman'ın üç dersi",
+   "arka": "1) İç bakış vs dış bakış. 2) Planlama yanılgısı. 3) Mantıksız sebat."
+  },
+  {
+   "on": "Mantıksız sebat (irrational perseverance)",
+   "arka": "Seçimle karşılaşınca girişimden değil rasyonellikten vazgeçmek."
+  },
+  {
+   "on": "İç bakış (inside view)",
+   "arka": "Kendi özel koşullarına, planına ve deneyimine bakarak tahmin yapmak."
+  },
+  {
+   "on": "Dış bakış (outside view)",
+   "arka": "Vakanın ait olduğu benzer vakalar sınıfının istatistiğine bakarak tahmin yapmak."
+  },
+  {
+   "on": "Bilinmeyen bilinmeyenler (unknown unknowns)",
+   "arka": "Rumsfeld'in deyişi: boşanma, hastalık, bürokrasi krizi gibi öngörülemeyen gecikmeler."
+  },
+  {
+   "on": "Temel tahmin (baseline prediction)",
+   "arka": "Sadece kategori bilindiğinde yapılacak tahmin; sonraki ayarlamaların çapası."
+  },
+  {
+   "on": "Referans sınıfı doğru seçilirse...",
+   "arka": "Dış bakış tahminin hangi aralıkta olması gerektiğini gösterir; iç bakış bu aralığa yakın bile olmayabilir."
+  },
+  {
+   "on": "Vakayı bilenin tuzağı",
+   "arka": "Bir vaka hakkında bilgisi olan, o vakanın sınıfının istatistiğine ihtiyaç duymaz; dış bakış duyulsa bile atılır."
+  },
+  {
+   "on": "“Her dava benzersizdir”",
+   "arka": "İç bakış tercihinin ahlaki tonlu ifadesi; tıpta da yaygın."
+  },
+  {
+   "on": "Planlama yanılgısı (planning fallacy)",
+   "arka": "En iyi senaryoya fazla yakın, benzer vakaların istatistiğiyle iyileştirilebilecek plan ve tahminler."
+  },
+  {
+   "on": "İskoç Parlamentosu",
+   "arka": "1997'de £40 milyona kadar → 2004'te yaklaşık £431 milyon."
+  },
+  {
+   "on": "Raylı sistem projeleri (1969–1998)",
+   "arka": "%90+ projede yolcu abartıldı; ortalama %106 fazla yolcu, %45 maliyet aşımı."
+  },
+  {
+   "on": "Mutfak yenileme (2002)",
+   "arka": "Ortalama beklenti 18.658 $, gerçek ödeme 38.769 $."
+  },
+  {
+   "on": "Masum olmayan bütçeler",
+   "arka": "Onay almak için bilerek iyimser yapılır; sorumluluk planı onaylayandadır."
+  },
+  {
+   "on": "Referans sınıfı tahmininin 3 adımı",
+   "arka": "1) Referans sınıfını seç. 2) İstatistikle temel tahmin üret. 3) Vakaya özgü bilgiyle ayarla."
+  },
+  {
+   "on": "Bütçe rezervi",
+   "arka": "“Müteahhitler için aslana çiğ et gibidir”; kendini gerçekleştiren kehanete dönüşebilir."
+  },
+  {
+   "on": "İyi yönetilen organizasyon",
+   "arka": "Kusursuz uygulamayı ödüllendirir; zorlukları ve bilinmeyen bilinmeyenleri hesaba katmamayı cezalandırır."
+  },
+  {
+   "on": "Kahneman–Lovallo teorisi",
+   "arka": "İnsanlar riskli projeleri çoğu zaman oranlar lehte olduğu için değil, aşırı iyimser oldukları için üstlenir."
+  },
+  {
+   "on": "Batık maliyet yanılgısı (sunk-cost fallacy)",
+   "arka": "Çok yatırım yapıldığı ve başarısızlığı kabul etmek istenmediği için devam etmek."
+  },
+  {
+   "on": "Uyuşukluk (lethargy)",
+   "arka": "Olanlar hakkında düşünmeye isteksizlik; dış bakışı görmezden gelmek, kendi kötü haberini görmezden gelmekten kolaydır."
+  }
+ ],
+ "gorsel_sorular": []
+}

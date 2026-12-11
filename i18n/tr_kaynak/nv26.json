@@ -1,0 +1,585 @@
+{
+ "id": "nv26",
+ "kitap": "voss",
+ "bolum": "Bölüm 9 — Sıkı Pazarlık (Bargain Hard)",
+ "baslik": "Müzakereci Tipleri ve İlk Yumruğu Karşılamak",
+ "alt": "Analist, Uzlaşmacı, Atılgan; “Ben normalim” paradoksu ve aşırı çapaya dayanmak",
+ "ozet": "Voss'un kırmızı 4Runner'ı 36.000 yerine 30.000 dolara alışıyla açılan bu bölüm, pazarlığın psikolojik akıntılarını anlatır. Bu modülde üç müzakereci tipini (Analist, Uzlaşmacı, Atılgan), her birinin zaman ve sessizliği nasıl yorumladığını, “Ben normalim” paradoksunu, Kara Kuğu kuralını ve karşı tarafın aşırı çapasını, yani ilk yumruğu nasıl karşılayacağını öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Salsa Red Pearl 4Runner: 36.000'den 30.000'e",
+   "metin": "Voss, “Salsa Red Pearl” renkli bir Toyota 4Runner'a âşık olmuştu ve Washington bölgesinde o renkten tek bir bayide vardı. Aç karnına markete gitmek gibi bir durumdu; oturup kendini toparladı ve strateji kurdu. Güneşli bir cuma öğleden sonrası bayiye gitti; satıcı Stan liste fiyatını söyledi: 36.000 dolar. Voss anlayışla başını salladı; yazara göre pazarlığa başlamanın anahtarı karşı tarafı olabildiğince nazik biçimde hafifçe sarsmaktır. “30.000 ödeyebilirim, hepsi peşin, bugün çek yazarım. Üzgünüm, korkarım daha fazlasını ödeyemem” dedi. Stan liste fiyatını hatırlatınca saygıyla sordu: “Bunu nasıl yapabilirim?” Stan finansmanla bir şeyler bulabileceklerini söyledi; Voss aracın ne kadar güzel olduğunu, teklifinden fazla ettiğini, bunun çok utandırıcı olduğunu ama o fiyatı ödeyemeyeceğini söyledi. Stan uzun süre arkaya gitti ve 34.000 ile döndü. Voss: “Vay, teklifiniz çok cömert ve bu hayalimdeki araba. Keşke yapabilsem. Çok utanç verici. Yapamam.” Sessizlik oldu, Voss yemi yutmadı. Stan bir kez daha gitti ve üstünde gülen yüzlerle “KAZANDINIZ” yazan bir kâğıtla 32.500 getirdi. Voss teşekkür etti, cömert olduklarını, aracın daha fazla ettiğini söyleyip yine yapamayacağını belirtti. Bir dakika sonra Stan döndü: “Yapabiliriz.” İki gün sonra Voss aracı 30.000 dolara aldı. Önemli bir not: açıkça reddetmeyen her cevap, avantajın sende olduğu anlamına gelir.",
+   "noktalar": [
+    "Liste fiyatı 36.000; Voss'un peşin teklifi 30.000",
+    "Nazikçe sars: “Üzgünüm, korkarım daha fazlasını ödeyemem”",
+    "“Bunu nasıl yapabilirim?” ve “cömert” vurgulu “hayır”lar",
+    "34.000 → 32.500 (“KAZANDINIZ” kâğıdı) → 30.000",
+    "Sessizliğe dayan, yemi yutma",
+    "Açık ret olmayan her cevap avantajın sende olduğunu gösterir"
+   ]
+  },
+  {
+   "baslik": "Pazarlık anı: nakit çatışması ve psikolojik akıntılar",
+   "metin": "Çoğu müzakere, iki kişi arasındaki gevşek ve resmî olmayan etkileşimin çatışmaya ve meşhur “işin özüne” (brass tacks) döndüğü kaçınılmaz bir noktaya gelir. Aynalayıp etiketleyerek bir yakınlık kurmuş, suçlama denetimiyle duygusal engelleri temizlemiş, çıkarları özetleyip bir “Bu doğru” almışsındır; şimdi pazarlık zamanıdır. Bu “nakit çatışması”, çoğu insanı soğuk terlere boğan bir teklif ve karşı teklif dansıdır. Onu gereksiz bir kötülük olarak görüyorsan, onu kucaklamayı öğrenenler seni sık sık alt eder. Pazarlık, müzakerenin en çok kaygı ve odaksız saldırganlık üreten, bu yüzden en sık bozulan bölümüdür; en iyi planı olan pek çok kişi fiyat konuşma anında geri çekilir. Voss'a göre pazarlık roket bilimi değildir ama basit sezgi ya da matematik de değildir. İyi pazarlık için varsayımlarından sıyrılmalı ve masada hayati rol oynayan ince psikolojik stratejileri tanımalısın; usta pazarlıkçılar açılış teklifleri ve karşı tekliflerden fazlasını, yüzeyin altındaki psikolojik akıntıları görür.",
+   "noktalar": [
+    "Yakınlık, suçlama denetimi ve “Bu doğru”dan sonra pazarlık gelir",
+    "Nakit çatışması çoğu insanı terletir",
+    "Pazarlık müzakerenin en sık bozulan bölümüdür",
+    "Ne roket bilimi ne de basit sezgi ya da matematik",
+    "Usta pazarlıkçı yüzeyin altındaki psikolojik akıntıları görür"
+   ]
+  },
+  {
+   "baslik": "Hangi tiptesin? Keenon'un bir saatlik aynası",
+   "metin": "Voss teknesinde çalışanı Keenon'a performans değerlendirmesi yaparken “Yaptığımızı ‘dip akıntısını ortaya çıkarmak’ olarak tanımlıyorum” dedi. Keenon “Dip akıntısını ortaya çıkarmak” diye karşılık verdi; Voss anlatmaya devam etti, Keenon yine son sözlerini tekrarladı. Kırk beş dakika sonra Voss'un oğlu Brandon kahkahayla güldü: “Baba, görmüyor musun? Keenon neredeyse bir saattir seni aynalıyor!” Keenon, Voss gibi atılgan kişilerde en etkili çalışan aracı, aynayı kullanmıştı. Kişisel müzakere tarzın ve karşı tarafınki; çocukluk, okul, aile, kültür ve sayısız etkenle şekillenir. Onu tanıdığında güçlü ve zayıf yanlarını görüp zihniyetini ve stratejini buna göre ayarlayabilirsin. Brandon'ın öncülük ettiği çalışmayla Voss'un ekibi, devasa arketip literatürünü saha deneyimleri ve öğrenci vakalarıyla birleştirip üç geniş kategoriye indirdi: Uzlaşmacılar (Accommodators), Atılganlar (Assertive) ve veriyi seven Analistler (Analysts). Hollywood atılgan tarzın gerektiğini düşündürse de her tarz etkili olabilir ve gerçek etkinlik için üçünün de öğelerine ihtiyacın var. İki büyük ABD şehrindeki avukat-müzakerecileri inceleyen bir çalışmada avukatların yüzde 65'i işbirlikçi, yalnızca yüzde 24'ü gerçekten atılgan tarz kullanıyordu; etkili bulunanların yüzde 75'inden fazlası işbirlikçi tipten, yalnızca yüzde 12'si atılgandı. Tarzın bir deli gömleği değildir: iyi olmak için masada kendin olmayı öğrenmeli, harika olmak için güçlü yanlarının yerine koymadan onlara eklemelisin.",
+   "noktalar": [
+    "Keenon 45 dakika boyunca Voss'u aynaladı",
+    "Tarz; çocukluk, okul, aile ve kültürle şekillenir",
+    "Üç tip: Analist, Uzlaşmacı, Atılgan",
+    "Avukat çalışması: yüzde 65 işbirlikçi, yüzde 24 atılgan",
+    "Etkililerin yüzde 75'ten fazlası işbirlikçi, yüzde 12'si atılgan",
+    "İyi olmak için kendin ol; harika olmak için güçlerine ekle"
+   ]
+  },
+  {
+   "baslik": "Analist (Analyst)",
+   "metin": "Analistler metodik ve titizdir; acele etmezler. Kapsamlı ve sistematik biçimde en iyi sonuca doğru çalıştıkları sürece zamanın pek önemi olmadığına inanırlar. Benlik algıları hata yapmamaya bağlıdır; sloganları: “Doğrusunu yapmak ne kadar sürerse.” Klasik analistler kendi başlarına çalışmayı sever ve hedeflerinden nadiren saparlar. Nadiren duygu gösterir, 3. Bölüm'deki gece FM DJ sesine yakın, yavaş ve düşen tonlu bir sesle konuşurlar; ama bu ses çoğu zaman yatıştırıcı değil mesafeli ve soğuktur, farkında olmadan insanları iter. Hazırlıkta hiçbir ayrıntıyı kaçırmamakla gurur duyarlar; masada on beş dakikada öğrenebilecekleri bir bilgi için sürprizle karşılaşmamak adına iki hafta araştırırlar. Sürprizden nefret ederler. Karşılıklılığa aşırı duyarlıdırlar: sana bir parça verirler ama belli bir sürede karşılık almazlarsa güvenlerini kaybedip kopabilirler. Seninle konuşmaları bile onlar için bir tavizdir. Senin tavizlerini de götürüp değerlendirecekleri yeni bir bilgi olarak görürler; anında karşı teklif bekleme. Doğaları gereği şüphecidirler; başta çok soru sormak kötü fikirdir. Onlarla mutlaka hazırlıklı ol, net verilerle konuş, doğaçlama yapma, karşı çıkarken veri karşılaştırmasına ve olgulara odaklan, sorunları erken bildir, sürprizden kaçın. Sessizlik onlar için düşünme fırsatıdır. Özürlerin değeri azdır, çünkü müzakereyi ve seninle ilişkiyi ayrı şeyler olarak görürler. Etiketlere o anda iyi tepki verirler; kalibre sorulara ya da cevabı “evet” olan kapalı sorulara hızlı cevap vermezler, birkaç güne ihtiyaç duyabilirler. Sen bir analistsen en önemli veri kaynağın olan karşı taraftan kopmaktan endişe et; yapabileceğin en büyük şey konuşurken gülümsemektir.",
+   "noktalar": [
+    "Metodik, titiz, acelesiz: “Doğrusunu yapmak ne kadar sürerse”",
+    "Sürprizden nefret eder, çok hazırlanır",
+    "Karşılıklılığa aşırı duyarlı; karşılık gelmezse kopar",
+    "Onlarla: net veri, doğaçlama yok, sorunları erken bildir",
+    "Sessizlik = düşünme; özürlerin değeri az, etiketler işe yarar",
+    "Analistsen: konuşurken gülümse"
+   ]
+  },
+  {
+   "baslik": "Uzlaşmacı (Accommodator)",
+   "metin": "Bu tip için en önemli şey ilişki kurmaya harcanan zamandır. Serbest ve kesintisiz bir bilgi alışverişi olduğu sürece zamanın iyi harcandığını düşünürler; iletişim kurdukları sürece mutludurlar. Hedefleri karşı tarafla harika ilişki içinde olmaktır ve kazan-kazanı severler. Üç tip arasında hiçbir şey başarmadan harika bir yakınlık kurmaya en yatkın olanlardır. Anlaşamasalar bile karşı tarafla arkadaş kalmak isterler; konuşması çok kolay, son derece dost canlısı ve hoş seslidirler. Karşı tarafı yatıştırmak ya da razı etmek için taviz verir ve karşılık umarlar. Karşındaki sosyal, barış yanlısı, iyimser, dikkati kolay dağılan ve zamanı kötü yöneten biriyse muhtemelen uzlaşmacıdır. Onlarla sosyal ve dost canlısı ol; fikirlerini anlatmalarını dinle ve konuşmalarını eyleme dönüştürmek için özellikle uygulamaya odaklı kalibre sorular kullan. Karşılıklılık döngüsünü ilk başlatan onlar olduğu için verebileceklerinden fazlasını vermeyi kabul etmiş olabilirler. Hazırlıkları zayıf kalabilir, çünkü masanın arkasındaki insana odaklanırlar; seni tanımak isterler. Uzlaşmacıya karşı çıkmak kolaydır, çünkü ne söyleyeceğini duymaktan başka bir şey istemezler; ama onların itirazlarını ortaya çıkarmak zordur. Sorunlu alanları önceden belirlemiş olsalar bile çatışma korkusuyla bunlara dokunmazlar. Sen bir uzlaşmacıysan sevimliliğine sadık kal ama itirazlarından vazgeçme; öbür iki tipin senin görüşünü duyması gerekir, başka bir uzlaşmacı da memnuniyetle karşılar. Aşırı sohbete dikkat et: öbür iki tipin buna tahammülü yoktur, kendine benzeyen biriyle de hiçbir şeyin yapılmadığı bir etkileşime düşebilirsin.",
+   "noktalar": [
+    "Önceliği ilişki; iletişim sürdükçe mutlu, kazan-kazanı sever",
+    "Hiçbir şey başarmadan harika yakınlık kurma riski",
+    "Sosyal, barışçı, iyimser, dağınık, zamanı kötü yönetir",
+    "Onlarla: dinle, uygulamaya odaklı kalibre sorular sor",
+    "Veremeyeceğini vaat etmiş olabilir; itirazlarını saklar",
+    "Uzlaşmacıysan: itirazından vazgeçme, aşırı sohbete dikkat"
+   ]
+  },
+  {
+   "baslik": "Atılgan (Assertive)",
+   "metin": "Atılgan tip zamanın para olduğuna inanır; boşa geçen her dakika boşa giden bir dolardır. Benlik algıları belli bir sürede ne kadar çok şey başardıklarına bağlıdır; çözümün mükemmel olması, bitmesi kadar önemli değildir. Atılganlar her şeyden çok kazanmayı seven, çoğu zaman başkalarının aleyhine kazanan ateşli insanlardır. Hep doğrudan ve açık sözlü oldukları için kimse nerede durduklarını sorgulamaz. Saldırgan bir iletişim tarzları vardır ve gelecekteki etkileşimleri dert etmezler; iş ilişkilerine bakışları saygıya dayanır, ne eksik ne fazla. Her şeyden önce duyulmak isterler; üstelik sen onları duyduğunu bilene kadar seni dinleyemezler. İnsanlardan çok kendi hedeflerine odaklanır, sormak yerine söylerler. Onlarla en iyisi söylediklerine odaklanmaktır; seni anladığına ikna olduklarında, ancak o zaman senin bakışını dinlerler. Atılgan için her sessizlik daha çok konuşma fırsatıdır. Aynalar bu tiple harika çalışır; kalibre sorular, etiketler ve özetler de öyle. Bir atılgandan alınacak en önemli şey bir “Bu doğru”dur; bu “Aynen öyle” ya da “Tam on ikiden vurdun” biçiminde de gelebilir. Karşılıklılıkta “parmak verirsen kolu kaptırırsın” zihniyetindedirler: verdiğin her şeyi hak ettiklerini düşünür, karşılık borçlandıklarının farkına bile varmaz, sadece daha fazlasını alma fırsatı ararlar. Bir taviz verdilerse karşılığını almak için saniyeleri sayarlar. Sen atılgansan tonuna özellikle dikkat et: sert olmak istemesen de öyle görünürsün. Tonunu bilinçli olarak yumuşat, kalibre sorular ve etiketler kullan; bu seni daha yaklaşılabilir kılar.",
+   "noktalar": [
+    "Zaman paradır; mükemmel değil bitmiş çözüm",
+    "Kazanmayı sever, doğrudan ve saldırgan iletişim",
+    "Önce duyulmak ister; duyulduğunu bilmeden dinleyemez",
+    "Onlarla: aynalar, etiketler, özetler; hedef “Bu doğru”",
+    "Karşılıklılık: “parmak verirsen kolu kaptırırsın”",
+    "Atılgansan: tonunu yumuşat"
+   ]
+  },
+  {
+   "baslik": "Zaman ve sessizlik: üç tip, üç anlam",
+   "metin": "Üç grup zamanın önemini farklı görür: Analist için zaman hazırlıktır, Uzlaşmacı için zaman ilişkidir, Atılgan için zaman paradır. Sessizliği de tamamen farklı yorumlarlar. Voss, bir konferansta bir uzlaşmacının ona bir anlaşmayı batırdığını anlattığını hatırlar. Atılgan biri olarak hemen “Ne yaptın, adama bağırıp çıktın mı?” diye düşündü; çünkü onun için anlaşma batırmak budur. Oysa adam sadece susmuştu: bir uzlaşmacı için sessizlik öfkedir. Analistler için sessizlik düşünmek istedikleri anlamına gelir. Atılganlar ise senin sessizliğini ya söyleyecek bir şeyin olmadığı ya da onların konuşmasını istediğin biçiminde yorumlar; Voss, kendisinin ancak söyleyecek bir şeyi kalmadığında sustuğunu söyler. Asıl komik olan bu yorumların çakışmasıdır: bir analist düşünmek için durduğunda uzlaşmacı karşı tarafı gerilir, atılgan karşı tarafı konuşmaya başlar ve analisti çileden çıkarır: “Ne zaman düşünmeye çalışsam bunu daha çok konuşma fırsatı sayıyorsun. Hiç susmayacak mısın?”",
+   "noktalar": [
+    "Zaman: Analist = hazırlık, Uzlaşmacı = ilişki, Atılgan = para",
+    "Sessizlik: Uzlaşmacı için öfke",
+    "Sessizlik: Analist için düşünme",
+    "Sessizlik: Atılgan için “söyleyecek şeyin yok” ya da “konuş”",
+    "Yanlış okunan sessizlik çatışma doğurur"
+   ]
+  },
+  {
+   "baslik": "“Ben normalim” paradoksu ve Kara Kuğu kuralı",
+   "metin": "Voss'a göre karşı tarafın tarzını doğru tanımlamanın en büyük engeli “Ben normalim” paradoksudur (“I am normal” paradox): dünyanın başkalarına da bize göründüğü gibi görünmesi gerektiği varsayımı. Masum ve anlaşılır olsa da normal olduğunu düşünmek müzakerelerdeki en zarar verici varsayımlardan biridir; onunla kendi tarzımızı bilinçsizce karşı tarafa yansıtırız. Dünyada üç tip müzakereci olduğuna göre karşı tarafın senden farklı bir tarzda olma ihtimali yüzde 66'dır; farklı bir “normal”. Bir CEO Voss'a müzakerelerinin onda dokuzunun başarısız olmasını beklediğini söylemişti. Yazara göre bu CEO muhtemelen kendi inançlarını karşı tarafa yansıtıyordu; gerçekte belki ancak onda bir kendine benzeyen biriyle eşleşiyordu. Karşı tarafın farklı olduğunu anlasaydı başarı oranı kesinlikle artardı. Hazırlanma biçiminden diyalog kurma biçimine kadar üç tip farklı müzakere eder; etkili pazarlık yapmayı düşünmeden önce karşı tarafın “normal”ini anlamalısın. Bu yüzden müzakerede Altın Kural yanlıştır. Kara Kuğu kuralı şudur: başkalarına sana nasıl davranılmasını istiyorsan öyle değil, onlara nasıl davranılması gerekiyorsa öyle davran.",
+   "noktalar": [
+    "“Ben normalim” paradoksu: dünyayı herkes benim gibi görür sanmak",
+    "Sonuç: kendi tarzını karşı tarafa yansıtmak",
+    "Karşı tarafın farklı tipte olma ihtimali yüzde 66",
+    "Onda dokuz başarısızlık bekleyen CEO örneği",
+    "Altın Kural müzakerede yanlıştır",
+    "Kara Kuğu kuralı: karşındakine onun ihtiyaç duyduğu gibi davran"
+   ]
+  },
+  {
+   "baslik": "Yumruk yemek: aşırı çapaya hazırlıklı olmak (Taking a punch)",
+   "metin": "Müzakere akademisyenleri pazarlığı duygudan arınmış rasyonel bir süreç gibi ele alır ve ZOPA'dan, yani Olası Anlaşma Alanı'ndan (Zone of Possible Agreement) söz eder: satıcı ile alıcının bölgelerinin kesiştiği yer. Tony arabasını 5.000 dolardan aşağı satmayacak, Samantha 6.000'den fazla ödemeyecekse ZOPA 5.000-6.000'dir. Voss bu düşünceden sıyrılmanı ister: gerçek pazarlıkta usta müzakereciler ZOPA kullanmaz; deneyimliler sıklıkla gülünç bir teklifle, aşırı bir çapayla açar. Hazırlıklı değilsen dengeni kaybeder ve hemen maksimumuna gidersin; insan doğası budur. Mike Tyson'ın dediği gibi: “Herkesin bir planı vardır, ağzına yumruğu yiyene kadar.” Bilgi toplayan iyi hazırlanmış bir müzakereci olarak karşı tarafın önce fiyat söylemesini istersin, çünkü elini görmek istersin; aşırı çapayı memnuniyetle karşılarsın. Ama duyguların kabarabilir; bu yüzden kendinle pazarlık etmeden ya da öfkeyle tepki vermeden fırtınayı atlatmanın yollarını bilmelisin. Birincisi, yumruğu karşı tarafı açacak biçimde savuştur: “hayır”ın bir biçimini kullan (“Bunu nasıl kabul edebilirim?”) ya da “Burada neyi başarmaya çalışıyoruz?” gibi sorularla çapayı saptır. İkincisi, şartlara dön: cesaretlendirici bir tonla “Fiyatı bir an kenara koyup bunu iyi bir anlaşma yapan şeyleri konuşalım” de ya da dolaylı olarak “O fiyatı benim için iyi kılmak için başka ne sunabilirsiniz?” diye sor. Üçüncüsü, karşı taraf seni önce rakam söylemeye zorlarsa sıyrıl: rakam vermek yerine başka birinin isteyeceği inanılmaz yüksek bir rakama gönderme yap. Bir hastane zinciri Voss'tan önce fiyat isteyince “Harvard Business School'a giderseniz öğrenci başına günde 2.500 dolar alırlar” demişti. Amaç her durumda karşı taraftan bilgi emmektir.",
+   "noktalar": [
+    "ZOPA: Olası Anlaşma Alanı (Tony 5.000 – Samantha 6.000)",
+    "Usta müzakereciler ZOPA değil aşırı çapa kullanır",
+    "Tyson: “Herkesin bir planı vardır, yumruğu yiyene kadar”",
+    "Savuştur: “Bunu nasıl kabul edebilirim?” / “Neyi başarmaya çalışıyoruz?”",
+    "Şartlara dön: “Fiyatı bir kenara koyalım…” / “Başka ne sunabilirsiniz?”",
+    "Önce açmaya zorlanırsan başkasının yüksek fiyatını an (Harvard 2.500 dolar)"
+   ]
+  },
+  {
+   "baslik": "Farouq ve dekan: yumruktan sonra pes etmemek",
+   "metin": "Voss'un Georgetown MBA öğrencisi Farouq, Dubai'de büyük bir mezunlar etkinliği için dekandan para istemeye gitti. Durum umutsuzdu: 600 dolara ihtiyacı vardı ve dekan son durağıydı. Farouq öğrencilerin ne kadar heyecanlı olduğunu ve etkinliğin bölgede Georgetown MBA markasına faydasını anlatırken dekan sözünü kesti: “Harika bir gezi gibi görünüyor ama bütçe kısıtlı, en fazla 300 dolar onaylayabilirim.” Farouq bu kadar hızlı bir hamle beklemiyordu ama hazırlıklıydı: “Bütçe sınırlarınız düşünülünce bu çok cömert bir teklif, ama bunun bölgedeki mezunlar için harika bir karşılama yapmamıza nasıl yardım edeceğinden emin değilim” dedi; sınırını kabul edip kelimeyi kullanmadan “hayır” dedi. Ardından aşırı bir çapa attı: “Aklımda çok yüksek bir rakam var: ihtiyacımız 1.000 dolar.” Çapa dekanı hemen limitinden kopardı: “Bu benim aralığımın çok dışında, onaylayamam. Ama 500 veririm.” 100 dolar eksik kalmak felaket değildi ama Farouq düşük hedeflemenin lanetini hatırladı ve devam etti: 850 işe yarardı. Dekan zaten istediğinden fazla verdiğini ve 500'ün makul olduğunu söyledi. Farouq: “Teklifiniz çok makul, kısıtlarınızı anlıyorum, ama okul için güzel bir şov yapmak üzere daha fazlasına ihtiyacım var. 775'e ne dersiniz?” Dekan gülümsedi: “Aklında ulaşmaya çalıştığın belli bir rakam var gibi görünüyor, söyle bana.” Farouq onun samimi olduğunu hissedip söyledi: “Bunu yapabilmem için 737,50 dolara ihtiyacım var ve son durağım sizsiniz.” Dekan güldü, ne istediğini bildiği için onu övdü; iki gün sonra ofisi 750 dolar verdi.",
+   "noktalar": [
+    "İhtiyaç 600; dekanın ilk yumruğu 300",
+    "“Cömert ama bunun nasıl yardım edeceğinden emin değilim” = kibar hayır",
+    "Aşırı çapa: 1.000 → dekan 500",
+    "850 → 775 → 737,50 (tek sayı)",
+    "Sonuç: 750 dolar, ihtiyacın üstünde",
+    "Düşük hedeflemenin lanetini hatırla"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir şeyi çok istiyorsan bunu satıcıya belli etme; önce sakinleş ve strateji kur, sonra masaya otur.",
+  "Teklifini yaparken “Üzgünüm, korkarım daha fazlasını yapamam” ekle; nazik ama sarsıcıdır.",
+  "Karşı taraf yeni bir teklifle döndüğünde önce cömertliğini öv, sonra kibarca “Ama yapamam” de.",
+  "Satıcı arkaya gidip uzun süre gelmiyorsa bunu iyi işaret say; açık ret olmayan her cevap avantajdır.",
+  "Görüştüğün kişinin tipini erken tahmin et: veri mi istiyor, sohbet mi, sonuç mu?",
+  "Analist biriyle konuşurken rakamlarını hazırla, sürpriz yapma ve düşünmesi için sessizliğe izin ver.",
+  "Uzlaşmacı biriyle sohbetin tadını çıkar ama sonunda “Bunu nasıl hayata geçireceğiz?” diye sor.",
+  "Atılgan biri konuşurken sözünü kesme; önce onu duyduğunu göster, aynala ve özetle.",
+  "Sen atılgan biriysen e-postalarını ve sesini bilinçli olarak yumuşat; niyetinden daha sert görünürsün.",
+  "Karşındaki susunca kendi tipine göre yorumlama; uzlaşmacı için öfke, analist için düşünme olabilir.",
+  "Altın Kural yerine Kara Kuğu kuralını uygula: karşındakine onun ihtiyaç duyduğu biçimde davran.",
+  "Karşı taraf uçuk bir rakamla açarsa hemen kendi limitine koşma; “Burada neyi başarmaya çalışıyoruz?” diye sor.",
+  "Fiyatta sıkışınca “Fiyatı bir an kenara koyup başka neleri konuşabiliriz?” diyerek şartlara dön.",
+  "Önce rakam söylemeye zorlanırsan piyasadaki çok yüksek bir örneği an; kendi rakamını verme."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir galeride beğendiğin arabanın fiyatını sordun; satıcı liste fiyatını söyledi ve sen kendi teklifini yaptın. Satıcı “Bunu yapamayız” dedi ama sonra müdürüyle konuşmaya gitti.",
+   "soru": "Voss'un 4Runner deneyimine göre bu ne anlama gelir?",
+   "secenekler": [
+    "Teklifin reddedildi, hemen fiyatı yükseltmen gerekir",
+    "Müdür kesinlikle liste fiyatında ısrar edecektir",
+    "Satıcı seni oyalıyor; teklifini geri çekip başka bir galeriye gitmelisin",
+    "Açık bir ret olmadığı için avantaj sendedir"
+   ],
+   "aciklama": "Voss'a göre teklifini açıkça reddetmeyen her cevap avantajın sende olduğunu gösterir; sabırla “hayır” demeye devam etmek gerekir."
+  },
+  {
+   "durum": "Bir müşterin her toplantıya kalın bir dosya, tablolar ve kaynaklarla geliyor; nadiren gülümsüyor ve sana sorduğun sorulara birkaç gün sonra e-postayla cevap veriyor.",
+   "soru": "Bu kişiyle en uygun yaklaşım hangisi?",
+   "secenekler": [
+    "Bol sohbet edip kişisel konularla ilişkiyi ısıtmak",
+    "Hızlı karar vermesi için kısa süreli bir son tarih koyup baskı yapmak",
+    "Net verilerle hazırlanmak ve sorunları erkenden bildirmek",
+    "Sessiz kaldığında hemen konuşup boşluğu doldurmak"
+   ],
+   "aciklama": "Bu bir analist profili: sürprizden nefret eder, veriye güvenir ve sessizlikte düşünür. Kitap net veri, doğaçlama yapmama ve sorunları erken bildirmeyi önerir."
+  },
+  {
+   "durum": "Bir iş ortağın toplantılarda çok keyifli sohbet ediyor, sürekli “Harika, yaparız!” diyor ama sonra sözlerinin çoğu gerçekleşmiyor.",
+   "soru": "Bu uzlaşmacı tiple en etkili araç hangisi?",
+   "secenekler": [
+    "Sert bir tonla sözlerini yerine getirmesini talep etmek",
+    "Uygulamaya odaklı kalibre sorularla konuşmayı eyleme çevirmek",
+    "Toplantıları kısaltıp sadece e-postayla ve yazılı talimatlarla çalışmak",
+    "Ona daha fazla taviz verip karşılık beklemek"
+   ],
+   "aciklama": "Uzlaşmacılar veremeyeceklerini vaat edebilir ve itirazlarını saklar. Kitap onları dinleyip uygulamaya odaklı kalibre sorularla konuşmayı eyleme dönüştürmeyi önerir."
+  },
+  {
+   "durum": "Sert bir satın alma müdürü toplantı boyunca söz kesip kendi taleplerini sıralıyor; sen konuşmaya çalıştıkça daha da yükseliyor.",
+   "soru": "Atılgan tiple ilgili tavsiyeye göre ne yapmalısın?",
+   "secenekler": [
+    "Sen de sesini yükseltip kendi görüşünü aynı güçte ve kararlılıkla savunmak",
+    "Onu dinleyip aynalamak ve “Aynen öyle” diyene kadar özetlemek",
+    "Toplantıyı hemen bitirip yazılı bir teklif göndermek",
+    "Uzun bir sessizlikle onu düşünmeye zorlamak"
+   ],
+   "aciklama": "Atılganlar duyulduklarını bilene kadar dinleyemez; sessizliği ise daha çok konuşma fırsatı sayar. Aynalar, etiketler ve özetle bir “Bu doğru” almak gerekir."
+  },
+  {
+   "durum": "Kibar ve sıcak bir tedarikçiyle konuşurken sen bir teklif üzerinde düşünmek için uzun süre sustun. Ertesi gün tedarikçi “Sizi kırdık mı?” diye mesaj attı.",
+   "soru": "Bu yanlış anlamanın kitaptaki açıklaması nedir?",
+   "secenekler": [
+    "Uzlaşmacılar için sessizlik öfke anlamına gelir",
+    "Tedarikçi bir analist ve sessizliği düşünme sandı",
+    "Tedarikçi atılgan ve sessizliği konuşma daveti saydı",
+    "Sessizlik her kültürde kabalık olarak algılanır"
+   ],
+   "aciklama": "Voss'un konferanstaki örneğinde de görüldüğü gibi, uzlaşmacı tip için sessizlik öfkedir."
+  },
+  {
+   "durum": "Kendin hızlı karar veren, doğrudan konuşan birisin. Karşındaki müşteri sürekli ayrıntı soruyor ve yavaş ilerliyor; sabrın taşmak üzere.",
+   "soru": "Kara Kuğu kuralına göre doğru tutum hangisi?",
+   "secenekler": [
+    "Kendi hızına uymasını açıkça istemek, zaman paradır",
+    "Ona sana davranılmasını istediğin gibi davranmak",
+    "Müşteriyi daha hızlı karar veren bir meslektaşına devretmek",
+    "Onun ihtiyaç duyduğu ayrıntı ve süreyi vermek"
+   ],
+   "aciklama": "Kara Kuğu kuralı Altın Kural'ı tersine çevirir: başkalarına sana nasıl davranılmasını istiyorsan öyle değil, onlara nasıl davranılması gerekiyorsa öyle davran."
+  },
+  {
+   "durum": "Bir yazılım projesi için müşteri bütçesini söylemeden “Siz bir rakam verin” diye ısrar ediyor.",
+   "soru": "Kitaba göre en iyi hamle hangisi?",
+   "secenekler": [
+    "Ortalama bir rakam verip sonra pazarlık etmek",
+    "Kendi alt sınırını açıkça söyleyip güven kazanmak",
+    "Üst düzey bir firmanın benzer işte aldığı yüksek rakamı anmak",
+    "Rakam vermeyi kesinlikle reddedip görüşmeyi orada kesin olarak sonlandırmak"
+   ],
+   "aciklama": "Voss, önce açmaya zorlandığında rakam vermek yerine başkasının isteyeceği çok yüksek bir rakama gönderme yapmayı önerir (Harvard'ın günlük 2.500 doları gibi)."
+  },
+  {
+   "durum": "Okul kulübün için müdürden 600 TL destek istiyorsun; müdür hemen “En fazla 300 verebilirim” dedi.",
+   "soru": "Farouq'un yaklaşımına en uygun cevap hangisi?",
+   "secenekler": [
+    "“Cömert ama bununla nasıl başarırız bilemedim; aklımda 1.000 TL var.”",
+    "“Tamam, 300 de olur; zaten fazlasını beklemiyordum, teşekkür ederim.”",
+    "“O zaman ortada buluşalım: 450 TL olsun, böylece ikimiz de biraz fedakârlık etmiş oluruz.”",
+    "“600 olmazsa etkinliği maalesef tamamen iptal etmek zorunda kalırız.”"
+   ],
+   "aciklama": "Farouq önce sınırı kabul edip kelimeyi kullanmadan “hayır” dedi, sonra aşırı bir çapa attı; dekan 500'e çıktı ve sonunda 750 verdi."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Voss 4Runner için ilk olarak ne teklif etti?",
+   "secenekler": [
+    "32.500 dolar",
+    "34.000 dolar",
+    "30.000 dolar peşin",
+    "28.000 dolar finansmanla"
+   ],
+   "aciklama": "Voss 36.000 dolarlık liste fiyatına karşı peşin 30.000 dolar teklif etti ve sonunda bu fiyata aldı."
+  },
+  {
+   "soru": "Voss'a göre bir pazarlıkta açık ret olmayan her cevap neyi gösterir?",
+   "secenekler": [
+    "Avantajın sende olduğunu",
+    "Karşı tarafın son teklifini yaptığını",
+    "Teklifinin çok düşük kaldığını",
+    "Pazarlığın çıkmaza girdiğini"
+   ],
+   "aciklama": "Kitapta iki kez vurgulanır: açıkça reddetmeyen her cevap senin elinin güçlü olduğunu gösterir."
+  },
+  {
+   "soru": "Kitaba göre pazarlık müzakerenin neden en sık bozulan bölümüdür?",
+   "secenekler": [
+    "En çok kaygı ve odaksız saldırganlık ürettiği için",
+    "Rakamlar karmaşık olduğu için",
+    "Genelde avukatlar devreye girdiği için",
+    "Bilgi eksikliği en fazla ve en belirgin biçimde bu aşamada olduğu için"
+   ],
+   "aciklama": "Pazarlık, kaygı ve odaksız saldırganlığın en yoğun olduğu, bu yüzden en çok yanlış yönetilen bölümdür."
+  },
+  {
+   "soru": "Keenon kırk beş dakika boyunca Voss'a hangi tekniği uyguladı?",
+   "secenekler": [
+    "Aynalama",
+    "Etiketleme",
+    "Suçlama denetimi",
+    "Kalibre soru"
+   ],
+   "aciklama": "Keenon, Voss gibi atılgan kişilerde en etkili araç olan aynayı kullanıp sürekli son sözleri tekrarladı."
+  },
+  {
+   "soru": "Voss'un ekibinin belirlediği üç müzakereci tipi hangileridir?",
+   "secenekler": [
+    "Lider, takipçi, gözlemci",
+    "Duygusal, mantıksal, sezgisel",
+    "Rakip, işbirlikçi, kaçınan",
+    "Analistler, Uzlaşmacılar, Atılganlar"
+   ],
+   "aciklama": "Accommodators, Assertive ve Analysts."
+  },
+  {
+   "soru": "Avukat-müzakereciler çalışmasında etkili bulunanların ne kadarı işbirlikçi tiptendi?",
+   "secenekler": [
+    "Yaklaşık yüzde 24'ü",
+    "Yüzde 75'ten fazlası",
+    "Yalnızca yaklaşık yüzde 12'si",
+    "Yaklaşık yüzde 65'i"
+   ],
+   "aciklama": "Avukatların yüzde 65'i işbirlikçi, yüzde 24'ü atılgandı; etkili grubun yüzde 75'ten fazlası işbirlikçi, yalnızca yüzde 12'si atılgandı."
+  },
+  {
+   "soru": "Voss'a göre harika bir müzakereci olmak için ne yapmalısın?",
+   "secenekler": [
+    "Güçlü yanlarına ekleme yapmalısın",
+    "Mutlaka atılgan tarzı benimsemelisin",
+    "Karşı tarafın tarzını taklit etmelisin",
+    "Tek bir tarzda uzmanlaşmalısın"
+   ],
+   "aciklama": "İyi olmak için masada kendin olmalı, harika olmak için güçlü yanlarının yerine koymadan onlara eklemelisin."
+  },
+  {
+   "soru": "Analistlerin sloganı nedir?",
+   "secenekler": [
+    "“Doğrusunu yapmak ne kadar sürerse.”",
+    "“Zaman paradır.”",
+    "“Önce ilişki kurulur, iş sonra kendiliğinden gelir.”",
+    "“Kazanmak her şeydir.”"
+   ],
+   "aciklama": "Analistler acele etmez; benlik algıları hata yapmamaya bağlıdır."
+  },
+  {
+   "soru": "Analistler karşılıklılık konusunda nasıldır?",
+   "secenekler": [
+    "Karşılıklılığı hiç önemsemezler",
+    "Verdiklerini hemen geri isterler ve pazarlık ederler",
+    "Aşırı duyarlıdır; karşılık gelmezse koparlar",
+    "İlk tavizi veren hep onlardır"
+   ],
+   "aciklama": "Analistler bir parça verir, belirli sürede karşılık almazsa güvenini kaybedip ilişkiden çekilir."
+  },
+  {
+   "soru": "Kitaba göre bir analistin yapabileceği en büyük iyileştirme nedir?",
+   "secenekler": [
+    "Daha az hazırlanmak",
+    "Daha çok soru sormak",
+    "Daha hızlı karar vermek",
+    "Konuşurken hep gülümsemek"
+   ],
+   "aciklama": "Analistin en önemli veri kaynağı olan karşı taraftan kopmaması için konuşurken gülümsemesi tavsiye edilir."
+  },
+  {
+   "soru": "Hangi tip hiçbir şey başarmadan harika bir yakınlık kurmaya en yatkındır?",
+   "secenekler": [
+    "Analist",
+    "Uzlaşmacı",
+    "Atılgan",
+    "Üçü de eşit"
+   ],
+   "aciklama": "Uzlaşmacılar ilişkiye odaklanır; iletişim sürdükçe mutludurlar ama somut sonuç çıkmayabilir."
+  },
+  {
+   "soru": "Uzlaşmacılarla çalışırken itirazlarını ortaya çıkarmak neden zordur?",
+   "secenekler": [
+    "Hiç itirazları olmadığı için",
+    "Çatışma korkusuyla sorunlu alanlara dokunmadıkları için",
+    "İtirazlarını yalnızca uzun ve yazılı raporlarla ilettikleri için",
+    "Çok hızlı karar verdikleri için"
+   ],
+   "aciklama": "Sorunlu alanları önceden belirlemiş olsalar da yaratacakları çatışmadan korktukları için bunları açmazlar."
+  },
+  {
+   "soru": "Atılgan tip için en önemli şey nedir?",
+   "secenekler": [
+    "İlişkiyi korumak",
+    "Ayrıntılı veri",
+    "Hata yapmamak",
+    "Duyulmak"
+   ],
+   "aciklama": "Atılganlar her şeyden önce duyulmak ister; duyulduklarını bilene kadar seni dinleyemezler."
+  },
+  {
+   "soru": "Atılgan tiple en çok işe yarayan araç hangisidir?",
+   "secenekler": [
+    "Uzun sessizlikler",
+    "Ayrıntılı rapor",
+    "Özürler",
+    "Aynalar"
+   ],
+   "aciklama": "Atılgan için sessizlik konuşma fırsatıdır; aynalar, kalibre sorular, etiketler ve özetler harika çalışır."
+  },
+  {
+   "soru": "Atılganların karşılıklılık zihniyeti nasıl tarif edilir?",
+   "secenekler": [
+    "“Alınan ve verilen her zaman eşit olmalı”",
+    "“Önce ben veririm”",
+    "“Parmak verirsen kolu kaptırırsın”",
+    "“Karşılık beklemem”"
+   ],
+   "aciklama": "Verilen her şeyi hak ettiklerini düşünür, karşılık borçlandıklarını fark etmez; kendileri taviz verdiyse karşılık için saniyeleri sayarlar."
+  },
+  {
+   "soru": "Analist için zaman neyi ifade eder?",
+   "secenekler": [
+    "Para",
+    "Hazırlık",
+    "İlişki",
+    "Prestij ve statü"
+   ],
+   "aciklama": "Analist için zaman = hazırlık, Uzlaşmacı için = ilişki, Atılgan için = para."
+  },
+  {
+   "soru": "Bir uzlaşmacı için sessizlik ne anlama gelir?",
+   "secenekler": [
+    "Öfke",
+    "Düşünme",
+    "Konuşma daveti",
+    "Onay"
+   ],
+   "aciklama": "Voss'un konferanstaki örneğinde uzlaşmacı biri sadece susarak bir anlaşmayı batırmıştı; onun için sessizlik öfkedir."
+  },
+  {
+   "soru": "“Ben normalim” paradoksu nedir?",
+   "secenekler": [
+    "Herkesin kendini her konuda ortalamanın belirgin biçimde üstünde görmesi",
+    "Kendi tarzını gizleyip normal görünmeye çalışmak",
+    "Normal davranmanın müzakerede zayıflık sayılması",
+    "Dünyanın başkalarına da bize göründüğü gibi göründüğünü varsaymak"
+   ],
+   "aciklama": "Bu varsayım kendi tarzımızı bilinçsizce karşı tarafa yansıtmamıza yol açar."
+  },
+  {
+   "soru": "Kitaba göre karşı tarafın senden farklı bir tarzda olma ihtimali nedir?",
+   "secenekler": [
+    "Yüzde 33",
+    "Yüzde 50",
+    "Yüzde 66",
+    "Yüzde 90'dan fazla"
+   ],
+   "aciklama": "Üç tip olduğu için karşı tarafın senden farklı bir “normal”e sahip olma ihtimali yüzde 66'dır."
+  },
+  {
+   "soru": "Kara Kuğu kuralı nedir?",
+   "secenekler": [
+    "Onlara nasıl davranılması gerekiyorsa öyle davran",
+    "Sana nasıl davranılmasını istiyorsan onlara da öyle davran",
+    "Herkese aynı biçimde ve tarafsız davran",
+    "Karşı tarafın sana davrandığı gibi davran"
+   ],
+   "aciklama": "Müzakerede Altın Kural yanlıştır; karşı tarafın ihtiyaç duyduğu biçimde davranmak gerekir."
+  },
+  {
+   "soru": "ZOPA neyin kısaltmasıdır?",
+   "secenekler": [
+    "Sıfır Taviz Alanı",
+    "Açılış Teklif Aralığı",
+    "Olası Anlaşma Alanı",
+    "Ortak Pazarlık Ajandası"
+   ],
+   "aciklama": "Zone of Possible Agreement: alıcı ve satıcı limitlerinin kesiştiği alan. Voss, usta müzakerecilerin bunu kullanmadığını söyler."
+  },
+  {
+   "soru": "Voss Mike Tyson'ın hangi sözünü aktarır?",
+   "secenekler": [
+    "“En iyi savunma saldırıdır.”",
+    "“Herkesin bir planı vardır, ta ki ağzına yumruğu yiyene kadar.”",
+    "“Kelebek gibi uç, arı gibi sok.”",
+    "“Kazanmak için önce dayanmayı ve yumruk yemeyi öğrenmelisin.”"
+   ],
+   "aciklama": "Bu söz, aşırı çapaya hazırlıksız yakalanan müzakerecinin hemen limitine kaçmasını anlatır."
+  },
+  {
+   "soru": "Bir hastane zinciri Voss'tan önce fiyat söylemesini isteyince ne yaptı?",
+   "secenekler": [
+    "İndirimli bir paket önerdi",
+    "Harvard Business School'un öğrenci başına günlük 2.500 dolarını andı",
+    "Kendi alt sınırını açıkladı",
+    "Fiyatı ayrıntılı bir teklifle daha sonra e-postayla göndereceğini söyledi"
+   ],
+   "aciklama": "Önce açmaya zorlanınca rakam vermek yerine başka birinin isteyeceği çok yüksek bir rakama gönderme yaptı."
+  },
+  {
+   "soru": "Farouq dekanın 300 dolarlık teklifinden sonra hangi çapayı attı?",
+   "secenekler": [
+    "Yalnızca 600 dolar",
+    "850 dolar",
+    "750 dolar",
+    "1.000 dolar"
+   ],
+   "aciklama": "“Aklımda çok yüksek bir rakam var: ihtiyacımız 1.000 dolar.” Dekan 500'e çıktı."
+  },
+  {
+   "soru": "Farouq sonunda ne kadar aldı?",
+   "secenekler": [
+    "600 dolar",
+    "737,50 dolar",
+    "750 dolar",
+    "775 dolar"
+   ],
+   "aciklama": "Farouq 737,50 dolara ihtiyacı olduğunu söyledi; iki gün sonra dekanlık 750 dolar verdi, ilk ihtiyacından fazla."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "4Runner pazarlığı",
+   "arka": "Liste 36.000 → Voss 30.000 peşin; “hayır”lar ve sessizlikle 34.000 → 32.500 → 30.000."
+  },
+  {
+   "on": "Açık ret olmayan cevap",
+   "arka": "Avantajın sende olduğunu gösterir."
+  },
+  {
+   "on": "Pazarlığı başlatmanın anahtarı",
+   "arka": "Karşı tarafı olabildiğince nazik biçimde hafifçe sarsmak."
+  },
+  {
+   "on": "Nakit çatışması (clash for cash)",
+   "arka": "Teklif ve karşı teklif dansı; müzakerenin en çok kaygı yaratan ve en sık bozulan bölümü."
+  },
+  {
+   "on": "Keenon'un dersi",
+   "arka": "Atılgan kişilerde en etkili araç aynadır; Voss 45 dakika aynalandığını fark etmedi."
+  },
+  {
+   "on": "Üç müzakereci tipi",
+   "arka": "Analist (Analyst), Uzlaşmacı (Accommodator), Atılgan (Assertive)."
+  },
+  {
+   "on": "Avukat çalışması",
+   "arka": "Yüzde 65 işbirlikçi, 24 atılgan; etkililerin yüzde 75'ten fazlası işbirlikçi, 12'si atılgan."
+  },
+  {
+   "on": "İyi ve harika müzakereci",
+   "arka": "İyi olmak için kendin ol; harika olmak için güçlerinin yerine koymadan onlara ekle."
+  },
+  {
+   "on": "Analist",
+   "arka": "Metodik, sürprizden nefret eder, karşılıklılığa aşırı duyarlı; sessizlik = düşünme."
+  },
+  {
+   "on": "Analistle çalışmak",
+   "arka": "Net veri, doğaçlama yok, veri karşılaştırmasıyla itiraz, sorunları erken bildir."
+  },
+  {
+   "on": "Uzlaşmacı",
+   "arka": "İlişki odaklı, dost canlısı; sonuçsuz yakınlık riski, itirazlarını saklar."
+  },
+  {
+   "on": "Uzlaşmacıyla çalışmak",
+   "arka": "Dinle, sosyal ol, uygulamaya odaklı kalibre sorularla konuşmayı eyleme çevir."
+  },
+  {
+   "on": "Atılgan",
+   "arka": "Zaman paradır, önce duyulmak ister, “parmak verirsen kolu kaptırırsın”."
+  },
+  {
+   "on": "Atılganla çalışmak",
+   "arka": "Aynalar, etiketler, özetler; hedef “Bu doğru” / “Aynen öyle”."
+  },
+  {
+   "on": "Zamanın üç anlamı",
+   "arka": "Analist: hazırlık. Uzlaşmacı: ilişki. Atılgan: para."
+  },
+  {
+   "on": "Sessizliğin üç anlamı",
+   "arka": "Uzlaşmacı: öfke. Analist: düşünme. Atılgan: söyleyecek şeyin yok / konuş."
+  },
+  {
+   "on": "“Ben normalim” paradoksu",
+   "arka": "Dünyanın herkese bize göründüğü gibi göründüğünü varsaymak; kendi tarzını yansıtmak."
+  },
+  {
+   "on": "Yüzde 66",
+   "arka": "Karşı tarafın senden farklı bir tarzda olma ihtimali."
+  },
+  {
+   "on": "Kara Kuğu kuralı",
+   "arka": "Başkalarına onlara nasıl davranılması gerekiyorsa öyle davran (Altın Kural'ın tersi)."
+  },
+  {
+   "on": "ZOPA",
+   "arka": "Olası Anlaşma Alanı (Zone of Possible Agreement); Voss'a göre usta pazarlıkçılar bunu değil aşırı çapayı kullanır."
+  },
+  {
+   "on": "Yumruğu savuşturma",
+   "arka": "“Bunu nasıl kabul edebilirim?” ya da “Burada neyi başarmaya çalışıyoruz?”"
+  },
+  {
+   "on": "Şartlara dönme",
+   "arka": "“Fiyatı bir an kenara koyup bunu iyi bir anlaşma yapan şeyleri konuşalım.”"
+  },
+  {
+   "on": "Önce açmaya zorlanınca",
+   "arka": "Başkasının isteyeceği çok yüksek bir rakamı an: “Harvard öğrenci başına günde 2.500 dolar alır.”"
+  },
+  {
+   "on": "Farouq'un merdiveni",
+   "arka": "İhtiyaç 600; dekan 300 → çapa 1.000 → 500 → 850 → 775 → 737,50 → sonuç 750."
+  }
+ ],
+ "gorsel_sorular": []
+}

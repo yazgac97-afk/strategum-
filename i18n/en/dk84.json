@@ -1,0 +1,595 @@
+{
+"id": "dk84",
+"kitap": "kahneman",
+"bolum": "Part 5 — Two Selves",
+"baslik": "Chapter 38 — Thinking About Life",
+"alt": "The focusing illusion: Nothing in life is as important as you think it is when you are thinking about it",
+"ozet": "According to Kahneman, the chart of life satisfaction rising and falling around marriage shows not so much happiness as what comes to mind when we answer the question. When we evaluate our lives, we use a small, highly available sample of ideas, and this gives rise to the focusing illusion. This chapter covers the California study, the car question, the findings on paraplegics and colostomy patients, the effect of goals set in youth, and “miswanting.”",
+"dersler": [
+{
+"baslik": "The marriage chart and the error of affective forecasting",
+"metin": "Figure 16 comes from an analysis of the German Socio-Economic Panel by Andrew Clark, Ed Diener and Yannis Georgellis: the same people were asked about their life satisfaction every year, and major changes in their circumstances during the preceding year were also recorded. The chart shows reported life satisfaction around the time of marriage, and it reliably provokes nervous laughter from audiences. That is because people marry in the expectation that marriage will make them happier, or that it will make their current happiness last. In the term coined by Daniel Gilbert and Timothy Wilson, the decision to marry reflects, for many people, a massive error of affective forecasting. Bride and groom know that the rate of divorce is high and that marital disappointment is even more common, but they believe these statistics do not apply to them. In the chart, life satisfaction peaks in the year of marriage and then drops steeply; the common interpretation is a process of adaptation in which the early joys fade into routine.",
+"noktalar": [
+"German Socio-Economic Panel: the same people every year",
+"Satisfaction peaks around marriage and then drops steeply",
+"An error of affective forecasting (Gilbert and Wilson)",
+"Couples believe divorce statistics do not apply to them"
+]
+},
+{
+"baslik": "Evaluating a life is a judgment: substitution and the mood heuristic",
+"metin": "Kahneman proposes a different reading: what goes on in people's minds when they are asked to evaluate their lives? The question “How satisfied are you with your life as a whole?” is not as simple as a question about one's telephone number, yet everyone answers it within a few seconds. Some people may have a ready-made answer they produced on another occasion. Most, however, cannot quickly find an answer to exactly this question, and System 1 steps in and substitutes the answer to another, easier question. Students who had just been asked how many dates they had in the previous month reported their “happiness these days” as if dating was the only significant fact in their life. In Norbert Schwarz's experiment, participants photocopied a sheet of paper before completing a life-satisfaction questionnaire; half of them found a dime on the copying machine, planted there by the experimenter. This minor lucky incident caused a marked improvement in their reported satisfaction with life as a whole. A mood heuristic is one way to answer life-satisfaction questions.",
+"noktalar": [
+"We answer the life-satisfaction question within seconds",
+"Most of us substitute an easier question (System 1)",
+"The question about dates determined the happiness answer",
+"A coin found on the copying machine raised satisfaction"
+]
+},
+{
+"baslik": "A small sample of highly available ideas, and attention",
+"metin": "The dating survey and the dime experiment showed that answers to global well-being questions should be taken with a grain of salt. But your current mood is not the only thing that comes to mind when you evaluate your life. You may be reminded of significant events in the recent past or near future, of recurrent concerns such as a spouse's health or a teenager's bad companions, of important achievements and painful failures. A few ideas relevant to the question come to mind; most do not. The score you quickly assign to your life is determined by a small sample of highly available ideas, not by a careful weighting of the domains of your life. People who have recently married, or are about to marry, are likely to retrieve that fact when asked about their life, and because marriage is almost always voluntary in the United States, the thought makes them happy. Figure 16 can be read as a graph of the likelihood that people will think of their marriage when asked about their life; the salience of this thought diminishes as its novelty wanes. We can learn little from the chart about either happiness or adaptation to marriage; people who are happy when reminded of their marriage are not necessarily happier the rest of the time.",
+"noktalar": [
+"The score is set by a small sample of available ideas",
+"The marriage chart = a graph of the likelihood of thinking about marriage",
+"As novelty fades, the salience of the thought fades",
+"Even newlyweds eventually return to earth: well-being depends on the present moment and its activities"
+]
+},
+{
+"baslik": "Marriage, offsetting effects and the heritability of temperament",
+"metin": "In the DRM studies there was no overall difference in experienced well-being between women who lived with a partner and women who did not. The details of time use explained why: women with partners spend less time alone, but also much less time with friends; they spend more time making love, but also more time doing housework, preparing food and caring for children, which are relatively unpopular activities. And the large amount of time spent with a husband is much more pleasant for some women than for others. In other words, marriage does not change experience on average, not because it has no effect on happiness, but because it improves some aspects and worsens others. One reason for the low correlations between circumstances and life satisfaction is that experienced happiness and life satisfaction are largely determined by the genetics of temperament: according to studies of twins separated at birth, the disposition for well-being is as heritable as height or intelligence. In some cases the low correlation arises from offsetting effects; in others, such as income, it arises because some people care much more about money than others do.",
+"noktalar": [
+"DRM: no difference between women with and without partners",
+"Marriage improves some aspects and worsens others",
+"The disposition for well-being is as heritable as height or intelligence (twin studies)",
+"The effect of income depends on how much one values money"
+]
+},
+{
+"baslik": "Goals set in youth, income and satisfaction: a hybrid view of well-being",
+"metin": "A large study of higher education conducted for another purpose revealed the lifelong effects of the goals young people set for themselves. The data came from questionnaires collected in 1995–1997 from approximately 12,000 people who had started their higher education in elite schools in 1976. At 17 or 18, the participants had rated the goal of “being very well-off financially” on a 4-point scale ranging from “not important” to “essential”; the survey twenty years later measured their income in 1995 and their global life satisfaction. Most of those who had wanted a high income got it: among the 597 physicians and other medical professionals in the sample, each additional point on the money-importance scale was associated with an increment of over $14,000 of job income in 1995 dollars. For married women who were not employed, each point meant over $12,000 of additional household income, evidently through their husbands' earnings. The importance attached to income at 18 also anticipated satisfaction with income in adulthood. When a high-income group (household income above $200,000) was compared with a low- to moderate-income group (below $50,000), the effect of income on life satisfaction was .57 point on a 5-point scale for those who had listed being well-off as an essential goal, and only .12 for those who had said money was not important. People who wanted money and got it were significantly more satisfied than average; those who wanted money and did not get it were significantly more dissatisfied. The same principle applies to other goals: one recipe for a dissatisfied adulthood is setting goals that are especially difficult to attain. Measured by life satisfaction 20 years later, the least promising goal a young person could have was “becoming accomplished in a performing art.” Because of these findings, Kahneman changed his definition of well-being: a concept of well-being that ignores what people want is untenable; but a concept that looks only at how people feel when they think about their life, ignoring how they feel as they live it, is also untenable. We must accept the complexities of a hybrid view, in which the well-being of both selves is considered.",
+"noktalar": [
+"~12,000 people who entered elite schools in 1976",
+"The goal of “being very well-off financially” at 18, on a 4-point scale",
+"Among physicians, each point ≈ +$14,000 of job income",
+"Effect of income: .57 for those who saw money as essential, .12 for those who saw it as unimportant",
+"Those who wanted money and did not get it were markedly dissatisfied",
+"The least promising goal: becoming accomplished in a performing art"
+]
+},
+{
+"baslik": "The focusing illusion",
+"metin": "The speed with which people answer questions about their lives, and the effect of current mood on their answers, show that they do not examine their lives carefully but use heuristics that are examples of substitution and WYSIATI (What You See Is All There Is). People who find a dime do not forget that there is more to life than feeling lucky; the concept of happiness is not changed by a coin, but System 1 readily substitutes a small part of it for the whole. Any aspect of life to which attention is directed will loom large in a global evaluation. The essence of the focusing illusion can be described in a single sentence: “Nothing in life is as important as you think it is when you are thinking about it.” The idea originated in a family debate about moving from California to Princeton, in which Kahneman's wife claimed that people are happier in California. The author argued that climate is not an important determinant of well-being, that the Scandinavian countries are probably the happiest in the world, and that the permanent circumstances of life have little effect on well-being. Soon afterward, at a workshop on global warming, he argued that it was absurd to forecast what living on a warmer planet would be like when we do not even know what it is like to live in California.",
+"noktalar": [
+"Answers are fast and sensitive to mood: heuristics, substitution and WYSIATI",
+"System 1 substitutes a part for the whole",
+"“Nothing in life is as important as you think it is when you are thinking about it”",
+"Origin: the California-or-Princeton debate"
+]
+},
+{
+"baslik": "The California study: does climate determine happiness?",
+"metin": "Kahneman and David Schkade examined two questions: Are people who live in California happier than others, and what do people believe about the relative happiness of Californians? Large samples of students were drawn from major state universities in California, Ohio and Michigan. Some reported in detail how satisfied they were with various aspects of their lives; others predicted how someone “with your interests and values” who lived in another region would complete the same questionnaire. The results showed that the author had won the family argument. Californians enjoy their climate and Midwesterners despise theirs; but climate was not an important determinant of well-being, and there was no difference at all between the life satisfaction of students in the two regions. Students in both regions shared the mistaken belief that Californians are happier, and this error rested on an exaggerated belief in the importance of climate. The essence of the error is WYSIATI: too much weight given to climate and too little to the other determinants of well-being.",
+"noktalar": [
+"Kahneman and Schkade: students in California, Ohio and Michigan",
+"Californians love their climate; Midwesterners despise theirs",
+"But there is no difference in life satisfaction",
+"Everyone thinks Californians are happier: the focusing illusion"
+]
+},
+{
+"baslik": "How much pleasure do you get from your car? Ten toes and recent movers",
+"metin": "An answer comes immediately to the question “How much pleasure do you get from your car?” Now ask: “WHEN do I get pleasure from my car?” The answer is surprising but simple: when you think about your car, which is probably not very often. While driving, you are usually thinking of other things, and your mood is determined by what you are thinking about. When you answer the first question, you are actually answering a narrower one: “How much pleasure do I get from my car when I think about it?” This substitution causes you to ignore the fact that you rarely think about your car, a form of duration neglect. If you like your car, you will exaggerate the pleasure you derive from it, and this will mislead you both when you think of the virtues of your current vehicle and when you contemplate buying a new one. Similarly, when you think of Californians, you imagine someone attending to a distinctive aspect such as hikes in summer or mild winters, whereas they actually pay little attention to these aspects. For someone who has lived there all her life, living in California is like having ten toes: nice, but not something one thinks much about. An aspect becomes salient when a contrasting alternative is highly available: someone who has recently moved from Ohio to California will, for a few years, recall the move and the difference in climate when asked about his life, and will report being happier whether or not he really is.",
+"noktalar": [
+"You enjoy your car only when you think about it",
+"The question quietly narrows: “how much when I think about it?”",
+"For a long-term Californian, the climate = ten toes",
+"A recent mover reports more happiness because of the contrast"
+]
+},
+{
+"baslik": "Paraplegics: adaptation is ceasing to think about it",
+"metin": "The question “How much of the day do paraplegics spend in a bad mood?” probably brought to mind a paraplegic who is currently thinking about his condition. This guess may be accurate for the first days after the accident; for a while, victims think of little else. But over time, with few exceptions, attention is withdrawn from a new situation as it becomes more familiar. The main exceptions are chronic pain, constant exposure to loud noise and severe depression: pain and noise are biologically set to be signals that attract attention, and depression involves a self-reinforcing cycle of miserable thoughts; there is no adaptation to these. Paraplegia is not one of the exceptions: detailed observations show that paraplegics are in a fairly good mood more than half of the time as early as one month after the accident, though their mood is certainly somber when they think about their situation. Most of the time they work, read, enjoy jokes and friends, and get angry when they read about politics in the newspaper. Adaptation to a new situation, whether good or bad, consists in large part of thinking less and less about it; in this sense most long-term circumstances of life, including paraplegia and marriage, are part-time states that one inhabits only when one attends to them.",
+"noktalar": [
+"Attention is withdrawn as a new situation becomes familiar",
+"Exceptions with no adaptation: chronic pain, noise, severe depression",
+"Paraplegics are in a good mood more than half the time, even after a month",
+"Long-term circumstances are “part-time states”"
+]
+},
+{
+"baslik": "Beruria Cohn's study, lottery winners and colostomy patients",
+"metin": "Beruria Cohn, who wrote her thesis at Princeton under Kahneman's guidance, used data from a survey firm to ask respondents how much of the time paraplegics spend in a bad mood. Some respondents were told the accident had occurred a month earlier, others a year earlier; each also indicated whether he or she personally knew a paraplegic. For recent paraplegics, the two groups' estimates were close: 75% among those who knew a paraplegic, and 70% among those who had to imagine one. For a year later there was a sharp difference: those who knew a paraplegic said 41%, while those who did not said 68% on average. People who knew a paraplegic had observed attention being gradually withdrawn from the condition; the others could not foresee this adaptation. The same pattern appeared in predictions of the mood of lottery winners one month and one year after the event. The life satisfaction of paraplegics and of people with other severe chronic conditions may be low relative to their experience, because the request to evaluate their lives reminds them of the lives of others and of their own former lives. Among colostomy patients, experience sampling showed no difference from the healthy population; yet the patients were willing to give up years of their lives for a shorter life without the colostomy. Those whose colostomy had been reversed remembered that period as awful and would give up even more of their remaining life not to return to it: the remembering self is subject to a massive focusing illusion about the life that the experiencing self endures quite comfortably.",
+"noktalar": [
+"After 1 month: those who know a paraplegic 75%, those who don't 70%",
+"After 1 year: those who know one 41%, those who don't 68%",
+"The same pattern for lottery winners",
+"Colostomy: experience is normal, yet patients would give up years"
+]
+},
+{
+"baslik": "Miswanting, and a car or a club?",
+"metin": "Daniel Gilbert and Timothy Wilson introduced the word miswanting for bad choices that arise from errors of affective forecasting; Kahneman thinks the word deserves to be in everyday language. The focusing illusion (which Gilbert and Wilson call focalism) is a rich source of miswanting; in particular, it makes us exaggerate the effect of significant purchases or changed circumstances on our future well-being. Compare two commitments: buying a comfortable new car, or joining a group that meets weekly, such as a poker or book club. At first, both will be novel and exciting. The crucial difference: over time you will pay little attention to the car as you drive it, but you will always attend to the social interaction to which you committed yourself. Because of WYSIATI, you are likely to exaggerate the long-term benefit of the car; but you are not likely to make the same mistake for a social gathering or for inherently attention-demanding activities such as playing tennis or learning to play the cello. The focusing illusion creates a bias in favor of goods and experiences that are initially exciting; time is neglected, and experiences that will retain their attention value in the long term are appreciated less than they deserve.",
+"noktalar": [
+"Miswanting: a bad choice born of an affective forecasting error",
+"Focalism = the focusing illusion",
+"A car stops drawing attention over time; a weekly club always demands it",
+"A bias in favor of goods that are exciting at first"
+]
+},
+{
+"baslik": "Time, again and again: the mind is good with stories, poor with time",
+"metin": "The role of time has been a refrain in this part of the book. It is logical to describe the life of the experiencing self as a series of moments, each with a value; the value of an episode, its hedonimeter total, is the sum of the values of its moments. But this is not how the mind represents episodes. The remembering self tells stories and makes choices, and neither the stories nor the choices properly represent time. In storytelling mode, an episode is represented by a few critical moments, especially the beginning, the peak and the end; duration is neglected. Prospect theory contained another form of duration neglect: a state is represented by the transition to it. Winning a lottery creates a new state of wealth that will endure for some time, but decision utility corresponds to the anticipated intensity of the reaction to the news of winning; the withdrawal of attention and adaptation to the new state are neglected. The same focus on the transition and the same neglect of adaptation are found in forecasts of reactions to chronic diseases and in the focusing illusion. The mind is good with stories, but it does not appear to be well designed for the processing of time. According to Kahneman, we have learned many new facts about happiness in the last ten years; but we have also learned that the word “happiness” does not have a simple meaning and should not be used as if it does.",
+"noktalar": [
+"Hedonimeter total = the sum of the values of the moments",
+"Storytelling mode: beginning, peak and end; duration is neglected",
+"Prospect theory: a state is represented by the transition to it",
+"The word “happiness” has no simple meaning"
+]
+}
+],
+"puf": [
+"Before a major purchase (a car, a house, a watch), ask yourself: “Once I have it, how often during the day will I actually think about it?”",
+"When investing your money or time, consider favoring experiences that keep demanding attention (a club, a sport, an instrument, meeting friends) over goods that excite you only once.",
+"Don't choose a bad day (when someone's car has broken down or they have just had an argument) to ask about their job or life satisfaction; the mood heuristic distorts the answer.",
+"When rating your own life, don't get stuck on the first few things that come to mind; think through the domains of your life one by one and then reach an overall judgment.",
+"When deciding to change city, country or job, be skeptical of the thought “People there are happier”; you may be exaggerating a single salient feature (climate, salary, title).",
+"Remember that someone who suffers a bad change (illness, disability, loss) will think about it less over time and will adapt; don't darken the future by looking at the first few weeks.",
+"Pay special attention to the things people do not adapt to: chronic pain, constant noise and depression. Taking measures against these matters more than waiting for adaptation.",
+"When setting goals, be both ambitious and realistic; according to the book, goals that are very hard to attain are one recipe for a dissatisfied adulthood.",
+"If you care a great deal about money, know that the effect of income on your satisfaction will also be large: you may be satisfied if you get it and markedly dissatisfied if you don't.",
+"When forming expectations about a new situation (a promotion, a move, a marriage), imagine how daily life will affect you after it becomes routine, not how the initial excitement will feel.",
+"Before setting up complicated arrangements such as “splitting your time between two cities,” put the possibility of miswanting on the table.",
+"Focus not on the first-day payoff of an investment or decision, or on the excitement of the transition, but on the long time you will spend in the new state."
+],
+"senaryolar": [
+{
+"durum": "A friend is thinking of taking out a large loan to move to a house twice as big, ten minutes from her current home, and says, “This house will change my life; I'll be happy every day.”",
+"soru": "From the book's perspective, which warning is most apt?",
+"secenekler": [
+"Your mood may not change when you are not thinking about the house",
+"A bigger house definitely lowers happiness, so you shouldn't buy it",
+"House purchases are always made with accurate affective forecasts",
+"The happiness effect of a big house grows steadily over the years"
+],
+"aciklama": "The focusing illusion: as with the car, you enjoy the house only when you think about it. “Buying a larger house may not make us happier in the long term” is one of the chapter's example sentences."
+},
+{
+"durum": "An HR specialist runs the employee satisfaction survey on a morning when the office air conditioning has broken down and everyone has been stuck in traffic.",
+"soru": "According to the book, what is the most likely problem with this survey's results?",
+"secenekler": [
+"Employees will read the questions more carefully and answer more accurately",
+"Bad moods may make satisfaction look low",
+"Momentary mood has no effect at all on job-satisfaction answers",
+"A bad day pushes employees to answer more positively than usual"
+],
+"aciklama": "The mood heuristic: even finding a dime raised life satisfaction. The chapter's example: a day when someone's car has broken down is not a good day to ask about job satisfaction."
+},
+{
+"durum": "An investor is deciding between a shiny new sports car and membership in an investment club that meets every week. His budget does not stretch to both.",
+"soru": "In terms of long-term well-being, which warning does the book give?",
+"secenekler": [
+"The car always provides longer-lasting happiness",
+"The club will be boring, so he should go for the car",
+"Don't exaggerate the car's benefit; the club demands attention",
+"The long-term effects of the two are exactly the same"
+],
+"aciklama": "Over time the car stops drawing attention, while a weekly social gathering always demands it. Because of WYSIATI, we exaggerate the long-term benefit of the car."
+},
+{
+"durum": "A friend says of an acquaintance who was paralyzed in a car accident, “His life is over; he'll be unhappy forever.” The accident happened a year ago.",
+"soru": "According to Beruria Cohn's findings, what can be said about this prediction?",
+"secenekler": [
+"It is right; paraplegics are unhappy most of the time even after a year",
+"It is right; people who know paraplegics make more pessimistic predictions",
+"It is probably exaggerated; those who don't see adaptation overestimate",
+"No prediction is possible, because there are no data on adaptation"
+],
+"aciklama": "For a year after the accident, those who knew a paraplegic predicted a bad mood 41% of the time and those who did not predicted 68%. Those without personal knowledge cannot foresee that attention is withdrawn from the condition over time."
+},
+{
+"durum": "A friend has seemed cheerful lately, but when asked, “Are you satisfied with your life?” she says, “Not at all.” She was divorced recently.",
+"soru": "How does the book explain this contradiction?",
+"secenekler": [
+"Looking cheerful is an act; in reality she is always unhappy",
+"Life-satisfaction questions always measure experience accurately",
+"Divorce permanently resets experienced well-being to zero",
+"The question reminds her of the divorce"
+],
+"aciklama": "The chapter's example sentence: for someone who looks cheerful most of the time but says she is very unhappy when asked, the question must make her think of her recent divorce."
+},
+{
+"durum": "At 18, a young person says that his most important goal in life is “to become a famous performing artist,” and he has no other goal.",
+"soru": "According to the long-term study in the book, what can be said about this?",
+"secenekler": [
+"Measured by satisfaction 20 years later, this was the least promising goal",
+"This was the most promising goal for life satisfaction 20 years later",
+"Goals were found to have no relationship to satisfaction in adulthood",
+"Artistic goals raised only income and did not affect satisfaction"
+],
+"aciklama": "Goals that are especially difficult to attain are a recipe for a dissatisfied adulthood; the least promising goal was “becoming accomplished in a performing art.” (The book presents this as an average finding, not as an individual prophecy.)"
+},
+{
+"durum": "A software developer who has just moved from Ohio to California says in surveys that he is much more satisfied with his life than before.",
+"soru": "According to the book, what might this answer reflect?",
+"secenekler": [
+"That climate permanently doubles daily happiness",
+"That the move and the contrast in climate come to mind",
+"That Californians are genetically happier",
+"That Ohio is the only state that lowers life satisfaction"
+],
+"aciklama": "An aspect becomes salient when a contrasting alternative is available. A recent mover reports being happier because he thinks of the climate, whether or not he really is happier."
+}
+],
+"sorular": [
+{
+"soru": "What is the source of the data for the marriage chart in Figure 16?",
+"secenekler": [
+"The Gallup World Poll",
+"The DRM studies",
+"Student surveys at Princeton",
+"The German Socio-Economic Panel"
+],
+"aciklama": "From the analysis of the German Socio-Economic Panel by Andrew Clark, Ed Diener and Yannis Georgellis."
+},
+{
+"soru": "Which term of Gilbert and Wilson's is applied to the decision to marry?",
+"secenekler": [
+"An error of affective forecasting",
+"A tendency toward loss aversion",
+"Representativeness",
+"The anchoring effect"
+],
+"aciklama": "For many people, the decision to marry reflects a massive error of affective forecasting."
+},
+{
+"soru": "What does Kahneman propose as an alternative reading of the marriage chart?",
+"secenekler": [
+"That the likelihood of thinking about the marriage declines",
+"That marriage permanently lowers happiness",
+"That married people deliberately lie in surveys",
+"That happiness is constant and independent of marriage"
+],
+"aciklama": "The chart can be read as a graph of the likelihood that people think of their marriage when asked about their life; as novelty fades, the thought loses salience."
+},
+{
+"soru": "In Norbert Schwarz's experiment, what did half of the participants find on the copying machine?",
+"secenekler": [
+"A dime",
+"A lottery ticket",
+"A thank-you note from the experimenter",
+"A discount coupon"
+],
+"aciklama": "Those who found a dime (10 cents) planted by the experimenter reported markedly higher satisfaction with their life as a whole."
+},
+{
+"soru": "According to the book, what determines the score you quickly assign to your life?",
+"secenekler": [
+"A small sample of highly available ideas",
+"A careful weighting of each domain of life",
+"The average happiness of the past year",
+"Income level and state of health"
+],
+"aciklama": "The score is determined not by a careful weighting of the domains of life but by a small sample of highly available ideas."
+},
+{
+"soru": "How did the experienced well-being of women who lived with and without a partner compare in the DRM?",
+"secenekler": [
+"Those with partners were markedly happier",
+"Those without partners were happier",
+"There was no overall difference",
+"There was a difference only on weekends"
+],
+"aciklama": "There was no overall difference; marriage improved some aspects (less loneliness, more lovemaking) and worsened others (fewer friends, more housework)."
+},
+{
+"soru": "According to the book, how heritable is the disposition for well-being?",
+"secenekler": [
+"It is not heritable at all",
+"It is as heritable as height or intelligence",
+"It passes only through the mother's temperament",
+"It is heritable only in early childhood"
+],
+"aciklama": "According to studies of twins separated at birth, the disposition for well-being is as heritable as height or intelligence."
+},
+{
+"soru": "In the higher-education study, what was each additional point on the money-importance scale associated with among the 597 physicians?",
+"secenekler": [
+"About $5,000 less income",
+"Over $12,000 of additional household income",
+"No change in income at all",
+"Over $14,000 of additional job income"
+],
+"aciklama": "Among physicians, each additional point meant over $14,000 of extra job income in 1995 dollars; among non-employed married women, over $12,000 of extra household income."
+},
+{
+"soru": "For those who considered money an essential goal, how large was the effect of income on life satisfaction?",
+"secenekler": [
+".57 on a 5-point scale",
+".12 on a 5-point scale",
+"2.5 on a 10-point scale",
+"No meaningful effect was found"
+],
+"aciklama": ".57 point; for those who considered money unimportant, only .12 point."
+},
+{
+"soru": "Measured by life satisfaction 20 years later, what was the least promising goal a young person could have?",
+"secenekler": [
+"Success in a performing art",
+"Being very well-off",
+"Starting a family",
+"Pursuing an academic career"
+],
+"aciklama": "“Becoming accomplished in a performing art”; goals that are especially difficult to attain are a recipe for dissatisfaction."
+},
+{
+"soru": "How did Kahneman change his definition of well-being in light of these findings?",
+"secenekler": [
+"He decided to focus only on the experiencing self",
+"He moved to a hybrid view that considers both selves",
+"He took only life satisfaction as the basis",
+"He decided that well-being cannot be measured"
+],
+"aciklama": "Neither a concept that ignores what people want nor one that ignores how they live is tenable; a hybrid view is needed."
+},
+{
+"soru": "Which sentence sums up the focusing illusion?",
+"secenekler": [
+"“What you see is all there is.”",
+"“Losses always loom larger than gains of the same size.”",
+"“Nothing in life is as important as you think it is when you are thinking about it.”",
+"“Memories are all we get to keep.”"
+],
+"aciklama": "This is the one-sentence essence of the focusing illusion."
+},
+{
+"soru": "What was the origin of the idea of the focusing illusion?",
+"secenekler": [
+"A lottery experiment",
+"A long series of interviews with paraplegics",
+"A family debate about moving",
+"An automobile advertisement"
+],
+"aciklama": "Kahneman's wife had claimed that people are happier in California."
+},
+{
+"soru": "In Kahneman and Schkade's study, how did the life satisfaction of California and Midwestern students compare?",
+"secenekler": [
+"Californians were markedly more satisfied",
+"Midwesterners were slightly more satisfied",
+"There was a difference only in winter",
+"There was no difference at all"
+],
+"aciklama": "There was no difference in life satisfaction between the two regions, although everyone believed Californians were happier."
+},
+{
+"soru": "In the California study, what was the source of the students' shared mistake?",
+"secenekler": [
+"Their ignorance of income differences",
+"Their exaggeration of the importance of climate",
+"Their dislike of their own state",
+"Their misunderstanding of the survey questions from the outset"
+],
+"aciklama": "The error rested on an exaggerated belief in the importance of climate, that is, on WYSIATI, which gives too much weight to climate and too little to other determinants."
+},
+{
+"soru": "According to the book, when do you get pleasure from your car?",
+"secenekler": [
+"Every time you drive it",
+"Only on long journeys",
+"Throughout the first year after buying it",
+"When you think about it"
+],
+"aciklama": "You get pleasure from your car when you think about it, which is not very often."
+},
+{
+"soru": "For a long-term resident, what does the book compare living in California to?",
+"secenekler": [
+"Winning the lottery",
+"Being on vacation all year round",
+"Buying a new car",
+"Having ten toes"
+],
+"aciklama": "Something nice but not much thought about: having ten toes."
+},
+{
+"soru": "Which of these is NOT, according to the book, one of the exceptions to which people do not adapt?",
+"secenekler": [
+"Chronic pain",
+"Constant loud noise",
+"Paraplegia",
+"Severe depression"
+],
+"aciklama": "Paraplegia is not an exception; paraplegics are in a fairly good mood more than half the time even one month after the accident."
+},
+{
+"soru": "According to the book, what does adaptation to a new situation largely consist of?",
+"secenekler": [
+"Forgetting information about the situation",
+"Constantly re-evaluating the situation",
+"Thinking less and less about it",
+"Comparing it with others"
+],
+"aciklama": "Adaptation is thinking less and less about the situation; long-term circumstances are part-time states."
+},
+{
+"soru": "In Beruria Cohn's study, what proportion of time in a bad mood did people who did not know a paraplegic predict for a year after the accident?",
+"secenekler": [
+"41%",
+"68%",
+"75%",
+"70%"
+],
+"aciklama": "Those who did not know one said 68% and those who did said 41%; for one month after, the estimates were 70% and 75%."
+},
+{
+"soru": "Which finding about colostomy patients points to a focusing illusion?",
+"secenekler": [
+"They were far unhappier than healthy people in experience sampling",
+"They hardly thought about the colostomy during the day",
+"They would give up years of life although their experience was normal",
+"After the colostomy was reversed, they remembered that period fondly"
+],
+"aciklama": "Experience sampling showed no difference from healthy people, yet patients were willing to give up years of life; those whose colostomy was reversed remembered the period as awful."
+},
+{
+"soru": "Who proposed the term “miswanting”?",
+"secenekler": [
+"Ed Diener and Andrew Clark",
+"Gilbert and Wilson",
+"Kahneman and Schkade",
+"Norbert Schwarz"
+],
+"aciklama": "Gilbert and Wilson, for bad choices that arise from errors of affective forecasting."
+},
+{
+"soru": "What is the crucial difference in the comparison between a car and a weekly club?",
+"secenekler": [
+"The car is more expensive",
+"The club always demands attention; the car does not",
+"Attention to the club fades over time",
+"The club is not exciting at all at first"
+],
+"aciklama": "Both are exciting at first; but you stop paying attention to the car as you drive it, whereas you always attend to the social interaction."
+},
+{
+"soru": "In what form does duration neglect appear in prospect theory?",
+"secenekler": [
+"Losses loom larger than gains",
+"Probabilities are weighted linearly",
+"Outcomes are evaluated in terms of total wealth",
+"A state is represented by the transition to it"
+],
+"aciklama": "The decision utility of winning a lottery corresponds to the intensity of the reaction to the news of winning; adaptation to the new state is neglected."
+}
+],
+"kartlar": [
+{
+"on": "Figure 16 (the marriage chart)",
+"arka": "German Socio-Economic Panel: life satisfaction peaks in the year of marriage and then drops steeply."
+},
+{
+"on": "Affective forecasting error",
+"arka": "Mispredicting one's future feelings (Gilbert and Wilson)."
+},
+{
+"on": "The attention reading of the marriage chart",
+"arka": "The likelihood of thinking about the marriage when asked about one's life; it falls as novelty fades."
+},
+{
+"on": "The dating question",
+"arka": "Students first asked about their number of dates reported their happiness as if dating were the only thing that mattered."
+},
+{
+"on": "The dime experiment (Schwarz)",
+"arka": "Those who found 10 cents on the copying machine said they were more satisfied with their lives."
+},
+{
+"on": "Mood heuristic",
+"arka": "Answering the life-satisfaction question according to one's current mood."
+},
+{
+"on": "What determines the life score?",
+"arka": "Not a careful weighting of domains, but a small, highly available sample of ideas."
+},
+{
+"on": "Marriage and experience (DRM)",
+"arka": "No difference on average: less loneliness and more sex, but fewer friends and more housework."
+},
+{
+"on": "The heritability of temperament",
+"arka": "The disposition for well-being is as heritable as height or intelligence (twins raised apart)."
+},
+{
+"on": "The higher-education goals study",
+"arka": "~12,000 people who started in 1976; the money goal at 18 predicted income and satisfaction 20 years later."
+},
+{
+"on": "The money goal and satisfaction",
+"arka": "Effect of income: .57 for those who saw money as essential, .12 for those who saw it as unimportant (5-point scale)."
+},
+{
+"on": "The least promising youthful goal",
+"arka": "“Becoming accomplished in a performing art.”"
+},
+{
+"on": "A hybrid view of well-being",
+"arka": "Taking into account both what we want (remembering) and how we live (experiencing)."
+},
+{
+"on": "Focusing illusion",
+"arka": "“Nothing in life is as important as you think it is when you are thinking about it.”"
+},
+{
+"on": "The California study",
+"arka": "Kahneman and Schkade: no difference in life satisfaction, but everyone thinks Californians are happier."
+},
+{
+"on": "The car question",
+"arka": "You enjoy your car only when you think about it; “how much” turns into “how much when I think about it.”"
+},
+{
+"on": "Ten toes",
+"arka": "A long-term circumstance: nice, but not something one thinks much about."
+},
+{
+"on": "Contrast and salience",
+"arka": "An aspect becomes salient when a contrasting alternative is available (the recent mover)."
+},
+{
+"on": "Exceptions with no adaptation",
+"arka": "Chronic pain, constant noise, severe depression."
+},
+{
+"on": "What is adaptation?",
+"arka": "Thinking less and less about the new situation; long-term circumstances are part-time states."
+},
+{
+"on": "Beruria Cohn's finding",
+"arka": "After 1 year: those who knew a paraplegic predicted a bad mood 41% of the time, those who did not 68%."
+},
+{
+"on": "The colostomy paradox",
+"arka": "Experience is normal; yet patients would give up years for a shorter life without a colostomy."
+},
+{
+"on": "Miswanting",
+"arka": "A bad choice born of an affective forecasting error (Gilbert and Wilson)."
+},
+{
+"on": "Focalism",
+"arka": "Gilbert and Wilson's name for the focusing illusion."
+},
+{
+"on": "A car or a club?",
+"arka": "A car stops drawing attention over time; a weekly club always demands it. The car's benefit is exaggerated."
+},
+{
+"on": "Representation by transition",
+"arka": "In prospect theory a state is represented by the transition to it; adaptation and time are neglected."
+}
+],
+"gorsel_sorular": [
+{
+"soru": "The chart shows the life satisfaction reported by the same people around a major life event (year 0). According to Kahneman's alternative interpretation, what does the peak around year 0 best reflect?",
+"secenekler": [
+"The likelihood that this event comes to mind when the question is asked",
+"A real happiness that rises permanently and never declines",
+"Participants answering the survey ever more honestly",
+"The direct result of a temporary increase in income"
+],
+"aciklama": "This is the marriage chart. According to Kahneman, it tracks the likelihood of thinking about the marriage when asked about one's life; as novelty wears off, the thought loses salience."
+},
+{
+"soru": "This life-satisfaction chart is drawn around a marriage. In Gilbert and Wilson's terms, the failure of marrying couples to foresee this pattern is an example of which error?",
+"secenekler": [
+"The regression-to-the-mean fallacy",
+"An error of affective forecasting",
+"The anchoring effect",
+"Loss aversion"
+],
+"aciklama": "For many people, the decision to marry reflects a massive error of affective forecasting; couples believe the statistics do not apply to them."
+}
+]
+}

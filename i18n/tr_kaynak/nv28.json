@@ -1,0 +1,615 @@
+{
+ "id": "nv28",
+ "kitap": "voss",
+ "bolum": "Bölüm 10 — Kara Kuğuyu Bul (Find the Black Swan)",
+ "baslik": "Kara Kuğular ve Üç Tür Koz",
+ "alt": "Bilinmeyen bilinmeyenler, olumlu-olumsuz-normatif koz ve “dinini bilmek”",
+ "ozet": "Müzakerede oyunu değiştiren bilgiler çoğu zaman hiç aklımıza gelmeyenlerdir. Bu modülde 1981 Rochester rehine krizinde gözden kaçan kara kuğuları, bilinen ve bilinmeyen bilgi türlerini, Voss'un “her tarafta en az üç kara kuğu vardır” hipotezini, kozun (leverage) ne olduğunu ve üç türünü, Dwight Watson'ın traktör krizinde “dinini bilmenin” nasıl sonuç verdiğini öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Rochester, 17 Haziran 1981: William Griffin",
+   "metin": "Otuz yedi yaşındaki William Griffin, ailesinin Rochester'daki evinde merdivenden indi ve tek kelime etmeden üç el ateş ederek annesini ve duvar kâğıdı yapıştıran bir ustayı öldürdü, üvey babasını ağır yaraladı. Ardından iki sokak ötedeki bankaya koşarken bir işçiyi ve iki kişiyi daha vurdu; bankada dokuz çalışanı rehin alıp müşterileri çıkardı. Üç buçuk saat boyunca yüzden fazla mermi ateşledi, ilk gelen iki polisi ve banka yakınından geçen altı kişiyi yaraladı; polis yaralı bir memuru kurtarmak için çöp kamyonunu kalkan olarak kullandı. Saat 14.30'da banka müdürüne polisi aratıp mesaj iletti: Saat üçte polis bankanın önüne gelip otoparkta onunla çatışmaya girecek, yoksa rehineleri öldürüp cesetlerini dışarı atmaya başlayacaktı. O güne kadar ABD tarihinde hiçbir rehineci son tarih dolduğunda bir rehineyi öldürmemişti; son tarih, zihni odaklamanın bir yoluydu ve kötü adamların asıl istediği para, saygı ve helikopterdi. Herkes bunu biliyordu; değişmez bir “bilinen bilinen”di. Saat tam üçte Griffin, yirmi dokuz yaşındaki veznedar Margaret Moore'a cam kapıya yürümesini söyledi. Moore bekâr bir anne olduğunu haykırdı; Griffin duymadı ya da umursamadı ve iki el ateşle onu öldürdü. Ardından boy aynası gibi bir pencereye gidip bedenini cama dayadı; karşı kilisedeki keskin nişancı onu vurdu. Griffin para, saygı ya da kaçış yolu istemiyordu; dışarı ancak ceset torbası içinde çıkmak istiyordu.",
+   "noktalar": [
+    "Griffin bankada dokuz kişiyi rehin aldı, yüzden fazla mermi attı",
+    "Talep: saat üçte polisle otoparkta çatışma",
+    "O güne dek hiçbir rehineci son tarihte rehine öldürmemişti",
+    "Saat üçte Margaret Moore öldürüldü",
+    "Griffin keskin nişancının görüş alanına kendini attı",
+    "Varsayılan “bilinen bilinen” çöktü"
+   ]
+  },
+  {
+   "baslik": "Kara Kuğu kuramı: Taleb ve Vlamingh",
+   "metin": "Kara Kuğu kuramı, daha önce imkânsız sanılan ya da hiç düşünülmemiş şeylerin gerçekleştiğini söyler. Bu, milyonda bir ihtimalli şeylerin bazen olması değil, hiç hayal edilmemiş şeylerin gerçekten yaşanmasıdır. Kavramı risk analisti Nassim Nicholas Taleb, Fooled by Randomness (2001) ve The Black Swan (2007) kitaplarıyla popülerleştirdi; ama terim çok daha eskidir. On yedinci yüzyıla kadar insanlar yalnızca beyaz kuğu hayal edebiliyordu, çünkü görülen bütün kuğular beyazdı; on yedinci yüzyıl Londra'sında imkânsız şeylere “kara kuğu” denirdi. Sonra Hollandalı kâşif Willem de Vlamingh 1697'de Batı Avustralya'ya gitti ve bir kara kuğu gördü; düşünülemeyen birden gerçek oldu. Kara kuğular elbette bir metafordur: Pearl Harbor, internetin yükselişi, 11 Eylül ve yakın tarihli bankacılık krizi gibi. Bunların hiçbiri öngörülmedi; ama geriye bakınca işaretlerin hepsi oradaydı, sadece insanlar dikkat etmiyordu. Taleb'in kullanımında kara kuğu, geçmiş deneyime dayalı tahminlerin işe yaramazlığını simgeler: olağan beklentilerimizin dışında kalan ve bu yüzden öngörülemeyen olaylar ya da bilgilerdir.",
+   "noktalar": [
+    "Kara kuğu: hiç hayal edilmemiş şeyin gerçekleşmesi",
+    "Taleb: Fooled by Randomness (2001), The Black Swan (2007)",
+    "Willem de Vlamingh, 1697, Batı Avustralya",
+    "Örnekler: Pearl Harbor, internet, 11 Eylül, bankacılık krizi",
+    "İşaretler oradaydı; dikkat edilmedi",
+    "Geçmiş deneyime dayalı tahminlerin sınırı"
+   ]
+  },
+  {
+   "baslik": "Bilinen bilinenler, bilinen bilinmeyenler, bilinmeyen bilinmeyenler",
+   "metin": "Bu kavram müzakere için hayatidir, çünkü her görüşmede farklı türde bilgiler vardır. Karşı tarafın adı, teklifi ve diğer müzakerelerden edindiğimiz deneyimler gibi bildiğimiz şeyler bilinen bilinenlerdir (known knowns). Var olduğundan emin olduğumuz ama içeriğini bilmediğimiz şeyler, örneğin karşı tarafın hastalanıp bizi başka bir muhatapla bırakma ihtimali, bilinen bilinmeyenlerdir (known unknowns); bunlar poker jokerleri gibidir: orada olduklarını bilirsin ama kimin elinde olduğunu bilmezsin. Ama en önemlisi, bilmediğimizi bilmediğimiz şeylerdir: hiç hayal etmediğimiz ama ortaya çıksa oyunu değiştirecek bilgiler. Belki karşı taraf rakip bir şirkete geçeceği için anlaşmanın başarısız olmasını istiyordur. Bu bilinmeyen bilinmeyenler (unknown unknowns) kara kuğulardır. Rochester'da Van Zandt ve aslında bütün FBI, bilinen bilinenlere ve önceki beklentilere o kadar sıkı bağlıydı ki öngörülebilirin dışında bir şey olduğunu gösteren ipuçlarını ve bağlantıları göremediler.",
+   "noktalar": [
+    "Bilinen bilinenler: ad, teklif, geçmiş deneyim",
+    "Bilinen bilinmeyenler: poker jokerleri gibi",
+    "Bilinmeyen bilinmeyenler = kara kuğular",
+    "Örnek: karşı taraf rakibe geçeceği için anlaşmanın batmasını istiyor",
+    "Bilinenlere aşırı bağlılık ipuçlarını kör eder"
+   ]
+  },
+  {
+   "baslik": "Gözden kaçan üç kara kuğu ve “polis eliyle intihar”",
+   "metin": "Voss bu hikâyeyi Quantico'daki bir eğitimde bizzat Clint Van Zandt'tan dinledi ve onu suçlamak istemediğini vurgular; Van Zandt olayı öne çıkararak bütün kolluk kuvvetlerine hizmet etmişti. Hikâye, bir kişinin kolluk kuvvetlerinden ölümcül bir tepki almak için kasıtlı olarak kriz yarattığı “polis eliyle intihar” (suicide by cop) olgusuna bir girişti; ama daha büyük ders, beklenmedik olanı tanımanın önemiydi. O gün polis memuru O'Brien bankayı tekrar tekrar aradı ama telefonu açan çalışan hemen kapattı. Rehineciler her zaman konuşur, çünkü her zaman talepleri vardır; duyulmak, saygı görmek ve para almak isterler. Bu adam konuşmuyordu: durumun bilinenin dışında olduğu o an anlaşılmalıydı. Sonra bir polis birkaç sokak ötede bir çift cinayet ve ağır yaralı bildirildiğini haber verdi. Van Zandt “Bunu bilmemiz gerekiyor mu? Bağlantı var mı?” diye sordu; kimse zamanında öğrenemedi. Öğrenselerdi ikinci kara kuğuyu, Griffin'in para talep etmeden birkaç kişiyi zaten öldürdüğünü görebilirlerdi. Birkaç saat sonra Griffin bir rehineye polise telefonda bir not okuttu: talep yoktu, hayatı ve maruz kaldığı haksızlıklar üzerine dağınık bir öfke metniydi. Not o kadar uzun ve odaksızdı ki hiç sonuna kadar okunmadı; bu yüzden üçüncü kara kuğu kaçırıldı: “…polis canımı aldıktan sonra…” Griffin ölmek istiyordu ve bunu polisin yapmasını istiyordu. FBI daha önce hiç yaşanmamış bu durumu eski kalıplara sığdırmaya çalıştı.",
+   "noktalar": [
+    "Polis eliyle intihar (suicide by cop)",
+    "Kara kuğu 1: rehineci konuşmuyordu",
+    "Kara kuğu 2: para talep etmeden yaptığı önceki cinayetler",
+    "Kara kuğu 3: notta “polis canımı aldıktan sonra” cümlesi",
+    "Yeni durum eski kalıplara sığdırılmaya çalışıldı"
+   ]
+  },
+  {
+   "baslik": "Bilinmeyen bilinmeyenleri ortaya çıkarmak: üç kara kuğu hipotezi",
+   "metin": "Rochester'ın dersi şudur: bir vakanın parçaları bir araya gelmiyorsa bunun nedeni genellikle referans çerçevemizin yanlış olmasıdır; beklentilerimizden kurtulmadıkça asla bir araya gelmezler. Her vaka yenidir. Bildiklerimiz bize yol göstermeli ama bilmediklerimize karşı kör etmemelidir; her duruma esnek ve uyumlu kalmalı, her zaman bir acemi zihnini (beginner's mind) korumalı, deneyimimizi abartmamalı ve o an önümüze gelen bilgi ve duygu gerçeklerini küçümsememeliyiz. Bilinen bilinenlere aşırı güven müzakereciyi varsayımlara zincirliyorsa, bilinmeyen bilinmeyenlere karşı artan bir açıklık da onu dramatik atılımlar yaratacak şeyleri görmeye ve duymaya serbest bırakabilir. Voss bu hikâyeyi duyduğu andan itibaren müzakereye yaklaşımını tamamen değiştirmesi gerektiğini anladı. Her müzakerede her iki tarafın da elinde, öbür tarafça keşfedilse her şeyi değiştirecek en az üç kara kuğu, yani üç bilgi parçası olduğu hipotezini kurdu; deneyimi bunu doğruladı. Şirketine Black Swan adını vermesi tesadüf değildir. Kara kuğuları bulup onlara göre hareket etmek bir zihniyet değişimi gerektirir: müzakereyi tek boyutlu hamle-karşı hamle dama oyunundan, daha duygusal, uyumlu, sezgisel ve gerçekten etkili üç boyutlu bir oyuna taşır.",
+   "noktalar": [
+    "Parçalar uymuyorsa referans çerçeven yanlıştır",
+    "Her vaka yenidir: bilinenler yol göstersin, kör etmesin",
+    "Acemi zihni (beginner's mind) koru",
+    "Hipotez: her tarafta en az üç kara kuğu vardır",
+    "Şirketin adı: The Black Swan Group",
+    "Dama oyunundan üç boyutlu oyuna"
+   ]
+  },
+  {
+   "baslik": "Kara kuğu avcısının zihniyeti",
+   "metin": "Kara kuğu bulmak elbette kolay değildir; hepimiz bir ölçüde körüz ve köşeyi dönmeden arkasında ne olduğunu bilemeyiz. Bu yüzden yerleşik zihin yollarını açmalı, daha sezgisel ve incelikli dinleme biçimlerini benimsemelisin. Bu, müzakerecilerden mucitlere ve pazarlamacılara kadar herkes için hayatidir: bilmediğin şey seni ya da anlaşmanı öldürebilir. En temel zorluk, insanların müşteriye, kullanıcıya, karşı tarafa hangi soruları soracaklarını bilmemesidir; doğru sorgulanmadıkça çoğu insan istediğin bilgiyi ifade edemez. Dünya Steve Jobs'a iPad istediğini söylemedi; o, ihtiyacımızı, yani o kara kuğuyu, bilginin orada olduğunu bilmeden ortaya çıkardı. Sorun şu ki geleneksel soru sorma ve araştırma teknikleri bilinen bilinenleri doğrulamak ve belirsizliği azaltmak için tasarlanmıştır; bilinmeyene inmezler. Karşı taraf “Çok güzel bir arsa” deyip onun zehirli atık sahası olduğunu söylemeyebilir; “Komşular gürültülü mü? Herkes biraz ses yapar” deyip her gece bir heavy metal grubunun prova yaptığını gizleyebilir. Bilinmeyenleri ortaya çıkarmak için dünyayı sorgulamalı, çağrı yapmalı ve cevabı yoğun biçimde dinlemelisin: çok soru sor, sözsüz ipuçlarını oku ve gözlemlerini karşı tarafla paylaş. Kamuflajın arkasındaki gerçeği hisset, rahatsızlığı ve yalanı ele veren küçük duraklamaları fark et. Beklediğini doğrulamaya çalışma; çalışırsan onu bulursun. Voss'un şirketi ne kadar araştırma yapmış olursa olsun hep şunu sorar: “Şu anda neden bunu iletiyorlar?” Müzakere bir rakiple yarışmaktan çok ip üstünde yürümeye benzer: son hedefe fazla odaklanmak seni bir sonraki adımdan uzaklaştırır; bir sonraki adıma odaklan, adımlar tamamlandıkça ip seni sona götürür. Çoğu insan kara kuğuların sıkı korunan gizli bilgiler olduğunu sanır; oysa çoğu zaman tamamen zararsız görünürler ve iki taraf da önemlerinin farkında olmayabilir.",
+   "noktalar": [
+    "Bilmediğin şey seni ya da anlaşmanı öldürebilir",
+    "İnsanlar doğru sorgulanmadan istenen bilgiyi ifade edemez (iPad örneği)",
+    "Klasik araştırma bilinenleri doğrular, bilinmeyene inmez",
+    "Çok sor, sözsüz ipuçlarını oku, gözlemlerini söyle",
+    "“Şu anda neden bunu iletiyorlar?”",
+    "İp üstünde yürümek: bir sonraki adıma odaklan; kara kuğular çoğu zaman zararsız görünür"
+   ]
+  },
+  {
+   "baslik": "Koz (leverage) nedir?",
+   "metin": "Kara kuğular neden bu kadar faydalı? Cevap kozdur: kara kuğular koz çarpanlarıdır (leverage multipliers), sana üstünlük sağlar. Kuramda koz, kayıp yaşatma ve kazancı esirgeme becerisidir: karşı taraf nerede kazanmak istiyor, neyi kaybetmekten korkuyor? Pratikte ise irrasyonel algılarımız gerçekliğimizdir; kayıp ve kazanç kaygan kavramlardır ve çoğu zaman sana karşı gerçekte ne kadar koz olduğu değil, karşı tarafın senin onlara karşı ne kadar kozun olduğunu düşündüğü önemlidir. Voss bu yüzden her zaman koz olduğunu söyler: temelde duygusal bir kavram olduğu için var olsun olmasın üretilebilir. Seninle konuşuyorlarsa kozun vardır. Bir adam kaçırmada koz kimdedir? Çoğu kişi kaçıranda der; evet, kaçıranın elinde sevdiğin biri vardır, ama senin elinde de onun arzuladığı bir şey vardır. Üstelik kaçıranın sattığı emtia için kaç alıcısı var? Tek alıcısı olan hangi iş başarılıdır? Kozun zaman, ihtiyaç ve rekabet gibi pek çok girdisi vardır: evini hemen satman gerekiyorsa son tarihi olmayan birine göre daha az kozun vardır; satmak isteyip zorunda değilsen daha fazla, birden çok kişi aynı anda teklif veriyorsa daha da fazla. Koz güçle aynı şey değildir: Donald Trump'ın çok gücü vardır ama çölde mahsur kalsa ve kilometrelerce tek dükkânın sahibinde istediği su olsa koz satıcıdadır. Kozu taraflar arasında çalkalanan bir sıvı gibi düşün: hangi tarafın, o anda, müzakere çökerse kaybedecek en çok şeyi olduğunu hissettiğine dikkat et. Kaybedecek daha çok şeyi olduğunu hisseden ve bundan en çok korkan tarafın kozu azdır. Koz elde etmek için karşı tarafı, anlaşma bozulursa gerçek bir şey kaybedeceğine ikna etmelisin.",
+   "noktalar": [
+    "Kara kuğular koz çarpanıdır",
+    "Koz: kayıp yaşatma ve kazancı esirgeme becerisi",
+    "Önemli olan karşı tarafın algıladığı kozdur; koz üretilebilir",
+    "Seninle konuşuyorlarsa kozun vardır",
+    "Girdiler: zaman, ihtiyaç, rekabet; koz ≠ güç (çöldeki su)",
+    "Kaybedecek daha çok şeyi olduğunu hisseden taraf daha az kozludur"
+   ]
+  },
+  {
+   "baslik": "Olumlu koz (Positive leverage)",
+   "metin": "Olumlu koz, bir müzakerecinin karşı tarafın istediği şeyleri sağlama ya da esirgeme becerisidir. Karşı taraf “İstiyorum…” dediğinde, örneğin “Arabanı satın almak istiyorum”, olumlu kozun vardır. O an güç sendedir: arzusunu gerçekleştirebilir, esirgeyip acı yaşatabilir ya da onun arzusunu başka bir tarafla daha iyi bir anlaşma yapmak için kullanabilirsin. Kitaptaki örnek: işini satışa çıkardıktan üç ay sonra bir alıcı nihayet “Evet, almak isterim” der. Sevinirsin ama birkaç gün sonra hakaret edercesine düşük bir teklif gelir ve elindeki tek teklif budur. Umarım başka alıcılarla da, gündelik de olsa, temasın olmuştur; varsa bu teklifi rekabet hissi yaratıp bir açık artırma başlatmak için kullanabilirsin, en azından onları bir seçim yapmaya zorlarsın. Başka teklifin olmasa ya da bu alıcı ilk tercihin olsa bile, karşı taraf arzusunu açığa vurmadan öncesine göre daha güçlüsündür: onun istediğini sen kontrol edersin. Deneyimli müzakereciler bu yüzden teklif yapmayı geciktirir; kozlarını kaybetmek istemezler. Olumlu koz müzakere psikolojini iyileştirmelidir: yatırımcıdan bir şey istediğin bir durumdan, ikinizin de birbirinden bir şey istediği bir duruma geçmişsindir. Sonra karşı tarafın istediği başka şeyleri belirleyebilirsin: belki işini zamana yayarak almak istiyordur, fiyatı artırırsa ona yardım et; belki teklifi bütün parasıdır, o zaman bu teklife işin yalnızca yüzde 75'ini satabileceğini söyleyerek istediğini almasına yardım et.",
+   "noktalar": [
+    "Olumlu koz: istediklerini sağlama ya da esirgeme",
+    "Karşı taraf “İstiyorum…” dediğinde ortaya çıkar",
+    "Başka alıcılarla temas = rekabet ve açık artırma",
+    "Deneyimliler kozu kaybetmemek için teklif yapmayı geciktirir",
+    "Artık ikiniz de birbirinizden bir şey istiyorsunuz",
+    "Örnek: parası yetmiyorsa işin yüzde 75'ini sat"
+   ]
+  },
+  {
+   "baslik": "Olumsuz koz (Negative leverage)",
+   "metin": "Olumsuz koz, sivillerin “koz” kelimesini duyunca aklına gelen şeydir: müzakerecinin karşı tarafa acı çektirme becerisi. Tehditlere dayanır: “Taahhüdünü yerine getirmezsen ya da faturanı ödemezsen itibarını yok ederim” diyebiliyorsan olumsuz kozun vardır. Bu tür koz, kayıptan kaçınma yüzünden dikkat çeker: psikologların defalarca kanıtladığı gibi olası kayıplar insan zihninde benzer kazançlardan daha büyük görünür. İyi bir anlaşma bizi riskli bir bahse itebilir ama itibarımızı yok olmaktan kurtarmak çok daha güçlü bir motivasyondur. Hangi kara kuğuları aramalısın? Etkili müzakereciler karşı taraf için neyin önemli olduğunu gösteren, çoğu zaman dolaylı olarak açığa çıkan bilgileri arar: Seyircisi kim? Onun için statü ve itibar neyi ifade ediyor? En çok neden endişe ediyor? Bir yöntem masanın dışına çıkıp karşı tarafı tanıyan üçüncü bir kişiyle konuşmaktır; en etkili yöntem ise bilgiyi karşı tarafla etkileşimlerinden toplamaktır. Ama Voss bir uyarı yapar: doğrudan tehditlere inanmaz, ince olanlarında bile son derece dikkatlidir. Tehditler nükleer bomba gibidir; temizlemesi zor zehirli bir kalıntı bırakır. Olumsuz kozu karşı tarafın boğazına tıkarsan bu onun özerkliğini elinden almak gibi algılanabilir; insanlar çoğu zaman özerkliklerinden vazgeçmektense ölmeyi tercih eder, en azından irrasyonel davranıp müzakereyi kapatırlar. Daha ince bir teknik, olumsuz kozunu etiketleyerek saldırmadan görünür kılmaktır: “Her zaman zamanında ödemiş olmaya çok değer veriyorsunuz gibi görünüyor” ya da “Beni nasıl bir durumda bıraktığınızı umursamıyorsunuz gibi görünüyor.”",
+   "noktalar": [
+    "Olumsuz koz: acı çektirme becerisi, tehditlere dayanır",
+    "Kayıptan kaçınma nedeniyle güçlüdür",
+    "Ara: seyircisi kim, statü ne demek, en çok neden endişeli",
+    "Tehditler nükleer bomba gibidir; zehirli kalıntı bırakır",
+    "Özerklik elinden alınan kişi irrasyonelleşir",
+    "Etiketle: “Her zaman zamanında ödemeye değer veriyorsunuz gibi görünüyor”"
+   ]
+  },
+  {
+   "baslik": "Normatif koz (Normative leverage)",
+   "metin": "Her insanın bir kurallar dizisi ve ahlaki bir çerçevesi vardır. Normatif koz, karşı tarafın normlarını ve standartlarını kendi pozisyonunu ilerletmek için kullanmaktır. Onların inançları ile eylemleri arasındaki tutarsızlıkları gösterebiliyorsan normatif kozun vardır; kimse ikiyüzlü görünmekten hoşlanmaz. Örneğin karşı taraf bir şirket satın alırken genellikle nakit akışının belli bir katını ödediğini ağzından kaçırırsa, istediğin fiyatı o değerlemeyi yansıtacak biçimde çerçeveleyebilirsin. Normatif koz sağlayan kara kuğuları keşfetmek, karşı tarafın neye inandığını sormak ve açık yürekle dinlemek kadar kolay olabilir. Amaç, hangi dili konuştuklarını görmek ve aynı dili onlara geri konuşmaktır.",
+   "noktalar": [
+    "Normatif koz: karşı tarafın norm ve standartlarını kullanmak",
+    "İnanç ile eylem arasındaki tutarsızlık = koz",
+    "Kimse ikiyüzlü görünmek istemez",
+    "Örnek: “Genelde nakit akışının şu katını öderiz” → fiyatı buna göre çerçevele",
+    "Neye inandıklarını sor; onların dilini konuş"
+   ]
+  },
+  {
+   "baslik": "Dinini bil: Dwight Watson ve traktör krizi (Know their religion)",
+   "metin": "Mart 2003'te Kuzey Carolinalı tütün çiftçisi Dwight Watson, pankartlarla ve ters çevrilmiş bir ABD bayrağıyla süslediği John Deere traktörünü cipine bağlayıp Washington'a çekti; tütün çiftçilerini batırdığını düşündüğü hükümet politikalarını protesto ediyordu. Traktörünü Washington Anıtı ile Vietnam Gazileri Anıtı arasındaki bir göle sürdü ve içinde olduğunu iddia ettiği “organofosfat” bombalarıyla patlatmakla tehdit etti. Polis sekiz blokluk bir alanı kapattı; başkent kilitlendi. Watson Washington Post'a, Tanrı'nın ona bu protestoyu emrettiğini, teslim olmayacağını ve cennete gitmeye hazır olduğunu söyledi. Voss, Ulusal Alan'daki dönüştürülmüş bir karavanda FBI ekibine ve Park Polisi'ne liderlik etti; keskin nişancıların ateş izni vardı. Yazara göre bu tür gergin bir müzakerede başarıyı ne kadar iyi konuştuğun değil, ne kadar iyi dinlediğin belirler; görünür müzakerenin altında kara kuğuların yaşadığı gizli bir alan vardır. Bu alana erişim çoğu zaman karşı tarafın dünya görüşünü, varoluş nedenini, yani “dinini” (bazen Tanrı'yı içerir ama her zaman değil) anlamaktan geçer; bu da masanın ötesine, karşı tarafın duygusal ve diğer hayatına girmek demektir. Voss bu yüzden Watson'ı mantıkla teslime ikna etmeye değil, kim olduğunu ortaya çıkarmaya çalıştı. Beş kuşaktır ailesine ait 1.200 dönümlük (acre) çiftliğinde geçinemiyordu; kuraklık ve yarıya indirilen ürün kotası onu bitirmişti. İlgi istiyordu; bu olumlu koz verdi. Ayrıca bir gaziydi ve gazilerin kuralları vardı; bu da normatif kozdu. 1970'lerde 82. Hava İndirme Tümeni'nde askerî polisken, düşman hatlarının gerisinde kalırsa takviye üç gün içinde gelmezse onurla geri çekilebileceğini öğrenmişti, ama daha önce değil. Bu, onu bağlayabilecekleri dile getirilmiş bir kuraldı; üstelik geri çekilebileceğini kabul etmesi, ölüm naraları atsa da yaşamak istediğini gösteriyordu.",
+   "noktalar": [
+    "Mart 2003: traktörle göle girip bomba tehdidi",
+    "Başarıyı konuşma değil dinleme belirler",
+    "“Din” = dünya görüşü ve varoluş nedeni",
+    "Olumlu koz: ilgi istiyordu",
+    "Normatif koz: gazi kuralı, üç gün sonra onurlu çekilme",
+    "Çekilme kuralı yaşamak istediğini ele verdi"
+   ]
+  },
+  {
+   "baslik": "Üçüncü Günün Şafağı ve dini doğru okumanın iki ipucu",
+   "metin": "FBI, Watson'ın istediği bir şeyi, yani hayatını elinden alabileceği için olumsuz kozu, ilgi görme arzusundan gelen olumlu kozla birlikte işledi: ulusal haberlere çıkmıştı ve mesajının yaşaması için kendisinin de yaşaması gerekiyordu. Ama Watson'ın kendi arzuları ve korkuları, hayatını yönlendiren normların yanında ikincildi. Üçüncü günü beklemek cazipti ama her saat gerilim artıyordu; patlayıcı olabilirdi, birkaç öfke patlaması yaşamıştı ve tek bir yanlış hareket keskin nişancıların onu vurması demekti. Yine de onu öldürmekle tehdit edemezlerdi; Voss bunun nedenini “güç paradoksu” (paradox of power) olarak açıklar: ne kadar sert itersen o kadar dirençle karşılaşırsın; bu yüzden olumsuz kozu idareli kullanmalısın. Yaklaşık otuz altıncı saatte, Watson'ın ince göndermelerini dikkatle dinleyen FBI ajanı Winnie Miller Voss'a döndü: “O dindar bir Hristiyan. Ona yarının Üçüncü Günün Şafağı olduğunu söyle. Hristiyanlar İsa'nın o gün mezarından çıktığına inanır. İsa Üçüncü Günün Şafağı'nda çıktıysa Watson neden çıkmasın?” Bu, derin dinlemenin parlak bir kullanımıydı: Watson'ın sözlerinin alt metnini dünya görüşüyle birleştirip onu sadece dinlemekle kalmadıklarını, duyduklarını da gösteriyordu ve ona kendisine saygı duyan bir rakibe onurla teslim olma imkânı veriyordu. Taleplerini karşı tarafın karar verirken kullandığı dünya görüşünün içine yerleştirdiğinde saygı gösterirsin; “din” etkilidir, çünkü onun üzerinde otoritesi vardır: piyasa, uzmanlar, Tanrı ya da toplum, onun için neyin adil ve doğru olduğunu belirlemiştir. Sonraki konuşmada ertesi sabahın Üçüncü Günün Şafağı olduğu söylendi; uzun bir sessizlik oldu, Watson öksürdü: “Çıkacağım.” Kırk sekiz saatlik kuşatma bitti; hiç patlayıcı bulunmadı. Voss dini doğru okumak için iki ipucu verir (aşağıda): dinle, yeniden dinle, daha da dinle.",
+   "noktalar": [
+    "Güç paradoksu: ne kadar iterse o kadar direnç",
+    "Winnie Miller: “Yarın Üçüncü Günün Şafağı”",
+    "Talebi karşı tarafın dünya görüşünün içine yerleştir",
+    "“Din”in otoritesi vardır: onun için adil olanı belirler",
+    "Duyduğunu dinle: her şeyi gözden geçir, notları ekiple karşılaştır",
+    "Satır aralarını dinleyecek yedek dinleyiciler kullan"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir müzakerede bir şey “mantıksız” geliyorsa bunu görmezden gelme; çoğu zaman referans çerçevenin yanlış olduğunu gösterir.",
+  "Karşı taraf beklediğin gibi davranmıyorsa (ör. hiç pazarlık etmiyorsa) bunu bir kara kuğu işareti olarak not et.",
+  "Hazırlık yaparken üç sütun aç: bildiklerim, bilmediğini bildiklerim ve aklıma hiç gelmemiş olabilecekler.",
+  "Her önemli görüşmeye “Karşı tarafın elinde en az üç oyun değiştirici bilgi var” varsayımıyla gir.",
+  "Toplantıda kendine sık sık “Şu anda neden bunu söylüyorlar?” diye sor.",
+  "Son hedefe değil bir sonraki adıma odaklan; ip üstünde yürür gibi her adımı sağlam at.",
+  "Ev ya da araba alırken “Komşular nasıl?” gibi sorulara verilen geçiştirici cevapları derinleştir.",
+  "Karşı taraf “İstiyorum” dediğinde olumlu kozun doğduğunu fark et ve hemen teklif yapmaya acele etme.",
+  "Tek bir alıcın olsa bile başka ilgililerle hafif de olsa temas kur; rekabet hissi kozunu artırır.",
+  "Açık tehdit yerine etiket kullan: “Zamanında ödemeye çok önem veriyorsunuz gibi görünüyor.”",
+  "Karşı tarafın “Biz genelde böyle yaparız” cümlelerini not et; teklifini onların kendi standardına göre çerçevele.",
+  "Kişinin değerlerini, inancını, mesleğinin kurallarını öğren; talebini onun dünya görüşüyle uyumlu sun.",
+  "Önemli bir görüşmeden sonra notlarını tekrar oku ve mümkünse bir arkadaşınla karşılaştır; ilk seferde her şeyi duymazsın.",
+  "Kritik görüşmelere sadece satır aralarını dinleyecek bir yedek dinleyici götür."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir alıcı evini görmeye geldi; fiyatı hiç sormadı, pazarlık etmedi ve sadece belirli bir tarihte taşınıp taşınamayacağını üç kez sordu.",
+   "soru": "Kara kuğu yaklaşımına göre bu davranışı nasıl ele almalısın?",
+   "secenekler": [
+    "Garip ama önemsiz bir davranış olarak görüp konuyu fiyata getirmek",
+    "Alıcının ciddi olmadığına karar verip başka alıcılarla ilgilenmek",
+    "Alıcının pazarlık bilmediğini düşünüp fiyatı hemen ve belirgin biçimde yükseltmek",
+    "Tarihin neden önemli olduğunu merak edip kalibre sorularla ortaya çıkarmak"
+   ],
+   "aciklama": "Beklenmedik ve mantıksız görünen davranışlar çoğu zaman kara kuğuların işaretidir. Kitap, beklediğini doğrulamak yerine önündeki gerçeğe açık olmayı ve sorgulamayı önerir."
+  },
+  {
+   "durum": "İşini satmak istiyorsun ve tek bir alıcı “Almak istiyorum” dedi ama çok düşük bir teklif verdi.",
+   "soru": "Olumlu koz dersine göre durumun nedir?",
+   "secenekler": [
+    "Tek teklif olduğu için hiç kozun yok, kabul etmelisin",
+    "Onun istediğini sen kontrol ettiğin için öncekinden daha güçlüsün",
+    "Teklifi reddedip işi satıştan tamamen ve kalıcı olarak hemen çekmelisin",
+    "Fiyatı hemen alıcının teklifine yakın bir rakama indirmelisin"
+   ],
+   "aciklama": "Karşı taraf arzusunu açığa vurduğunda olumlu kozun doğar; tek teklif olsa bile onun istediğini sen kontrol edersin ve parası yetmiyorsa işin bir kısmını satmak gibi seçenekler doğar."
+  },
+  {
+   "durum": "Bir müşteri faturanı geciktiriyor ve sen ona ne kadar kızdığını göstermek istiyorsun.",
+   "soru": "Olumsuz kozu kullanmanın kitapta önerilen ince yolu hangisi?",
+   "secenekler": [
+    "“Her zaman zamanında ödemeye değer veriyorsunuz gibi görünüyor” demek",
+    "“Ödemezseniz sizi sektörde rezil ederim” demek",
+    "Sosyal medyada geç ödemelerden şikâyet eden ve şirketin adını anan bir paylaşım yapmak",
+    "Avukatımın her an dava açabileceğini ima eden sert bir e-posta yazmak"
+   ],
+   "aciklama": "Doğrudan tehditler nükleer bomba gibidir ve karşı tarafın özerkliğini tehdit eder. Kitap, olumsuz kozu etiketleyerek saldırmadan görünür kılmayı önerir."
+  },
+  {
+   "durum": "Bir yatırımcı sohbet sırasında “Biz şirket alırken genelde yıllık nakit akışının beş katını öderiz” dedi.",
+   "soru": "Bu bilgi hangi tür kozdur ve nasıl kullanılır?",
+   "secenekler": [
+    "Olumsuz koz; yatırımcıyı bu sözle tehdit etmek için kullanılır",
+    "Olumlu koz; ona hemen indirim yaparak güven kazanırsın",
+    "Normatif koz; fiyatı onun kendi değerleme standardına göre çerçevelersin",
+    "Hiçbir koz sağlamaz; sadece genel bir sohbet cümlesidir ve not almaya değmez"
+   ],
+   "aciklama": "Normatif koz, karşı tarafın kendi norm ve standartlarını kullanmaktır; kitaptaki örnek tam olarak nakit akışı katı üzerinden fiyat çerçevelemektir."
+  },
+  {
+   "durum": "Kendini ilçe belediyesinin binasına kilitleyen ve “Haklarım yenmeden çıkmam” diyen bir protestocu, sohbet arasında eski bir itfaiyeci olduğunu ve “bir itfaiyecinin görevini bitirmeden yangından çıkmadığını” söyledi.",
+   "soru": "Watson vakasının dersine göre en iyi yaklaşım hangisi?",
+   "secenekler": [
+    "Onu mantıklı argümanlarla protestosunun anlamsız olduğuna ikna etmek",
+    "Polisin her an içeri girebileceğini söyleyerek baskıyı sürekli ve sistemli biçimde artırmak",
+    "Onun kendi meslek kuralı içinde onurlu bir çıkış bulmasına yardım etmek",
+    "Konuşmayı tamamen kesip onun yorulmasını sabırla beklemek"
+   ],
+   "aciklama": "Watson'ın gazi kuralı gibi kişinin kendi normları normatif koz sağlar. Talebi onun dünya görüşünün içine yerleştirmek saygı gösterir ve onurlu bir çıkış sunar."
+  },
+  {
+   "durum": "Gergin bir müzakerede karşı taraf giderek daha inatçı oluyor ve ekip arkadaşın “Ona kaybedeceklerini açıkça söyleyip sıkıştıralım” diyor.",
+   "soru": "Kitaptaki güç paradoksuna göre bu neden riskli?",
+   "secenekler": [
+    "Çünkü ne kadar sert itersen o kadar dirençle karşılaşırsın",
+    "Çünkü tehdit her zaman yasal sorunlara yol açar",
+    "Çünkü karşı taraf kesinlikle anında masadan kalkar ve bir daha hiç geri dönmez",
+    "Çünkü olumsuz koz yalnızca yazılı müzakerelerde işe yarar"
+   ],
+   "aciklama": "Watson vakasında Voss, güç paradoksunu açıklar: baskı arttıkça direnç de artar. Bu yüzden olumsuz koz idareli kullanılmalıdır."
+  },
+  {
+   "durum": "Önemli bir tedarik görüşmesinin kaydını dinlerken ilk seferde dikkatini çekmeyen bir cümle fark ettin: tedarikçi “yeni fabrikamız açılana kadar” demişti.",
+   "soru": "Bölümdeki “dini doğru okumak” ipuçlarına göre ne yapmalısın?",
+   "secenekler": [
+    "Kayıt bir kez dinlendiği için yeni ayrıntıları önemsememek",
+    "Notları ekip arkadaşlarınla karşılaştırıp bu ayrıntıyı sorularla derinleştirmek",
+    "Tedarikçiye bunu gizlediği için güvenmediğini hemen ve açıkça söylemek",
+    "Fabrika haberinin doğruluğunu internetten araştırıp konuyu kapatmak"
+   ],
+   "aciklama": "Kitap her şeyi yeniden gözden geçirmeyi, notları ekiple karşılaştırmayı ve satır aralarını dinleyen yedek dinleyiciler kullanmayı önerir: ilk seferde her şeyi duymazsın."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Rochester 1981 krizinden önce rehine son tarihleri hakkındaki “bilinen bilinen” neydi?",
+   "secenekler": [
+    "Rehineciler son tarihten önce hep teslim olurdu",
+    "Hiçbir rehineci son tarihte bir rehineyi öldürmemişti",
+    "Son tarihler hep gece yarısına konurdu",
+    "Polis son tarihten önce her zaman baskın yapardı"
+   ],
+   "aciklama": "ABD tarihinde o güne kadar hiçbir rehineci son tarih dolduğunda rehine öldürmemişti; son tarih, zihni odaklamanın bir yoluydu."
+  },
+  {
+   "soru": "William Griffin aslında ne istiyordu?",
+   "secenekler": [
+    "Para, saygı ve bir helikopter",
+    "Ailesiyle görüşmek",
+    "Medyada konuşmak",
+    "Polis eliyle hayatına son vermek"
+   ],
+   "aciklama": "Griffin polis eliyle intihar etmek (suicide by cop) istiyordu; dışarı ancak ceset torbası içinde çıkmayı planlamıştı."
+  },
+  {
+   "soru": "Kara Kuğu kavramını popülerleştiren risk analisti kimdir?",
+   "secenekler": [
+    "Psikolog Daniel Kahneman",
+    "Kevin Dutton",
+    "Nassim Nicholas Taleb",
+    "Deepak Malhotra"
+   ],
+   "aciklama": "Taleb, Fooled by Randomness (2001) ve The Black Swan (2007) kitaplarıyla kavramı popülerleştirdi."
+  },
+  {
+   "soru": "1697'de Batı Avustralya'da kara kuğu gören kâşif kimdir?",
+   "secenekler": [
+    "James Cook",
+    "Ferdinand Magellan",
+    "Abel Janszoon Tasman",
+    "Willem de Vlamingh"
+   ],
+   "aciklama": "Hollandalı kâşif Willem de Vlamingh'in gözlemiyle “imkânsız” sayılan şey gerçek oldu."
+  },
+  {
+   "soru": "Kitapta “poker jokerleri”ne benzetilen bilgi türü hangisidir?",
+   "secenekler": [
+    "Bilinen bilinmeyenler",
+    "Bilinen bilinenler",
+    "Bilinmeyen bilinmeyenler",
+    "Bilinmeyen bilinenler"
+   ],
+   "aciklama": "Bilinen bilinmeyenler var olduğunu bildiğimiz ama içeriğini bilmediğimiz şeylerdir; jokerin orada olduğunu bilir, kimde olduğunu bilmezsin."
+  },
+  {
+   "soru": "Kara kuğular hangi bilgi türüdür?",
+   "secenekler": [
+    "Bilinen bilinenler",
+    "Bilinen bilinmeyenler",
+    "Bilinmeyen bilinmeyenler",
+    "Sıkı korunan ticari sırlar"
+   ],
+   "aciklama": "Kara kuğular hiç hayal etmediğimiz ama ortaya çıksa oyunu değiştirecek bilinmeyen bilinmeyenlerdir."
+  },
+  {
+   "soru": "Rochester'da gözden kaçan ilk işaret neydi?",
+   "secenekler": [
+    "Griffin'in çok sayıda talep sıralaması",
+    "Griffin'in telefonda konuşmaması",
+    "Rehinelerin kaçmaya çalışması",
+    "Bankanın alarmının çalışmaması"
+   ],
+   "aciklama": "Rehineciler talepleri olduğu için her zaman konuşur; Griffin konuşmuyordu ve bu durumun bilinenin dışında olduğunu göstermeliydi."
+  },
+  {
+   "soru": "Griffin'in okuttuğu notta kaçırılan kritik cümle neydi?",
+   "secenekler": [
+    "“…polis canımı aldıktan sonra…”",
+    "“…param ödenince…”",
+    "“…helikopter gelince…”",
+    "“…annem ve üvey babam beni affederse…”"
+   ],
+   "aciklama": "Not uzun ve odaksız olduğu için hiç sonuna kadar okunmadı; bu cümle Griffin'in polis tarafından öldürülmek istediğini gösteriyordu."
+  },
+  {
+   "soru": "Rochester'ın dersine göre bir vakanın parçaları uymuyorsa bunun nedeni genelde nedir?",
+   "secenekler": [
+    "Karşı tarafın yalan söylemesi",
+    "Yeterli verinin henüz toplanmamış olması",
+    "Referans çerçevemizin yanlış olması",
+    "Zamanın çok kısıtlı olması"
+   ],
+   "aciklama": "Parçalar beklentilerimizden kurtulmadıkça asla bir araya gelmez; her vaka yenidir."
+  },
+  {
+   "soru": "Voss'un her müzakereyle ilgili hipotezi nedir?",
+   "secenekler": [
+    "Her tarafın en az bir gizli son tarihi vardır",
+    "Her iki tarafın elinde de en az üç kara kuğu vardır",
+    "Her müzakerede üç karar verici bulunur",
+    "Her müzakere üç turda sonuçlanır"
+   ],
+   "aciklama": "Voss, her iki tarafın da elinde öbür tarafça keşfedilse her şeyi değiştirecek en az üç bilgi parçası olduğunu öne sürer; deneyimi bunu doğrulamıştır."
+  },
+  {
+   "soru": "Kara kuğu zihniyeti müzakereyi neyden neye taşır?",
+   "secenekler": [
+    "Satrançtan pokere",
+    "Rekabetten tam ve kalıcı bir uzlaşmaya",
+    "Tek boyutlu damadan üç boyutlu bir oyuna",
+    "Duygudan saf mantığa"
+   ],
+   "aciklama": "Kara kuğuları bulmak müzakereyi hamle-karşı hamle dama oyunundan daha duygusal, uyumlu ve sezgisel üç boyutlu bir oyuna dönüştürür."
+  },
+  {
+   "soru": "Kitaba göre geleneksel soru sorma ve araştırma tekniklerinin sorunu nedir?",
+   "secenekler": [
+    "Bilinmeyene inmeyip bilineni doğrulamaları",
+    "Çok pahalı ve yavaş olmaları",
+    "Karşı tarafı rahatsız etmeleri",
+    "Yalnızca yazılı ve resmî kaynaklara dayanmaları"
+   ],
+   "aciklama": "Bu teknikler bilinen bilinenleri doğrulamak ve belirsizliği azaltmak içindir; bilinmeyene inmezler."
+  },
+  {
+   "soru": "Voss'un şirketi hazırlık ne kadar kapsamlı olursa olsun hangi soruyu sorar?",
+   "secenekler": [
+    "“Bütçeleri ne kadar?”",
+    "“Rakiplerimiz onlara ne teklif ediyor?”",
+    "“Ne zaman imza atacaklar?”",
+    "“Şu anda neden bunu iletiyorlar?”"
+   ],
+   "aciklama": "“Why are they communicating what they are communicating right now?” sorusu karşı tarafın o anki mesajının arkasındaki nedeni aratır."
+  },
+  {
+   "soru": "Kitapta müzakere neye benzetilir?",
+   "secenekler": [
+    "Bir satranç turnuvasına",
+    "Bir maratona",
+    "İp üstünde yürümeye",
+    "Bir boks maçına"
+   ],
+   "aciklama": "Müzakere bir rakiple yarışmaktan çok ip üstünde yürümeye benzer: bir sonraki adıma odaklanmak gerekir."
+  },
+  {
+   "soru": "Kara kuğular hakkında yaygın yanılgı nedir?",
+   "secenekler": [
+    "Hep ilk toplantıda ortaya çıktıkları",
+    "Her zaman karşı tarafın zayıflığı oldukları",
+    "Yalnızca rehine krizlerinde görüldükleri",
+    "Sıkı korunan gizli bilgiler oldukları"
+   ],
+   "aciklama": "Çoğu kişi kara kuğuların gizli bilgiler olduğunu sanır; oysa çoğu zaman zararsız görünürler ve iki taraf da önemlerinin farkında olmayabilir."
+  },
+  {
+   "soru": "Kuramda koz (leverage) nasıl tanımlanır?",
+   "secenekler": [
+    "Masadaki en kıdemli kişinin sahip olduğu resmî güç",
+    "Karşı taraftan daha zengin olmak",
+    "En çok bilgiye sahip olmak",
+    "Kayıp yaşatma ve kazancı esirgeme becerisi"
+   ],
+   "aciklama": "Kuramda koz kayıp yaşatma ve kazanç esirgeme becerisidir; pratikte ise karşı tarafın algıladığı koz belirleyicidir."
+  },
+  {
+   "soru": "Voss'a göre neden “her zaman koz vardır”?",
+   "secenekler": [
+    "Çünkü koz duygusal bir kavramdır ve her zaman üretilebilir",
+    "Çünkü her iki tarafın da avukatı vardır",
+    "Çünkü her müzakerede mutlaka bir son tarih bulunur",
+    "Çünkü güçlü taraf her zaman kazanır"
+   ],
+   "aciklama": "Önemli olan karşı tarafın senin kozun olduğunu düşünmesidir; temelde duygusal olduğu için koz var olsun olmasın üretilebilir."
+  },
+  {
+   "soru": "Çöldeki Donald Trump örneği neyi gösterir?",
+   "secenekler": [
+    "Paranın her kapıyı açtığını",
+    "Kozun güçle aynı şey olmadığını",
+    "Ünlülerin pazarlıkta avantajlı olduğunu",
+    "Suyun en değerli emtia olduğunu"
+   ],
+   "aciklama": "Trump'ın çok gücü vardır ama çölde tek dükkânın sahibinde istediği su varsa koz satıcıdadır."
+  },
+  {
+   "soru": "Kitaba göre hangi tarafın kozu daha azdır?",
+   "secenekler": [
+    "Masaya daha az bilgiyle gelen taraf",
+    "Kaybetmekten daha fazla korkan taraf",
+    "İlk teklifi yapan taraf",
+    "Daha küçük olan taraf"
+   ],
+   "aciklama": "Koz taraflar arasında çalkalanan bir sıvı gibidir; kaybedecek daha çok şeyi olduğunu hisseden ve korkan taraf daha az kozludur."
+  },
+  {
+   "soru": "Olumlu koz ne zaman ortaya çıkar?",
+   "secenekler": [
+    "Karşı tarafı tehdit edebildiğinde",
+    "Karşı taraf sana “İstiyorum…” dediğinde",
+    "Karşı tarafın normlarını öğrendiğinde",
+    "Kendi son tarihini açıkladığında"
+   ],
+   "aciklama": "Karşı taraf bir şey istediğini söylediğinde, onu sağlama ya da esirgeme gücü sende olur."
+  },
+  {
+   "soru": "Deneyimli müzakereciler neden teklif yapmayı geciktirir?",
+   "secenekler": [
+    "Kozlarını kaybetmek istemedikleri için",
+    "Karşı tarafı iyice sıkıp pazarlıktan vazgeçirmek için",
+    "Daha fazla araştırma yapmak için",
+    "Son tarihi kaçırmak için"
+   ],
+   "aciklama": "Karşı taraf arzusunu gösterdiğinde güç sende olur; erken teklif bu kozu harcar."
+  },
+  {
+   "soru": "Voss olumsuz kozla ilgili hangi uyarıyı yapar?",
+   "secenekler": [
+    "Tehdit zehirli bir kalıntı bırakır",
+    "Her zaman en baştan kullanılmalıdır",
+    "Yalnızca yazılı olarak kullanılmalıdır",
+    "Karşı tarafın avukatına iletilmelidir"
+   ],
+   "aciklama": "Voss doğrudan tehditlere inanmaz; temizlemesi zor bir kalıntı bırakır ve karşı tarafın özerkliğini tehdit eder."
+  },
+  {
+   "soru": "Normatif koz nedir?",
+   "secenekler": [
+    "Karşı tarafın istediğini sağlama ya da esirgeme becerisi",
+    "Karşı tarafa zarar verme becerisi",
+    "Karşı tarafın kendi norm ve standartlarını kullanmak",
+    "Yasal düzenlemelere dayanmak"
+   ],
+   "aciklama": "İnançlarıyla eylemleri arasındaki tutarsızlığı gösterebiliyorsan normatif kozun vardır; kimse ikiyüzlü görünmek istemez."
+  },
+  {
+   "soru": "Dwight Watson'ın normatif koz sağlayan kuralı neydi?",
+   "secenekler": [
+    "Bir çiftçinin atalarından kalan toprağını asla terk etmemesi",
+    "Takviye üç gün içinde gelmezse onurla geri çekilebilmek",
+    "Bir askerin hiçbir koşulda teslim olmaması",
+    "Her protestonun bir gün sürmesi"
+   ],
+   "aciklama": "82. Hava İndirme Tümeni'nde öğrendiği kurala göre düşman hattı gerisinde kalırsa üç gün takviye gelmezse onurla çekilebilirdi, ama daha önce değil."
+  },
+  {
+   "soru": "Güç paradoksu (paradox of power) nedir?",
+   "secenekler": [
+    "Ne kadar sert iterseniz o kadar çok dirençle karşılaşmanız",
+    "Güçlü tarafın uzun vadede her zaman ve mutlaka kaybetmesi",
+    "Gücün paylaşıldıkça artması",
+    "Zayıf tarafın daha çok kozu olması"
+   ],
+   "aciklama": "Baskı arttıkça direnç artar; bu yüzden olumsuz koz idareli kullanılmalıdır."
+  },
+  {
+   "soru": "Winnie Miller'ın Watson'ı ikna eden fikri neydi?",
+   "secenekler": [
+    "Ailesinin onu beklediğini söylemek",
+    "Teslim olursa geniş katılımlı bir basın toplantısı yapabileceğini söylemek",
+    "Çiftliği için devlet desteği sözü vermek",
+    "Ertesi sabahın “Üçüncü Günün Şafağı” olduğunu söylemek"
+   ],
+   "aciklama": "Watson dindar bir Hristiyandı; İsa'nın üçüncü gün mezardan çıktığı inancı ona onurlu bir çıkış sundu ve “Çıkacağım” dedi."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Rochester, 17 Haziran 1981",
+   "arka": "William Griffin saat üçte bir rehineyi öldürdü: son tarihte rehine öldüren ilk rehineci."
+  },
+  {
+   "on": "Polis eliyle intihar (suicide by cop)",
+   "arka": "Kişinin kolluktan ölümcül tepki almak için kasıtlı olarak kriz yaratması."
+  },
+  {
+   "on": "Kara Kuğu (Black Swan)",
+   "arka": "Hiç hayal edilmemiş ve geçmiş deneyimle öngörülemeyen olay ya da bilgi."
+  },
+  {
+   "on": "Nassim Nicholas Taleb",
+   "arka": "Fooled by Randomness (2001) ve The Black Swan (2007) ile kavramı popülerleştirdi."
+  },
+  {
+   "on": "Willem de Vlamingh, 1697",
+   "arka": "Batı Avustralya'da kara kuğu gördü; “imkânsız” gerçek oldu."
+  },
+  {
+   "on": "Bilinen bilinenler (known knowns)",
+   "arka": "Ad, teklif, diğer müzakerelerden deneyim gibi bildiklerimiz."
+  },
+  {
+   "on": "Bilinen bilinmeyenler (known unknowns)",
+   "arka": "Var olduğunu bildiğimiz ama içeriğini bilmediğimiz şeyler; poker jokerleri."
+  },
+  {
+   "on": "Bilinmeyen bilinmeyenler (unknown unknowns)",
+   "arka": "Hiç hayal etmediğimiz, oyunu değiştiren bilgiler = kara kuğular."
+  },
+  {
+   "on": "Rochester'da kaçırılan üç kara kuğu",
+   "arka": "Konuşmaması, önceki cinayetler, notta “polis canımı aldıktan sonra”."
+  },
+  {
+   "on": "Acemi zihni (beginner's mind)",
+   "arka": "Bilinenler yol göstersin ama kör etmesin; her vaka yenidir."
+  },
+  {
+   "on": "Voss'un hipotezi",
+   "arka": "Her müzakerede her tarafın elinde en az üç kara kuğu vardır."
+  },
+  {
+   "on": "Kilit hazırlık sorusu",
+   "arka": "“Şu anda neden bunu iletiyorlar?”"
+  },
+  {
+   "on": "İp üstünde yürümek",
+   "arka": "Son hedefe değil bir sonraki adıma odaklan; ip seni sona götürür."
+  },
+  {
+   "on": "Koz çarpanı (leverage multiplier)",
+   "arka": "Kara kuğular kozu katlar ve üstünlük sağlar."
+  },
+  {
+   "on": "Koz (leverage)",
+   "arka": "Kayıp yaşatma ve kazancı esirgeme becerisi; algılanan koz belirleyicidir ve üretilebilir."
+  },
+  {
+   "on": "Koz ve güç farkı",
+   "arka": "Çöldeki Trump: güç onda ama su satıcısında koz var."
+  },
+  {
+   "on": "Kozun sıvı gibi olması",
+   "arka": "Kaybedecek daha çok şeyi olduğunu hisseden ve korkan taraf daha az kozludur."
+  },
+  {
+   "on": "Olumlu koz (positive)",
+   "arka": "Karşı tarafın istediğini sağlama ya da esirgeme; “İstiyorum…” dediğinde doğar."
+  },
+  {
+   "on": "Olumsuz koz (negative)",
+   "arka": "Acı çektirme becerisi; tehditlere dayanır, nükleer bomba gibi zehirli kalıntı bırakır."
+  },
+  {
+   "on": "Olumsuz kozu etiketlemek",
+   "arka": "“Beni nasıl bir durumda bıraktığınızı umursamıyorsunuz gibi görünüyor.”"
+  },
+  {
+   "on": "Normatif koz (normative)",
+   "arka": "Karşı tarafın normlarını kullanmak; inanç-eylem tutarsızlığını göstermek."
+  },
+  {
+   "on": "Dinini bil (know their religion)",
+   "arka": "Karşı tarafın dünya görüşünü ve varoluş nedenini anlamak; kara kuğular orada yaşar."
+  },
+  {
+   "on": "Watson'ın gazi kuralı",
+   "arka": "Takviye üç günde gelmezse onurla geri çekilmek; normatif koz ve yaşama isteği."
+  },
+  {
+   "on": "Güç paradoksu (paradox of power)",
+   "arka": "Ne kadar sert itersen o kadar direnç görürsün."
+  },
+  {
+   "on": "Üçüncü Günün Şafağı",
+   "arka": "Winnie Miller'ın fikri; Watson “Çıkacağım” dedi, 48 saatlik kuşatma bitti, patlayıcı yoktu."
+  },
+  {
+   "on": "Dini doğru okumanın iki ipucu",
+   "arka": "Her şeyi yeniden gözden geçir ve ekiple karşılaştır; satır aralarını dinleyen yedek dinleyiciler kullan."
+  }
+ ],
+ "gorsel_sorular": []
+}

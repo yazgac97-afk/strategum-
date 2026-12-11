@@ -1,0 +1,519 @@
+{
+ "id": "dk41",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Anlama Yanılsaması",
+ "alt": "Geçmişi anladığımızı sandıkça geleceği de bilebileceğimizi sanırız",
+ "ozet": "Bölüm 19, geçmişe dair kurduğumuz tutarlı hikâyelerin (anlatı yanılgısı) bize sahte bir anlama duygusu verdiğini anlatıyor. Sonradan görme yanlılığı ve sonuç yanlılığının karar vericileri nasıl haksız yere yargıladığını, iş kitaplarındaki “başarı reçetelerinin” de şans ve ortalamaya dönüşü görmezden geldiği için neden yanıltıcı olduğunu gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Anlatı yanılgısı (narrative fallacy)",
+   "metin": "Kavram, tüccar-filozof-istatistikçi Nassim Taleb'in “Siyah Kuğu” kitabından geliyor. Dünyayı anlamlandırma çabamız, geçmişe dair kusurlu hikâyeler üretmemize ve bunlara inanmamıza yol açar. Bize ikna edici gelen açıklayıcı hikâyelerin ortak özellikleri bellidir: basittirler, soyut değil somutturlar, şansa değil yetenek, aptallık ve niyete büyük rol verirler. Ayrıca gerçekleşen birkaç çarpıcı olaya odaklanır, gerçekleşmeyen sayısız olayı hiç hesaba katmazlar. Yakın zamanda yaşanmış dikkat çekici her olay, bir neden-sonuç hikâyesinin çekirdeği olmaya adaydır. Taleb'e göre geçmişe dair çürük açıklamalar kurup onları doğru sanarak kendimizi sürekli kandırırız.",
+   "noktalar": [
+    "İkna edici hikâye: basit, somut, şansı küçümseyen",
+    "Yetenek, aptallık ve niyete fazla pay verir",
+    "Olmayan olayları (nonevents) hiç saymaz",
+    "Yakın ve çarpıcı olay hikâyenin çekirdeği olur"
+   ]
+  },
+  {
+   "baslik": "Google hikâyesi, kaçınılmazlık yanılsaması ve rafting ustası",
+   "metin": "İyi bir hikâye olayın kaçınılmaz olduğu duygusunu doğurur. Stanford'daki iki yaratıcı lisansüstü öğrencinin kurduğu şirketin dev bir teknoloji firmasına dönüşmesi buna güzel bir örnek. Kuruluştan bir yıl sonra şirketi 1 milyon dolardan aza satmaya razıydılar, ama alıcı fiyatı yüksek buldu. Kahneman'a göre bu tek şanslı anın anılması, hikâyedeki sayısız başka şans etkisini küçümsemeyi kolaylaştırır. Açıklamanın asıl sınavı, olayı önceden tahmin edilebilir kılıp kılmadığıdır. Hiçbir Google hikâyesi bu sınavı geçemez, çünkü farklı bir sonuç doğurabilecek sayısız olayı içeremez. Kritik kararların hepsi iyi sonuçlandığı için kayıt neredeyse kusursuz bir öngörü izlenimi verir; hale etkisi de kahramanlara yenilmezlik havası katar. Google'ın yükselişini izlemek, azgın sularda tehlikeden tehlikeye sıyrılan usta bir rafting sporcusunu izlemek kadar heyecanlıdır. Ama arada öğretici bir fark vardır. Rafting ustası o akıntılardan yüzlerce kez geçmiştir; suyu okumayı, engelleri sezmeyi ve dengede kalmak için küçük duruş ayarlarını öğrenmiştir. Genç insanların dev bir şirket kurmayı öğrenme ve rakibin parlak bir yeniliği gibi gizli kayalardan kaçınma fırsatı ise çok daha azdır. Google hikâyesinde elbette çok beceri vardı; ama şans gerçek olayda, anlatıldığından daha büyük rol oynadı. Kahneman'ın kuralı açık: işin içinde ne kadar şans varsa, ondan öğrenilecek o kadar az şey vardır.",
+   "noktalar": [
+    "Açıklamanın sınavı: olayı önceden tahmin edilebilir kılar mıydı?",
+    "Tek şanslı anı anmak, şansın genel rolünü gizler",
+    "Kararlar iyi sonuçlanınca “kusursuz öngörü” sanılır",
+    "Hale etkisi kahramanı yenilmez gösterir",
+    "Şirket kurmada tekrar ve öğrenme fırsatı azdır",
+    "Şans arttıkça öğrenilecek ders azalır"
+   ]
+  },
+  {
+   "baslik": "Ne görüyorsan o var (WYSIATI) ve cehaleti görmezden gelmek",
+   "metin": "Burada da WYSIATI kuralı (What You See Is All There Is) iş başındadır: elimizdeki sınırlı bilgiyi, bilinmesi gereken her şeymiş gibi kullanırız. Eldeki bilgiden en iyi hikâyeyi kurarız ve hikâye iyiyse ona inanırız. Paradoksal olarak az şey bildiğimizde tutarlı bir hikâye kurmak daha kolaydır, çünkü yapbozda yerleştirilecek parça azdır. Kahneman'a göre dünyanın anlamlı olduğuna dair rahatlatıcı inancımız sağlam bir temele dayanır: cehaletimizi neredeyse sınırsız biçimde görmezden gelebilme yeteneğimize.",
+   "noktalar": [
+    "Elimizdeki bilgiyi “hepsi bu” diye kullanırız",
+    "Az bilgiyle tutarlı hikâye kurmak daha kolaydır",
+    "Hikâye iyiyse inanırız; kanıt miktarına bakmayız",
+    "Dünyanın anlamlı görünmesi cehaleti görmezden gelmemize dayanır"
+   ]
+  },
+  {
+   "baslik": "“Biliyordum” kelimesinin tuzağı",
+   "metin": "Kahneman, 2008 finans krizinin kaçınılmaz olduğunu “önceden bildiğini” söyleyen pek çok insan duyduğunu anlatır. Ona göre bu cümledeki sorunlu kelime “bildim”dir. Bazı insanlar krizin geleceğini düşünmüştü ama bilmiyorlardı; şimdi kriz gerçekleştiği için bildiklerini söylüyorlar. Bir şeyi ancak hem doğruysa hem de bilinebilirse bilebiliriz. O dönemde ekonomiyle yakından ilgilenen pek çok zeki ve bilgili insan felaket beklemiyordu; Kahneman buradan krizin bilinebilir olmadığı sonucunu çıkarır. Asıl zarar, bazı kişilerin hak etmediği öngörü itibarını kazanması değil; dilin, dünyanın olduğundan daha bilinebilir olduğunu ima etmesidir. “Sezgi” ve “önsezi” kelimeleri de yalnızca doğru çıkmış eski düşünceler için kullanılır. Geleceği net düşünmek için geçmişteki inançlarımızı adlandırırken kullandığımız dili temizlemeliyiz.",
+   "noktalar": [
+    "Bilmek = doğru + bilinebilir olmak",
+    "“Düşündüm” ile “bildim” aynı şey değildir",
+    "Krizi bekleyenler, şimdi hatırladıklarından daha azdı",
+    "“Önsezi” kelimesi sadece doğru çıkan tahminlere yakıştırılır",
+    "Dil, dünyayı olduğundan bilinebilir gösterir"
+   ]
+  },
+  {
+   "baslik": "Eski inançları hatırlayamamak",
+   "metin": "Geçmişi anlamlandıran zihin, beklenmedik bir olay olduğunda dünya görüşünü hemen sürprize göre ayarlar. Galibiyet-mağlubiyet sicili aynı iki takımdan biri diğerini ezerse, yeni zihinsel modelimizde kazanan takım çok daha güçlüdür; hem geçmiş hem gelecek algımız değişir. İnsan zihninin genel bir sınırı, değişmiş eski bilgi ve inanç hâllerini yeniden kurmakta zorlanmasıdır. Psikologlar idam cezası gibi kararı tam verilmemiş bir konuda önce tutumları ölçer, sonra ikna edici bir mesaj gösterip tutumları yeniden ölçer. Katılımcılardan eski görüşlerini hatırlamaları istendiğinde, çoğu bunun yerine şimdiki görüşünü söyler; bu bir ikame (substitution) örneğidir. Pek çoğu bir zamanlar farklı düşündüğüne bile inanamaz.",
+   "noktalar": [
+    "Sürprizden sonra dünya modelimiz hemen güncellenir",
+    "Yeni görüşü benimseyince eskisini hatırlamak zorlaşır",
+    "Eski görüş sorulunca şimdiki görüş söylenir (ikame)",
+    "Bu yüzden ne kadar şaşırdığımızı küçümseriz"
+   ]
+  },
+  {
+   "baslik": "Sonradan görme yanlılığı (hindsight bias): Nixon deneyi",
+   "metin": "Baruch Fischhoff, “ben zaten biliyordum” etkisini Kudüs'te öğrenciyken gösterdi. Ruth Beyth ile birlikte, Başkan Nixon'ın 1972'deki Çin ve Rusya ziyaretlerinden önce katılımcılardan on beş olası sonuca olasılık vermelerini istediler: Mao, Nixon'la görüşmeyi kabul edecek miydi, ABD Çin'i diplomatik olarak tanıyacak mıydı gibi. Ziyaretten sonra aynı kişilerden verdikleri olasılıkları hatırlamaları istendi. Gerçekleşen olaylar için verdikleri olasılığı olduğundan yüksek hatırladılar; gerçekleşmeyenleri ise hep düşük gördüklerini sandılar. Sonraki deneylerde insanların başkalarının tahminlerinin isabetini de abarttığı görüldü. O. J. Simpson davası ve Clinton'ın azil süreci gibi olaylarda da benzer sonuçlar çıktı.",
+   "noktalar": [
+    "Fischhoff ve Beyth: Nixon ziyareti, 15 olası sonuç",
+    "Gerçekleşen olayın olasılığı yüksek hatırlanır",
+    "Gerçekleşmeyen olay “zaten beklemiyordum” diye hatırlanır",
+    "Başkalarının tahminleri de daha isabetli hatırlanır"
+   ]
+  },
+  {
+   "baslik": "Sonuç yanlılığı (outcome bias) ve vekil karar vericiler",
+   "metin": "Sonradan görme, karar vericileri değerlendirmemizi bozar: kararın kalitesini sürecin sağlamlığına göre değil, sonucun iyi ya da kötü çıkmasına göre yargılarız. Düşük riskli bir ameliyatta öngörülemeyen bir kaza hastanın ölümüne yol açarsa jüri, ameliyatın aslında riskli olduğuna ve doktorun daha iyisini bilmesi gerektiğine inanmaya yatkındır. Bu durum en çok başkaları adına karar verenleri vurur: doktorlar, finans danışmanları, beyzbolda üçüncü kale koçları, CEO'lar, sosyal hizmet uzmanları, diplomatlar, politikacılar. Kötü sonuçlanan iyi kararlar için suçlanır, sonradan bariz görünen başarılı hamleler için az takdir görürler. Kahneman'ın benzetmesiyle, duvardaki yazı görünmez mürekkeple yazılmıştır ve ancak sonradan okunur hâle gelir. Duluth deneyinde yalnızca karar anındaki bilgiyi görenlerin %24'ü şehrin sel gözlemcisi tutması gerektiğini söyledi; enkazın nehri tıkayıp sel yarattığını öğrenenlerde bu oran, sonradan görmeye kapılmamaları açıkça söylendiği hâlde %56'ya çıktı.",
+   "noktalar": [
+    "Karar, süreciyle değil sonucuyla yargılanır",
+    "Vekil karar vericiler en çok zarar görür",
+    "Duvardaki yazı “görünmez mürekkeple” yazılmıştır",
+    "Duluth: %24 (karar anı bilgisi) → %56 (seli bilenler)",
+    "Önceden temkinli görünen, sonradan ihmalkâr görünebilir"
+   ]
+  },
+  {
+   "baslik": "Sonuç ne kadar kötüyse önyargı o kadar büyük: 11 Eylül örneği",
+   "metin": "Sonuç ne kadar ağırsa sonradan görme yanlılığı da o kadar güçlenir. 11 Eylül gibi bir felakette, onu öngöremeyen yetkilileri ihmalkâr ya da kör saymaya çok hazırızdır. 10 Temmuz 2001'de CIA, El Kaide'nin ABD'ye büyük bir saldırı planlıyor olabileceğine dair bilgi edindi. CIA direktörü George Tenet bilgiyi Başkan Bush'a değil, Ulusal Güvenlik Danışmanı Condoleezza Rice'a götürdü. Gerçekler ortaya çıkınca efsanevi Washington Post editörü Ben Bradlee, tarihe damga vuracak bir haberin doğrudan başkana götürülmesinin temel bir gereklilik olduğunu söyledi. Oysa 10 Temmuz'da hiç kimse bu küçük istihbarat parçasının tarihe damga vuracağını bilmiyordu, bilemezdi de.",
+   "noktalar": [
+    "Felaket büyüdükçe sonradan görme güçlenir",
+    "Öngöremeyen yetkili “kör” ilan edilir",
+    "Bradlee'nin eleştirisi sonradan bilinenlere dayanıyordu",
+    "Karar anında bilginin önemi bilinemezdi"
+   ]
+  },
+  {
+   "baslik": "Hesap sorulma korkusu ve şanslı kumarbazın ödülü",
+   "metin": "Standart prosedürlere uymak sonradan sorgulanması zor bir davranış olduğu için, kararları sonradan görmeyle incelenecek olanlar bürokratik çözümlere ve riske aşırı isteksizliğe yönelir. Hatalı tedavi davaları yaygınlaştıkça doktorlar daha çok test istemeye, daha çok hastayı uzmana göndermeye ve işe yaramayacağı durumlarda bile geleneksel tedavileri uygulamaya başladı. Bu adımlar hastadan çok doktoru korudu ve çıkar çatışması potansiyeli yarattı; Kahneman'a göre artan hesap verebilirlik karışık bir nimettir. Öte yandan aynı yanlılıklar, çılgın bir kumar oynayıp kazanan general ya da girişimci gibi sorumsuz risk alanları haksız yere ödüllendirir. Şanslı liderler fazla risk aldıkları için hiç cezalandırılmaz; tersine öngörülü ve cesur sayılırlar, onlardan şüphe eden makul insanlar ise sonradan sıradan, ürkek ve zayıf görünür.",
+   "noktalar": [
+    "Sonradan yargılanma korkusu → bürokrasi ve risk kaçınma",
+    "Doktorlar: fazla test, fazla sevk, alışılmış tedavi",
+    "Hesap verebilirlik karışık bir nimettir",
+    "Şanslı ve pervasız lider öngörü halesi kazanır",
+    "Ona şüpheyle bakan makul insanlar ürkek görünür"
+   ]
+  },
+  {
+   "baslik": "Başarı reçeteleri, CEO etkisi ve hale",
+   "metin": "Sistem 1'in anlamlandırma makinesi dünyayı olduğundan daha düzenli, basit ve öngörülebilir gösterir; geçmişi anladığımız yanılsaması geleceği kontrol edebileceğimiz yanılsamasını besler. Bu yanılsamalar kaygımızı azalttığı için rahatlatıcıdır ve pek çok iş kitabı tam bu ihtiyaca göre yazılır. Liderler firma sonuçlarını etkiler, ama iş basınının ima ettiğinden çok daha az. CEO kalitesi ile firma başarısı arasındaki korelasyon için cömert bir tahmin .30'dur. Bu, benzer firma çiftlerinde güçlü CEO'nun daha başarılı firmayı yönettiği oranın yaklaşık %60 olması demektir; yazı-turaya göre sadece 10 puanlık fark. 1:1'den 3:2'ye çıkmak hem at yarışında hem işte ciddi bir avantajdır, ama böyle bir CEO hakkında havaalanında kuyruk oluşturacak bir kitap yazılmaz. Philip Rosenzweig'ın “Hale Etkisi” kitabına göre başarı ve başarısızlık hikâyeleri liderlik tarzının etkisini sürekli abartır. Firma iyi giderken aynı CEO esnek, metodik ve kararlı; işler kötüleşince kafası karışık, katı ve otoriter diye anlatılır. Böylece nedenselliği ters kurarız: firma CEO katı olduğu için batmıyor, firma battığı için CEO katı görünüyor.",
+   "noktalar": [
+    "CEO–firma başarısı korelasyonu cömert tahminle .30",
+    ".30 korelasyon ≈ çiftlerin %60'ında güçlü CEO önde",
+    "Rosenzweig: iki tür iş yazını yanıltıcı mesaj verir",
+    "Aynı CEO başarıda “esnek”, başarısızlıkta “katı” görünür",
+    "Hale etkisi nedenselliği tersine çevirir"
+   ]
+  },
+  {
+   "baslik": "“Built to Last” ve ortalamaya dönüş",
+   "metin": "Jim Collins ve Jerry Porras'ın “Built to Last” kitabı, biri daha başarılı on sekiz rakip şirket çiftini ayrıntılı biçimde karşılaştırır ve iyi yönetim uygulamalarının iyi sonuçlarla ödüllendirileceğini söyler. Kahneman'a göre iki mesaj da abartılıdır: daha başarılı ve daha az başarılı firmaların karşılaştırması büyük ölçüde daha şanslı ve daha şanssız firmaların karşılaştırmasıdır. Rastlantının olduğu yerde çok düzenli kalıplar ancak serap olabilir. Çalışmadan sonraki dönemde kitaptaki seçkin ve sıradan firmalar arasındaki kârlılık ve getiri farkı neredeyse sıfıra indi. “In Search of Excellence” kitabındaki şirketlerin kârlılığı da kısa sürede sert düştü. Fortune'un “En Beğenilen Şirketler” listesi üzerine yirmi yıllık bir çalışmada, en düşük puanlı firmalar en beğenilenlerden çok daha yüksek hisse getirisi sağladı. Bunu “başarılılar rehavete kapıldı” diye açıklamak yanlıştır: fark büyük ölçüde şanstan kaynaklandığı için kapanmak zorundadır; bu ortalamaya dönüştür.",
+   "noktalar": [
+    "“Built to Last”: 18 rakip şirket çifti",
+    "Başarı karşılaştırması büyük ölçüde şans karşılaştırmasıdır",
+    "Rastlantıda kusursuz kalıp = serap",
+    "Fortune listesinde en kötüler, 20 yılda daha çok kazandırdı",
+    "Farkın kapanması rehavet değil, ortalamaya dönüş"
+   ]
+  },
+  {
+   "baslik": "Günlük dilde sonradan görme (Speaking of Hindsight)",
+   "metin": "Bölüm, bu kavramları gündelik konuşmada nasıl kullanabileceğimizi gösteren cümlelerle biter. Bir hata sonradan bariz göründüğünde bunun sadece sonradan görme olduğunu, önceden bilinemeyeceğini hatırlatmak gerekir. Fazla derli toplu bir başarı hikâyesinden çok ders çıkaran biri anlatı yanılgısına düşmüştür. Bir firmanın kötü yönetildiğini sadece hissesi düştüğü için söyleyen biri, kısmen sonradan görme kısmen hale etkisinden oluşan bir sonuç yanlılığı yapıyordur. Son olarak, iyi sonuçlanmış olsa bile aptalca bir karar aptalcadır; sonuç yanlılığına kapılmamak gerekir.",
+   "noktalar": [
+    "“Hata bariz görünüyor ama bu sonradan görme; önceden bilemezdin.”",
+    "“Bu başarı hikâyesi fazla derli toplu; anlatı yanılgısına düştü.”",
+    "“Tek bildiği hissenin düşmesi; bu sonuç yanlılığı, yarı sonradan görme yarı hale.”",
+    "“Sonuç yanlılığına düşmeyelim: iyi sonuçlansa da aptalca bir karardı.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir başarı hikâyesi dinlerken kendine sor: “Bu açıklama, olayı önceden tahmin etmemi sağlar mıydı?”",
+  "Önemli kararlarda, karar anındaki bilgileri ve beklentilerini tarihli olarak yaz; sonradan “biliyordum” demeni önler.",
+  "“Biliyordum” yerine “öyle düşünmüştüm” demeyi alışkanlık edin; dilini temizlemek düşünceni de temizler.",
+  "Bir karar vericiyi değerlendirirken sonucu bir kenara koy: karar anında makul olan bilgiler nelerdi, süreç sağlam mıydı?",
+  "Bir hikâye çok tutarlı geliyorsa, eksik parçaları ve olmayan olayları düşün; az bilgi tutarlılığı kolaylaştırır.",
+  "Şansın büyük rol oynadığı alanlarda tek bir başarıdan genel kural çıkarma; şans arttıkça öğrenilecek ders azalır.",
+  "Kötü sonuçlanan bir kararı eleştirmeden önce, aynı kararı olumlu sonuçla görseydin ne derdin diye düşün.",
+  "Pervasız ama şanslı bir lideri hemen “vizyoner” ilan etme; aldığı riskleri ayrıca değerlendir.",
+  "İş kitaplarındaki “başarı reçetelerine” kuşkuyla yaklaş: seçilen firmaların sonraki performansı ne oldu, ona bak.",
+  "Bir CEO'yu ya da yöneticiyi nitelerken, sıfatların firmanın son performansından mı kaynaklandığını sorgula (hale etkisi).",
+  "Fikrin değiştiğinde eski görüşünü hatırladığını sanma; önemli konularda görüşlerini not etmek tek güvenilir kayıttır.",
+  "Ekibinde iyi niyetli ama kötü sonuçlanan kararları cezalandırırsan herkes bürokrasiye ve aşırı temkine sığınır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın 2008 krizinden sonra “Ben krizin geleceğini zaten biliyordum” diyor. O dönem bunu yazılı olarak hiçbir yerde belirtmemiş.",
+   "soru": "Kahneman'ın bakışıyla bu cümledeki sorun nedir?",
+   "secenekler": [
+    "Kriz gerçekleştiği için düşünceyi bilgi gibi sunuyor",
+    "Krizin asıl nedenlerini yanlış anlatıyor ve ölçeğini abartıyor",
+    "Kendi tahminini başkalarından saklamış oluyor",
+    "Kriz konusunda yeterince uzman bir kişi değil"
+   ],
+   "aciklama": "Bir şeyi bilmek için hem doğru hem bilinebilir olması gerekir. Arkadaşın bir şey düşünmüş olabilir ama bilmiyordu; “biliyordum” dili dünyayı olduğundan daha bilinebilir gösterir."
+  },
+  {
+   "durum": "Şirketinde bir yönetici, verilere dayanarak makul bir yatırım kararı aldı. Beklenmedik bir tedarik krizi yüzünden yatırım zarar etti. Yönetim kurulu yöneticiyi “işaretleri görmemekle” suçluyor.",
+   "soru": "Yönetim kurulunun düştüğü hata hangisidir?",
+   "secenekler": [
+    "Çapalama etkisiyle ilk açıklanan rakama takılıp kalmak",
+    "Kararı sonucuna göre yargılamak (sonuç yanlılığı)",
+    "Temel oranları ihmal edip hikâyeye inanmak",
+    "Kayıptan kaçınma yüzünden riski abartmak"
+   ],
+   "aciklama": "Sonuç yanlılığı, kararın kalitesini karar anındaki makul bilgilere göre değil, sonucun iyi ya da kötü çıkmasına göre yargılamaktır."
+  },
+  {
+   "durum": "Bir iş kitabı, başarılı on şirketin ortak olarak “müşteri takıntısı” taşıdığını ve bunun başarının sırrı olduğunu söylüyor. Kitap tek bir istisna olmadan tutarlı bir kalıp sunuyor.",
+   "soru": "Kahneman'ın önerisine göre bu kalıba nasıl yaklaşmalısın?",
+   "secenekler": [
+    "Kalıp ne kadar tutarlıysa o kadar güvenilir kabul edilmeli",
+    "Kalıp doğruysa başarısız firmaların da aynı özelliği taşıması beklenir",
+    "Rastlantı varken çok tutarlı kalıplara özellikle kuşkuyla bakmalı",
+    "Kitabın yazarlarının sektördeki tecrübesine bakmak yeterlidir"
+   ],
+   "aciklama": "Şansın büyük rol oynadığı yerde çok düzenli kalıplar ancak serap olabilir; başarılı firma karşılaştırması büyük ölçüde şanslı firma karşılaştırmasıdır."
+  },
+  {
+   "durum": "Geçen yıl çok beğenilen bir firmanın CEO'su basında “esnek ve kararlı” diye övülüyordu. Bu yıl firma zarar edince aynı kişi “katı ve otoriter” diye anlatılmaya başladı.",
+   "soru": "Bu değişimi en iyi hangi kavram açıklar?",
+   "secenekler": [
+    "CEO'nun kişiliğinin bir yılda değişmesi",
+    "Medyanın kasıtlı ve organize biçimde CEO'yu hedef alması",
+    "Basının firma verilerini yanlış okuması",
+    "Hale etkisinin nedenselliği tersine çevirmesi"
+   ],
+   "aciklama": "Rosenzweig'ın gösterdiği gibi firma iyi giderken aynı davranışlar metodik, kötü giderken katı görünür. CEO katı olduğu için firma batmıyor; firma battığı için CEO katı görünüyor."
+  },
+  {
+   "durum": "Bir yatırımcı arkadaşın, çok riskli bir hisseye bütün birikimini yatırdı ve hisse üç kat yükseldi. Çevresi onu “dâhi” ilan ediyor, ona temkinli davranmasını söyleyenleri de “korkak” buluyor.",
+   "soru": "Kahneman'ın bakışıyla burada ne oluyor olabilir?",
+   "secenekler": [
+    "Şanslı bir kumar, öngörü halesiyle ödüllendiriliyor",
+    "Arkadaşın riskleri çevresindeki herkesten daha iyi okuyor",
+    "Temkinli olanlar gerçekten fazla ürkek davranmış",
+    "Yüksek getiri, kararın doğru olduğunun kanıtıdır"
+   ],
+   "aciklama": "Sonradan görme ve sonuç yanlılığı, çılgın bir kumar oynayıp kazanan sorumsuz risk alanları haksız yere ödüllendirir; onlardan şüphe eden makul insanlar sıradan ve ürkek görünür."
+  },
+  {
+   "durum": "Yeni gelen bir hastane yöneticisi, dava açılma korkusuyla doktorların gereksiz test ve sevkleri artırdığını fark ediyor.",
+   "soru": "Bölüme göre bu davranışın sonucu nedir?",
+   "secenekler": [
+    "Hastaların aldığı tedavinin kalitesi belirgin şekilde artar",
+    "Hastadan çok doktoru korur, çıkar çatışması doğurur",
+    "Tıbbi hataların sayısı tamamen ortadan kalkar",
+    "Sonradan görme yanlılığını bütünüyle yok eder"
+   ],
+   "aciklama": "Kahneman'a göre bu önlemler hastalardan çok doktorları korur ve çıkar çatışması potansiyeli yaratır; artan hesap verebilirlik karışık bir nimettir."
+  },
+  {
+   "durum": "Ekip toplantısında biri, rakibin başarısını “Kurucusu çok vizyonerdi, her adımı doğru attı” diye özetliyor. Rakip firmanın kuruluşundaki şans faktörlerinden hiç söz edilmiyor.",
+   "soru": "Bu açıklamanın en zayıf yanı hangisidir?",
+   "secenekler": [
+    "Rakibin finansal verilerini hiç içermemesi",
+    "Kurucunun eğitimini dikkate almaması",
+    "Şansı ve olmayan olayları hesaba katmaması",
+    "Sektördeki talep artışını gereğinden fazla abartması"
+   ],
+   "aciklama": "Anlatı yanılgısında hikâye yeteneğe fazla, şansa az pay verir ve farklı sonuç doğurabilecek sayısız olmayan olayı hesaba katmaz."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "“Anlatı yanılgısı” kavramını ortaya atan kimdir?",
+   "secenekler": [
+    "Philip Rosenzweig",
+    "Nassim Taleb",
+    "Baruch Fischhoff",
+    "Burton Malkiel"
+   ],
+   "aciklama": "Kavram Nassim Taleb'in “Siyah Kuğu” kitabından gelir."
+  },
+  {
+   "soru": "Kitaba göre bize ikna edici gelen açıklayıcı hikâyelerin özelliklerinden biri hangisidir?",
+   "secenekler": [
+    "Şansa yetenekten daha büyük rol verirler",
+    "Gerçekleşmeyen olayları ayrıntılı tartışırlar",
+    "Soyut ve istatistiksel kavramlara dayanırlar",
+    "Yetenek ve niyete şanstan büyük rol verirler"
+   ],
+   "aciklama": "İkna edici hikâyeler basit, somuttur ve yetenek, aptallık, niyete şanstan daha büyük rol verir."
+  },
+  {
+   "soru": "Kahneman'a göre bir açıklamanın nihai sınavı nedir?",
+   "secenekler": [
+    "Olayı önceden tahmin edilebilir kılıp kılmadığı",
+    "Olayı ne kadar ayrıntılı anlatabildiği",
+    "Uzmanların açıklamaya katılıp katılmadığı",
+    "Olayın duygusal etkisini doğru yansıtıp yansıtmadığı"
+   ],
+   "aciklama": "Bir açıklamanın asıl sınavı, olayı önceden öngörülebilir kılıp kılmayacağıdır; Google hikâyesi bu sınavı geçemez."
+  },
+  {
+   "soru": "Google'ın kurucuları kuruluştan bir yıl sonra ne yaşadı?",
+   "secenekler": [
+    "Şirketi 1 milyar dolarlık bir teklife rağmen satmayı reddettiler",
+    "1 milyon dolardan ucuza satmaya razıydılar; alıcı pahalı buldu",
+    "Şirketi büyük bir rakibe kaptırmanın eşiğinden son anda döndüler",
+    "İlk yatırımcılarını kaybedip şirketi sıfırdan yeniden kurdular"
+   ],
+   "aciklama": "Kitapta bu tek şanslı an anılır; Kahneman'a göre bu anı anmak, şansın genel rolünü küçümsemeyi kolaylaştırır."
+  },
+  {
+   "soru": "Rafting ustası örneğiyle Kahneman neyi vurgular?",
+   "secenekler": [
+    "Becerinin her alanda aynı hızla öğrenildiğini",
+    "Şirket kurmanın rafting kadar riskli olmadığını",
+    "Şans arttıkça öğrenilecek dersin azaldığını",
+    "Gençlerin risk almaktan kaçınması gerektiğini"
+   ],
+   "aciklama": "Usta aynı akıntılardan yüzlerce kez geçerek öğrenir; dev şirket kurmada bu fırsat azdır ve işin içinde şans arttıkça öğrenilecek ders azalır."
+  },
+  {
+   "soru": "Kahneman'a göre ne zaman tutarlı bir hikâye kurmak daha kolaydır?",
+   "secenekler": [
+    "Çok sayıda kaynağa erişildiğinde",
+    "Konu üzerine uzun süre ve derinlemesine düşünüldüğünde",
+    "Uzmanlarla tartışıldıktan sonra",
+    "Az şey bilindiğinde, parça az olduğunda"
+   ],
+   "aciklama": "Paradoksal olarak az bilgiyle tutarlı hikâye kurmak kolaydır; yapbozda yerleştirilecek parça azdır."
+  },
+  {
+   "soru": "Kahneman 2008 krizi tartışmalarında hangi kelimenin dilimizden çıkarılmasını önerir?",
+   "secenekler": [
+    "Bildim",
+    "Tahmin ettim",
+    "Korktum",
+    "Bekledim"
+   ],
+   "aciklama": "Krizi önceden düşünenler onu bilmiyordu; kriz gerçekleştiği için “bildik” diyorlar. Bilmek, hem doğru hem bilinebilir olmayı gerektirir."
+  },
+  {
+   "soru": "Kahneman krizin bilinebilir olmadığı sonucunu neye dayandırır?",
+   "secenekler": [
+    "Krizin tamamen rastlantısal bir olay olmasına",
+    "Hiçbir ekonomistin krizi önceden yazılı olarak öngörmemiş olmasına",
+    "Pek çok zeki ve bilgili insanın felaket beklememesine",
+    "Kriz verilerinin sonradan gizlenmiş olmasına"
+   ],
+   "aciklama": "Ekonomiyle yakından ilgilenen pek çok zeki ve bilgili kişi felaketin yakın olduğuna inanmıyordu; Kahneman buradan krizin bilinebilir olmadığını çıkarır."
+  },
+  {
+   "soru": "Fischhoff ve Beyth'in araştırması hangi olay üzerine yapıldı?",
+   "secenekler": [
+    "O. J. Simpson cinayet davasının kararı",
+    "Nixon'ın 1972 Çin ve Rusya ziyaretleri",
+    "Bill Clinton'ın azil süreci ve oylaması",
+    "11 Eylül saldırıları öncesi istihbarat"
+   ],
+   "aciklama": "Katılımcılar ziyaretten önce 15 olası sonuca olasılık verdi, sonra bu olasılıkları hatırlamaya çalıştı."
+  },
+  {
+   "soru": "Nixon deneyinde katılımcılar gerçekleşen olaylar için ne yaptı?",
+   "secenekler": [
+    "Verdikleri olasılığı olduğundan düşük hatırladılar",
+    "Verdikleri olasılığı doğru hatırladılar",
+    "Olayların gerçekleşip gerçekleşmediğini unuttular",
+    "Verdikleri olasılığı abartarak hatırladılar"
+   ],
+   "aciklama": "Gerçekleşen olaylara verdikleri olasılığı abarttılar, gerçekleşmeyenleri ise hep olası görmediklerini sandılar."
+  },
+  {
+   "soru": "Tutum değiştirme deneylerinde eski görüşleri sorulan katılımcılar genellikle ne yaptı?",
+   "secenekler": [
+    "Şimdiki görüşlerini eski görüşleri gibi söylediler",
+    "Eski görüşlerini kusursuz hatırladılar",
+    "Görüşlerinin değiştiğini hemen ve açıkça kabul ettiler",
+    "İkna edici mesajı tamamen reddettiler"
+   ],
+   "aciklama": "Eski inancı yeniden kurmak zordur; insanlar onun yerine şimdiki inancını getirir (ikame) ve farklı düşündüklerine inanamaz."
+  },
+  {
+   "soru": "Duluth sel gözlemcisi deneyinde, selin yaşandığını öğrenen grupta şehrin gözlemci tutması gerektiğini düşünenlerin oranı neydi?",
+   "secenekler": [
+    "%24",
+    "%40",
+    "%56",
+    "%70'in üzerinde"
+   ],
+   "aciklama": "Karar anındaki bilgiyi görenlerin %24'ü, seli öğrenenlerin ise %56'sı gözlemci tutulması gerektiğini söyledi."
+  },
+  {
+   "soru": "Kahneman'ın “görünmez mürekkep” benzetmesi neyi anlatır?",
+   "secenekler": [
+    "Uzmanların bilgiyi bilerek sakladığını",
+    "Uyarıların ancak sonradan okunur hâle geldiğini",
+    "Danışmanların kararları için yazılı kayıt tutmaması gerektiğini",
+    "Kötü haberlerin müşterilerden gizlendiğini"
+   ],
+   "aciklama": "Müşteriler, vekillerini duvardaki yazıyı görmemekle suçlar; oysa yazı ancak sonradan okunur hâle gelen görünmez mürekkeple yazılmıştır."
+  },
+  {
+   "soru": "Kitaba göre sonradan görme yanlılığı ile sonucun ağırlığı arasındaki ilişki nedir?",
+   "secenekler": [
+    "Sonuç ağırlaştıkça yanlılık belirgin biçimde zayıflar",
+    "İkisi arasında bir ilişki yoktur",
+    "Yalnızca olumlu sonuçlarda yanlılık görülür",
+    "Sonuç ne kadar kötüyse yanlılık o kadar büyür"
+   ],
+   "aciklama": "Felaket boyutundaki olaylarda öngöremeyen yetkilileri ihmalkâr saymaya özellikle hazırızdır."
+  },
+  {
+   "soru": "Kahneman'a göre CEO kalitesi ile firma başarısı arasındaki korelasyon için cömert bir tahmin nedir?",
+   "secenekler": [
+    ".30",
+    ".50",
+    ".70",
+    ".10'un altında"
+   ],
+   "aciklama": "Çok cömert bir tahminle korelasyon .30 olabilir; bu da çiftlerin yaklaşık %60'ında güçlü CEO'nun güçlü firmayı yönetmesi demektir."
+  },
+  {
+   "soru": ".30'luk bir korelasyon, benzer firma çiftlerinde güçlü CEO'nun daha başarılı firmayı yönetme oranını yaklaşık kaça çıkarır?",
+   "secenekler": [
+    "%50",
+    "%60",
+    "%75",
+    "%90'ın üzerinde"
+   ],
+   "aciklama": "Yazı-turaya göre (%50) yalnızca 10 puanlık bir iyileşme; yine de 1:1'den 3:2'ye çıkmak ciddi bir avantajdır."
+  },
+  {
+   "soru": "Fortune'un “En Beğenilen Şirketler” çalışmasında yirmi yıllık sonuç ne oldu?",
+   "secenekler": [
+    "En beğenilenler çok daha yüksek hisse getirisi sağladı",
+    "İki grup arasında anlamlı bir fark çıkmadı",
+    "En düşük puanlılar çok daha yüksek getiri sağladı",
+    "En beğenilenlerin çoğu iflas etti"
+   ],
+   "aciklama": "En kötü puanı alan firmalar, en beğenilenlerden çok daha yüksek hisse getirisi elde etti."
+  },
+  {
+   "soru": "“Built to Last” çalışmasından sonra seçkin ve sıradan firmalar arasındaki farkın kapanmasının doğru açıklaması nedir?",
+   "secenekler": [
+    "Başarılı firmaların rehavete kapılması",
+    "Sıradan firmaların daha çok çalışması",
+    "Yönetim ekiplerinin yer değiştirmesi",
+    "İlk farkın büyük ölçüde şans olması"
+   ],
+   "aciklama": "Kahneman nedensel açıklamaları reddeder: ilk fark büyük ölçüde şanstan kaynaklandığı için kapanmak zorundadır."
+  },
+  {
+   "soru": "Hale etkisi CEO değerlendirmesinde neye yol açar?",
+   "secenekler": [
+    "Nedenselliğin ters kurulmasına",
+    "CEO'ların daha az eleştirilmesine",
+    "Firmaların daha az risk almasına",
+    "Hisse fiyatlarının yükselmesine"
+   ],
+   "aciklama": "Firmanın CEO katı olduğu için battığını sanırız; oysa firma battığı için CEO katı görünür."
+  },
+  {
+   "soru": "Kahneman, sonradan görme yanlılığının en çok kimlere zarar verdiğini söyler?",
+   "secenekler": [
+    "Kendi parasını yöneten bireysel yatırımcılara",
+    "Başkaları adına karar veren vekillere",
+    "Akademik araştırmacılara",
+    "Gazetecilere ve editörlere"
+   ],
+   "aciklama": "Doktorlar, finans danışmanları, CEO'lar, diplomatlar gibi başkaları adına karar verenler, kötü sonuçlanan iyi kararlar için suçlanır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Anlatı yanılgısı (narrative fallacy)",
+   "arka": "Geçmişe dair basit, tutarlı ama kusurlu hikâyeler kurup onlara inanmak; şansı ve olmayan olayları göz ardı etmek (Taleb)."
+  },
+  {
+   "on": "Bir açıklamanın nihai sınavı",
+   "arka": "Olayı önceden tahmin edilebilir kılıp kılmayacağı."
+  },
+  {
+   "on": "Şans ile ders arasındaki ilişki",
+   "arka": "İşin içinde ne kadar şans varsa, ondan öğrenilecek o kadar az şey vardır."
+  },
+  {
+   "on": "WYSIATI'nin hikâyeye etkisi",
+   "arka": "Eldeki bilgiden en iyi hikâyeyi kurar, iyi bir hikâyeyse inanırız; az bilgiyle tutarlılık daha kolaydır."
+  },
+  {
+   "on": "Dünyanın anlamlı göründüğü inancımızın temeli",
+   "arka": "Cehaletimizi neredeyse sınırsız biçimde görmezden gelebilme yeteneğimiz."
+  },
+  {
+   "on": "Neden “biliyordum” dememeli?",
+   "arka": "Bilmek için doğru ve bilinebilir olmak gerekir; bu dil dünyayı olduğundan daha bilinebilir gösterir."
+  },
+  {
+   "on": "Sonradan görme yanlılığı (hindsight bias)",
+   "arka": "“Ben zaten biliyordum” etkisi: olay olduktan sonra onu önceden ne kadar olası gördüğümüzü abartmak."
+  },
+  {
+   "on": "Fischhoff ve Beyth deneyi",
+   "arka": "Nixon'ın 1972 ziyaretleri öncesi 15 sonuca verilen olasılıklar; gerçekleşenler sonradan daha yüksek hatırlandı."
+  },
+  {
+   "on": "Eski görüşü hatırlama deneyi",
+   "arka": "Tutum değiştikten sonra eski görüş sorulunca insanlar şimdiki görüşünü söyler (ikame)."
+  },
+  {
+   "on": "Sonuç yanlılığı (outcome bias)",
+   "arka": "Kararı süreç ve karar anındaki bilgiye göre değil, sonucunun iyi ya da kötü çıkmasına göre yargılamak."
+  },
+  {
+   "on": "Duluth deneyi rakamları",
+   "arka": "Karar anı bilgisini görenler %24, seli öğrenenler %56 oranında “gözlemci tutulmalıydı” dedi."
+  },
+  {
+   "on": "Görünmez mürekkep",
+   "arka": "Duvardaki uyarı yazısı ancak olaydan sonra okunur hâle gelir; vekiller bu yüzden haksız suçlanır."
+  },
+  {
+   "on": "10 Temmuz 2001 istihbaratı",
+   "arka": "Tenet bilgiyi Bush'a değil Rice'a götürdü; o gün kimse bu bilginin tarihe damga vuracağını bilemezdi."
+  },
+  {
+   "on": "Hesap verebilirliğin yan etkisi",
+   "arka": "Bürokratik çözümler ve risk kaçınma; doktorlarda fazla test ve sevk. Karışık bir nimet."
+  },
+  {
+   "on": "Şanslı pervasız lider",
+   "arka": "Çılgın kumarı kazanınca öngörülü ve cesur sayılır; ona şüpheyle bakanlar ürkek görünür."
+  },
+  {
+   "on": "CEO etkisinin büyüklüğü",
+   "arka": "Cömert tahminle .30 korelasyon; çiftlerin ~%60'ında güçlü CEO daha başarılı firmayı yönetir."
+  },
+  {
+   "on": "Rosenzweig, “Hale Etkisi”",
+   "arka": "Başarı ve başarısızlık hikâyeleri liderlik tarzı ve yönetim uygulamalarının etkisini sürekli abartır."
+  },
+  {
+   "on": "Aynı CEO, iki yıl",
+   "arka": "İyi yılda esnek, metodik, kararlı; kötü yılda kafası karışık, katı, otoriter. Hale nedenselliği ters çevirir."
+  },
+  {
+   "on": "“Built to Last” sonrası",
+   "arka": "Seçkin ve sıradan firmalar arasındaki fark neredeyse sıfıra indi: ortalamaya dönüş."
+  },
+  {
+   "on": "Rastlantıda kusursuz kalıp",
+   "arka": "Şansın büyük olduğu yerde çok tutarlı kalıplar ancak serap olabilir."
+  },
+  {
+   "on": "“İyi sonuçlandı ama...”",
+   "arka": "Sonuç yanlılığına kapılma: iyi sonuçlansa da aptalca bir karar aptalcadır."
+  }
+ ],
+ "gorsel_sorular": []
+}

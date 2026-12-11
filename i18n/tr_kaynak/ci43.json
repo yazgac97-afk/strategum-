@@ -1,0 +1,474 @@
+{
+ "id": "ci43",
+ "kitap": "cialdini",
+ "bolum": "6. Bölüm — Otorite (Authority)",
+ "baslik": "Otorite I: Milgram Deneyi ve Yönlendirilmiş Saygı",
+ "alt": "Sıradan insanlar bir otorite istediğinde ne kadar ileri gider ve neden?",
+ "ozet": "Cialdini otorite bölümüne Milgram'ın itaat deneyleriyle başlar: Sıradan insanların çoğu, laboratuvar önlüklü bir araştırmacı istediği için yalvaran bir insana en yüksek şoku vermeye devam etti. Bu modül deneyin kurgusunu ve sonuçlarını, alternatif açıklamaların neden çürüdüğünü, itaati destekleyen varyasyonları, otoriteye itaatin toplumsal ve dinsel kökenlerini, hastanelerdeki ilaç hatalarını ve aktör Robert Young'ın Sanka reklamını ele alıyor.",
+ "dersler": [
+  {
+   "baslik": "Kâbus gibi bir senaryo: “Öğrenen” koltuğunda olmak",
+   "metin": "Cialdini okuru Milgram deneyine katılan bir gönüllünün yerine koyar. Gazetede bir “hafıza araştırması” ilanı görürsün; laboratuvarda gri önlüklü, elinde dosyalık olan bir araştırmacı ve senin gibi sıradan görünen başka bir gönüllüyle tanışırsın. Araştırmacı, cezanın öğrenme ve hafızaya etkisinin inceleneceğini; bir kişinin kelime çiftlerini öğreneceğini (Öğrenen), diğerinin onu test edip her hatada giderek artan elektrik şoku vereceğini (Öğretmen) söyler. Kurayla Öğrenen sen olursun; koltuğa bağlanır, koluna elektrot takılır ve şokların çok acı verici olabileceği ama “kalıcı doku hasarı” bırakmayacağı söylenir. Her hatada şok 15 volt artar: 75, 90 ve 105 voltta inlersin, 120 voltta acıdığını bağırırsın, 150 voltta “Beni buradan çıkarın!” diye haykırırsın. Ama Öğretmen yalnızca bir sonraki soruyu sorar; 300 volt civarında artık cevap vermeyeceğini söylersin, sessizliğin de yanlış cevap sayılır. Sonunda şokun şiddetiyle neredeyse felç olursun ve Öğretmen yaklaşık 400 voltta bile soruları okumaya ve kolları çekmeye devam eder.",
+   "noktalar": [
+    "Deney “ceza ve hafıza araştırması” olarak sunuldu",
+    "Roller: Öğrenen ve Öğretmen; araştırmacı gri önlüklü",
+    "Her hatada şok 15 volt artıyor",
+    "150 voltta “Beni çıkarın!”, 300 voltta cevap vermeyi reddetme",
+    "Öğretmen yalvarışlara rağmen devam ediyor"
+   ]
+  },
+  {
+   "baslik": "Gerçek deney ve şaşırtıcı sonuçlar",
+   "metin": "Kitaba göre bu kâbus, büyük ölçüde gerçek bir deney dizisidir; tek sahte unsur şoklardır. Öğrenen gerçek bir katılımcı değil, şok alıyormuş gibi yapan bir oyuncudur. Deneyin gerçek amacı cezanın hafızaya etkisi değil, şu sorudur: İşleri olduğunda sıradan insanlar masum birine ne kadar acı çektirmeye razı olur? Sonuç ürkütücüdür: Deneklerin yaklaşık üçte ikisi otuz şok düğmesinin hepsine bastı ve araştırmacı deneyi bitirene kadar son düğmeye (450 volt) basmayı sürdürdü. Kırk denekten hiçbiri, kurban serbest bırakılmayı ilk istediğinde, yalvardığında ya da çığlıkları “acı dolu bir çığlığa” dönüştüğünde bırakmadı; ilk bırakan ancak 300 voltluk şoktan sonra çıktı ve onlar da azınlıktı. Deneyden önce Yale'deki meslektaşlar, lisansüstü ve psikoloji öğrencileri sona kadar gidecek olanların oranını yüzde 1-2 olarak tahmin etmişti; otuz dokuz psikiyatrist ise binde bir kişi demişti.",
+   "noktalar": [
+    "Şoklar sahte, Öğrenen bir oyuncuydu",
+    "Gerçek soru: emir verilince masum birine ne kadar acı çektiririz?",
+    "Yaklaşık üçte iki, 450 volta kadar devam etti",
+    "300 volttan önce kimse bırakmadı",
+    "Tahminler: %1-2; psikiyatristler: binde 1"
+   ]
+  },
+  {
+   "baslik": "Alternatif açıklamalar neden çöktü?",
+   "metin": "Bazıları sonuçları deneklerin erkek olmasına, yüksek voltajın tehlikesini bilmemelerine ya da sadist bir azınlık olmalarına bağladı. Kitaba göre her birine karşı güçlü kanıt vardır. Sonraki bir deneyde kadın Öğretmenler de erkekler kadar sona kadar gitti; cinsiyet belirleyici değildi. Kurbanın kalp rahatsızlığı olduğunu söyleyip “Kalbim sıkışıyor, devam etmeyi reddediyorum” diye bağırdığı varyasyonda bile deneklerin yüzde 65'i en yüksek şoka kadar devam etti; yani tehlikeyi bilmemek de açıklama değildi. Denekler toplumdan standart bir kesitti; yaş, meslek ve eğitim açısından çeşitliydiler ve kişilik testleri onları psikolojik olarak normal buldu. Milgram'ın deyişiyle onlar sizin ve benim gibiydi; daha doğrusu onlar bizdik. Bu yüzden asıl soru rahatsız edici biçimde kişiseldir: Bizi böyle şeyler yapmaya ne itebilir?",
+   "noktalar": [
+    "Kadınlar da erkekler kadar sona gitti",
+    "Kalp rahatsızlığı varyasyonu: yine %65 sona kadar",
+    "Denekler toplumun standart kesiti ve psikolojik olarak normal",
+    "Milgram: “Onlar biziz”"
+   ]
+  },
+  {
+   "baslik": "Asıl suçlu: Otoriteye karşı derin görev duygusu",
+   "metin": "Milgram'a göre cevap, hepimizin içindeki otoriteye karşı derin görev duygusudur; denekler laboratuvar önlüklü araştırmacının isteğine karşı gelemedi. Kanıtlar güçlüdür: Denekler yaptıklarından nefret ediyordu; titredi, terledi, kekeleyerek itiraz etti, dudaklarını kanatacak kadar ısırdı, bazıları kontrolsüz sinir gülmesine kapıldı. Bir gözlemci, kendinden emin bir iş adamının yirmi dakikada titreyen, kekeleyen bir enkaza dönüştüğünü ama yine de sonuna kadar itaat ettiğini anlatır. Araştırmacı ile kurbanın rolleri değiştirildiğinde, yani araştırmacı “dur” deyip kurban “devam et” dediğinde deneklerin yüzde 100'ü tek bir şok bile vermedi; araştırmacı koltuğa bağlanıp diğer katılımcı devam emri verdiğinde de kimse kola dokunmadı. İki araştırmacının çelişen emirler verdiği varyasyonda denekler “Hangisi? Biri dur, biri devam diyor!” diye çaresizce kimin büyük patron olduğunu anlamaya çalıştı; bulamayınca hepsi şoku durdurdu. Milgram'ın ana bulgusu şudur: Yetişkinler bir otoritenin emriyle neredeyse her şeyi yapmaya son derece isteklidir.",
+   "noktalar": [
+    "Denekler acı çekiyordu ama itaat ettiler",
+    "Emri kurban verince: %100 durdu",
+    "Araştırmacı kurban olunca: kimse şok vermedi",
+    "Çelişen iki otorite: denekler “büyük patronu” aradı, bulamayınca durdu",
+    "Ana bulgu: otorite emrinde aşırı itaat isteği"
+   ]
+  },
+  {
+   "baslik": "S. Brian Willson: Emirleri yerine getiren tren",
+   "metin": "Otorite baskısının gücüne kuşkuyla bakanlar için Cialdini, S. Brian Willson'ın hikâyesini anlatır. 1 Eylül 1987'de Willson ve iki arkadaşı, Nikaragua'ya askerî malzeme sevkiyatını protesto etmek için Concord'daki Deniz Kuvvetleri silah istasyonundan çıkan demiryoluna uzandı; üç gün önce donanmaya ve demiryolu yetkililerine haber vermişlerdi. Ama durmama emri almış sivil tren ekibi, protestocuları yaklaşık iki yüz metre ileriden gördüğü halde treni yavaşlatmadı bile. İki kişi kaçmayı başardı; Willson'ın iki bacağı dizinin altından koptu. Olay yerindeki donanma sağlıkçıları ona müdahale etmeyi ve ambulanslarıyla hastaneye götürmeyi reddetti; özel ambulans gelene kadar karısı ve oğlu dahil izleyiciler kırk beş dakika kanamayı durdurmaya çalıştı. Vietnam'da dört yıl görev yapmış Willson ekibi suçlamadı: “Benim Vietnam'da yaptığımı yapıyorlardı; emirlere uyuyorlardı.” En çarpıcısı, tren ekibinin emirlerini bacaklarını kesmeden yerine getirmelerine izin vermediği için “aşağılanma ve ruhsal acı” gerekçesiyle Willson'a dava açmasıydı.",
+   "noktalar": [
+    "Tren ekibi durmama emri aldı ve yavaşlamadı",
+    "Sağlıkçılar emir gereği müdahaleyi reddetti",
+    "Willson: “Emirlere uyuyorlardı”",
+    "Ekip, emirlerini engelleyen Willson'a dava açtı"
+   ]
+  },
+  {
+   "baslik": "Neden itaat ederiz? Toplum, din ve eğitim",
+   "metin": "Kitaba göre otoriteye itaatin güçlü olmasının iyi nedenleri vardır. Çok katmanlı ve kabul gören bir otorite sistemi topluma büyük avantaj sağlar; üretim, ticaret, savunma, büyüme ve toplumsal düzen için gelişmiş yapılar kurmayı mümkün kılar. Alternatif olan anarşi için filozof Thomas Hobbes, hayatı “yalnız, yoksul, kötü, hayvanca ve kısa” yapacağını söyler. Bu yüzden doğumdan itibaren meşru otoriteye itaatin doğru, itaatsizliğin yanlış olduğu öğretilir: ebeveyn öğütlerinde, çocukluk tekerlemelerinde, şarkılarda ve yetişkinlikte hukuk, askerlik ve siyaset sistemlerinde. Din eğitimi de katkı sunar: Kutsal Kitap'ın ilk kitabında en yüce otoriteye itaat etmemek cennetin kaybına yol açar. Cialdini, Hz. İbrahim'in açıklama yapılmadan verilen emirle oğlunu kurban etmeye hazır olmasını Milgram deneyine en yakın anlatı olarak görür: Burada bir eylemin doğruluğu anlamsızlığı, zararı ya da adaletsizliğiyle değil, yüksek otoritenin emriyle ölçülür.",
+   "noktalar": [
+    "Otorite sistemi üretim, savunma ve düzen sağlar",
+    "Hobbes: anarşide hayat “kötü, hayvanca ve kısa”",
+    "Doğumdan itibaren itaat doğru diye öğretilir",
+    "Din eğitimi: itaatsizlik cennetin kaybı; İbrahim'in sınavı",
+    "Doğruluk, emrin kaynağıyla ölçülür hâle gelir"
+   ]
+  },
+  {
+   "baslik": "Klik-vızz itaat: Kısa yolun nimeti ve belası",
+   "metin": "Abraham ve Milgram hikâyeleri itaatin gücünü gösterir; ama kitaba göre itaatin genellikle nasıl gerçekleştiği konusunda yanıltıcı olabilir. Çoğu zaman otoritenin taleplerinin artısını eksisini bu kadar uzun tartmayız; itaatimiz düşünmeden, klik-vızz biçiminde olur. Tanınmış bir otoriteden gelen bilgi, nasıl davranacağımıza karar vermek için değerli bir kısa yoldur. Milgram'ın da belirttiği gibi, çocukken ebeveyn ve öğretmenler bizden çok şey biliyordu ve ödül ile cezayı onlar kontrol ediyordu; yetişkinlikte işverenler, hâkimler ve yöneticiler için de aynı nedenler geçerlidir. Bu o kadar mantıklıdır ki hiç mantıklı olmadığı durumlarda bile itaat ederiz. Bu, tüm etki silahlarının ortak paradoksudur: Mekanik itaat çoğu zaman doğru sonuç verir; ama düşünmek yerine tepki verdiğimiz için göze batan istisnalar kaçınılmazdır.",
+   "noktalar": [
+    "Gerçek hayatta itaat çoğu zaman düşünmeden olur",
+    "Otoriteden gelen bilgi pratik bir kısa yoldur",
+    "Otoritelerin bilgisi ve ödül-ceza gücü itaati mantıklı kılar",
+    "Paradoks: hiç mantıklı olmadığında da itaat ederiz"
+   ]
+  },
+  {
+   "baslik": "Tıpta körü körüne itaat: “Sağ kulak” mı, “R kulak” mı?",
+   "metin": "Otorite baskısının en görünür olduğu alanlardan biri tıptır. Sağlık bizim için çok önemli olduğundan hekimler saygın otoritelerdir ve hastane hiyerarşisinin tepesinde onlar oturur; bu yüzden sağlık personelinde hekim emrine otomatik itaat geleneği yerleşmiştir. Tehlike, hekim açık bir hata yaptığında alt kademedeki kimsenin onu sorgulamayı akıl etmemesidir. ABD Sağlık Hizmetleri Finansman İdaresi'nin 1980'lerin başındaki çalışmasına göre ortalama bir hastanede ilaç uygulamasında günlük hata oranı yüzde 12'ydi; on yıl sonra bir Harvard çalışması, hastanelerdeki kalp durmalarının yüzde 10'unu ilaç hatalarına bağladı. Temple Üniversitesi'nden Michael Cohen ve Neil Davis'in kitabına göre sorunun büyük kısmı, vakadaki “patron” hekime gösterilen düşüncesiz saygıdır; hastalar, hemşireler, eczacılar ve diğer hekimler reçeteyi sorgulamaz. “Rektal kulak ağrısı” vakasında hekim sağ kulağa damla yazarken “right ear” yerine “R ear” diye kısaltır; nöbetçi hemşire damlaları hastanın makatına (rear) uygular. Ne hasta ne hemşire bu anlamsız tedaviyi sorgular; kitaba göre meşru bir otorite konuştuğunda geri kalan anlam önemsizleşir.",
+   "noktalar": [
+    "Hastanede hekim emrine otomatik itaat geleneği",
+    "Günlük ilaç hatası oranı %12; kalp durmalarının %10'u ilaç hatası",
+    "Cohen ve Davis: reçeteyi kimse sorgulamıyor",
+    "“R ear” vakası: damlalar makata uygulandı",
+    "Otorite konuşunca durumun bütününe bakmayız"
+   ]
+  },
+  {
+   "baslik": "Doktor rolündeki aktör: Robert Young ve Sanka kahvesi",
+   "metin": "Kitaba göre davranışlarımız bu kadar düşünmeden yönetiliyorsa, bundan yararlanmak isteyen profesyoneller mutlaka olacaktır. Reklamcılar, hekimlere duyulan saygıyı doktor rolündeki aktörlerle kullanır. Cialdini'nin favori örneği, aktör Robert Young'ın kafeinin tehlikelerine karşı uyarıp kafeinsiz Sanka kahvesini önerdiği reklamdır. Reklam o kadar çok kahve sattı ki yıllarca farklı versiyonlarla yayınlandı. Neden bir aktörün sözüne güvenelim? Çünkü reklam ajansının bildiği gibi Young, halkın zihninde daha önce uzun süre oynadığı “Marcus Welby, M.D.” adlı dizideki doktor karakteriyle bağlantılıydı. Nesnel olarak yalnızca doktor rolü oynamış bir aktörden etkilenmek mantıksızdır; ama pratikte o adam Sanka'yı sattı.",
+   "noktalar": [
+    "Reklamcılar doktor rolündeki aktörleri kullanır",
+    "Robert Young, Marcus Welby dizisindeki doktor rolüyle tanınıyordu",
+    "Reklam çok başarılı oldu, yıllarca yayınlandı",
+    "Mantıksız ama etkili: gerçek otorite yok, imaj var"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir emir ya da talimat sana yanlış geliyorsa itirazını açıkça söyle; Milgram'ın deneklerinin çoğu itiraz etti ama durmadı. İtiraz etmek yetmez, durmak gerekir.",
+  "Çelişen iki otorite varsa sorumluluk yine sende: Milgram'da emirler çeliştiğinde herkes vicdanına döndü.",
+  "Ekip lideriysen alt kademedekilerin seni sorgulamasını açıkça iste; kitaba göre hiyerarşi düşünmeyi kapatabilir.",
+  "Hastanede sana verilen ilacın adını, dozunu ve neden verildiğini sor; ilaç hatalarında sorgulamamak büyük bir etken.",
+  "Kısaltmalı, belirsiz bir talimat aldığında anlamını teyit et (“R ear” vakası).",
+  "“Emirleri uyguluyordum” düşüncesi sorumluluğu ortadan kaldırmaz; Willson hikâyesi bunun bedelini gösteriyor.",
+  "Bir reklamda doktor, profesör ya da uzman görünce kişinin gerçekten o alanda uzman olup olmadığını kontrol et.",
+  "Sen de bir alanda gerçek uzmansan bunu açıkça belirtmek ikna gücünü artırır; ama uzman olmadığın konuda o otoriteyi kullanma.",
+  "Toplantıda üst düzey birinin fikrine itiraz etmen gerekiyorsa veriye dayan ve soruyla başla: “Bunu şu açıdan da kontrol ettik mi?”",
+  "Otoriteye itaat çoğu zaman mantıklıdır; amaç itaatsizlik değil, mantıksız durumu fark edebilmektir.",
+  "Kendi tepkini önceden tahmin etmeye güvenme: İnsanlar otoritenin etkisini sürekli küçümsüyor."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir finans şirketinde yeni başladın. Müdürün sana bir müşterinin hesabından onay almadan işlem yapmanı söylüyor; bu iç kurallara açıkça aykırı.",
+   "soru": "Milgram deneyinden çıkan derse göre en sağlıklı tepki hangisi?",
+   "secenekler": [
+    "Müdür bildiği için talimatı hiç sorgulamadan hemen uygulamak",
+    "İtiraz edip yine de talimatı yerine getirmek",
+    "Kuralı hatırlatıp yazılı onay gelene kadar beklemek",
+    "Bir şey söylemeden işi başka bir çalışana devretmek"
+   ],
+   "aciklama": "Milgram'ın deneklerinin çoğu itiraz etti ama devam etti. Gerçek koruma, itirazı eyleme dökmek ve yanlış talimatı uygulamamaktır."
+  },
+  {
+   "durum": "Hastanede yakının için yazılan ilacın dozu, kutunun üzerindeki maksimum günlük dozun iki katı görünüyor. Hemşire “Doktor böyle yazdı” diyor.",
+   "soru": "Kitabın tıp örneklerine göre en doğru davranış hangisi?",
+   "secenekler": [
+    "Doktor yazdığı için hiçbir şey sormadan beklemek",
+    "Dozun neden bu kadar yüksek olduğunu teyit ettirmek",
+    "İlacı kendi bildiğin dozda vermelerini ısrarla istemek",
+    "Hemşireyi ihmalle suçlayıp hemen şikâyet etmek"
+   ],
+   "aciklama": "Cohen ve Davis'e göre ilaç hatalarının büyük kısmı reçetenin sorgulanmamasından kaynaklanır. Saygılı bir teyit sorusu iki “profesyonel aklı” yeniden devreye sokar."
+  },
+  {
+   "durum": "Ekibinde senin projeyi yönettiğini bilen genç bir mühendis, planında ciddi bir hata görüyor ama söylemiyor; hata sonra ortaya çıkıyor.",
+   "soru": "Bir lider olarak gelecekte bunu önlemek için en etkili adım hangisi?",
+   "secenekler": [
+    "Hiyerarşiyi tamamen kaldırıp herkesi eşit yetkili yapmak",
+    "Hatayı bulamayan herkese yazılı bir uyarı vermek",
+    "Sorgulamayı açıkça davet edip itiraz edeni ödüllendirmek",
+    "Kararları tek başına almaya aynen devam etmek"
+   ],
+   "aciklama": "Kitaba göre meşru otorite konuşunca alt kademe düşünmeyi bırakabilir. Sorgulamaya açıkça izin vermek bu klik-vızz tepkisini kırar."
+  },
+  {
+   "durum": "Televizyonda yıllarca bir dizide başarılı bir avukatı oynamış bir aktör, bir hukuk danışmanlığı uygulamasının reklamında “Ben olsam bunu kullanırdım” diyor.",
+   "soru": "Robert Young örneğine göre bu reklamı nasıl değerlendirmelisin?",
+   "secenekler": [
+    "Aktörün gerçek bir hukuk uzmanlığı olmadığını hatırlamalısın",
+    "Aktör yıllarca avukat oynadığı için konuya hâkim ve güvenilirdir",
+    "Ünlü olduğu için reklamdaki her şey yasal güvence altındadır",
+    "Uygulamayı denemeden önce aktörün dizisini izlemelisin"
+   ],
+   "aciklama": "Robert Young bir doktoru yalnızca oynamıştı; reklam yine de Sanka'yı sattı. Rol, gerçek uzmanlık değildir."
+  },
+  {
+   "durum": "Bir askerî tatbikatta komutanın “Bölgeye sivil girse de atışa devam” emri veriyor; bölgede insanlar olduğunu görüyorsun.",
+   "soru": "Willson hikâyesi ve Milgram bulgularına göre en doğru düşünce hangisi?",
+   "secenekler": [
+    "Atışı durdurup durumu hemen üst kademeye bildirmek",
+    "Emir verildiyse sorumluluk tamamen ve yalnızca komutandadır",
+    "Önce atışa devam edip sonra ayrıntılı bir rapor yazmak",
+    "Emri sorgulamak disiplinsizliktir, her koşulda uyulmalıdır"
+   ],
+   "aciklama": "Tren ekibi “durmama” emrine uydu ve bir insan bacaklarını kaybetti. Emir, açık bir zararı haklı çıkarmaz; durup bildirmek gerekir."
+  },
+  {
+   "durum": "İki yöneticin aynı konuda çelişen talimatlar veriyor: Biri ürünü kusurlu haliyle göndermeni, diğeri kalite kontrolünü beklemeni söylüyor.",
+   "soru": "Milgram'ın çelişen otoriteler varyasyonu sana ne söyler?",
+   "secenekler": [
+    "Rütbesi yüksek olanın sözünü dinlemek her zaman en güvenlisidir",
+    "Çelişki, kendi değerlendirmeni devreye sokma fırsatıdır",
+    "Yöneticilerin anlaşmasını beklerken ürünü göndermek gerekir",
+    "Talimatlardan en son geleni uygulamak gerekir"
+   ],
+   "aciklama": "Emirler çeliştiğinde Milgram'ın denekleri önce “büyük patronu” aradı, bulamayınca vicdanlarına döndü. Çelişki, kendi aklını kullanmana alan açar."
+  },
+  {
+   "durum": "Bir seminerde konuşmacı tanınmış bir profesör. Senin uzmanlık alanında, verilere aykırı görünen bir iddiada bulunuyor ve salondaki herkes başını sallıyor.",
+   "soru": "Kitaba göre en dengeli davranış hangisi?",
+   "secenekler": [
+    "Profesör söylediği için iddiayı doğru kabul etmek",
+    "Konuşmacıyı herkesin önünde yetersizlikle suçlamak",
+    "Hiçbir şey söylemeden salonu terk etmek",
+    "Saygıyla verinin kaynağını sormak"
+   ],
+   "aciklama": "Otoriteler çoğu zaman haklıdır; ama klik-vızz itaat, mantıksız durumu fark etmeyi engeller. Kaynağı sormak hem saygılı hem korunaklıdır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Milgram deneyinin katılımcılara açıklanan amacı neydi?",
+   "secenekler": [
+    "Cezanın hafızaya etkisini incelemek",
+    "Otoriteye itaati ve sınırlarını ölçmek",
+    "Acıya dayanma eşiğini ölçmek",
+    "Takım çalışmasını gözlemlemek"
+   ],
+   "aciklama": "Deney bir “hafıza araştırması” olarak sunuldu; gerçek amaç itaatti."
+  },
+  {
+   "soru": "Deneyde her hatalı cevapta şok ne kadar artıyordu?",
+   "secenekler": [
+    "5 volt",
+    "10 volt",
+    "30 voltluk bir adım",
+    "15 volt"
+   ],
+   "aciklama": "Şok her hatada 15 volt artıyordu; toplam otuz düğme vardı ve en yüksek şok 450 volttu."
+  },
+  {
+   "soru": "Milgram deneyinde sahte olan unsur hangisiydi?",
+   "secenekler": [
+    "Araştırmacının önlüğü",
+    "Laboratuvarın Yale'de olması",
+    "Elektrik şokları",
+    "Kelime çiftleri listesi"
+   ],
+   "aciklama": "Şoklar gerçek değildi; Öğrenen, acı çekiyormuş gibi yapan bir oyuncuydu."
+  },
+  {
+   "soru": "Deneklerin yaklaşık ne kadarı en yüksek şoka (450 volt) kadar devam etti?",
+   "secenekler": [
+    "Dörtte biri",
+    "Üçte ikisi",
+    "Yüzde 1-2'si",
+    "Yarısından azı"
+   ],
+   "aciklama": "Yaklaşık üçte iki, tüm düğmelere bastı ve araştırmacı durdurana kadar 450 voltu vermeye devam etti."
+  },
+  {
+   "soru": "Deneyden önce psikiyatristler sona kadar gidecek kişi oranını nasıl tahmin etti?",
+   "secenekler": [
+    "Yüzde 10",
+    "Yarı yarıya",
+    "Binde bir",
+    "Yüzde 1-2"
+   ],
+   "aciklama": "Otuz dokuz psikiyatrist binde bir dedi; Yale'deki meslektaş ve öğrencilerin tahmini %1-2 idi."
+  },
+  {
+   "soru": "Hiçbir denek, şokları ilk ne zaman bırakmaya başladı?",
+   "secenekler": [
+    "300 volt verilip kurban cevabı reddedince",
+    "120 voltta acı çektiğini bağırarak söyleyince",
+    "150 voltta çıkarılmayı isteyince",
+    "Kurban serbest bırakılmayı ilk kez istediğinde"
+   ],
+   "aciklama": "300 voltluk şok verilip kurban cevap vermeyeceğini bağırana kadar kimse durmadı; durduğunda da azınlıktı."
+  },
+  {
+   "soru": "Kalp rahatsızlığı varyasyonunda deneklerin yüzde kaçı en yüksek şoka kadar devam etti?",
+   "secenekler": [
+    "Yüzde 25",
+    "Yaklaşık yarısı",
+    "Yüzde 85",
+    "Yüzde 65"
+   ],
+   "aciklama": "Kurban kalbinin sıkıştığını söylese de sonuç değişmedi: %65 sona kadar gitti."
+  },
+  {
+   "soru": "Kadın Öğretmenlerle yapılan deney neyi gösterdi?",
+   "secenekler": [
+    "Kadınların daha erken durduğunu",
+    "Cinsiyetin itaati belirlemediğini",
+    "Kadınların daha yüksek şok verdiğini",
+    "Kadınların deneye katılmayı reddettiğini"
+   ],
+   "aciklama": "Kadınlar da erkekler kadar sona kadar gitti; saldırganlık açıklaması çöktü."
+  },
+  {
+   "soru": "Araştırmacı “dur”, kurban “devam et” dediğinde ne oldu?",
+   "secenekler": [
+    "Deneklerin yarısı devam etti",
+    "Deneklerin hepsi şoku durdurdu",
+    "Denekler kararsız kalıp deneyi terk etti",
+    "Denekler kurbanı dinledi"
+   ],
+   "aciklama": "Emri yalnızca diğer katılımcı verdiğinde deneklerin %100'ü tek bir şok bile vermedi."
+  },
+  {
+   "soru": "İki araştırmacının çelişen emirler verdiği varyasyonda denekler önce ne yapmaya çalıştı?",
+   "secenekler": [
+    "Deneyi kendi kurallarıyla yürütmeye",
+    "Kurbanla doğrudan konuşup onu sakinleştirmeye",
+    "Kimin daha büyük patron olduğunu anlamaya",
+    "Bir üçüncü kişiden onay almaya"
+   ],
+   "aciklama": "Denekler gözlerini iki araştırmacı arasında gezdirip kimin üst olduğunu bulmaya çalıştı; bulamayınca durdular."
+  },
+  {
+   "soru": "Milgram'a göre çalışmanın ana bulgusu nedir?",
+   "secenekler": [
+    "Yetişkinlerin emir karşısında aşırı itaatkâr olduğu",
+    "Erkeklerin kadınlardan daha itaatkâr olduğu",
+    "İnsanların doğuştan saldırgan olduğu",
+    "Acı ve cezanın öğrenmeyi belirgin biçimde hızlandırdığı"
+   ],
+   "aciklama": "Milgram'ın sözleriyle: yetişkinlerin bir otoritenin emriyle neredeyse her şeyi yapmaya aşırı istekli olması."
+  },
+  {
+   "soru": "S. Brian Willson olayında tren ekibi neden yavaşlamadı?",
+   "secenekler": [
+    "Protestocuları göremedikleri için",
+    "Fren arızası olduğu için",
+    "Durmama emri aldıkları için",
+    "Protestodan haberleri olmadığı için"
+   ],
+   "aciklama": "Ekip protestocuları yaklaşık 600 fit ileriden görüyordu; ama durmama emri almıştı."
+  },
+  {
+   "soru": "Willson olayının kitaba göre en dikkat çekici yönü hangisidir?",
+   "secenekler": [
+    "Willson'ın tren ekibini mahkemeye vermesi",
+    "Donanmanın olaydan sonra resmen özür dilemesi",
+    "Protestonun o günkü sevkiyatı durdurması",
+    "Ekibin Willson'dan tazminat istemesi"
+   ],
+   "aciklama": "Ekip, emirlerini bacaklarını kesmeden yerine getirmelerine izin vermediği için Willson'dan tazminat istedi."
+  },
+  {
+   "soru": "Thomas Hobbes anarşi hâlindeki hayatı nasıl tanımlar?",
+   "secenekler": [
+    "Özgür ama tehlikeli ve belirsiz",
+    "Eşit, barışçıl ve kendi kendine yeten",
+    "Yalnız, yoksul, kötü, hayvanca ve kısa",
+    "Zor ama onurlu ve bağımsız"
+   ],
+   "aciklama": "Kitap, otorite sisteminin değerini anlatırken Hobbes'un bu tanımına başvurur."
+  },
+  {
+   "soru": "Cialdini, Kutsal Kitap'taki hangi anlatıyı Milgram deneyine en yakın örnek olarak görür?",
+   "secenekler": [
+    "Nuh'un gemisini yapması",
+    "Yusuf'un kardeşlerince kuyuya atılması",
+    "Musa'nın on emri halka getirmesi",
+    "İbrahim'in oğlunu kurban etmeye hazırlanması"
+   ],
+   "aciklama": "Açıklama yapılmadan verilen emre itaat: doğruluğun emrin kaynağıyla ölçülmesi."
+  },
+  {
+   "soru": "Kitaba göre otoriteye itaatin bir kısa yol olarak değerli olmasının nedeni nedir?",
+   "secenekler": [
+    "Genelde daha çok bilgi ve güç sahibi olmaları",
+    "Otoritelerin her durumda haklı olması",
+    "Yasaların her durumda itaati zorunlu kılması",
+    "İtaatin kişiye sosyal statü kazandırması"
+   ],
+   "aciklama": "Ebeveynden işverene, otoriteler genelde daha çok bilir ve ödül-cezayı kontrol eder; bu yüzden itaat çoğu zaman işe yarar."
+  },
+  {
+   "soru": "ABD Sağlık Hizmetleri Finansman İdaresi'nin çalışmasına göre ortalama hastanede günlük ilaç hatası oranı neydi?",
+   "secenekler": [
+    "Yaklaşık yüzde 20",
+    "Yüzde 2",
+    "Yüzde 5",
+    "Yüzde 12"
+   ],
+   "aciklama": "1980'lerin başında günlük ilaç uygulama hatası oranı %12 olarak bulundu."
+  },
+  {
+   "soru": "Harvard çalışmasına göre hastanelerdeki kalp durmalarının ne kadarı ilaç hatalarına bağlıdır?",
+   "secenekler": [
+    "Yüzde 10",
+    "Yüzde 25",
+    "Yaklaşık yarısı",
+    "Yüzde 1"
+   ],
+   "aciklama": "Bir on yıl sonra yapılan Harvard çalışması kalp durmalarının %10'unu ilaç hatalarına bağladı."
+  },
+  {
+   "soru": "“Rektal kulak ağrısı” vakasında hata neden kaynaklandı?",
+   "secenekler": [
+    "Yanlış ilacın eczaneden gönderilmesi",
+    "Kısaltmanın sorgulanmadan uygulanması",
+    "Hastanın ilacı kendi başına kullanması",
+    "Hemşirenin bu işlem için eğitimsiz olması"
+   ],
+   "aciklama": "“R ear” yazılan reçete “rear” diye okundu; ne hemşire ne hasta anlamsız tedaviyi sorguladı."
+  },
+  {
+   "soru": "Robert Young'ın Sanka reklamı neden etkili oldu?",
+   "secenekler": [
+    "Young gerçek bir beslenme uzmanıydı",
+    "Halk onu dizideki doktor rolüyle tanıyordu",
+    "Kahve rakiplerinden belirgin biçimde ucuzdu",
+    "Reklamda ayrıntılı bilimsel veriler sunuldu"
+   ],
+   "aciklama": "Young, “Marcus Welby, M.D.” dizisindeki doktor rolüyle tanınıyordu; gerçek otorite yoktu, imaj vardı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Milgram deneyinin görünen amacı",
+   "arka": "Cezanın öğrenme ve hafızaya etkisi (gerçek amaç: otoriteye itaat)."
+  },
+  {
+   "on": "Öğrenen kimdi?",
+   "arka": "Şok alıyormuş gibi yapan bir oyuncu; şoklar sahteydi."
+  },
+  {
+   "on": "Şok artışı",
+   "arka": "Her hatada 15 volt; 30 düğme, en yüksek 450 volt."
+  },
+  {
+   "on": "Milgram'ın ana sonucu",
+   "arka": "Deneklerin yaklaşık üçte ikisi 450 volta kadar devam etti."
+  },
+  {
+   "on": "Uzman tahminleri",
+   "arka": "Yale'deki meslektaş ve öğrenciler: %1-2; 39 psikiyatrist: binde 1."
+  },
+  {
+   "on": "Kalp rahatsızlığı varyasyonu",
+   "arka": "Kurban kalbinden şikâyet etse de %65 sona kadar gitti."
+  },
+  {
+   "on": "Kadın Öğretmenler",
+   "arka": "Erkekler kadar sona gittiler; cinsiyet açıklaması geçersiz."
+  },
+  {
+   "on": "Rol değişimi varyasyonu",
+   "arka": "Emri kurban verince %100 durdu; araştırmacı kurban olunca kimse şok vermedi."
+  },
+  {
+   "on": "Çelişen iki araştırmacı",
+   "arka": "Denekler büyük patronu aradı; bulamayınca hepsi durdu."
+  },
+  {
+   "on": "“Onlar biziz”",
+   "arka": "Denekler toplumun standart kesitiydi ve psikolojik olarak normaldi."
+  },
+  {
+   "on": "S. Brian Willson",
+   "arka": "Durmama emrindeki tren bacaklarını kopardı; ekip ona dava açtı."
+  },
+  {
+   "on": "Hobbes'un anarşi tanımı",
+   "arka": "Hayat “yalnız, yoksul, kötü, hayvanca ve kısa” olur."
+  },
+  {
+   "on": "İtaatin dinsel örneği",
+   "arka": "İbrahim'in açıklama yapılmayan emirle oğlunu kurban etmeye hazır olması."
+  },
+  {
+   "on": "Klik-vızz itaat",
+   "arka": "Otoriteye çoğu zaman düşünmeden uyarız; mantıklı bir kısa yol, ama istisnaları tehlikeli."
+  },
+  {
+   "on": "Hastanede ilaç hataları",
+   "arka": "Günlük %12 hata oranı; kalp durmalarının %10'u ilaç hatası."
+  },
+  {
+   "on": "Cohen ve Davis",
+   "arka": "Hastalar, hemşireler, eczacılar ve diğer hekimler reçeteyi sorgulamıyor."
+  },
+  {
+   "on": "“R ear” vakası",
+   "arka": "Sağ kulak damlası makata uygulandı; kimse sorgulamadı."
+  },
+  {
+   "on": "Robert Young ve Sanka",
+   "arka": "Dizide doktor oynamış aktörün kafeinsiz kahve reklamı yıllarca sattı."
+  }
+ ],
+ "gorsel_sorular": []
+}

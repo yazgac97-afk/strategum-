@@ -1,0 +1,583 @@
+{
+"id": "dk83",
+"kitap": "kahneman",
+"bolum": "Part 5 — Two Selves",
+"baslik": "Chapter 37 — Experienced Well-Being",
+"alt": "Measuring happiness from moment-to-moment experience: the DRM, the U-index and the limits of money",
+"ozet": "Realizing that the life-satisfaction question is addressed to the remembering self, Kahneman set out to measure the well-being of the experiencing self. The U-index, developed with experience sampling and the Day Reconstruction Method (DRM), measures how much of one's time is spent in an unpleasant state. Gallup data show that experienced well-being and life evaluation are different things, and that the effect of money on experience stops at a certain income.",
+"dersler": [
+{
+"baslik": "The life-satisfaction question and the definition “Helen was happy in the month of March”",
+"metin": "When Kahneman turned to well-being research, he found that almost everything known about it drew on the answers of millions of people to minor variations of this survey question: “All things considered, how satisfied are you with your life as a whole these days?” The question is clearly addressed to the remembering self. Because the remembering self had not proved to be a good witness in the colonoscopy and cold-hand experiments, the author focused on the well-being of the experiencing self. The definition he proposed was this: it makes sense to say that Helen was happy in the month of March if she spent most of her time engaged in activities that she would rather continue than stop, little time in situations she wished to escape, and, very important because life is short, not too much time in a neutral state in which she would not care either way.",
+"noktalar": [
+"The classic measure: the global life-satisfaction question",
+"This question is addressed to the remembering self",
+"Happiness: time spent in activities you would rather continue",
+"Little time in situations you wish to escape or in neutral states"
+]
+},
+{
+"baslik": "Flow and resistance to interruption",
+"metin": "There are many experiences people would rather continue than stop, including both mental and physical pleasures. One of the examples Kahneman had in mind was the state of total absorption in a task that Mihaly Csikszentmihalyi calls flow. Some artists experience it in their creative moments, and many other people experience it when they are enthralled by a film, a book or a crossword puzzle. In none of these situations is interruption welcome. The author also recalls his happy early childhood: he always cried when his mother came to tear him away from his toys to take him to the park, and cried again when she took him away from the swings and the slide. The resistance to interruption was a sign that he had been having a good time.",
+"noktalar": [
+"Flow: total absorption in a task (Csikszentmihalyi)",
+"Films, books and puzzles can also create flow",
+"If interruption is unwelcome, the experience is good",
+"The childhood example: not wanting to leave either the toys or the swings"
+]
+},
+{
+"baslik": "Measuring the experiencing self: experience sampling",
+"metin": "Kahneman proposed to measure Helen's objective happiness as the experience of the colonoscopy patients had been assessed, through a profile of well-being over successive moments, that is, with Edgeworth's hedonimeter method. In his initial enthusiasm he was inclined to dismiss the remembering self as an error-prone witness; he later acknowledged that this position was too extreme, but it was a good start. He assembled “a dream team” of three other psychologists of different specialties and one economist. A continuous record was impossible, because a person cannot live normally while constantly reporting her experiences. The closest alternative was experience sampling, a method invented by Csikszentmihalyi: a cell phone vibrates or beeps at random moments during the day, the person is asked what she is doing and who is with her, and the intensity of feelings such as happiness, tension, anger, worry, engagement and physical pain is recorded on rating scales.",
+"noktalar": [
+"Goal: a moment-by-moment profile of well-being (the hedonimeter logic)",
+"The dream team: three psychologists + Kahneman + one economist",
+"Experience sampling: a phone signal at random moments",
+"The questions: what were you doing, who were you with, how did you feel?"
+]
+},
+{
+"baslik": "The Day Reconstruction Method (DRM)",
+"metin": "Experience sampling is expensive and burdensome; although it is less disruptive than people expect, a more practical method was needed. The team developed the Day Reconstruction Method (DRM). In the early studies, participants, all of them women, were invited to a two-hour session. First they were asked to relive the previous day in detail, breaking it up into episodes like scenes in a film. Then, for each episode, they chose from a list the activities they had engaged in and the one to which they had paid most attention, listed the individuals they had been with, and rated various feelings on separate scales from 0 (absence of the feeling) to 6 (most intense feeling). The method drew on evidence that people who are able to retrieve a past situation in detail are also able to relive the feelings that accompanied it. Comparisons with experience sampling confirmed the validity of the DRM, and because the start and end times of episodes were known, a duration-weighted measure of feeling over the whole day could be computed. The studies covered several thousand women in the United States, France and Denmark.",
+"noktalar": [
+"Breaking the previous day into episodes like scenes in a film",
+"Each episode: activity, people present, feelings (0–6)",
+"A duration-weighted measure of the day's feelings",
+"Life satisfaction was measured too: the satisfaction of the remembering self"
+]
+},
+{
+"baslik": "The U-index: time spent in an unpleasant state",
+"metin": "The experience of a moment cannot easily be represented by a single happiness value: there are many positive feelings, such as love, joy, engagement, hope and amusement, and many negative ones, such as anger, shame, depression and loneliness. Still, most moments can ultimately be classified as positive or negative. The team counted an episode as unpleasant if a negative feeling was assigned a higher rating than all the positive feelings. The percentage of time an individual spends in an unpleasant state was called the U-index: someone who spends 4 hours of a 16-hour waking day in an unpleasant state has a U-index of 25%. Its appeal is that it is based not on a rating scale but on an objective measurement of time: if a society's U-index drops from 20% to 18%, the total time spent in emotional discomfort has fallen by a tenth. American women spent about 19% of their time in an unpleasant state; the figure was 16% for French women and 14% for Danish women.",
+"noktalar": [
+"An unpleasant episode: one negative feeling rated higher than all positive ones",
+"U-index = percentage of time spent in an unpleasant state",
+"Example: 4 hours out of 16 → 25%",
+"US 19%, France 16%, Denmark 14%"
+]
+},
+{
+"baslik": "The unequal distribution of emotional pain",
+"metin": "One of the striking observations was how unequally emotional pain is distributed. About half of the participants reported going through an entire day without experiencing a single unpleasant episode. On the other hand, a significant minority of the population experienced considerable emotional distress for much of the day. It appears that a small fraction of the population does most of the suffering, whether because of physical or mental illness, an unhappy temperament, or the misfortunes and personal tragedies in their lives.",
+"noktalar": [
+"Half of the participants had no unpleasant episode at all",
+"A small minority is distressed for most of the day",
+"A small fraction does most of the suffering",
+"Causes: illness, temperament, misfortune"
+]
+},
+{
+"baslik": "The U-index by activity",
+"metin": "A U-index can also be computed for activities. For 1,000 American women in a Midwestern city, the values were: morning commute 29%, work 27%, child care 24%, housework 18%, socializing 12%, TV watching 12%, sex 5%. The U-index was about 6 points higher on weekdays than on weekends, because on weekends people spend less time in activities they dislike and do not experience the tension and stress of work. The biggest surprise was the time spent with children: for American women it was slightly less enjoyable than doing housework. One of the few differences between French and American women emerged here: French women spend less time with their children but enjoy it more, perhaps because they have more access to child care and spend less of the afternoon driving children to various activities.",
+"noktalar": [
+"Commuting 29%, work 27%, child care 24%",
+"Housework 18%, socializing and TV 12%, sex 5%",
+"The weekday U-index is about 6 points higher",
+"For American women, time with children was slightly less enjoyable than housework"
+]
+},
+{
+"baslik": "Mood of the moment: the situation and attention decide",
+"metin": "An individual's mood at any moment depends on temperament and overall happiness, but it also fluctuates considerably over the day and the week; the main determinant is the current situation. Mood at work, for example, is largely unaffected by the factors that influence general job satisfaction, such as benefits and status. More important are situational factors: an opportunity to socialize with coworkers, exposure to loud noise, time pressure (a significant source of negative affect), and the immediate presence of a boss, which in the first study was the only thing worse than being alone. The key is attention: our emotional state is largely determined by what we attend to. There are exceptions; when we are happily in love we may feel joy even when caught in traffic, and when grieving we may remain sad even while watching a funny movie. To get pleasure from eating, you must notice that you are doing it: French and American women spent about the same amount of time eating, but for the French women eating was twice as likely to be a focal activity; the Americans combined eating with other activities, and their pleasure was diluted.",
+"noktalar": [
+"At work, mood is set by the immediate situation, not by status",
+"Time pressure and the presence of the boss are negative",
+"Our emotional state is determined by what we attend to",
+"For French women, eating was twice as often the focal activity"
+]
+},
+{
+"baslik": "Implications for individuals and society",
+"metin": "The use of time is one of the areas of life over which people have some control. Few individuals can will themselves to have a sunnier disposition, but some may be able to arrange their lives to spend less of their day commuting and more time doing things they enjoy with people they like. One way to improve experience is to switch time from passive leisure, such as TV watching, to more active forms of leisure, including socializing and exercise. At the level of society, improved transportation for the labor force, availability of child care for working women, and improved socializing opportunities for the elderly may be relatively efficient ways to reduce a society's U-index; even a reduction of 1% means millions of hours of avoided suffering. Alan Krueger, the economist on the team, took the lead in the effort to introduce elements of this method into national statistics.",
+"noktalar": [
+"The use of time is an area we can control",
+"Shift from passive to active leisure",
+"Transportation, child care, social opportunities for the elderly",
+"A 1% drop in the U-index = millions of hours less suffering"
+]
+},
+{
+"baslik": "Gallup: experienced well-being and life evaluation",
+"metin": "Measures of experienced well-being are now routinely used in large-scale national surveys in the United States, Canada and Europe, and the Gallup World Poll has extended them to millions of respondents in the United States and in more than 150 countries. The surveys ask about the emotions of the previous day, in less detail than the DRM. The gigantic samples have confirmed the importance of situational factors, physical health and social contact: a headache will make a person miserable, and the second best predictor of the feelings of a day is whether a person did or did not have contacts with friends or relatives. According to Kahneman, it is only a slight exaggeration to say that happiness is the experience of spending time with people you love and who love you. The Gallup data allow a comparison of two things: the well-being people experience as they live their lives, and the judgment they make when they evaluate their lives. Life evaluation is measured with the Cantril Self-Anchoring Striving Scale: a ladder numbered from 0 to 10; the top step represents the best possible life for you and the bottom the worst possible life; on which step do you feel you stand at this time?",
+"noktalar": [
+"Gallup: millions of responses in the US and more than 150 countries",
+"Second best predictor of a day's feelings: contact with friends and relatives",
+"Happiness ≈ time spent with people you love",
+"The Cantril ladder: 0 (worst life) – 10 (best life)"
+]
+},
+{
+"baslik": "Which factors affect which measure?",
+"metin": "Some factors influence life evaluation more than the experience of living. Education is an example: more education is associated with higher evaluation of one's life, but not with greater experienced well-being; indeed, at least in the United States, the more educated tend to report more stress. Ill health, by contrast, has a much stronger adverse effect on experienced well-being than on life evaluation. Living with children imposes a significant cost in the currency of daily feelings; reports of stress and anger are common among parents, but the adverse effects on life evaluation are smaller. Religious participation has a relatively greater favorable impact on positive affect and stress reduction than on life evaluation; surprisingly, however, religion provides no reduction of feelings of depression or worry.",
+"noktalar": [
+"Education: raises the evaluation, not the experience (more stress in the US)",
+"Ill health: affects experience much more strongly",
+"Living with children: a cost in daily feelings, a small effect on evaluation",
+"Religion: positive affect and stress reduction; no effect on depression or worry"
+]
+},
+{
+"baslik": "Can money buy happiness?",
+"metin": "An analysis of more than 450,000 responses to the Gallup-Healthways Well-Being Index, a daily survey of 1,000 Americans, gives a surprisingly definite answer: being poor makes one miserable; being rich may enhance one's life satisfaction, but does not, on average, improve experienced well-being. Severe poverty amplifies the effects of life's other misfortunes. In the top two-thirds of the income distribution, a headache raises the proportion reporting sadness and worry from 19% to 38%; for the poorest tenth the figures are 38% and 70%: a higher baseline and a much larger increase. There are similar differences in the effects of divorce and loneliness, and the beneficial effect of the weekend is also significantly smaller for the very poor. The satiation level beyond which experienced well-being no longer increases was a household income of about $75,000 a year in high-cost areas (it could be less where the cost of living is lower); the average increase in experienced well-being associated with incomes beyond that level was precisely zero. A plausible interpretation is that higher income reduces the ability to enjoy the small pleasures of life: students primed with the idea of wealth showed less pleasure on their faces as they ate a bar of chocolate. Life satisfaction, however, keeps rising with income well beyond the point at which its effect on experience ends; according to Kahneman, life satisfaction is not a flawed measure of experience but something else entirely.",
+"noktalar": [
+"Poverty makes one miserable; wealth does not improve experience",
+"Headache: top income groups 19%→38%, poorest tenth 38%→70%",
+"Satiation point: ~$75,000 household income in high-cost areas",
+"Priming with wealth reduced the enjoyment of chocolate",
+"Life satisfaction keeps rising with income"
+]
+}
+],
+"puf": [
+"If you want to increase your happiness, first look at how you use your time; according to the book, even if you cannot change your temperament, you can change your calendar.",
+"For one week, break your days into episodes as in the DRM and rate each one from 0 to 6; see which activities raise your U-index.",
+"Cutting your commute (moving, working remotely, shifting your hours) may be one of the levers that can most improve your daily experience.",
+"Shift some of your passive leisure, such as television, to socializing and exercise.",
+"Make time with people you love and who love you a protected item in your calendar; it is one of the best predictors of a day's feelings.",
+"When you eat, just eat: when attention wanders, pleasure is diluted.",
+"If you manage a team, know that reducing time pressure and the manager's constant hovering may affect mood at work more than status and benefits do.",
+"If you are annoyed when a task or project is interrupted, it is a sign that you are in flow; try to have more such tasks in your life.",
+"When you set income goals, remember that experienced well-being stops rising beyond a certain income; more may raise life satisfaction but not daily enjoyment.",
+"As your budget grows, consciously protect your ability to enjoy small, inexpensive pleasures.",
+"Remember that someone saying “I am satisfied with my life” and someone spending their days well can be different things; ask about each separately.",
+"When designing social or organizational policy, set the goal as reducing the U-index: fighting depression and extreme poverty should be a priority."
+],
+"senaryolar": [
+{
+"durum": "A manager is choosing between two ways to increase employee satisfaction: improving job titles and benefits, or reducing meeting load and deadline pressure and making time for socializing within the team.",
+"soru": "If the goal is to improve employees' MOMENTARY mood at work, which will be more effective according to the book?",
+"secenekler": [
+"Improving titles and benefits, because status is decisive",
+"Neither has any effect at all on momentary mood",
+"Reducing time pressure and making room for socializing",
+"Raising salaries only, because income determines everything"
+],
+"aciklama": "According to the book, mood at work is determined not by general job-satisfaction factors such as status and benefits, but by situational factors such as opportunities to socialize, noise, time pressure and the presence of the boss."
+},
+{
+"durum": "A couple with an annual household income of $300,000 believes that if they doubled their income, their days would be much more enjoyable.",
+"soru": "According to the Gallup-Healthways findings, what is the most likely outcome?",
+"secenekler": [
+"Both life satisfaction and daily enjoyment rise markedly",
+"Daily enjoyment rises but life satisfaction does not change",
+"Life satisfaction may rise; daily experience does not change",
+"Both life satisfaction and daily enjoyment definitely fall"
+],
+"aciklama": "Above the satiation point (~$75,000 in high-cost areas), the average effect of income on experienced well-being is zero; life satisfaction, however, may continue to rise."
+},
+{
+"durum": "A city council with a limited budget wants to increase public well-being. The options: a luxurious opera house downtown, faster public transportation, or more day-care capacity for working parents.",
+"soru": "Which priority best fits the book's U-index approach?",
+"secenekler": [
+"The opera house, because it increases cultural pleasure and the city's image",
+"Transportation and child care, because they reduce time spent suffering",
+"None, because well-being depends entirely on genetic temperament",
+"Cutting income tax, because money brings happiness in every case"
+],
+"aciklama": "Kahneman lists better transportation for the labor force, child care for working women and socializing opportunities for the elderly as relatively efficient ways to reduce the U-index."
+},
+{
+"durum": "A friend eats lunch at her desk every day while checking her e-mail and says, “I never enjoy my food.”",
+"soru": "According to the book, which explanation is most accurate?",
+"secenekler": [
+"She cannot enjoy it because her choice of food is poor",
+"Her pleasure is diluted because she does not attend to the food",
+"Lunchtime is by nature an unhappy time of day",
+"Eating at a desk always lowers one's mood"
+],
+"aciklama": "To enjoy something you need to pay attention to it; American women combined eating with other activities, so their pleasure was diluted."
+},
+{
+"durum": "A lawyer who gives a high score to the survey question “How satisfied are you with your life?” reports stress and tension for most of her days in the DRM.",
+"soru": "According to the book, how should this inconsistency be interpreted?",
+"secenekler": [
+"She lied in the survey; in reality she is unhappy",
+"The DRM measure is faulty; life satisfaction is correct",
+"Both measures measure the same thing, so one is broken",
+"Life evaluation and experience are different things"
+],
+"aciklama": "According to Kahneman, life satisfaction is not a flawed measure of experienced well-being but something else entirely. Factors such as education can raise the evaluation while also increasing stress."
+},
+{
+"durum": "A couple who have recently become parents say that stress and anger have increased in their daily lives, but that they are satisfied when they evaluate their lives overall.",
+"soru": "How does this fit the Gallup findings?",
+"secenekler": [
+"It fits; the cost is large in daily feeling and small in evaluation",
+"It does not fit; children raise both measures",
+"It does not fit; children lower only the overall life evaluation",
+"It fits; children eliminate daily stress entirely"
+],
+"aciklama": "According to the book, living with children imposes a significant cost in daily feelings; its adverse effect on life evaluation is smaller."
+},
+{
+"durum": "A health ministry is allocating resources to reduce suffering in society. The data show that half of the population experiences almost no unpleasant moments, while a small fraction is distressed for most of the day.",
+"soru": "What does this finding imply for resource allocation?",
+"secenekler": [
+"Focus on the small fraction that does most of the suffering",
+"Distributing resources equally to everyone is most efficient",
+"Targeting is unnecessary because suffering is spread evenly",
+"Increasing the enjoyment of the happy majority should be the priority"
+],
+"aciklama": "Emotional pain is very unequally distributed; because of illness, temperament or misfortune, a small fraction does most of the suffering. The book proposes fighting depression and extreme poverty as a priority."
+}
+],
+"sorular": [
+{
+"soru": "Which self does the classic question “How satisfied are you with your life as a whole?” address?",
+"secenekler": [
+"The remembering self",
+"The experiencing self",
+"System 1",
+"No self, only temperament"
+],
+"aciklama": "The question is clearly addressed to the remembering self; it invites the person to think about her life."
+},
+{
+"soru": "According to Kahneman's definition, what is required for Helen to have been happy in March?",
+"secenekler": [
+"Most of her time spent on activities she would rather continue",
+"Saying at the end of the month that she is satisfied with her life",
+"At least one truly memorable moment during the month",
+"Being described as a happy person by those around her"
+],
+"aciklama": "The definition: most of her time in activities she would rather continue, little in situations she wished to escape, and very little in a neutral state."
+},
+{
+"soru": "Who introduced the concept of “flow”?",
+"secenekler": [
+"Mihaly Csikszentmihalyi",
+"Ed Diener and his students",
+"Alan Krueger",
+"Daniel Gilbert and Timothy Wilson"
+],
+"aciklama": "Mihaly Csikszentmihalyi named the state of total absorption in a task flow; he also invented experience sampling."
+},
+{
+"soru": "In Kahneman's childhood memory, what does his crying when taken away from his toys and the swings signify?",
+"secenekler": [
+"That he actually had a troubled relationship with his mother",
+"That he did not like going to the park",
+"A good time, shown by resistance to interruption",
+"That children always resist change"
+],
+"aciklama": "Resistance to interruption was a sign that he was having a good time, both with the toys and on the swings."
+},
+{
+"soru": "How are data collected in experience sampling?",
+"secenekler": [
+"A phone asks about the moment at random times",
+"The person writes up the whole day at its end",
+"The person fills out a life-satisfaction survey once a week",
+"A researcher observes the person all day and takes notes"
+],
+"aciklama": "A cell phone vibrates at random moments of the day; the person is asked what she is doing, who she is with, and how intense her feelings are."
+},
+{
+"soru": "Why was the DRM developed?",
+"secenekler": [
+"To remove the life-satisfaction question from surveys entirely",
+"Experience sampling was expensive and burdensome",
+"To measure men's feelings",
+"To measure the remembering self better"
+],
+"aciklama": "Experience sampling was expensive and burdensome; the DRM was a more practical alternative that approximated its results and gave additional information about the use of time."
+},
+{
+"soru": "In the DRM, what are participants asked to do first?",
+"secenekler": [
+"Divide their past years into months",
+"Keep a detailed hourly diary for a week",
+"Plan and predict the coming day",
+"Break the previous day into episodes, scene by scene"
+],
+"aciklama": "They relive the previous day in detail and break it into episodes like scenes in a film, then answer the questions for each episode."
+},
+{
+"soru": "On what scale were feelings rated in the DRM?",
+"secenekler": [
+"1–5",
+"0–10",
+"1–7",
+"0–6"
+],
+"aciklama": "Each feeling was rated on a separate scale from 0 (absent) to 6 (most intense)."
+},
+{
+"soru": "When was an episode counted as “unpleasant”?",
+"secenekler": [
+"When one negative feeling was rated higher than all positive ones",
+"When the average feeling score was below 3",
+"When the person later remembered the episode as bad",
+"When the episode lasted longer than 30 minutes"
+],
+"aciklama": "An episode was counted as unpleasant if a negative feeling received a higher rating than all the positive feelings."
+},
+{
+"soru": "What is the U-index of someone who spends 4 hours of a 16-hour waking day in an unpleasant state?",
+"secenekler": [
+"4%",
+"25%",
+"16%",
+"40%"
+],
+"aciklama": "4/16 = 25%."
+},
+{
+"soru": "What is the main appeal of the U-index?",
+"secenekler": [
+"It uses only the answers of the remembering self",
+"It leaves differences in genetic temperament completely out of the calculation",
+"It is based on an objective measure of time rather than a scale",
+"It is directly and linearly related to income"
+],
+"aciklama": "The U-index is based not on a rating scale but on an objective measurement of time; a drop from 20% to 18% means a one-tenth reduction in time spent in discomfort."
+},
+{
+"soru": "In the DRM studies, what were the U-indexes of American, French and Danish women, respectively?",
+"secenekler": [
+"19%, 16%, 14%",
+"14%, 16%, 19%",
+"19%, 14%, 16%",
+"16%, 19%, 14%"
+],
+"aciklama": "US 19%, France 16%, Denmark 14%."
+},
+{
+"soru": "Among the 1,000 women in the Midwest, which activity had the highest U-index?",
+"secenekler": [
+"Working at the workplace",
+"Child care",
+"The morning commute",
+"Housework and cleaning"
+],
+"aciklama": "The morning commute ranked first at 29%, followed by work at 27% and child care at 24%."
+},
+{
+"soru": "For American women, what was the biggest surprise about time spent with children?",
+"secenekler": [
+"It was rated slightly less enjoyable than housework",
+"It was rated even more enjoyable than sex",
+"It was exactly the same as watching television",
+"It contained no unpleasant moments at all"
+],
+"aciklama": "For American women, time with children was slightly less enjoyable than even housework; French women spent less time with their children but enjoyed it more."
+},
+{
+"soru": "According to the book, which of these has the least effect on momentary mood at work?",
+"secenekler": [
+"Time pressure",
+"The immediate presence of the boss",
+"Opportunities to socialize with coworkers",
+"Benefits and status"
+],
+"aciklama": "Benefits and status, which affect general job satisfaction, have little effect on momentary mood; situational factors are more important."
+},
+{
+"soru": "In the first study, what was the only situation worse than being alone?",
+"secenekler": [
+"Being stuck in traffic",
+"The immediate presence of the boss",
+"Working in a noisy environment",
+"Doing housework"
+],
+"aciklama": "The immediate presence of a boss was the only thing worse than being alone in the first study."
+},
+{
+"soru": "What was the difference between French and American women's experience of eating?",
+"secenekler": [
+"The French spent twice as much time eating every day",
+"The Americans enjoyed their food more",
+"There was no difference at all between the two groups",
+"For the French, eating was twice as often the focal activity"
+],
+"aciklama": "They spent similar amounts of time eating, but for the French eating was twice as often in focus; when the Americans combined eating with other activities, their pleasure was diluted."
+},
+{
+"soru": "According to the book, which is one way to improve experience?",
+"secenekler": [
+"Reducing active leisure and emphasizing rest",
+"Making one's temperament cheerier by willpower",
+"Reducing stress by watching more television",
+"Switching from passive to active leisure"
+],
+"aciklama": "The book suggests shifting time from passive leisure such as TV to active leisure such as socializing and exercise."
+},
+{
+"soru": "According to the Gallup data, what is the second best predictor of a day's feelings?",
+"secenekler": [
+"The weather that day",
+"The person's income situation that day",
+"Contact with friends or relatives",
+"Whether the day was a weekday or a weekend"
+],
+"aciklama": "The second best predictor is contact with friends or relatives; the book also notes that a headache makes a person miserable."
+},
+{
+"soru": "What does the top step of the Cantril ladder represent?",
+"secenekler": [
+"The life of the richest and most famous person in society",
+"The life of an average citizen",
+"The best possible life for the person",
+"The person's happiest period in the past"
+],
+"aciklama": "The top step is the best possible life for the person and the bottom is the worst; the person says which step she stands on now."
+},
+{
+"soru": "How does education affect the two dimensions of well-being?",
+"secenekler": [
+"It raises both dimensions equally",
+"It raises experience and lowers evaluation",
+"It raises evaluation, but not experience",
+"It affects neither dimension"
+],
+"aciklama": "More education is associated with higher life evaluation but not with greater experienced well-being; in the US the more educated report more stress."
+},
+{
+"soru": "According to the book, which of these does religious participation NOT reduce?",
+"secenekler": [
+"The level of daily stress",
+"Depression and worry",
+"The general level of negative emotion",
+"The lack of positive emotion"
+],
+"aciklama": "Religion has a relatively favorable effect on positive affect and stress reduction, but surprisingly it does not reduce depression and worry."
+},
+{
+"soru": "In the poorest tenth, how does a headache change the proportion reporting sadness and worry?",
+"secenekler": [
+"From 19% to 38%",
+"From 38% to 70%",
+"From 10% to 20%",
+"From 50% to 60%"
+],
+"aciklama": "In the top two-thirds it is 19%→38%; in the poorest tenth it is 38%→70%: both the baseline and the increase are larger."
+},
+{
+"soru": "How does the book state the income level at which experienced well-being stops rising?",
+"secenekler": [
+"About $200,000 of personal income a year, everywhere",
+"About $75,000 of household income a year in high-cost areas",
+"About $50,000 of personal income a year in high-cost areas",
+"Exactly twice the national median income"
+],
+"aciklama": "The satiation point is a household income of about $75,000 in high-cost areas; it could be less where the cost of living is lower."
+},
+{
+"soru": "Which interpretation does the chocolate experiment support?",
+"secenekler": [
+"That sugar increases happiness lastingly and measurably",
+"That the students liked chocolate very much",
+"That priming does not affect facial expression",
+"That wealth diminishes small pleasures"
+],
+"aciklama": "Students primed with the idea of wealth showed less pleasure on their faces as they ate chocolate."
+}
+],
+"kartlar": [
+{
+"on": "The classic life-satisfaction question",
+"arka": "“All things considered, how satisfied are you with your life as a whole these days?” — addressed to the remembering self."
+},
+{
+"on": "Helen was happy in March (definition)",
+"arka": "Most of her time in activities she would rather continue, little in situations she wished to escape, very little in a neutral state."
+},
+{
+"on": "Flow",
+"arka": "Csikszentmihalyi: total absorption in a task; interruption is unwelcome."
+},
+{
+"on": "Resistance to interruption",
+"arka": "A sign of having a good time (Kahneman's memory of the toys and the swings)."
+},
+{
+"on": "Experience sampling",
+"arka": "A phone signals at random moments; you are asked what you are doing, who you are with and how you feel."
+},
+{
+"on": "DRM (Day Reconstruction Method)",
+"arka": "Break the previous day into episodes; for each one, the activity, the people present and the feelings (0–6)."
+},
+{
+"on": "The basis of the DRM",
+"arka": "People who can retrieve a past situation in detail can also relive its feelings."
+},
+{
+"on": "U-index",
+"arka": "The percentage of time spent in an unpleasant state. 4 hours out of 16 → 25%."
+},
+{
+"on": "Unpleasant episode",
+"arka": "One in which a negative feeling was rated higher than all the positive feelings."
+},
+{
+"on": "U-index by country (women)",
+"arka": "US 19%, France 16%, Denmark 14%."
+},
+{
+"on": "U-index by activity",
+"arka": "Commuting 29%, work 27%, child care 24%, housework 18%, socializing 12%, TV 12%, sex 5%."
+},
+{
+"on": "Weekdays vs weekends",
+"arka": "The U-index is about 6 points higher on weekdays."
+},
+{
+"on": "The distribution of suffering",
+"arka": "Half have no unpleasant episode at all; a small fraction does most of the suffering."
+},
+{
+"on": "Mood at work",
+"arka": "Not status and benefits; socializing, noise, time pressure and the presence of the boss decide."
+},
+{
+"on": "Attention and pleasure",
+"arka": "To enjoy something you must notice you are doing it; for the French, eating was twice as often in focus."
+},
+{
+"on": "Passive vs active leisure",
+"arka": "Switching from TV to socializing and exercise improves experience."
+},
+{
+"on": "Alan Krueger",
+"arka": "The economist on the team; he led the effort to introduce the method into national statistics."
+},
+{
+"on": "A short definition of happiness",
+"arka": "The experience of spending time with people you love and who love you (only a slight exaggeration)."
+},
+{
+"on": "Cantril Self-Anchoring Striving Scale",
+"arka": "A 0–10 ladder: the top is the best possible life for you, the bottom the worst; which step are you on now?"
+},
+{
+"on": "Education and well-being",
+"arka": "It raises life evaluation, not experience; more stress in the US."
+},
+{
+"on": "Ill health and children",
+"arka": "Ill health affects experience much more strongly; children impose a cost in daily feelings."
+},
+{
+"on": "Religion and well-being",
+"arka": "Positive affect and stress reduction; but no reduction of depression or worry."
+},
+{
+"on": "Money and happiness",
+"arka": "Poverty makes one miserable; wealth may raise life satisfaction but does not, on average, improve experience."
+},
+{
+"on": "The income satiation point",
+"arka": "~$75,000 household income in high-cost areas; above it, the average effect on experience is zero."
+},
+{
+"on": "Poverty and headaches",
+"arka": "Top two-thirds: 19%→38%; poorest tenth: 38%→70%."
+},
+{
+"on": "The chocolate priming experiment",
+"arka": "Students primed with the idea of wealth enjoyed the chocolate less."
+}
+],
+"gorsel_sorular": []
+}

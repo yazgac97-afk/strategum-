@@ -1,0 +1,548 @@
+{
+ "id": "ed06",
+ "kitap": "ekmanduygu",
+ "bolum": "Bölüm 3 — Neye Duygusallaştığımızı Değiştirmek",
+ "baslik": "Bilginin Duyguyu Durduramadığı Yer: Refrakter Dönem ve Senaryolar",
+ "alt": "Duygu bilgiye erişimi neden kapatır ve tetikleyiciler neden silinmez?",
+ "ozet": "Ekman bilgimizin her zaman duygunun önüne geçemediğini, üstelik duygunun bir süre bize uymayan bilgiye erişimi kapattığını anlatıyor: refrakter dönem (refractory period). Helen ve Jim örneğiyle bu dönemi uzatan nedenleri ve geçmişten taşınan duygusal senaryoları (scripts) açıklıyor; ardından Joseph LeDoux'nun araştırmalarına dayanarak öğrenilmiş tetikleyicilerin silinmediğini, yalnızca zayıflatılabildiğini gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Uçurum yürüyüşü: bilgi korkuyu silmez",
+   "metin": "Görünür bir korkuluk düşmeyi engelleyecek olsa da uçurum kenarında yürümek korkutucu olabilir. Yol kaygan değildir, korkuluk sağlamdır; yine de kalp hızlanır, avuçlar terler. Korkacak bir şey olmadığını bilmek korkuyu silmez. Çoğu insan eylemlerini kontrol edip yolda kalabilir, ama güzel manzaraya ancak hızlıca bir göz atabilir; tehlike nesnel olarak yoktur ama hissedilir. Ekman bunun genellikle tetikleyici evrimleşmiş bir tema ya da ona çok benzeyen öğrenilmiş bir tetikleyici olduğunda yaşandığını öne sürüyor. Öğrenilmiş tetikleyici temadan uzaksa bilinçli bilgimiz duyguyu kesmede daha başarılı olabilir; yani kaygılarımız bir temaya uzaktan bağlıysa onları seçimle bastırabiliriz.",
+   "noktalar": [
+    "Bilmek, korkuyu her zaman silmez",
+    "Eylem kontrol edilebilir, duyum sürer",
+    "Temaya yakın tetikleyici → akıl zor kazanır",
+    "Temadan uzak tetikleyici → akıl daha etkili"
+   ]
+  },
+  {
+   "baslik": "Duygu, bildiklerimize erişimi kapatır",
+   "metin": "Ekman'a göre duyguların bilgimizi aşmasının daha ciddi bir yolu var: duygu sırasında, duygusal olmasak elimizin altında olacak bilgilere erişemeyiz. Uygunsuz bir duygunun pençesindeyken olanı hissettiğimize uyacak şekilde yorumlar, uymayan bilgiyi görmezden geliriz. Neden bu duyguyu yaşadığımızı sorgulamayız; onu doğrulamaya çalışırız ve olanı duygumuzla tutarlı biçimde değerlendirerek duyguyu haklı çıkarır ve sürdürürüz. Bu pek çok durumda dikkati odaklar ve ne yapacağımıza yön verir; ama aynı mekanizma hem yeni bilgiyle hem de zaten bildiklerimizle başa çıkma yeteneğimizi çarpıtabilir. Ekman bir dipnotta bunun psikolog Jerry Fodor'un bilginin “kapsüllenmesi” (encapsulation) dediği şeye çok benzediğini belirtiyor. Örneğin herkesin önünde hakarete uğradığını düşünen öfkeli biri, söylenenin gerçekten hakaret olup olmadığını kolayca tartamaz; o kişi ve hakaretler hakkındaki bilgisinden yalnızca öfkeyi destekleyen kısmı hatırlar; karşı taraf açıklama yapsa ya da özür dilese bile bunu hemen davranışına katamayabilir.",
+   "noktalar": [
+    "Duygu sırasında uymayan bilgiye erişemeyiz",
+    "Duyguyu sorgulamaz, doğrularız",
+    "Aynı mekanizma odaklar da çarpıtır da",
+    "Fodor: kapsüllenen bilgi",
+    "Öfkeli kişi özrü bile hemen alamayabilir"
+   ]
+  },
+  {
+   "baslik": "Refrakter dönem (refractory period)",
+   "metin": "Bir süre refrakter bir dönemde oluruz: düşüncemiz, hissettiğimiz duyguya uymayan, onu sürdürmeyen ya da haklı çıkarmayan bilgiyi içeri alamaz. Bu dönem bir-iki saniye gibi kısa sürerse zarardan çok yarar sağlayabilir: o kısa pencerede dikkatimizi eldeki soruna odaklar, ilk eylemlerimize yön verecek en ilgili bilgiyi kullanır ve sonraki eylemlere hazırlanırız. Sorun, refrakter dönem dakikalarca, hatta saatlerce uzadığında başlar; çok uzun bir refrakter dönem dünyayı ve kendimizi görme biçimimizi çarpıtır. Ramak kala kazada korku içinde kalmayız; tehlikenin geçtiğini çabuk anlar, nefesimizin ve kalbimizin beş-on beş saniyede normale dönmesini bekleriz. Ama korku hemen çürütülemeyen bir şeyle ilgiliyse durum farklıdır: bel ağrısının karaciğer kanseri belirtisi olduğundan korkan bir adam, refrakter dönemde dün arkadaşlarının eşyalarını taşıdığını ve ağrının bundan kaynaklandığını unutur.",
+   "noktalar": [
+    "Refrakter dönem: duyguya uymayan bilgi içeri alınmaz",
+    "Kısa (1-2 sn) → odaklanma, yararlı",
+    "Uzun (dakikalar-saatler) → çarpıtma",
+    "Bel ağrısı örneği: eşya taşıdığını unutmak"
+   ]
+  },
+  {
+   "baslik": "Helen ve Jim: sabah tartışması",
+   "metin": "Sabah işe gitmeden Jim, Helen'e bir şey çıktığı için kızlarını okuldan alamayacağını, onun alması gerektiğini söyler. Helen sesinde bir sertlik ve yüzünde bir öfkeyle karşılık verir: “Neden daha önce haber vermedin? O saatte bir çalışanımla toplantım var!” Helen bilinçli düşünmedi, sinirlenmeyi seçmedi; otomatik değerlendiricileri kocasının mesajını, onu düşünmeden hedeflerine engel olmak olarak yorumladı; bu, öfkenin muhtemel bir temasıdır. Sesinden ve yüzünden onun sinirlendiğini sezen Jim de sinirlenir, çünkü öfke çoğu zaman öfke doğurur: “Neden kızıyorsun? Önceden söyleyemezdim; patronum az önce aradı, bölümümde acil toplantı var.” Helen artık Jim'in düşüncesiz olmadığını biliyor; kaçınılmaz ve kasıtsız bir engellenmeye kızmak için sebep yok. Ama hâlâ refrakter dönemdeyse bu bir mücadeledir: öfkesi kendini haklı çıkarmak ister ve “Bunu en başta söyleseydin!” diyerek son sözü söylemeye can atabilir; yine de kendini tutup öfkesiyle hareket etmeyebilir. Yeni bilgiyi kabul edebilirse Jim'in davranışına dair algısı değişir ve öfkesi kaybolur.",
+   "noktalar": [
+    "Mesaj → otomatik yorum: hedeflerime engel",
+    "Öfke öfke doğurur: Jim de sinirlenir",
+    "Açıklama geldi ama refrakter dönem direnir",
+    "Son sözü söyleme dürtüsü; tutmak mümkün",
+    "Bilgi kabul edilirse öfke söner"
+   ]
+  },
+  {
+   "baslik": "Refrakter dönemi uzatan nedenler",
+   "metin": "Jim'in verdiği bilgi öfkeyi söndürmesi gerekirken Helen'in öfkesine tutunmasının pek çok nedeni olabilir. Bir önceki gece yeterince uyumamış olabilir. İş yerinde başa çıkamadığı bir baskı altında olabilir ve bu hayal kırıklıklarını Jim'den çıkarabilir. Belki aylardır başka bir çocuk yapıp yapmamak gibi ciddi bir konuda tartışıyorlardır ve Helen, Jim'in bencil görünen tavrına karşı içinde öfke biriktirmiştir. Helen, öfkenin baskın rol oynadığı bir kişiliğe sahip olabilir (Ekman düşmanca kişilik özelliği üzerine araştırmasını öfke bölümünde anlatacağını söylüyor). Ya da Helen bu duruma hayatının başka bir bölümünden, yüksek duygu yüklü ve tekrar tekrar oynattığı bir senaryo taşıyor olabilir.",
+   "noktalar": [
+    "Uykusuzluk",
+    "İş baskısının başkasına yansıtılması",
+    "Birikmiş öfke (ör. ikinci çocuk tartışması)",
+    "Öfkeye yatkın kişilik",
+    "Başka yerden taşınan duygusal senaryo"
+   ]
+  },
+  {
+   "baslik": "Duygusal senaryolar (scripts)",
+   "metin": "Bir senaryonun bir oyuncu kadrosu vardır: onu taşıyan kişi ve diğer önemli kişiler; bir de geçmişte olanların olay örgüsü. Herkes geçmişten, şimdiki duruma uymayan duygusal senaryolar taşımaz. Psikanalitik kişilik kuramlarındaki yaygın görüşe göre senaryolar, insanların çözülmemiş duyguları olduğunda taşınır: hiç tam ya da tatmin edici biçimde ifade edilmemiş ya da ifade edildiğinde istenen sonucu getirmemiş duygular. Senaryolar şimdiki gerçekliği çarpıtır, uygunsuz duygusal tepkilere yol açar ve refrakter dönemi uzatır.",
+   "noktalar": [
+    "Senaryo = kadro + olay örgüsü",
+    "Çözülmemiş duygulardan beslenir (psikanalitik görüş)",
+    "Şimdiki gerçekliği çarpıtır",
+    "Refrakter dönemi uzatır"
+   ]
+  },
+  {
+   "baslik": "Helen'in “bana baskın çıkılıyor” senaryosu",
+   "metin": "Helen'in ailenin küçük çocuğu olduğunu ve ağabeyi Bill'in sürekli ona baskın çıkan bir zorba olduğunu düşünelim. Bu deneyim Helen'i yaraladıysa ve ebeveynleri Bill'in tarafını tutup Helen'in abarttığını söylediyse, Helen en ufak benzerlik taşıyan durumlara bile “bana baskın çıkılıyor” senaryosunu taşıyabilir. En önemli kaygılarından biri baskı altına alınmamaktır ve bu yüzden baskı olmadığında bile baskı sezer. Helen bu senaryoyu taşımak istemez; akıllı bir kadındır ve yakınlarından gelen geri bildirimlerle tam da bu tür yanlış yorum ve aşırı tepkiye yatkın olduğunu öğrenmiştir. Ama refrakter dönemde pek bir şey yapamaz; refrakter dönemde olduğunun farkında bile değildir. Ancak sonradan düşündüğünde uygunsuz davrandığını anlar ve pişman olur. “Bana baskın çıkmaya çalışıyor” tetikleyicisini duygu uyarı veritabanından çıkarabilse uzun öfke dönemlerine girmez, başkalarının niyetini duygusuna uyacak şekilde çarpıtmazdı.",
+   "noktalar": [
+    "Zorba ağabey Bill, onun tarafını tutan ebeveynler",
+    "Kaygı: baskı altına alınmamak",
+    "Baskı olmadığında da baskı sezilir",
+    "Refrakter dönemde farkındalık yok; pişmanlık sonradan"
+   ]
+  },
+  {
+   "baslik": "Duyguları tamamen kapatmak istemeyiz",
+   "metin": "İnsanların terapiye gitmesinin bir nedeni bazı şeylere duygusal tepki vermeyi bırakmak istemeleridir. Ama hiçbirimiz bütün duygularımızı tamamen ve geri dönülmez biçimde kapatmak istemeyiz; hayat sıkıcı, tatsız, daha az ilginç ve muhtemelen daha az güvenli olurdu. Korku bizi korur; düşünmeden kendimizi korumamız hayat kurtarır. Tiksinti tepkileri gerçek ya da mecazi anlamda zehirli olabilecek şeylere karşı temkinli olmamızı sağlar. Kayıp karşısındaki üzüntü ve umutsuzluk başkalarının yardımını getirebilir. İnsanların en çok kapatmak istediği öfke bile yararlıdır: işler bizi engellediğinde hem başkalarını hem kendimizi uyarır; bu uyarı değişim getirebilir ama karşı öfke de doğurabilir. Öfke dünyayı değiştirmeye, toplumsal adalet sağlamaya, insan hakları için mücadele etmeye motive eder. Heyecan, duyusal haz, kendi ve çocuklarımızın başarılarından duyulan gurur ve hayatın tuhaflıklarına duyulan eğlence olmasa hayat yaşanmaya değer mi? Duygu apandis gibi atılabilecek körelmiş bir organ değildir; hayatımızın merkezindedir ve onu yaşanır kılar.",
+   "noktalar": [
+    "Korku korur; tiksinti zehirden uzak tutar",
+    "Üzüntü yardım çağırır",
+    "Öfke uyarır, adalet ve hak mücadelesine motive eder",
+    "Duygu apandis değildir: hayatı yaşanır kılar"
+   ]
+  },
+  {
+   "baslik": "Sil tuşu var mı? LeDoux ve silinmez korku",
+   "metin": "Çoğumuz duyguları tamamen kapatmak yerine belirli tetikleyicilere tepkimizi seçici olarak kapatmak, veritabanındaki belirli bir tetikleyiciyi, senaryoyu ya da kaygıyı bir sil tuşuyla silmek isteriz. Ne yazık ki bunun yapılabildiğine dair kesin kanıt yok. Beyin ve duygu araştırmacısı Joseph LeDoux koşullanmış korku öğrenmesinin özellikle dirençli olduğunu, hatta silinmez bir öğrenme biçimi olabileceğini yazıyor. Bunun bir yararı ve bir zararı var: tehlikeyle ilişkilendirilmiş uyaranların kaydını tutmak beynimiz için çok yararlıdır, ama travmatik koşullarda oluşan bu güçlü anılar işe yaramadıkları gündelik durumlara da sızabilir. Ekman, LeDoux ile konuşup onu sıkıştırdığında LeDoux'nun yalnızca öğrenilmiş tetikleyicilerden, yani varyasyonlardan söz ettiğini netleştiriyor. Evrimin ürünü olan temaların ikisine göre de silinmez olduğunu belirtiyor: laboratuvarda doğup hiç kedi görmemiş fareler bir kediyi ilk gördüklerinde korku gösterir. Bir temanın duygu tetikleme gücü zayıflatılabilir ama tamamen kaldırılamaz.",
+   "noktalar": [
+    "İstenen: seçici bir “sil tuşu” — kesin kanıt yok",
+    "LeDoux: koşullanmış korku belki silinmez",
+    "Yararı: tehlike kaydı; zararı: gündelik hayata sızma",
+    "Temalar silinmez (kediyi ilk gören fareler)",
+    "Tema zayıflatılabilir, kaldırılamaz"
+   ]
+  },
+  {
+   "baslik": "Hücre toplulukları (cell assembly) ve bağlantıları koparmak",
+   "metin": "Bir tetikleyici yerleştiğinde, örneğin bir şeyden korkmayı öğrendiğimizde, beyinde bir grup hücre arasında yeni bağlantılar kurulur; LeDoux buna hücre topluluğu (cell assembly) diyor. Öğrenilen tetikleyicinin hafızasını taşıyan bu topluluklar kalıcı fizyolojik kayıtlar gibi görünüyor; Ekman'ın duygu uyarı veritabanı dediği şey bunlardan oluşur. Ama iki bağlantıyı kesmeyi öğrenebiliriz. Birincisi topluluk ile duygusal davranış arasındaki bağlantıdır: tetikleyici topluluğu harekete geçirir ama en azından bir süre davranışa geçmeyiz; korkarız ama korkmuş gibi davranmayız. İkincisi tetikleyici ile topluluk arasındaki bağlantıdır: duygu tetiklenmez, ama topluluk ve veritabanı silinmeden kalır ve yeniden bağlanma potansiyeli içimizde durur. Bir tür stres altındayken tetikleyici yeniden etkinleşir ve duygusal tepki tekrar fışkırır. LeDoux'nun araştırmaları korku üzerine olsa da o, öfke ya da ıstırap için farklı olmasını beklemiyor; Ekman da bunun gözlemleriyle uyuştuğunu söyleyip bulguların öteki duygulara, hatta hoş duygulara genellendiğini varsayıyor. Veritabanı yeni varyasyonlara açıktır ama bir kez giren veri kolay çıkmaz: sistemimiz tetikleyicileri içeride tutmak için kurulmuştur. Ekman bir dipnotta Frijda'nın, işini kaybetmek ya da eleştirilmek gibi bazı duygusal uyaranların koşullanmayla değil çıkarsanan sonuçlarla ilgili olduğunu söylediğini aktarıyor; Ekman bunları da temalara uzaktan benzeyen varyasyonlar olarak görüyor.",
+   "noktalar": [
+    "Hücre topluluğu = öğrenilmiş tetikleyicinin kalıcı kaydı",
+    "Kesilebilir 1: topluluk ↔ davranış (korkar ama davranmaz)",
+    "Kesilebilir 2: tetikleyici ↔ topluluk (kayıt kalır)",
+    "Stres bağlantıyı yeniden kurar",
+    "Sistem tetikleyiciyi tutmak için kurulmuş"
+   ]
+  },
+  {
+   "baslik": "Hayali fren pedalı ve sürüş eğitmenleri",
+   "metin": "Her sürücü yolcu koltuğundayken, başka bir araba üzerlerine geliyormuş gibi göründüğünde ayağının istemsizce olmayan bir fren pedalına uzandığını yaşamıştır. Frene basmak korkuya öğrenilmiş bir tepkidir; tetikleyici de öğrenilmiştir, çünkü arabalar atalarımızın ortamında yoktu. Bu varyasyonu hızlı öğreniriz, çünkü korkunun muhtemel bir temasına, yani hızla görüş alanımıza girip çarpacakmış gibi yaklaşan şeye çok yakındır. Sürüş eğitmenleri bunu yapmamayı öğrenir. Ya tepkiyi keserler, bu durumda hâlâ korkarlar ama fiziksel tepki vermezler (Ekman yüzlerinde ya da seslerinde bir korku izi kalacağından şüpheleniyor); ya da tetikleyici ile hücre topluluğu arasındaki bağı koparırlar. Belki bağlantıyı ince ayarlayarak korkuyu ve frene basmayı yalnızca tehlike gerçekten çok olası olduğunda devreye sokarlar. Ama kötü bir gece geçirmişlerse ya da sabah eşleriyle bitmemiş bir tartışmayı düşünüyorlarsa o ayak yine fırlar. Bağlantılar silinmemiş, yalnızca zayıflamıştır. Ekman bölümün geri kalanında tetikleyicileri zayıflatmaya, sonraki bölümde ise olay ile duygusal tepki arasındaki bağı zayıflatmaya odaklanacağını söylüyor.",
+   "noktalar": [
+    "Yolcu koltuğunda hayali frene basmak: öğrenilmiş tepki",
+    "Tetikleyici (araba) temaya çok yakın varyasyon",
+    "Eğitmen: tepkiyi keser ya da bağı koparır",
+    "Uykusuzluk/stres → ayak yine fırlar",
+    "Silinmez, zayıflar"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir korkunun yersiz olduğunu bilmene rağmen sürüyorsa kendini suçlama; temaya yakın tetikleyicilerde bilgi duyguyu hemen durduramaz. Eylemini kontrol etmeye odaklan.",
+  "Çok kızgınken “Haklı mıyım?” sorusunu sonraya bırak; refrakter dönemde aklın yalnızca duyguyu destekleyen bilgiyi getirir.",
+  "Karşındaki özür dilediğinde hemen yumuşayamıyorsan bunun refrakter dönem olduğunu bil; birkaç dakika ver ve son söz söyleme dürtüsünü tut.",
+  "Uzayan bir öfkede kendine sor: Uykusuz muyum, iş stresini mi taşıyorum, birikmiş bir dargınlık mı var, yoksa eski bir senaryo mu oynuyor?",
+  "Birine kızdığında öfke öfke doğurur; Jim gibi karşılık vermek yerine sakin bir açıklamayla döngüyü kır.",
+  "Yakınların sana “Hep baskı altına alındığını sanıyorsun” gibi tekrar eden bir geri bildirim veriyorsa, bunu muhtemel bir senaryonun işareti say.",
+  "Sağlıkla ilgili bir korku yaşarken önce basit açıklamaları kontrol et; refrakter dönem dün eşya taşıdığını bile unutturabilir.",
+  "Tetikleyicini silmeyi değil zayıflatmayı hedefle; LeDoux'ya göre öğrenilmiş korku belki hiç silinmez ama bağlantılar gevşetilebilir.",
+  "Stresli, uykusuz günlerde eski tetikleyicilerin geri dönebileceğini önceden kabul et ve o günlerde kendine daha fazla tampon bırak.",
+  "Hiçbir duyguyu tamamen yok etmeye çalışma; öfke bile seni ve çevreni engellendiğine dair uyarır ve hak arayışına güç verir.",
+  "Korkup da korkmuş gibi davranmamak gerçek bir beceridir; sürüş eğitmenleri bunu öğrenebiliyorsa sen de pratikle öğrenebilirsin."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Eşin sabah sana, akşam çocuğu senin alman gerektiğini söylüyor. Sen sertçe “Neden daha önce söylemedin?” diyorsun. O da patronunun az önce acil toplantı çağırdığını açıklıyor. Hâlâ içinde bir öfke var ve “Önceden söyleseydin!” demek istiyorsun.",
+   "soru": "Kitaba göre en yapıcı hareket hangisi?",
+   "secenekler": [
+    "Son sözü söyleme dürtüsünü tutmak",
+    "Bütün gün konuşmayarak tepkini belli etmek",
+    "Eşinin açıklamasını yalan sayıp tartışmayı sürdürmek",
+    "Öfken haklı olduğu için son sözü mutlaka söylemek"
+   ],
+   "aciklama": "Helen örneğinde öfke kendini haklı çıkarmak ister; ama yeni bilgiyle öfkenin dayanağı kalmamıştır. Kendini tutup son sözü söylememek mümkündür."
+  },
+  {
+   "durum": "Bel ağrın var ve kafanda hemen ciddi bir hastalık senaryosu dönmeye başlıyor. Dün bir arkadaşının taşınmasına yardım ettiğin aklına bile gelmiyor.",
+   "soru": "Bu durum kitabın hangi kavramıyla açıklanır?",
+   "secenekler": [
+    "Başkasının korkusunu empatiyle hissetmek",
+    "Korkunun refrakter döneminde uymayan bilgiye erişememek",
+    "Düşünerek değerlendirmenin bilinçli biçimde kullanılması",
+    "Bir gösterim kuralının bedensel belirtilere yansıması"
+   ],
+   "aciklama": "Ekman'ın bel ağrısı örneği: refrakter dönemde kişi ağrının bariz nedenini, yani eşya taşıdığını unutur."
+  },
+  {
+   "durum": "Bir iş arkadaşın, yöneticisi ne zaman bir talimat verse hemen “bana tepeden bakıyor” diye öfkeleniyor. Daha önce kendisi de bu konuda aşırı tepki verdiğini kabul etmişti.",
+   "soru": "Kitaba göre bu öfkenin muhtemel kaynağı nedir?",
+   "secenekler": [
+    "Yöneticinin gerçekten her seferinde baskıcı olması",
+    "Öfkenin evrimsel bir tema olmaması",
+    "Eskiden taşınan bir baskı senaryosu",
+    "İş arkadaşının hiç duygu yaşamaması"
+   ],
+   "aciklama": "Helen'in zorba ağabeyinden kalan “bana baskın çıkılıyor” senaryosu gibi, çözülmemiş geçmiş duygular benzer durumlara taşınır ve gerçekliği çarpıtır."
+  },
+  {
+   "durum": "Bir arkadaşın terapiye başladı ve “Hedefim hiçbir şeye kızmamak, hiç korkmamak; bütün bu duyguları kapatmak istiyorum” diyor.",
+   "soru": "Ekman'ın görüşüne göre ona ne söylerdin?",
+   "secenekler": [
+    "Bu mümkün ve sağlıklı bir hedef; duygular gereksizdir",
+    "Duygular apandis gibidir, kesilip atılabilir",
+    "Öfke dışında bütün duygular kapatılabilir",
+    "Hepsini değil, belirli tetikleyicileri zayıflatmak"
+   ],
+   "aciklama": "Ekman duyguları tamamen kapatmanın hayatı sıkıcı ve daha az güvenli yapacağını, istenenin seçici olarak belirli tetikleyicileri zayıflatmak olduğunu söyler."
+  },
+  {
+   "durum": "Yıllar önce köpek ısırmasıyla başlayan korkun üzerine çalıştın ve artık köpeklerin yanında rahatsın. Ama işte zor bir hafta geçirdiğin bir gün sokakta bir köpek görünce korku yeniden geliyor.",
+   "soru": "LeDoux'nun bulgularına göre bu ne anlama gelir?",
+   "secenekler": [
+    "Kayıt silinmemişti; stres bağlantıyı yeniden kurdu",
+    "Bu tamamen yeni öğrenilmiş bir korkudur",
+    "Bütün çalışman boşa gitmiş, hiçbir şey değişmemişti",
+    "Korkunun aslında evrensel bir tema olduğu kesinleşti"
+   ],
+   "aciklama": "LeDoux'ya göre hücre topluluğu kalır; tetikleyiciyle bağlantı kesilse bile stres altında yeniden bağlanabilir. Bu, çalışmanın boşa gittiği anlamına gelmez; yalnızca zayıflamış bir bağın geri döndüğünü gösterir."
+  },
+  {
+   "durum": "Yolcu koltuğundasın ve karşıdan gelen bir araba şeride sapınca ayağın hayali frene basıyor. Şoför arkadaşın gülüyor.",
+   "soru": "Kitaba göre bu tepkiyle ilgili hangisi doğrudur?",
+   "secenekler": [
+    "Evrimsel olarak doğuştan gelen bir frene basma refleksi",
+    "Öğrenilmiş ama temaya yakın bir korku tepkisi",
+    "Yalnızca sürüş bilmeyenlerde görülen bir tepki",
+    "Pratikle asla değiştirilemeyecek bir davranış"
+   ],
+   "aciklama": "Frene basma ve araba tetikleyicisi öğrenilmiştir; ama hızla yaklaşan nesne temasına çok yakın olduğu için çabuk öğrenilir. Sürüş eğitmenleri bunu kesmeyi öğrenebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Uçurum yürüyüşü örneği neyi gösterir?",
+   "secenekler": [
+    "Bilginin her zaman korkuyu bastıramadığını",
+    "Manzaranın korkuyu tamamen ve kalıcı olarak ortadan kaldırdığını",
+    "Korkuluğun insanları rahatlattığını",
+    "Korkunun yalnızca gerçek tehlikede oluştuğunu"
+   ],
+   "aciklama": "Korkuluk sağlam olsa da kalp hızlanır ve avuçlar terler; korkacak bir şey olmadığını bilmek korkuyu silmez."
+  },
+  {
+   "soru": "Ekman'a göre bilinçli bilgimiz hangi tetikleyicilerde duyguyu kesmekte daha başarılıdır?",
+   "secenekler": [
+    "Temaya çok benzeyen tetikleyicilerde",
+    "Temadan uzak öğrenilmiş tetikleyicilerde",
+    "Bebeklikte öğrenilmiş ve sık tekrarlanmış tetikleyicilerde",
+    "Evrimleşmiş temaların kendisinde"
+   ],
+   "aciklama": "Öğrenilmiş tetikleyici temadan uzaksa bilinçli bilgi duyguyu daha kolay kesebilir."
+  },
+  {
+   "soru": "Duygunun bilgimizi aşmasının “daha ciddi” yolu nedir?",
+   "secenekler": [
+    "Duygunun hafızayı tamamen boşaltması",
+    "Duygunun bilgiyi kalıcı olarak silmesi",
+    "Uymayan bilgiye o an erişememek",
+    "Duygunun yeni bilgi öğrenmeyi imkânsız kılması"
+   ],
+   "aciklama": "Duygu sırasında, duygusal olmasak elimizin altında olacak bilgilere erişemeyiz ve uymayan bilgiyi görmezden geliriz."
+  },
+  {
+   "soru": "Duygunun pençesindeyken olanı nasıl değerlendiririz?",
+   "secenekler": [
+    "Başkalarının bakış açısından",
+    "Tamamen tarafsız ve dengeli biçimde",
+    "Duyguyu çürütecek şekilde",
+    "Duyguyu haklı çıkaracak şekilde"
+   ],
+   "aciklama": "Duygumuzla tutarlı değerlendirme yaparak onu haklı çıkarır ve sürdürürüz."
+  },
+  {
+   "soru": "Jerry Fodor'un “kapsüllenme” (encapsulation) kavramı neye benzetiliyor?",
+   "secenekler": [
+    "Bilinenin geçici olarak erişilmez olmasına",
+    "Bilginin uzun süreli hafızaya kaydedilmesine",
+    "Duyguların kelimelere dönüştürülmesine",
+    "Bilginin başkasına aktarılmasına"
+   ],
+   "aciklama": "Fodor'a göre bir yoruma uymayan, kişinin bildiği bilgi bir süre erişilemez hâle gelir."
+  },
+  {
+   "soru": "Refrakter dönem ne zaman zarardan çok yarar sağlar?",
+   "secenekler": [
+    "Saatlerce sürdüğünde",
+    "Bir-iki saniye sürdüğünde",
+    "Kişi tamamen uykudayken",
+    "Bütün bir gün boyunca sürdüğünde"
+   ],
+   "aciklama": "Kısa refrakter dönem dikkati soruna odaklar ve ilk eylemleri yönlendirir; uzun olanı çarpıtır."
+  },
+  {
+   "soru": "Ramak kala kazadan sonra nefes ve kalbin normale dönmesi ne kadar sürer?",
+   "secenekler": [
+    "30-60 dakika",
+    "Birkaç saat ve bazen bir gün",
+    "5-15 saniye",
+    "1 saniyeden az"
+   ],
+   "aciklama": "Tehlikenin geçtiğini çabuk anlarız; nefes ve kalp beş-on beş saniyede normale döner."
+  },
+  {
+   "soru": "Helen'in otomatik değerlendiricileri Jim'in mesajını nasıl yorumladı?",
+   "secenekler": [
+    "Bir tehlike tehdidi olarak",
+    "Bir kayıp olarak",
+    "Bir norm ihlali ve hakaret olarak",
+    "Hedeflerine engel olmak olarak"
+   ],
+   "aciklama": "Mesajı, onu düşünmeden hedeflerine engel olmak olarak yorumladı; bu öfkenin muhtemel temasıdır."
+  },
+  {
+   "soru": "Jim'in Helen'e öfkeyle karşılık vermesini Ekman nasıl açıklıyor?",
+   "secenekler": [
+    "Öfke çoğu zaman öfke doğurur",
+    "Jim'in öfkeli bir kişiliği vardır",
+    "Jim bir senaryo taşımaktadır",
+    "Jim'in patronu ona baskı yapmıştır"
+   ],
+   "aciklama": "Helen'in sesinden ve yüzünden öfkeyi sezen Jim de sinirlenir; öfke sıklıkla öfke getirir."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Helen'in refrakter dönemini uzatabilecek nedenlerden biri değildir?",
+   "secenekler": [
+    "Aylardır süren bir tartışmadan biriken öfke",
+    "Jim'in açıklamasının tamamen doğru olması",
+    "Uykusuz bir gece geçirmesi",
+    "Geçmişten taşınan bir senaryo"
+   ],
+   "aciklama": "Açıklamanın doğru olması öfkeyi söndürmelidir; uykusuzluk, iş baskısı, birikmiş öfke, kişilik ve senaryo ise uzatabilir."
+  },
+  {
+   "soru": "Bir duygusal senaryonun (script) iki bileşeni nedir?",
+   "secenekler": [
+    "Yüz ifadesi ve ses tonu",
+    "Tetikleyici ve tema",
+    "Kadro ve olay örgüsü",
+    "Hücre topluluğu ve davranış"
+   ],
+   "aciklama": "Senaryoda taşıyan kişi ve önemli diğer kişilerden oluşan bir kadro ile geçmişte olanların olay örgüsü vardır."
+  },
+  {
+   "soru": "Psikanalitik görüşe göre senaryolar ne zaman taşınır?",
+   "secenekler": [
+    "Duygular tamamen ifade edildiğinde",
+    "Kişi çok mutlu olduğunda",
+    "Kişi yeni bir ortama girdiğinde",
+    "Çözülmemiş duygular olduğunda"
+   ],
+   "aciklama": "Hiç tatmin edici biçimde ifade edilmemiş ya da ifade edilince istenen sonucu getirmemiş duygular senaryo taşınmasına yol açar."
+  },
+  {
+   "soru": "Helen refrakter dönemdeyken senaryosunun farkında mıdır?",
+   "secenekler": [
+    "Hayır, bunun farkında değildir",
+    "Yalnızca Jim söylediğinde fark eder",
+    "Evet, ama bilerek sürdürür",
+    "Evet, ve hemen durdurabilir"
+   ],
+   "aciklama": "Helen yatkınlığını geri bildirimlerden öğrenmiş olsa da refrakter dönemde farkında değildir; ancak sonradan düşününce pişman olur."
+  },
+  {
+   "soru": "Ekman'a göre öfkenin yararlarından biri hangisidir?",
+   "secenekler": [
+    "Hafızayı güçlendirmesi",
+    "Adalet arayışına güç vermesi",
+    "Her zaman karşı tarafı sakinleştirmesi",
+    "Bilinçli değerlendirmeyi hızlandırması"
+   ],
+   "aciklama": "Öfke engellendiğimizi bildirir ve dünyayı değiştirmeye, adalet ve insan hakları için mücadeleye motive eder."
+  },
+  {
+   "soru": "Ekman'ın “duygu apandis değildir” benzetmesi ne anlatır?",
+   "secenekler": [
+    "Duygular yalnızca hastalık sırasında ortaya çıkar",
+    "Duyguların bir kısmı zamanla körelir",
+    "Duygular hayatın merkezindedir",
+    "Duygular ameliyatla kontrol edilebilir"
+   ],
+   "aciklama": "Duygular atılabilecek körelmiş bir organ değildir; hayatımızın merkezindedir ve onu yaşanır kılar."
+  },
+  {
+   "soru": "LeDoux'nun “silinmez” dediği öğrenme türü hangisidir?",
+   "secenekler": [
+    "Sembolik jest öğrenmesi",
+    "Motor beceri öğrenmesi",
+    "Dil öğrenmesi",
+    "Koşullanmış korku"
+   ],
+   "aciklama": "LeDoux, koşullanmış korku öğrenmesinin özellikle dirençli, belki silinmez olduğunu yazar."
+  },
+  {
+   "soru": "Laboratuvarda doğup hiç kedi görmemiş fareler örneği neyi gösterir?",
+   "secenekler": [
+    "Öğrenilmemiş bir korku temasını",
+    "Farelerin ifadelerinin insanlara benzediğini",
+    "Korkunun her zaman öğrenildiğini",
+    "Kedilerin farelerden korktuğunu"
+   ],
+   "aciklama": "Fareler ilk gördükleri kediye korku gösterir; bu öğrenme gerektirmeyen doğuştan bir temadır."
+  },
+  {
+   "soru": "LeDoux'ya göre “hücre topluluğu” (cell assembly) nedir?",
+   "secenekler": [
+    "Duyguyu adlandıran dil merkezi",
+    "Tetikleyicinin kaydını tutan hücre ağı",
+    "Yüz ifadesini üreten kas grubu",
+    "Otonom sinir sisteminin bir bölümü"
+   ],
+   "aciklama": "Bir şeyden korkmayı öğrendiğimizde bir grup hücre arasında yeni bağlantılar kurulur; bu topluluk tetikleyicinin kalıcı kaydıdır."
+  },
+  {
+   "soru": "Tetikleyici ile hücre topluluğu arasındaki bağ kesildiğinde ne olur?",
+   "secenekler": [
+    "Kayıt kalıcı olarak silinir",
+    "Tetikleyici evrensel bir temaya dönüşür",
+    "Duygu gelmez, kayıt yine de kalır",
+    "Duygu daha güçlü tetiklenir"
+   ],
+   "aciklama": "Duygu tetiklenmez, ama hücre topluluğu ve veritabanı kalır; yeniden bağlanma potansiyeli sürer."
+  },
+  {
+   "soru": "Zayıflatılmış bir tetikleyiciyi LeDoux'ya göre ne yeniden etkinleştirebilir?",
+   "secenekler": [
+    "Düşünerek değerlendirme",
+    "Yeni bir dil öğrenmek",
+    "İyi bir gece uykusu",
+    "Stres"
+   ],
+   "aciklama": "Bir tür stres altındayken tetikleyici yeniden topluluğa bağlanır ve tepki geri gelir."
+  },
+  {
+   "soru": "Ekman'a göre duygu sistemimiz neye göre kurulmuştur?",
+   "secenekler": [
+    "Tetikleyicileri saklamaya",
+    "Her tetikleyiciyi bilinçli olarak denetlemeye",
+    "Yeni tetikleyici almayı engellemeye",
+    "Tetikleyicileri kolayca silmeye"
+   ],
+   "aciklama": "Veritabanı yeni varyasyonlara açıktır ama sistem tetikleyicileri tutmak ve düşünmeden tepki vermek için kurulmuştur."
+  },
+  {
+   "soru": "Yolcu koltuğunda hayali frene basmak neden hızlı öğrenilir?",
+   "secenekler": [
+    "Frene basmak evrensel bir yüz ifadesi olduğu için",
+    "Bir korku temasına çok yakın olduğu için",
+    "Atalarımızın ortamında arabalar bulunduğu için",
+    "Ebeveynler bunu çocuklara özellikle öğrettiği için"
+   ],
+   "aciklama": "Araba öğrenilmiş bir tetikleyicidir ama görüş alanımıza hızla girip çarpacakmış gibi gelen nesne temasına çok yakındır."
+  },
+  {
+   "soru": "Sürüş eğitmenleri hayali frene basmamayı nasıl öğrenebilir?",
+   "secenekler": [
+    "Yolculuk sırasında gözlerini kapatarak",
+    "Arabalara karşı evrimsel bir bağışıklık geliştirerek",
+    "Tepkiyi keserek ya da bağı koparak",
+    "Korkuyu tamamen ve kalıcı olarak silerek"
+   ],
+   "aciklama": "Ya korkup fiziksel tepki vermemeyi öğrenirler ya da tetikleyici ile topluluk arasındaki bağı koparırlar; bağlar silinmez, zayıflar."
+  },
+  {
+   "soru": "Frijda'nın dipnotta aktarılan görüşüne göre bazı duygusal uyaranlar neye dayanır?",
+   "secenekler": [
+    "Tamamen genetik programlara",
+    "Yalnızca doğrudan acı deneyimine",
+    "Yalnızca yüz ifadelerinin taklidine",
+    "Çıkarsanan sonuçlara"
+   ],
+   "aciklama": "İşini kaybetmek, eleştirilmek, ihmal edilmek gibi uyaranlar çıkarsanan sonuçlarla ilgilidir; Ekman bunları temaya uzaktan benzeyen varyasyonlar sayar."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Uçurum yürüyüşü",
+   "arka": "Güvende olduğunu bilmek korkuyu silmez."
+  },
+  {
+   "on": "Temaya yakın vs uzak tetikleyici",
+   "arka": "Yakın: akıl zor kazanır. Uzak: bilinçli seçimle bastırılabilir."
+  },
+  {
+   "on": "Duygu ve bilgi",
+   "arka": "Duygu sırasında ona uymayan bilgiye erişemeyiz."
+  },
+  {
+   "on": "Kapsüllenme (Fodor)",
+   "arka": "Bilinen ama yoruma uymayan bilginin geçici erişilmezliği."
+  },
+  {
+   "on": "Refrakter dönem",
+   "arka": "Düşüncenin duyguya uymayan bilgiyi alamadığı dönem."
+  },
+  {
+   "on": "Kısa refrakter dönem",
+   "arka": "1-2 saniye; odaklar, yararlıdır."
+  },
+  {
+   "on": "Uzun refrakter dönem",
+   "arka": "Dakikalar-saatler; dünyayı ve kendimizi çarpıtır."
+  },
+  {
+   "on": "Bel ağrısı örneği",
+   "arka": "Kanser korkusu → eşya taşıdığını unutmak."
+  },
+  {
+   "on": "Helen ve Jim",
+   "arka": "Okul servisi değişikliği → engellenme yorumu → öfke → öfke öfke doğurur."
+  },
+  {
+   "on": "Refrakter dönemi uzatan 5 neden",
+   "arka": "Uykusuzluk, iş baskısı, birikmiş öfke, öfkeli kişilik, taşınan senaryo."
+  },
+  {
+   "on": "Senaryo (script)",
+   "arka": "Kadro + olay örgüsü; çözülmemiş duygudan beslenir."
+  },
+  {
+   "on": "Helen'in senaryosu",
+   "arka": "Zorba ağabey Bill → “bana baskın çıkılıyor”."
+  },
+  {
+   "on": "Korkunun işlevi",
+   "arka": "Düşünmeden korunma, hayat kurtarma."
+  },
+  {
+   "on": "Tiksintinin işlevi",
+   "arka": "Zehirli olabilecek şeylerden uzak tutma."
+  },
+  {
+   "on": "Üzüntünün işlevi",
+   "arka": "Başkalarının yardımını çağırma."
+  },
+  {
+   "on": "Öfkenin işlevi",
+   "arka": "Engellendiğimizi bildirme; adalet ve hak mücadelesine motivasyon."
+  },
+  {
+   "on": "Joseph LeDoux",
+   "arka": "Koşullanmış korkunun silinmez olabileceğini savunan beyin araştırmacısı."
+  },
+  {
+   "on": "Hücre topluluğu (cell assembly)",
+   "arka": "Öğrenilmiş tetikleyicinin beyindeki kalıcı kaydı."
+  },
+  {
+   "on": "Kesilebilecek bağ 1",
+   "arka": "Topluluk ↔ davranış: korkarız ama davranmayız."
+  },
+  {
+   "on": "Kesilebilecek bağ 2",
+   "arka": "Tetikleyici ↔ topluluk: duygu tetiklenmez, kayıt kalır."
+  },
+  {
+   "on": "Ne geri getirir?",
+   "arka": "Stres (ve sonraki bölümde: ruh hâli)."
+  },
+  {
+   "on": "Hayali fren pedalı",
+   "arka": "Temaya yakın öğrenilmiş korku tepkisi."
+  },
+  {
+   "on": "Sürüş eğitmenleri",
+   "arka": "Tepkiyi keser ya da bağı koparır; kötü günde ayak yine fırlar."
+  },
+  {
+   "on": "Temalar silinir mi?",
+   "arka": "Hayır; güçleri zayıflatılabilir, kaldırılamaz."
+  }
+ ],
+ "gorsel_sorular": []
+}

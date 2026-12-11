@@ -1,0 +1,486 @@
+{
+ "id": "dk01",
+ "kitap": "kahneman",
+ "bolum": "Giriş",
+ "baslik": "Giriş: Yargı Hatalarına Bir Dil Kazandırmak",
+ "alt": "Su sebili sohbetleri, Amos Tversky ile ortaklık, sezgisel kestirmeler ve uzman sezgisi",
+ "ozet": "Kahneman kitabın amacını, başkalarının ve sonunda kendimizin yargı hatalarını teşhis edebileceğimiz zengin bir kelime dağarcığı kazandırmak olarak koyuyor. Bu modülde Amos Tversky ile başlayan ortaklığı, Steve ve K harfi gibi ünlü gösterimleri, sezgisel kestirme (heuristic) ve önyargı (bias) kavramlarını, uzman sezgisinin sırrını ve kitabın genel planını öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Kitabın amacı: su sebili sohbetleri (watercooler)",
+   "metin": "Kahneman, okurunun kitaptan en çok fayda göreceği yeri ofisteki su sebili olarak hayal ediyor: fikirlerin paylaşıldığı, dedikodunun döndüğü o köşe. Neden dedikodu? Çünkü başkalarının hatalarını görmek ve adlandırmak, kendi hatalarımızı fark etmekten hem çok daha kolay hem de daha keyifli. Kendi inançlarımızı ve isteklerimizi sorgulamak zaten zordur; en çok ihtiyaç duyduğumuz anlarda ise daha da zorlaşır. Yine de başkalarının bilgili görüşlerinden yararlanabiliriz. Çoğumuz arkadaşlarımızın ve iş arkadaşlarımızın seçimlerimizi nasıl değerlendireceğini kendiliğinden tahmin ederiz. Yazara göre bu yüzden “zeki dedikodu” beklentisi, ciddi bir öz eleştiri için yılbaşı kararlarından çok daha güçlü bir motivasyondur.",
+   "noktalar": [
+    "Hedef: yargı ve seçimleri konuşurken kullanılacak kelime dağarcığını zenginleştirmek",
+    "Başkasının hatasını görmek, kendi hatanı görmekten kolaydır",
+    "Başkalarının bizi nasıl değerlendireceğini tahmin etmek davranışımızı etkiler",
+    "Zeki dedikodu beklentisi, yılbaşı kararlarından güçlü bir öz eleştiri motoru"
+   ]
+  },
+  {
+   "baslik": "Teşhis dili: önyargı (bias) ve hale etkisi (halo effect)",
+   "metin": "İyi bir hekim olmak için hastalıklara dair geniş bir etiket dağarcığı gerekir; her etiket belirtileri, olası nedenleri, gidişatı ve tedaviyi tek bir kavramda toplar. Tıp öğrenmek, kısmen tıbbın dilini öğrenmektir. Kahneman yargı ve seçimleri derinlemesine anlamak için de gündelik dilden daha zengin bir dile ihtiyaç olduğunu söylüyor. Bu umudun temeli şu: İnsanların hatalarında belirgin kalıplar vardır. Sistematik hatalara önyargı (bias) denir ve belirli koşullarda tahmin edilebilir biçimde tekrar ederler. Örneğin yakışıklı ve kendinden emin bir konuşmacı sahneye fırladığında, dinleyicilerin onun sözlerini hak ettiğinden daha olumlu değerlendireceğini öngörebilirsin. Bu önyargının bir adı olması, yani hale etkisi (halo effect) etiketi, onu önceden görmeyi, fark etmeyi ve anlamayı kolaylaştırır.",
+   "noktalar": [
+    "Hekimin hastalık etiketleri gibi, yargı hatalarının da etiketleri olmalı",
+    "Önyargı (bias) = belirli koşullarda tekrarlayan sistematik hata",
+    "Önyargılar tahmin edilebilir; bu yüzden önlenebilir hale gelebilir",
+    "Hale etkisi: çekici ve kendinden emin konuşmacıya fazla puan vermek"
+   ]
+  },
+  {
+   "baslik": "Zihnin sessiz işleyişi ve hataya odaklanmanın anlamı",
+   "metin": "Ne düşündüğün sorulduğunda genellikle cevap verebilirsin ve zihninde düzenli, bilinçli bir düşünce akışı olduğuna inanırsın. Oysa zihin çoğu zaman böyle çalışmaz: İzlenimlerin ve düşüncelerin büyük kısmı, oraya nasıl geldiklerini bilmeden bilincine düşer. Masandaki lambayı nasıl fark ettiğini, eşinin telefondaki sesinde hafif bir kırgınlığı nasıl sezdiğini ya da yoldaki bir tehlikeden fark etmeden nasıl kaçındığını izleyemezsin. Kitap sezginin önyargılarını çok konuşuyor ama bu, insan zekâsını küçümsemek değil; tıp kitaplarının hastalıkları anlatması da sağlığı inkâr etmez. Çoğu yargımız çoğu zaman yerindedir ve sezgilerimize duyduğumuz güven genellikle haklıdır. Ama her zaman değil: Yanılırken de emin olabiliriz ve tarafsız bir gözlemci hatalarımızı bizden daha kolay yakalar.",
+   "noktalar": [
+    "İzlenim ve sezgileri üreten zihinsel iş sessizce yürür",
+    "Bir inanca nasıl vardığını çoğu zaman izleyemezsin",
+    "Hatalara odaklanmak zekâyı küçümsemek değildir (tıp kitabı benzetmesi)",
+    "Yanılırken de emin olabiliriz; dışarıdan bakan hatayı daha kolay görür"
+   ]
+  },
+  {
+   "baslik": "Kökenler: “İnsanlar iyi birer sezgisel istatistikçi mi?”",
+   "metin": "Hikâye 1969'da Kudüs İbrani Üniversitesi'nde başlıyor: Kahneman, verdiği seminere konuk konuşmacı olarak Amos Tversky'yi davet ediyor. O sırada Amos 32, Kahneman 35 yaşında. Amos, Michigan Üniversitesi'ndeki bir araştırmayı anlatıyor: İnsanlar iyi birer sezgisel istatistikçi midir? Dört yaşındaki bir çocuğun kuralları bilmeden dilbilgisine uyduğu gibi, istatistiğe de sezgisel bir yatkınlığımız var mı? Araştırmanın cevabı “kısmen evet” iken seminerdeki tartışma “kısmen hayır” sonucuna varıyor. İkili, Café Rimon'da bir öğle yemeğinde uzman araştırmacıların istatistik sezgilerini inceleme planı yapıyor. Kendi sezgilerinin de kusurlu olduğunu fark etmişlerdi: Küçük örneklemlerden çıkan sonuçlara fazla inanıyor, kendi araştırmalarında da çok az gözlem topluyorlardı. Matematiksel Psikoloji Derneği toplantısında aralarında iki istatistik ders kitabı yazarının da bulunduğu uzmanlara sorular sordular. Uzmanlar küçük örneklemli bir deneyin tekrarlanma olasılığını büyük ölçüde abarttı ve hayali bir yüksek lisans öğrencisine kaç gözlem toplaması gerektiği konusunda kötü tavsiye verdi. Sonuç çarpıcıydı: İstatistikçiler bile iyi sezgisel istatistikçi değildi.",
+   "noktalar": [
+    "1969: Kahneman, Tversky'yi seminerine davet eder",
+    "Soru: İnsanlar iyi sezgisel istatistikçi mi? Seminerin cevabı: kısmen hayır",
+    "Ortak zaaf: küçük örneklem sonuçlarına fazla güvenmek",
+    "Uzmanlar bile tekrarlanma olasılığını abarttı",
+    "İstatistikçiler bile iyi sezgisel istatistikçi değildi"
+   ]
+  },
+  {
+   "baslik": "Ortak bir akıl: Amos'la çalışma yöntemi",
+   "metin": "Kahneman, Amos'la çalışmanın her an keyifli olduğunu anlatıyor: Amos çok komikti, onun yanında Kahneman da komikleşiyordu ve sıkılmadıkları için mükemmelliğe ulaşmaya sabırları vardı. En önemlisi eleştiri silahlarını kapıda bırakmalarıydı; ikisi de eleştirel ve tartışmacıydı ama birbirlerinin söylediğini asla peşinen reddetmediler. Amos daha mantıksal ve kuram odaklıydı; Kahneman daha sezgisel ve algı psikolojisine dayanıyordu. Birbirlerini kolayca anlayacak kadar benzer, birbirlerini şaşırtacak kadar farklıydılar. On dört yıl boyunca araştırmaları bir sohbet gibi ilerledi: Sorular uydurup akıllarına gelen ilk sezgisel cevabı incelediler; doğruyu bildikleri halde cazip gelen cevabı. İkisinin paylaştığı bir sezginin başka pek çok kişide de olacağına inandılar ve haklı çıktılar. Tanıdıkları küçük çocuklar için aynı saçma meslek tahminlerini yaptıklarını fark ettiler: tartışmacı üç yaşındaki “avukat”, inek “profesör”, empatik ve biraz müdahaleci “terapist”. Bu tahminler kültürel kalıp yargıya benzerlikten besleniyordu ve benzerliğin tahmindeki rolüne dair kuramlarını geliştirmelerine yardım etti.",
+   "noktalar": [
+    "Eleştiriyi kapıda bırakmak: birbirinin fikrini peşinen reddetmemek",
+    "Amos mantıksal ve kuramsal; Kahneman sezgisel ve algı psikolojisine dayalı",
+    "Yöntem: ilk akla gelen sezgisel cevabı yakalayıp incelemek",
+    "İkisinin paylaştığı sezgi, başkalarında da vardır varsayımı",
+    "Çocukların meslek tahmini: benzerliğe (kalıp yargıya) dayalı tahmin"
+   ]
+  },
+  {
+   "baslik": "Steve: kütüphaneci mi, çiftçi mi? (benzerlik sezgisi)",
+   "metin": "Klasik soru şöyle: Bir komşu Steve'i çok utangaç ve içine kapanık, her zaman yardımsever ama insanlara ve gerçek dünyaya pek ilgisi olmayan, uysal ve düzenli, düzen ve yapıya ihtiyaç duyan, ayrıntı tutkunu biri olarak anlatıyor. Steve'in, rastgele seçildiği varsayılırsa, kütüphaneci olma olasılığı mı yüksektir, çiftçi olma olasılığı mı? Kalıp yargıdaki kütüphaneciye benzerlik herkesin aklına hemen gelir; ama en az onun kadar önemli istatistiksel bilgi neredeyse her zaman göz ardı edilir. Kitaba göre ABD'de her erkek kütüphaneciye karşılık 20'den fazla erkek çiftçi vardır. Çiftçiler bu kadar çok olduğu için “uysal ve düzenli” ruhların çoğu kütüphane bankosunda değil traktör üstünde bulunur. Deneylere katılanlar bu istatistiği yok sayıp yalnızca benzerliğe dayandı. Kahneman ve Tversky bunu, zor bir yargıyı kolaylaştıran bir sezgisel kestirme (heuristic, kabaca pratik kural) olarak yorumladı. Bu kestirmeye güvenmek, tahminlerde öngörülebilir önyargılara (sistematik hatalara) yol açıyordu.",
+   "noktalar": [
+    "Steve'in tarifi kütüphaneci kalıp yargısına benzer",
+    "ABD'de her erkek kütüphaneciye 20'den fazla erkek çiftçi düşer",
+    "İnsanlar sayısal bilgiyi yok sayıp benzerliğe dayanır",
+    "Sezgisel kestirme (heuristic) = zor yargıyı basitleştiren pratik kural",
+    "Kestirmeye güvenmek öngörülebilir önyargı doğurur"
+   ]
+  },
+  {
+   "baslik": "Kullanılabilirlik sezgisi (availability heuristic): K harfi ve politikacılar",
+   "metin": "Bir gün ikili, üniversitelerindeki profesörler arasında boşanma oranını merak etti. Sorunun, tanıdıkları ya da duydukları boşanmış profesörleri hafızada aramayı tetiklediğini fark ettiler: Bir kategorinin büyüklüğünü, örneklerin akla gelme kolaylığıyla yargılıyorlardı. Bellekte aramanın kolaylığına dayanmaya kullanılabilirlik sezgisi (availability heuristic) adını verdiler. Deneylerinden birinde şunu sordular: K harfi, İngilizce bir metinde bir kelimenin ilk harfi olarak mı daha sık görülür, üçüncü harfi olarak mı? Belli bir harfle başlayan kelimeleri bulmak, o harfi üçüncü sırada taşıyan kelimeleri bulmaktan çok daha kolaydır; bu her harf için geçerlidir. Bu yüzden insanlar ilk konumu abartır; aslında üçüncü konumda daha sık görülen K, L, N, R, V gibi harflerde bile. Kahneman kendi yanılgısını da anlatıyor: Uzun süre politikacılar arasında zinanın doktor ve avukatlardan daha yaygın olduğuna inanmış, hatta buna gücün etkisi gibi açıklamalar bile bulmuş. Sonra fark etmiş: Politikacıların günahları çok daha fazla haberleştiriliyordu. İzlenimi tamamen gazetecilerin konu seçiminden ve kullanılabilirlik sezgisinden kaynaklanıyor olabilirdi.",
+   "noktalar": [
+    "Kategori büyüklüğünü örneklerin akla gelme kolaylığıyla yargılarız",
+    "K harfi sorusu: baş harfle kelime bulmak daha kolay olduğu için ilk konum abartılır",
+    "K, L, N, R, V aslında üçüncü konumda daha sıktır",
+    "Medyada çok yer alan olaylar daha yaygın sanılır (politikacı örneği)"
+   ]
+  },
+  {
+   "baslik": "Science makalesi: iki varsayıma meydan okumak ve gösterim yöntemi",
+   "metin": "Ortaklıklarının beşinci yılında bulgularını Science dergisinde “Belirsizlik Altında Yargı: Sezgisel Kestirmeler ve Önyargılar” (Judgment Under Uncertainty: Heuristics and Biases) başlığıyla yayımladılar; makale yaklaşık 20 önyargıyı bu kestirmelerin sonucu olarak açıklıyordu. 1970'lerde sosyal bilimciler iki fikri büyük ölçüde kabul ediyordu: İnsanlar genelde rasyoneldir ve düşünceleri sağlamdır; rasyonellikten sapmaları ise çoğunlukla korku, sevgi, nefret gibi duygular açıklar. Makale bu iki varsayıma doğrudan tartışmadan meydan okudu: Normal insanların düşüncesinde sistematik hatalar belgeledi ve bunları duyguların bozucu etkisine değil, biliş makinesinin tasarımına bağladı. Makale sosyal bilimlerin en çok atıf alan çalışmalarından biri oldu (kitaba göre yalnızca 2010'da 300'den fazla akademik makale atıf yaptı) ve tıbbi teşhisten hukuka, istihbarattan finansa, istatistikten askeri stratejiye kadar pek çok alanda kullanıldı. Başarının tesadüfi bir nedeni, sordukları soruların tam metnini makaleye koymalarıydı: Okur kendi düşüncesinin nasıl tökezlediğini bizzat görüyordu. Kendi hatasını gören filozof ve iktisatçılar, insan zihninin rasyonel olduğu dogmasını sorgulamaya daha açık hale geldi. Kahneman gösterimleri daha eğlenceli oldukları için seçtiklerini, bunda şanslı olduklarını söylüyor; kitabın tekrar eden temalarından biri de her başarı hikâyesinde şansın büyük rol oynamasıdır. Elbette eleştiri de geldi: Önyargılara odaklanmanın zihne haksız derecede olumsuz baktığı söylendi.",
+   "noktalar": [
+    "Science makalesi: yaklaşık 20 önyargıyı sezgisel kestirmelerle açıkladı",
+    "Eski varsayım 1: İnsanlar genelde rasyoneldir",
+    "Eski varsayım 2: Sapmaları çoğunlukla duygular açıklar",
+    "Yeni görüş: Hatalar biliş makinesinin tasarımından gelir",
+    "Gösterim yöntemi: okur kendi hatasını bizzat görür",
+    "Her başarı hikâyesinde şansın büyük payı vardır"
+   ]
+  },
+  {
+   "baslik": "Medya, gündem ve kullanılabilirlik",
+   "metin": "Politika araştırmacıları kullanılabilirlik sezgisinin, bazı konuların kamuoyunda neden çok önemli görünüp bazılarının neden ihmal edildiğini açıkladığını fark etti. İnsanlar konuların önemini, o konuların bellekten ne kadar kolay geri çağrıldığına göre değerlendirir; bu da büyük ölçüde medyada ne kadar yer aldıklarına bağlıdır. Medya da kamuoyunun aklında ne olduğunu düşünüyorsa onu haberleştirir; böylece bir döngü oluşur. Otoriter rejimlerin bağımsız medya üzerinde baskı kurması da tesadüf değildir. Kamuoyunun ilgisi en kolay dramatik olaylar ve ünlülerle uyandığı için medya çılgınlıkları sık görülür: Michael Jackson'ın ölümünden sonra haftalarca başka bir konunun konuşulduğu kanal bulmak neredeyse imkânsızdı. Buna karşılık eğitim standartlarının düşmesi ya da yaşamın son yılında tıbbi kaynaklara aşırı yatırım gibi önemli ama heyecansız konular az yer bulur. Kahneman güzel bir itirafta bulunuyor: Bu “az konuşulan” örnekleri seçerken bile kullanılabilirlik sezgisi tarafından yönlendirildi; seçtiği konular aslında sık anılanlardı, daha az akla gelen eşit önemdeki konular aklına hiç gelmedi.",
+   "noktalar": [
+    "Konuların önemini bellekten geri çağırma kolaylığıyla yargılarız",
+    "Geri çağırma kolaylığını büyük ölçüde medya kapsamı belirler",
+    "Dramatik olaylar ve ünlüler medya çılgınlığı yaratır",
+    "Önemli ama heyecansız konular ihmal edilir",
+    "Yazarın kendi örnek seçimi bile kullanılabilirlikle yönlendirildi"
+   ]
+  },
+  {
+   "baslik": "Kumardan Beklenti Teorisi'ne (Prospect Theory) ve Nobel'e",
+   "metin": "Yargı çalışmalarını bitirir bitirmez ikili, belirsizlik altında karar vermeye yöneldi. Amaç, insanların basit kumarlarla ilgili kararlarını açıklayan psikolojik bir kuram geliştirmekti. Örnek soru: Yazı-tura atılacak; yazı gelirse 130 dolar kazanacak, tura gelirse 100 dolar kaybedeceksin. Bu bahsi kabul eder misin? Yöntemleri değişmedi: Günlerce seçim problemleri uydurup kendi sezgisel tercihlerinin rasyonel seçim mantığına uyup uymadığını incelediler. Yargıda olduğu gibi burada da rasyonel seçim kurallarını tutarlı biçimde çiğneyen sistematik önyargılar gördüler. Science makalesinden beş yıl sonra (1979) “Beklenti Teorisi: Risk Altında Karar Analizi” (Prospect Theory) yayımlandı; kitaba göre bazı ölçütlerle yargı çalışmalarından da etkili oldu ve davranışsal iktisadın temellerinden biri haline geldi. Coğrafi ayrılık devam etmeyi zorlaştırana kadar süren bu ortaklık, Kahneman'ın 2002'de aldığı Nobel Ödülü'nün gerekçesiydi. Amos, 1996'da 59 yaşında hayatını kaybetmeseydi ödülü paylaşacaktı.",
+   "noktalar": [
+    "Yargıdan sonra belirsizlik altında karar vermeye geçtiler",
+    "Örnek bahis: yazıda +130 $, turada −100 $",
+    "Sezgisel tercihler rasyonel seçim kurallarını sistematik olarak çiğner",
+    "1979: Beklenti Teorisi; davranışsal iktisadın temellerinden",
+    "2002 Nobel; Amos 1996'da 59 yaşında öldü"
+   ]
+  },
+  {
+   "baslik": "Uzman sezgisi: itfaiyeci, satranç ustası ve Herbert Simon",
+   "metin": "Kahneman bu kitabın ilk dönem çalışmalarının özeti olmadığını, bilişsel ve sosyal psikolojideki yeni gelişmelere dayandığını söylüyor; en önemli gelişmelerden biri sezgisel düşüncenin kusurları kadar harikalarını da anlamış olmamız. Eskiden doğru sezgiler için yalnızca kestirmelerin “oldukça yararlı ama bazen ciddi ve sistematik hatalara yol açtığını” söylemişlerdi. Bugün uzmanların doğru sezgilerinin kestirmelerle değil, uzun pratikle daha iyi açıklandığı biliniyor: Beceri ve kestirme, sezgisel yargının iki ayrı kaynağıdır. Psikolog Gary Klein'ın anlattığı hikâyede mutfakta çıkan yangına giren itfaiyecilerin komutanı, nedenini bilmeden “Çıkalım buradan!” diye bağırır; çıktıktan hemen sonra zemin çöker. Sonradan fark eder: Yangın alışılmadık derecede sessizdi ve kulakları alışılmadık derecede sıcaktı. Yangının kalbi mutfakta değil, durdukları yerin altındaki bodrumdaydı. Satranç ustasının sokaktaki oyuna bakıp “Beyaz üç hamlede mat eder” demesi ya da hekimin tek bakışta teşhis koyması da büyülü görünür. Oysa hepimiz her gün benzerini yaparız: Telefondaki ilk kelimede öfkeyi sezmek, odaya girince konuşmanın konusunun biz olduğunu anlamak, yan şeritteki sürücünün tehlikeli olduğunu fark etmek gibi. Herbert Simon'a göre durum bir ipucu verir, ipucu uzmanı bellekteki bilgiye ulaştırır, bilgi de cevabı verir: “Sezgi, tanımadan ne fazlası ne eksiğidir.” İki yaşındaki çocuğun köpeği görüp “kuçu kuçu!” demesi gibi, uzmanın iyi sezgileri de aynı anındalıkla gelir.",
+   "noktalar": [
+    "Beceri ve sezgisel kestirme, sezgisel yargının iki farklı kaynağıdır",
+    "Klein'ın itfaiyecisi: sessiz yangın ve sıcak kulaklar = tehlike hissi",
+    "Gündelik sezgiler de uzman sezgisi kadar harikulade, sadece daha yaygın",
+    "Simon: Sezgi, tanımadan ibarettir",
+    "Geçerli sezgi: yeni durumdaki tanıdık öğeleri tanıyıp uygun davranmak"
+   ]
+  },
+  {
+   "baslik": "Ford hissesi: duygu sezgisi, ikame ve yavaş düşünme",
+   "metin": "Her profesyonel sezgi gerçek uzmanlıktan doğmaz. Kahneman, büyük bir finans kuruluşunun yatırım direktörünü ziyaretini anlatıyor: Direktör Ford hisselerine on milyonlarca dolar yatırdığını, gerekçesinin de katıldığı bir otomobil fuarında etkilenmek olduğunu söylüyor: “Araba yapmayı ne güzel biliyorlar!” İçgüdüsüne güveniyor ve kararından memnun. Oysa bir iktisatçının tek önemli soru sayacağı şeyi sormamış: Ford hissesi şu an ucuz mu? Arabaları, şirketi ve hissesine sahip olma fikrini sevmiş, o kadar. Bugün bu karar duygu sezgisi (affect heuristic) örneği olarak tanımlanır: Yargı ve kararların, az düşünmeyle doğrudan hoşlanma ve hoşlanmama duygularıyla yönlendirilmesi. Sezgisel makine elinden geleni yapar: Uzmanlık varsa durum tanınır ve akla gelen çözüm büyük olasılıkla doğrudur; satranç ustasının aklına gelen birkaç hamlenin hepsi güçlüdür. Uzmanlık yoksa da akla hızla bir cevap gelebilir, ama asıl sorunun cevabı değildir: “Ford hissesine yatırım yapmalı mıyım?” zor bir soruyken “Ford arabalarını seviyor muyum?” sorusunun cevabı hazırdır. Sezgisel kestirmelerin özü budur: Zor bir soruyla karşılaşınca çoğu zaman farkına varmadan daha kolay bir soruyu yanıtlarız. Ne uzman çözümü ne de kestirme bir cevap gelmezse daha yavaş, bilinçli ve çaba isteyen düşünmeye geçeriz. Hızlı düşünme ise uzman ve kestirme sezgilerin yanı sıra algı ve belleğin tamamen otomatik işlemlerini (lambayı görmek, Rusya'nın başkentini hatırlamak) kapsar.",
+   "noktalar": [
+    "Her profesyonel sezgi uzmanlıktan gelmez (Ford yatırımı)",
+    "Duygu sezgisi: kararları hoşlanma/hoşlanmama yönlendirir",
+    "Uzmanlık varsa durum tanınır, sezgi genellikle doğrudur",
+    "İkame: zor soru yerine farkında olmadan kolay soruyu yanıtlamak",
+    "Hızlı düşünme = uzman sezgisi + kestirme sezgisi + otomatik algı ve bellek",
+    "Yavaş düşünme: sezgisel arama başarısız olunca devreye girer"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir kararı değerlendirirken “Akıllı bir meslektaşım bu kararı nasıl yorumlardı?” diye sor; beklenen dedikodu güçlü bir öz denetim aracıdır.",
+  "Bir hatayı adlandırabildiğinde onu yakalaman kolaylaşır: Toplantıda “Bu bir hale etkisi olabilir” demek tartışmayı netleştirir.",
+  "Birini tarif eden canlı bir hikâye dinlediğinde, “Bu gruptan gerçekte kaç kişi var?” diye taban oranı sor (Steve örneği).",
+  "Bir şeyin yaygın olduğunu düşündüğünde, bu izlenimin medyada çok yer almasından gelip gelmediğini kontrol et.",
+  "Bir konu aklına sık geliyorsa önemli olduğu anlamına gelmez; eşit derecede önemli ama sessiz konuları bilinçli olarak ara.",
+  "Yatırım kararında “Bu şirketi seviyor muyum?” ile “Bu hisse şu fiyattan ucuz mu?” sorularını ayrı ayrı yaz.",
+  "Bir uzmanın sezgisine güvenmeden önce, o alanda tekrar tekrar geri bildirim aldığı uzun bir pratiği olup olmadığını düşün.",
+  "Bir ekip arkadaşıyla çalışırken eleştiri silahlarını kapıda bırak: Fikri peşinen reddetmeden önce en iyi halini anlamaya çalış.",
+  "Kendi hatanı görmek zor; güvendiğin birinden kararlarını dışarıdan değerlendirmesini iste.",
+  "Bir başarı hikâyesi dinlerken, küçük bir değişikliğin sonucu nasıl sıradanlaştırabileceğini sor; şansın payını unutma."
+ ],
+ "senaryolar": [
+  {
+   "durum": "İnsan kaynakları toplantısında bir aday için “Çok sakin, düzenli ve ayrıntıcı; tam bir muhasebeci tipi” deniyor. Aday, şirketin hem muhasebe hem de çok daha kalabalık satış ekibine başvurmuş.",
+   "soru": "Kahneman'ın Steve örneğine göre hangi soru gözden kaçıyor olabilir?",
+   "secenekler": [
+    "Adayın kişiliğinin hangi mesleğe en çok benzediği",
+    "Adayın mülakatta ne kadar kendinden emin göründüğü",
+    "Her ekipte bu profilde kaç kişinin bulunduğu",
+    "Adayın önceki işinden neden ayrıldığı"
+   ],
+   "aciklama": "Steve örneğinde insanlar benzerliğe odaklanıp sayısal bilgiyi (her kütüphaneciye 20'den fazla çiftçi) atlıyordu. Burada da ekiplerin büyüklüğü, yani taban oranı, benzerlik kadar önemlidir."
+  },
+  {
+   "durum": "Bir arkadaşın son aylarda haberlerde çok sayıda uçak kazası gördüğü için uçmanın eskisinden çok daha tehlikeli hale geldiğini söylüyor.",
+   "soru": "Kitabın Giriş bölümüne göre bu izlenimin olası kaynağı nedir?",
+   "secenekler": [
+    "Kullanılabilirlik: örneklerin akla gelme kolaylığı",
+    "Hale etkisi: tek bir özelliğin her şeye yayılması",
+    "Uzman sezgisi: uzun ve düzenli pratikle kazanılan tanıma",
+    "Duygu sezgisi: havayollarından hoşlanmamak"
+   ],
+   "aciklama": "Kahneman, politikacılar ve zina örneğinde olduğu gibi, medyada çok yer alan olayların daha sık sanıldığını anlatır. Kategorinin büyüklüğünü örneklerin akla gelme kolaylığıyla yargılarız."
+  },
+  {
+   "durum": "Bir fon yöneticisi, bir teknoloji şirketinin lansmanında ürünlere hayran kaldığını ve bu yüzden şirketin hissesine büyük bir pozisyon açtığını anlatıyor.",
+   "soru": "Kahneman bu kararın arkasında hangi süreci görürdü?",
+   "secenekler": [
+    "Uzun pratikle oluşmuş geçerli bir uzman sezgisi",
+    "Hissenin fiyatı ve değerlemesi üzerine yapılmış dikkatli bir analiz",
+    "Küçük örneklemden aşırı genelleme yapma eğilimi",
+    "Ürünü sevmenin “hisse ucuz mu?” sorusunun yerine geçmesi"
+   ],
+   "aciklama": "Ford örneğinde olduğu gibi zor soru (hisse ucuz mu?) yerine kolay soru (ürünleri seviyor muyum?) yanıtlanmış. Bu, duygu sezgisi ve ikamenin birleşimidir."
+  },
+  {
+   "durum": "Bir yönetici, deneyimli bir saha mühendisinin bir makinenin sesini duyunca “Bu rulman yakında dağılacak” dediğini ve haklı çıktığını anlatıyor.",
+   "soru": "Herbert Simon'ın tanımına göre mühendisin sezgisi nasıl açıklanır?",
+   "secenekler": [
+    "Durumun verdiği ipucunun bellekteki bilgiyi çağırması (tanıma)",
+    "Sistematik bir önyargının bu sefer tamamen şans eseri doğru çıkması",
+    "Duygu sezgisinin makineye dair hoşnutsuzluğu yansıtması",
+    "Kullanılabilirlik sezgisinin son arızaları hatırlatması"
+   ],
+   "aciklama": "Simon'a göre durum bir ipucu verir, ipucu uzmanı bellekteki bilgiye ulaştırır ve bilgi cevabı verir: Sezgi, tanımadan ne fazlası ne eksiğidir."
+  },
+  {
+   "durum": "Bir araştırma ekibi 12 kişilik bir pilot çalışmada çarpıcı bir sonuç buluyor ve bulgunun büyük bir örneklemde de mutlaka tekrarlanacağından emin.",
+   "soru": "Kahneman ve Tversky'nin ilk çalışmasına göre bu güven hakkında ne söylenebilir?",
+   "secenekler": [
+    "Uzman araştırmacılar bu tür tahminlerde genelde isabetlidir",
+    "Küçük örneklemde tekrarlanma şansı abartılmaya çok yatkındır",
+    "Sonuç çarpıcıysa tekrarlanma olasılığı daha da yükselir",
+    "Sezgisel istatistik, dilbilgisi gibi kendiliğinden doğru çalışır"
+   ],
+   "aciklama": "Matematiksel Psikoloji Derneği'ndeki uzmanlar bile küçük örneklemli bir deneyin tekrarlanma olasılığını büyük ölçüde abarttı. İstatistikçiler bile iyi sezgisel istatistikçi değildi."
+  },
+  {
+   "durum": "Bir şirkette son derece karizmatik, akıcı konuşan bir yönetici adayı sunum yaptı; yönetim kurulu üyelerinin hepsi onun stratejisini çok sağlam bulduğunu söylüyor.",
+   "soru": "Kitabın teşhis diline göre burada hangi önyargıdan şüphelenmek yerinde olur?",
+   "secenekler": [
+    "Kullanılabilirlik sezgisi",
+    "Küçük sayılar yanılgısı",
+    "Hale etkisi",
+    "Beklenti teorisi"
+   ],
+   "aciklama": "Kahneman, yakışıklı ve kendinden emin bir konuşmacının sözlerinin hak ettiğinden olumlu değerlendirileceğini hale etkisi örneği olarak verir."
+  },
+  {
+   "durum": "Bir arkadaşın 130 lira kazanma ya da 100 lira kaybetme şansının eşit olduğu bir yazı-tura bahsini, beklenen değeri pozitif olduğu halde reddediyor.",
+   "soru": "Kahneman ve Tversky'nin bu tür basit kumarları incelemesi hangi çalışmaya yol açtı?",
+   "secenekler": [
+    "Belirsizlik altında yargı üzerine Science makalesine",
+    "Uzman sezgisi üzerine Gary Klein ile yürütülen ortak çalışmaya",
+    "Kullanılabilirlik sezgisi üzerine K harfi deneyine",
+    "Davranışsal iktisadın temeli olan Beklenti Teorisi'ne"
+   ],
+   "aciklama": "Yargı çalışmalarından sonra basit kumarlar üzerinden karar vermeyi incelediler ve 1979'da Beklenti Teorisi'ni yayımladılar."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman kitabın okuruna en çok fayda sağlayacağı ortamı hangisi olarak tarif ediyor?",
+   "secenekler": [
+    "Üniversite amfisindeki bir ders",
+    "Ofisteki su sebili sohbetleri",
+    "Yönetim kurulu toplantıları",
+    "Bir terapistin muayenehanesi"
+   ],
+   "aciklama": "Yazar, fikirlerin paylaşıldığı ve dedikodunun döndüğü ofis su sebilini hayal ediyor; amaç bu sohbetlerin dilini zenginleştirmek."
+  },
+  {
+   "soru": "Yazara göre neden dedikodu üzerinden yola çıkılıyor?",
+   "secenekler": [
+    "Başkasının hatasını görmek, kendininkini görmekten kolaydır",
+    "Dedikodu iş yerindeki en güvenilir bilgi kaynağıdır",
+    "İnsanlar kendi hatalarını genellikle kolayca ve gönüllü olarak kabul eder",
+    "Dedikodu kurumların karar kalitesini doğrudan ölçer"
+   ],
+   "aciklama": "Başkalarının hatalarını tanımlamak ve adlandırmak, kendimizinkini fark etmekten hem daha kolay hem daha keyiflidir."
+  },
+  {
+   "soru": "Kitapta “önyargı” (bias) nasıl tanımlanıyor?",
+   "secenekler": [
+    "Duyguların düşünceyi rastgele bozması",
+    "Kişiden kişiye değişen tesadüfi hatalar",
+    "Belirli koşullarda tekrarlanan sistematik hatalar",
+    "Bilgi eksikliğinden doğan, tek seferlik ve rastgele yanlışlar"
+   ],
+   "aciklama": "Sistematik hatalara önyargı denir ve belirli koşullarda öngörülebilir biçimde tekrar ederler."
+  },
+  {
+   "soru": "Steve sorusunda insanların göz ardı ettiği istatistik bilgisi nedir?",
+   "secenekler": [
+    "Kütüphanecilerin çoğunun kadın olduğu ve erkeklerin azınlıkta kaldığı",
+    "Steve'in yaşının ve eğitiminin belirtilmediği",
+    "Çiftçilerin ortalamada kütüphanecilerden daha az kitap okuduğu",
+    "Her erkek kütüphaneciye 20'den fazla erkek çiftçi düştüğü"
+   ],
+   "aciklama": "Çiftçiler çok daha kalabalık olduğu için “uysal ve düzenli” kişilerin çoğu çiftçilerin arasındadır."
+  },
+  {
+   "soru": "K harfi sorusunda insanlar neden ilk konumu abartır?",
+   "secenekler": [
+    "K ile başlayan kelimeler gerçekten daha sık kullanılır",
+    "Bir harfle başlayan kelimeleri bulmak daha kolaydır",
+    "Okul yıllarında alfabe sırasıyla öğrendiğimiz için",
+    "Üçüncü harfler okurken genellikle atlanır"
+   ],
+   "aciklama": "Kullanılabilirlik sezgisi: Baş harfle kelime üretmek kolay olduğu için, aslında üçüncü konumda daha sık görülen K, L, N, R, V harflerinde bile ilk konum abartılır."
+  },
+  {
+   "soru": "Kahneman, politikacılarda zinanın daha yaygın olduğu izlenimini sonunda neye bağladı?",
+   "secenekler": [
+    "Gücün insan davranışı üzerindeki gerçek ve kanıtlanmış etkisine",
+    "Evden uzak yaşamanın cazibelerine",
+    "Politikacıların günahlarının daha çok haber olmasına",
+    "Doktor ve avukatların meslek gereği daha ahlaklı olmasına"
+   ],
+   "aciklama": "Politikacıların günahları daha sık haberleştirildiği için akla daha kolay gelir; izlenim tamamen kullanılabilirlikten kaynaklanıyor olabilir."
+  },
+  {
+   "soru": "1970'lerde sosyal bilimcilerin kabul ettiği iki varsayımdan biri hangisiydi?",
+   "secenekler": [
+    "Sapmaları çoğunlukla korku ve nefret gibi duygular açıklar",
+    "İnsan aklı doğuştan, tasarımı gereği sistematik hatalarla doludur",
+    "Sezgiler hiçbir zaman güvenilir değildir",
+    "İnsanlar istatistiği sezgisel olarak kavrayamaz"
+   ],
+   "aciklama": "İki varsayım: İnsanlar genelde rasyoneldir ve rasyonellikten sapmaları çoğunlukla duygular açıklar. Makale ikisine de meydan okudu."
+  },
+  {
+   "soru": "Science makalesi sistematik hataları neye bağladı?",
+   "secenekler": [
+    "Katılımcıların dikkatsizliğine",
+    "Duyguların düşünceyi bozmasına",
+    "Eğitim eksikliğine",
+    "Biliş makinesinin tasarımına"
+   ],
+   "aciklama": "Hatalar duyguların düşünceyi bozmasına değil, bilişsel makinenin tasarımına bağlandı."
+  },
+  {
+   "soru": "Yazara göre makalenin geniş ilgi görmesinin tesadüfi bir nedeni neydi?",
+   "secenekler": [
+    "Ünlü bir dergide kapak konusu olması",
+    "Soruların tam metnini makaleye eklemeleri",
+    "İktisatçılarla ortak yazılmış olması",
+    "Çok büyük ve temsili örneklemlerle yapılmış olması"
+   ],
+   "aciklama": "Soruların tam metni okurun kendi düşüncesinin nasıl tökezlediğini görmesini sağladı; bu gösterimler filozof ve iktisatçıları etkiledi."
+  },
+  {
+   "soru": "Gary Klein'ın itfaiyeci hikâyesinde komutanın “tehlike hissini” ne tetiklemişti?",
+   "secenekler": [
+    "Mutfaktan gelen yoğun duman ve hızla büyüyen alevler",
+    "Ekip arkadaşlarından birinin uyarısı",
+    "Yangının sessizliği ve kulaklarının sıcaklığı",
+    "Zemindeki çatlakları görmesi"
+   ],
+   "aciklama": "Sonradan fark etti ki yangın alışılmadık şekilde sessizdi ve kulakları alışılmadık şekilde sıcaktı; yangının kalbi bodrumdaydı."
+  },
+  {
+   "soru": "Herbert Simon'ın sezgi tanımı hangisidir?",
+   "secenekler": [
+    "Sezgi, bilinçaltındaki duyguların sesidir",
+    "Sezgi, tanımadan ne fazlası ne eksiğidir",
+    "Sezgi, istatistiksel düşünmenin kısa yoludur",
+    "Sezgi, doğuştan gelen bir altıncı histir"
+   ],
+   "aciklama": "Durum bir ipucu verir, ipucu bellekteki bilgiye ulaştırır, bilgi cevabı verir: “Sezgi, tanımadan ne fazlası ne eksiğidir.”"
+  },
+  {
+   "soru": "Ford hissesi alan yatırım direktörünün sormadığı “tek önemli soru” neydi?",
+   "secenekler": [
+    "Ford arabaları kaliteli mi?",
+    "Otomobil sektörü büyüyor mu?",
+    "Rakipler daha iyi araba yapıyor mu?",
+    "Ford hissesi şu an ucuz mu?"
+   ],
+   "aciklama": "Bir iktisatçının önemli sayacağı soru hissenin fiyatının düşük olup olmadığıdır; direktör ise arabaları sevdiği için almıştı."
+  },
+  {
+   "soru": "Kitaba göre sezgisel kestirmelerin özü nedir?",
+   "secenekler": [
+    "Zor soru yerine farkında olmadan kolay bir soruyu yanıtlamak",
+    "Zor soruları bilinçli ve planlı biçimde küçük adımlara bölmek",
+    "Her soruda önce istatistiksel bilgiyi aramak",
+    "Belirsiz durumlarda kararı daha fazla bilgi gelene dek ertelemek"
+   ],
+   "aciklama": "Zor bir soruyla karşılaşınca çoğu zaman daha kolay bir soruyu yanıtlarız ve genellikle bu ikameyi fark etmeyiz."
+  },
+  {
+   "soru": "Kahneman'a göre “hızlı düşünme” neleri kapsar?",
+   "secenekler": [
+    "Yalnızca uzun pratikle kazanılmış uzman yargılarını",
+    "Yalnızca duygularla verilen kararları",
+    "Uzman ve kestirme sezgiler ile otomatik algı ve bellek",
+    "Bilinçli olarak, zaman baskısı altında yapılan hızlı hesaplamaları"
+   ],
+   "aciklama": "Hızlı düşünme, sezgisel düşüncenin iki türünü (uzman ve kestirme) ve algı ile belleğin tamamen otomatik işlemlerini içerir."
+  },
+  {
+   "soru": "Kitabın Kısım 5'inde ele alınan ayrım hangisidir?",
+   "secenekler": [
+    "Sistem 1 ile Sistem 2",
+    "Deneyimleyen benlik ile hatırlayan benlik",
+    "Klasik iktisat ile davranışsal iktisat arasındaki fark",
+    "Uzman sezgisi ile kestirme sezgisi"
+   ],
+   "aciklama": "Kısım 5, çıkarları aynı olmayan deneyimleyen benlik ile hatırlayan benlik ayrımını işler."
+  },
+  {
+   "soru": "Kitabın Kısım 3'ünün ana teması nedir?",
+   "secenekler": [
+    "Çerçeveleme etkileri ve iktisatla bir sohbet",
+    "İki sistemin temel unsurları",
+    "Mutluluğun ve iyi oluşun ölçülmesi",
+    "Aşırı güven ve şansın rolünü küçümsemek"
+   ],
+   "aciklama": "Kısım 3, bildiğimizi sandığımız şeye aşırı güvenimizi ve dünyadaki belirsizliği kabul edemeyişimizi anlatır; yazar burada Nassim Taleb'den etkilendiğini söyler."
+  },
+  {
+   "soru": "Yazara göre insanların küçük çocuklar için yaptığı meslek tahminleri neye dayanıyordu?",
+   "secenekler": [
+    "Anne babalarının mesleklerine ve aile geleneklerine",
+    "Çocukların kültürel meslek kalıp yargısına benzerliğine",
+    "Çocukların kreşteki başarısına ve öğretmenlerin yorumlarına",
+    "Çocukların erken yaşta ölçülen zekâ testi puanlarına"
+   ],
+   "aciklama": "Tartışmacı “avukat”, inek “profesör” gibi tahminler çocukların meslek kalıp yargısına benzerliğine dayanıyordu."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Su sebili (watercooler)",
+   "arka": "Kitabın hayal ettiği ortam: Başkalarının yargı ve seçimlerinin konuşulduğu, zengin bir dille daha zeki dedikodu yapılabilecek yer."
+  },
+  {
+   "on": "Önyargı (bias)",
+   "arka": "Belirli koşullarda öngörülebilir biçimde tekrar eden sistematik hata."
+  },
+  {
+   "on": "Sezgisel kestirme (heuristic)",
+   "arka": "Zor bir yargıyı basitleştiren pratik kural; çoğu zaman yeterli ama bazen sistematik hatalara yol açar."
+  },
+  {
+   "on": "Hale etkisi (halo effect)",
+   "arka": "Yakışıklı ve kendinden emin konuşmacının sözlerini hak ettiğinden olumlu değerlendirmek gibi, bir izlenimin her şeye yayılması."
+  },
+  {
+   "on": "Steve: kütüphaneci mi çiftçi mi?",
+   "arka": "Tarif kütüphaneciye benzer ama ABD'de her erkek kütüphaneciye 20'den fazla erkek çiftçi düşer; insanlar benzerliğe bakıp istatistiği atlar."
+  },
+  {
+   "on": "Kullanılabilirlik sezgisi (availability)",
+   "arka": "Bir kategorinin büyüklüğünü ya da bir olayın sıklığını örneklerin akla gelme kolaylığına göre yargılamak."
+  },
+  {
+   "on": "K harfi sorusu",
+   "arka": "K, L, N, R, V aslında üçüncü konumda daha sık görülür; ama baş harfle kelime bulmak kolay olduğu için ilk konum abartılır."
+  },
+  {
+   "on": "1969 – Café Rimon",
+   "arka": "Kahneman ve Tversky'nin uzman araştırmacıların istatistik sezgilerini inceleme planını yaptıkları Kudüs kafesi."
+  },
+  {
+   "on": "İstatistikçiler ve küçük örneklem",
+   "arka": "Uzmanlar bile küçük örneklemli bir deneyin tekrarlanma olasılığını abarttı: İstatistikçiler bile iyi sezgisel istatistikçi değildi."
+  },
+  {
+   "on": "Judgment Under Uncertainty: Heuristics and Biases",
+   "arka": "Science'ta yayımlanan, yaklaşık 20 önyargıyı sezgisel kestirmelerle açıklayan makale."
+  },
+  {
+   "on": "1970'lerin iki varsayımı",
+   "arka": "1) İnsanlar genelde rasyoneldir. 2) Sapmaları çoğunlukla duygular açıklar. Makale ikisini de sarstı."
+  },
+  {
+   "on": "Gösterim yöntemi",
+   "arka": "Soruların tam metnini yayımlamak; okur kendi düşüncesinin nasıl tökezlediğini bizzat görür."
+  },
+  {
+   "on": "Beklenti Teorisi (Prospect Theory, 1979)",
+   "arka": "Risk altında karar kuramı; davranışsal iktisadın temellerinden biri."
+  },
+  {
+   "on": "Nobel 2002",
+   "arka": "Kahneman'a Tversky ile ortak çalışmaları için verildi; Amos 1996'da 59 yaşında öldüğü için paylaşamadı."
+  },
+  {
+   "on": "Gary Klein'ın itfaiyecisi",
+   "arka": "Sessiz yangın ve sıcak kulaklar komutana “tehlike hissi” verdi; ekip çıkınca zemin çöktü, yangının kalbi bodrumdaydı."
+  },
+  {
+   "on": "Herbert Simon",
+   "arka": "“Sezgi, tanımadan ne fazlası ne eksiğidir.” Satranç ustaları binlerce saatlik pratikten sonra tahtayı farklı görür."
+  },
+  {
+   "on": "Duygu sezgisi (affect heuristic)",
+   "arka": "Yargı ve kararların az düşünmeyle doğrudan hoşlanma ya da hoşlanmama duygularıyla yönlendirilmesi (Ford yatırımı)."
+  },
+  {
+   "on": "İkame (substitution)",
+   "arka": "Zor soru (Ford hissesi alınmalı mı?) yerine kolay soruyu (Ford arabalarını seviyor muyum?) farkında olmadan yanıtlamak."
+  },
+  {
+   "on": "Kitabın beş kısmı",
+   "arka": "1) İki sistem 2) Kestirmeler ve istatistik 3) Aşırı güven 4) Seçimler ve Beklenti Teorisi 5) İki benlik."
+  },
+  {
+   "on": "Kitabın ekleri",
+   "arka": "Tversky ile yazılmış iki makale: belirsizlik altında yargı incelemesi ve 1984'te yayımlanan, Beklenti Teorisi ile çerçeveleme çalışmalarını özetleyen makale."
+  }
+ ],
+ "gorsel_sorular": []
+}

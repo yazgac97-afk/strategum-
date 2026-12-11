@@ -1,0 +1,565 @@
+{
+ "id": "dk74",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Tersine Dönüşler (Reversals)",
+ "alt": "Tek başına değerlendirme ile yan yana değerlendirme neden farklı sonuç verir",
+ "ozet": "Seçenekleri tek tek gördüğümüzde (tekli değerlendirme) Sistem 1'in duygusal tepkileri ve kategori normları, yan yana gördüğümüzde (ortak değerlendirme) ise Sistem 2'nin karşılaştırması belirleyici olur; bu yüzden tercihler tersine dönebilir. Kahneman, suç mağduru tazminatı, Lichtenstein–Slovic bahisleri, yunuslar ve tarım işçileri, Hsee'nin sözlükleri, sahte jüriler ve devlet kurumlarının para cezaları üzerinden bu tutarsızlığı anlatır.",
+ "dersler": [
+  {
+   "baslik": "Mağdur tazminatı: ortak değerlendirme (joint evaluation)",
+   "metin": "Şiddet suçu mağdurlarına tazminat belirlemekle görevlisiniz. Mahallesindeki bir markette soyguna denk gelip vurulan ve sağ kolunu kullanamaz hâle gelen bir adamın davasına bakıyorsunuz. Evinin yakınında iki market var, birine diğerinden daha düzenli gidiyor. İki senaryo: (i) soygun adamın her zamanki marketinde oldu; (ii) her zamanki market bir cenaze nedeniyle kapalıydı, bu yüzden diğer markete gitti ve orada vuruldu. Vurulduğu market tazminatı değiştirmeli mi? Bu yargıyı ortak değerlendirmede verdiniz: iki senaryoyu aynı anda düşünüp karşılaştırdınız ve bir kural uygulayabildiniz. Neredeyse herkes tazminatın iki durumda aynı olması gerektiğinde birleşir; tazminat sakat bırakan yara içindir, yerin önemi yoktur. Açık bir karşılaştırma gerektiren diğer durumlarda olduğu gibi düşünme yavaştı ve Sistem 2 devredeydi.",
+   "noktalar": [
+    "Senaryo (i): her zamanki markette vuruluyor",
+    "Senaryo (ii): her zamanki market cenaze için kapalı, diğerinde vuruluyor",
+    "Ortak değerlendirmede neredeyse herkes: tazminat aynı olmalı",
+    "Karşılaştırma yavaş düşünmeyi, Sistem 2'yi çağırır"
+   ]
+  },
+  {
+   "baslik": "Tekli değerlendirme (single evaluation) ve dokunaklılık (poignancy)",
+   "metin": "Senaryoları tasarlayan psikologlar Dale Miller ve Cathy McFarland, onları farklı kişilere tekli değerlendirme için sundu: denekler arası deneyde her katılımcı tek bir senaryo gördü ve ona bir dolar değeri biçti. Tahmin edeceğiniz gibi, mağdur nadiren gittiği bir markette vurulduğunda her zamanki marketinde vurulduğundan çok daha büyük bir tazminat aldı. Pişmanlığın yakın akrabası olan dokunaklılık (poignancy) karşı-olgusal bir duygudur; “keşke her zamanki marketine gitseydi…” düşüncesi kolayca akla gelir. Sistem 1'in tanıdık mekanizmaları olan ikame ve yoğunluk eşleştirme, hikâyeye verilen duygusal tepkinin gücünü parasal bir ölçeğe çevirerek dolar ödüllerinde büyük bir fark yaratır. İki senaryoyu birlikte görenlerin neredeyse tamamı dokunaklılığın meşru bir ölçüt olmadığını kabul eder; ne yazık ki bu ilke yalnızca iki senaryo birlikte görüldüğünde devreye girer. Oysa hayatı normalde denekler arası modda yaşarız: fikrimizi değiştirebilecek karşıt alternatifler ortada yoktur ve WYSIATI geçerlidir. Bu yüzden ahlak üzerine düşünürken benimsediğimiz ilkeler duygusal tepkilerimizi yönetmeyebilir ve farklı durumlarda akla gelen ahlaki sezgiler birbiriyle tutarlı değildir.",
+   "noktalar": [
+    "Miller ve McFarland: denekler arası, tek senaryo",
+    "Nadir gidilen markette vurulana çok daha yüksek tazminat",
+    "Dokunaklılık: “keşke…” karşı-olgusu",
+    "İkame + yoğunluk eşleştirme: duygu → dolar",
+    "Hayat çoğunlukla denekler arası moddadır (WYSIATI)"
+   ]
+  },
+  {
+   "baslik": "Lichtenstein ve Slovic: seçim ile fiyat arasında tercih dönüşü",
+   "metin": "Tekli ve ortak değerlendirme arasındaki tutarsızlık, geniş bir yargı ve seçim dönüşleri ailesine aittir; ilk tercih dönüşleri 1970'lerin başında keşfedildi. Ekonomistlerin dikkatini çeken dönüşler, Amos'la aynı dönemde Michigan Üniversitesi'nde lisansüstü eğitim alan iki psikolog Sarah Lichtenstein ve Paul Slovic tarafından bildirildi. 36 dilimli bir rulette oynanacak iki bahis düşünün. Bahis A: 11/36 olasılıkla 160 dolar kazanmak, 25/36 olasılıkla 15 dolar kaybetmek. Bahis B: 35/36 olasılıkla 40 dolar kazanmak, 1/36 olasılıkla 10 dolar kaybetmek. İkisi arasında seçim yapılınca güvenlik ağır basar ve B açıkça daha popülerdir. Şimdi her bahsi ayrı ayrı düşünün: ona sahip olsaydınız en düşük kaça satardınız? Bu görevde kazanılabilecek ödül belirgin hâle gelir ve değerlendirme o değere çapalanır; sonuçta A'nın satış fiyatı B'ninkinden yüksek çıkar. İnsanlar B'yi seçer ama tek başına sahip olduklarında A'ya daha yüksek değer biçer: bu bir tercih dönüşüdür (preference reversal).",
+   "noktalar": [
+    "Bahis A: 11/36 → +160 $, 25/36 → −15 $",
+    "Bahis B: 35/36 → +40 $, 1/36 → −10 $",
+    "Seçimde B (güvenli) kazanır",
+    "Satış fiyatında A yüksek çıkar: ödüle çapalanma",
+    "Tercih dönüşü: seçilen ile yüksek fiyat biçilen farklı"
+   ]
+  },
+  {
+   "baslik": "Dönüşün mantığı ve 1968 röportajı",
+   "metin": "Hırsızlık senaryolarında olduğu gibi, tercih dönüşü ortak değerlendirmenin dikkati tekli değerlendirmede daha az belirgin olan bir yöne çekmesinden kaynaklanır: burada bu yön, A bahsinin B'den çok daha az güvenli olmasıdır. Tekli değerlendirmede farkı yaratan özellikler (mağdurun “yanlış” markette olmasının dokunaklılığı, ödüle çapalanma) seçenekler birlikte değerlendirildiğinde bastırılır ya da önemsizleşir. Sistem 1'in duygusal tepkileri tekli değerlendirmeyi belirlemeye çok daha yatkındır; ortak değerlendirmedeki karşılaştırma ise her zaman daha dikkatli ve çaba isteyen, Sistem 2'yi çağıran bir değerlendirmedir. Tercih dönüşü denekler içi bir deneyle de doğrulanabilir: katılımcılar uzun bir listenin parçası olarak iki bahse de fiyat biçer ve aralarında seçim de yapar. Katılımcılar tutarsızlığın farkında değildir ve yüzleştirildiklerinde tepkileri eğlenceli olabilir. Sarah Lichtenstein'ın 1968'de bir katılımcıyla yaptığı röportaj alanın klasiğidir: şaşkın katılımcı bir bahsi diğerine tercih ediyor, sonra az önce seçtiğini az önce reddettiğiyle değiştirmek için para ödemeye razı oluyor ve bu döngüyü tekrar tekrar yaşıyor.",
+   "noktalar": [
+    "Ortak değerlendirme güvenlik farkını belirgin kılar",
+    "Tekli değerlendirmede ödüle çapalanma ve dokunaklılık baskın",
+    "Sistem 1 tekli, Sistem 2 ortak değerlendirmeye hâkim",
+    "Denekler içi deneyde de dönüş görülür",
+    "1968 röportajı: katılımcı döngüye girip tekrar tekrar para ödüyor"
+   ]
+  },
+  {
+   "baslik": "Ekonomiye meydan okuma: Grether ve Plott",
+   "metin": "Rasyonel Econ'lar tercih dönüşlerine kapılmazdı; bu yüzden olgu rasyonel ajan modeline ve onun üzerine kurulan ekonomi kuramına bir meydan okumaydı. Meydan okuma görmezden gelinebilirdi ama gelinmedi. Birkaç yıl sonra saygın iki ekonomist David Grether ve Charles Plott, prestijli American Economic Review'da kendi çalışmalarını yayımladı; bu muhtemelen deneysel psikologların ekonomistlerin dikkatini çeken ilk bulgusuydu. Makalenin girişi alışılmadık derecede dramatikti: psikolojideki verilerin tercih kuramıyla basitçe tutarsız olduğunu ve bu çalışmanın psikologların işini ekonomiye uygulandığı hâliyle “itibarsızlaştırmak” için tasarlandığını açıkça söylüyorlardı. Grether ve Plott özgün bulguları açıklayabilecek on üç kuram sıraladı ve her birini dikkatle tasarlanmış deneylerle sınadı. Hipotezlerden biri, psikologların küçümseyici bulduğu, sonuçların deneyi psikologların yapmasından kaynaklandığıydı! Sonunda tek bir hipotez ayakta kaldı: psikologlar haklıydı. Grether ve Plott, bunun standart tercih kuramı açısından en tatmin edici olmayan hipotez olduğunu, çünkü bireysel seçimin seçimin yapıldığı bağlama bağlı olmasına izin verdiğini kabul etti; bu, tutarlılık doktrininin açık bir ihlaliydi. Kahneman'a göre bu sonuç ekonomistler arasında büyük bir iç sorgulama yaratmadı, çünkü kuramsal inançlar sağlamdır ve yerleşik kuramların sorgulanması için tek bir utandırıcı bulgudan çok daha fazlası gerekir; yine de rapor ekonomistlerin psikolojik araştırmayı ciddiye alma isteğini artırdı ve disiplinler arası konuşmayı büyük ölçüde ilerletti.",
+   "noktalar": [
+    "Tercih dönüşü rasyonel ajan modeline meydan okuma",
+    "Grether ve Plott, American Economic Review",
+    "13 alternatif açıklama sınandı",
+    "Küçümseyici hipotez: deneyi psikologlar yaptı",
+    "Kalan tek hipotez: psikologlar haklı; seçim bağlama bağlı",
+    "Etkisi: inançlar az değişti ama disiplinler arası diyalog arttı"
+   ]
+  },
+  {
+   "baslik": "Kategoriler ve normlar: John, Jim, elma ve biftek",
+   "metin": "“John ne kadar uzun?” John 1,52 m (5 ft) ise cevap yaşına bağlıdır: 6 yaşındaysa çok uzun, 16 yaşındaysa çok kısadır. Sistem 1 ilgili normu otomatik olarak getirir ve uzunluk ölçeğinin anlamı kendiliğinden ayarlanır. Kategoriler arası yoğunluk eşleştirme de yapabilirsiniz: “John'un boyuna denk gelen bir restoran yemeği ne kadar pahalıdır?” sorusunun cevabı da yaşına bağlıdır. Ama John 6 yaşında ve 5 ft, Jim 16 yaşında ve 5 ft 1 inç olduğunda tekli değerlendirmede herkes John'un çok uzun, Jim'in değil olduğunu söyler; “John Jim kadar uzun mu?” diye doğrudan sorulunca ise hayır dersiniz. Burada şaşırtıcı bir şey yoktur, ama nesnelerin kendi karşılaştırma bağlamlarını çağırması ciddi konularda tutarsız seçimlere yol açabilir. Kahneman, tekli ve ortak değerlendirmelerin her zaman tutarsız ya da yargıların tamamen kaotik olduğu izlenimine kapılmamamızı ister: dünyamız norm sahibi olduğumuz kategorilere ayrılmıştır ve yargılar kategori içinde tutarlı, farklı kategorilerdeki nesneler arasında ise potansiyel olarak tutarsızdır. Elma mı şeftali mi, biftek mi güveç mi sorularına hemen cevap verirsiniz ve tekli değerlendirmede de aynı sıralamayı elde ederdiniz; ama elma ile biftek için kararlı bir cevap yoktur, çünkü doğal ikameler değildir ve aynı ihtiyacı karşılamazlar.",
+   "noktalar": [
+    "Norm otomatik gelir: 6 yaşında 5 ft çok uzun, 16 yaşında çok kısa",
+    "Tekli değerlendirmede John uzun, Jim değil; doğrudan kıyasta John daha kısa",
+    "Yargılar kategori içinde tutarlı",
+    "Farklı kategoriler arasında tutarsızlık olası",
+    "Elma–şeftali kararlı; elma–biftek kararsız (aynı ihtiyacı karşılamaz)"
+   ]
+  },
+  {
+   "baslik": "Yunuslar ve tarım işçileri",
+   "metin": "Genelde güvendiğiniz bir kuruluştan bağış isteyen bir e-posta aldığınızı düşünün: pek çok üreme alanında yunuslar kirlilikle tehdit altında ve nüfusun azalması bekleniyor; kirlenmemiş üreme alanları sağlamak için özel bağışlarla bir fon kurulmuş. Farkında olsanız da olmasanız da akla benzer davalar, özellikle nesli tükenmekte olan türleri koruma projeleri gelir. İYİ–KÖTÜ boyutunda değerlendirme Sistem 1'in otomatik bir işlemidir; yunus, kendiliğinden kıyaslandığı türler arasında (gelincik, salyangoz, sazan) çok sevimli ve üst sıradadır. Sorulan aslında dolar değeridir; zor olan bu soru, ikame ve yoğunluk eşleştirmeyle çözülür: yunusları sevdiğiniz için kurtarmanın iyi bir amaç olduğunu hissedersiniz ve beğeninizin yoğunluğunu, çevre davalarına bağış ölçeğinize (çok büyük, büyük, makul, küçük) çevirirsiniz. Başka bir gün farklı bir çağrı gelir: güneşe saatlerce maruz kalan tarım işçilerinde cilt kanseri oranı genel nüfustan yüksek; sık sağlık kontrolleri riski azaltabilir ve bunun için bir fon kurulacak. Bunu otomatik olarak halk sağlığı kategorisine koyarsanız, tarım işçilerindeki cilt kanseri o kategoride pek üst sıralarda yer almaz (yunusların türler arasındaki sırasından neredeyse kesinlikle daha aşağıda) ve daha küçük bir bağış çıkar. Deneylerde tekli değerlendirmede yunuslar tarım işçilerinden biraz daha fazla bağış aldı. Ortak değerlendirmede ise tekli değerlendirmede fark edilmeyen ama görülünce belirleyici sayılan bir özellik öne çıkar: çiftçiler insandır, yunuslar değil. İnsanlar ortak değerlendirmede tarım işçilerini açıkça tercih eder ve onlara çok daha fazla katkıda bulunmaya isteklidir.",
+   "noktalar": [
+    "Yunus türler kategorisinde üst sırada → yüksek yoğunluk",
+    "Tarım işçisi cilt kanseri halk sağlığı kategorisinde alt sırada",
+    "Tekli değerlendirmede yunuslar biraz daha fazla bağış aldı",
+    "Ortak değerlendirmede “insan mı hayvan mı” özelliği belirginleşir",
+    "Ortak değerlendirmede tarım işçileri açıkça tercih edildi"
+   ]
+  },
+  {
+   "baslik": "Hsee'nin sözlükleri ve değerlendirilebilirlik hipotezi (evaluability hypothesis)",
+   "metin": "Chicago Üniversitesi'nden Christopher Hsee birçok tercih dönüşü örneğinden birini ikinci el müzik sözlükleriyle verir. Sözlük A: basım yılı 1993, 10.000 madde, yeni gibi. Sözlük B: basım yılı 1993, 20.000 madde, kapağı yırtık, geri kalanı yeni gibi. Sözlükler tekli değerlendirmede sunulduğunda A'ya daha yüksek değer biçilir; ortak değerlendirmede ise tercih elbette değişir. Sonuç, Hsee'nin değerlendirilebilirlik hipotezini gösterir: madde sayısı tekli değerlendirmede hiç ağırlık almaz, çünkü sayılar tek başına “değerlendirilebilir” değildir; 10.000 madde çok mu az mı bilemezsiniz. Ortak değerlendirmede ise B'nin bu özellikte üstün olduğu hemen görülür ve madde sayısının kapağın durumundan çok daha önemli olduğu da anlaşılır. Kitaptaki konuşma cümlesi aynı fikri günlük bir örnekle anlatır: klimaların BTU değerleri, modellerin ne kadar farklılaştığını görene kadar hiçbir şey ifade etmiyordu; ortak değerlendirme şarttı.",
+   "noktalar": [
+    "A: 10.000 madde, yeni gibi; B: 20.000 madde, kapak yırtık",
+    "Tekli değerlendirmede A, ortak değerlendirmede B tercih edilir",
+    "Tek başına sayı “değerlendirilebilir” değildir",
+    "Ortak değerlendirmede madde sayısının önemi görünür",
+    "BTU örneği: karşılaştırma görünce anlam kazanır"
+   ]
+  },
+  {
+   "baslik": "Adaletsiz tersine dönüşler: yanan çocuk ve dolandırılan banka",
+   "metin": "Kahneman, adalet yönetiminin birkaç alanda öngörülebilir tutarsızlıkla “enfekte” olduğuna inanmak için iyi nedenler olduğunu söyler; kanıtlar kısmen sahte jüri deneylerinden, kısmen yasa, düzenleme ve dava örüntülerinden gelir. Bir deneyde Teksas jüri listelerinden seçilen sahte jüri üyelerinden birkaç hukuk davasında cezai tazminat belirlemeleri istendi. Davalar çiftler hâlinde geldi: biri fiziksel yaralanma, diğeri finansal kayıp. Dava 1: kibritle oynayan bir çocuğun pijaması tutuşmuş ve orta derecede yanmış; üretici pijamayı yeterince yanmaz yapmamış. Dava 2: bir bankanın vicdansız işlemleri başka bir bankaya 10 milyon dolar zarar ettirmiş. Katılımcıların yarısı önce dava 1'i tekli değerlendirip sonra ikisini ortak değerlendirdi; diğer yarısı için sıra tersti. Tekli değerlendirmede jüri, muhtemelen finansal kaybın büyüklüğü yüksek bir çapa sağladığı için, dolandırılan bankaya yanan çocuktan daha yüksek tazminat verdi. Davalar birlikte değerlendirildiğinde ise bireysel mağdura sempati çapalama etkisine baskın geldi ve jüri çocuğun tazminatını bankanınkini geçecek kadar artırdı. Birkaç dava çiftinin ortalamasında kişisel yaralanma mağdurlarına verilen tazminat ortak değerlendirmede tekli değerlendirmedekinin iki katından fazlaydı; bankaya verilen tutar ise kayba çapalı kaldı.",
+   "noktalar": [
+    "Teksas'tan sahte jüriler, çift davalar",
+    "Tekli değerlendirmede banka (10 milyon $ çapası) daha çok aldı",
+    "Ortak değerlendirmede çocuğun tazminatı bankayı geçti",
+    "Kişisel yaralanma tazminatı ortak değerlendirmede 2 katından fazla",
+    "Banka tazminatı kayba çapalı kaldı"
+   ]
+  },
+  {
+   "baslik": "Geniş çerçevenin değeri ve satıcıya dikkat",
+   "metin": "Kahneman'a göre rasyonelliğe genellikle daha geniş ve kapsamlı çerçeveler hizmet eder ve ortak değerlendirme tekli değerlendirmeden açıkça daha geniştir. Ama gördüklerinizi kontrol eden birinin sizin ne seçeceğinizde çıkarı varsa ortak değerlendirmeye karşı temkinli olmalısınız: satıcılar, müşterinin bir ürünü gördüğü bağlamı manipüle etmenin tercihleri derinden etkileyebileceğini çabuk öğrenir. Bu tür kasıtlı manipülasyonlar dışında, zorunlu olarak Sistem 2'yi içeren karşılaştırmalı yargının, çoğu zaman Sistem 1'in duygusal tepkilerinin yoğunluğunu yansıtan tekli değerlendirmelerden daha istikrarlı olduğu varsayılır. Düşünülmüş yargılar almak isteyen bir kurumun, yargıçlara tek tek davaları değerlendirmeleri için geniş bir bağlam sunmasını beklersiniz. Yazar, Cass Sunstein'dan cezai tazminat belirleyecek jüri üyelerinin diğer davaları dikkate almasının açıkça yasaklandığını öğrenince şaşırdığını anlatır: hukuk sistemi, psikolojik sağduyunun aksine, tekli değerlendirmeyi kayırır.",
+   "noktalar": [
+    "Rasyonelliğe geniş çerçeve hizmet eder",
+    "Ortak değerlendirme tekliden geniştir",
+    "İstisna: bağlamı kontrol edenin çıkarı varsa (satıcılar)",
+    "Karşılaştırmalı yargı daha istikrarlı kabul edilir",
+    "Jürilerin diğer davaları dikkate alması yasak: sistem tekli değerlendirmeyi kayırır"
+   ]
+  },
+  {
+   "baslik": "Kurumlar arası cezalar: 7.000 dolar ile 25.000 dolar",
+   "metin": "Hukuk sistemindeki tutarsızlığa dair başka bir çalışmada Sunstein, İş Güvenliği ve Sağlığı İdaresi (OSHA) ile Çevre Koruma Ajansı (EPA) gibi farklı ABD devlet kurumlarının verebildiği idari cezaları karşılaştırdı. Vardığı sonuç: kategori içinde cezalar son derece makul görünüyor, en azından daha ciddi zararlar daha ağır cezalandırılıyor. İş güvenliği ihlallerinde en büyük cezalar tekrarlanan ihlallere, sonra hem kasıtlı hem ciddi ihlallere veriliyor; en hafifi ise gerekli kayıt tutma yükümlülüğünü yerine getirmemeye. Ama cezaların büyüklüğü kurumlar arasında, küresel bir adalet kaygısından çok siyaseti ve tarihi yansıtacak şekilde büyük farklılık gösteriyordu. İşçi güvenliğine ilişkin düzenlemelerin “ciddi ihlali” için ceza 7.000 dolarla sınırlıyken, Yabani Kuşları Koruma Yasası'nın ihlali 25.000 dolara kadar cezaya yol açabiliyordu. Cezalar her kurumun kendi cezaları bağlamında makul, birbirleriyle karşılaştırıldığında tuhaftır; bu absürtlüğü ancak iki durumu geniş bir çerçevede birlikte gördüğünüzde fark edersiniz. İdari cezalar sistemi kurum içinde tutarlı, küresel olarak tutarsızdır.",
+   "noktalar": [
+    "Sunstein: OSHA, EPA gibi kurumların cezaları",
+    "Kurum içinde sıralama mantıklı (tekrarlanan > kasıtlı-ciddi > kayıt tutmama)",
+    "İşçi güvenliği “ciddi ihlal” tavanı: 7.000 $",
+    "Yabani Kuşları Koruma Yasası ihlali: 25.000 $'a kadar",
+    "Kurum içinde tutarlı, küresel olarak tutarsız"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir ürünü tek başına değerlendirirken (ör. bir klima, bir ev, bir aday) en az bir alternatifle yan yana koyun; tek başına sayılar anlamsız kalabilir.",
+  "Bir sayı size bir şey ifade etmiyorsa (BTU, madde sayısı, işlem kapasitesi), karşılaştırma görmeden onu kararda sıfır ağırlıkla tartıyor olabilirsiniz.",
+  "Bir hikâye “keşke…” duygusu uyandırıyorsa (dokunaklılık), verdiğiniz para veya puanın bu duyguyla şişmediğini kontrol edin.",
+  "Kendi ahlaki ilkelerinizi ortak değerlendirmede yazın; tek bir vakayla karşılaştığınızda bu ilkeleri kontrol listesi olarak kullanın.",
+  "Bir bahsi veya yatırımı “kaça satardım” diye fiyatlarken ödülün büyüklüğüne çapalanabileceğinizi unutmayın; seçim sorusunu da ayrıca sorun.",
+  "Bir konuşmayı veya performansı kişinin kendi geçmişine göre değil, alternatiflerine göre de değerlendirin (kitaptaki konuşma örneği).",
+  "Farklı kategorilerden seçenekleri (ör. hayvan koruma ile halk sağlığı bağışı) karşılaştırırken yan yana koyduğunuzda öne çıkan özelliğe dikkat edin.",
+  "Bir satıcı ürünleri size belirli bir düzende yan yana gösteriyorsa, bağlamı kendi çıkarına kurmuş olabilir; alternatifleri kendiniz seçin.",
+  "Ekipte bütçe, prim veya ceza kararlarını tek tek değil, tüm vakaları bir tabloda görerek verin; kurum içi tutarsızlıkları ancak böyle görürsünüz.",
+  "Bir rakamın ilk duyduğunuzda büyük göründüğünü fark ederseniz (10 milyon $ gibi), bunun bir çapa olup olmadığını sorun.",
+  "Duygusal tepkinizi tek bir vakada değil, benzer vakalar arasında karşılaştırarak sınayın; tekli değerlendirme Sistem 1'e aittir.",
+  "Kitaptaki cümleyi hatırlayın: çerçeveyi genişlettiğinizde çoğu zaman daha makul kararlara ulaşırsınız."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir ofis için iki projeksiyon cihazı arasında seçim yapıyorsunuz. İlk mağazada sadece A modelini gördünüz: “3.000 lümen” yazıyor ve kutusu kusursuz. Başka bir mağazada B modeli var: “6.000 lümen”, kutusu ezik ama cihaz sağlam.",
+   "soru": "Hsee'nin değerlendirilebilirlik hipotezine göre ne olması beklenir?",
+   "secenekler": [
+    "Lümen değeri tek başına da anlamlı olduğu için iki durumda da hep B seçilir",
+    "Tek başına kutu öne çıkar; yan yana görülünce lümen belirleyici olur",
+    "Yan yana görüldüğünde kutunun durumu çok daha önemli hâle gelir",
+    "Fiyat bilgisi verilmediği için iki durumda da hiçbir tercih oluşmaz"
+   ],
+   "aciklama": "Sözlük örneğindeki gibi: sayılar tek başına değerlendirilebilir değildir; ortak değerlendirmede asıl önemli özellik (lümen, madde sayısı) belirginleşir."
+  },
+  {
+   "durum": "Bir sigorta şirketinde hasar uzmanısınız. Önünüzde tek bir dosya var: müşteri, normalde kullanmadığı bir yoldan gittiği gün kaza yapmış. Hikâye sizi çok etkiliyor ve tazminatı yüksek tutmak istiyorsunuz.",
+   "soru": "Kitaba göre bu durumda en uygun düzeltme nedir?",
+   "secenekler": [
+    "Müşterinin genel karakterine ve geçmişine göre tazminatı ayarlamak",
+    "Hikâyenin duygusal etkisini tazminat tutarına olduğu gibi yansıtmak",
+    "Kararı tamamen sezgiye bırakıp dosyayı olabildiğince hızlı kapatmak",
+    "Dosyayı her zamanki yolda olmuş benzer bir kazayla yan yana düşünmek"
+   ],
+   "aciklama": "Dokunaklılık (“keşke her zamanki yolu kullansaydı”) tekli değerlendirmede tazminatı şişirir; ortak değerlendirme bu ölçütün meşru olmadığını gösterir."
+  },
+  {
+   "durum": "Bir yatırımcıya iki yapılandırılmış not sunuluyor. Not A düşük olasılıkla çok yüksek getiri, Not B yüksek olasılıkla mütevazı getiri vaat ediyor. Yan yana bakınca B'yi seçiyor; ertesi gün ona sadece A'yı kaça satacağını soruyorlar ve yüksek bir fiyat söylüyor.",
+   "soru": "Bu durum kitaptaki hangi olgunun örneğidir?",
+   "secenekler": [
+    "Batık maliyet yanılgısı",
+    "Bağış etkisi",
+    "Tercih dönüşü",
+    "Elden çıkarma etkisi"
+   ],
+   "aciklama": "Lichtenstein–Slovic bahisleri: seçimde güvenli bahis kazanır, tek başına fiyatlamada ödüle çapalanma nedeniyle riskli bahse yüksek değer biçilir."
+  },
+  {
+   "durum": "Bir arkadaşınız bir CEO'nun yıllık toplantı konuşmasını “mükemmeldi” diye övüyor. Gerekçesi: CEO'nun önceki yıllardaki konuşmalarından çok daha iyiydi.",
+   "soru": "Kitaptaki konuşma cümlesine göre en yerinde itiraz hangisidir?",
+   "secenekler": [
+    "“Konuşmalar hep aynı normla ölçülmeli, yani CEO'nun kendi geçmişiyle.”",
+    "“Önceki konuşmalar unutulmalı, yalnızca bu yılınkine bakılmalı.”",
+    "“Kendi geçmişine göre iyi; diğer konuşmacılara göre yine zayıf.”",
+    "“Bir konuşmanın iyi olup olmadığı ölçülemez, tamamen zevk meselesi.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Bunu onun diğer konuşmalarıyla kıyasladığın için olağanüstü diyorsun. Başkalarıyla kıyaslayınca yine de zayıftı.” Norm seçimi yargıyı değiştirir."
+  },
+  {
+   "durum": "Bir vakıfın yönetim kurulu bağış bütçesini dağıtıyor. Başvurular her toplantıda tek tek ve ayrı ayrı görüşülüyor; yıl sonunda sevimli bir hayvan projesine, çocuk sağlığı projesinden daha çok para verildiği fark ediliyor.",
+   "soru": "Kitaba göre bu sonucun en olası açıklaması nedir?",
+   "secenekler": [
+    "Kurul üyelerinin hayvanları insanlardan bilinçli olarak üstün tutması",
+    "Her proje tek başına, kendi kategorisindeki sırasına göre fiyatlandı",
+    "Çocuk sağlığı projelerinin genel olarak daha az etkili olması",
+    "Hayvan projelerinin bütçe olarak çok daha düşük maliyetli olması"
+   ],
+   "aciklama": "Yunus–tarım işçisi örneği: tekli değerlendirmede yunus türler arasında, tarım işçisi sağlık sorunları arasında sıralanır; “insan mı hayvan mı” özelliği ancak ortak değerlendirmede belirginleşir."
+  },
+  {
+   "durum": "Bir otomobil bayisi size önce çok pahalı ve donanımsız bir model, ardından biraz daha ucuz ama zengin donanımlı asıl satmak istediği modeli gösteriyor.",
+   "soru": "Kitaba göre bu durumda ortak değerlendirme konusunda ne akılda tutulmalı?",
+   "secenekler": [
+    "Ortak değerlendirme her durumda tekli değerlendirmeden daha güvenilirdir",
+    "Satıcının gösterdiği karşılaştırmalar her zaman tarafsız ve dürüsttür",
+    "Bağlamı kuranın çıkarı varsa yan yana karşılaştırmaya temkinli bakılmalı",
+    "Yan yana görmek Sistem 1'i devreye soktuğu için hep yanıltıcı olur"
+   ],
+   "aciklama": "Kahneman, gördüklerinizi kontrol eden kişinin seçiminizde çıkarı varsa ortak değerlendirmeye karşı temkinli olmayı öğütler; satıcılar bağlamı manipüle etmeyi çabuk öğrenir."
+  },
+  {
+   "durum": "Şirketinizde farklı departmanlar kendi disiplin cezası tablolarını yazmış. Bir departmanda geç rapor teslimi, başka bir departmanda iş güvenliği ihlalinden daha ağır cezalandırılıyor.",
+   "soru": "Kitaptaki Sunstein analizine göre bu durumun adı ve çözümü nedir?",
+   "secenekler": [
+    "Departman içinde tutarlı, küresel olarak tutarsız; tabloları birlikte görmek",
+    "Departman içinde tutarsızlık var; her departmanı ayrı ayrı denetlemek gerekir",
+    "Ortada tam bir tutarlılık var; hiçbir değişikliğe gerek yok, böyle kalmalı",
+    "Tekli değerlendirme üstündür; departmanları ayrı tutmayı sürdürmek gerekir"
+   ],
+   "aciklama": "OSHA'nın 7.000 $ tavanı ile Yabani Kuşları Koruma Yasası'nın 25.000 $ cezası gibi: kurum içinde makul, karşılaştırıldığında absürt; absürtlük ancak geniş çerçevede görünür."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Mağdur tazminatı senaryolarını ortak değerlendirmede görenlerin neredeyse tamamı ne düşünür?",
+   "secenekler": [
+    "Nadir gidilen markette vurulan daha çok almalı",
+    "Her zamanki markette vurulan daha çok almalı",
+    "Tazminat iki durumda da aynı olmalı",
+    "Tazminat marketin sigortasına göre belirlenmeli"
+   ],
+   "aciklama": "Tazminat sakat bırakan yara içindir; yerin önemi yoktur. Bu, ortak değerlendirmede Sistem 2'nin uyguladığı bir kuraldır."
+  },
+  {
+   "soru": "Mağdur senaryolarını tasarlayan psikologlar kimlerdir?",
+   "secenekler": [
+    "Dale Miller ve Cathy McFarland",
+    "Sarah Lichtenstein ve Paul Slovic",
+    "David Grether ve Charles Plott",
+    "Richard Larrick ve Jack Soll"
+   ],
+   "aciklama": "Miller ve McFarland senaryoları denekler arası deneyde tekli değerlendirmeyle sundu."
+  },
+  {
+   "soru": "Tekli değerlendirmede nadiren gidilen markette vurulan mağdura daha çok tazminat verilmesinin duygusal nedeni nedir?",
+   "secenekler": [
+    "Kayıptan kaçınma eğilimi",
+    "Dokunaklılık (poignancy)",
+    "Bağış etkisi (endowment)",
+    "Payda ihmali (denominator)"
+   ],
+   "aciklama": "Pişmanlığın yakın akrabası olan dokunaklılık, “keşke her zamanki marketine gitseydi” karşı-olgusuyla tetiklenir."
+  },
+  {
+   "soru": "Duygusal tepkinin dolar tutarına çevrilmesinde hangi Sistem 1 mekanizmaları rol oynar?",
+   "secenekler": [
+    "Çapalama ve geri görüş",
+    "Çerçeveleme ve kayıptan kaçınma",
+    "Taban oranı ve regresyon",
+    "İkame ve yoğunluk eşleştirme"
+   ],
+   "aciklama": "İkame ve yoğunluk eşleştirme hikâyeye tepkinin gücünü parasal ölçeğe çevirir."
+  },
+  {
+   "soru": "Kahneman'a göre hayatı genellikle hangi modda yaşarız?",
+   "secenekler": [
+    "Denekler içi, alternatifler hep yan yanayken",
+    "Denekler arası, karşıt alternatifler yokken",
+    "Ortak değerlendirme modunda, kıyaslayarak",
+    "Sürekli Sistem 2'nin sıkı denetimi altında"
+   ],
+   "aciklama": "Hayat genellikle denekler arası moddadır: fikrimizi değiştirebilecek alternatifler ortada yoktur ve WYSIATI geçerlidir."
+  },
+  {
+   "soru": "Lichtenstein–Slovic deneyindeki Bahis A nasıldı?",
+   "secenekler": [
+    "35/36 olasılıkla 40 $ kazanç, 1/36 olasılıkla 10 $ kayıp",
+    "25/36 olasılıkla 160 $ kazanç, 11/36 olasılıkla 15 $ kayıp",
+    "1/36 olasılıkla 40 $ kazanç, 35/36 olasılıkla 10 $ kayıp",
+    "11/36 olasılıkla 160 $ kazanç, 25/36 olasılıkla 15 $ kayıp"
+   ],
+   "aciklama": "Bahis A riskli olandı: 11/36 → +160 $, 25/36 → −15 $. Bahis B güvenliydi: 35/36 → +40 $, 1/36 → −10 $."
+  },
+  {
+   "soru": "Lichtenstein–Slovic deneyinde rulet kaç dilimliydi?",
+   "secenekler": [
+    "12",
+    "24",
+    "36",
+    "100"
+   ],
+   "aciklama": "Bahisler 36 dilimli bir rulette oynanıyordu; olasılıklar da 36'lık kesirlerle verildi."
+  },
+  {
+   "soru": "Bahislere satış fiyatı biçilirken A'nın neden daha değerli bulunduğu düşünülür?",
+   "secenekler": [
+    "Güvenlik özelliği bu görevde daha belirgin hâle geldiği için",
+    "Değer, kazanılabilecek ödüle çapalandığı için",
+    "Kaybetme olasılığı B'ye göre daha düşük olduğu için",
+    "Katılımcılar beklenen değeri dikkatle hesapladığı için"
+   ],
+   "aciklama": "Fiyatlama görevinde ödül belirginleşir ve değer o rakama çapalanır; seçimde ise A'nın güvensizliği öne çıkar."
+  },
+  {
+   "soru": "Sarah Lichtenstein'ın 1968 röportajında katılımcı ne yapıyordu?",
+   "secenekler": [
+    "Tutarsızlığını fark edip deneycinin önünde hemen düzeltiyordu",
+    "Bahisleri oynamayı ve fiyat biçmeyi tamamen reddediyordu",
+    "Seçtiğini reddettiğiyle değiştirmek için tekrar tekrar para ödüyordu",
+    "Deneycinin olasılıklarda hesap hatası yaptığını kanıtlıyordu"
+   ],
+   "aciklama": "Şaşkın katılımcı bir bahsi seçip sonra onu reddettiğiyle değiştirmek için para ödüyor ve döngüyü tekrarlıyordu."
+  },
+  {
+   "soru": "Grether ve Plott makalelerini hangi dergide yayımladı?",
+   "secenekler": [
+    "Science dergisi (Amerika)",
+    "Psychological Review dergisi",
+    "Journal of Finance dergisi",
+    "American Economic Review"
+   ],
+   "aciklama": "Prestijli American Economic Review'da; bu muhtemelen deneysel psikolojinin ekonomistlerin dikkatini çeken ilk bulgusuydu."
+  },
+  {
+   "soru": "Grether ve Plott özgün bulguyu açıklayabilecek kaç kuramı sınadı?",
+   "secenekler": [
+    "Üç",
+    "Yedi",
+    "On üç",
+    "Kırk iki"
+   ],
+   "aciklama": "On üç kuram sıraladılar; sonunda yalnızca “psikologlar haklı” hipotezi ayakta kaldı."
+  },
+  {
+   "soru": "Grether ve Plott'a göre ayakta kalan hipotez neden standart tercih kuramı açısından en tatminsiz olanıydı?",
+   "secenekler": [
+    "Bireysel seçimin bağlama bağlı olmasına izin verdiği için",
+    "Deneyin psikologlar tarafından yapıldığını gösterdiği için",
+    "Katılımcıların para ödülünü önemsemediğini gösterdiği için",
+    "Rulet olasılıklarının yanlış hesaplandığını gösterdiği için"
+   ],
+   "aciklama": "Seçimin bağlama bağlı olması tutarlılık doktrininin açık bir ihlalidir."
+  },
+  {
+   "soru": "John 6 yaşında ve 5 ft, Jim 16 yaşında ve 5 ft 1 inç ise doğrudan “John Jim kadar uzun mu?” sorusuna cevap nedir?",
+   "secenekler": [
+    "Evet, John daha uzundur",
+    "Hayır, John Jim kadar uzun değildir",
+    "Yaşlara göre değiştiği için cevap verilemez",
+    "İkisi tam olarak aynı boydadır"
+   ],
+   "aciklama": "Tekli değerlendirmede John çok uzun, Jim değil; ama doğrudan karşılaştırmada John daha kısadır."
+  },
+  {
+   "soru": "Kahneman'a göre yargılar ne zaman tutarlı olur?",
+   "secenekler": [
+    "Her zaman, nesnelerin kategorisi fark etmeksizin",
+    "Yalnızca para ve fiyat söz konusu olduğunda",
+    "Aynı kategori içinde karşılaştırıldıklarında",
+    "Yalnızca Sistem 1 tek başına karar verdiğinde"
+   ],
+   "aciklama": "Yargılar ve tercihler kategori içinde tutarlıdır; farklı kategorilerden nesneler arasında tutarsız olabilir."
+  },
+  {
+   "soru": "Elma ile biftek arasında kararlı bir tercih olmamasının nedeni nedir?",
+   "secenekler": [
+    "İkisinin piyasa fiyatlarının birbirinden çok farklı olması",
+    "Doğal ikame olmamaları, aynı ihtiyacı karşılamamaları",
+    "İkisinin de aynı yiyecek kategorisine ait olması",
+    "İnsanların ikisini de hemen hemen eşit derecede sevmesi"
+   ],
+   "aciklama": "Elma ve şeftali aynı normla kıyaslanır; elma ve biftek ise farklı ihtiyaçlara hizmet eder."
+  },
+  {
+   "soru": "Yunus bağış çağrısında dolar değeri nasıl üretilir?",
+   "secenekler": [
+    "Yunus nüfusunun büyüklüğü dikkatle hesaplanarak",
+    "Benzer fonların geçmiş bütçeleri araştırılarak",
+    "Beğeninin yoğunluğu bağış ölçeğine çevrilerek",
+    "Bir çevre uzmanının önerdiği tutar kabul edilerek"
+   ],
+   "aciklama": "Zor dolar sorusu, yunusları sevme yoğunluğunun çevre bağışları ölçeğine çevrilmesiyle (ikame + yoğunluk eşleştirme) çözülür."
+  },
+  {
+   "soru": "Ortak değerlendirmede yunuslar ile tarım işçileri arasındaki tercihi değiştiren özellik nedir?",
+   "secenekler": [
+    "Tarım işçilerinin insan olması",
+    "Yunusların daha sevimli olması",
+    "Cilt kanserinin tedavi edilebilir olması",
+    "Fonların farklı kuruluşlara ait olması"
+   ],
+   "aciklama": "“İnsan mı hayvan mı” özelliği yalnızca ikisi birlikte görülünce belirginleşir; tekli değerlendirmede her kategori kendi içinde aynı özelliği paylaşır."
+  },
+  {
+   "soru": "Hsee'nin sözlük örneğinde tekli değerlendirmede hangi sözlüğe daha yüksek değer biçilir?",
+   "secenekler": [
+    "20.000 maddelik, kapağı yırtık B",
+    "10.000 maddelik, yeni gibi A",
+    "İkisine eşit değer biçilir",
+    "Basım yılı daha yeni olana"
+   ],
+   "aciklama": "Madde sayısı tek başına değerlendirilebilir olmadığı için tekli değerlendirmede kapak durumu öne çıkar ve A kazanır."
+  },
+  {
+   "soru": "Değerlendirilebilirlik hipotezine göre madde sayısı tekli değerlendirmede neden ağırlık almaz?",
+   "secenekler": [
+    "Sayılar her durumda yanıltıcı ve güvenilmez olduğu için",
+    "İnsanlar ikinci el sözlükleri genelde önemsemediği için",
+    "Kapak durumu her zaman içerikten daha önemli olduğu için",
+    "Tek başına sayının iyi mi kötü mü olduğu anlaşılmadığı için"
+   ],
+   "aciklama": "10.000 madde tek başına çok mu az mı bilinemez; ortak değerlendirmede ise farkı ve önemi hemen görülür."
+  },
+  {
+   "soru": "Teksas sahte jüri deneyinde tekli değerlendirmede bankaya daha yüksek tazminat verilmesinin nedeni neydi?",
+   "secenekler": [
+    "10 milyon dolarlık kaybın yüksek bir çapa sağlaması",
+    "Jüri üyelerinin bankacılara özel bir sempati duyması",
+    "Çocuğun yanığının önemsenmeyecek kadar hafif olması",
+    "Yasanın finansal kayıplara açıkça öncelik tanıması"
+   ],
+   "aciklama": "Finansal kaybın büyüklüğü yüksek bir çapa sağladı; ortak değerlendirmede ise çocuğa sempati çapaya baskın geldi."
+  },
+  {
+   "soru": "Birkaç dava çiftinin ortalamasında kişisel yaralanma mağdurlarına verilen tazminat ortak değerlendirmede nasıl değişti?",
+   "secenekler": [
+    "Yaklaşık yarı yarıya azaldı",
+    "Hiç değişmedi, aynı kaldı",
+    "Yalnızca yaklaşık %10 arttı",
+    "İki katından fazlasına çıktı"
+   ],
+   "aciklama": "Ortak değerlendirmede kişisel yaralanma tazminatları tekli değerlendirmedekinin iki katından fazlaydı."
+  },
+  {
+   "soru": "Kahneman, Cass Sunstein'dan jürilerle ilgili ne öğrenince şaşırdı?",
+   "secenekler": [
+    "Jürilerin tazminatı sistematik olarak hep fazla verdiğini",
+    "Jürilerin diğer davaları dikkate almasının yasak olduğunu",
+    "Jürilerin uzman tanıkları hiçbir zaman dinlemediğini",
+    "Jürilerin kararlarını ayrıntılı yazılı gerekçelendirdiğini"
+   ],
+   "aciklama": "Hukuk sistemi psikolojik sağduyunun aksine tekli değerlendirmeyi kayırır."
+  },
+  {
+   "soru": "Sunstein'ın analizinde işçi güvenliğinde “ciddi ihlal” için ceza tavanı ile Yabani Kuşları Koruma Yasası ihlali cezası nedir?",
+   "secenekler": [
+    "25.000 $ ve 7.000 $",
+    "7.000 $ ve 25.000 $",
+    "70.000 $ ve 2.500 $",
+    "7.000 $ ve 7.000 $ (eşit)"
+   ],
+   "aciklama": "İşçi güvenliği ciddi ihlal tavanı 7.000 $, Yabani Kuşları Koruma Yasası ihlali 25.000 $'a kadar."
+  },
+  {
+   "soru": "Kitaptaki konuşma cümlesine göre BTU değerleri ne zaman anlam kazandı?",
+   "secenekler": [
+    "Satıcı teknik terimi ayrıntılı açıkladığında",
+    "Kullanım kılavuzu baştan sona okunduğunda",
+    "Modellerin ne kadar farklılaştığı görülünce",
+    "İlk yaz elektrik faturası eve geldiğinde"
+   ],
+   "aciklama": "“BTU birimleri, klimaların ne kadar farklı olduğunu görene kadar bana hiçbir şey ifade etmiyordu. Ortak değerlendirme şarttı.”"
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Ortak değerlendirme (joint evaluation)",
+   "arka": "Seçenekleri aynı anda görüp karşılaştırmak; Sistem 2'yi çağırır, kural uygulamayı sağlar."
+  },
+  {
+   "on": "Tekli değerlendirme (single evaluation)",
+   "arka": "Her seçeneği tek başına değerlendirmek; Sistem 1'in duygusal tepkileri ve kategori normları belirleyici olur."
+  },
+  {
+   "on": "Mağdur tazminatı senaryosu",
+   "arka": "Sağ kolunu kaybeden mağdur; her zamanki markette mi, o kapalı olduğu için diğerinde mi vuruldu? Ortakta aynı tazminat, tekli değerlendirmede nadir gidilen markete daha çok."
+  },
+  {
+   "on": "Dokunaklılık (poignancy)",
+   "arka": "Pişmanlığın yakın akrabası, karşı-olgusal bir duygu: “keşke her zamanki marketine gitseydi…”"
+  },
+  {
+   "on": "Denekler arası mod",
+   "arka": "Hayatı genellikle böyle yaşarız: fikrimizi değiştirecek alternatifler ortada değildir (WYSIATI)."
+  },
+  {
+   "on": "Tercih dönüşü (preference reversal)",
+   "arka": "Seçimde B'yi tercih edip tek başına fiyatlamada A'ya daha yüksek değer biçmek."
+  },
+  {
+   "on": "Lichtenstein–Slovic bahisleri",
+   "arka": "36 dilimli rulet. A: 11/36 → +160 $, 25/36 → −15 $. B: 35/36 → +40 $, 1/36 → −10 $."
+  },
+  {
+   "on": "Fiyatlamada çapa",
+   "arka": "Bir bahsin en düşük satış fiyatı belirlenirken kazanılabilecek ödül belirginleşir ve değer ona çapalanır."
+  },
+  {
+   "on": "1968 röportajı",
+   "arka": "Sarah Lichtenstein'ın katılımcısı seçtiği bahsi reddettiğiyle değiştirmek için tekrar tekrar para ödüyordu."
+  },
+  {
+   "on": "Grether ve Plott",
+   "arka": "American Economic Review; 13 açıklamayı sınadılar, hatta “deneyi psikologlar yaptı” hipotezini; kalan tek hipotez: psikologlar haklı."
+  },
+  {
+   "on": "Tutarlılık doktrininin ihlali",
+   "arka": "Bireysel seçimin, seçimin yapıldığı bağlama bağlı olması."
+  },
+  {
+   "on": "John ve Jim",
+   "arka": "John 6 yaşında 5 ft, Jim 16 yaşında 5 ft 1 inç. Tekli: John uzun, Jim değil. Doğrudan kıyas: John daha kısa."
+  },
+  {
+   "on": "Kategori içi tutarlılık",
+   "arka": "Yargılar norm sahibi olduğumuz kategoriler içinde tutarlı; farklı kategoriler arasında tutarsız olabilir (elma–şeftali vs. elma–biftek)."
+  },
+  {
+   "on": "Yunuslar vs. tarım işçileri",
+   "arka": "Tekli: yunuslar biraz daha fazla bağış. Ortak: “insan mı hayvan mı” öne çıkar, tarım işçileri açıkça tercih edilir."
+  },
+  {
+   "on": "Hsee'nin sözlükleri",
+   "arka": "A: 10.000 madde, yeni gibi. B: 20.000 madde, kapak yırtık. Tekli: A; ortak: B."
+  },
+  {
+   "on": "Değerlendirilebilirlik hipotezi (evaluability)",
+   "arka": "Tek başına değerlendirilemeyen özellikler (madde sayısı, BTU) tekli değerlendirmede ağırlık almaz."
+  },
+  {
+   "on": "Yanan çocuk ve banka",
+   "arka": "Teksas sahte jürileri: tekli değerlendirmede 10 milyon $ kaybeden banka daha çok tazminat aldı; ortak değerlendirmede çocuğun tazminatı bankayı geçti."
+  },
+  {
+   "on": "Kişisel yaralanma tazminatı",
+   "arka": "Ortak değerlendirmede tekli değerlendirmedekinin iki katından fazla."
+  },
+  {
+   "on": "Geniş çerçeve ve satıcılar",
+   "arka": "Ortak değerlendirme genelde daha istikrarlıdır; ama bağlamı kontrol edenin çıkarı varsa temkinli olun."
+  },
+  {
+   "on": "Jüri kuralı",
+   "arka": "Cezai tazminat belirleyen jürilerin diğer davaları dikkate alması yasaktır; hukuk tekli değerlendirmeyi kayırır."
+  },
+  {
+   "on": "OSHA ve yabani kuşlar",
+   "arka": "İşçi güvenliği “ciddi ihlal” tavanı 7.000 $; Yabani Kuşları Koruma Yasası ihlali 25.000 $'a kadar. Kurum içinde tutarlı, küresel olarak tutarsız."
+  },
+  {
+   "on": "Speaking of: konuşma",
+   "arka": "“Olağanüstü bir konuşma diyorsun çünkü onun diğer konuşmalarıyla kıyasladın. Başkalarıyla kıyaslayınca yine zayıftı.”"
+  },
+  {
+   "on": "Speaking of: çerçeve",
+   "arka": "“Çerçeveyi genişlettiğinde çoğu zaman daha makul kararlara ulaşırsın.”"
+  },
+  {
+   "on": "Speaking of: tek vaka",
+   "arka": "“Vakaları tek tek gördüğünde büyük ihtimalle Sistem 1'in duygusal tepkisine yönelirsin.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

@@ -1,0 +1,533 @@
+{
+ "id": "ci06",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 2 — Karşılıklılık (Reciprocation)",
+ "baslik": "Ödünün Tatlı Yan Etkileri ve Nasıl “Hayır” Denir",
+ "alt": "Sorumluluk, memnuniyet, gerçek rakip olarak kural ve zihinsel yeniden tanımlama",
+ "ozet": "Reddedil-sonra-geri-çekil tekniğinin kurbanları küsmek bir yana, sözlerini tutuyor ve yeni isteklere bile “evet” diyor; çünkü karşı tarafın ödünü onlara sorumluluk ve memnuniyet hissi veriyor. Bölümün “Nasıl Hayır Denir” kısmı ise asıl rakibin ricacı değil kural olduğunu, toptan reddin neden zararlı olduğunu ve hileyi hile olarak yeniden tanımlamanın kuralı nasıl etkisiz bıraktığını anlatıyor. Modül, bir garanti sözleşmesi satıcısının okur raporuyla bitiyor.",
+ "dersler": [
+  {
+   "baslik": "Kurban küser mi? Beklenen dezavantaj",
+   "metin": "Tekniğin bu kadar etkili olması, önemli bir dezavantajı olabileceğini düşündürür: Kurbanlar köşeye sıkıştırıldıkları için içerleyebilir. Bu iki şekilde görülebilir: Kurban, ricacıya verdiği sözlü onayı yerine getirmemeye karar verebilir; ya da manipülatif ricacıya güvenmeyip bir daha onunla iş yapmamaya karar verebilir. Bunlar sık yaşansaydı, ricacının tekniği kullanmayı ciddi biçimde yeniden düşünmesi gerekirdi. Ama araştırmalar bu tepkilerin teknik kullanıldığında daha sık görülmediğini gösteriyor. Daha da şaşırtıcısı, aslında daha seyrek görülüyor gibi.",
+   "noktalar": [
+    "Beklenen risk 1: kurban sözünü tutmaz",
+    "Beklenen risk 2: kurban ricacıya güvenmez, bir daha iş yapmaz",
+    "Araştırma: bu tepkiler artmıyor",
+    "Şaşırtıcı biçimde daha seyrek görülüyor"
+   ]
+  },
+  {
+   "baslik": "Kanada çalışması: söz verip gelmek",
+   "metin": "Kanada'da yayımlanan bir çalışma, tekniğin kurbanının ikinci isteği yerine getirmek için gerçekten gelip gelmediğine bakıyor. Hedef kişilere bir gün iki saat ücretsiz olarak bir toplum ruh sağlığı merkezinde çalışmaları isteniyor; araştırmacılar hem “evet” deyip demediklerini hem de söz verdikleri gün gelip gelmediklerini kaydediyor. Her zamanki gibi önce büyük isteğin (en az iki yıl boyunca haftada iki saat gönüllü çalışmak) sorulması, küçük isteğe sözlü onayı artırıyor: yüzde 76'ya karşı yüzde 29. Asıl önemli sonuç ise gönüllü olanların gelme oranı: Burada da reddedil-sonra-geri-çekil yöntemi daha etkili; yüzde 85'e karşı yüzde 50.",
+   "noktalar": [
+    "Küçük istek: bir gün iki saat ücretsiz çalışma",
+    "Büyük istek: en az iki yıl haftada iki saat",
+    "Sözlü onay: yüzde 76'ya karşı yüzde 29",
+    "Söz verip gelme: yüzde 85'e karşı yüzde 50"
+   ]
+  },
+  {
+   "baslik": "Kan bağışı deneyi: gelecekteki isteklere de “evet”",
+   "metin": "Başka bir deney, tekniğin kurbanları manipüle edilmiş hissedip sonraki istekleri reddedecek mi diye bakıyor. Hedefler, kampüsteki yıllık kan bağışı kampanyası için yarım litre (bir pint) kan vermesi istenen üniversite öğrencileri. Bir gruba önce en az üç yıl boyunca altı haftada bir kan vermeleri soruluyor; öbür gruba yalnızca tek seferlik bağış soruluyor. Her iki gruptan kabul edip kan merkezine gelenlere, gelecekte yeniden bağış için aranmak üzere telefon numaralarını verip vermeyecekleri soruluyor. Reddedil-sonra-geri-çekil tekniğiyle gelenlerin neredeyse tamamı (yüzde 84) kabul ederken, diğer gruptan gelenlerin yarısından azı (yüzde 43) kabul ediyor. Gelecekteki iyilikler için bile teknik daha üstün çıkıyor.",
+   "noktalar": [
+    "Büyük istek: üç yıl boyunca altı haftada bir kan",
+    "Küçük istek: tek seferlik bağış",
+    "Sonra: gelecekte aranmak için telefon numarası",
+    "Teknikle gelenler yüzde 84, diğerleri yüzde 43 kabul etti"
+   ]
+  },
+  {
+   "baslik": "UCLA pazarlık deneyi: üç strateji",
+   "metin": "Kandırılarak itaat ettirilen insanların neden itaate devam ettiğini anlamak için tekniğin kalbine, ricacının ödün verme eylemine bakmak gerekiyor. Ödünün, şeffaf bir hile gibi görünmediği sürece karşı ödün doğurduğunu gördük; ama az bilinen iki olumlu yan ürünü de var: anlaşmaya karşı daha fazla sorumluluk ve memnuniyet hissi. UCLA'daki sosyal psikologların deneyinde katılımcı, deneycilerin verdiği bir miktar parayı bir “pazarlık rakibiyle” nasıl paylaşacaklarını pazarlık ediyor; belli bir süre içinde anlaşamazlarsa kimse para alamıyor. Rakip aslında üç farklı biçimde pazarlık etmesi söylenmiş bir asistan. Birinci grupta paranın neredeyse tamamını isteyip inatla bu talepte kalıyor. İkinci grupta kendi lehine ılımlı bir taleple başlayıp ondan hiç kıpırdamıyor. Üçüncü grupta aşırı taleple başlayıp pazarlık boyunca ılımlı talebe doğru yavaş yavaş geri çekiliyor. Birinci bulgu şaşırtıcı değil: Aşırıdan ılımlıya geri çekilme stratejisi onu kullanana en çok parayı kazandırdı.",
+   "noktalar": [
+    "Ödünün iki yan ürünü: sorumluluk ve memnuniyet",
+    "Strateji 1: aşırı talep, hiç geri adım yok",
+    "Strateji 2: ılımlı talep, hiç geri adım yok",
+    "Strateji 3: aşırı talepten ılımlıya yavaş geri çekilme",
+    "En çok parayı strateji 3 kazandırdı"
+   ]
+  },
+  {
+   "baslik": "Sorumluluk: “Onu ben değiştirdim” yanılsaması",
+   "metin": "Geri çekilen rakiple karşılaşan katılımcılar nihai anlaşmadan en çok kendilerini sorumlu hissetti. Hiç değişmeyen rakiple karşılaşanlara göre çok daha fazla, rakibi kendine daha az para almaya ikna ettiklerini bildirdiler. Oysa böyle bir şey yapmamışlardı: Deneyci rakibe, katılımcı ne yaparsa yapsın talebinden yavaş yavaş geri çekilmesini söylemişti. Ama katılımcılara rakibi değiştiren, ödünleri koparan kendileriymiş gibi geldi. Bu da tekniğin kurbanlarının sözlerini neden şaşırtıcı sıklıkta tuttuğunu açıklıyor: Ricacının ödünü, kişiye nihai anlaşmayı kendisi “dikte etmiş” gibi hissettirir ve bir sözleşmenin koşullarından kendini sorumlu hisseden kişi o sözleşmeye uyma eğilimindedir.",
+   "noktalar": [
+    "Geri çekilen rakiple karşılaşanlar en çok sorumluluk hissetti",
+    "Rakibi kendilerinin ikna ettiğini sandılar",
+    "Gerçekte rakip zaten geri çekilmeye programlıydı",
+    "Koşullardan sorumlu hisseden kişi sözleşmeye uyar"
+   ]
+  },
+  {
+   "baslik": "Memnuniyet: en çok vereni en mutlu eden anlaşma",
+   "metin": "Ödün stratejisini kullanan rakibe ortalama olarak en çok parayı vermelerine rağmen, bu stratejinin hedefi olan katılımcılar nihai anlaşmadan en memnun olanlardı. Karşı tarafın ödünleriyle şekillenen bir anlaşma oldukça tatmin edici görünüyor. Bu, tekniğin daha önce şaşırtıcı görünen ikinci özelliğini, kurbanları yeni isteklere de razı etmesini açıklıyor. Teknik itaati bir ödünle sağladığı için kurban düzenlemeden daha memnun kalıyor; bir düzenlemeden memnun olan insanların benzer düzenlemelere yeniden razı olması da mantıklı. Kan bağışçılarının yeniden aranmayı kabul etmesi bu yüzden.",
+   "noktalar": [
+    "Hedefler rakibe en çok parayı verdi ama en memnun onlardı",
+    "Rakibin ödünüyle varılan anlaşma tatmin edici gelir",
+    "Memnun olan, yeni düzenlemelere de razı olur",
+    "Kan bağışı deneyindeki yüksek tekrar onayını açıklar"
+   ]
+  },
+  {
+   "baslik": "Nasıl hayır denir 1: gerçek rakip ricacı değil, kural",
+   "metin": "Karşılıklılık kuralını kullanan bir ricacıyla karşılaştığımızda güçlü bir rakiple karşı karşıyayız. Bir ilk iyilik ya da ilk ödünle, ricacı itaatimiz için güçlü bir müttefik edinmiş olur. İlk bakışta seçeneklerimiz kasvetli: Ya isteğe uyup kurala yenik düşeriz, ya da reddedip adalet ve yükümlülük duygularımıza yönelik kuralın tüm darbesini yeriz. Teslim ol ya da ağır kayıp ver. Neyse ki tek seçeneklerimiz bunlar değil. Yazara göre temel nokta şu: Karşılıklılık kuralını (ya da başka bir etki silahını) kullanan ricacı asıl rakip değil. O, kendini karşılıklılığın büyük gücüyle hizalayan ve sonra bir iyilik ya da ödünle bu gücü serbest bırakan bir jujitsu savaşçısı. Asıl rakip kuralın kendisi; kötüye kullanılmamak için onun enerjisini etkisizleştirmemiz gerekiyor.",
+   "noktalar": [
+    "İlk iyilik ya da ödün ricacıya güçlü bir müttefik kazandırır",
+    "Görünen seçenekler: teslim olmak ya da kuralın darbesini yemek",
+    "Ricacı bir jujitsu savaşçısıdır",
+    "Asıl rakip kuralın kendisidir",
+    "Hedef: kuralın enerjisini etkisizleştirmek"
+   ]
+  },
+  {
+   "baslik": "Nasıl hayır denir 2: toptan ret neden kötü — çiçek veren kız",
+   "metin": "Böyle yaygın bir kuraldan kaçmak zor, bir kez devreye girdiğinde yenmek de zor; belki çözüm onun devreye girmesini engellemek, yani ricacının ilk iyiliğini ya da ödününü baştan reddetmektir; ama yazara göre bu teoride pratikte olduğundan daha iyi işliyor. Asıl sorun, teklif ilk geldiğinde dürüst mü yoksa bir sömürü girişiminin ilk adımı mı olduğunu bilmenin zor olması. Hep en kötüsünü varsayarsak, kuralı sömürmeye niyeti olmayan insanların gerçek iyiliklerinden de yararlanamayız. Örneğin bir meslektaşının on yaşındaki kızı, okulda büyükanne ve büyükbabalar için düzenlenen açık günde gelen her ziyaretçiye çiçek vermekle görevlendiriliyor. Yaklaştığı ilk adam “Al onu” diye hırlıyor, kız çiçeği yeniden uzatınca da karşılığında ne vermesi gerektiğini soruyor. Kız çekinerek “Hiçbir şey, hediye” deyince adam inanmaz bir bakışla onun “oyununu” bildiğini söyleyip geçip gidiyor. Kız o kadar inciniyor ki kimseye yaklaşamıyor ve sevinçle beklediği görevden alınmak zorunda kalıyor. Yazara göre suç belki de o duyarsız adamdan çok, onun otomatik karşılık verme eğilimini otomatik bir redde dönüşene kadar sömürenlerde. Ders açık: Gerçekten cömert insanlar da her zaman var; onları sürekli reddetmek toplumsal sürtüşme ve yalnızlık doğurur.",
+   "noktalar": [
+    "Her ilk teklifi reddetmek pratikte işe yaramaz",
+    "Dürüst teklifi hileden ayırmak baştan zordur",
+    "Hep en kötüsünü varsaymak gerçek iyiliklerden mahrum bırakır",
+    "Çiçek veren kız, adamın toptan reddiyle derinden incindi",
+    "Toptan ret sürtüşme ve yalnızlık doğurur"
+   ]
+  },
+  {
+   "baslik": "Nasıl hayır denir 3: teklifi “olduğu şey” olarak kabul et",
+   "metin": "Daha umut verici çözüm şu: Başkalarının iyi ilk tekliflerini kabul et, ama onları sunuldukları gibi değil, temelde ne iseler öyle kabul et. Biri bize güzel bir iyilik sunarsa kabul edebiliriz ve bununla gelecekte bir karşılık borçlandığımızı biliriz. Bu, kural yoluyla sömürülmek değil; insanlığın şafağından beri bize hem bireysel hem toplumsal olarak çok iyi hizmet etmiş “onurlu yükümlülük ağına” adil biçimde katılmaktır. Ama ilk iyilik, daha büyük bir karşılık koparmak için özel olarak tasarlanmış bir araç, hile, düzenekse durum farklıdır. O zaman karşımızdaki bir hayırsever değil, bir fırsatçıdır ve ona tam da bu şekilde karşılık vermeliyiz. İlk teklifin iyilik değil itaat taktiği olduğunu belirlediğimiz anda onun etkisinden kurtuluruz. Onu bir iyilik değil bir taktik olarak algılayıp tanımladığımız sürece kural onun müttefiki olmaz: Kural iyiliğe iyilikle karşılık verilmesini ister; hilelere iyilikle karşılık verilmesini istemez.",
+   "noktalar": [
+    "İyi teklifleri kabul et ama özlerine göre tanımla",
+    "Gerçek iyiliği kabul etmek “onurlu yükümlülük ağına” katılmaktır",
+    "Tasarlanmış bir hile karşısında karşı taraf hayırsever değil fırsatçıdır",
+    "Kural iyiliğe iyilik ister, hileye değil",
+    "Taktiği taktik olarak tanımlamak kuralı devre dışı bırakır"
+   ]
+  },
+  {
+   "baslik": "Yangın güvenliği örneği: zihinsel yeniden tanımlama",
+   "metin": "Bir kadın telefonla arayıp kendini kasabanızdaki Ev Yangın Güvenliği Derneği'nden biri olarak tanıtıyor; ücretsiz yangın güvenliği bilgisi, ev kontrolü ve bir yangın söndürücü öneriyor. İlgileniyorsunuz ve bir akşam için randevu veriyorsunuz; gelen müfettiş küçük bir el tipi söndürücü veriyor, evi tehlikelere karşı inceliyor, ürkütücü ama ilginç bilgiler veriyor, bir yangın alarm sistemi almanızı önerip gidiyor. Bu senaryo gerçekçi, çünkü birçok yerde itfaiyecilerin kendi zamanlarında yürüttüğü kâr amacı gütmeyen dernekler var. Böyle olursa size gerçekten iyilik yapılmıştır ve gelecekte ona karşılık vermeye daha hazır olmanız karşılıklılığın en güzel geleneğidir. Ama başka bir son daha olası: Müfettiş, temsil ettiği şirketin pahalı, ısıya duyarlı alarm sistemi için satış sunumuna başlar. Kapı kapı yangın alarmı satan şirketler bu yöntemi sık kullanır; ürünleri işe yarar ama pahalıdır ve sizi hemen satın almaya zorlarlar. Yazara göre en etkili hamle basit ve gizli bir zihinsel eylem: yeniden tanımlama. Söndürücüyü, bilgiyi ve kontrolü hediye değil satış aracı olarak tanımlayın; böylece kuralın hiçbir çekimi olmadan teklifi reddedebilir ya da kabul edebilirsiniz. Satıcı reddinizin ardından hiç değilse tanıdık isimleri isterse aynı manevrayı tekrarlayın: Bu küçük istek gerçek bir ödün değil, bir itaat taktiği.",
+   "noktalar": [
+    "Senaryo: ücretsiz söndürücü, ev kontrolü ve bilgi",
+    "Gerçek gönüllü dernekse bu bir iyiliktir",
+    "Satış sunumuna dönerse aynı “hediyeler” satış aracıdır",
+    "Yeniden tanımlama: hediyeyi satış aracı olarak görmek",
+    "Ardından gelen isim isteği de ödün değil taktiktir"
+   ]
+  },
+  {
+   "baslik": "Sömürüyü sömürmek",
+   "metin": "Yazar, isteyenler için bir adım daha öneriyor: Ricacının etki silahını ona karşı çevirmek. Karşılıklılık kuralı, belli bir şekilde davranan kişinin aynısını hak ettiğini söyler. “Yangın müfettişinin” hediyelerinin gerçek hediye değil sizden kâr etmek için kullanıldığını belirlediyseniz, siz de onlardan kâr etmek isteyebilirsiniz. Müfettiş ne vermeye hazırsa, güvenlik bilgisi, ev tipi söndürücü, alın, kibarca teşekkür edin ve onu kapıya kadar geçirin. Yazara göre adalet yerine gelecekse, kural sömürü girişimlerinin de sömürülmesini gerektirir. Ders şu: Taktiği taktik olarak gördüğünüzde artık ne itaat etmek ne de suçluluk duymak zorundasınız; istediğiniz kadar uyumlu ya da uyumsuz olabilirsiniz.",
+   "noktalar": [
+    "Kural: nasıl davranırsan aynısını hak edersin",
+    "Hediye kâr amaçlıysa, onu alıp teşekkür etmek meşrudur",
+    "Satın alma zorunluluğu yoktur",
+    "Yazar: sömürü girişimleri sömürülmelidir"
+   ]
+  },
+  {
+   "baslik": "Okur Raporu: garanti sözleşmesi satıcısı",
+   "metin": "Bölümün okur raporu, büyük bir perakendecinin televizyon ve müzik sistemi bölümünde çalışmış bir satıcıdan. Satıcılar komisyonla çalışıyor; ama işte kalmak mal satmaktan çok servis (garanti) sözleşmesi satmaya bağlı. Şirket kuralına göre her on satışta en az dört servis sözleşmesi satmak gerekiyor; art arda iki ay hedefin altında kalmak tehdit, yer değiştirme ya da işten çıkarma demek. Müşteri satış sırasında bir ile üç yıl arasında koruma alabiliyor ve bir yıllık sözleşme hedefe üç yıllık kadar sayılıyor. Satıcı, adını bilmeden reddedil-sonra-geri-çekil tekniğini kullanıyor: Önce en uzun ve pahalı planı (yaklaşık 140 dolar) içtenlikle öneriyor, çoğu müşteri reddedince 34,95 dolarlık bir yıllık plana geri çekiliyor. Sonuç: Müşterilerinin ortalama yüzde 70'ine sözleşme satıyor, müşteriler de alımdan çok memnun görünüyor; bölümdeki diğerleri ise yüzde 40 civarında kalıyor. Yazarın notu: Her zamanki gibi karşıtlık ilkesi de devrede; 140 dolarlık ilk istek, 34,95 doları hem bir ödün gibi hem de daha küçük gösteriyor.",
+   "noktalar": [
+    "Kural: her 10 satışta en az 4 servis sözleşmesi",
+    "Önce yaklaşık 140 dolarlık üç yıllık plan önerildi",
+    "Ret sonrası 34,95 dolarlık bir yıllık plana geçildi",
+    "Sonuç: yüzde 70 başarı; diğerleri yaklaşık yüzde 40",
+    "Karşıtlık ilkesi de aynı anda çalıştı"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir pazarlıktan çok memnun çıktıysan bir an dur: Memnuniyetin anlaşmanın kalitesinden mi, yoksa karşı tarafın “ödün” vermesinden mi geliyor?",
+  "Karşı taraf geri adım attığında “onu ben ikna ettim” hissine kapılma; geri çekilme baştan planlanmış olabilir.",
+  "Bir anlaşmaya bağlı hissediyorsan sorumluluk duygusunun kaynağını sorgula; gerçekten sen mi belirledin, yoksa sana öyle mi hissettirildi?",
+  "Herkesin ikramını ve hediyesini şüpheyle reddetme; gerçek iyilikleri geri çevirmek insanları kırar ve seni yalnızlaştırır.",
+  "Bir iyiliği kabul ederken içinden şunu söyle: “Bunu iyilikse iyilikle karşılarım; taktikse taktik olarak görürüm.”",
+  "Ücretsiz bir hizmet (inceleme, keşif, danışmanlık) satış sunumuna dönüşürse zihninde etiketi değiştir: “Bu hediye değil, satış aracıydı.”",
+  "Reddettikten sonra gelen “hiç değilse…” isteğini (isim, numara, kısa görüşme) gerçek bir ödün olarak görme.",
+  "Gerçek bir iyiliğe karşılık vermek zayıflık değil, “onurlu yükümlülük ağının” parçası olmaktır; ilişkilerini güçlendirir.",
+  "Satış hedefin varsa önce kapsamlı paketi önermek meşrudur; ama müşterinin gerçekten ihtiyaç duyabileceği seçenekleri sun ve kararı ona bırak.",
+  "Bir satıcının ücretsiz verdiği şeyi alıp teşekkür etmek ve satın almamak ahlaken sorun değildir; kural hilelere iyilikle karşılık verilmesini istemez.",
+  "Çocuklara ya da gerçekten hediye veren insanlara karşı “karşılığında ne istiyorsun?” tepkisini otomatik verme; çiçek veren kız örneğini hatırla."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir klima firması “ücretsiz keşif” için evine geldi, ufak bir filtre hediye etti ve ardından pahalı bir sistem için hemen imza istedi.",
+   "soru": "Kitabın önerdiği en etkili zihinsel hamle hangisi?",
+   "secenekler": [
+    "Filtreyi aldığın için en azından ucuz bir paketi satın almak",
+    "Keşfi ve filtreyi satış aracı sayıp kararı özgürce vermek",
+    "Teknisyene filtrenin parasını ödeyip borcu kapatmak",
+    "Bir daha hiçbir ücretsiz keşfe izin vermemek"
+   ],
+   "aciklama": "Yeniden tanımlama: Hediyeyi satış aracı olarak görünce kuralın çekimi kalmaz; dilediğin gibi kabul ya da ret edebilirsin."
+  },
+  {
+   "durum": "Bir komşun yeni taşındığında sana ev yapımı kurabiye getirdi. İçinden “Kesin bir şey isteyecek” diye geçiriyorsun.",
+   "soru": "Çiçek veren kız örneğine göre en doğru tavır hangisi?",
+   "secenekler": [
+    "Kurabiyeyi kibarca geri çevirip karşılığında ne istediğini sormak",
+    "Kurabiyeyi alıp hemen parasını ödemeyi teklif etmek",
+    "Kurabiyeyi içtenlikle kabul edip ileride karşılık vermek",
+    "Kurabiyeyi alıp komşuyla bir daha hiç konuşmamak"
+   ],
+   "aciklama": "Toptan ret gerçek cömertliği cezalandırır ve sürtüşme yaratır. Gerçek bir iyiliği kabul edip karşılığını vermek sağlıklı karşılıklılıktır."
+  },
+  {
+   "durum": "Bir satış görüşmesinden çok memnun çıktın: Satıcı fiyatı iki kez indirdi ve sen onu “ikna ettiğini” düşünüyorsun. Ertesi gün bir ek ürün teklifi geliyor.",
+   "soru": "UCLA deneyinin bulgularına göre ne düşünmelisin?",
+   "secenekler": [
+    "Memnuniyet ve “ben ikna ettim” hissi tekniğin yan ürünü olabilir",
+    "Satıcı fiyatı indirdiğine göre ek ürün de kesinlikle uygun fiyatlıdır",
+    "Bu kadar memnun kaldıysam ek ürünü düşünmeden almalıyım",
+    "Satıcıyı ikna ettiğime göre her teklifte aynısını yaparım"
+   ],
+   "aciklama": "Geri çekilen rakiple karşılaşanlar en çok sorumluluk ve memnuniyet hissetti ama en çok parayı onlar verdi. Ek teklifi bu hislerden bağımsız değerlendirmek gerekir."
+  },
+  {
+   "durum": "Bir elektronik mağazasında satıcı önce 3 yıllık pahalı garanti öneriyor; reddedince 1 yıllık ucuz garantiye geçiyor.",
+   "soru": "Okur raporundaki satıcıyı bilen bir müşteri ne yapmalı?",
+   "secenekler": [
+    "İlkini reddettiği için ikincisini mutlaka almak",
+    "Garantiye gerçekten ihtiyacı olup olmadığını tartmak",
+    "Satıcının taktiği yüzünden hiçbir şey almadan çıkmak",
+    "Satıcıdan 3 yıllık garantiyi 1 yıllık fiyatına istemek"
+   ],
+   "aciklama": "140 dolardan 34,95 dolara geçiş hem ödün hem karşıtlık etkisi yaratır. Garantiyi kendi ihtiyacına göre değerlendirmek bu iki etkiyi nötralize eder."
+  },
+  {
+   "durum": "Bir yazılım satıcısı olarak çeyrek hedefini tutturman gerekiyor. Ürününün temel, standart ve kurumsal paketleri var; hepsi gerçek.",
+   "soru": "Okur raporundaki satıcıdan ilham alırken etik sınır nerede?",
+   "secenekler": [
+    "Önce kurumsal paketi önerip ret gelirse uygun pakete geçmek",
+    "Müşteriye gerçekte olmayan bir “sınırlı” paket uydurmak",
+    "Müşterinin ihtiyacını yok sayıp sadece en pahalısında ısrar etmek",
+    "Müşteri reddederse ondan arkadaşlarının telefonlarını istemek"
+   ],
+   "aciklama": "Raporundaki satıcı gerçek seçenekleri içtenlikle önerdi ve müşteriler memnun kaldı. Sahte seçenek uydurmak ya da ısrarcı baskı ise aldatmacaya kayar."
+  },
+  {
+   "durum": "Bir ücretsiz cilt analizi standında görevli sana numune paketi verdi, analiz yaptı ve sonra pahalı bir seri önerdi. Seriyi reddettin; “Hiç değilse telefon numaranızı alayım” diyor.",
+   "soru": "“Nasıl hayır denir” kısmına göre en uygun tepki hangisi?",
+   "secenekler": [
+    "Seriyi reddettiğin için numarayı vermeyi borç bilmek",
+    "Numune aldığın için en azından küçük bir ürün satın almak",
+    "Görevliye bağırıp numuneyi yere fırlatmak",
+    "Numune için teşekkür edip numarayı vermeden ayrılmak"
+   ],
+   "aciklama": "Numune ve analiz bir satış aracıydı; numara isteği de gerçek bir ödün değil bir taktiktir. Kibarca teşekkür edip ayrılmak tam da yazarın önerdiği tavırdır."
+  },
+  {
+   "durum": "İş yerinde bir yönetici, önce sana hafta sonu dahil bir ay sürecek bir projeyi önerdi; reddedince “O zaman sadece bu cumartesi gel” dedi. Kabul ettin ve şimdi gitmek istemiyorsun.",
+   "soru": "Kanada çalışmasının bulgusu bu durumu nasıl açıklar?",
+   "secenekler": [
+    "Tekniğin ardından söz verenler sözlerini çok daha seyrek tutar",
+    "Teknik sözü tutma eğilimini artırır; bağlılığın da buradan gelir",
+    "Bu durum karşılıklılıkla değil kıtlık ilkesiyle açıklanır",
+    "Teknik yalnızca para içeren isteklerde işe yarar"
+   ],
+   "aciklama": "Kanada çalışmasında tekniğin ardından söz verenlerin gelme oranı yüzde 85'e karşı yüzde 50'ydi. Hissettiğin bağlılık, tekniğin yarattığı sorumluluk duygusundan kaynaklanabilir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kanada çalışmasında küçük istek neydi?",
+   "secenekler": [
+    "Bir gün iki saat ücretsiz çalışmak",
+    "En az iki yıl haftada iki saat çalışmak",
+    "Merkeze küçük bir bağış yapmak",
+    "Bir ankete telefonla katılmak"
+   ],
+   "aciklama": "Küçük istek, bir toplum ruh sağlığı merkezinde bir gün iki saat ücretsiz çalışmaktı."
+  },
+  {
+   "soru": "Kanada çalışmasında tekniğin uygulandığı grupta sözlü onay oranı neydi?",
+   "secenekler": [
+    "Yüzde 29",
+    "Yüzde 50",
+    "Yüzde 76",
+    "Yüzde 85"
+   ],
+   "aciklama": "Teknikle yüzde 76, yalnızca küçük istekle yüzde 29 onay alındı."
+  },
+  {
+   "soru": "Kanada çalışmasında söz verenlerin gelme oranı ne gösterdi?",
+   "secenekler": [
+    "İki grupta da gelme oranı tam olarak aynıydı",
+    "Teknikle söz verenler daha az geldi",
+    "Teknikle söz verenler daha çok geldi",
+    "Hiçbir gönüllü merkeze gelmedi"
+   ],
+   "aciklama": "Teknikle söz verenlerin yüzde 85'i, diğerlerinin yüzde 50'si geldi."
+  },
+  {
+   "soru": "Kan bağışı deneyinde büyük istek neydi?",
+   "secenekler": [
+    "Bir yıl boyunca her ay düzenli olarak kan vermek",
+    "Üç yıl boyunca altı haftada bir kan vermek",
+    "Kampanyada gönüllü olarak çalışmak",
+    "Beş arkadaşını bağışa getirmek"
+   ],
+   "aciklama": "En az üç yıl boyunca altı haftada bir kan vermek istendi."
+  },
+  {
+   "soru": "Kan bağışı deneyinde teknikle gelenlerin yüzde kaçı tekrar aranmayı kabul etti?",
+   "secenekler": [
+    "Yüzde 43",
+    "Yüzde 50",
+    "Yüzde 76",
+    "Yüzde 84"
+   ],
+   "aciklama": "Teknikle gelenlerin yüzde 84'ü, diğerlerinin yüzde 43'ü telefon numarası verdi."
+  },
+  {
+   "soru": "UCLA deneyinde en çok parayı hangi strateji kazandırdı?",
+   "secenekler": [
+    "Ilımlı talep, hiç geri adım atmamak",
+    "Aşırı talep, hiç geri adım atmamak",
+    "Eşit paylaşım önerip hemen orada anlaşmak",
+    "Aşırı talepten ılımlıya geri çekilmek"
+   ],
+   "aciklama": "Aşırı taleple başlayıp yavaşça ılımlıya inmek, kullanana en çok parayı kazandırdı."
+  },
+  {
+   "soru": "UCLA deneyinde anlaşma sağlanamazsa ne oluyordu?",
+   "secenekler": [
+    "Para eşit paylaştırılıyordu",
+    "Kimse para alamıyordu",
+    "Deneyci parayı ikiye katlıyordu",
+    "Rakip paranın tamamını alıyordu"
+   ],
+   "aciklama": "Belli bir süre içinde anlaşma olmazsa kimse para almıyordu."
+  },
+  {
+   "soru": "Ödün vermenin kitapta adı geçen iki olumlu yan ürünü hangileridir?",
+   "secenekler": [
+    "Sorumluluk ve memnuniyet hissi",
+    "Korku ve aciliyet duygusu",
+    "Şüphe ve artan dikkat",
+    "Sevgi ve derin hayranlık"
+   ],
+   "aciklama": "Karşı tarafın ödünü, anlaşmaya karşı daha fazla sorumluluk ve memnuniyet hissi doğurur."
+  },
+  {
+   "soru": "Geri çekilen rakiple karşılaşan katılımcılar neye inandılar?",
+   "secenekler": [
+    "Rakibin onları açıkça kandırdığına",
+    "Rakibi bizzat kendilerinin ikna ettiğine",
+    "Deneyin hileli olduğuna",
+    "Paranın gerçek olmadığına"
+   ],
+   "aciklama": "Rakibin ödünlerini kendilerinin kopardığını sandılar; oysa rakip zaten geri çekilmeye programlıydı."
+  },
+  {
+   "soru": "Sorumluluk hissi, tekniğin hangi sonucunu açıklar?",
+   "secenekler": [
+    "Kurbanların sözlerini tutmasını",
+    "Kurbanların ricacıya kızmasını",
+    "Kurbanların büyük isteği kabul etmesini",
+    "Kurbanların pazarlıktan çekilmesini"
+   ],
+   "aciklama": "Koşullardan kendini sorumlu hisseden kişi sözleşmeye uyar; Kanada çalışmasındaki yüksek gelme oranı bunu gösterir."
+  },
+  {
+   "soru": "Memnuniyet hissi, tekniğin hangi sonucunu açıklar?",
+   "secenekler": [
+    "Kurbanın ilk isteği kabul etmesini",
+    "Kurbanın ricacıyı giderek daha az sevmesini",
+    "Kurbanın daha az para vermesini",
+    "Kurbanın yeni isteklere de evet demesini"
+   ],
+   "aciklama": "Bir düzenlemeden memnun olan kişi benzer düzenlemelere yeniden razı olur; kan bağışçılarının tekrar aranmayı kabul etmesi gibi."
+  },
+  {
+   "soru": "Yazara göre karşılıklılık kuralını kullanan birine karşı asıl rakip kimdir?",
+   "secenekler": [
+    "Ricacının kendisi",
+    "Ricacının çalıştığı şirket",
+    "Kuralın kendisi",
+    "Kendi açgözlülüğümüz"
+   ],
+   "aciklama": "Ricacı kuralın gücünü serbest bırakan bir jujitsu savaşçısıdır; asıl rakip kuraldır."
+  },
+  {
+   "soru": "Her ilk teklifi toptan reddetmenin temel sorunu nedir?",
+   "secenekler": [
+    "Yasal olarak suç sayılması",
+    "Gerçek iyiliklerden de mahrum kalınabilmesi",
+    "Ricacıların daha da ısrarcı hâle gelmesi",
+    "Kuralın daha da güçlenmesi"
+   ],
+   "aciklama": "Dürüst teklifi hileden baştan ayırmak zordur; hep en kötüsünü varsayan gerçek iyiliklerden yararlanamaz."
+  },
+  {
+   "soru": "Çiçek veren kız hikâyesinde adam neden çiçeği reddetti?",
+   "secenekler": [
+    "Çiçeklere karşı ciddi bir alerjisi olduğu için",
+    "Çok aceleyle okula girdiği için",
+    "Kızın bir “oyun” oynadığını sandığı için",
+    "Torununun okulu olmadığı için"
+   ],
+   "aciklama": "Karşılığında ne vermesi gerektiğini sordu, “hediye” cevabına inanmadı ve kızın “oyununu” bildiğini söyledi."
+  },
+  {
+   "soru": "Yazar çiçek veren kız olayında suçu kime yüklemeyi zor buluyor?",
+   "secenekler": [
+    "Kız ile okulun yönetimi ve diğer öğretmenler arasında",
+    "Adam ile kızın sınıf öğretmeni arasında",
+    "Adam ile onu bu hâle getiren sömürücüler arasında",
+    "Kızın ailesi ile diğer ziyaretçiler arasında"
+   ],
+   "aciklama": "Adamın otomatik karşılık verme eğilimini otomatik redde dönüşene kadar sömürenler de suçludur."
+  },
+  {
+   "soru": "Kitabın önerdiği çözüme göre bir ilk teklifi nasıl kabul etmeliyiz?",
+   "secenekler": [
+    "Sunulduğu gibi, sorgulamadan",
+    "Özünde ne ise o olarak",
+    "Yalnızca yazılı sözleşmeyle",
+    "Her zaman bedelini ödeyerek"
+   ],
+   "aciklama": "Teklif gerçek bir iyilikse iyilik olarak, tasarlanmış bir taktikse taktik olarak tanımlanmalı."
+  },
+  {
+   "soru": "Kitaba göre kural hilelere nasıl karşılık verilmesini ister?",
+   "secenekler": [
+    "Hilelere de iyilikle karşılık verilmesini",
+    "Hilelere iyilikle karşılık verilmesini istemez",
+    "Hilelerin yasal yollarla cezalandırılmasını",
+    "Hilelere her zaman iki kat iyilikle karşılık verilmesini"
+   ],
+   "aciklama": "Kural iyiliğe iyilikle karşılık verilmesini ister; hilelere değil."
+  },
+  {
+   "soru": "Yangın güvenliği örneğinde önerilen “yeniden tanımlama” nedir?",
+   "secenekler": [
+    "Söndürücüyü iade edip parasını geri istemek",
+    "Müfettişin kimliğini dernekten teyit ettirmek",
+    "Hediyeleri satış aracı olarak görmek",
+    "Alarm fiyatını internetten karşılaştırmak"
+   ],
+   "aciklama": "Söndürücü, bilgi ve kontrol hediye değil satış aracı olarak tanımlanınca kuralın çekimi kalmaz."
+  },
+  {
+   "soru": "Yazar “sömürüyü sömürmek” derken neyi kastediyor?",
+   "secenekler": [
+    "Satıcıyı şikâyet edip ceza almasını sağlamak",
+    "Satıcıya yalan söyleyip daha çok hediye istemek",
+    "Ürünü alıp sonra iade ederek satıcıyı zarara sokmak",
+    "Verilenleri alıp teşekkür etmek ve satın almamak"
+   ],
+   "aciklama": "Kâr amaçlı “hediyeleri” alıp kibarca teşekkür etmek ve satıcıyı kapıya geçirmek; kural sömürü girişiminin sömürülmesini gerektirir."
+  },
+  {
+   "soru": "Okur raporundaki mağazada servis sözleşmesi kuralı neydi?",
+   "secenekler": [
+    "Her 10 satışta en az 2 sözleşme",
+    "Her 10 satışta en az 4 tane sözleşme",
+    "Her 10 satışta en az 7 sözleşme",
+    "Her satışta mutlaka bir sözleşme"
+   ],
+   "aciklama": "Her on satışta en az dört servis sözleşmesi satmak gerekiyordu; iki ay üst üste altında kalmak tehdit, yer değiştirme ya da işten çıkarma demekti."
+  },
+  {
+   "soru": "Okur raporundaki satıcı geri çekildiği planı kaç dolara satıyordu?",
+   "secenekler": [
+    "34,95 dolar",
+    "70 dolar",
+    "100 dolar",
+    "140 dolar"
+   ],
+   "aciklama": "Önce yaklaşık 140 dolarlık üç yıllık plan önerildi; ret sonrası 34,95 dolarlık bir yıllık plana geçildi."
+  },
+  {
+   "soru": "Okur raporundaki satıcının başarı oranı diğerleriyle nasıl karşılaştırılıyor?",
+   "secenekler": [
+    "Yüzde 40'a karşı yüzde 70",
+    "Yüzde 70'e karşı yüzde 40",
+    "Yüzde 50'ye karşı yüzde 50",
+    "Yüzde 85'e karşı yüzde 30"
+   ],
+   "aciklama": "Kendisi müşterilerin ortalama yüzde 70'ine sözleşme satarken diğerleri yüzde 40 civarındaydı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Beklenen dezavantaj",
+   "arka": "Kurbanın sözünü tutmaması ya da ricacıya güvenmemesi; araştırmalar bunların artmadığını, hatta azaldığını gösterir."
+  },
+  {
+   "on": "Kanada çalışması: onay",
+   "arka": "Teknikle küçük isteğe onay yüzde 76; yalnızca küçük istekle yüzde 29."
+  },
+  {
+   "on": "Kanada çalışması: gelme oranı",
+   "arka": "Teknikle söz verenler yüzde 85, diğerleri yüzde 50 oranında geldi."
+  },
+  {
+   "on": "Kan bağışı deneyi",
+   "arka": "Önce “üç yıl, altı haftada bir” istendi; teknikle gelenlerin yüzde 84'ü, diğerlerinin yüzde 43'ü tekrar aranmayı kabul etti."
+  },
+  {
+   "on": "UCLA pazarlık deneyi",
+   "arka": "Üç rakip stratejisi; aşırıdan ılımlıya geri çekilen strateji en çok parayı kazandı."
+  },
+  {
+   "on": "Ödünün iki yan ürünü",
+   "arka": "Anlaşmaya karşı daha fazla sorumluluk ve daha fazla memnuniyet hissi."
+  },
+  {
+   "on": "Sorumluluk yanılsaması",
+   "arka": "Kurban rakibi kendisinin ikna ettiğini sanır; bu yüzden anlaşmaya daha sadık kalır."
+  },
+  {
+   "on": "Memnuniyet paradoksu",
+   "arka": "En çok parayı verenler en memnun olanlardı; memnun olan yeni isteklere de razı olur."
+  },
+  {
+   "on": "Asıl rakip",
+   "arka": "Ricacı değil, kuralın kendisi; ricacı yalnızca gücü serbest bırakan bir jujitsu savaşçısı."
+  },
+  {
+   "on": "Toptan ret",
+   "arka": "Dürüst teklifleri de reddettirir; gerçek cömert insanları kırar, sürtüşme ve yalnızlık doğurur."
+  },
+  {
+   "on": "Çiçek veren kız",
+   "arka": "Açık günde ilk ziyaretçi onun “oyununu” bildiğini söyleyip çiçeği reddetti; kız görevini sürdüremedi."
+  },
+  {
+   "on": "Teklifi “olduğu şey” olarak kabul etmek",
+   "arka": "Gerçek iyiliği iyilik, tasarlanmış taktiği taktik olarak tanımlamak."
+  },
+  {
+   "on": "Kuralın sınırı",
+   "arka": "Kural iyiliğe iyilikle karşılık verilmesini ister; hilelere değil."
+  },
+  {
+   "on": "Zihinsel yeniden tanımlama",
+   "arka": "Satış amaçlı “hediyeleri” satış aracı olarak tanımlamak; kuralın çekimi ortadan kalkar."
+  },
+  {
+   "on": "Yangın güvenliği senaryosu",
+   "arka": "Ücretsiz söndürücü, kontrol ve bilgi; ardından pahalı alarm satışı ve “hiç değilse isim verin” isteği."
+  },
+  {
+   "on": "Sömürüyü sömürmek",
+   "arka": "Kâr amaçlı hediyeleri alıp kibarca teşekkür etmek ve satın almamak."
+  },
+  {
+   "on": "Okur raporu: kota",
+   "arka": "Her 10 satışta en az 4 servis sözleşmesi; iki ay üst üste altında kalmak tehdit, yer değiştirme ya da işten çıkarma."
+  },
+  {
+   "on": "Okur raporu: teknik",
+   "arka": "Önce yaklaşık 140 dolarlık üç yıllık plan, ret sonrası 34,95 dolarlık bir yıllık plan."
+  },
+  {
+   "on": "Okur raporu: sonuç",
+   "arka": "Satıcı müşterilerin yüzde 70'ine sözleşme sattı; diğerleri yaklaşık yüzde 40'ta kaldı."
+  },
+  {
+   "on": "Okur raporundaki ikinci ilke",
+   "arka": "Karşıtlık: 140 dolar, 34,95 doları hem ödün gibi hem de daha küçük gösterdi."
+  }
+ ],
+ "gorsel_sorular": []
+}

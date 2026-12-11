@@ -1,0 +1,583 @@
+{
+ "id": "dk83",
+ "kitap": "kahneman",
+ "bolum": "Kısım 5 — İki Benlik",
+ "baslik": "Bölüm 37 — Deneyimlenen İyi Oluş",
+ "alt": "Mutluluğu anlık yaşantıdan ölçmek: DRM, U-endeksi ve paranın sınırı",
+ "ozet": "Kahneman, yaşam doyumu sorusunun hatırlayan benliğe hitap ettiğini görünce deneyimleyen benliğin iyi oluşunu ölçmeye yöneldi. Deneyim örneklemesi ve Gün Yeniden Kurma Yöntemi (DRM) ile geliştirilen U-endeksi, zamanın ne kadarının hoş olmayan bir durumda geçtiğini ölçüyor. Gallup verileri ise yaşanan iyi oluş ile yaşam değerlendirmesinin farklı şeyler olduğunu, paranın deneyime etkisinin belirli bir gelirde durduğunu gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Yaşam doyumu sorusu ve “Helen mart ayında mutluydu” tanımı",
+   "metin": "Kahneman iyi oluş araştırmalarına yöneldiğinde bilinenlerin neredeyse tamamının milyonlarca kişinin şu sorunun küçük varyasyonlarına verdiği yanıtlara dayandığını gördü: “Her şey göz önüne alındığında, bugünlerde hayatınızdan bir bütün olarak ne kadar memnunsunuz?” Bu soru açıkça hatırlayan benliğe yöneliktir. Kolonoskopi ve soğuk el deneylerinde hatırlayan benlik iyi bir tanık çıkmadığı için yazar deneyimleyen benliğin iyi oluşuna odaklandı. Önerdiği tanım şuydu: Helen'in mart ayında mutlu olduğunu söyleyebiliriz, eğer zamanının çoğunu bırakmak yerine sürdürmeyi tercih edeceği etkinliklerde, azını kaçmak isteyeceği durumlarda ve hayat kısa olduğu için, umursamadığı nötr bir durumda çok fazla olmayan bir zamanla geçirdiyse.",
+   "noktalar": [
+    "Klasik ölçüm: genel yaşam doyumu sorusu",
+    "Bu soru hatırlayan benliğe hitap eder",
+    "Mutluluk: sürdürmek istediğin etkinliklerde geçen zaman",
+    "Kaçmak istenen ve nötr durumlarda az zaman"
+   ]
+  },
+  {
+   "baslik": "Akış (flow) ve kesintiye direnç",
+   "metin": "İnsanların bırakmak yerine sürdürmek istediği pek çok deneyim vardır; zihinsel ve fiziksel hazlar da buna dahildir. Kahneman'ın aklındaki örneklerden biri, Mihaly Csikszentmihalyi'nin akış (flow) dediği bir işe tamamen dalma hâliydi. Bazı sanatçılar yaratıcı anlarında bunu yaşar; birçok insan da bir filme, kitaba ya da bulmacaya kapıldığında. Bu durumların hiçbirinde kesinti hoş karşılanmaz. Yazar mutlu çocukluğunu da hatırlıyor: annesi onu oyuncaklarından koparıp parka götürmeye geldiğinde ağlar, salıncak ve kaydıraktan alındığında yine ağlardı. Kesintiye direnç, iyi vakit geçirdiğinin işaretiydi.",
+   "noktalar": [
+    "Akış: bir işe tamamen dalma (Csikszentmihalyi)",
+    "Film, kitap, bulmaca da akış yaratabilir",
+    "Kesinti istenmiyorsa deneyim iyidir",
+    "Çocukluk örneği: oyuncaktan da salıncaktan da ayrılmak istememek"
+   ]
+  },
+  {
+   "baslik": "Deneyimleyen benliği ölçmek: deneyim örneklemesi",
+   "metin": "Kahneman, Helen'in nesnel mutluluğunu kolonoskopi hastalarındaki gibi ardışık anların iyi oluş profiliyle, yani Edgeworth'ün hedonimetre yöntemiyle ölçmeyi önerdi. Başlangıçtaki heyecanla hatırlayan benliği hataya açık bir tanık olarak dışlamaya meyilliydi; bunun fazla uç bir tutum olduğunu sonradan kendisi de kabul etti, ama iyi bir başlangıçtı. Üç farklı alandan psikolog ve bir iktisatçıdan oluşan bir “rüya takım” kurdu. Sürekli kayıt imkânsızdı, çünkü insan her an rapor verirken normal yaşayamaz. En yakın alternatif Csikszentmihalyi'nin icat ettiği deneyim örneklemesiydi (experience sampling): cep telefonu günün rastgele anlarında titreşir ya da öter, kişiye ne yaptığı ve yanında kimin olduğu sorulur, mutluluk, gerginlik, öfke, endişe, katılım, fiziksel acı gibi duyguların yoğunluğu ölçeklerle alınır.",
+   "noktalar": [
+    "Hedef: anlık iyi oluş profili (hedonimetre mantığı)",
+    "Rüya takım: üç psikolog + Kahneman + bir iktisatçı",
+    "Deneyim örneklemesi: rastgele anlarda telefon sinyali",
+    "Soru: ne yapıyordun, kiminleydin, ne hissediyordun?"
+   ]
+  },
+  {
+   "baslik": "Gün Yeniden Kurma Yöntemi (Day Reconstruction Method — DRM)",
+   "metin": "Deneyim örneklemesi pahalı ve yorucudur; insanların sandığı kadar rahatsız edici olmasa da daha pratik bir yöntem gerekiyordu. Ekip Gün Yeniden Kurma Yöntemi'ni (DRM) geliştirdi. İlk çalışmalarda hepsi kadın olan katılımcılar iki saatlik bir oturuma davet edildi. Önce önceki günü ayrıntısıyla yeniden yaşamaları, bir filmin sahneleri gibi epizodlara bölmeleri istendi. Sonra her epizod için listeden yaptıkları etkinlikleri ve en çok dikkat verdikleri etkinliği seçtiler, yanlarındaki kişileri yazdılar ve çeşitli duyguları 0 (yok) ile 6 (en yoğun) arasında puanladılar. Yöntem, geçmiş bir durumu ayrıntılı hatırlayabilenlerin o andaki duyguları da yeniden yaşayabildiğine dair kanıta dayanıyordu. Deneyim örneklemesiyle karşılaştırmalar DRM'nin geçerliliğini doğruladı; epizodların başlangıç-bitiş saatleri bilindiği için süreye göre ağırlıklı günlük duygu ölçüsü hesaplanabildi. Çalışmalar ABD, Fransa ve Danimarka'da birkaç bin kadını kapsadı.",
+   "noktalar": [
+    "Önceki günü film sahneleri gibi epizodlara bölmek",
+    "Her epizod: etkinlik, birlikte olunan kişiler, duygular (0-6)",
+    "Süreye göre ağırlıklı günlük duygu ölçüsü",
+    "Yaşam doyumu da ölçüldü: hatırlayan benliğin doyumu"
+   ]
+  },
+  {
+   "baslik": "U-endeksi: hoş olmayan durumda geçen zaman",
+   "metin": "Bir anın deneyimi tek bir mutluluk değeriyle kolayca temsil edilemez: sevgi, neşe, katılım, umut, eğlence gibi pek çok olumlu; öfke, utanç, depresyon, yalnızlık gibi pek çok olumsuz duygu vardır. Yine de çoğu an sonuçta olumlu ya da olumsuz diye sınıflanabilir. Ekip bir epizodu, olumsuz bir duyguya tüm olumlu duygulardan daha yüksek puan verildiyse hoş olmayan saydı. Bir kişinin zamanının hoş olmayan durumda geçen yüzdesine U-endeksi dendi: 16 saatlik uyanık bir günün 4 saatini hoş olmayan durumda geçiren birinin U-endeksi %25'tir. Çekiciliği, bir derecelendirme ölçeğine değil zamanın nesnel ölçümüne dayanmasıdır: bir toplumun U-endeksi %20'den %18'e düşerse, duygusal rahatsızlıkta geçen toplam zamanın onda bir azaldığı söylenebilir. Amerikalı kadınlar zamanın yaklaşık %19'unu hoş olmayan durumda geçirdi; Fransız kadınlarda bu %16, Danimarkalılarda %14'tü.",
+   "noktalar": [
+    "Hoş olmayan epizod: bir olumsuz duygu tüm olumlulardan yüksek",
+    "U-endeksi = hoş olmayan durumda geçen zaman yüzdesi",
+    "Örnek: 16 saatin 4'ü → %25",
+    "ABD %19, Fransa %16, Danimarka %14"
+   ]
+  },
+  {
+   "baslik": "Duygusal acının eşitsiz dağılımı",
+   "metin": "Çarpıcı gözlemlerden biri duygusal acının ne kadar eşitsiz dağıldığıydı. Katılımcıların yaklaşık yarısı hiç hoş olmayan epizod yaşamadan bütün bir gün geçirdiğini bildirdi. Öte yandan nüfusun kayda değer bir azınlığı günün büyük kısmında ciddi duygusal sıkıntı yaşıyordu. Görünüşe göre acının çoğunu nüfusun küçük bir kesimi çekiyor; sebebi fiziksel ya da ruhsal hastalık, mutsuz bir mizaç ya da hayatlarındaki talihsizlikler ve kişisel trajediler olabilir.",
+   "noktalar": [
+    "Katılımcıların yarısı hiç hoş olmayan epizod yaşamadı",
+    "Küçük bir azınlık günün çoğunda sıkıntı çekiyor",
+    "Acının çoğunu küçük bir kesim çeker",
+    "Nedenler: hastalık, mizaç, talihsizlik"
+   ]
+  },
+  {
+   "baslik": "Etkinliklere göre U-endeksi",
+   "metin": "U-endeksi etkinlikler için de hesaplanabilir. Ortabatı'daki bir şehirde 1.000 Amerikalı kadın için değerler şöyleydi: sabah işe gidiş %29, iş %27, çocuk bakımı %24, ev işi %18, sosyalleşme %12, televizyon izleme %12, seks %5. U-endeksi hafta içi hafta sonuna göre yaklaşık 6 puan yüksekti; çünkü hafta sonu insanlar sevmedikleri etkinliklere daha az zaman ayırıyor, işin gerginlik ve stresini yaşamıyor. En büyük sürpriz çocuklarla geçen zamandı: Amerikalı kadınlar için bu, ev işinden bile biraz daha az keyifliydi. Fransız ve Amerikalı kadınlar arasındaki az sayıdaki farktan biri burada çıktı: Fransız kadınlar çocuklarıyla daha az zaman geçiriyor ama bundan daha çok keyif alıyor; belki çocuk bakımına daha kolay erişebildikleri ve öğleden sonraları çocukları etkinliklere taşımaya daha az zaman harcadıkları için.",
+   "noktalar": [
+    "İşe gidiş %29, iş %27, çocuk bakımı %24",
+    "Ev işi %18, sosyalleşme ve TV %12, seks %5",
+    "Hafta içi U-endeksi ~6 puan daha yüksek",
+    "ABD'li kadınlar için çocuklarla zaman, ev işinden biraz daha az keyifli"
+   ]
+  },
+  {
+   "baslik": "Anlık ruh hâli: durum ve dikkat belirler",
+   "metin": "Bir andaki ruh hâli mizaca ve genel mutluluğa bağlıdır, ama gün ve hafta içinde de çok dalgalanır; esas belirleyici o anki durumdur. Örneğin iş yerindeki ruh hâli, yan haklar ve statü gibi genel iş doyumunu etkileyen faktörlerden pek etkilenmez. Daha önemli olanlar durumsal faktörlerdir: iş arkadaşlarıyla sosyalleşme fırsatı, yüksek gürültü, zaman baskısı (önemli bir olumsuz duygu kaynağı) ve patronun hemen yanında olması; ilk çalışmada yalnız kalmaktan daha kötü olan tek şey buydu. Anahtar dikkattir: duygusal durumumuzu büyük ölçüde neye dikkat ettiğimiz belirler. İstisnalar vardır; mutlu bir aşk içindeyken trafikte bile sevinç duyabilir, yas tutarken komik bir filmde bile kederli kalabiliriz. Yemekten zevk almak için yemek yediğini fark etmen gerekir: Fransız ve Amerikalı kadınlar yemeğe benzer zaman ayırıyordu, ama Fransızlarda yemeğin odak etkinlik olma olasılığı iki kat fazlaydı; Amerikalılar yemeği başka işlerle birleştiriyor ve zevkleri sulanıyordu.",
+   "noktalar": [
+    "İş yerinde ruh hâlini statü değil anlık durum belirler",
+    "Zaman baskısı ve patronun varlığı olumsuz",
+    "Duygu durumumuzu neye dikkat ettiğimiz belirler",
+    "Fransız kadınlarda yemek iki kat daha sık odak etkinlik"
+   ]
+  },
+  {
+   "baslik": "Bireyler ve toplum için çıkarımlar",
+   "metin": "Zaman kullanımı insanların bir ölçüde kontrol edebildiği alanlardan biridir. Çok az kişi iradesiyle daha güneşli bir mizaca sahip olabilir, ama bazıları hayatını işe gidip gelmeye daha az, sevdiği insanlarla sevdiği şeylere daha çok zaman ayıracak şekilde düzenleyebilir. Deneyimi iyileştirmenin bir yolu da zamanı televizyon gibi pasif boş zamandan sosyalleşme ve egzersiz gibi aktif boş zamana kaydırmaktır. Toplum düzeyinde çalışanlar için daha iyi ulaşım, çalışan kadınlar için çocuk bakımına erişim ve yaşlılar için sosyalleşme fırsatları, toplumun U-endeksini düşürmenin görece etkili yolları olabilir; yalnızca %1'lik düşüş bile milyonlarca saatlik önlenmiş acı demektir. Ekipteki iktisatçı Alan Krueger, bu yöntemin unsurlarını ulusal istatistiklere sokma çabasına öncülük etti.",
+   "noktalar": [
+    "Zaman kullanımı kontrol edebildiğimiz bir alan",
+    "Pasif boş zamandan aktif boş zamana geç",
+    "Ulaşım, çocuk bakımı, yaşlılar için sosyal fırsatlar",
+    "U-endeksinde %1 düşüş = milyonlarca saat daha az acı"
+   ]
+  },
+  {
+   "baslik": "Gallup: yaşanan iyi oluş ile yaşam değerlendirmesi",
+   "metin": "Deneyimlenen iyi oluş ölçümleri artık ABD, Kanada ve Avrupa'da büyük ulusal anketlerde rutin olarak kullanılıyor; Gallup Dünya Anketi bunları ABD'de ve 150'den fazla ülkede milyonlarca kişiye taşıdı. Anketler önceki günün duygularını DRM'den daha az ayrıntıyla soruyor. Dev örneklemler, durumsal faktörlerin, fiziksel sağlığın ve sosyal temasın önemini doğruladı; baş ağrısı insanı perişan eder ve bir günün duygularını tahmin eden ikinci en iyi etken, kişinin arkadaşları ya da akrabalarıyla temas kurup kurmadığıdır. Kahneman'a göre mutluluğun, sevdiğin ve seni seven insanlarla zaman geçirme deneyimi olduğunu söylemek pek az abartılı olur. Gallup iki şeyi karşılaştırmaya izin veriyor: insanların yaşarken deneyimlediği iyi oluş ve hayatlarını değerlendirirken verdikleri yargı. Yaşam değerlendirmesi Cantril Kendinden Çıpalı Çabalama Ölçeği (Cantril Self-Anchoring Striving Scale) ile ölçülür: 0'dan 10'a bir merdiven; en üst basamak senin için mümkün olan en iyi hayat, en alt en kötü hayat; şu an hangi basamaktasın?",
+   "noktalar": [
+    "Gallup: ABD ve 150'den fazla ülkede milyonlarca yanıt",
+    "Günün duygularının ikinci en iyi tahmincisi: arkadaş ve akrabayla temas",
+    "Mutluluk ≈ sevdiklerinle geçirilen zaman",
+    "Cantril merdiveni: 0 (en kötü hayat) – 10 (en iyi hayat)"
+   ]
+  },
+  {
+   "baslik": "Hangi etkenler hangi ölçüyü etkiler?",
+   "metin": "Bazı etkenler yaşam değerlendirmesini yaşama deneyiminden daha çok etkiler. Eğitim bir örnektir: daha fazla eğitim daha yüksek yaşam değerlendirmesiyle ilişkilidir, ama daha yüksek deneyimlenen iyi oluşla değil; en azından ABD'de eğitimliler daha fazla stres bildiriyor. Kötü sağlık ise deneyimlenen iyi oluşu yaşam değerlendirmesinden çok daha güçlü biçimde olumsuz etkiler. Çocuklarla yaşamak günlük duygular cinsinden önemli bir bedel yükler; ebeveynler arasında stres ve öfke bildirimleri yaygındır, ama yaşam değerlendirmesine olumsuz etkisi daha küçüktür. Dini katılımın olumlu duygu ve stres azalması üzerindeki olumlu etkisi, yaşam değerlendirmesi üzerindekinden görece büyüktür; yine de şaşırtıcı biçimde din depresyon ya da endişe duygularını azaltmıyor.",
+   "noktalar": [
+    "Eğitim: değerlendirmeyi yükseltir, deneyimi değil (ABD'de stres daha yüksek)",
+    "Kötü sağlık: deneyimi çok daha güçlü etkiler",
+    "Çocuklarla yaşam: günlük duygularda bedel, değerlendirmede küçük etki",
+    "Din: olumlu duygu ve stres azalması; depresyon ve endişeye etkisiz"
+   ]
+  },
+  {
+   "baslik": "Para mutluluk satın alır mı?",
+   "metin": "Günlük 1.000 Amerikalıyla yapılan Gallup-Healthways İyi Oluş Endeksi'nin 450.000'den fazla yanıtının analizi şaşırtıcı derecede net bir cevap veriyor: yoksul olmak insanı perişan eder; zengin olmak yaşam doyumunu artırabilir, ama ortalamada deneyimlenen iyi oluşu iyileştirmez. Ağır yoksulluk hayatın diğer talihsizliklerinin etkisini büyütür. Gelir dağılımının üst üçte ikisinde baş ağrısı, üzüntü ve endişe bildirenlerin oranını %19'dan %38'e çıkarıyor; en yoksul onda birde ise bu oranlar %38 ve %70: hem başlangıç yüksek hem artış çok daha büyük. Boşanma ve yalnızlığın etkilerinde de benzer farklar var; hafta sonunun olumlu etkisi de çok yoksullarda belirgin biçimde daha küçük. Deneyimlenen iyi oluşun artmayı bıraktığı doyum noktası, pahalı bölgelerde yıllık yaklaşık 75.000 dolarlık hane geliriydi (yaşam maliyeti düşük yerlerde daha az olabilir); bunun üstündeki gelirlerin deneyime ortalama etkisi tam olarak sıfırdı. Akla yatkın bir yorum, yüksek gelirin küçük zevklerden keyif alma becerisini azaltmasıdır: zenginlik fikriyle hazırlanan (priming) öğrencilerin çikolata yerken yüzlerindeki haz ifadesi azalmıştı. Yaşam doyumu ise gelirle, deneyime etkisinin bittiği noktanın çok ötesine kadar artmaya devam ediyor; Kahneman'a göre yaşam doyumu deneyimin kusurlu bir ölçüsü değil, bambaşka bir şeydir.",
+   "noktalar": [
+    "Yoksulluk perişan eder; zenginlik deneyimi iyileştirmez",
+    "Baş ağrısı: üst gelir %19→%38, en yoksul onda bir %38→%70",
+    "Doyum noktası: pahalı bölgelerde ~75.000 $ hane geliri",
+    "Zenginlik priming'i çikolata keyfini azalttı",
+    "Yaşam doyumu gelirle artmaya devam eder"
+   ]
+  }
+ ],
+ "puf": [
+  "Mutluluğunu artırmak istiyorsan önce zamanını nasıl kullandığına bak; kitaba göre mizacını değiştiremesen de takvimini değiştirebilirsin.",
+  "Bir hafta boyunca günlerini DRM gibi epizodlara bölüp her birini 0-6 arası puanla; hangi etkinliklerin U-endeksini yükselttiğini gör.",
+  "İşe gidiş süresini kısaltmak (taşınmak, uzaktan çalışmak, saat kaydırmak) günlük deneyimi en çok iyileştirebilecek kaldıraçlardan biri olabilir.",
+  "Televizyon gibi pasif boş zamanın bir kısmını sosyalleşmeye ve egzersize kaydır.",
+  "Sevdiğin ve seni seven insanlarla geçirdiğin zamanı takvimde korunan bir kalem yap; günün duygularını en iyi tahmin eden etkenlerden biri bu.",
+  "Yemek yerken yalnızca yemek ye: dikkat dağılınca zevk de sulanıyor.",
+  "Ekip yönetiyorsan zaman baskısını ve yöneticinin sürekli tepede durmasını azaltmanın iş yerindeki ruh hâline statü ve yan haklardan daha çok etki edebileceğini bil.",
+  "Bir işi ya da projeyi kesintiye uğratılınca rahatsız oluyorsan, bu akışta olduğunun işaretidir; bu tür işleri hayatında artırmaya çalış.",
+  "Gelir hedeflerini belirlerken, deneyimlenen iyi oluşun belirli bir gelirden sonra artmadığını hatırla; fazlası yaşam doyumunu artırabilir ama günlük keyfi değil.",
+  "Bütçen arttıkça küçük ve ucuz zevklerin tadını çıkarma becerini bilinçli olarak koru.",
+  "Birinin “Hayatımdan memnunum” demesiyle günlerini iyi geçirmesinin farklı şeyler olabileceğini unutma; ikisini ayrı ayrı sor.",
+  "Toplumsal ya da kurumsal politika tasarlarken hedefi U-endeksini düşürmek olarak koy: depresyon ve ağır yoksullukla mücadele öncelikli olmalı."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yönetici çalışan memnuniyetini artırmak için iki seçenek arasında: unvanları ve yan hakları iyileştirmek ya da toplantı yoğunluğunu ve teslim baskısını azaltıp ekip içi sosyalleşmeye zaman açmak.",
+   "soru": "Hedef, çalışanların iş yerindeki ANLIK ruh hâlini iyileştirmekse kitaba göre hangisi daha etkili olur?",
+   "secenekler": [
+    "Unvan ve yan hakları iyileştirmek, çünkü statü belirleyicidir",
+    "Her ikisinin de anlık ruh hâline hiçbir etkisi yoktur",
+    "Zaman baskısını azaltıp sosyalleşmeye alan açmak",
+    "Yalnızca maaşları artırmak, çünkü gelir her şeyi belirler"
+   ],
+   "aciklama": "Kitaba göre iş yerindeki ruh hâlini statü ve yan haklar gibi genel iş doyumu faktörleri değil, sosyalleşme fırsatı, gürültü, zaman baskısı ve patronun varlığı gibi durumsal faktörler belirler."
+  },
+  {
+   "durum": "Yıllık hane geliri 300.000 dolar olan bir çift, gelirlerini ikiye katlarsa günlerinin çok daha keyifli geçeceğine inanıyor.",
+   "soru": "Gallup-Healthways bulgularına göre en olası sonuç nedir?",
+   "secenekler": [
+    "Hem yaşam doyumu hem günlük keyif belirgin biçimde artar",
+    "Günlük keyif artar ama yaşam doyumu değişmez",
+    "Yaşam doyumu artabilir, günlük deneyim değişmez",
+    "Hem yaşam doyumu hem günlük keyif kesinlikle düşer"
+   ],
+   "aciklama": "Doyum noktasının (pahalı bölgelerde ~75.000 $) üstünde gelirin deneyimlenen iyi oluşa ortalama etkisi sıfırdır; yaşam doyumu ise artmaya devam edebilir."
+  },
+  {
+   "durum": "Bir belediye kısıtlı bütçesiyle toplumsal iyi oluşu artırmak istiyor. Seçenekler: şehir merkezine lüks bir opera binası, toplu taşımayı hızlandırmak, ya da çalışan ebeveynler için kreş kapasitesini artırmak.",
+   "soru": "Kitabın U-endeksi yaklaşımına en uygun öncelik hangisi?",
+   "secenekler": [
+    "Opera binası, çünkü kültürel hazzı ve kent imajını artırır",
+    "Ulaşım ve çocuk bakımı, çünkü acıda geçen zamanı azaltır",
+    "Hiçbiri, çünkü iyi oluş tamamen genetik mizaca bağlıdır",
+    "Gelir vergisini düşürmek, çünkü para her durumda mutluluk getirir"
+   ],
+   "aciklama": "Kahneman, işgücü için daha iyi ulaşımı, çalışan kadınlar için çocuk bakımını ve yaşlılar için sosyalleşme fırsatlarını U-endeksini düşürmenin görece etkili yolları olarak sayıyor."
+  },
+  {
+   "durum": "Bir arkadaşın öğle yemeğini her gün masasında e-postalarına bakarak yiyor ve “Yemekten hiç keyif almıyorum” diyor.",
+   "soru": "Kitaba göre en isabetli açıklama hangisi?",
+   "secenekler": [
+    "Yemek seçimi kötü olduğu için keyif alamıyor",
+    "Yemeğe dikkat etmediği için zevk sulanıyor",
+    "Öğle saatleri doğası gereği mutsuz saatlerdir",
+    "Masada yemek yemek her zaman ruh hâlini düşürür"
+   ],
+   "aciklama": "Bir şeyden zevk almak için ona dikkat etmek gerekir; Amerikalı kadınlar yemeği başka işlerle birleştirdiği için hazları sulanıyordu."
+  },
+  {
+   "durum": "Bir ankette “Hayatınızdan ne kadar memnunsunuz?” sorusuna yüksek puan veren bir avukat, DRM'de günlerinin büyük kısmında stres ve gerginlik bildiriyor.",
+   "soru": "Bu tutarsızlık kitaba göre nasıl yorumlanmalı?",
+   "secenekler": [
+    "Ankette yalan söylemiştir, gerçekte mutsuzdur",
+    "DRM ölçümü hatalıdır, yaşam doyumu doğrudur",
+    "İki ölçüm de aynı şeyi ölçtüğü için biri bozuktur",
+    "Yaşam değerlendirmesi ve deneyim ayrı şeylerdir"
+   ],
+   "aciklama": "Kahneman'a göre yaşam doyumu deneyimlenen iyi oluşun kusurlu bir ölçüsü değil, bambaşka bir şeydir. Eğitim gibi etkenler değerlendirmeyi yükseltirken stresi de artırabilir."
+  },
+  {
+   "durum": "Yeni ebeveyn olan bir çift, günlük hayatlarında stres ve öfkenin arttığını, ama hayatlarını genel olarak değerlendirdiklerinde memnun olduklarını söylüyor.",
+   "soru": "Bu durum Gallup bulgularıyla nasıl örtüşür?",
+   "secenekler": [
+    "Örtüşür; bedel günlük duyguda büyük, değerlendirmede küçük",
+    "Örtüşmez; çocuklar her iki ölçüyü de yükseltir",
+    "Örtüşmez; çocuklar yalnızca genel yaşam değerlendirmesini düşürür",
+    "Örtüşür; çocuklar günlük stresi tamamen ortadan kaldırır"
+   ],
+   "aciklama": "Kitaba göre çocuklarla yaşamak günlük duygular cinsinden önemli bir bedel yükler; yaşam değerlendirmesine olumsuz etkisi daha küçüktür."
+  },
+  {
+   "durum": "Bir sağlık bakanlığı, toplumdaki acıyı azaltmaya yönelik kaynakları dağıtıyor. Veriler, nüfusun yarısının neredeyse hiç hoş olmayan an yaşamadığını, küçük bir kesimin ise günün çoğunda sıkıntı çektiğini gösteriyor.",
+   "soru": "Bu bulgu kaynak dağıtımı için ne ima eder?",
+   "secenekler": [
+    "Acının çoğunu çeken küçük kesime odaklanmak",
+    "Kaynakları herkese eşit dağıtmak en verimlisidir",
+    "Acı her yere eşit dağıldığı için hedefleme gereksizdir",
+    "Mutlu çoğunluğun keyfini artırmak öncelik olmalıdır"
+   ],
+   "aciklama": "Duygusal acı çok eşitsiz dağılır; hastalık, mizaç ya da talihsizlik nedeniyle küçük bir kesim acının çoğunu çeker. Kitap depresyon ve ağır yoksullukla mücadeleyi öncelik olarak öneriyor."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Klasik “Hayatınızdan bir bütün olarak ne kadar memnunsunuz?” sorusu hangi benliğe hitap eder?",
+   "secenekler": [
+    "Hatırlayan benliğe",
+    "Deneyimleyen benliğe",
+    "Sistem 1'e",
+    "Hiçbir benliğe değil, yalnızca mizaca"
+   ],
+   "aciklama": "Soru açıkça hatırlayan benliğe yöneliktir; kişiyi hayatı hakkında düşünmeye davet eder."
+  },
+  {
+   "soru": "Kahneman'ın tanımına göre Helen'in mart ayında mutlu olması için hangisi gerekir?",
+   "secenekler": [
+    "Çoğu zamanı sürdürmek istediği işlerle geçmesi",
+    "Ay sonunda hayatından memnun olduğunu söylemesi",
+    "Ay boyunca en az bir tane gerçekten unutulmaz an yaşamış olması",
+    "Çevresinin onu mutlu biri olarak tanımlaması"
+   ],
+   "aciklama": "Tanım: çoğu zamanı sürdürmek istediği etkinliklerde, azı kaçmak istediği durumlarda ve çok az zamanı nötr durumda geçmesi."
+  },
+  {
+   "soru": "“Akış” (flow) kavramını kim ortaya attı?",
+   "secenekler": [
+    "Mihaly Csikszentmihalyi",
+    "Ed Diener ve öğrencileri",
+    "Alan Krueger",
+    "Daniel Gilbert ve Timothy Wilson"
+   ],
+   "aciklama": "Bir işe tamamen dalma hâline Mihaly Csikszentmihalyi akış adını verdi; deneyim örneklemesini de o icat etti."
+  },
+  {
+   "soru": "Kahneman'ın çocukluk anısında oyuncaklarından ve salıncaktan ayrılırken ağlaması neyin işaretidir?",
+   "secenekler": [
+    "Annesiyle aslında sorunlu bir ilişkisi olduğunun",
+    "Parka gitmekten hoşlanmadığının",
+    "Kesintiye dirençle belli olan iyi zamanın",
+    "Çocukların değişime hep direndiğinin"
+   ],
+   "aciklama": "Kesintiye direnç iyi vakit geçirdiğinin işaretiydi; hem oyuncaklarla hem salıncakta."
+  },
+  {
+   "soru": "Deneyim örneklemesinde (experience sampling) veriler nasıl toplanır?",
+   "secenekler": [
+    "Telefon rastgele anlarda o anı sorar",
+    "Kişi günün sonunda bütün gününü yazar",
+    "Kişi haftada bir yaşam doyumu anketi doldurur",
+    "Araştırmacı kişiyi gün boyu gözlemleyip not alır"
+   ],
+   "aciklama": "Cep telefonu günün rastgele anlarında titreşir; kişiye ne yaptığı, kiminle olduğu ve duygularının yoğunluğu sorulur."
+  },
+  {
+   "soru": "DRM neden geliştirildi?",
+   "secenekler": [
+    "Yaşam doyumu sorusunu anketlerden tamamen kaldırmak için",
+    "Deneyim örneklemesi pahalı ve yorucuydu",
+    "Erkeklerin duygularını ölçmek için",
+    "Hatırlayan benliği daha iyi ölçmek için"
+   ],
+   "aciklama": "Deneyim örneklemesi pahalı ve külfetliydi; DRM, onun sonuçlarına yaklaşan ve zaman kullanımı hakkında ek bilgi veren daha pratik bir alternatifti."
+  },
+  {
+   "soru": "DRM'de katılımcılardan önce ne yapmaları istenir?",
+   "secenekler": [
+    "Geçen yıllarını aylara bölmeleri",
+    "Bir hafta boyunca her saat başı ayrıntılı günlük tutmaları",
+    "Gelecek günü planlayıp tahmin etmeleri",
+    "Önceki günü sahne sahne epizodlara ayırmaları"
+   ],
+   "aciklama": "Önceki günü ayrıntısıyla yeniden yaşayıp bir filmin sahneleri gibi epizodlara bölerler, sonra her epizod için soruları yanıtlarlar."
+  },
+  {
+   "soru": "DRM'de duygular hangi ölçekte puanlandı?",
+   "secenekler": [
+    "1-5",
+    "0-10",
+    "1-7",
+    "0-6"
+   ],
+   "aciklama": "Her duygu 0 (yok) ile 6 (en yoğun) arasında ayrı ölçeklerde puanlandı."
+  },
+  {
+   "soru": "Bir epizod hangi durumda “hoş olmayan” sayıldı?",
+   "secenekler": [
+    "Bir olumsuz duygu tüm olumlulardan yüksekse",
+    "Ortalama duygu puanı 3'ün altındaysa",
+    "Kişi epizodu sonradan kötü olarak hatırladıysa",
+    "Epizod 30 dakikadan uzun sürdüyse"
+   ],
+   "aciklama": "Bir olumsuz duyguya tüm olumlu duygulardan daha yüksek puan verildiyse epizod hoş olmayan sayıldı."
+  },
+  {
+   "soru": "16 saatlik uyanık bir günün 4 saatini hoş olmayan durumda geçiren birinin U-endeksi kaçtır?",
+   "secenekler": [
+    "%4",
+    "%25",
+    "%16",
+    "%40"
+   ],
+   "aciklama": "4/16 = %25."
+  },
+  {
+   "soru": "U-endeksinin en büyük çekiciliği nedir?",
+   "secenekler": [
+    "Yalnızca hatırlayan benliğin yanıtlarını kullanması",
+    "Genetik mizaç farklarını hesaptan tamamen dışarıda bırakması",
+    "Ölçek yerine nesnel zaman ölçümüne dayanması",
+    "Gelirle doğrudan ve doğrusal ilişkili olması"
+   ],
+   "aciklama": "U-endeksi bir ölçeğe değil zamanın nesnel ölçümüne dayanır; %20'den %18'e düşüş, rahatsızlıkta geçen zamanın onda bir azalması demektir."
+  },
+  {
+   "soru": "DRM çalışmalarında Amerikalı, Fransız ve Danimarkalı kadınların U-endeksleri sırasıyla neydi?",
+   "secenekler": [
+    "%19, %16, %14",
+    "%14, %16, %19",
+    "%19, %14, %16",
+    "%16, %19, %14"
+   ],
+   "aciklama": "ABD %19, Fransa %16, Danimarka %14."
+  },
+  {
+   "soru": "Ortabatı'daki 1.000 kadında en yüksek U-endeksine sahip etkinlik hangisiydi?",
+   "secenekler": [
+    "İş yerinde çalışma",
+    "Çocuk bakımı",
+    "Sabah işe gidiş",
+    "Ev işi ve temizlik"
+   ],
+   "aciklama": "Sabah işe gidiş %29 ile ilk sıradaydı; ardından iş %27, çocuk bakımı %24 geliyordu."
+  },
+  {
+   "soru": "Amerikalı kadınlar için çocuklarla geçen zamanla ilgili en büyük sürpriz neydi?",
+   "secenekler": [
+    "Ev işinden biraz daha az keyifli bulunması",
+    "Seksten bile daha keyifli bulunması",
+    "Televizyon izlemekle tam olarak aynı olması",
+    "Hiçbir hoş olmayan an içermemesi"
+   ],
+   "aciklama": "Çocuklarla geçen zaman Amerikalı kadınlar için ev işinden bile biraz daha az keyifliydi; Fransız kadınlar ise daha az zaman geçirip daha çok keyif alıyordu."
+  },
+  {
+   "soru": "Kitaba göre iş yerindeki anlık ruh hâlini en az etkileyen hangisidir?",
+   "secenekler": [
+    "Zaman baskısı",
+    "Patronun hemen yanında olması",
+    "İş arkadaşlarıyla sosyalleşme fırsatı",
+    "Yan haklar ve statü"
+   ],
+   "aciklama": "Genel iş doyumunu etkileyen yan haklar ve statü, anlık ruh hâlini pek etkilemez; durumsal faktörler daha önemlidir."
+  },
+  {
+   "soru": "İlk çalışmada yalnız kalmaktan daha kötü olan tek durum neydi?",
+   "secenekler": [
+    "Trafikte sıkışmak",
+    "Patronun hemen yanında olmak",
+    "Gürültülü bir ortamda çalışmak",
+    "Ev işi yapmak"
+   ],
+   "aciklama": "Patronun hemen yanında olması, ilk çalışmada yalnız kalmaktan daha kötü olan tek şeydi."
+  },
+  {
+   "soru": "Fransız ve Amerikalı kadınların yemek deneyimindeki fark neydi?",
+   "secenekler": [
+    "Fransızlar yemeğe her gün iki kat daha fazla zaman ayırıyordu",
+    "Amerikalılar yemekten daha fazla keyif alıyordu",
+    "İki grup arasında hiçbir fark yoktu",
+    "Fransızlarda yemek iki kat daha sık odak etkinlikti"
+   ],
+   "aciklama": "Yemeğe benzer zaman ayırıyorlardı, ama Fransızlarda yemek iki kat daha sık odaktaydı; Amerikalılar yemeği başka işlerle birleştirince haz sulanıyordu."
+  },
+  {
+   "soru": "Kitaba göre deneyimi iyileştirmenin bir yolu hangisidir?",
+   "secenekler": [
+    "Aktif boş zamanı azaltıp dinlenmeye ağırlık vermek",
+    "Mizacı irade gücüyle daha neşeli hâle getirmek",
+    "Daha fazla televizyon izleyerek stresi azaltmak",
+    "Pasif boş zamandan aktif boş zamana geçmek"
+   ],
+   "aciklama": "Zamanı TV gibi pasif boş zamandan sosyalleşme ve egzersiz gibi aktif boş zamana kaydırmak öneriliyor."
+  },
+  {
+   "soru": "Gallup verilerine göre bir günün duygularının ikinci en iyi tahmincisi nedir?",
+   "secenekler": [
+    "O günkü hava durumu",
+    "Kişinin o günkü gelir durumu",
+    "Arkadaş ya da akrabalarla temas",
+    "O günün hafta içi mi yoksa hafta sonu mu olduğu"
+   ],
+   "aciklama": "İkinci en iyi tahminci arkadaş ya da akrabalarla temastır; kitap baş ağrısının insanı perişan ettiğini de belirtiyor."
+  },
+  {
+   "soru": "Cantril merdiveninde en üst basamak neyi temsil eder?",
+   "secenekler": [
+    "Toplumdaki en zengin ve ünlü kişinin hayatını",
+    "Ortalama bir vatandaşın hayatını",
+    "Kişi için mümkün olan en iyi hayatı",
+    "Kişinin geçmişteki en mutlu dönemini"
+   ],
+   "aciklama": "En üst basamak kişi için mümkün olan en iyi hayat, en alt en kötü hayattır; kişi şu an hangi basamakta olduğunu söyler."
+  },
+  {
+   "soru": "Eğitim düzeyi iyi oluşun iki boyutunu nasıl etkiler?",
+   "secenekler": [
+    "Her iki boyutu da eşit biçimde yükseltir",
+    "Deneyimi yükseltir, değerlendirmeyi düşürür",
+    "Değerlendirmeyi yükseltir, deneyimi değil",
+    "Hiçbir boyutu etkilemez"
+   ],
+   "aciklama": "Daha fazla eğitim daha yüksek yaşam değerlendirmesiyle ilişkili, ama deneyimlenen iyi oluşla değil; ABD'de eğitimliler daha fazla stres bildiriyor."
+  },
+  {
+   "soru": "Kitaba göre dini katılım hangisini AZALTMIYOR?",
+   "secenekler": [
+    "Günlük stres düzeyini",
+    "Depresyon ve endişeyi",
+    "Olumsuz duygunun genel düzeyini",
+    "Olumlu duygu eksikliğini"
+   ],
+   "aciklama": "Din olumlu duygu ve stres azalması üzerinde görece olumlu etki yapar, ama şaşırtıcı biçimde depresyon ve endişeyi azaltmaz."
+  },
+  {
+   "soru": "En yoksul onda birlik kesimde baş ağrısı üzüntü ve endişe bildirenlerin oranını nasıl değiştiriyor?",
+   "secenekler": [
+    "%19'dan %38'e",
+    "%38'den %70'e",
+    "%10'dan %20'ye",
+    "%50'den %60'a"
+   ],
+   "aciklama": "Üst üçte ikide %19→%38, en yoksul onda birde %38→%70: hem başlangıç hem artış daha büyük."
+  },
+  {
+   "soru": "Deneyimlenen iyi oluşun artmayı bıraktığı gelir düzeyi kitapta nasıl verilmiş?",
+   "secenekler": [
+    "Her yerde yıllık yaklaşık 200.000 $ kişisel gelir",
+    "Pahalı bölgelerde yıllık yaklaşık 75.000 $ hane geliri",
+    "Pahalı bölgelerde yıllık yaklaşık 50.000 $ kişisel gelir",
+    "Ulusal medyan gelirin tam iki katı düzeyinde"
+   ],
+   "aciklama": "Doyum noktası pahalı bölgelerde yaklaşık 75.000 dolarlık hane geliridir; yaşam maliyeti düşük yerlerde daha az olabilir."
+  },
+  {
+   "soru": "Çikolata deneyi hangi yorumu destekliyor?",
+   "secenekler": [
+    "Şekerin mutluluğu kalıcı ve ölçülebilir biçimde artırdığını",
+    "Öğrencilerin çikolatayı çok sevdiğini",
+    "Priming'in yüz ifadesini etkilemediğini",
+    "Zenginliğin küçük zevkleri azalttığını"
+   ],
+   "aciklama": "Zenginlik fikriyle hazırlanan öğrencilerin çikolata yerken yüzlerindeki haz ifadesi azaldı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Klasik yaşam doyumu sorusu",
+   "arka": "“Her şey göz önüne alındığında hayatınızdan ne kadar memnunsunuz?” — hatırlayan benliğe hitap eder."
+  },
+  {
+   "on": "Helen mart ayında mutluydu (tanım)",
+   "arka": "Zamanının çoğu sürdürmek istediği etkinliklerde, azı kaçmak istediği durumlarda, çok azı nötr hâlde geçti."
+  },
+  {
+   "on": "Akış (flow)",
+   "arka": "Csikszentmihalyi: bir işe tamamen dalma; kesinti istenmez."
+  },
+  {
+   "on": "Kesintiye direnç",
+   "arka": "İyi vakit geçirildiğinin işareti (Kahneman'ın oyuncak ve salıncak anısı)."
+  },
+  {
+   "on": "Deneyim örneklemesi (experience sampling)",
+   "arka": "Telefon rastgele anlarda sinyal verir; ne yaptığın, kiminle olduğun ve duyguların sorulur."
+  },
+  {
+   "on": "DRM (Gün Yeniden Kurma Yöntemi)",
+   "arka": "Önceki günü epizodlara böl; her epizod için etkinlik, kişiler ve duygular (0-6)."
+  },
+  {
+   "on": "DRM'nin dayanağı",
+   "arka": "Geçmiş bir durumu ayrıntılı hatırlayanlar o duyguları da yeniden yaşayabilir."
+  },
+  {
+   "on": "U-endeksi",
+   "arka": "Zamanın hoş olmayan durumda geçen yüzdesi. 16 saatin 4'ü → %25."
+  },
+  {
+   "on": "Hoş olmayan epizod",
+   "arka": "Bir olumsuz duygu tüm olumlu duygulardan daha yüksek puanlandıysa."
+  },
+  {
+   "on": "Ülkelere göre U-endeksi (kadınlar)",
+   "arka": "ABD %19, Fransa %16, Danimarka %14."
+  },
+  {
+   "on": "Etkinliklere göre U-endeksi",
+   "arka": "İşe gidiş %29, iş %27, çocuk bakımı %24, ev işi %18, sosyalleşme %12, TV %12, seks %5."
+  },
+  {
+   "on": "Hafta içi vs hafta sonu",
+   "arka": "U-endeksi hafta içi yaklaşık 6 puan daha yüksek."
+  },
+  {
+   "on": "Acının dağılımı",
+   "arka": "Yarısı hiç hoş olmayan epizod yaşamıyor; acının çoğunu küçük bir kesim çekiyor."
+  },
+  {
+   "on": "İş yerinde ruh hâli",
+   "arka": "Statü ve yan haklar değil; sosyalleşme, gürültü, zaman baskısı, patronun varlığı belirler."
+  },
+  {
+   "on": "Dikkat ve haz",
+   "arka": "Zevk almak için yaptığını fark etmelisin; Fransızlarda yemek iki kat daha sık odaktaydı."
+  },
+  {
+   "on": "Pasif vs aktif boş zaman",
+   "arka": "TV'den sosyalleşme ve egzersize geçmek deneyimi iyileştirir."
+  },
+  {
+   "on": "Alan Krueger",
+   "arka": "Ekipteki iktisatçı; yöntemi ulusal istatistiklere sokma çabasına öncülük etti."
+  },
+  {
+   "on": "Mutluluğun kısa tanımı",
+   "arka": "Sevdiğin ve seni seven insanlarla zaman geçirme deneyimi (küçük bir abartıyla)."
+  },
+  {
+   "on": "Cantril Kendinden Çıpalı Çabalama Ölçeği",
+   "arka": "0-10 merdiven: en üst senin için en iyi hayat, en alt en kötü; şu an hangi basamaktasın?"
+  },
+  {
+   "on": "Eğitim ve iyi oluş",
+   "arka": "Yaşam değerlendirmesini yükseltir, deneyimi değil; ABD'de daha fazla stres."
+  },
+  {
+   "on": "Kötü sağlık ve çocuklar",
+   "arka": "Kötü sağlık deneyimi çok daha güçlü etkiler; çocuklar günlük duygularda bedel yükler."
+  },
+  {
+   "on": "Din ve iyi oluş",
+   "arka": "Olumlu duygu ve stres azalması; ama depresyon ve endişeyi azaltmaz."
+  },
+  {
+   "on": "Para ve mutluluk",
+   "arka": "Yoksulluk perişan eder; zenginlik yaşam doyumunu artırabilir ama deneyimi ortalamada iyileştirmez."
+  },
+  {
+   "on": "Gelir doyum noktası",
+   "arka": "Pahalı bölgelerde ~75.000 $ hane geliri; üstünde deneyime ortalama etki sıfır."
+  },
+  {
+   "on": "Yoksulluk ve baş ağrısı",
+   "arka": "Üst üçte iki: %19→%38; en yoksul onda bir: %38→%70."
+  },
+  {
+   "on": "Çikolata priming deneyi",
+   "arka": "Zenginlik fikriyle hazırlanan öğrencilerin çikolata keyfi azaldı."
+  }
+ ],
+ "gorsel_sorular": []
+}

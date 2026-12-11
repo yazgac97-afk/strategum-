@@ -1,0 +1,553 @@
+{
+ "id": "ci03",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 2 — Karşılıklılık (Reciprocation)",
+ "baslik": "Karşılıklılık Kuralı: Evrensel ve Ezici Bir Güç",
+ "alt": "Noel kartlarından Krishna çiçeklerine, Kongre'den süpermarket peynirine",
+ "ozet": "Karşılıklılık kuralı, başkasının bize verdiğini aynı türden bir şeyle geri ödememiz gerektiğini söyler; bilinen her insan toplumunda vardır ve insan türünün gelişiminde kilit rol oynamıştır. Bu modül kuralın kökenini, Regan'ın kola deneyini, kuralın “sevme” etkisini bile silecek kadar güçlü olduğunu ve Hare Krishna, siyaset, bedava numune ve Amway örneklerinde nasıl kullanıldığını anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "Noel kartı deneyi ve kuralın tanımı",
+   "metin": "Bölüm, “Eski al-ver… ve al” alt başlığı ve Emerson'un “Her borcu, faturayı Tanrı yazmış gibi öde” sözüyle açılıyor. Bir üniversite profesörü, hiç tanımadığı bir grup insana Noel kartı gönderiyor. Beklediğinden çok daha fazla tepki geliyor: Onu hiç tanımayan ve adını bile duymamış insanlardan kartlar yağıyor. Kart gönderenlerin büyük çoğunluğu bu tanımadıkları profesörün kim olduğunu sormuyor bile; kart geliyor, tık, vızz, otomatik olarak karşılık gönderiliyor. Bu küçük çalışma, karşılıklılık kuralının (rule for reciprocation) işleyişini gösteriyor: Bir başkasının bize sağladığını aynı türden bir şeyle geri ödemeye çalışmalıyız. Bize iyilik yapana iyilik, doğum günümüzü hatırlayana hediye, bizi partiye çağırana davet borçluyuz. Bu borçluluk o kadar olağan ki İngilizcede “much obliged” (çok minnettarım, borçluyum) ifadesi “teşekkür ederim” anlamına geliyor; başka dillerde de benzeri var.",
+   "noktalar": [
+    "Tanımadığı kişilere kart gönderen profesöre kartlar yağdı",
+    "Çoğu kişi gönderenin kim olduğunu sormadı bile",
+    "Kural: bize verileni aynı türden bir şeyle geri öde",
+    "İyilik, hediye ve davetler geleceğe dönük borç yaratır",
+    "“Much obliged” = teşekkür; dil bile borçluluğu yansıtır"
+   ]
+  },
+  {
+   "baslik": "Kural her toplumda var: Gouldner, Leakey, Tiger ve Fox",
+   "metin": "Kuralın en etkileyici yanı insan kültüründeki yaygınlığı. Sosyolog Alvin Gouldner, yoğun araştırmalar sonunda bu kurala uymayan hiçbir insan toplumu bulunmadığını bildiriyor; her toplumun içinde de her türlü alışverişe sinmiş durumda. Yazara göre karşılıklılıktan doğan gelişmiş bir borçluluk sistemi insan kültürüne özgü bir nitelik olabilir. Arkeolog Richard Leakey insanı insan yapan özün bu olduğunu söylüyor: Atalarımız yiyeceklerini ve becerilerini “onurlu bir yükümlülük ağı” içinde paylaşmayı öğrendikleri için insanız. Kültürel antropologlar Lionel Tiger ve Robin Fox da bu “borçluluk ağını” insana özgü bir uyum mekanizması olarak görüyor: İş bölümüne, farklı malların ve hizmetlerin değiş tokuşuna (böylece uzmanların ortaya çıkmasına) ve bireyleri çok verimli birimlere bağlayan karşılıklı bağımlılıklara imkân tanıyor.",
+   "noktalar": [
+    "Gouldner: kurala uymayan insan toplumu yok",
+    "Leakey: “onurlu bir yükümlülük ağı” bizi insan yaptı",
+    "Tiger ve Fox: “borçluluk ağı” insana özgü uyum mekanizması",
+    "Ağ; iş bölümünü, takası ve uzmanlaşmayı mümkün kıldı"
+   ]
+  },
+  {
+   "baslik": "Geleceğe dönük yükümlülük: vermeden vermek",
+   "metin": "Tiger ve Fox'un anlattığı türden toplumsal ilerlemeyi mümkün kılan, yükümlülük duygusunun geleceğe dönük olması. Yaygın ve güçlü bir “sonra geri ödeyeceğim” duygusu, insanın sosyal evriminde muazzam bir fark yarattı; çünkü biri, başkasına yiyecek, enerji ya da bakım verirken bunun kaybolmadığından emin olabiliyordu. Evrim tarihinde ilk kez bir birey, kaynaklarını aslında elden çıkarmadan verebiliyordu. Böylece bir tarafın önce kendi kaynağını ortaya koymasını gerektiren işlemlere karşı doğal çekingenlik azaldı. Yardımlaşma, hediyeleşme, savunma ve ticaret için gelişmiş ve eşgüdümlü sistemler mümkün oldu ve bu sistemlere sahip toplumlar büyük yarar sağladı. Bu kadar uyum sağlayıcı sonuçları olan bir kuralın, toplumsallaşma sürecinde hepimize derinlemesine yerleştirilmesi şaşırtıcı değil.",
+   "noktalar": [
+    "Yükümlülük geleceğe dönüktür",
+    "Veren, kaynağının kaybolmayacağından emin olur",
+    "“Vermeden vermek” evrimde bir ilkti",
+    "Yardım, hediye, savunma ve ticaret sistemleri doğdu",
+    "Kural toplumsallaşmayla derinden öğretilir"
+   ]
+  },
+  {
+   "baslik": "Etiyopya'dan Meksika'ya 5.000 dolar",
+   "metin": "Karşılıklı yükümlülüğün geleceğe ne kadar uzanabileceğini gösteren en çarpıcı örnek 1985'ten. O yıl Etiyopya dünyanın en büyük acısını yaşıyordu: ekonomi çökmüş, kuraklık ve iç savaş gıda kaynaklarını yok etmiş, insanlar binlercesi hastalık ve açlıktan ölüyordu. Yazar, Meksika'dan Etiyopya'ya 5.000 dolarlık bir yardım gitmesine şaşırmazdı. Ama okuduğu kısa bir haber, paranın ters yönde gittiğini söylüyordu: Etiyopya Kızılhaçı yetkilileri parayı o yılki Mexico City depremlerinin kurbanlarına göndermişti. Şaşkınlığını gideren açıklamayı, aynı şeyi soran bir gazeteci bulmuştu: Meksika, 1935'te İtalya Etiyopya'yı işgal ettiğinde Etiyopya'ya yardım göndermişti. Yarım yüzyıl sonra kültürel farklara, uzak mesafelere, kıtlığa ve acil kişisel çıkara rağmen yükümlülük galip gelmişti.",
+   "noktalar": [
+    "1985: açlık çeken Etiyopya, depremzede Meksika'ya 5.000 dolar gönderdi",
+    "Neden: Meksika 1935'teki İtalyan işgalinde Etiyopya'ya yardım etmişti",
+    "Yükümlülük 50 yıl sonra bile işledi",
+    "Kültür, mesafe, kıtlık ve çıkar kuralı durduramadı"
+   ]
+  },
+  {
+   "baslik": "Kurala uymayana yapıştırılan etiketler",
+   "metin": "Toplumlar karşılıklılık kuralından ciddi bir rekabet avantajı sağladığı için üyelerini ona uymaya ve inanmaya özenle eğitir. Hepimize kurala uymamız öğretilmiştir ve ihlal edenlere uygulanan toplumsal yaptırımları, alayı biliriz. Bu kişilere taktığımız etiketler olumsuzlukla yüklüdür: beleşçi (moocher), nankör (ingrate), borcundan kaçan (welsher). Alıp karşılığında bir şey vermeye çalışmayanlardan genel olarak hoşlanılmadığı için onlardan biri sayılmamak adına çok ileri gidebiliriz. Yazarın kelime oyunuyla: İşte tam bu “ileri gitme” noktasında, borçluluğumuzdan kazanç sağlayacak kişiler tarafından sık sık “kazıklanırız”.",
+   "noktalar": [
+    "Toplum, kuralın avantajı yüzünden üyelerini ona göre eğitir",
+    "Etiketler: beleşçi, nankör, borcundan kaçan",
+    "Bu etiketlerden kaçmak için çok ileri gideriz",
+    "Bu çaba, borçluluğumuzu sömürenlere kapı açar"
+   ]
+  },
+  {
+   "baslik": "Regan'ın kola deneyi",
+   "metin": "Cornell Üniversitesi'nden Dennis Regan'ın deneyinde katılımcı, “sanat beğenisi” çalışması bahanesiyle başka bir katılımcıyla birlikte tabloları puanlıyor. Öteki kişi, adına Joe diyelim, aslında Regan'ın asistanı. Bir koşulda Joe kısa bir mola sırasında odadan çıkıp iki şişe Coca-Cola ile dönüyor: “Deneyciye kendime kola alabilir miyim diye sordum, olur dedi, sana da bir tane aldım.” Öbür koşulda eli boş dönüyor; bunun dışında iki koşulda da tamamen aynı davranıyor. Puanlama bitip deneyci odadan çıkınca Joe bir iyilik istiyor: Yeni bir araba için piyango bileti satıyor, en çok satarsa 50 dolar ödül kazanacak; bileti 25 sent ve “ne kadar alırsan o kadar iyi.” Sonuç net: Kola ikram edilen katılımcılar, bir şey almayanlara göre iki kat fazla bilet aldı.",
+   "noktalar": [
+    "Joe aslında deneycinin asistanıydı",
+    "Bir koşulda istenmemiş bir kola ikram etti",
+    "Sonra 25 sentlik piyango bileti istedi (en çok satana 50 dolar)",
+    "Kola alanlar iki kat fazla bilet aldı"
+   ]
+  },
+  {
+   "baslik": "Kural ezicidir: sevmeyi bile siler",
+   "metin": "Karşılıklılığın bu kadar etkili bir itaat aracı olmasının nedeni gücü: Borçluluk duygusu olmasa kesinlikle reddedilecek ricalara bile “evet” dedirtebilir. Regan, birinden hoşlanmanın ricaya uymayı nasıl etkilediğini de ölçmek istedi; katılımcılara Joe'yu ne kadar sevdiklerini soran ölçekler doldurttu. Beklendiği gibi, Joe'yu daha çok sevenler genelde daha çok bilet aldı. Asıl ilginç olan şu: Kola ikram edilen koşulda bu ilişki tamamen ortadan kalktı. Joe'ya borçlu hissedenler için onu sevip sevmemek fark etmedi; Joe'dan hoşlanmadığını belirtenler de hoşlananlar kadar bilet aldı. Kural, normalde itaati belirleyen bir etkeni, ricacıyı sevmeyi, tamamen bastırdı. Bunun anlamı şu: Normalde hoşlanmayacağımız kişiler, sevimsiz satıcılar, itici tanıdıklar, garip ya da sevilmeyen örgütlerin temsilcileri, ricadan önce küçük bir iyilik yaparak isteklerini yaptırma şanslarını büyük ölçüde artırabilir.",
+   "noktalar": [
+    "Normalde: daha çok sevilen daha çok bilet sattı",
+    "Kola koşulunda sevme etkisi tamamen silindi",
+    "Joe'yu sevmeyenler de sevenler kadar bilet aldı",
+    "Sevmediğimiz kişiler bile küçük bir iyilikle etkili olabilir"
+   ]
+  },
+  {
+   "baslik": "Hare Krishna'nın “önce hayırsever, sonra dilenci” stratejisi",
+   "metin": "Hare Krishna Derneği, kökleri Kalküta'ya uzanan, yüzyıllık bir Doğu dinî tarikatı; 1970'lerde hem üye hem servet olarak olağanüstü büyüdü. Ana gelir kaynağı kamusal alanlarda yoldan geçenlerden bağış istemek. İlk yıllarda tıraşlı başlar, bol cübbeler, boncuklar ve çanlarla sokakta toplu ilahi söyleyerek para istediler; dikkat çekiyordu ama bağış getirmiyordu, çünkü ortalama Amerikalı onları tuhaf buluyordu. Ticari bir şirket olsalar insanların sevmediği şeyleri değiştirirlerdi; ama kıyafet ve görünüş dinî inançlara bağlıydı. Çözümleri parlaktı: Hedef kişinin onlardan hoşlanmasını gereksiz kılan, karşılıklılığa dayanan bir yönteme geçtiler. Havalimanı gibi kalabalık yerlerde bağış istemeden önce bir “hediye” veriyorlar: bir kitap (genellikle Bhagavad Gita), derneğin Back to Godhead dergisi ya da en ucuz hâliyle bir çiçek. Kişi istemediğini söylese bile hediyeyi geri almıyorlar: “Hayır, bu size hediyemiz.” Ancak bundan sonra bağış istiyorlar. Bu strateji derneğe büyük kazanç sağladı ve ABD ile yurt dışındaki 321 merkezde tapınak, işletme, ev ve mülk edinmelerini finanse etti.",
+   "noktalar": [
+    "Sorun: halk onları tuhaf buluyor, bağış vermiyordu",
+    "Görünüşü değiştiremezlerdi; dinî anlamı vardı",
+    "Çözüm: önce hediye (kitap, dergi ya da çiçek), sonra bağış",
+    "Hediye geri alınmıyor: “Bu size hediyemiz”",
+    "Sonuç: 321 merkezde mülk edinmeyi finanse eden gelir"
+   ]
+  },
+  {
+   "baslik": "Toplum Krishnalara nasıl karşı koydu?",
+   "metin": "Yazara göre bu taktik artık eskisi kadar işe yaramıyor; kural zayıfladığı için değil, insanlar ondan korunmanın yollarını bulduğu için. Bir kez tuzağa düşen birçok yolcu artık havalimanlarında cübbeli Krishna üyelerini fark edip yolunu değiştiriyor ve “hediyeyi” savuşturmaya önceden hazırlanıyor. Dernek buna karşı üyelerini modern kıyafetlerle, hatta ellerinde uçuş çantası ya da bavulla dolaştırmayı denedi; ama kılık değiştirmek de pek işe yaramadı. Havalimanı yönetimleri de Krishnaların bağış toplamasını belirli bölgelerle sınırladı ve tabelalarla, anonslarla orada bağış topladıklarını duyurdu. Yazar burada önemli bir ayrıntıya dikkat çekiyor: Krishnalarla, hediyelerinin gücüne direnerek değil, ondan kaçınarak savaşmayı seçtik. Çünkü karşılıklılık kuralı, onu çiğnemek istemeyeceğimiz kadar güçlü ve toplumsal açıdan değerli.",
+   "noktalar": [
+    "Yolcular Krishnaları görünce yolunu değiştirmeye başladı",
+    "Kılık değiştirme (modern kıyafet, bavul) pek işe yaramadı",
+    "Havalimanları bölge sınırlaması ve anonslar getirdi",
+    "Hediyeye direnmek yerine ondan kaçınmayı seçtik",
+    "Kuralı çiğnemek istemeyiz; o kadar güçlü ve değerli"
+   ]
+  },
+  {
+   "baslik": "Siyasette karşılıklılık: tepeden tabana",
+   "metin": "Siyaset, kuralın her düzeyde görüldüğü bir alan. En tepede seçilmiş temsilciler oy takası (logrolling) ve iyilik alışverişi yapar; bir temsilcinin karakterine uymayan bir oyu çoğu zaman tasarının sahibine geri ödenen bir iyiliktir. Lyndon Johnson başkanlığının başında, karşı oldukları düşünülen kongre üyelerinin bile oyuyla çok sayıda programı geçirdi; siyaset bilimcilere göre neden, Meclis ve Senato'da geçirdiği uzun yıllarda biriktirdiği iyiliklerdi. Jimmy Carter ise iki mecliste büyük Demokrat çoğunluğa rağmen zorlandı; Washington dışından geldiğini, orada kimseye borçlu olmadığını söyleyerek kampanya yapmıştı, sorun da oradaki kimsenin ona borçlu olmamasıydı. İkinci düzeyde şirketlerin yargı ve yasama yetkililerine hediye verme isteği ve buna karşı çıkarılan yasal kısıtlamalar var; tasarruf ve kredi skandalında dolandırıcılıktan mahkûm olan Charles Keating, beş senatörün kampanyasına verdiği 1,3 milyon dolarla senatörlerin onun lehine yaptıkları arasında bağ olup olmadığı sorulunca “Kesinlikle öyle umuyorum” demişti. Tabanda ise yerel parti örgütleri seçmenlere küçük iyilikler yaparak adaylarını iktidarda tutar. Oyuncu Sally Kellerman, 1992'de Jerry Brown'u neden desteklediği sorulunca şöyle dedi: Yirmi yıl önce taşınırken on arkadaşından yardım istemiş, gelen tek kişi Brown olmuştu.",
+   "noktalar": [
+    "Tepe: oy takası (logrolling) ve iyilik alışverişi",
+    "Johnson biriktirdiği iyilikleri tahsil etti; Carter'a kimse borçlu değildi",
+    "Keating: 1,3 milyon dolar, beş senatör, “Kesinlikle öyle umuyorum”",
+    "Taban: yerel örgütler seçmene küçük iyilikler yapar",
+    "Kellerman: taşınmaya gelen tek arkadaş Jerry Brown'du"
+   ]
+  },
+  {
+   "baslik": "Bedava numune ve Amway'in BUG'ı",
+   "metin": "Pazarlamada bedava numunenin uzun ve başarılı bir geçmişi var. Görünen amaç, müşterinin ürünü deneyip beğenip beğenmediğini görmesi ve bu meşru bir istek; ama numunenin güzelliği, aynı zamanda bir hediye olması ve karşılıklılık kuralını devreye sokması. Jujitsu tarzında, numune veren kişi yalnızca bilgi verme niyetindeymiş gibi görünürken hediyenin borçlandırıcı gücünü serbest bırakır. Süpermarketlerde peynir ya da et küplerini tadan birçok kişi, gülümseyen görevliye yalnızca kürdanı geri verip uzaklaşmayı zor bulur ve ürünü pek beğenmese bile biraz alır. Vance Packard'ın The Hidden Persuaders kitabındaki Indiana'lı market sahibi, müşterilerin peynirden kendi dilimlerini kesmesine izin vererek birkaç saatte 450 kilo civarında (bin libre) peynir sattı. Kapı kapı satış yapan ve yıllık bir buçuk milyar dolarlık satışa ulaşan Amway ise BUG adlı bir düzenek kullanıyor: Mobilya cilası, deterjan, şampuan, böcek ilacı gibi ürünlerden oluşan bir set müşteriye 24, 48 ya da 72 saatliğine “ücretsiz ve yükümlülüksüz” bırakılıyor. Gizli Amway kariyer kılavuzu bunu “kimsenin reddedemeyeceği bir teklif” diye tanımlıyor. Süre sonunda temsilci gelip sipariş alıyor; birkaç günde hiçbir şişe bitmediği için kalan ürünler bir sonraki müşteriye taşınıyor ve bir temsilcinin bölgesinde aynı anda birkaç BUG dolaşabiliyor. Şaşkın ama mutlu dağıtıcıların raporlarına göre müşteriler ortalama olarak BUG'ın toplam miktarının yaklaşık yarısını satın alıyor.",
+   "noktalar": [
+    "Numune hem bilgi hem hediyedir; hediye borç yaratır",
+    "Süpermarkette tadan çoğu kişi ürünü satın alır",
+    "Indiana: müşteriler kendi dilimini kesti, birkaç saatte bin libre peynir satıldı",
+    "Amway BUG: 24-72 saat ücretsiz ürün seti",
+    "Müşteriler ortalama setin yaklaşık yarısını satın aldı"
+   ]
+  },
+  {
+   "baslik": "Ekmeğini paylaşan asker ve Diane Louie",
+   "metin": "Kural para ya da ticaretin söz konusu olmadığı kişisel durumlarda da güçlü. Avrupalı bilim insanı Eibl-Eibesfeldt, Birinci Dünya Savaşı'nda sorgulamak için düşman askeri yakalamakla görevli bir Alman askerini anlatıyor. Uzman asker yine iki cephe arasındaki ölüm bölgesini geçip siperinde yemek yiyen yalnız bir düşman askerini gafil avlıyor. Korkmuş esir, elinde yalnızca bir parça ekmekle, belki hayatının en önemli hareketini yapıyor ve düşmanına ekmeğinden veriyor. Alman bu hediyeden o kadar etkileniyor ki görevini tamamlayamıyor, eli boş geri dönüp üstlerinin öfkesiyle yüzleşiyor. Bunun tersi de var: Diane Louie hayatını bir hediyeyi reddederek kurtardı. Kasım 1978'de Guyana'daki Jonestown'da lider Jim Jones toplu intihar emri verdiğinde sakinlerin çoğu zehirli içeceği içip öldü; Louie emre uymayıp ormana kaçtı. Bunu, daha önce hastayken Jones'un sunduğu özel yemeği reddetmesine bağlıyor: Bu ayrıcalıkları kabul ederse Jones'un onu elinde tutacağını, ona hiçbir şey borçlu olmak istemediğini söylüyor.",
+   "noktalar": [
+    "Ekmek paylaşan esir, Alman askerinin görevini bozdu",
+    "Kaynak: Eibl-Eibesfeldt, Birinci Dünya Savaşı",
+    "Diane Louie, Jonestown 1978: Jones'un özel yemeğini reddetti",
+    "Borçlu olmamak, emre direnme gücünü korudu"
+   ]
+  }
+ ],
+ "puf": [
+  "Birinden beklenmedik bir hediye aldığında içindeki “borç” sıcaklığını fark et; bu his doğaldır ama bir sonraki isteği otomatik onaylatmamalı.",
+  "Sevmediğin biri sana küçük bir iyilik yaptıktan sonra bir şey isterse dikkatini artır: Regan deneyinde sevmeme bile kuralı durduramadı.",
+  "Süpermarkette ya da mağazada numune tattıktan sonra “denedim, teşekkürler” deyip uzaklaşmak tamamen meşrudur; numune bir satın alma sözleşmesi değildir.",
+  "“Ücretsiz deneme” paketi ya da evine bırakılan ürün seti, karşılıklılık baskısı yaratmak için de tasarlanmış olabilir; deneme bitince yalnızca gerçekten istediğini al.",
+  "Kalabalık yerlerde birisi eline bir şey tutuşturup geri almıyorsa, almamak ya da kibarca yere bırakıp yürümek hakkındır.",
+  "İş hayatında ilişki kurmanın en sağlıklı yolu, karşılık beklemeden gerçekten yararlı bir iyilik yapmaktır; insanlar bunu uzun süre hatırlar.",
+  "Kariyerinin başında başkalarına yardım etmek, Johnson örneğindeki gibi ileride “tahsil edilebilecek” bir iyi niyet birikimi yaratır.",
+  "Bir yöneticinin, yatırımcının ya da tedarikçinin sana sunduğu ayrıcalıkları kabul etmeden önce Diane Louie'yi hatırla: Kime borçlanmak istediğini sen seç.",
+  "Siyasetçilere ya da kamu görevlilerine hediye verilmesine yasal sınır konmasının nedeni bu kuralın gücüdür; hediye tarafsızlığı gerçekten etkiler.",
+  "Bir kuruluş seni ikna etmek için önce sevilmeye değil hediye vermeye çalışıyorsa, beğenisiz bir ricacının stratejisiyle karşı karşıya olabilirsin.",
+  "Uzun süre önce yapılmış bir iyilik bile güçlü bir borç bırakabilir; Etiyopya örneğinde 50 yıl geçmişti. Eski iyilikleri hatırlamak ilişkileri besler."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir AVM'de bir stant görevlisi eline küçük bir el kremi tüpü tutuşturuyor; “hediyemiz” diyor ve hemen ardından pahalı bir bakım seti için “sadece beş dakika” istiyor.",
+   "soru": "Karşılıklılık kuralını bilen biri en sağlıklı nasıl davranır?",
+   "secenekler": [
+    "Kremi aldığı için borçlu hissedip seti satın almak",
+    "Teşekkür edip seti istemediğini sakince söylemek",
+    "Görevliye bağırıp kremi yere atarak uzaklaşmak",
+    "Kremi kabul ettiği için beş dakika dinlemeye mecbur olmak"
+   ],
+   "aciklama": "Numune bir sözleşme değildir. Kibar ama net bir ret, hem kuralın baskısından kurtarır hem de gereksiz kabalıktan kaçınır."
+  },
+  {
+   "durum": "Ofiste pek sevmediğin bir iş arkadaşın sabah sana kahve getirdi. Öğleden sonra hafta sonu nöbetini seninle değiştirmek istiyor.",
+   "soru": "Regan deneyinin ışığında en akıllıca tepki hangisi?",
+   "secenekler": [
+    "Kahve geldiği için düşünmeden nöbeti değiştirmeyi kabul etmek",
+    "Kahveyi geri ödemek için ona para vermeye kalkmak",
+    "Nöbet isteğini kahveden bağımsız olarak değerlendirmek",
+    "Onu sevmediğin için isteğini sebepsiz yere reddetmek"
+   ],
+   "aciklama": "Regan'da sevmeme bile borç duygusunu durduramadı. Büyük isteği küçük ikramdan ayırıp kendi değeriyle tartmak gerekir."
+  },
+  {
+   "durum": "Yeni bir mahalleye taşındın ve komşularınla iyi ilişki kurmak istiyorsun.",
+   "soru": "Kitaptaki karşılıklılık mantığını etik biçimde kullanmanın yolu hangisi?",
+   "secenekler": [
+    "Karşılık beklemeden ufak bir ikramla kendini tanıtmak",
+    "İlk gün komşulardan küçük bir iyilik isteyerek tanışmak",
+    "Hediye verip hemen ardından bir ricada bulunmak",
+    "Kimseyle tanışmadan önce onların gelmesini beklemek"
+   ],
+   "aciklama": "Kural, ilişkiyi ilk adımı atan kişinin kaybetmeyeceği şekilde başlatmak için var. İçten bir ikram, bir istekle eşlenmediği sürece sağlıklı bir başlangıçtır."
+  },
+  {
+   "durum": "Bir tedarikçi şirketin satın alma müdürü olarak sana pahalı bir tatil paketi “hediye” ediliyor. Gelecek ay büyük bir ihale kararı vereceksin.",
+   "soru": "Kitabın siyaset ve Diane Louie örneklerinden hareketle ne yapmalısın?",
+   "secenekler": [
+    "Hediyeyi kabul edip ihalede tarafsız kalacağına güvenmek",
+    "Hediyeyi kabul edip ihaleyi o tedarikçiye vermek",
+    "Hediyeyi kabul edip kimseye bundan söz etmemek",
+    "Hediyeyi reddedip kararını borçsuz biçimde vermek"
+   ],
+   "aciklama": "Keating örneği hediyelerin karşılık beklentisiyle verildiğini gösterir; Louie ise borçlanmamanın bağımsızlığı koruduğunu. Reddetmek tarafsızlığın en sağlam yoludur."
+  },
+  {
+   "durum": "Bir kozmetik firması evine üç günlüğüne “ücretsiz ve yükümlülüksüz” bir ürün seti bıraktı. Üç gün sonra temsilci sipariş için gelecek.",
+   "soru": "Amway BUG örneğini bilen biri temsilci geldiğinde ne yapmalı?",
+   "secenekler": [
+    "Ürünleri kullandığı için hepsini satın almak",
+    "Yalnızca gerçekten istediğini almak ya da hiç almamak",
+    "Kullanılan kısmın parasını ödeyip seti geri vermek",
+    "Ayıp olmasın diye setin en az yarısını sipariş etmek"
+   ],
+   "aciklama": "BUG'da müşteriler ortalama setin yarısını aldı; çünkü kullandıkları ürünleri borç gibi hissettiler. Deneme ürününü hediye değil satış aracı olarak görmek kararı özgürleştirir."
+  },
+  {
+   "durum": "Bir dernek sana yıllar önce burs vermişti. Şimdi dernek mezunlardan gönüllü mentorluk istiyor ve senin vaktin var.",
+   "soru": "Karşılıklılık kuralının sağlıklı işleyişi açısından bu durum nasıl değerlendirilmeli?",
+   "secenekler": [
+    "Bu bir manipülasyon taktiği olduğu için kesinlikle reddedilmeli",
+    "Burs çok eskide kaldığı için hiçbir borç yoktur",
+    "Gerçek bir iyiliğe gönüllü karşılık vermek sağlıklıdır",
+    "Ancak dernek yazılı sözleşme isterse yardım edilmeli"
+   ],
+   "aciklama": "Kural, gerçek iyiliklerin geri ödendiği “onurlu yükümlülük ağı” için var. Etiyopya örneği eski iyiliklerin de anlamlı olduğunu gösterir."
+  },
+  {
+   "durum": "Kampanya döneminde bir aday mahallene ücretsiz çay ve simit dağıtıyor, ardından oy istiyor.",
+   "soru": "Kitaptaki taban siyaseti örneğine göre bilinçli bir seçmen ne yapmalı?",
+   "secenekler": [
+    "İkram aldığı için o adaya oy vermeyi bir borç bilmek",
+    "İkramı reddetmeyip adaya oy sözü vermek",
+    "Oyunu adayın programına bakarak bağımsızca vermek",
+    "İkramı alıp diğer adaylardan da ikram beklemek"
+   ],
+   "aciklama": "Yerel örgütler küçük iyiliklerle oy toplar. İkramın borç duygusunu fark edip oyu adayın kendisine göre vermek kuralın tuzağından korur."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Noel kartı deneyinde profesöre kart gönderenlerin çoğu ne yaptı?",
+   "secenekler": [
+    "Profesörün kim olduğunu araştırdı",
+    "Kim olduğunu sormadan karşılık gönderdi",
+    "Kartı iade edip açıklama istedi",
+    "Yalnızca telefonla teşekkür etti"
+   ],
+   "aciklama": "Büyük çoğunluk tanımadıkları profesörün kimliğini sormadan otomatik olarak kart gönderdi."
+  },
+  {
+   "soru": "Karşılıklılık kuralı en kısa hâliyle ne söyler?",
+   "secenekler": [
+    "Herkese her zaman ve her koşulda eşit davranmamız gerektiğini",
+    "Yalnızca istediğimiz iyilikleri ödememiz gerektiğini",
+    "Bize verileni aynı türden bir şeyle ödememiz gerektiğini",
+    "Büyük iyilikleri parayla geri ödememiz gerektiğini"
+   ],
+   "aciklama": "Kural, bir başkasının bize sağladığını aynı türden bir şeyle geri ödemeye çalışmamızı söyler."
+  },
+  {
+   "soru": "Sosyolog Alvin Gouldner karşılıklılık kuralı hakkında ne bildiriyor?",
+   "secenekler": [
+    "Yalnızca Batı toplumlarında bulunduğunu",
+    "Kurala uymayan hiçbir insan toplumu olmadığını",
+    "Modern toplumlarda giderek kaybolduğunu",
+    "Sadece aile içi ilişkilerde geçerli olduğunu"
+   ],
+   "aciklama": "Gouldner yoğun araştırma sonunda kuralı benimsemeyen hiçbir toplum bulunmadığını bildirir."
+  },
+  {
+   "soru": "“Onurlu bir yükümlülük ağı” ifadesi kime aittir?",
+   "secenekler": [
+    "Lionel Tiger",
+    "Eibl-Eibesfeldt",
+    "Alvin Gouldner",
+    "Richard Leakey"
+   ],
+   "aciklama": "Arkeolog Richard Leakey, atalarımızın yiyecek ve beceriyi bu ağ içinde paylaşmayı öğrendiği için insan olduğumuzu söyler."
+  },
+  {
+   "soru": "Tiger ve Fox'a göre “borçluluk ağı” neyi mümkün kıldı?",
+   "secenekler": [
+    "İş bölümünü ve uzmanlaşmayı",
+    "Tek başına yaşamayı ve göçebeliği",
+    "Yazının ve paranın icadını",
+    "Avcılığın tamamen bırakılmasını"
+   ],
+   "aciklama": "Ağ; iş bölümüne, mal ve hizmet takasına, uzmanların gelişmesine ve verimli birimlere imkân tanır."
+  },
+  {
+   "soru": "Yükümlülüğün geleceğe dönük olması evrimde neden önemliydi?",
+   "secenekler": [
+    "İnsanları rakip gruplara karşı daha saldırgan yaptığı için",
+    "Kaynakları aslında elden çıkarmadan vermeyi sağladığı için",
+    "Her bireyin kendi yiyeceğini üretmesini zorunlu kıldığı için",
+    "Hediyeleşmeyi yalnızca akrabalarla sınırladığı için"
+   ],
+   "aciklama": "Veren, verdiğinin kaybolmayacağından emin olabildi; böylece önce bir tarafın vermesini gerektiren işlemlerin önündeki çekingenlik azaldı."
+  },
+  {
+   "soru": "1985'te Etiyopya Kızılhaçı Meksika'ya neden 5.000 dolar gönderdi?",
+   "secenekler": [
+    "Meksika'nın 1935'teki yardımına karşılık vermek için",
+    "Meksika'dan karşılığında gıda yardımı almak için",
+    "Uluslararası bir anlaşma bunu zorunlu kıldığı için",
+    "Meksika'da yaşayan Etiyopyalı göçmenlere yardım etmek için"
+   ],
+   "aciklama": "Meksika, 1935'te İtalya Etiyopya'yı işgal ettiğinde yardım göndermişti; borç yarım yüzyıl sonra ödendi."
+  },
+  {
+   "soru": "Kitaba göre kurala uymayanlara takılan etiketlerden biri hangisidir?",
+   "secenekler": [
+    "Hayırsever",
+    "Beleşçi",
+    "Cömert",
+    "Bonkör"
+   ],
+   "aciklama": "Moocher (beleşçi), ingrate (nankör) ve welsher (borcundan kaçan) gibi olumsuz etiketler kullanılır."
+  },
+  {
+   "soru": "Regan deneyinde Joe'nun piyango bileti ricası neydi?",
+   "secenekler": [
+    "Biletleri 1 dolardan satın almak",
+    "Biletleri arkadaşlarına ücretsiz dağıtmak",
+    "Biletleri 25 sentten satın almak",
+    "Bir bilet alıp ona hediye etmek"
+   ],
+   "aciklama": "Joe 25 sentlik biletler satıyordu; en çok satarsa 50 dolar ödül kazanacaktı."
+  },
+  {
+   "soru": "Regan deneyinde kola ikram edilen katılımcılar ne kadar bilet aldı?",
+   "secenekler": [
+    "Diğerleriyle aynı sayıda",
+    "Diğerlerinden yarı yarıya az",
+    "Diğerlerinin üç katı kadar",
+    "Diğerlerinin tam iki katı kadar"
+   ],
+   "aciklama": "Borçlu hissedenler, iyilik görmeyenlere göre iki kat fazla bilet aldı."
+  },
+  {
+   "soru": "Regan deneyinin “sevme” ile ilgili ikinci bulgusu nedir?",
+   "secenekler": [
+    "Kola alanlarda sevme, bilet sayısını etkilemedi",
+    "Joe'yu sevmeyenler kola alsalar bile hiç bilet almadı",
+    "Kola ikramı Joe'nun daha çok sevilmesine yol açtı",
+    "Sevme her iki koşulda da tek belirleyici etkendi"
+   ],
+   "aciklama": "Kola koşulunda sevme ile itaat arasındaki ilişki tamamen silindi; borç duygusu sevmeyi bastırdı."
+  },
+  {
+   "soru": "Hare Krishna Derneği bağış toplamada hangi sorunu yaşıyordu?",
+   "secenekler": [
+    "Bağış toplamak yasal olarak yasaklanmıştı",
+    "Halk onların görünüşünü tuhaf buluyordu",
+    "Üyeleri bağış istemeyi dinen reddediyordu",
+    "Havalimanları onları tamamen dışarı atmıştı"
+   ],
+   "aciklama": "Ortalama Amerikalı onları tuhaf buluyordu; görünüş dinî inançlara bağlı olduğu için değiştirilemiyordu."
+  },
+  {
+   "soru": "Krishnaların yeni yönteminin özü neydi?",
+   "secenekler": [
+    "Önce sevilmek, sonra bağış istemek",
+    "Önce bağış istemek, sonra teşekkür etmek",
+    "Önce bir hediye vermek, sonra bağış istemek",
+    "Önce ilahi söylemek, sonra kitap satmak"
+   ],
+   "aciklama": "Önce bir kitap, dergi ya da çiçek “hediye” edilir; ancak sonra bağış istenir."
+  },
+  {
+   "soru": "Toplum Krishna taktiğine karşı çoğunlukla nasıl korundu?",
+   "secenekler": [
+    "Hediyeyi alıp karşılık vermeyerek",
+    "Krishnalarla tartışarak",
+    "Bağışları yasaklayarak",
+    "Onlarla karşılaşmaktan özenle kaçınarak"
+   ],
+   "aciklama": "Yazara göre hediyeye direnmek yerine ondan kaçınmayı seçtik; kural çiğnemek istemeyeceğimiz kadar güçlü ve değerli."
+  },
+  {
+   "soru": "Siyaset bilimcilere göre Lyndon Johnson'ın yasa başarısının asıl nedeni neydi?",
+   "secenekler": [
+    "Yıllar boyunca başkalarına yaptığı iyilikler",
+    "Güçlü bir medya kampanyası",
+    "Kongre'deki tek parti çoğunluğu",
+    "Kamuoyu yoklamalarındaki yüksek destek"
+   ],
+   "aciklama": "Meclis ve Senato'daki uzun yıllarında başkalarına yaptığı iyilikleri başkanken tahsil etti."
+  },
+  {
+   "soru": "Kitaba göre Jimmy Carter'ın Kongre'deki zorluklarının olası nedeni neydi?",
+   "secenekler": [
+    "Kongre'de kendi partisinin azınlıkta kalması",
+    "Washington'da kimsenin ona borçlu olmaması",
+    "Programlarının çok pahalı bulunması",
+    "Basının ona sürekli saldırması"
+   ],
+   "aciklama": "Carter kimseye borçlu olmadığını söyleyerek kampanya yapmıştı; sorun, kimsenin de ona borçlu olmamasıydı."
+  },
+  {
+   "soru": "Charles Keating, beş senatöre verdiği 1,3 milyon dolar hakkında ne dedi?",
+   "secenekler": [
+    "Paranın tamamen yasal bir bağış olduğunu",
+    "Senatörlerden hiçbir şey beklemediğini",
+    "Karşılık görmeyi kesinlikle umduğunu",
+    "Paranın hayır işlerine gittiğini"
+   ],
+   "aciklama": "Bağış ile senatörlerin onun lehine yaptıkları arasında bağ olup olmadığı sorulunca “Kesinlikle öyle umuyorum” dedi."
+  },
+  {
+   "soru": "Sally Kellerman Jerry Brown'u neden destekliyordu?",
+   "secenekler": [
+    "Brown onun filmlerini finanse ettiği için",
+    "Taşınırken yardıma gelen tek arkadaş olduğu için",
+    "Brown ona önemli bir devlet görevi vaat ettiği için",
+    "Brown'un seçim programını en mantıklı bulduğu için"
+   ],
+   "aciklama": "Taşınırken on arkadaşından yardım istemiş, gelen tek kişi Brown olmuştu."
+  },
+  {
+   "soru": "Bedava numunenin karşılıklılık açısından “güzelliği” nedir?",
+   "secenekler": [
+    "Ürünü üretmenin firmaya çok ucuza gelmesi",
+    "Hem bilgi verip hem hediye işlevi görmesi",
+    "Müşteriyi yasal olarak satın almaya bağlaması",
+    "Rakip ürünleri piyasadan hızla silmesi"
+   ],
+   "aciklama": "Numune veren, yalnızca bilgilendiriyormuş gibi görünürken hediyenin borçlandırıcı gücünü serbest bırakır."
+  },
+  {
+   "soru": "Amway'in BUG uygulamasında müşteriler ortalama ne kadar ürün satın aldı?",
+   "secenekler": [
+    "Setin tamamını",
+    "Setin dörtte birini",
+    "Setin yaklaşık yarısını",
+    "Setten hiçbir ürün almadılar"
+   ],
+   "aciklama": "Dağıtıcı raporlarına göre müşteriler ortalama BUG'ın toplam miktarının yaklaşık yarısını aldı."
+  },
+  {
+   "soru": "Birinci Dünya Savaşı'ndaki Alman asker neden görevini tamamlamadı?",
+   "secenekler": [
+    "Düşman askeri ondan daha güçlü çıktığı için",
+    "Üstleri görevi son anda iptal ettiği için",
+    "Esir ona ekmeğinden küçük bir parça verdiği için",
+    "Siperde başka askerler de olduğu için"
+   ],
+   "aciklama": "Ekmek hediyesinden o kadar etkilendi ki esiri bırakıp eli boş döndü."
+  },
+  {
+   "soru": "Diane Louie Jonestown'da hayatta kalmasını neye bağlıyor?",
+   "secenekler": [
+    "Jones'a herkesten çok güvenmesine",
+    "Jones'un sunduğu özel yemeği reddetmesine",
+    "Toplu intihar günü kasabanın dışında bulunmasına",
+    "Zehirli içeceğin ona yetmemesine"
+   ],
+   "aciklama": "Hastayken Jones'un özel yemeğini reddetmişti; ona borçlu olmadığı için emrine direnebildi."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Karşılıklılık kuralı (rule for reciprocation)",
+   "arka": "Bir başkasının bize sağladığını aynı türden bir şeyle geri ödemeye çalışmalıyız."
+  },
+  {
+   "on": "Bölümün epigrafı",
+   "arka": "Emerson: “Her borcu, faturayı Tanrı yazmış gibi öde.”"
+  },
+  {
+   "on": "Noel kartı deneyi",
+   "arka": "Tanımadığı insanlara kart gönderen profesöre, kim olduğunu sormadan kart gönderdiler."
+  },
+  {
+   "on": "“Much obliged”",
+   "arka": "“Çok borçluyum”; İngilizcede “teşekkür ederim” anlamına gelir. Teşekkür bile borçluluğu yansıtır."
+  },
+  {
+   "on": "Alvin Gouldner",
+   "arka": "Karşılıklılık kuralına uymayan hiçbir insan toplumu olmadığını bildiren sosyolog."
+  },
+  {
+   "on": "Richard Leakey",
+   "arka": "Atalarımız “onurlu bir yükümlülük ağı” içinde paylaşmayı öğrendikleri için insanız."
+  },
+  {
+   "on": "Tiger ve Fox",
+   "arka": "“Borçluluk ağı”: iş bölümü, takas, uzmanlaşma ve verimli birimler sağlayan uyum mekanizması."
+  },
+  {
+   "on": "Vermeden vermek",
+   "arka": "Geleceğe dönük yükümlülük sayesinde kaynak, kaybolmayacağı bilinerek verilebildi."
+  },
+  {
+   "on": "Etiyopya – Meksika (1985)",
+   "arka": "Açlık çeken Etiyopya, Meksika'nın 1935'teki yardımına karşılık depremzedelere 5.000 dolar gönderdi."
+  },
+  {
+   "on": "Moocher, ingrate, welsher",
+   "arka": "Beleşçi, nankör, borcundan kaçan: kurala uymayanlara takılan olumsuz etiketler."
+  },
+  {
+   "on": "Regan deneyi: temel bulgu",
+   "arka": "İstenmemiş 1 kola alan katılımcılar Joe'dan iki kat fazla piyango bileti aldı."
+  },
+  {
+   "on": "Regan deneyi: sevme bulgusu",
+   "arka": "Kola koşulunda Joe'yu sevmek ya da sevmemek bilet sayısını etkilemedi; kural sevmeyi bastırdı."
+  },
+  {
+   "on": "Hare Krishna stratejisi",
+   "arka": "Önce hediye (Bhagavad Gita, Back to Godhead dergisi ya da çiçek), geri almayı reddet, sonra bağış iste."
+  },
+  {
+   "on": "Krishna stratejisinin kazancı",
+   "arka": "321 merkezde tapınak, işletme, ev ve mülk edinmeyi finanse etti."
+  },
+  {
+   "on": "Toplumun Krishnalara karşı savunması",
+   "arka": "Kaçınma: yol değiştirmek, bölge sınırlaması, tabela ve anonslar. Direnmek yerine kaçındık."
+  },
+  {
+   "on": "Oy takası (logrolling)",
+   "arka": "Seçilmiş temsilcilerin birbirlerinin tasarılarına oy vererek iyilik alışverişi yapması."
+  },
+  {
+   "on": "Johnson ve Carter",
+   "arka": "Johnson biriktirdiği iyilikleri tahsil etti; Carter'a Washington'da kimse borçlu değildi."
+  },
+  {
+   "on": "Charles Keating",
+   "arka": "Beş senatöre 1,3 milyon dolar; karşılık bekleyip beklemediği sorulunca “Kesinlikle öyle umuyorum.”"
+  },
+  {
+   "on": "Sally Kellerman",
+   "arka": "Jerry Brown'u destekledi; yirmi yıl önce taşınmasına gelen on arkadaştan tek kişi oydu."
+  },
+  {
+   "on": "Bedava numune",
+   "arka": "Bilgi verir gibi görünen ama hediye olarak karşılıklılığı tetikleyen pazarlama aracı."
+  },
+  {
+   "on": "Indiana'lı market sahibi",
+   "arka": "Müşteriler kendi peynir dilimlerini kesince birkaç saatte bin libre peynir sattı (Vance Packard)."
+  },
+  {
+   "on": "Amway BUG",
+   "arka": "24, 48 ya da 72 saat ücretsiz bırakılan ürün seti; müşteriler ortalama yaklaşık yarısını satın aldı."
+  },
+  {
+   "on": "BUG neden ekonomik?",
+   "arka": "Birkaç günde ürünler bitmediği için kalanlar bir sonraki müşteriye taşınır; aynı anda birkaç BUG dolaşabilir."
+  },
+  {
+   "on": "Ekmek veren esir",
+   "arka": "Birinci Dünya Savaşı: esirin ekmek hediyesi, Alman askerinin görevini bozdu (Eibl-Eibesfeldt)."
+  },
+  {
+   "on": "Diane Louie",
+   "arka": "Jones'un özel yemeğini reddetti; ona borçlu olmadığı için Jonestown'daki ölüm emrine direnebildi."
+  }
+ ],
+ "gorsel_sorular": []
+}

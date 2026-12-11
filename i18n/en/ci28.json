@@ -1,0 +1,459 @@
+{
+"id": "ci28",
+"kitap": "cialdini",
+"bolum": "Chapter 4 — Social Proof: Truths Are Us",
+"baslik": "Uncertainty and the Bystander Effect: Why Does No One Help in a Crowd?",
+"alt": "Pluralistic ignorance, the Genovese case and the most effective way to get help in an emergency",
+"ozet": "Social proof works best in uncertain situations where we are not sure of ourselves. In this module you will learn about “pluralistic ignorance,” in which everyone looks at everyone else and appears calm, the controversy created by the Kitty Genovese case, and Latané and Darley's bystander research. Most important of all is what may be Cialdini's most vital advice in the book: if you need help in an emergency, single out one person from the crowd and tell them clearly what to do.",
+"dersler": [
+{
+"baslik": "The first condition: uncertainty",
+"metin": "Cialdini says every weapon of influence works better under certain conditions, and that we need to know those conditions to protect ourselves. The Chicago cult provided the first clue for social proof: what triggered the members' search for converts was their shaken confidence. In general, when we are unsure of ourselves, when the situation is unclear or ambiguous, in short, when uncertainty reigns, we are most likely to look to the actions of others and accept them as correct.",
+"noktalar": [
+"Every weapon of influence has conditions under which it works best",
+"The first condition for social proof: uncertainty",
+"When we are unsure, we look to others",
+"Knowing the condition means recognizing when we are vulnerable"
+]
+},
+{
+"baslik": "Pluralistic ignorance",
+"metin": "When we look at others' reactions to resolve our uncertainty, we overlook an important detail: those people are probably looking at the social evidence too. Especially in an ambiguous situation, everyone looking at everyone else can lead to a fascinating phenomenon called “pluralistic ignorance.” According to Cialdini, understanding this phenomenon helps immeasurably to explain something regarded in his country as both a riddle and a national disgrace: the failure of entire groups of bystanders to help a victim in need.",
+"noktalar": [
+"Others may be looking at us too",
+"When everyone looks at everyone else, no one does anything",
+"Pluralistic ignorance: a shared misinterpretation",
+"It explains bystander inaction"
+]
+},
+{
+"baslik": "The Catherine Genovese case (March 1964)",
+"metin": "According to the book, the most discussed example of bystander inaction began as an ordinary murder case in Queens, New York. Catherine Genovese, a woman in her late twenties, was attacked and killed late at night on her own street on her way home from work in March 1964; the event got only a small item in The New York Times. A week later, when the paper's metropolitan editor, A. M. Rosenthal, asked the police commissioner at lunch about a different murder, the commissioner, thinking he was being asked about Genovese, revealed something staggering uncovered by the police investigation. According to the account given in the book, the assailant chased and attacked the woman in the street three times over thirty-five minutes, and thirty-eight neighbors watched from their windows, but no one called the police. The front-page story by the reporter Rosenthal assigned set off a huge controversy; what most baffled Assistant Chief Inspector Frederick M. Lussen, in charge of the borough's detectives, was that “good people” failed to call the police. Update note (outside the book, sourced): this “38 witnesses did nothing” account was later challenged. A 2007 study published in American Psychologist found no evidence for 38 witnesses; police and prosecutors determined that about a dozen people had heard or seen part of the attack and that none saw all of it. Some witnesses tried to call the police; her neighbor Sophia Farrar went to her and stayed with her until the ambulance came. In 2016 The New York Times added a note to its 1964 story saying that later reporting had called important elements of the account into question. Latané and Darley's bystander-effect experiments, however, are a line of research independent of this case.",
+"noktalar": [
+"March 1964, Queens, New York",
+"Update note: the “38 witnesses” account was later questioned (NYT 2016 note)",
+"The account in the book: 35 minutes, three attacks, 38 witnesses",
+"The story came out through editor Rosenthal's chance conversation",
+"Most witnesses themselves did not know why"
+]
+},
+{
+"baslik": "Why is the “Cold Society” explanation inadequate?",
+"metin": "Shock was followed by bafflement: how could thirty-eight “good people” do nothing? The witnesses were bewildered too; most answered “I don't know,” and a few said they were afraid or did not want to get involved. But according to Cialdini, these reasons do not stand up to scrutiny: a simple anonymous phone call could have saved the woman without risking the witness's safety or time. The press seized on the only explanation available: the witnesses hadn't cared; city life was hardening people; we had become “The Cold Society.” Stories about apathy multiplied in the papers; commentators attributed it to TV violence, repressed aggressiveness and, above all, the “depersonalization” of big-city life. Even Rosenthal, who broke the story, subscribed in his book to the theory of big-city apathy, in which people in crowds ignore others to protect themselves.",
+"noktalar": [
+"The witnesses themselves didn't know why",
+"“I was afraid” and “I didn't want to get involved” are not convincing",
+"The media's explanation: apathy, “The Cold Society”",
+"Commentators: TV violence, repressed aggression, urban depersonalization"
+]
+},
+{
+"baslik": "Latané and Darley: no one helped because there were so many witnesses",
+"metin": "Bibb Latané and John Darley, psychology professors in New York, proposed what had seemed the most unlikely explanation of all: no one helped because there were thirty-eight witnesses. Earlier accounts had stressed that nothing was done “even though thirty-eight people watched”; in their view, help did not come precisely because so many people were present. They proposed two reasons. The first is simple: with several potential helpers around, each individual's personal responsibility is reduced; people think “Perhaps someone else will give or call for aid, perhaps someone else already has,” and in the end no one does. The second rests on social proof: very often an emergency is not obviously an emergency. Is the man in the street having a heart attack, or is he drunk? Are the sounds gunshots or truck backfires? In such uncertainty, the natural tendency is to look at others; but everyone looks with brief, camouflaged glances so as to appear calm, so everyone sees everyone else looking unconcerned, and the event is interpreted as a nonemergency.",
+"noktalar": [
+"Reason 1: diffusion of responsibility (“someone else will do it”)",
+"Reason 2: pluralistic ignorance and social proof",
+"An emergency often looks ambiguous",
+"When everyone tries to look calm, everyone looks calm",
+"For the victim, the idea of safety in numbers may be wrong"
+]
+},
+{
+"baslik": "The experiments: an epileptic seizure, smoke, and Toronto",
+"metin": "Darley, Latané and their colleagues staged fake emergencies watched by either a single person or a group and recorded how often the victim received help. In the first experiment, a New York college student who appeared to be having an epileptic seizure received help 85 percent of the time when there was a single bystander, but only 31 percent of the time with five bystanders. Since almost all lone bystanders helped, it was hard to say that “no one cares.” In another New York experiment, 75 percent of lone individuals who saw smoke seeping from under a door reported it; in three-person groups, the figure dropped to 38 percent. When the other two people in the group had been coached to ignore the smoke, only 10 percent reported it. In a similar study in Toronto, lone bystanders helped 90 percent of the time, while bystanders next to two passive people helped in only 16 percent of cases.",
+"noktalar": [
+"Epileptic seizure: one bystander 85%, five bystanders 31%",
+"Smoke: alone 75%, three-person group 38%",
+"With two indifferent “actors”: 10%",
+"Toronto: alone 90%, with two passive people 16%"
+]
+},
+{
+"baslik": "If the emergency is clear, help comes; among strangers the risk grows",
+"metin": "After more than a decade of research, social scientists have a good idea of when a bystander will help. First, contrary to the view that we are an uncaring society, once witnesses are convinced that an emergency exists, aid is very likely. In four experiments in Florida, accident scenes involving a maintenance man were staged: when it was clear that he was hurt and needed help, he was helped 100 percent of the time in two experiments, and even in the other two, where helping involved contact with dangerous electrical wires, 90 percent of the time. These rates held whether the witnesses were alone or in groups. Things change when bystanders cannot be sure the event is an emergency: then the victim is much more likely to be helped by a lone bystander than by a group, especially if the group consists of strangers. Among strangers we want to look poised, and because we don't know one another's reactions, we neither show nor correctly read signs of concern.",
+"noktalar": [
+"If the emergency is clear, helping is very high",
+"Florida: 100% in two experiments, 90% in the two with dangerous wires",
+"Under uncertainty, a lone bystander helps more than a group",
+"Pluralistic ignorance is strongest among strangers"
+]
+},
+{
+"baslik": "Why are cities risky? Three natural characteristics",
+"metin": "Cialdini says all the conditions that reduce helping are present naturally and innocently in cities. First, compared with rural areas, cities are noisier, more distracting and rapidly changing places; it is hard to be sure what an event is. Second, cities are by nature populous, so when we witness a possible emergency, others are likely to be around us. Third, city dwellers know a much smaller percentage of the people around them than small-town residents do; they often witness emergencies within a group of strangers. Confusion, populousness and low acquaintanceship: these three characteristics explain bystander inaction in cities without resorting to sinister concepts such as “urban depersonalization.”",
+"noktalar": [
+"1) Noise and speed → uncertainty",
+"2) Crowds → others are present",
+"3) Low acquaintanceship → a group of strangers",
+"No need for the “cold society” assumption"
+]
+},
+{
+"baslik": "Escaping the victim role: the problem is uncertainty, not indifference",
+"metin": "This explanation does not remove the danger; as the world's population moves rapidly to cities (according to the book, half of humanity would be city dwellers within ten years), the need to reduce these dangers will grow. The good news: groups of bystanders fail to help not because they are unkind but because they are unsure. They are unsure whether an emergency exists and whether acting is their responsibility; when they are sure, they are exceedingly helpful. Cialdini sets up a scenario: leaving a concert in the park, you feel numbness in one arm; it spreads to your hand and face, you sit against a tree and begin to have difficulty speaking; you realize you are having a stroke. Most passersby don't look at you; the few who do look around, see that no one is concerned, and decide nothing is wrong. In such a situation, moaning or crying out may attract attention but is not enough to convince people that this is a real emergency. You need to call out clearly, “Help!”, and not worry about being wrong: you are choosing between a moment of embarrassment and death or lifelong paralysis.",
+"noktalar": [
+"Bystanders are not unkind but unsure",
+"When they are sure, they are very helpful",
+"Moaning and crying out aren't enough; say “Help!” clearly",
+"Embarrassment is an enemy to be overcome"
+]
+},
+{
+"baslik": "Single out one person: “You, sir, in the blue jacket!”",
+"metin": "Even a strong call for help does not remove every uncertainty. Each bystander still has questions: What kind of help is needed? Should I do it, or someone more qualified? Has someone already called for professional help? While they wonder, vital time ticks away. Cialdini's advice is to isolate one individual from the crowd: stare at, speak to and point directly at that person and no one else: “You, sir, in the blue jacket, I need help. Call an ambulance.” With that one utterance, the person is put in the role of “rescuer”: he understands that there is an emergency, that providing aid is his responsibility and not someone else's, and exactly what to do. You must resist the tendency to make a general call for help; otherwise everyone in the crowd may assume that someone else should help, will help or has helped. According to the author, of all the compliance techniques in the book, this may be the most important one to remember.",
+"noktalar": [
+"Call out to one person instead of making a general appeal",
+"Stare, speak, point",
+"Say exactly what to do: “Call an ambulance”",
+"Put the person in the “rescuer” role",
+"According to the author, possibly the most important technique in the book"
+]
+},
+{
+"baslik": "Cialdini's accident: applying the research in real life",
+"metin": "One day Cialdini was in a serious traffic accident. The other driver was slumped unconscious over his steering wheel; the author himself staggered out of his car covered in blood. The accident had happened in the middle of an intersection, right in front of several cars waiting at the light. When the light turned green, the waiting cars began slowly to pass; the drivers looked but did not stop. The author thought, “Oh no, it's happening just like the research says. They're all passing by!” and knew what to do. Pulling himself up so he could be seen clearly, he pointed at the driver of one car: “Call the police.” Pointing at a second and a third driver in turn, he said: “Pull over, we need help.” The responses were instantaneous: police and an ambulance were called, handkerchiefs were used to blot the blood from his face, a jacket was put under his head, people volunteered as witnesses, and one even offered to ride with him to the hospital. What's more, the help was infectious: drivers coming from the other direction, seeing cars stopping, stopped and tended to the other victim. Social proof was now working in their favor.",
+"noktalar": [
+"The drivers at first looked and drove past",
+"He pointed at each driver in turn and gave a clear task",
+"Help came instantly and attentively",
+"The help was infectious: social proof turned in their favor",
+"The trick: getting the ball rolling in the direction of aid"
+]
+}
+],
+"puf": [
+"If you need help in an emergency, single out one person from the crowd instead of making a general appeal; look at them and point.",
+"Tell the person you chose exactly what to do: “You, sir, in the gray coat, call an ambulance.”",
+"Set aside the fear of being embarrassed; in an emergency, the price of overreacting is a few seconds of embarrassment.",
+"When you witness an ambiguous event, don't interpret the calm of those around you as “nothing's wrong”; they may be looking at you too.",
+"If you think something is going wrong in a crowded place, be the first to act; one person's action sets others in motion.",
+"When you see someone collapse, first go to them and ask, “Are you all right?”; resolving the uncertainty is the first step of helping.",
+"If everyone in a meeting notices a problem but no one says anything, assume everyone is waiting for someone else to speak, and speak up yourself.",
+"When assigning tasks at work, give a name instead of saying “Someone handle this”; when responsibility is diffused, the job goes unowned.",
+"When asking for help in group emails, addressing one person directly increases the chance of getting a response.",
+"Don't hesitate to show your concern among strangers; pluralistic ignorance feeds above all on strangers' efforts to look calm.",
+"If you are not sure whether an event is an emergency, ask one person near you directly: “Do you think something's wrong too?”",
+"Once a chain of helping starts, social proof turns in its favor; taking the first step often brings the rest."
+],
+"senaryolar": [
+{
+"durum": "In a crowded subway station, you start feeling dizzy, feel pressure in your chest, and collapse to the ground. People walk past you; a few look, but no one stops.",
+"soru": "According to Cialdini's advice, which action is most effective?",
+"secenekler": [
+"Shouting “Somebody help!” so everyone can hear",
+"Pointing at one person and saying “You, call an ambulance”",
+"Waiting quietly in the hope that someone will notice",
+"Trying to get up on your own and walk to the nearest exit"
+],
+"aciklama": "A general appeal can lead everyone to assume someone else will help. Choosing one person and giving a clear task clarifies the emergency, the responsibility and the action needed all at once."
+},
+{
+"durum": "You smell smoke in the hallway of an apartment building. Two of your neighbors are with you, and both carry on chatting calmly.",
+"soru": "According to the findings of the smoke experiment, what should you do?",
+"secenekler": [
+"Not treating their calm as evidence, checking and reporting it",
+"If they are calm there is no problem, so wait",
+"Waiting for the neighbors to do something and then acting",
+"Leaving the room until the smoke clears on its own"
+],
+"aciklama": "Only 10 percent of participants next to two indifferent people reported the smoke. Others' calm is not proof that nothing is wrong; they may be looking at you too."
+},
+{
+"durum": "In a team meeting, you notice a serious error in a plan being presented. The others at the table also look quiet and calm; no one says anything.",
+"soru": "According to the concept of pluralistic ignorance, how should you interpret this silence?",
+"secenekler": [
+"Since I'm the only one who noticed the error, I must be wrong",
+"The silence is proof that the plan is entirely correct",
+"Everyone may be silent because they look at each other and seem calm",
+"It isn't appropriate for me to speak unless someone else does"
+],
+"aciklama": "In ambiguous situations everyone looks at everyone else and tries to appear calm; in the end everyone assumes the problem is unimportant. Speaking up about the error breaks this cycle."
+},
+{
+"durum": "By the side of a road, someone has fallen off a bicycle and isn't getting up. There are a few people around; all are watching from a distance but not approaching.",
+"soru": "In light of the book's findings, what is the most useful first step?",
+"secenekler": [
+"Going over and clarifying the situation",
+"Recording a video and sharing it on social media",
+"Waiting for someone else to go and check",
+"Assuming it isn't serious since the others are doing nothing"
+],
+"aciklama": "Bystanders are not unkind but unsure. Clarifying the situation and giving concrete tasks starts the helping, as in Cialdini's accident; after that, social proof works in favor of helping."
+},
+{
+"durum": "A colleague posted in a company group chat: “Urgent: the server is down, can someone take a look?” There are twenty people in the group, and an hour later no one has responded.",
+"soru": "Based on this chapter, what would a more effective message look like?",
+"secenekler": [
+"Sending the same message again in capital letters",
+"Posting the message to a group with even more people",
+"Waiting for everyone to notice on their own",
+"Writing to one specific person by name with a clear task"
+],
+"aciklama": "In a large group, responsibility is diffused; everyone assumes someone else will look into it. Addressing one person by name with a clear task is the digital equivalent of the “You, sir, in the blue jacket” technique."
+},
+{
+"durum": "Walking in a park, you notice that one side of a woman's face has suddenly drooped and she is having trouble speaking. The people around hesitate and look at one another.",
+"soru": "As the person who will help, what is the right thing to do?",
+"secenekler": [
+"Waiting a bit to see what others will do",
+"Ending the uncertainty and telling one person “Call an ambulance”",
+"Telling the woman not to strain herself and walking away",
+"Questioning the woman at length about whether it's serious"
+],
+"aciklama": "According to the book, what delays help is uncertainty. Declaring the situation an emergency clearly and giving one person a clear task saves vital time."
+}
+],
+"sorular": [
+{
+"soru": "What is the first condition under which social proof works most powerfully?",
+"secenekler": [
+"Complete certainty",
+"Uncertainty",
+"Fatigue",
+"Being alone"
+],
+"aciklama": "When we are unsure of ourselves and the situation is ambiguous, we are most likely to accept others' actions as correct."
+},
+{
+"soru": "What does “pluralistic ignorance” describe?",
+"secenekler": [
+"Everyone looking at everyone else and assuming the situation is unimportant",
+"Crowds always making the right decision",
+"Crowds ignoring experts' knowledge",
+"People not trusting strangers"
+],
+"aciklama": "In an ambiguous situation everyone looks to social proof; because everyone looks calm, the event is interpreted as a nonemergency."
+},
+{
+"soru": "In what year and where did the Genovese case take place?",
+"secenekler": [
+"1964, Queens",
+"1959, the city of Chicago",
+"1971, Toronto",
+"1978, in Los Angeles"
+],
+"aciklama": "Catherine Genovese was killed in March 1964 in Queens, New York."
+},
+{
+"soru": "According to the account given in the book, how long did the attacks on Genovese last?",
+"secenekler": [
+"About five minutes",
+"All night long",
+"Two hours",
+"35 minutes"
+],
+"aciklama": "According to the account, the assailant chased and attacked the woman three times within thirty-five minutes."
+},
+{
+"soru": "How did the details of the Genovese case come to light?",
+"secenekler": [
+"When one of the witnesses wrote to a newspaper",
+"Through a misunderstanding at a lunch",
+"When the assailant confessed in court",
+"When a television documentary aired"
+],
+"aciklama": "When Rosenthal asked about a different murder, the commissioner, thinking he was asking about Genovese, described the witnesses' behavior."
+},
+{
+"soru": "According to Cialdini, why are the witnesses' explanations “we were afraid” or “we didn't want to get involved” inadequate?",
+"secenekler": [
+"Because all the witnesses were police officers",
+"Because the attack took place inside the witnesses' homes",
+"Because an anonymous phone call carried no risk",
+"Because the witnesses never saw the event"
+],
+"aciklama": "A simple anonymous phone call could have saved the woman without risking the witness's safety or time."
+},
+{
+"soru": "Which is the first reason proposed by Latané and Darley?",
+"secenekler": [
+"City life hardening people",
+"Responsibility being diffused among individuals",
+"The effect of violence on television",
+"The witnesses not knowing the victim"
+],
+"aciklama": "With many potential helpers around, everyone thinks someone else will help or already has, and personal responsibility shrinks."
+},
+{
+"soru": "In the epileptic seizure experiment, how often did the victim receive help when five bystanders were present?",
+"secenekler": [
+"About 85 percent",
+"50 percent",
+"31 percent",
+"10 percent"
+],
+"aciklama": "With one bystander, help came 85 percent of the time; with five bystanders, only 31 percent."
+},
+{
+"soru": "In the smoke experiment, what was the reporting rate when two people in the group had been coached to ignore the smoke?",
+"secenekler": [
+"About 75 percent",
+"38 percent",
+"10 percent",
+"16 percent"
+],
+"aciklama": "Alone, 75 percent; in three-person groups, 38 percent; with two indifferent “actors,” only 10 percent."
+},
+{
+"soru": "In the Toronto study, how often did bystanders next to two passive people help?",
+"secenekler": [
+"About 90 percent",
+"38 percent",
+"16 percent",
+"31 percent"
+],
+"aciklama": "Lone bystanders helped 90 percent of the time, while those next to two passive people helped only 16 percent of the time."
+},
+{
+"soru": "What did the Florida maintenance-man experiments show?",
+"secenekler": [
+"That groups never help",
+"That help is very high when the emergency is clear",
+"That people alone help less",
+"That electrical danger prevents helping entirely"
+],
+"aciklama": "When it was clear the man was hurt, help came 100 percent of the time in two experiments and 90 percent in the two with dangerous wires; it made no difference whether witnesses were alone or in groups."
+},
+{
+"soru": "According to the book, in which group is pluralistic ignorance strongest?",
+"secenekler": [
+"Among strangers",
+"Among family members",
+"Among close friends",
+"Among coworkers"
+],
+"aciklama": "Among strangers we want to look poised, and because we don't know one another's reactions, we can't read concern correctly."
+},
+{
+"soru": "According to Cialdini, which three characteristics increase bystander inaction in cities?",
+"secenekler": [
+"Air pollution, traffic and noise",
+"Speed, technology and heavy media",
+"Poverty, high crime and loneliness",
+"Uncertainty, crowds and low acquaintanceship"
+],
+"aciklama": "Cities are uncertain, crowded places where people know one another little; these three characteristics match the factors that research shows reduce helping."
+},
+{
+"soru": "According to Cialdini, what is the basic reason groups of bystanders fail to help?",
+"secenekler": [
+"They are unkind",
+"They are unsure",
+"They are lazy",
+"They are cowardly"
+],
+"aciklama": "Bystanders are unsure whether there is an emergency and whether the responsibility is theirs; when they are sure, they are very helpful."
+},
+{
+"soru": "In the stroke scenario, why does Cialdini say moaning and crying out won't be enough?",
+"secenekler": [
+"Because they frighten people away",
+"Because they get the police called needlessly",
+"Because they can't be heard at the concert grounds",
+"Because they don't establish that there is an emergency"
+],
+"aciklama": "Moaning or crying out may attract attention but does not give passersby the information to convince them that this is a real emergency."
+},
+{
+"soru": "When asking for help in an emergency, what does Cialdini call “a villain to be crushed”?",
+"secenekler": [
+"Embarrassment",
+"Being hasty",
+"Getting angry",
+"Skepticism"
+],
+"aciklama": "Being embarrassed about possibly being wrong is unnecessary; the cost is the difference between a moment of embarrassment and death or lifelong paralysis."
+},
+{
+"soru": "Which three uncertainties does the sentence “You, sir, in the blue jacket, call an ambulance” resolve?",
+"secenekler": [
+"Time, place and cost",
+"Police, fire department or doctor",
+"The victim's name, age and address",
+"The situation, who is responsible, the method"
+],
+"aciklama": "The person understands that there is an emergency, that helping is his responsibility, and exactly what to do."
+},
+{
+"soru": "In Cialdini's accident, what did it mean that the help was “infectious”?",
+"secenekler": [
+"Others also stopped and helped",
+"Those who helped were also injured",
+"The police fined everyone",
+"The news quickly reached television"
+],
+"aciklama": "Drivers coming from the other direction, seeing cars stopping, stopped and tended to the other victim; social proof worked in favor of helping."
+}
+],
+"kartlar": [
+{
+"on": "Social proof, condition no. 1",
+"arka": "Uncertainty: when we are unsure, we accept others' behavior as correct."
+},
+{
+"on": "Pluralistic ignorance",
+"arka": "Everyone looks at everyone else, everyone looks calm; in the end everyone decides “nothing's wrong.”"
+},
+{
+"on": "The Genovese case (the book's account)",
+"arka": "March 1964, Queens: three attacks in 35 minutes, 38 witnesses, no one calling the police during the attack."
+},
+{
+"on": "A. M. Rosenthal",
+"arka": "Metropolitan editor of the Times; learned of the “bystander angle” through a misunderstanding at lunch with the police commissioner and had the story reported."
+},
+{
+"on": "The “Cold Society” explanation",
+"arka": "The media's first interpretation: city life had hardened people and apathy had spread."
+},
+{
+"on": "Latané–Darley: reason 1",
+"arka": "Diffusion of responsibility: “Perhaps someone else will give or call for aid, perhaps someone else already has.”"
+},
+{
+"on": "Latané–Darley: reason 2",
+"arka": "Pluralistic ignorance: in an ambiguous event, everyone glances covertly at others and takes their calm as proof."
+},
+{
+"on": "The epileptic seizure experiment",
+"arka": "One bystander: 85% help. Five bystanders: 31%."
+},
+{
+"on": "The smoke experiment",
+"arka": "Alone: 75% reported it. Three-person group: 38%. With two indifferent actors: 10%."
+},
+{
+"on": "The Toronto study",
+"arka": "Lone bystander: 90% help. Next to two passive people: 16%."
+},
+{
+"on": "The Florida maintenance-man experiments",
+"arka": "With a clear emergency, 100% help in two experiments and 90% in the two with dangerous wires; alone or in groups made no difference."
+},
+{
+"on": "The city's three risky characteristics",
+"arka": "Confusion (noise, speed), populousness, low acquaintanceship (strangers)."
+},
+{
+"on": "Why don't bystanders help?",
+"arka": "Not because they are unkind, but because they are unsure."
+},
+{
+"on": "The first rule in an emergency",
+"arka": "Say “Help!” clearly; forget about embarrassment."
+},
+{
+"on": "The man-in-the-blue-jacket technique",
+"arka": "Choose one person; stare, speak, point, and give a clear task: “You, call an ambulance.”"
+},
+{
+"on": "The uncertainties resolved by addressing one person",
+"arka": "Is there an emergency? Who is responsible? What should be done?"
+},
+{
+"on": "Cialdini's accident",
+"arka": "He pointed at the passing drivers one by one and gave them tasks: “Call the police,” “Pull over.” Help came instantly and infectiously."
+}
+],
+"gorsel_sorular": []
+}

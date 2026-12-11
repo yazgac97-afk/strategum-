@@ -1,0 +1,486 @@
+{
+ "id": "dk01",
+ "kitap": "kahneman",
+ "bolum": "Introduction",
+ "baslik": "Introduction: Giving Judgment Errors a Vocabulary",
+ "alt": "Watercooler conversations, the partnership with Amos Tversky, heuristics and expert intuition",
+ "ozet": "Kahneman frames the purpose of the book as giving us a richer vocabulary with which to diagnose the judgment errors of others and, eventually, our own. In this module you learn about the partnership that began with Amos Tversky, famous demonstrations such as Steve and the letter K, the concepts of heuristics and biases, the secret of expert intuition, and the overall plan of the book.",
+ "dersler": [
+  {
+   "baslik": "The purpose of the book: watercooler conversations",
+   "metin": "Kahneman imagines that the place where readers will get the most out of the book is the office watercooler: the corner where opinions are shared and gossip is exchanged. Why gossip? Because it is much easier, and far more enjoyable, to identify and label the mistakes of others than to recognize our own. Questioning what we believe and want is difficult at the best of times, and especially difficult when we most need to do it. Still, we can benefit from the informed opinions of others. Many of us spontaneously anticipate how friends and colleagues will evaluate our choices. According to the author, this is why “The expectation of intelligent gossip is a powerful motive for serious self-criticism, more powerful than New Year resolutions to improve one’s decision making at work and at home.”",
+   "noktalar": [
+    "Goal: to enrich the vocabulary we use when talking about judgments and choices",
+    "It is easier to see someone else's mistake than your own",
+    "Anticipating how others will evaluate us shapes our behavior",
+    "The expectation of intelligent gossip is a stronger engine of self-criticism than New Year resolutions"
+   ]
+  },
+  {
+   "baslik": "A diagnostic language: bias and the halo effect",
+   "metin": "To be a good diagnostician, a physician needs a large set of labels for diseases; each label bundles together the symptoms, possible causes, likely course and treatment into a single concept. Learning medicine consists in part of learning the language of medicine. Kahneman says that a deeper understanding of judgments and choices likewise requires a richer vocabulary than everyday language provides. The hope rests on this: people's errors show distinctive patterns. Systematic errors are known as biases, and they recur predictably in particular circumstances. For example, when a handsome and confident speaker bounds onto the stage, you can anticipate that the audience will judge his comments more favorably than he deserves. Having a name for this bias, the halo effect, makes it easier to anticipate, recognize and understand.",
+   "noktalar": [
+    "Like a physician's labels for diseases, judgment errors need labels too",
+    "Bias = a systematic error that recurs in particular circumstances",
+    "Biases are predictable, so they can become preventable",
+    "Halo effect: giving an attractive, confident speaker more credit than deserved"
+   ]
+  },
+  {
+   "baslik": "The silent workings of the mind, and what it means to focus on error",
+   "metin": "When you are asked what you are thinking about, you can usually answer, and you believe you know what goes on in your mind: an orderly, conscious stream of thought. But that is not how the mind usually works. Most impressions and thoughts arrive in your conscious experience without your knowing how they got there. You cannot trace how you came to notice the lamp on your desk, how you detected a hint of irritation in your spouse's voice on the phone, or how you managed to avoid a threat on the road before you became aware of it. The book talks a great deal about the biases of intuition, but this is not meant to belittle human intelligence, any more than medical textbooks deny good health by describing diseases. Most of our judgments are appropriate most of the time, and the confidence we have in our intuitions is usually justified. But not always: we are often confident even when we are wrong, and an objective observer is more likely to catch our errors than we are.",
+   "noktalar": [
+    "The mental work that produces impressions and intuitions goes on in silence",
+    "You often cannot trace how you arrived at a belief",
+    "Focusing on errors is not belittling intelligence (the medical textbook analogy)",
+    "We can be confident even when wrong; an outside observer sees the error more easily"
+   ]
+  },
+  {
+   "baslik": "Origins: “Are people good intuitive statisticians?”",
+   "metin": "The story begins in 1969 at the Hebrew University of Jerusalem, when Kahneman invited Amos Tversky to be a guest speaker at a seminar he was teaching. At the time Amos was 32 and Kahneman 35. Amos described a study carried out at the University of Michigan: are people good intuitive statisticians? Just as a four-year-old follows the rules of grammar without knowing they exist, do we have an intuitive feel for the basic principles of statistics? Amos reported that the answer was a qualified yes; after a lively debate the seminar concluded that a qualified no was a better answer. Over lunch at Café Rimon the two planned to study the statistical intuitions of expert researchers. They had realized that their own intuitions were flawed too: they put too much faith in results drawn from small samples and collected too few observations in their own research. At a meeting of the Society of Mathematical Psychology they put questions to experts, including two authors of statistics textbooks. The experts greatly exaggerated the likelihood that the result of a small-sample experiment would be replicated, and gave very poor advice to a fictitious graduate student about how many observations she needed to collect. The conclusion was striking: even statisticians were not good intuitive statisticians.",
+   "noktalar": [
+    "1969: Kahneman invites Tversky to his seminar",
+    "The question: are people good intuitive statisticians? The seminar's answer: a qualified no",
+    "A shared weakness: too much faith in small-sample results",
+    "Even experts exaggerated the likelihood of replication",
+    "Even statisticians were not good intuitive statisticians"
+   ]
+  },
+  {
+   "baslik": "A shared mind: how Kahneman and Amos worked",
+   "metin": "Kahneman recalls that working with Amos was a constant pleasure: Amos was always very funny, in his presence Kahneman became funny as well, and because they were never bored they had the patience to strive for perfection. Most important, they checked their critical weapons at the door; both were critical and argumentative, but they never rejected out of hand anything the other said. Amos was more logical and theory-oriented; Kahneman was more intuitive and rooted in the psychology of perception. They were similar enough to understand each other easily and different enough to surprise each other. For fourteen years their research proceeded like a conversation: they invented questions and examined the first intuitive answer that came to mind, the answer that was tempting even when they knew the correct one. They believed, correctly as it turned out, that any intuition the two of them shared would be shared by many other people as well. They discovered that they had identical silly ideas about the future professions of several toddlers they knew: the argumentative three-year-old “lawyer,” the nerdy “professor,” the empathetic and mildly intrusive “psychotherapist.” These predictions were driven by resemblance to cultural stereotypes, and they helped the pair develop their theory of the role of resemblance in predictions.",
+   "noktalar": [
+    "Checking critical weapons at the door: never rejecting the other's idea out of hand",
+    "Amos logical and theoretical; Kahneman intuitive and rooted in perception psychology",
+    "Method: catch the first intuitive answer that comes to mind and examine it",
+    "Assumption: an intuition the two of them shared would be shared by others",
+    "Predicting toddlers' professions: prediction based on resemblance (stereotypes)"
+   ]
+  },
+  {
+   "baslik": "Steve: librarian or farmer? (the intuition of resemblance)",
+   "metin": "The classic question goes like this: a neighbor describes Steve as very shy and introverted, always helpful but not much interested in people or the real world; gentle and orderly, someone who needs order and structure and loves detail. Assuming Steve was selected at random, is he more likely to be a librarian or a farmer? The resemblance to a stereotypical librarian strikes everyone immediately, but equally relevant statistical information is almost always ignored. According to the book, there are more than 20 male farmers for each male librarian in the United States. Because there are so many more farmers, it is almost certain that more “meek and tidy” souls will be found on tractors than at library information desks. Participants in the experiments ignored these statistics and relied exclusively on resemblance. Kahneman and Tversky interpreted this as a heuristic (roughly, a rule of thumb) that simplifies a difficult judgment. Relying on the heuristic caused predictable biases (systematic errors) in predictions.",
+   "noktalar": [
+    "Steve's description resembles the librarian stereotype",
+    "In the US there are more than 20 male farmers for every male librarian",
+    "People ignore the numbers and rely on resemblance",
+    "Heuristic = a rule of thumb that simplifies a difficult judgment",
+    "Relying on the heuristic produces predictable biases"
+   ]
+  },
+  {
+   "baslik": "The availability heuristic: the letter K and politicians",
+   "metin": "One day the pair wondered about the divorce rate among professors at their university. They noticed that the question triggered a search of memory for divorced professors they knew or knew about: they were judging the size of a category by the ease with which instances came to mind. They called this reliance on the ease of memory search the availability heuristic. In one of their experiments they asked: in a typical English text, does the letter K appear more often as the first letter of a word or as the third letter? It is much easier to come up with words that begin with a particular letter than to find words that have the same letter in third position, and this is true for every letter. As a result, people overestimate the first position, even for letters such as K, L, N, R and V, which in fact occur more frequently in third position. Kahneman also describes his own mistake: for a long time he believed that adultery was more common among politicians than among physicians or lawyers, and he even came up with explanations such as the aphrodisiac effect of power. Then he realized that the transgressions of politicians are much more likely to be reported. His impression could be due entirely to the topics journalists choose and to the availability heuristic.",
+   "noktalar": [
+    "We judge the size of a category by how easily instances come to mind",
+    "The letter K question: because words are easier to find by first letter, the first position is overestimated",
+    "K, L, N, R and V actually occur more often in third position",
+    "Events that get heavy media coverage are judged more common (the politicians example)"
+   ]
+  },
+  {
+   "baslik": "The Science article: challenging two assumptions, and the method of demonstration",
+   "metin": "In the fifth year of their collaboration they published their findings in the journal Science under the title “Judgment Under Uncertainty: Heuristics and Biases”; the article explained some 20 biases as manifestations of these heuristics. In the 1970s social scientists broadly accepted two ideas: people are generally rational and their thinking is normally sound, and departures from rationality are mostly explained by emotions such as fear, affection and hatred. Without discussing them directly, the article challenged both assumptions: it documented systematic errors in the thinking of normal people and traced them to the design of the machinery of cognition rather than to the corruption of thought by emotion. The article became one of the most highly cited works in the social sciences (according to the book, more than three hundred scholarly articles cited it in 2010 alone) and was applied in many fields, from medical diagnosis and law to intelligence analysis, finance, statistics and military strategy. One accidental reason for its success was that they included the full text of the questions they had asked: readers could see for themselves how their own thinking stumbled. Philosophers and economists who saw their own errors became more open to questioning the dogma that the human mind is rational. Kahneman says they chose demonstrations because they were more fun, and that they were lucky in this; one of the recurring themes of the book is that luck plays a large role in every story of success. There was criticism as well: the focus on biases was said to give an unfairly negative view of the mind.",
+   "noktalar": [
+    "The Science article: explained about 20 biases through heuristics",
+    "Old assumption 1: people are generally rational",
+    "Old assumption 2: departures from rationality are mostly explained by emotion",
+    "New view: errors come from the design of the machinery of cognition",
+    "Method of demonstration: readers see their own error for themselves",
+    "Luck plays a large role in every success story"
+   ]
+  },
+  {
+   "baslik": "The media, the agenda and availability",
+   "metin": "Political scientists noticed that the availability heuristic explains why some issues seem highly salient to the public while others are neglected. People judge the relative importance of issues by the ease with which they are retrieved from memory, and this is largely determined by the extent of media coverage. The media, in turn, report on what they think is currently on the public's mind, so a cycle forms. It is no accident that authoritarian regimes exert substantial pressure on independent media. Because public interest is most easily aroused by dramatic events and by celebrities, media feeding frenzies are common: for weeks after Michael Jackson's death it was virtually impossible to find a channel reporting on another topic. By contrast, important but undramatic issues, such as falling educational standards or the overinvestment of medical resources in the last year of life, receive little coverage. Kahneman makes a nice confession: even in choosing these “neglected” examples he was guided by availability; the topics he picked are in fact mentioned often, while equally important issues that are less available simply did not come to mind.",
+   "noktalar": [
+    "We judge the importance of issues by how easily they are retrieved from memory",
+    "Ease of retrieval is largely determined by media coverage",
+    "Dramatic events and celebrities create media frenzies",
+    "Important but undramatic issues are neglected",
+    "Even the author's own choice of examples was guided by availability"
+   ]
+  },
+  {
+   "baslik": "From gambles to prospect theory and the Nobel Prize",
+   "metin": "As soon as they had finished their studies of judgment, the pair turned to decision making under uncertainty. Their goal was to develop a psychological theory of how people make decisions about simple gambles. An example question: a coin will be tossed; if it shows heads you win $130, and if it shows tails you lose $100. Would you accept the bet? Their method did not change: for days they made up choice problems and examined whether their own intuitive preferences conformed to the logic of rational choice. As with judgment, they observed systematic biases that consistently violated the rules of rational choice. Five years after the Science article (1979) they published “Prospect Theory: An Analysis of Decision Under Risk”; according to the book, by some measures it was even more influential than their work on judgment, and it became one of the foundations of behavioral economics. Their partnership, which lasted until geographical separation made it too difficult to continue, was the basis of the Nobel Prize Kahneman received in 2002. Amos would have shared the prize had he not died in 1996, at age fifty-nine.",
+   "noktalar": [
+    "After judgment, they moved on to decision making under uncertainty",
+    "Example bet: +$130 on heads, −$100 on tails",
+    "Intuitive preferences systematically violate the rules of rational choice",
+    "1979: prospect theory, one of the foundations of behavioral economics",
+    "Nobel Prize in 2002; Amos died in 1996 at age 59"
+   ]
+  },
+  {
+   "baslik": "Expert intuition: the firefighter, the chess master and Herbert Simon",
+   "metin": "Kahneman says this book is not a summary of his early research but draws on recent developments in cognitive and social psychology; one of the most important is that we now understand the marvels as well as the flaws of intuitive thought. In the early days, about accurate intuitions they had said only that judgment heuristics “are quite useful, but sometimes lead to severe and systematic errors.” Today we know that the accurate intuitions of experts are better explained by the effects of prolonged practice than by heuristics: skill and heuristics are two separate sources of intuitive judgment. In a story told by the psychologist Gary Klein, the commander of a team of firefighters who entered a house with a kitchen fire heard himself shout “Let’s get out of here!” without realizing why; the floor collapsed almost immediately after they escaped. Only afterward did he realize that the fire had been unusually quiet and that his ears had been unusually hot. The heart of the fire was not in the kitchen but in the basement beneath where the men had stood. The chess master who walks past a street game and announces “White mates in three,” or the physician who makes a diagnosis after a single glance, also seems magical. Yet all of us perform similar feats every day: detecting anger in the first word of a telephone call, recognizing as we enter a room that we were the subject of the conversation, noticing that the driver in the next lane is dangerous. According to Herbert Simon, the situation provides a cue, the cue gives the expert access to information stored in memory, and the information provides the answer: “Intuition is nothing more and nothing less than recognition.” Just as a two-year-old looks at a dog and says “doggie!”, the good intuitions of experts arrive with the same immediacy.",
+   "noktalar": [
+    "Skill and heuristics are two different sources of intuitive judgment",
+    "Klein's firefighter: a quiet fire and hot ears = a sense of danger",
+    "Everyday intuitions are as marvelous as expert intuition, only more common",
+    "Simon: intuition is nothing more than recognition",
+    "Valid intuition: recognizing familiar elements in a new situation and acting appropriately"
+   ]
+  },
+  {
+   "baslik": "The Ford stock: the affect heuristic, substitution and slow thinking",
+   "metin": "Not every professional intuition arises from true expertise. Kahneman describes a visit to the chief investment officer of a large financial firm, who told him he had just invested tens of millions of dollars in Ford stock, on the grounds that he had been impressed at an automobile show he attended: “Boy, do they know how to make a car!” He trusted his gut feeling and was satisfied with his decision. Yet he had not asked the one question an economist would call relevant: is Ford stock currently underpriced? He liked the cars, he liked the company, and he liked the idea of owning its stock, and that was all. Today this decision is described as an example of the affect heuristic: judgments and decisions guided directly by feelings of liking and disliking, with little deliberation. The intuitive machinery does the best it can. If there is expertise, the situation is recognized and the solution that comes to mind is likely to be correct; the few moves that come to a chess master's mind are all strong. If there is no expertise, an answer may still come to mind quickly, but it is not an answer to the original question: “Should I invest in Ford stock?” is a hard question, whereas the answer to “Do I like Ford cars?” is readily available. This is the essence of intuitive heuristics: when faced with a difficult question, we often answer an easier one instead, usually without noticing the substitution. When neither an expert solution nor a heuristic answer comes to mind, we switch to a slower, more deliberate and effortful form of thinking. Fast thinking, meanwhile, includes both expert and heuristic intuition as well as the entirely automatic activities of perception and memory (seeing the lamp, retrieving the name of the capital of Russia).",
+   "noktalar": [
+    "Not every professional intuition comes from expertise (the Ford investment)",
+    "Affect heuristic: liking and disliking guide decisions",
+    "When there is expertise, the situation is recognized and intuition is usually right",
+    "Substitution: unknowingly answering an easy question in place of a hard one",
+    "Fast thinking = expert intuition + heuristic intuition + automatic perception and memory",
+    "Slow thinking: takes over when the intuitive search fails"
+   ]
+  }
+ ],
+ "puf": [
+  "When evaluating a decision, ask yourself, “How would a smart colleague interpret this decision?” Anticipated gossip is a powerful tool of self-control.",
+  "Once you can name an error, it becomes easier to catch: saying “This could be a halo effect” in a meeting sharpens the discussion.",
+  "When you hear a vivid story describing someone, ask for the base rate: “How many people are actually in this group?” (the Steve example).",
+  "When you think something is common, check whether that impression comes from its heavy media coverage.",
+  "If a topic comes to mind often, that does not mean it is important; deliberately look for equally important but quieter issues.",
+  "For an investment decision, write down “Do I like this company?” and “Is this stock cheap at this price?” as two separate questions.",
+  "Before trusting an expert's intuition, consider whether they have had long practice in that field with repeated feedback.",
+  "When working with a teammate, check your critical weapons at the door: before rejecting an idea out of hand, try to understand its best version.",
+  "Seeing your own mistakes is hard; ask someone you trust to evaluate your decisions from the outside.",
+  "When you hear a success story, ask how a small change could have made the outcome ordinary; do not forget the role of luck."
+ ],
+ "senaryolar": [
+  {
+   "durum": "In a human resources meeting, someone says of a candidate: “Very calm, orderly and detail-oriented; a classic accountant type.” The candidate has applied both to the company's accounting team and to its much larger sales team.",
+   "soru": "Based on Kahneman's Steve example, which question might be getting overlooked?",
+   "secenekler": [
+    "Which profession the candidate's personality most resembles",
+    "How confident the candidate appeared in the interview",
+    "How many people with this profile there are in each team",
+    "Why the candidate left their previous job"
+   ],
+   "aciklama": "In the Steve example people focused on resemblance and skipped the numerical information (more than 20 farmers for every librarian). Here too, the size of the teams, that is, the base rate, matters as much as resemblance."
+  },
+  {
+   "durum": "A friend says that flying has become much more dangerous than it used to be, because in recent months they have seen many plane crashes in the news.",
+   "soru": "According to the book's Introduction, what is the likely source of this impression?",
+   "secenekler": [
+    "Availability: the ease with which examples come to mind",
+    "The halo effect: a single trait spreading to everything",
+    "Expert intuition: recognition gained through long, regular practice",
+    "The affect heuristic: disliking airlines"
+   ],
+   "aciklama": "As in the example of politicians and adultery, Kahneman explains that events that receive heavy media coverage are thought to be more frequent. We judge the size of a category by the ease with which examples come to mind."
+  },
+  {
+   "durum": "A fund manager says that he was so impressed by the products at a technology company's launch event that he opened a large position in the company's stock.",
+   "soru": "What process would Kahneman see behind this decision?",
+   "secenekler": [
+    "A valid expert intuition formed through long practice",
+    "A careful analysis of the stock's price and valuation",
+    "A tendency to overgeneralize from a small sample",
+    "Liking the product taking the place of the question “Is the stock cheap?”"
+   ],
+   "aciklama": "As in the Ford example, the easy question (do I like the products?) was answered instead of the hard one (is the stock cheap?). This is a combination of the affect heuristic and substitution."
+  },
+  {
+   "durum": "A manager recounts how an experienced field engineer heard the sound of a machine and said, “This bearing is going to fail soon,” and turned out to be right.",
+   "soru": "According to Herbert Simon's definition, how is the engineer's intuition explained?",
+   "secenekler": [
+    "A cue from the situation calling up information stored in memory (recognition)",
+    "A systematic bias that happened to be right this time purely by luck",
+    "The affect heuristic reflecting a dislike of the machine",
+    "The availability heuristic bringing recent breakdowns to mind"
+   ],
+   "aciklama": "According to Simon, the situation provides a cue, the cue gives the expert access to information stored in memory, and the information provides the answer: intuition is nothing more and nothing less than recognition."
+  },
+  {
+   "durum": "A research team finds a striking result in a 12-person pilot study and is certain that the finding will be replicated in a large sample.",
+   "soru": "Based on Kahneman and Tversky's first study, what can be said about this confidence?",
+   "secenekler": [
+    "Expert researchers are generally accurate in such predictions",
+    "The chance of replicating a small-sample result is very prone to exaggeration",
+    "If the result is striking, the likelihood of replication rises further",
+    "Intuitive statistics, like grammar, works correctly on its own"
+   ],
+   "aciklama": "Even the experts at the Society of Mathematical Psychology greatly exaggerated the likelihood that a small-sample experiment would be replicated. Even statisticians were not good intuitive statisticians."
+  },
+  {
+   "durum": "An extremely charismatic, articulate executive candidate gave a presentation at a company; every board member says they found his strategy very sound.",
+   "soru": "Using the book's diagnostic vocabulary, which bias would it be sensible to suspect here?",
+   "secenekler": [
+    "The availability heuristic",
+    "The law of small numbers",
+    "The halo effect",
+    "Prospect theory"
+   ],
+   "aciklama": "Kahneman gives the example of a handsome, confident speaker whose remarks are judged more favorably than they deserve as an illustration of the halo effect."
+  },
+  {
+   "durum": "A friend turns down a coin-toss bet with equal chances of winning $130 or losing $100, even though its expected value is positive.",
+   "soru": "Which work did Kahneman and Tversky's study of simple gambles like this lead to?",
+   "secenekler": [
+    "The Science article on judgment under uncertainty",
+    "Joint research on expert intuition with Gary Klein",
+    "The letter K experiment on the availability heuristic",
+    "Prospect theory, a foundation of behavioral economics"
+   ],
+   "aciklama": "After their work on judgment, they studied decision making through simple gambles and published prospect theory in 1979."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Which setting does Kahneman describe as the one where readers will benefit most from the book?",
+   "secenekler": [
+    "A lecture in a university auditorium",
+    "Conversations at the office watercooler",
+    "Board of directors meetings",
+    "A therapist's office"
+   ],
+   "aciklama": "The author imagines the office watercooler, where opinions are shared and gossip is exchanged; the goal is to enrich the language of these conversations."
+  },
+  {
+   "soru": "According to the author, why start from gossip?",
+   "secenekler": [
+    "It is easier to see someone else's mistakes than your own",
+    "Gossip is the most reliable source of information at work",
+    "People usually admit their own mistakes easily and willingly",
+    "Gossip directly measures the quality of an organization's decisions"
+   ],
+   "aciklama": "Identifying and labeling the mistakes of others is both easier and more enjoyable than recognizing our own."
+  },
+  {
+   "soru": "How does the book define a “bias”?",
+   "secenekler": [
+    "Emotions randomly disrupting thought",
+    "Chance errors that vary from person to person",
+    "Systematic errors that recur in particular circumstances",
+    "One-off, random mistakes caused by a lack of information"
+   ],
+   "aciklama": "Systematic errors are known as biases, and they recur predictably in particular circumstances."
+  },
+  {
+   "soru": "In the Steve question, what statistical information do people ignore?",
+   "secenekler": [
+    "That most librarians are women and men are a minority",
+    "That Steve's age and education are not specified",
+    "That farmers read fewer books on average than librarians",
+    "That there are more than 20 male farmers for every male librarian"
+   ],
+   "aciklama": "Because there are so many more farmers, most “meek and tidy” people are found among farmers."
+  },
+  {
+   "soru": "In the letter K question, why do people overestimate the first position?",
+   "secenekler": [
+    "Words beginning with K really are used more often",
+    "It is easier to find words that begin with a given letter",
+    "Because we learned the alphabet in order at school",
+    "Third letters are usually skipped while reading"
+   ],
+   "aciklama": "The availability heuristic: because it is easy to generate words by their first letter, the first position is overestimated even for K, L, N, R and V, which actually occur more often in third position."
+  },
+  {
+   "soru": "What did Kahneman eventually attribute his impression that adultery is more common among politicians to?",
+   "secenekler": [
+    "The real and proven effect of power on human behavior",
+    "The temptations of living away from home",
+    "The fact that politicians' transgressions are reported more often",
+    "Doctors and lawyers being more ethical because of their professions"
+   ],
+   "aciklama": "Because politicians' transgressions are reported more often, they come to mind more easily; the impression could be due entirely to availability."
+  },
+  {
+   "soru": "Which of the following was one of the two assumptions accepted by social scientists in the 1970s?",
+   "secenekler": [
+    "Departures from rationality are mostly explained by emotions such as fear and hatred",
+    "The human mind is, by its innate design, full of systematic errors",
+    "Intuitions are never reliable",
+    "People cannot grasp statistics intuitively"
+   ],
+   "aciklama": "The two assumptions: people are generally rational, and departures from rationality are mostly explained by emotion. The article challenged both."
+  },
+  {
+   "soru": "To what did the Science article attribute systematic errors?",
+   "secenekler": [
+    "The participants' carelessness",
+    "Emotions corrupting thought",
+    "A lack of education",
+    "The design of the machinery of cognition"
+   ],
+   "aciklama": "The errors were traced not to emotions corrupting thought but to the design of the cognitive machinery."
+  },
+  {
+   "soru": "According to the author, what was one accidental reason the article attracted so much attention?",
+   "secenekler": [
+    "It was the cover story of a famous journal",
+    "They included the full text of the questions in the article",
+    "It was co-written with economists",
+    "It was based on very large, representative samples"
+   ],
+   "aciklama": "The full text of the questions let readers see how their own thinking stumbled; these demonstrations influenced philosophers and economists."
+  },
+  {
+   "soru": "In Gary Klein's firefighter story, what triggered the commander's “sense of danger”?",
+   "secenekler": [
+    "Thick smoke from the kitchen and rapidly spreading flames",
+    "A warning from one of his teammates",
+    "The quietness of the fire and the heat in his ears",
+    "Seeing cracks in the floor"
+   ],
+   "aciklama": "He realized afterward that the fire had been unusually quiet and his ears unusually hot; the heart of the fire was in the basement."
+  },
+  {
+   "soru": "Which is Herbert Simon's definition of intuition?",
+   "secenekler": [
+    "Intuition is the voice of unconscious feelings",
+    "Intuition is nothing more and nothing less than recognition",
+    "Intuition is a shortcut for statistical thinking",
+    "Intuition is an innate sixth sense"
+   ],
+   "aciklama": "The situation provides a cue, the cue gives access to information in memory, and the information provides the answer: “Intuition is nothing more and nothing less than recognition.”"
+  },
+  {
+   "soru": "What was the “one question” that the investment officer who bought Ford stock failed to ask?",
+   "secenekler": [
+    "Are Ford cars good quality?",
+    "Is the auto industry growing?",
+    "Do competitors make better cars?",
+    "Is Ford stock currently underpriced?"
+   ],
+   "aciklama": "The question an economist would consider relevant is whether the stock is underpriced; the officer bought it because he liked the cars."
+  },
+  {
+   "soru": "According to the book, what is the essence of intuitive heuristics?",
+   "secenekler": [
+    "Unknowingly answering an easier question in place of a hard one",
+    "Breaking hard questions into small steps in a deliberate, planned way",
+    "Looking for statistical information first in every question",
+    "Postponing the decision in uncertain situations until more information arrives"
+   ],
+   "aciklama": "When faced with a difficult question, we often answer an easier one instead, and we usually do not notice the substitution."
+  },
+  {
+   "soru": "According to Kahneman, what does “fast thinking” include?",
+   "secenekler": [
+    "Only expert judgments acquired through long practice",
+    "Only decisions made on the basis of emotion",
+    "Expert and heuristic intuition, plus automatic perception and memory",
+    "Quick calculations made deliberately under time pressure"
+   ],
+   "aciklama": "Fast thinking includes both varieties of intuitive thought (expert and heuristic) as well as the entirely automatic mental activities of perception and memory."
+  },
+  {
+   "soru": "Which distinction is addressed in Part 5 of the book?",
+   "secenekler": [
+    "System 1 versus System 2",
+    "The experiencing self versus the remembering self",
+    "The difference between classical and behavioral economics",
+    "Expert intuition versus heuristic intuition"
+   ],
+   "aciklama": "Part 5 deals with the distinction between the experiencing self and the remembering self, which do not have the same interests."
+  },
+  {
+   "soru": "What is the main theme of Part 3 of the book?",
+   "secenekler": [
+    "Framing effects and a conversation with economics",
+    "The basic elements of the two systems",
+    "Measuring happiness and well-being",
+    "Overconfidence and underestimating the role of luck"
+   ],
+   "aciklama": "Part 3 describes our excessive confidence in what we believe we know and our inability to acknowledge the uncertainty of the world; the author says he was influenced here by Nassim Taleb."
+  },
+  {
+   "soru": "According to the author, what were the predictions people made about young children's future professions based on?",
+   "secenekler": [
+    "Their parents' professions and family traditions",
+    "The children's resemblance to cultural stereotypes of professions",
+    "The children's performance at nursery and their teachers' comments",
+    "IQ test scores measured at an early age"
+   ],
+   "aciklama": "Predictions such as the argumentative “lawyer” and the nerdy “professor” were based on the children's resemblance to professional stereotypes."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Watercooler",
+   "arka": "The setting the book imagines: the place where other people's judgments and choices are discussed, and where a richer vocabulary allows more intelligent gossip."
+  },
+  {
+   "on": "Bias",
+   "arka": "A systematic error that recurs predictably in particular circumstances."
+  },
+  {
+   "on": "Heuristic",
+   "arka": "A rule of thumb that simplifies a difficult judgment; often adequate, but it sometimes leads to systematic errors."
+  },
+  {
+   "on": "Halo effect",
+   "arka": "One impression spreading to everything else, as when the remarks of a handsome, confident speaker are judged more favorably than they deserve."
+  },
+  {
+   "on": "Steve: librarian or farmer?",
+   "arka": "The description resembles a librarian, but in the US there are more than 20 male farmers for every male librarian; people look at resemblance and skip the statistics."
+  },
+  {
+   "on": "Availability heuristic",
+   "arka": "Judging the size of a category or the frequency of an event by the ease with which instances come to mind."
+  },
+  {
+   "on": "The letter K question",
+   "arka": "K, L, N, R and V actually occur more often in third position, but because it is easy to find words by their first letter, the first position is overestimated."
+  },
+  {
+   "on": "1969 – Café Rimon",
+   "arka": "The Jerusalem café where Kahneman and Tversky planned their study of expert researchers' statistical intuitions."
+  },
+  {
+   "on": "Statisticians and small samples",
+   "arka": "Even experts exaggerated the likelihood that a small-sample experiment would be replicated: even statisticians were not good intuitive statisticians."
+  },
+  {
+   "on": "Judgment Under Uncertainty: Heuristics and Biases",
+   "arka": "The article published in Science that explained some 20 biases through heuristics."
+  },
+  {
+   "on": "The two assumptions of the 1970s",
+   "arka": "1) People are generally rational. 2) Departures from rationality are mostly explained by emotion. The article shook both."
+  },
+  {
+   "on": "The method of demonstration",
+   "arka": "Publishing the full text of the questions, so readers see for themselves how their own thinking stumbles."
+  },
+  {
+   "on": "Prospect theory (1979)",
+   "arka": "A theory of decision under risk; one of the foundations of behavioral economics."
+  },
+  {
+   "on": "Nobel Prize, 2002",
+   "arka": "Awarded to Kahneman for his joint work with Tversky; Amos could not share it because he died in 1996 at age 59."
+  },
+  {
+   "on": "Gary Klein's firefighter",
+   "arka": "A quiet fire and hot ears gave the commander a “sense of danger”; the floor collapsed just after the team got out, as the heart of the fire was in the basement."
+  },
+  {
+   "on": "Herbert Simon",
+   "arka": "“Intuition is nothing more and nothing less than recognition.” After thousands of hours of practice, chess masters see the board differently."
+  },
+  {
+   "on": "Affect heuristic",
+   "arka": "Judgments and decisions guided directly by feelings of liking or disliking, with little deliberation (the Ford investment)."
+  },
+  {
+   "on": "Substitution",
+   "arka": "Unknowingly answering an easy question (Do I like Ford cars?) in place of a hard one (Should I buy Ford stock?)."
+  },
+  {
+   "on": "The five parts of the book",
+   "arka": "1) Two systems 2) Heuristics and statistics 3) Overconfidence 4) Choices and prospect theory 5) Two selves."
+  },
+  {
+   "on": "The book's appendices",
+   "arka": "Two articles written with Tversky: the review of judgment under uncertainty, and the 1984 article summarizing the work on prospect theory and framing."
+  }
+ ],
+ "gorsel_sorular": []
+}

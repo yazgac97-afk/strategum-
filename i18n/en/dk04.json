@@ -1,0 +1,526 @@
+{
+ "id": "dk04",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "The Lazy Controller",
+ "alt": "Flow, ego depletion, parole judges, the bat and ball, the Cognitive Reflection Test and rationality",
+ "ozet": "Self-control and deliberate thought draw on the same limited budget of effort. In this module you learn about the state of flow, how a busy and depleted System 2 gives in to impulses, how loosely System 2 monitors intuitions in tests such as the bat-and-ball puzzle, Mischel's cookie experiment, and Stanovich's distinction between intelligence and rationality.",
+ "dersler": [
+  {
+   "baslik": "The Berkeley walk: thinking and self-control share one budget",
+   "metin": "In Berkeley, where he spends a few months every year, Kahneman takes a daily four-mile walk in the hills overlooking San Francisco Bay. He has learned that a pace of about 17 minutes per mile feels like a stroll to him: he is expending physical effort, but there is no strain, no conflict and no need to push himself; at this pace he can think and work, and he even suspects that the mild physical arousal spills over into greater mental alertness. System 2 also has a natural speed: you spend some energy on random thoughts and on monitoring your surroundings, but there is little strain. Making small decisions while driving, reading a newspaper, routine pleasantries with your spouse or a colleague: all of these feel like a stroll. Walking and thinking are normally easy to combine, but at the extremes they compete for the limited resources of System 2. Ask a friend who is walking comfortably beside you to compute 23 × 78 in his head right away: he will almost certainly stop in his tracks. When Kahneman has to construct a demanding argument under time pressure, he prefers to stay still, and to sit rather than stand. But not all slow thinking is that intense: he says the best thinking of his life was done on leisurely walks with Amos. Once you go beyond strolling speed, the experience changes completely: as you speed up, your attention shifts more and more to the walking itself and to deliberately maintaining the pace, and your ability to bring a train of thought to a conclusion is impaired. At the highest speed he can sustain in the hills (about 14 minutes per mile), he does not even try to think of anything else: in addition to the physical effort, he needs a mental effort of self-control to resist the urge to slow down. Self-control and deliberate thought apparently draw on the same limited budget of effort.",
+   "noktalar": [
+    "About 17 min/mile: a stroll; thinking is possible",
+    "System 2 also has a comfortable natural speed",
+    "A friend asked to compute 23 × 78 while walking stops in his tracks",
+    "At top speed (~14 min/mile), nothing else can be thought about",
+    "Self-control and deliberate thought use the same limited budget"
+   ]
+  },
+  {
+   "baslik": "A coherent train of thought takes discipline; flow does not",
+   "metin": "For most of us, maintaining a coherent train of thought and engaging from time to time in effortful thinking also requires self-control. Kahneman suspects that frequent task switching and speeded-up mental work are not intrinsically pleasurable, and that people avoid them when they can; this is how the law of least effort comes to be a law. Even without time pressure, coherent thinking requires discipline: an observer counting how many times you checked your email or investigated the refrigerator during an hour of writing would conclude that you had an urge to escape and that keeping at it required more self-control than you could readily muster. Fortunately, cognitive work is not always aversive; people sometimes expend considerable effort for long periods without having to exert willpower. The psychologist Mihaly Csikszentmihalyi has done more than anyone to study this state of effortless attending, and he called it flow. People who experience it describe it as a state of deep, effortless concentration in which they lose their sense of time, of themselves and of their problems; Csikszentmihalyi calls it “optimal experience.” Many activities can induce flow, from painting to racing motorcycles, and for some fortunate authors even writing a book. Flow neatly separates two forms of effort: concentration on the task and the deliberate control of attention. Riding a motorcycle at 150 miles an hour or playing a competitive game of chess is certainly very effortful. But in a state of flow, maintaining focus on these absorbing activities requires no self-control, so resources can be directed to the task at hand.",
+   "noktalar": [
+    "Maintaining a coherent train of thought requires self-control",
+    "Escapes to email and the refrigerator: sticking with the work takes willpower",
+    "Flow: effortless concentration in which the sense of time and self disappears",
+    "Csikszentmihalyi calls flow “optimal experience”",
+    "Flow separates concentration on the task from deliberate control of attention"
+   ]
+  },
+  {
+   "baslik": "The busy System 2: chocolate cake and selfish choices",
+   "metin": "That self-control and cognitive effort are both forms of mental work is now a well-established proposition. Several studies have shown that people who are simultaneously challenged by a demanding cognitive task and by a temptation are more likely to yield to the temptation. Imagine being asked to hold a list of seven digits in mind for a minute or two, with the instruction that remembering the digits is your top priority. While your attention is on the digits, you are offered a choice between two desserts: a sinful chocolate cake and a virtuous fruit salad. The evidence suggests that you are more likely to choose the chocolate cake when your mind is loaded with digits. When System 2 is busy, System 1 has more influence on behavior, and System 1 has a sweet tooth. People who are cognitively busy are also more likely to make selfish choices, use sexist language and make superficial judgments in social situations. Cognitive load is not the only thing that weakens self-control: a few drinks have the same effect, as does a sleepless night. The self-control of morning people is impaired at night, and the reverse holds for night people. Too much concern about how well one is doing in a task can also disrupt performance by filling short-term memory with pointless anxious thoughts. The conclusion is clear: self-control requires attention and effort; controlling thoughts and behaviors is one of the tasks of System 2.",
+   "noktalar": [
+    "Cognitive load + temptation = greater likelihood of giving in",
+    "With a mind full of digits, the chocolate cake gets chosen",
+    "Busy people make more selfish, more superficial judgments",
+    "Alcohol, lack of sleep and the wrong time of day (night for a morning person) also weaken self-control",
+    "Performance anxiety fills memory with pointless worries"
+   ]
+  },
+  {
+   "baslik": "Ego depletion: Baumeister's experiments",
+   "metin": "According to the book, a series of surprising experiments by the psychologist Roy Baumeister and his colleagues showed that all variants of voluntary effort, whether cognitive, emotional or physical, draw at least partly on a shared pool of mental energy. These experiments involve successive rather than simultaneous tasks. What the group found again and again is that an effort of will or self-control is tiring: if you have had to force yourself to do something, you are less willing or less able to exert self-control when the next challenge comes around. This phenomenon is called ego depletion. In a typical demonstration, participants who are instructed to suppress their emotional reaction to an emotionally charged film later perform poorly on a test of physical stamina, namely how long they can maintain a strong grip on a dynamometer despite increasing discomfort; depleted people give in more quickly to the urge to quit. In another experiment, participants are first depleted by eating virtuous foods such as radishes and celery while resisting chocolate and rich cookies; later they give up earlier than normal on a difficult cognitive task. The list of situations that deplete self-control is long and varied, and all of them involve conflict and the need to suppress a natural tendency: trying not to think about white bears, suppressing the emotional response to a stirring film, making a series of choices that involve conflict, trying to impress others, responding kindly to a partner's bad behavior, and (for prejudiced people) interacting with a person of a different race. The signs of depletion are just as varied: deviating from a diet, overspending on impulsive purchases, reacting aggressively to provocation, persisting less time in a handgrip task, and performing poorly on cognitive tasks and logical decision making.",
+   "noktalar": [
+    "Ego depletion: an effort of self-control weakens subsequent self-control",
+    "Suppressing emotion → letting go of the dynamometer earlier",
+    "Eating radishes and celery while resisting chocolate → giving up early on a hard task",
+    "Depleting tasks: not thinking of white bears, trying to impress, being kind to a misbehaving partner...",
+    "Signs: breaking a diet, impulsive spending, aggression, poor logical decisions"
+   ]
+  },
+  {
+   "baslik": "Ego depletion is a loss of motivation; it is not cognitive busyness",
+   "metin": "According to the book, the evidence is persuasive: activities that impose high demands on System 2 require self-control, and the exertion of self-control is depleting and unpleasant. Unlike cognitive load, however, ego depletion is at least in part a loss of motivation. After exerting self-control in one task, you do not feel like making an effort in another, although you could do it if you really had to. Indeed, in several experiments people were able to resist the effects of ego depletion when given a strong incentive to do so. By contrast, increasing effort is not an option when you must keep six digits in short-term memory while performing a task. In other words, ego depletion is not the same mental state as cognitive busyness.",
+   "noktalar": [
+    "Self-control is depleting and unpleasant",
+    "Ego depletion is partly a loss of motivation",
+    "A strong incentive can make it possible to overcome the effects of depletion",
+    "Under cognitive load (holding six digits), increasing effort is not possible"
+   ]
+  },
+  {
+   "baslik": "Mental energy and glucose: the lemonade experiment",
+   "metin": "According to the book, the most surprising discovery of Baumeister's group is that the idea of mental energy is more than a mere metaphor. The nervous system consumes more glucose than most other parts of the body, and effortful mental activity appears to be especially expensive in the currency of glucose. When you are actively engaged in difficult reasoning or in a task that requires self-control, your blood glucose level drops, much as a runner draws down the glucose stored in her muscles during a sprint. The bold implication of this idea is that the effects of ego depletion could be undone by ingesting glucose, and Baumeister and his colleagues confirmed this hypothesis in several experiments. In one study, volunteers watched a silent film of a woman being interviewed and were asked to interpret her body language. Meanwhile, a series of words crossed the screen slowly; they had been told to ignore the words and, if they found their attention drawn away, to refocus on the woman. This act of self-control was known to cause ego depletion. Before moving on to a second task, everyone drank some lemonade: for half of them it was sweetened with glucose, for the others with Splenda (an artificial sweetener). Then everyone was given a task in which they needed to overcome an intuitive response to get the correct answer. Those who drank Splenda showed the expected depletion effect; those who drank glucose were not depleted. Kahneman adds that it will take time and further research to establish whether effortful tasks also cause the momentary arousal seen in increased pupil size and heart rate.",
+   "noktalar": [
+    "According to the book, mental energy is more than a metaphor: the nervous system consumes a lot of glucose",
+    "Hard thinking and self-control lower blood glucose (the sprint analogy)",
+    "Lemonade experiment: those who drank glucose were not depleted, those who drank Splenda were",
+    "Intuitive errors are more frequent in depleted people"
+   ]
+  },
+  {
+   "baslik": "The Israeli parole judges",
+   "metin": "A study published in the Proceedings of the National Academy of Sciences offered a disturbing demonstration of depletion effects in judgment. The unwitting participants were eight parole judges in Israel. The judges spend entire days reviewing applications for parole; the cases are presented in random order, and they spend an average of 6 minutes on each. The default decision was denial: only 35% of requests were approved. The exact time of each decision was recorded, as were the times of the judges' three daily food breaks (morning break, lunch and afternoon break). The researchers plotted the proportion of approved requests against the time since the last food break. The proportion spiked after each meal, when about 65% of requests were granted. During the roughly two hours until the judges' next “feeding,” the approval rate dropped steadily, to about zero just before the meal. The authors carefully checked many alternative explanations. The best explanation of the data was bad news: tired and hungry judges tended to fall back on the easier default position of denying requests. According to Kahneman, both fatigue and hunger probably play a role.",
+   "noktalar": [
+    "8 judges, an average of 6 minutes per case, an overall approval rate of 35%",
+    "Just after a meal the approval rate is ~65%",
+    "Just before the next break the approval rate is close to zero",
+    "Tired and hungry judges fall back on the easy default (denial)"
+   ]
+  },
+  {
+   "baslik": "The lazy System 2: the bat-and-ball puzzle",
+   "metin": "One of the main functions of System 2 is to monitor and control the thoughts and actions “suggested” by System 1, allowing some to be expressed directly in behavior and suppressing or modifying others. Here is the puzzle: a bat and a ball cost $1.10. The bat costs one dollar more than the ball. How much does the ball cost? A number came to your mind: 10 cents. The distinctive mark of this easy puzzle is that it evokes an answer that is intuitive, appealing and wrong. If you do the math, you will see: if the ball cost 10 cents, the bat would cost $1.10 and the total would be $1.20, not $1.10. The correct answer is 5 cents (the bat costs $1.05). The people who found the right number also had the intuitive answer come to mind first, but they managed to resist it. Shane Frederick used this puzzle to study the question: how closely does System 2 monitor the suggestions of System 1? We know something important about a person who says 10 cents: they did not actively check whether the answer was correct, and their System 2 endorsed an intuitive answer that it could have rejected with a small investment of effort. These people also missed an obvious social cue: why would anyone include a puzzle with such an obvious answer in a questionnaire? The cost of checking is very low, a few seconds of mental work; those who say 10 cents behave like ardent followers of the law of least effort. Many thousands of university students have answered the puzzle, and the results are shocking: more than 50% of students at Harvard, MIT and Princeton gave the intuitive, incorrect answer; at less selective universities the rate of failing to check exceeded 80%. This is the first instance of an observation that will recur often in the book: many people are overconfident and place too much faith in their intuitions.",
+   "noktalar": [
+    "Bat + ball = $1.10; the bat costs $1 more than the ball → the ball costs 5 cents",
+    "The intuitive answer of 10 cents: appealing but wrong (the total would be $1.20)",
+    "The System 2 of someone who says 10 cents did not check",
+    "More than 50% wrong at Harvard, MIT and Princeton; over 80% at less selective schools",
+    "People place too much faith in their intuitions and avoid cognitive effort"
+   ]
+  },
+  {
+   "baslik": "The roses syllogism: the conclusion comes first, the arguments follow",
+   "metin": "Kahneman now presents an argument with two premises and a conclusion, and asks you to decide as quickly as you can whether the conclusion follows from the premises: All roses are flowers. Some flowers fade quickly. Therefore some roses fade quickly. A large majority of college students judge this syllogism to be valid. In fact the argument is flawed, because it is possible that there are no roses among the flowers that fade quickly. Just as in the bat-and-ball problem, a plausible answer comes to mind immediately. Overriding it requires hard work; the insistent thought “It's true, it's true!” makes it difficult to check the logic, and most people do not take the trouble to think the problem through. This has a discouraging implication for everyday reasoning: when people believe a conclusion is true, they are also very likely to believe arguments that appear to support it, even when those arguments are unsound. If System 1 is involved, the conclusion comes first and the arguments follow.",
+   "noktalar": [
+    "All roses are flowers; some flowers fade quickly → some roses fade quickly? Invalid",
+    "There may be no roses at all among the flowers that fade quickly",
+    "Most students judge the syllogism valid",
+    "We also believe unsound arguments that support a conclusion we believe",
+    "When System 1 is involved, the conclusion comes first and the arguments after"
+   ]
+  },
+  {
+   "baslik": "How many murders in Michigan? Knowledge does not always come to mind",
+   "metin": "Another question designed by Shane Frederick: how many murders occur in the state of Michigan in one year? The “trick” here is whether the respondent will remember that Detroit, a city with a high crime rate, is in Michigan. College students in the US know this fact and correctly identify Detroit as the largest city in Michigan. But knowledge is not all or nothing; the things we know do not always come to mind when we need them. People who remember Detroit give higher estimates of the number of murders in the state, but most of Frederick's participants did not think of the city when asked about the state. In fact, the average estimate of people asked about Michigan was lower than the estimate of a similar group asked about murders in Detroit. The blame for failing to think of Detroit can be laid on both System 1 and System 2. Whether the city comes to mind depends in part on the automatic function of memory, and people differ in this respect: residents of the state, geography buffs and more intelligent people generally have richer representations. Intelligence is not only the ability to reason; it is also the ability to find relevant material in memory and to deploy attention when needed. Memory function is an attribute of System 1; but everyone has the option of slowing down and actively searching memory for all the facts that could be relevant. The extent of deliberate checking and searching is a characteristic of System 2, and it varies among individuals. What the bat-and-ball problem, the roses syllogism and the Michigan/Detroit question have in common is that failure is at least partly a matter of insufficient motivation, of not trying hard enough. According to Kahneman, “lazy” is a harsh but not unfair judgment of the self-monitoring of these young people. Those who avoid the sin of intellectual sloth could be called “engaged”: more alert, more intellectually active, less willing to be satisfied with superficially attractive answers, more skeptical about their intuitions. Stanovich would call them more rational.",
+   "noktalar": [
+    "Those who remember Detroit give higher estimates for Michigan",
+    "Most people do not think of the city when asked about the state",
+    "Intelligence = reasoning + finding relevant information in memory + deploying attention",
+    "Deliberate checking and searching is a System 2 trait that varies across individuals",
+    "Failure is largely insufficient motivation: lazy vs. engaged"
+   ]
+  },
+  {
+   "baslik": "Self-control and intelligence: Mischel's cookie experiment and attention training",
+   "metin": "In one of the most famous experiments in the history of psychology, Walter Mischel and his students presented four-year-old children with a cruel dilemma: a small reward (one Oreo) that they could have at any time, or a larger reward (two cookies) for which they had to wait 15 minutes under difficult conditions. The child was left alone in a room with two objects on a table: a single cookie and a bell that the child could ring at any time to call the experimenter and receive the one cookie. There were no toys, books, pictures or anything else in the room that might be distracting; the experimenter did not return until 15 minutes had passed or the child had rung the bell, eaten the rewards, stood up or shown signs of distress. The children were watched through a one-way mirror, and the film showing their behavior during the wait always has audiences roaring with laughter. About half the children managed to wait for 15 minutes, mainly by keeping their attention away from the tempting reward. Ten or fifteen years later, a large gap had opened between those who had resisted temptation and those who had not: the resisters showed higher measures of executive control in cognitive tasks, especially the ability to reallocate their attention effectively; as young adults they were less likely to take drugs, and they scored substantially higher on intelligence tests. A team at the University of Oregon tried to raise intelligence by improving the control of attention. Children aged four to six played computer games demanding attention and control in five 40-minute sessions; in one of them, they used a joystick to move a cartoon cat out of a muddy area and onto a grassy area, while the grassy area gradually shrank and the muddy area expanded. The attention training not only improved executive control; scores on nonverbal tests of intelligence also improved, and the improvement lasted for several months. Other research by the same group identified specific genes involved in the control of attention, showed that parenting techniques also affect this ability, and demonstrated a close connection between children's ability to control their attention and their ability to control their emotions.",
+   "noktalar": [
+    "Mischel: one Oreo now, or two cookies after waiting 15 minutes",
+    "About half the children could wait, by keeping their attention away from the reward",
+    "Years later, those who waited: better executive control, fewer drugs, higher intelligence scores",
+    "Oregon: 5 × 40-minute attention games raised nonverbal intelligence scores",
+    "Attention control is influenced by genes and parenting, and closely linked to emotional control"
+   ]
+  },
+  {
+   "baslik": "The Cognitive Reflection Test and Stanovich: intelligence versus rationality",
+   "metin": "Shane Frederick developed the Cognitive Reflection Test (CRT), which consists of the bat-and-ball puzzle and two other questions that likewise invite an appealing but wrong intuitive answer. He studied the characteristics of students who scored very low on this test, that is, whose System 2's supervisory function was weak. These people were prone to answer questions with the first idea that came to mind and were unwilling to invest effort in checking their intuitions. Those who follow their intuitions uncritically in the puzzles are also prone to accept other suggestions from System 1: they are impulsive, impatient and eager for immediate gratification. For example, 63% of the intuitive respondents say they would prefer to get $3,400 this month rather than $3,800 next month; among those who solved all three puzzles correctly, only 37% show this shortsighted preference. Asked how much they would pay to get a book they had ordered delivered the next day, low scorers are willing to pay twice as much as high scorers. Frederick's findings suggest that the characters of our psychodrama have different “personalities”: System 1 is impulsive and intuitive; System 2 is capable of reasoning and is cautious, but at least for some people it is also lazy. Some people are more like their System 2, others more like their System 1; this simple test has emerged as one of the better predictors of lazy thinking. Keith Stanovich and Richard West, who originally introduced the terms System 1 and System 2 (they now prefer to speak of Type 1 and Type 2 processes), have spent decades asking: what makes some people more susceptible than others to biases of judgment? In his book Rationality and the Reflective Mind, Stanovich divides System 2 into two separate “minds”: the algorithmic mind deals with slow thinking and demanding computation, and people who shine on intelligence tests are strong here. But according to Stanovich, high intelligence does not make people immune to biases; here another ability, which he calls rationality, comes into play. His concept of a rational person is similar to what Kahneman calls “engaged”; superficial or lazy thinking is a flaw of the reflective mind. Stanovich's team found that questions like the bat-and-ball problem are somewhat better indicators of susceptibility to cognitive errors than IQ tests are.",
+   "noktalar": [
+    "CRT: the bat and ball + two more questions with appealing but wrong answers",
+    "Low scorers are impulsive, impatient and keen on immediate gratification",
+    "63% vs. 37%: $3,400 this month instead of $3,800 next month",
+    "Low scorers are willing to pay twice as much for fast delivery",
+    "Stanovich: the algorithmic mind (intelligence) ≠ the reflective mind (rationality)",
+    "Bat-and-ball-type questions predict susceptibility to errors somewhat better than IQ"
+   ]
+  },
+  {
+   "baslik": "Current note: has ego depletion been replicated? (outside the book, sourced)",
+   "metin": "The idea of ego depletion described in this chapter was later put to the test. In 2016, a preregistered multi-laboratory replication study led by Hagger and colleagues included a total of 2,141 participants in 24 laboratories, and the original finding could not be reproduced; the authors wrote that this raises serious doubts about the effect. The original researchers argued that the depletion tasks differ from study to study and that broad conclusions should not be drawn from a single replication. The glucose/lemonade explanation is also considered contested. The practical lesson: think of the idea that “willpower is depleted like a muscle” not as a firm law but as a hypothesis with mixed evidence.",
+   "noktalar": [
+    "2016: 24 laboratories, 2,141 participants — the original ego depletion effect was not reproduced",
+    "The original authors: the tasks differ, do not draw broad conclusions",
+    "Ego depletion = a hypothesis with mixed evidence",
+    "Source: ScienceDaily, July 29, 2016"
+   ]
+  }
+ ],
+ "puf": [
+  "If you need to solve a hard problem, think while sitting or walking very slowly, not during a brisk walk; self-control and thinking use the same budget.",
+  "Do not make diet, budget or health decisions while your mind is occupied with something else; a busy System 2 gives in to sweets and impulses.",
+  "Consider postponing a critical decision at the end of a long day of meetings; a depleted mind slides toward standard procedure and the default option.",
+  "Spread important evaluations (interviews, loan approvals, grading) across the day and take breaks between them; the judges example shows the drift back to the default.",
+  "If an answer comes very quickly and seems “obvious,” stop for a second and check: in the bat-and-ball puzzle, checking costs a few seconds.",
+  "If you already believe a conclusion, scrutinize the arguments that support it especially closely; you are prone to accepting unsound arguments.",
+  "When making an estimate, slow down and deliberately search for information that might be relevant (like remembering Detroit in the Michigan question).",
+  "Set aside uninterrupted blocks of time for work that can put you in a state of flow; staying focused in flow costs no willpower.",
+  "To strengthen self-control in children (and yourself), use the strategy of directing attention away from the temptation; the children who waited in Mischel's experiment did this.",
+  "When choosing between a small reward now and a larger one later, notice your first impulse; in the CRT, low scorers preferred 3,400 to 3,800.",
+  "Do not confuse intelligence with rationality: a very intelligent person can also be prone to intuitive errors; what matters is the habit of checking.",
+  "Performance anxiety occupies working memory; develop routines to reduce anxiety before an exam or presentation."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A credit committee reviews files without a break from 9 a.m. to 6 p.m. It is noticed that late in the afternoon almost all applications are rejected.",
+   "soru": "Based on the book's parole judges study, what is the most likely explanation?",
+   "secenekler": [
+    "Applications that arrive late in the day are systematically of lower quality",
+    "Tired and hungry decision makers fall back on the easy default option (rejection)",
+    "Committee members become more experienced and selective over the course of the day",
+    "Files approved in the morning fill the quota, so rejections follow later"
+   ],
+   "aciklama": "In the judges study the cases came in random order; the approval rate rose to ~65% after a meal and fell to almost zero before the next break. The best explanation is a return to the easy default because of fatigue and hunger."
+  },
+  {
+   "durum": "During an intense project deadline, a friend of yours eats two slices of cake instead of her usual salad and makes an unplanned, expensive online purchase.",
+   "soru": "According to the chapter, what is the best explanation for this behavior?",
+   "secenekler": [
+    "Your friend's character was actually always impulsive",
+    "Because the project occupied System 1, System 2 was left free",
+    "A busy and depleted System 2 controls impulses less well",
+    "The cake and the purchase are rational choices because they reduce mental load"
+   ],
+   "aciklama": "People under cognitive load give in to temptation more easily; the signs of ego depletion include deviating from a diet and overspending on impulsive purchases."
+  },
+  {
+   "durum": "In an investment meeting, someone says: “All tech companies are innovative. Some innovative companies grow very fast. Therefore some tech companies grow very fast.” Everyone nods.",
+   "soru": "Based on the roses syllogism lesson, what can be said about this argument?",
+   "secenekler": [
+    "It is logically valid because the premises are true",
+    "Because the conclusion seems plausible, its invalidity goes unnoticed",
+    "It is invalid only because the second premise is false",
+    "Because the conclusion is probably true, the argument is valid too"
+   ],
+   "aciklama": "It has the same structure as the roses syllogism: it is possible that there are no tech companies at all among the fast-growing innovative companies. When the conclusion seems plausible, people accept unsound arguments too; when System 1 is involved, the conclusion comes first."
+  },
+  {
+   "durum": "Asked for a quick estimate of “How many traffic accidents happen in Turkey in a year?”, a team member gives a very low number without thinking about Istanbul's traffic at all.",
+   "soru": "What does the Michigan/Detroit question teach about this situation?",
+   "secenekler": [
+    "The things we know do not always come to mind when we need them",
+    "People always exaggerate the crime rates of big cities",
+    "Quick estimates are always more accurate than slow, careful ones",
+    "Someone without statistical knowledge should not make estimates"
+   ],
+   "aciklama": "The students knew that Detroit was in Michigan, but when asked about the state they did not think of the city. Slowing down and deliberately searching for relevant information is the job of System 2."
+  },
+  {
+   "durum": "A software developer works on a difficult algorithm for hours, does not notice the time passing, and at the end feels not tired but delighted.",
+   "soru": "Which concept describes this state?",
+   "secenekler": [
+    "Ego depletion",
+    "Cognitive busyness",
+    "Flow",
+    "The law of least effort"
+   ],
+   "aciklama": "In the state Csikszentmihalyi calls flow, concentration is effortless; the sense of time and self disappears, and maintaining focus requires no self-control."
+  },
+  {
+   "durum": "A manager is surprised that a very intelligent analyst frequently makes intuitive, unchecked errors: “How can someone so smart make this mistake?”",
+   "soru": "According to Stanovich's view, what is the best explanation?",
+   "secenekler": [
+    "The analyst's intelligence is not actually as high as everyone thinks",
+    "High intelligence provides complete immunity against biases",
+    "The errors come solely from a lack of knowledge",
+    "Intelligence and rationality are separate; a smart person may still not check"
+   ],
+   "aciklama": "According to Stanovich, the algorithmic mind (intelligence) and the reflective mind (rationality) are separate; high intelligence does not provide immunity against biases. Superficial thinking is a flaw of the reflective mind."
+  },
+  {
+   "durum": "A sales team is offered a bonus choice of “3,400 now or 3,800 next month.” Some employees choose the 3,400 immediately, without thinking.",
+   "soru": "According to Frederick's CRT findings, what is this preference associated with?",
+   "secenekler": [
+    "A high CRT score and a strong habit of analytical thinking",
+    "Following intuitions uncritically, and impatience",
+    "Always the most economically rational choice",
+    "Strong resistance to ego depletion"
+   ],
+   "aciklama": "63% of intuitive respondents preferred $3,400 this month to $3,800 next month; among those who solved all three puzzles, the figure was 37%. A low CRT score was associated with impulsiveness and impatience."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "At what pace does Kahneman say he can think comfortably while walking in Berkeley?",
+   "secenekler": [
+    "About 10 minutes per mile",
+    "About 14 minutes per mile",
+    "About 17 minutes per mile",
+    "About 25 minutes per mile"
+   ],
+   "aciklama": "About 17 minutes per mile is a stroll for him; at about 14 minutes he does not even try to think of anything else."
+  },
+  {
+   "soru": "What happens if you suddenly ask a friend who is walking comfortably to compute 23 × 78?",
+   "secenekler": [
+    "He keeps walking and speeds up",
+    "He will probably stop in his tracks",
+    "He gives the answer instantly while walking",
+    "His walking rhythm does not change at all"
+   ],
+   "aciklama": "At the extremes, walking and thinking compete for the limited resources of System 2; the friend will almost certainly stop."
+  },
+  {
+   "soru": "Which two forms of effort does Csikszentmihalyi's concept of “flow” separate?",
+   "secenekler": [
+    "The difference between physical effort and emotional and social effort",
+    "Concentration on the task and the deliberate control of attention",
+    "Short-term memory and long-term memory",
+    "The automatic speed of System 1 and the deliberate speed of System 2"
+   ],
+   "aciklama": "In flow the task may be very effortful, but maintaining focus requires no self-control, so resources are directed to the task."
+  },
+  {
+   "soru": "What does the book say about people choosing a dessert while holding seven digits in mind?",
+   "secenekler": [
+    "They are more likely to choose the fruit salad",
+    "They refuse to make a choice at all",
+    "They are more likely to choose the chocolate cake",
+    "Their choices are not affected by cognitive load"
+   ],
+   "aciklama": "When System 2 is busy, System 1 has more influence on behavior, and System 1 has a sweet tooth."
+  },
+  {
+   "soru": "Which of the following is NOT listed in the book among the factors that weaken self-control?",
+   "secenekler": [
+    "A few drinks",
+    "A sleepless night",
+    "Excessive performance anxiety",
+    "A strong financial incentive"
+   ],
+   "aciklama": "On the contrary, a strong incentive can help people resist the effects of ego depletion. Alcohol, lack of sleep and excessive anxiety weaken self-control."
+  },
+  {
+   "soru": "What is ego depletion?",
+   "secenekler": [
+    "One effort of self-control weakening the next",
+    "A long-term decline in a person's self-confidence over the years",
+    "Exceeding the capacity of working memory",
+    "The sadness felt after an emotional film"
+   ],
+   "aciklama": "If you have had to force yourself to do something, you are less willing or less able to exert self-control when the next challenge comes."
+  },
+  {
+   "soru": "What did the participants who ate radishes and celery while resisting chocolate do afterward?",
+   "secenekler": [
+    "They gave up earlier than normal on a difficult cognitive task",
+    "They persisted longer than normal on the difficult task",
+    "They ate less at the next meal",
+    "They performed better on the handgrip test"
+   ],
+   "aciklama": "Resisting temptation was depleting; these people gave up earlier on the subsequent difficult cognitive task."
+  },
+  {
+   "soru": "According to the book, which of the following appears in the list of situations that deplete self-control?",
+   "secenekler": [
+    "Listening to music you love in a quiet room",
+    "Responding kindly to a partner's bad behavior",
+    "Walking a routine route you walk every day",
+    "Eating a familiar meal you are used to"
+   ],
+   "aciklama": "The list includes situations that require suppressing a natural tendency, such as not thinking about white bears, trying to impress others, making choices involving conflict and being kind to a partner's bad behavior."
+  },
+  {
+   "soru": "How does ego depletion differ from cognitive busyness?",
+   "secenekler": [
+    "It is partly a loss of motivation and can be overcome with a strong incentive",
+    "Ego depletion is caused solely by physical fatigue",
+    "Cognitive busyness disappears completely with an incentive",
+    "The two are different names for the same mental state"
+   ],
+   "aciklama": "A depleted person can exert effort if they really have to; but increasing effort is not an option while holding six digits in mind."
+  },
+  {
+   "soru": "In the lemonade experiment, which group showed no depletion effect?",
+   "secenekler": [
+    "Those who drank Splenda",
+    "Those who drank no lemonade at all",
+    "Those who drank lemonade with glucose",
+    "Those who read the words on the screen"
+   ],
+   "aciklama": "According to the book, those who drank glucose were not depleted; those who drank Splenda showed the expected depletion effect."
+  },
+  {
+   "soru": "In the Israeli parole judges study, what was the approval rate just after a meal?",
+   "secenekler": [
+    "35%",
+    "50%",
+    "65%",
+    "85%"
+   ],
+   "aciklama": "The overall approval rate was 35%; just after a meal it rose to ~65% and fell to almost zero before the next break."
+  },
+  {
+   "soru": "If a bat and a ball cost $1.10 together and the bat costs $1 more than the ball, how much does the ball cost?",
+   "secenekler": [
+    "10 cents",
+    "1 dollar",
+    "5 cents",
+    "55 cents"
+   ],
+   "aciklama": "The ball costs 5 cents and the bat $1.05: a total of $1.10. If the ball cost 10 cents, the bat would cost $1.10 and the total would be $1.20."
+  },
+  {
+   "soru": "What proportion of students at Harvard, MIT and Princeton gave the wrong answer to the bat-and-ball puzzle?",
+   "secenekler": [
+    "Less than 10%",
+    "About 25%",
+    "More than 50%",
+    "Almost 100%"
+   ],
+   "aciklama": "At elite universities more than 50% gave the intuitive wrong answer; at less selective universities the rate exceeded 80%."
+  },
+  {
+   "soru": "“All roses are flowers. Some flowers fade quickly. Therefore some roses fade quickly.” Why is this syllogism invalid?",
+   "secenekler": [
+    "Because the first premise, that roses are flowers, is false",
+    "Because there may be no roses among the flowers that fade quickly",
+    "Because it is known that roses do not fade quickly",
+    "Because the conclusion is more general than the premises"
+   ],
+   "aciklama": "Even if the premises are true, the conclusion does not necessarily follow from them; it is possible that there are no roses among the flowers that fade quickly."
+  },
+  {
+   "soru": "What is the “trick” in the Michigan murder question?",
+   "secenekler": [
+    "That Michigan is actually a state with a very small population",
+    "That murder statistics are kept secret",
+    "That the question asks about a month instead of a year",
+    "Whether it comes to mind that Detroit is in Michigan"
+   ],
+   "aciklama": "Students know Detroit, but when asked about the state most do not think of the city; the estimates for Michigan come out even lower than those given for Detroit."
+  },
+  {
+   "soru": "According to the book, intelligence is not only the ability to reason; what else is it?",
+   "secenekler": [
+    "Finding relevant information in memory and managing attention",
+    "Being able to suppress one's emotions completely when necessary",
+    "Being able to make decisions very quickly under pressure",
+    "Being able to memorize a lot of information in a short time"
+   ],
+   "aciklama": "According to Kahneman, intelligence is also the ability to find relevant material in memory and to deploy attention when needed."
+  },
+  {
+   "soru": "In Mischel's experiment, how did most of the children who managed to wait 15 minutes succeed?",
+   "secenekler": [
+    "By staring at the cookie and focusing on it constantly",
+    "By talking to the experimenter constantly",
+    "By keeping their attention away from the reward",
+    "By hiding the bell in a corner of the room"
+   ],
+   "aciklama": "About half the children waited 15 minutes, mainly by keeping their attention away from the tempting reward."
+  },
+  {
+   "soru": "What was the result of the University of Oregon's attention training study?",
+   "secenekler": [
+    "No measurable lasting effect was found",
+    "Only skill at those computer games improved",
+    "Verbal intelligence scores dropped markedly",
+    "Executive control and nonverbal intelligence increased"
+   ],
+   "aciklama": "Five 40-minute sessions improved executive control; scores on nonverbal intelligence tests also rose, and the improvement lasted several months."
+  },
+  {
+   "soru": "According to Stanovich, superficial or “lazy” thinking is a flaw of what?",
+   "secenekler": [
+    "The algorithmic mind",
+    "The reflective mind",
+    "System 1",
+    "Short-term memory"
+   ],
+   "aciklama": "Stanovich divides System 2 into the algorithmic mind and the reflective mind; lazy thinking is a flaw of the reflective mind, that is, of rationality."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "17 min/mile and 14 min/mile",
+   "arka": "The paces at which Kahneman can think at strolling speed, and at which, at top speed, he can focus only on walking."
+  },
+  {
+   "on": "Flow",
+   "arka": "Csikszentmihalyi: effortless concentration in which the sense of time and self disappears; focusing requires no self-control."
+  },
+  {
+   "on": "The busy System 2 and the chocolate cake",
+   "arka": "With a mind full of digits, people are more inclined to choose chocolate cake over fruit salad."
+  },
+  {
+   "on": "What weakens self-control",
+   "arka": "Cognitive load, a few drinks, a sleepless night, the wrong time of day (night for a morning person), excessive performance anxiety."
+  },
+  {
+   "on": "Ego depletion (Baumeister)",
+   "arka": "One effort of self-control weakens subsequent self-control; according to the book, a shared pool of mental energy."
+  },
+  {
+   "on": "Situations that cause depletion",
+   "arka": "Not thinking about white bears, suppressing an emotional response, choices involving conflict, trying to impress, staying kind to a partner, (for a prejudiced person) interacting with someone of a different race."
+  },
+  {
+   "on": "Signs of depletion",
+   "arka": "Breaking a diet, impulsive overspending, aggression in response to provocation, letting go early in the handgrip test, poor logical decisions."
+  },
+  {
+   "on": "Depletion ≠ cognitive busyness",
+   "arka": "Depletion is partly a loss of motivation and can be overcome with a strong incentive; while holding digits, increasing effort is not possible."
+  },
+  {
+   "on": "The lemonade experiment",
+   "arka": "Among depleted participants, those who drank lemonade with glucose showed no depletion effect, while those who drank Splenda did (according to the book)."
+  },
+  {
+   "on": "The parole judges",
+   "arka": "8 judges, 6 minutes on average, overall approval 35%; after a meal ~65%, before a break almost zero."
+  },
+  {
+   "on": "The bat and the ball",
+   "arka": "Total $1.10, the bat costs $1 more than the ball: the ball costs 5 cents. The intuitive answer of 10 cents is wrong."
+  },
+  {
+   "on": "The roses syllogism",
+   "arka": "Roses are flowers, some flowers fade quickly → the conclusion that some roses fade quickly is invalid; yet most students judge it valid."
+  },
+  {
+   "on": "The conclusion comes first",
+   "arka": "Once we believe a conclusion, we also believe unsound arguments that support it; when System 1 is involved, the arguments follow the conclusion."
+  },
+  {
+   "on": "Michigan / Detroit",
+   "arka": "When asked about the state, most people do not remember Detroit; estimates for Michigan come out even lower than those for Detroit."
+  },
+  {
+   "on": "The engaged mind",
+   "arka": "Those who avoid intellectual sloth: more alert, not satisfied with superficial answers, skeptical of their intuitions; more rational, according to Stanovich."
+  },
+  {
+   "on": "Mischel's cookie experiment",
+   "arka": "Four-year-olds: one Oreo now, or wait 15 minutes for two cookies. Years later, those who waited showed better executive control and higher intelligence scores."
+  },
+  {
+   "on": "The Cognitive Reflection Test (CRT)",
+   "arka": "Shane Frederick: the bat and ball and two similar questions; one of the better predictors of lazy thinking."
+  },
+  {
+   "on": "The algorithmic mind and the reflective mind",
+   "arka": "Stanovich: intelligence (algorithmic) does not provide immunity to bias; rationality (reflective) is a separate ability."
+  },
+  {
+   "on": "Saying: “She did not have to struggle to stay on task for hours. She was in a state of flow.”",
+   "arka": "In flow, intense effort is sustained without spending willpower."
+  },
+  {
+   "on": "Saying: “His ego was depleted after a long day of meetings. So he just turned to standard operating procedures instead of thinking through the problem.”",
+   "arka": "Ego depletion increases the return to easy defaults."
+  },
+  {
+   "on": "Saying: “He didn’t bother to check whether what he said made sense. Does he usually have a lazy System 2 or was he unusually tired?”",
+   "arka": "A lack of checking can stem either from personality (a lazy System 2) or from momentary depletion."
+  },
+  {
+   "on": "Saying: “Unfortunately, she tends to say the first thing that comes into her mind. She probably also has trouble delaying gratification. Weak System 2.”",
+   "arka": "The CRT finding: those who follow their intuitions unchecked are impulsive and impatient."
+  }
+ ],
+ "gorsel_sorular": []
+}

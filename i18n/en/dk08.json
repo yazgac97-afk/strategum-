@@ -1,0 +1,552 @@
+{
+ "id": "dk08",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "A Machine for Jumping to Conclusions",
+ "alt": "Neglect of ambiguity, believing and confirmation bias, the halo effect, decorrelating error and WYSIATI",
+ "ozet": "System 1 is a machine programmed to jump to conclusions: it resolves ambiguity without noticing, believes first, likes everything about the people we like, and builds stories only from the information at hand. In this module you learn when jumping to conclusions is efficient and when it is risky, Gilbert's theory of believing, confirmation bias, the halo effect, Kahneman's grading method, the principle of “decorrelate error,” and the WYSIATI rule.",
+ "dersler": [
+  {
+   "baslik": "Danny Kaye's line: when is jumping to conclusions right, and when is it risky?",
+   "metin": "The great comedian Danny Kaye had a line that has stuck with Kahneman since his teenage years; speaking of a woman he dislikes, he says: “Her favorite position is beside herself, and her favorite sport is jumping to conclusions.” Kahneman recalls that the line came up in his very first conversation with Amos Tversky about how rational statistical intuitions are, and he now believes it is an apt description of how System 1 works. Jumping to conclusions is efficient when the conclusions are likely to be right, when the cost of an occasional mistake is acceptable, and when the jump saves a great deal of time and effort. Jumping to conclusions is risky when the situation is unfamiliar, when the stakes are high, and when there is no time to gather more information. These are the conditions under which intuitive errors are likely, and they can be prevented by a deliberate intervention of System 2.",
+   "noktalar": [
+    "Danny Kaye: “her favorite sport is jumping to conclusions”",
+    "Efficient: the conclusion is probably right, an error is cheap, the time saved is large",
+    "Risky: the situation is unfamiliar, the stakes are high, there is no time to gather information",
+    "Under risky conditions, a deliberate intervention by System 2 is needed"
+   ]
+  },
+  {
+   "baslik": "Neglect of ambiguity: A B C, 12 13 14 and Ann at the bank",
+   "metin": "Figure 6 in the book shows three displays that share one feature: each is ambiguous. You almost surely read the left one as A B C and the right one as 12 13 14, even though the shape in the middle of each is identical. A 13 C or 12 B 14 were possible readings too, yet you did not see them. Surrounded by letters the shape becomes a letter; surrounded by numbers it becomes a number. The whole setting fixes how each part is read. The shape itself is ambiguous, but you leap to a verdict on what it is without noticing that any ambiguity was settled. The box in the middle says “Ann approached the bank.” Most likely you saw a woman with money matters in mind heading for a building with cashiers and a safe. Yet the sentence can be read two ways, since an English “bank” is either a financial institution or the edge of a river. If the sentence before it had described people drifting slowly down a river, a very different picture would have formed. With no context supplied, System 1 invented a plausible one on its own. We can tell it was System 1 because you were not aware of choosing, or that another reading existed. Unless you have been canoeing lately, you visit banks far more often than you drift down rivers, and the ambiguity was settled on that basis. Faced with uncertainty, System 1 places a bet, and experience guides the bet. The betting rules are sensible: what happened recently and what surrounds you now count most; if nothing recent comes to mind, older memories are consulted. Among your earliest and most vivid memories is singing the ABC song, not an “A13C” song. What matters most in both examples is that a firm choice was made without your knowledge: a single reading came to mind and you never sensed the ambiguity. System 1 does not record the options it discards, or even that there were options. Conscious doubt is not something System 1 does; it means keeping clashing readings in mind side by side, and that costs mental effort. Uncertainty and doubt belong to System 2.",
+   "noktalar": [
+    "The same shape is read as B among letters and as 13 among numbers",
+    "“Ann approached the bank”: bank = a financial institution or a riverbank",
+    "When there is no context, System 1 creates a likely one itself",
+    "The betting rules: recent events and the current context carry the most weight",
+    "System 1 keeps no record of the alternatives it rejects",
+    "Doubt and uncertainty are the domain of System 2"
+   ]
+  },
+  {
+   "baslik": "A bias to believe: Gilbert and “a dinca is a flame”",
+   "metin": "Daniel Gilbert, the psychologist best known for Stumbling on Happiness, set out a theory of believing and unbelieving in a paper called “How Mental Systems Believe,” which he linked to the seventeenth-century philosopher Baruch Spinoza. On Gilbert's account, to understand a statement you must first try to believe it: you need to grasp what the idea would mean if it were true, and only then can you decide whether to reject it. This first attempt at belief is carried out automatically by System 1 and consists of building the most sensible reading of the situation it can. Gilbert holds that even a meaningless statement triggers this initial belief. Take his example, “White fish eat candy.” As your associative memory hunted for connections that would make the nonsense meaningful, you probably noticed faint impressions of fish and of candy. Gilbert treats unbelieving as work done by System 2, and he described a neat experiment to support this. Participants were shown meaningless claims such as “a dinca is a flame,” each followed a few seconds later by the single word “true” or “false.” Later their memory for which sentences had been marked “true” was tested. In one condition, they also had to keep a string of digits in mind during the task. Interfering with System 2 had a specific effect: it made it harder to reject the false sentences. On the later memory test, these overloaded participants recalled many false sentences as true. The lesson matters: while System 2 is busy with something else, we will believe almost anything. System 1 is credulous and leans toward belief; doubting and rejecting fall to System 2, which is sometimes occupied and often lazy. Consistent with this, there is evidence that people are more swayed by hollow persuasive messages, such as advertisements, when they are tired and drained.",
+   "noktalar": [
+    "Gilbert (from Spinoza): understanding begins with an attempt to believe",
+    "Initial belief is an automatic job of System 1; even a nonsensical statement evokes it",
+    "Unbelieving is the job of System 2",
+    "Under a digit load, participants thought most of the false-labeled sentences were true",
+    "When tired and depleted, we are more influenced by empty persuasive messages"
+   ]
+  },
+  {
+   "baslik": "Confirmation bias and the positive test strategy",
+   "metin": "The way associative memory works feeds a general confirmation bias. Asked “Is Sam friendly?”, you will think of different examples of his behavior than if you were asked “Is Sam unfriendly?” Searching on purpose for evidence that fits is called a positive test strategy, and it is also the way System 2 checks a hypothesis. Philosophers of science recommend testing a hypothesis by trying to disprove it, but people (scientists included, quite often) look instead for data that are likely to agree with what they already believe. The confirming tendency of System 1 encourages accepting suggestions without criticism and overrating the chances of extreme, unlikely events. Asked how likely it is that a tsunami will strike California in the next thirty years, you will probably find tsunami images filling your mind, much as Gilbert described for nonsense sentences like “white fish eat candy.” The result is a tendency to overestimate the chance of a catastrophe.",
+   "noktalar": [
+    "The framing of the question determines which memories come to mind (Is Sam friendly?)",
+    "Positive test strategy: searching for evidence that confirms the hypothesis",
+    "Philosophy of science advises refutation, but people seek compatible data",
+    "Confirmation bias leads to exaggerating extreme, improbable events (the tsunami)"
+   ]
+  },
+  {
+   "baslik": "Exaggerated emotional coherence: the halo effect",
+   "metin": "If you approve of the president's policies, chances are you also like how he sounds and looks. This tendency to like (or dislike) everything about someone, including things you have never actually seen, is called the halo effect. Psychologists have used the term for about a hundred years, yet it never really caught on in everyday speech. Kahneman regrets this, because the halo effect is a fitting label for a widespread bias that strongly shapes how we see people and situations; it is one of the ways in which System 1's picture of the world ends up simpler and tidier than the world itself. Say you meet Joan at a party and find her friendly and easy to chat with. Later, her name is mentioned as a possible donor to a charity. What do you actually know about how generous she is? Honestly, next to nothing, since being pleasant at parties is no real sign of giving generously to good causes. But you like Joan, and thinking of her brings back that warm feeling. You also like generosity and generous people. Through association, you now lean toward believing Joan is generous. And having come to believe that, you probably like her even more, since generosity has joined her list of pleasant qualities. Nothing in the story actually shows that Joan is generous; the gap has been filled with a guess that matches how you feel about her.",
+   "noktalar": [
+    "Halo effect: liking or disliking everything about a person, including what you have not observed",
+    "System 1's representation of the world is simpler and more coherent than reality",
+    "Joan is personable → no evidence she is generous, yet she is assumed to be",
+    "The gap is filled with a guess that fits the emotional response",
+    "The added positive trait increases the liking further"
+   ]
+  },
+  {
+   "baslik": "Asch's Alan and Ben: the weight of the first impression",
+   "metin": "In other cases evidence arrives bit by bit, and the way it is read is colored by the feeling attached to the first impression. In one of psychology's lasting classics, Solomon Asch gave people descriptions of two individuals and asked what they thought of their personalities. Alan: intelligent – industrious – impulsive – critical – stubborn – envious. Ben: envious – stubborn – critical – impulsive – industrious – intelligent. Like most people, you probably formed a far kinder view of Alan than of Ben, though both lists hold the same six words in opposite order. The early traits reshape how the later ones are understood: an intelligent person's stubbornness seems justified, maybe even admirable, while intelligence in someone envious and stubborn just makes him more of a threat. The halo effect is also a case of ambiguity being quietly suppressed: “stubborn,” like “bank,” can be read more than one way and gets the reading that fits the surrounding context. Many versions of this study have been run. In one, participants first thought about the first three words describing Alan and then about the last three, which they were told described someone else. Having pictured two different people, they were asked whether all six words could plausibly fit one person, and most said that was impossible! The order in which we happen to learn someone's traits is often a matter of chance. Yet order matters, because the halo effect gives first impressions extra weight, sometimes so much that what comes later barely counts.",
+   "noktalar": [
+    "Alan and Ben have the same six adjectives, only in reverse order",
+    "The first adjectives change the meaning of later ones: Alan is seen much more favorably",
+    "An ambiguous adjective like “stubborn” is interpreted according to context",
+    "Those who thought three adjectives each belonged to different people found all six in one person impossible",
+    "The halo effect increases the weight of the first impression; later information may be wasted"
+   ]
+  },
+  {
+   "baslik": "Kahneman's grading experience: the coherence was false",
+   "metin": "As a young professor, Kahneman marked essay exams the usual way: he took one student's booklet, read and graded each of that student's essays in turn, added up the marks and went on to the next booklet. Over time he saw that the marks inside any one booklet were remarkably alike, and he came to suspect a halo effect, with the first essay he graded weighing far too heavily on the total. How it worked was straightforward: once he had given the first essay a high mark, he read any unclear or ambiguous passage in a later essay in the student's favor. It felt sensible, since someone who had written such a good first essay would hardly make a silly error in the second. But this created a real problem: when a student wrote one strong essay and one weak one, the final mark depended on which he happened to read first. He had promised that both essays counted equally, and in practice they did not, which he could not accept. So he changed his method: rather than going booklet by booklet, he read and marked every student's answer to question one, then every answer to question two, and so on. To keep himself from being swayed, even without realizing it, while reading the second essay, he recorded each mark on the inside back cover of the booklet. Soon after the switch he noticed something unsettling: he felt much less confident about his marks than before. When a student's second essay let him down and he turned to the back cover to enter a low mark, he would sometimes find that he had given that same student a top mark on the first essay. He felt the pull to shrink the gap by adjusting the mark he was about to write, and it was hard to keep to his rule of never yielding to that pull. He was less pleased with his marks and less sure of them, yet he saw this as a good sign. The earlier consistency had been an illusion: it felt comfortable, and his lazy System 2 gladly accepted the totals. The awkward inconsistency that the new method exposed was genuine: it showed both that one question is a poor measure of what a student knows and that his own marking was unreliable.",
+   "noktalar": [
+    "The old method: grading all of one student's essays in a row",
+    "The grade on the first essay influenced the later ones (halo effect)",
+    "The new method: grade the same question for all students together, and hide the grades",
+    "Confidence fell, but that was a good sign",
+    "The old coherence was false; the new inconsistency reflected reality"
+   ]
+  },
+  {
+   "baslik": "Decorrelate error!",
+   "metin": "The method Kahneman used to rein in the halo effect follows a broader rule: decorrelate error! To see why it works, picture a large group of people looking at glass jars full of coins and guessing how many coins each jar holds. As James Surowiecki describes in his best seller The Wisdom of Crowds, people are individually terrible at this, yet their combined guesses are impressively good. Some guess far too high, others far too low, but the average of many guesses usually lands close to the truth. The reason is simple: they all look at the same jar, so their guesses rest on a shared basis, while each person's error is independent of the others' and, unless there is a systematic bias, the errors tend to cancel out. This trick of shrinking error only works, though, when the observations are independent and the errors unrelated. If everyone shares the same bias, pooling their guesses will not remove it. Letting the observers sway one another effectively shrinks the sample, and the group's estimate becomes less accurate as a result. To extract the most from several sources of evidence, keep them independent of one another. Good police work follows the same rule: when an event has several witnesses, they are not allowed to talk it over before they give statements. The point is not just to stop hostile witnesses from coordinating their stories but also to stop honest witnesses from shaping each other's accounts. Witnesses who compare notes tend to repeat the same mistakes, and the overall value of what they report goes down. Cutting out duplication among your information sources is always worthwhile.",
+   "noktalar": [
+    "Coins in a jar: individuals estimate badly, the average is surprisingly good",
+    "Independent errors cancel out on average",
+    "If there is a shared bias, aggregation does not reduce it",
+    "Observers influencing each other lowers accuracy",
+    "Police procedure: witnesses do not discuss the event before testifying"
+   ]
+  },
+  {
+   "baslik": "Independent judgment in meetings: have everyone write first",
+   "metin": "The idea of independent judgments and uncorrelated errors applies directly to how meetings are run, and executives spend a large share of their working time in meetings. One simple rule helps: before a topic is discussed, ask every member of the group to write down a very short summary of where they stand. This makes the most of the range of knowledge and views in the room. The usual open discussion, by contrast, gives too much weight to whoever speaks first and most forcefully, and the rest tend to fall in behind them.",
+   "noktalar": [
+    "Before the discussion, everyone briefly writes down their own position",
+    "The value of the group's diversity is preserved",
+    "Open discussion gives too much weight to those who speak early and assertively",
+    "Others line up behind the first speakers"
+   ]
+  },
+  {
+   "baslik": "What you see is all there is (WYSIATI)",
+   "metin": "Kahneman shares a favorite memory from his early years with Amos: Amos would flawlessly imitate a philosophy professor from his undergraduate days, growling in Hebrew with a heavy German accent, “You must never forget the Primat of the Is.” Kahneman never quite understood what the professor meant, and Amos probably did not either, but Amos's jokes always had a point. The phrase would come back to them whenever they ran into the striking imbalance between how the mind handles information it has right now and information it lacks. A basic feature of the associative machine's design is that it represents only ideas that have been activated. Information that is not called up from memory, even unconsciously, may as well not be there. System 1 is excellent at producing the most coherent story it can from whatever ideas are active, but it does not, and cannot, take account of information it lacks. Its yardstick of success is how coherent the story is; how much data the story rests on, and how good that data is, hardly matter. When information is thin, as it often is, System 1 works as a machine for jumping to conclusions. Try this: “Will Mindik be a good leader? She is intelligent and strong…” An answer probably sprang to mind: yes. You chose the best answer the meager information allowed, but you moved too fast. What if the next two words had been corrupt and cruel? Notice what you skipped: you never asked what you would need to know before judging someone's leadership. System 1 went to work by itself from the very first word: intelligent is good, intelligent and strong is very good. That is the best story two adjectives can support, and System 1 offered it with complete ease. New information would lead to a revised story, but without any hesitation or felt discomfort, and some bias toward the first impression would linger. A System 1 that hunts for coherence, paired with a lazy System 2, means that System 2 will sign off on many intuitive beliefs that closely mirror System 1's impressions. System 2 can, of course, treat evidence more methodically and work through a checklist before deciding; when buying a home, for instance, you make a point of looking for what you do not yet know. Even then, System 1 shapes the most careful decisions, because its input never stops. Kahneman considers jumping to conclusions from thin evidence so central that he gives it an awkward acronym: WYSIATI, short for “what you see is all there is.” System 1 is fundamentally blind to both the quality and the quantity of the information behind its impressions and intuitions.",
+   "noktalar": [
+    "Amos's joke: “the Primat of the Is”",
+    "The associative machine represents only activated ideas",
+    "System 1's measure of success is the coherence of the story, not the amount or quality of data",
+    "“Mindik is intelligent and strong” → the immediate conclusion “good leader”",
+    "WYSIATI: what you see is all there is",
+    "System 1 is radically insensitive to the quality and quantity of information"
+   ]
+  },
+  {
+   "baslik": "The one-sided evidence experiment: less information, more confidence",
+   "metin": "Together with two Stanford graduate students, Amos reported a study closely tied to WYSIATI: it looked at how people respond when they are given one-sided evidence and are aware that it is one-sided. Participants read legal cases like the following. A union representative named David Thornton, 43, the plaintiff, was on a routine visit to a branch of Thrifty Drug (store #168) on September 3. About ten minutes after he arrived, a manager approached him and said that from now on he could not talk to union members on the shop floor; he would have to see them in a back room during their breaks. The union contract permitted this, but the rule had never been applied before. When Thornton protested, he was told he could accept the new terms, leave the store, or be arrested. He replied that he had always been allowed to speak with workers on the floor for up to ten minutes as long as business was not disrupted, and that he would accept arrest rather than change how he made his routine visits. The manager phoned the police, and Thornton was handcuffed in the store on a trespassing charge. He was processed and held for a short time, after which all charges were dropped. Thornton is now suing Thrifty Drug for false arrest. Everyone read this background, and in addition different groups heard arguments from the lawyers on each side. Predictably, the union representative's lawyer portrayed the arrest as an attempt to intimidate, and the store's lawyer argued that conversations on the floor disrupted business and that the manager had done the right thing. Some participants heard both lawyers, as a jury would. The lawyers' arguments added nothing that could not already be worked out from the background. Participants understood the design completely, and anyone who heard just one side could easily have come up with the other side's case. Even so, hearing only one side shifted judgments very strongly. What is more, those who heard only one side felt more confident in their verdicts than those who heard both. This is just what one would predict if people's confidence depends on how coherent a story they can build from what they have. A good story needs consistency, not completeness. In fact, it is often easier to fit everything you know into a neat pattern when you know very little.",
+   "noktalar": [
+    "The Thornton – Thrifty Drug case: everyone read the same background",
+    "Some heard only one lawyer, some heard both; the lawyers added no new information",
+    "The one-sided presentation markedly affected judgments",
+    "Those who heard one side were more confident of their verdicts",
+    "Confidence comes from the coherence of the story, not the completeness of information"
+   ]
+  },
+  {
+   "baslik": "Biases explained by WYSIATI: overconfidence, framing, base-rate neglect",
+   "metin": "WYSIATI makes it easier to reach coherence and the cognitive ease that leads us to accept a statement as true. It explains how we can think quickly and make sense of incomplete information in a complicated world. Most of the time, the coherent story we assemble is close enough to the truth to guide sensible action. But Kahneman will also draw on WYSIATI to account for a long and varied list of biases in judgment and choice. Here are three. Overconfidence: as WYSIATI predicts, neither how much evidence we have nor how good it is plays much part in how sure we feel. Our confidence in what we believe rests mainly on how good a story we can tell about what we see, even when we see very little. We often forget that evidence crucial to our judgment may be missing. On top of that, our associative system tends to lock onto one coherent pattern and to push doubt and ambiguity aside. Framing effects: presenting the same facts in different ways often stirs different feelings. Being told that “the chance of surviving one month after surgery is 90%” is more comforting than being told that “10% die within a month of surgery,” although both say the same thing. Likewise, cold cuts labeled “90% fat-free” appeal more than cold cuts labeled “10% fat.” Anyone can see that the two versions are equivalent, but people usually see just one of them, and the one they see is all there is. Base-rate neglect: think back to Steve, the gentle, orderly man so often taken for a librarian. His personality sketch is vivid and striking; you surely know that male farmers far outnumber male librarians, yet that statistic almost certainly did not occur to you when you first thought about the question. What you saw was all there was.",
+   "noktalar": [
+    "WYSIATI enables fast thinking and making sense of partial information",
+    "Overconfidence: confidence depends on the quality of the story; missing evidence is not counted",
+    "Framing: 90% survival is more reassuring than 10% mortality",
+    "“90% fat-free” is more attractive than “10% fat”",
+    "Base-rate neglect: Steve's description is vivid, the number of farmers does not come to mind"
+   ]
+  }
+ ],
+ "puf": [
+  "In an unfamiliar situation, when the stakes are high and there is no time to gather information, treat your first conclusion with particular suspicion.",
+  "When testing a hypothesis, look for evidence that could refute it, not evidence that confirms it: “What would I see if I were wrong?”",
+  "Do not say “yes” right away to ads or offers that reach you when you are tired and distracted; at that moment System 2 has trouble unbelieving.",
+  "Do not let a single positive (or negative) impression of someone color the traits you know nothing about; remember the Joan example.",
+  "When evaluating (exams, applications, interview answers), score each question separately for all candidates and hide earlier scores.",
+  "If your sense of consistency drops during an evaluation, that is not bad; it may mean a false coherence has been broken.",
+  "In meetings, ask everyone to write their view briefly before the discussion; it reduces the influence of those who speak early and assertively.",
+  "When collecting estimates (sales, budget, project duration), have people write theirs without seeing each other's: decorrelate error.",
+  "Before deciding, write down the question “What don't I know here that could matter?”; the simplest antidote to WYSIATI.",
+  "Do not over-trust the coherent story offered by a single consultant or a single report; one-sided information inflates confidence falsely.",
+  "When evaluating news or a product, build the alternative frame yourself: “90% success” = “10% failure.”",
+  "When you encounter a vivid description of a person, deliberately ask for the base rate (how many people are in that group?)."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A board says it finds an executive candidate who gave a great presentation highly competent, without any concrete data about his management skills.",
+   "soru": "Based on the chapter's “Speaking of” sentences, which comment is most appropriate?",
+   "secenekler": [
+    "“Since the presentation was good, his management skills are probably strong too.”",
+    "“The judgment is reliable because most board members agree.”",
+    "“They know nothing of his management skills; they're going on the halo of a good presentation.”",
+    "“Presentation skill is the most important and sufficient indicator for an executive.”"
+   ],
+   "aciklama": "The sentence from the book: “She knows nothing about this person’s management skills. All she is going by is the halo effect from a good presentation.” An impression spreads to unobserved traits as well."
+  },
+  {
+   "durum": "A company decides to enter a new market based solely on a positive report from a single consulting firm. Management is extremely confident in the decision.",
+   "soru": "From the standpoint of WYSIATI, what is the problem with this confidence?",
+   "secenekler": [
+    "Consulting reports are always biased and unreliable",
+    "Because the report is positive, the decision is definitely wrong",
+    "One report is enough; the real problem is that the decision came too late",
+    "The confidence comes from the coherence of the story despite little information"
+   ],
+   "aciklama": "The sentence from the book: “They made that big decision on the basis of a good report from one consultant. WYSIATI—what you see is all there is. They did not seem to realize how little information they had.” Confidence arises from coherence, not completeness."
+  },
+  {
+   "durum": "An investment committee meets to estimate the value of a company. The chair opens the meeting by describing her own high estimate; the other members then state similar estimates one after another.",
+   "soru": "Which method does Kahneman recommend?",
+   "secenekler": [
+    "Having everyone write down their estimate separately before the discussion",
+    "Accepting the chair's estimate because it rests on long experience",
+    "Using the estimate of the last member to speak",
+    "Prolonging the discussion until everyone agrees on a single number"
+   ],
+   "aciklama": "The principle of “decorrelate error”: before the discussion, everyone should briefly write down their position. Open discussion gives too much weight to those who speak early and assertively; the others line up behind them."
+  },
+  {
+   "durum": "Three witnesses to a traffic accident discuss it at length among themselves before the police arrive. The statements they then give turn out to be almost identical.",
+   "soru": "According to the chapter, what can be said about this similarity?",
+   "secenekler": [
+    "The statements being identical proves that the event happened exactly this way",
+    "Because the witnesses influenced each other, their errors may have converged",
+    "Witnesses talking to each other always increases the accuracy of independent observations",
+    "Similar statements only show that the witnesses are lying"
+   ],
+   "aciklama": "In good police procedure, witnesses are not allowed to talk before giving statements; the goal is to keep even unbiased witnesses from influencing each other. Witnesses who share experiences make similar errors, and the total value of the information falls."
+  },
+  {
+   "durum": "An HR specialist notices that in hiring interviews, after a candidate's brilliant answer to the first question, she always interprets ambiguities in the other answers in the candidate's favor.",
+   "soru": "What does the lesson of Kahneman's grading experience suggest to her?",
+   "secenekler": [
+    "Accepting that the first answer is the most important and reliable indicator",
+    "Scoring all of a candidate's answers with a single overall impression",
+    "Scoring each question separately for all candidates and hiding the scores",
+    "Shortening the interview and asking only the first question"
+   ],
+   "aciklama": "When Kahneman realized that the grade on the first essay influenced the later ones, he began grading the same question for all students together and hiding the grades. His confidence dropped, but the method was more accurate."
+  },
+  {
+   "durum": "An insurance company promotes the same policy with two different brochures: one says “95% of our customers are satisfied with the claims process,” the other “5% of our customers are dissatisfied with the claims process.” The first brings in far more sales.",
+   "soru": "Which effect explains this difference?",
+   "secenekler": [
+    "Base-rate neglect",
+    "The halo effect",
+    "The mere exposure effect",
+    "The framing effect"
+   ],
+   "aciklama": "Different presentations of equivalent information evoke different emotions (like 90% survival versus 10% mortality). A person normally sees only one frame, and WYSIATI comes into play."
+  },
+  {
+   "durum": "A friend is sure that someone he has just met would be the ideal volunteer for a charity project; his only basis is that they had a very enjoyable conversation over dinner.",
+   "soru": "Based on the Joan example, what can be said about your friend's judgment?",
+   "secenekler": [
+    "There is no evidence; the gap has been filled with a guess that fits his liking",
+    "Conversational skill is a reliable indicator of willingness to volunteer",
+    "Pleasant people are statistically always more generous",
+    "The judgment is right because first impressions are never wrong"
+   ],
+   "aciklama": "We know almost nothing about Joan's generosity; but because we like her, we are inclined to believe she is generous. The halo effect fills the evidence-free gap with a guess that fits our emotional response."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, under what conditions is jumping to conclusions risky?",
+   "secenekler": [
+    "When the conclusion is probably right and a possible error is cheap",
+    "When jumping saves a lot of time and effort",
+    "When the situation is familiar and there is plenty of time",
+    "When the situation is unfamiliar, the stakes are high and time is short"
+   ],
+   "aciklama": "Jumping to conclusions is risky when the situation is unfamiliar, the stakes are high and there is no time to gather information; intuitive errors are likely under these conditions."
+  },
+  {
+   "soru": "In Figure 6, why is the same middle shape read as B in one place and as 13 in another?",
+   "secenekler": [
+    "The context determines how the ambiguous element is interpreted",
+    "Our attention decreases as we read from left to right",
+    "The shapes are actually slightly different from each other",
+    "Letters are always recognized before numbers"
+   ],
+   "aciklama": "The same shape is read as a letter in the context of letters and as a number in the context of numbers; the ambiguity is resolved without our noticing."
+  },
+  {
+   "soru": "What is the ambiguity in the sentence “Ann approached the bank”?",
+   "secenekler": [
+    "It is unclear who Ann is",
+    "“Bank” means both a financial institution and a riverbank",
+    "It is unclear when and why Ann approached",
+    "The verb “approached” has two meanings"
+   ],
+   "aciklama": "A bank is both a financial institution and the side of a river. If the previous sentence had been about a river, we would imagine a different scene; without context, System 1 produces the most likely context itself."
+  },
+  {
+   "soru": "According to the book, what information does System 1 give the most weight to when resolving ambiguity?",
+   "secenekler": [
+    "The most distant childhood memories",
+    "Logical and mathematical probability calculations",
+    "Recent events and the current context",
+    "Other people's opinions"
+   ],
+   "aciklama": "The betting rules are sensible: recent events and the current context carry the most weight; when there is no recent event, more distant memories come into play."
+  },
+  {
+   "soru": "Why is conscious doubt not in System 1's repertoire?",
+   "secenekler": [
+    "Because System 1 never makes mistakes",
+    "Because System 1 works only with visual and auditory information",
+    "Because doubt is only an emotional reaction",
+    "Because holding conflicting interpretations together takes effort"
+   ],
+   "aciklama": "Doubt requires holding incompatible interpretations in mind at the same time, which takes mental effort; uncertainty and doubt are the domain of System 2."
+  },
+  {
+   "soru": "According to Gilbert's theory, what does understanding a statement begin with?",
+   "secenekler": [
+    "An attempt to believe it",
+    "An attempt to reject it",
+    "Questioning its source",
+    "Explaining it to someone else"
+   ],
+   "aciklama": "According to Gilbert (following Spinoza), understanding requires knowing what the idea would mean if it were true, that is, believing it first; unbelieving is a later System 2 operation."
+  },
+  {
+   "soru": "In Gilbert's “a dinca is a flame” experiment, what happened to the participants holding digits in mind?",
+   "secenekler": [
+    "They thought all the sentences labeled true were false",
+    "They thought most of the sentences labeled false were true",
+    "They forgot all the sentences",
+    "Their performance was better than the control group's"
+   ],
+   "aciklama": "System 2 being busy made unbelieving difficult; the depleted participants thought many of the false sentences were true."
+  },
+  {
+   "soru": "What is the “positive test strategy”?",
+   "secenekler": [
+    "Searching for data that could refute the hypothesis",
+    "Sampling all the evidence at random",
+    "Searching for evidence that would confirm the hypothesis",
+    "Making the decision based on others' opinions"
+   ],
+   "aciklama": "The positive test strategy is searching for confirming evidence; philosophers of science, by contrast, advise testing a hypothesis by trying to refute it."
+  },
+  {
+   "soru": "When asked about the probability of a tsunami hitting California in the next 30 years, why are we inclined to overestimate it?",
+   "secenekler": [
+    "Because tsunami statistics are kept from the public",
+    "Because people always underestimate natural events",
+    "Because California has a tsunami every year",
+    "Because the tsunami images that come to mind inflate the probability"
+   ],
+   "aciklama": "The question evokes images of tsunamis; System 1's confirmatory bias leads to exaggerating the probability of extreme and improbable events."
+  },
+  {
+   "soru": "In the Joan example, what do we actually know about Joan's generosity?",
+   "secenekler": [
+    "Virtually nothing",
+    "A lot; personable people are generous",
+    "That she is stingy",
+    "Her history of donations"
+   ],
+   "aciklama": "There is little reason to believe there is a link between being pleasant socially and being a generous donor; the gap is filled by an emotional reaction."
+  },
+  {
+   "soru": "In Asch's experiment, what is the difference between the descriptions of Alan and Ben?",
+   "secenekler": [
+    "Alan's description contains more positive adjectives",
+    "The adjectives are the same, only in reverse order",
+    "Ben's description lacks the adjective “intelligent”",
+    "Alan is a woman and Ben is a man"
+   ],
+   "aciklama": "The six adjectives are the same; but because the first adjectives change the meaning of the later ones, Alan is perceived much more favorably."
+  },
+  {
+   "soru": "After Kahneman changed his grading method, how did his confidence in his grades change?",
+   "secenekler": [
+    "It increased, because the grades became much more consistent",
+    "It did not change, because the grades stayed the same",
+    "It decreased; and that was a sign the method was good",
+    "It increased, because he started grading faster"
+   ],
+   "aciklama": "His confidence decreased, because he began to see the real inconsistency between the same student's essays. The old coherence was false."
+  },
+  {
+   "soru": "Under what condition is the average of estimates of the coins in a jar accurate?",
+   "secenekler": [
+    "When the observers discuss their estimates together",
+    "When only experts' estimates are taken",
+    "When all the observers share the same bias",
+    "When individual errors are independent and uncorrelated"
+   ],
+   "aciklama": "The magic of error reduction works when observations are independent and errors uncorrelated; a shared bias or mutual influence spoils it."
+  },
+  {
+   "soru": "Why do police not allow witnesses to discuss the event before giving their statements?",
+   "secenekler": [
+    "To prevent even unbiased witnesses from influencing each other",
+    "Only to prevent hostile witnesses from colluding",
+    "To make the witnesses forget the details",
+    "To speed up the statement process as much as possible"
+   ],
+   "aciklama": "The goal is not only to prevent collusion but also to prevent unbiased witnesses from influencing each other; shared experience makes errors similar."
+  },
+  {
+   "soru": "What does the acronym WYSIATI stand for?",
+   "secenekler": [
+    "What you think is what you become",
+    "What you see is all there is",
+    "What you want is what you see",
+    "What you know is how sure you are"
+   ],
+   "aciklama": "What you see is all there is: System 1 builds a story only from the information at hand and is insensitive to the quality and quantity of that information."
+  },
+  {
+   "soru": "In the question “Will Mindik be a good leader? She is intelligent and strong…”, what does System 1 do?",
+   "secenekler": [
+    "It waits for more information to arrive",
+    "It asks what needs to be known for leadership",
+    "It immediately builds a “yes” story from two adjectives",
+    "It notices the ambiguity and approaches it with doubt"
+   ],
+   "aciklama": "System 1 starts working from the first adjective: intelligent is good, intelligent and strong is very good. Even if the next adjectives are “corrupt and cruel,” a bias in favor of the first impression remains."
+  },
+  {
+   "soru": "In the Thornton case experiment, which statement is true of participants who heard only one side's lawyer?",
+   "secenekler": [
+    "They spontaneously generated the other side's arguments",
+    "They were as confident in their judgments as those who heard both sides",
+    "They refused to make a judgment",
+    "They were more confident than those who heard both sides"
+   ],
+   "aciklama": "One-sided evidence markedly affected judgment, and these participants were more confident; confidence comes from the coherence of the story."
+  },
+  {
+   "soru": "According to the book, which bias do the phrases “90% fat-free” and “10% fat” illustrate?",
+   "secenekler": [
+    "The framing effect",
+    "Overconfidence",
+    "Neglect of base rates",
+    "The halo effect"
+   ],
+   "aciklama": "Different presentations of equivalent information evoke different emotions; “90% fat-free” is more attractive. A person usually sees only one frame."
+  },
+  {
+   "soru": "How does WYSIATI explain overconfidence?",
+   "secenekler": [
+    "Confidence is directly proportional to the quantity and quality of the available evidence",
+    "Confidence depends on the quality of the story; missing evidence is not counted",
+    "Confidence increases only with expertise",
+    "Confidence always decreases as information increases"
+   ],
+   "aciklama": "Neither the quantity nor the quality of the evidence counts for much in subjective confidence; even if we see little, the quality of the story we can tell determines confidence."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "When is jumping to conclusions efficient?",
+   "arka": "When the conclusion is probably right, the cost of an occasional error is acceptable, and the jump saves a lot of time and effort."
+  },
+  {
+   "on": "When is jumping to conclusions risky?",
+   "arka": "When the situation is unfamiliar, the stakes are high and there is no time to gather more information."
+  },
+  {
+   "on": "A B C / 12 13 14",
+   "arka": "The same ambiguous shape is read as B or 13 depending on the context; the ambiguity is resolved without being noticed."
+  },
+  {
+   "on": "Ann approached the bank",
+   "arka": "A bank is both a financial institution and a riverbank; without context, System 1 picks the most likely reading based on experience."
+  },
+  {
+   "on": "Whose domain is doubt?",
+   "arka": "System 2's. Holding incompatible interpretations at once takes effort; System 1 keeps no record of the alternatives it rejects."
+  },
+  {
+   "on": "Gilbert's theory of believing",
+   "arka": "Understanding requires believing first (System 1); unbelieving is a later System 2 operation. “White fish eat candy.”"
+  },
+  {
+   "on": "The “a dinca is a flame” experiment",
+   "arka": "Participants under a digit load later thought most of the false-labeled nonsense sentences were true."
+  },
+  {
+   "on": "Confirmation bias",
+   "arka": "The question “Is Sam friendly?” evokes different memories; with the positive test strategy, data that confirm the hypothesis are sought."
+  },
+  {
+   "on": "The halo effect",
+   "arka": "The tendency to like or dislike everything about a person, including unobserved traits; it makes the representation of the world more coherent than it is."
+  },
+  {
+   "on": "Joan's generosity",
+   "arka": "There is no evidence that personable Joan is generous; the gap is filled with a guess that fits the liking we feel for her."
+  },
+  {
+   "on": "Alan and Ben (Asch)",
+   "arka": "The same six adjectives in reverse order: “intelligent…envious” Alan is seen much more favorably than “envious…intelligent” Ben."
+  },
+  {
+   "on": "The grading experience",
+   "arka": "The first essay influenced the later ones; the solution: grade each question separately for all students and hide the grades."
+  },
+  {
+   "on": "Decorrelate error",
+   "arka": "Keep sources independent: independent errors cancel out on average, while observers who influence each other lower accuracy."
+  },
+  {
+   "on": "The wisdom of crowds",
+   "arka": "Surowiecki: individuals estimate the coins in a jar badly, but the average of independent estimates is accurate."
+  },
+  {
+   "on": "The meeting rule",
+   "arka": "Before the discussion, everyone writes a brief summary of their position; open discussion gives too much weight to those who speak early and assertively."
+  },
+  {
+   "on": "WYSIATI",
+   "arka": "What you see is all there is. System 1 is radically insensitive to the quality and quantity of information."
+  },
+  {
+   "on": "Primat of the Is",
+   "arka": "The phrase Amos used when imitating his philosophy professor; it recalls the mind's asymmetric treatment of available and missing information."
+  },
+  {
+   "on": "The Thornton / Thrifty Drug experiment",
+   "arka": "Those who heard one side were more confident than those who heard both, even though the lawyers added no new information."
+  },
+  {
+   "on": "Three biases explained by WYSIATI",
+   "arka": "Overconfidence, framing effects (90% survival vs. 10% mortality), base-rate neglect (Steve)."
+  },
+  {
+   "on": "Saying: “She knows nothing about this person’s management skills. All she is going by is the halo effect from a good presentation.”",
+   "arka": "An impression spreads to unobserved traits."
+  },
+  {
+   "on": "Saying: “Let’s decorrelate errors by obtaining separate judgments on the issue before any discussion.”",
+   "arka": "Independent assessments provide more information."
+  },
+  {
+   "on": "Saying: “They made that big decision on the basis of a good report from one consultant. WYSIATI.”",
+   "arka": "They did not realize how little information they had."
+  },
+  {
+   "on": "Saying: “They didn’t want more information that might spoil their story. WYSIATI.”",
+   "arka": "A coherent story creates resistance to new information."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "How do most people read the middle shape in the sequence in this box?",
+   "secenekler": [
+    "As the number 13",
+    "As the letter B",
+    "As the letter R",
+    "As the digit 8"
+   ],
+   "aciklama": "In the context of letters (A and C), the ambiguous middle shape is read as the letter B. The same shape is read as 13 between numbers; context determines the interpretation, and we do not notice the ambiguity."
+  },
+  {
+   "soru": "How do most people read the middle shape in the sequence in this box?",
+   "secenekler": [
+    "As the letter B",
+    "As the separate digits 1 and 3",
+    "As the number 13",
+    "As a meaningless sign"
+   ],
+   "aciklama": "Between 12 and 14, the same shape is read as 13. System 1 resolves the ambiguity according to context and keeps no record of the rejected alternative."
+  },
+  {
+   "soru": "What first comes to most people's minds when they read this sentence, and what does this show?",
+   "secenekler": [
+    "A woman walking to a riverbank; the sentence has only one meaning",
+    "No image forms; without context the sentence cannot be understood",
+    "A woman sitting on a bench; a lack of English knowledge",
+    "A woman going to a bank; the ambiguity is resolved without being noticed"
+   ],
+   "aciklama": "A bank is both a financial institution and a riverbank. Without context, System 1 picks the most likely reading based on experience (the financial institution), and we do not even notice the possibility of another reading."
+  }
+ ]
+}

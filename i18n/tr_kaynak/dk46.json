@@ -1,0 +1,578 @@
+{
+ "id": "dk46",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Uzman Sezgisi: Ne Zaman Güvenebiliriz?",
+ "alt": "Sezgi bir tanımadır; ama ancak düzenli bir ortamda ve iyi geri bildirimle",
+ "ozet": "Bölüm 22, Kahneman'ın sezgiye güvenen Gary Klein'la yaptığı “hasımsal işbirliğini” anlatıyor. Sezginin tanıma (recognition) olduğunu, becerinin nasıl kazanıldığını ve bir uzmanın sezgisine güvenmek için gereken iki koşulu, yani düzenli bir ortam ile bu düzeni uzun pratik ve hızlı geri bildirimle öğrenme fırsatını öğretiyor.",
+ "dersler": [
+  {
+   "baslik": "Hasımsal işbirliği (adversarial collaboration): Kahneman ve Klein",
+   "metin": "Kahneman, akademik dergilerdeki eleştiri–cevap–karşı cevap tartışmalarını zaman kaybı olarak görür; bunları “yeni başlayanlar için alay” ve “ileri düzey alay” diye niteler. Sert bir eleştiriye verilen cevaplar nadiren bir şey kabul eder. Farklı bir yol olarak birkaç “hasımsal işbirliği” denemiştir: bilimde anlaşamayan araştırmacılar, farklılıkları üzerine ortak bir makale yazmayı, bazen de birlikte araştırma yapmayı kabul eder; gergin durumlarda bir hakem süreci yönetir. En tatmin edici işbirliğini, Natüralist Karar Verme (Naturalistic Decision Making, NDM) okulunun entelektüel lideri Gary Klein ile yaptı. NDM'ciler, buluşsallar ve yanlılıklar yaklaşımının yanlılıklara odaklanmasını reddeder; onu başarısızlıklara fazla takılan, gerçek insanların önemli işleri yerine yapay deneylere dayanan bir model olarak eleştirir. İnsan yargısının yerine katı algoritmalar koymaya da çok kuşkuyla bakarlar; Paul Meehl onların kahramanı değildir. Bu güzel bir dostluğun temeli gibi görünmüyordu, ama Kahneman hiçbir zaman sezginin her zaman yanıltıcı olduğuna inanmamıştı. Klein'ın itfaiyecilerin uzmanlığı üzerine 1970'lerdeki çalışmalarının ve “Sources of Power” kitabının hayranıydı. Klein'ı, sezginin harikalarını kusurlarından ayıran sınırı haritalamaya davet etti. Somut soru şuydu: Sezgisi olduğunu söyleyen deneyimli bir profesyonele ne zaman güvenebilirsiniz? Klein'ın güvenmeye, Kahneman'ın kuşkuya daha yatkın olacağı belliydi. Yedi sekiz yıl boyunca pek çok tartışma yaptılar, birçok anlaşmazlığı çözdüler, birkaç kez neredeyse dağıldılar, dost oldular ve sonunda başlığı hikâyeyi anlatan ortak bir makale yayımladılar: “Conditions for Intuitive Expertise: A Failure to Disagree” (Sezgisel Uzmanlığın Koşulları: Anlaşamamakta Başarısızlık). Gerçekten anlaşamadıkları bir konu bulamadılar; ama tam olarak anlaştıkları da söylenemezdi.",
+   "noktalar": [
+    "Hasımsal işbirliği: anlaşmazlık üzerine ortak makale",
+    "Gary Klein: Natüralist Karar Verme (NDM) okulu",
+    "NDM, yanlılık odağını ve algoritmaları sevmez",
+    "Soru: Sezgisi olduğunu söyleyen uzmana ne zaman güvenilir?",
+    "7–8 yıl, sayısız taslak ve tartışma",
+    "Makale: “A Failure to Disagree”"
+   ]
+  },
+  {
+   "baslik": "Harikalar ve kusurlar: kouros heykeli ve Harding",
+   "metin": "Malcolm Gladwell'in çok satan “Blink” kitabı, Kahneman ve Klein bu proje üzerinde çalışırken çıktı. Kitap, yürüyen bir genci tasvir eden muhteşem bir kouros heykeli olarak sunulan esere bakan sanat uzmanlarının hikâyesiyle açılır. Uzmanların birkaçı içgüdüsel olarak heykelin sahte olduğunu hissetti ama onları neyin rahatsız ettiğini ifade edemedi; nasıl bildiklerini bilmeden bildiler, yani sezginin tanımı. Pek çok okur bunu sezginin zaferi olarak hatırlar ve hikâye, uzmanları yönlendiren ipucunun sistematik bir aramayla bulunamayacağını ima eder gibidir. Kahneman ve Klein bu sonucu reddeder: böyle bir araştırma gerekliydi ve doğru yapılsaydı muhtemelen başarılı olurdu. Gladwell'in kendisi de sihirli bir sezgi görüşünü savunmaz; sonraki bir bölümde büyük bir sezgi başarısızlığını anlatır. Amerikalılar, tek niteliği rolün tam hakkını veren görüntüsü olan Başkan Harding'i seçti: uzun boylu, köşeli çeneli, güçlü ve kararlı bir liderin tam imgesi. Seçmenler, öyle olduğuna inanmak için başka hiçbir neden yokken güçlü ve kararlı görünen birine oy verdi. Bu sezgisel tahmin bir sorunun yerine başka bir soru koymaktan (ikame) doğmuştu ve güvenle sahiplenilmişti.",
+   "noktalar": [
+    "Kouros: uzmanlar sahteliği nasıl bildiklerini bilmeden sezdi",
+    "Kahneman ve Klein: ipucu sistematik aramayla bulunabilirdi",
+    "Harding: görüntü “lider gibi” olduğu için seçildi",
+    "Harding sezgisi ikameden doğdu ve güvenle tutuldu"
+   ]
+  },
+  {
+   "baslik": "Tanıma güdümlü karar (recognition-primed decision, RPD)",
+   "metin": "Klein'ın sezgi görüşü itfaiye komutanları üzerine erken çalışmalarıyla şekillendi. Onları yangın söndürürken izledi, sonra karar verirken neler düşündüklerini sordu. İlk hipotez, komutanların analizlerini yalnızca iki seçenekle sınırladıklarıydı; ama bu yanlış çıktı. Komutanlar genellikle tek bir seçenek üretiyordu ve tek ihtiyaçları buydu. On yılı aşkın gerçek ve hayalî deneyimle biriktirdikleri kalıp repertuvarından makul bir seçeneği tanıyıp önce onu ele alıyorlardı. Bu seçeneği, içinde bulundukları durumda işe yarayıp yaramayacağını görmek için zihinlerinde canlandırarak değerlendiriyorlardı. Uygun görünürse uyguluyor, eksikleri varsa değiştiriyor, kolayca değiştiremiyorlarsa bir sonraki makul seçeneğe geçip aynı süreci tekrarlıyorlardı. Klein bunu satrançta da geçerli olan tanıma güdümlü karar modeline dönüştürdü. Süreç iki sistemi de içerir: ilk aşamada çağrışımsal bellek otomatik olarak geçici bir plan getirir (Sistem 1); ikinci aşamada plan, işe yarayıp yaramayacağını görmek için bilinçli olarak zihinde canlandırılır (Sistem 2).",
+   "noktalar": [
+    "Komutanlar seçenekleri karşılaştırmaz; tek seçenek üretir",
+    "Seçenek, kalıp repertuvarından tanınarak gelir (Sistem 1)",
+    "Zihinsel canlandırmayla test edilir (Sistem 2)",
+    "Uygunsa uygula, eksikse değiştir, olmazsa sıradakine geç",
+    "RPD satrançta da geçerlidir"
+   ]
+  },
+  {
+   "baslik": "Herbert Simon: “Sezgi tanımadan ibarettir”",
+   "metin": "Örüntü tanıma olarak sezgi modeli, karar araştırmasının birbiriyle rekabet eden tüm kabilelerince kahraman ve kurucu figür olarak tanınan belki tek bilim insanı olan Herbert Simon'ın fikirlerini geliştirir. Simon'ın tanımına göre durum bir ipucu sağlar; bu ipucu uzmana bellekte saklı bilgiye erişim verir ve bilgi cevabı sağlar. Sezgi ne daha fazlası ne daha azıdır: tanımadır. Bu güçlü ifade, sezginin görünürdeki sihrini belleğin gündelik deneyimine indirger. Yıkılmak üzere olan yanan bir evden ani bir kaçma dürtüsüyle çıkan itfaiyeciye hayran kalırız, çünkü tehlikeyi “nasıl bildiğini bilmeden” bilmiştir. Ama bir odaya girdiğimizde gördüğümüz kişinin arkadaşımız Peter olduğunu nasıl anında bildiğimizi de bilmeyiz. Simon'ın sözünün dersi şudur: bilmeden bilmenin gizemi sezgiye özgü değildir; zihinsel hayatın normudur.",
+   "noktalar": [
+    "İpucu → bellekteki bilgi → cevap",
+    "Sezgi = tanıma; ne eksik ne fazla",
+    "Sezginin sihri belleğin gündelik işleyişidir",
+    "Arkadaşını tanımak da “bilmeden bilmek”tir"
+   ]
+  },
+  {
+   "baslik": "Hızlı duygusal öğrenme: korku ve umut",
+   "metin": "Bazı sezgiler çok çabuk edinilir. Atalarımızdan ne zaman korkmamız gerektiğini öğrenme konusunda büyük bir yatkınlık miras aldık; çoğu zaman tek bir deneyim uzun süreli bir kaçınma ve korku yerleştirmeye yeter. Pek çoğumuzu tek bir şüpheli yemek bir restorana dönmekten hâlâ biraz alıkoyar. Kahneman için böyle bir yer, yıllar önce yol öfkesine kapılmış bir sürücünün onu otoyoldan takip edip camını indirerek küfürler savurduğu San Francisco havaalanı rampasıdır; oraya her geldiğinde o sesi hatırlar. Bu anısı bilinçlidir ve duyguyu tamamen açıklar. Ama çoğu zaman tetikleyici olayın bilinçli bir anısı olmadan bir yerde ya da birinin belli bir söz kalıbını kullanmasında tedirginlik hissedebiliriz; ardından kötü bir şey olursa bu tedirginliği sonradan “sezgi” diye etiketleriz. Bu duygusal öğrenme, Pavlov'un köpeklerin zil sesini yemeğin işareti olarak öğrendiği koşullanma deneylerine yakındır; köpeklerin öğrendiği “öğrenilmiş umut”tur, öğrenilmiş korkular ise daha da kolay edinilir. Korku deneyimle değil sözcüklerle de öğrenilebilir: savaş deneyimi olmayan genç bir takım komutanı, araziyi pusuya elverişli diye tanıması öğretildiği için daralan bir vadide gerilir.",
+   "noktalar": [
+    "Korku tek bir deneyimle öğrenilebilir",
+    "Tetikleyicisini hatırlamadığımız tedirginliği sonradan “sezgi” sayarız",
+    "Pavlov: öğrenilmiş umut; korku daha kolay öğrenilir",
+    "Korku anlatılarak da öğrenilir (pusu vadisi örneği)"
+   ]
+  },
+  {
+   "baslik": "Uzmanlık yavaş gelir: satranç ve okuma benzetmesi",
+   "metin": "Duygusal öğrenme hızlı olabilir, ama “uzmanlık” dediğimiz şey genellikle uzun sürede gelişir. Üst düzey satranç, profesyonel basketbol ya da itfaiyecilik gibi karmaşık görevlerde uzmanlık tek bir beceri değil, çok sayıda küçük becerinin büyük bir koleksiyonudur. Usta bir satranç oyuncusu karmaşık bir pozisyonu bir bakışta anlar, ama o düzeye ulaşmak yıllar alır. Satranç ustaları üzerine çalışmalar, en üst düzey performans için en az 10.000 saatlik özel pratik gerektiğini gösteriyor; bu, günde 5 saat satranç oynayarak yaklaşık 6 yıl demektir. Bu saatlerde oyuncu, birbirini tehdit eden ya da koruyan taşlardan oluşan binlerce düzenle tanışır. Kahneman bunu okumayı öğrenmeye benzetir: birinci sınıftaki çocuk harfleri tanımaya ve onları heceye, kelimeye dönüştürmeye uğraşır; iyi bir yetişkin okur ise bütün cümleleri algılar ve hiç görmediği bir kelimeyi bile hızla “tanıyıp” doğru telaffuz edebilir. İyi bir okur Lewis Carroll'ın anlamsız sözcüklerle dolu “Jabberwocky” şiirini ilk kez görse de doğru ritim ve tonlamayla okuyabilir. Satrançta tekrarlayan taş kalıpları harflerin, bir pozisyon ise uzun bir kelimenin ya da cümlenin rolünü oynar; satrancın “alfabesinde” çok daha fazla harf olduğu için öğrenmek daha zor ve yavaştır.",
+   "noktalar": [
+    "Uzmanlık = küçük becerilerin büyük koleksiyonu",
+    "Satranç: en az 10.000 saat (~6 yıl, günde 5 saat)",
+    "Usta, pozisyonu bir bakışta “okur”",
+    "Okuma benzetmesi: harf → kelime → cümle",
+    "“Jabberwocky”: iyi okur yeni kelimeyi de tanır"
+   ]
+  },
+  {
+   "baslik": "Farklı uzmanlar, farklı tavırlar ve güvenin yanıltıcılığı",
+   "metin": "Klein ve Kahneman sezgisel becerinin doğası ve nasıl kazanıldığı konusunda çabuk anlaştı; asıl soru kalıyordu: kendinden emin bir profesyonel sezgisi olduğunu söylediğinde ona ne zaman güvenilir? Anlaşmazlıklarının bir kısmı farklı uzmanları düşünmelerinden kaynaklanıyordu. Klein, itfaiye komutanları ve klinik hemşireler gibi gerçek uzmanlıkları olan profesyonellerle çok zaman geçirmişti; Kahneman ise savunulamaz uzun vadeli tahminler yapan klinisyenleri, hisse seçicileri ve siyaset bilimcileri düşünmüştü. Klein'ın varsayılan tavrı güven ve saygı, Kahneman'ınki kuşkuydu. Klein'a göre gerçek uzmanlar bilgilerinin sınırlarını bilir; Kahneman ise ne yaptıklarını bilmediklerinden habersiz pek çok sahte uzman olduğunu savundu. Güven iki izlenimden doğar: bilişsel kolaylık ve tutarlılık. Ama kolaylık ve tutarlılık, güvenle tutulan bir inancın doğru olduğunu garanti etmez; çağrışımsal makine şüpheyi bastırmaya ayarlıdır ve WYSIATI'yi izleyen bir zihin bilmediğini görmezden gelerek çok kolay yüksek güvene ulaşır. Sonunda önemli bir ilkede anlaştılar: insanların sezgilerine duyduğu güven, sezgilerin geçerliliğinin güvenilir bir rehberi değildir. Yani, size onun yargısına ne kadar güvenmeniz gerektiğini söylemesi için kimseye, kendiniz dahil, güvenmeyin.",
+   "noktalar": [
+    "Klein: gerçek uzmanlar (itfaiyeci, hemşire) → güven",
+    "Kahneman: sahte uzmanlar (hisse seçici, yorumcu) → kuşku",
+    "Güven = kolaylık + tutarlılık; doğruluk garantisi değil",
+    "Ortak ilke: sezgiye duyulan güven geçerliliğin rehberi değildir",
+    "Ne kadar güveneceğini kimseye, kendine bile sorma"
+   ]
+  },
+  {
+   "baslik": "Becerinin iki koşulu: düzenli ortam ve öğrenme fırsatı",
+   "metin": "Öznel güvene güvenilemiyorsa bir sezginin olası geçerliliğini nasıl değerlendiririz? Cevap, beceri edinmenin iki temel koşulundan gelir: öngörülebilir olacak kadar düzenli bir ortam ve bu düzenlilikleri uzun süreli pratikle öğrenme fırsatı. İki koşul da sağlandığında sezgiler muhtemelen becerili sezgilerdir. Satranç düzenli ortamın uç bir örneğidir; briç ve poker de beceriyi destekleyen sağlam istatistiksel düzenlilikler sunar. Doktorlar, hemşireler, sporcular ve itfaiyeciler de karmaşık ama temelde düzenli durumlarla karşılaşır. Klein'ın anlattığı isabetli sezgiler, uzmanın Sistem 1'inin kullanmayı öğrendiği, Sistem 2'nin adlandırmayı öğrenmediği bile olabilen yüksek geçerlilikli ipuçlarından kaynaklanır. Buna karşılık uzun vadeli tahmin yapan hisse seçiciler ve siyaset bilimciler sıfır geçerlilikli bir ortamda çalışır; başarısızlıkları, tahmin etmeye çalıştıkları olayların temel öngörülemezliğini yansıtır. Kahneman'ın kuralı: ortamda istikrarlı düzenlilikler yoksa sezgiye güvenilemez.",
+   "noktalar": [
+    "Koşul 1: öngörülebilir, düzenli bir ortam",
+    "Koşul 2: düzeni uzun pratikle öğrenme fırsatı",
+    "Satranç, briç, poker; doktor, hemşire, sporcu, itfaiyeci",
+    "Hisse seçici ve uzun vadeli siyasi tahmin: sıfır geçerlilik",
+    "Kural: istikrarlı düzen yoksa sezgiye güvenme"
+   ]
+  },
+  {
+   "baslik": "“Kötü” ortamlar (wicked environments) ve şans ya da yalan",
+   "metin": "Bazı ortamlar düzensizden de kötüdür. Robin Hogarth, profesyonellerin deneyimden yanlış dersler çıkarmaya yatkın olduğu “kötü” (wicked) ortamları tanımlar. Lewis Thomas'tan aldığı örnekte, yirminci yüzyıl başında bir doktor hangi hastaların tifoya yakalanacağına dair sık sık sezgiye sahipti. Ne yazık ki önsezisini hastaların dilini elleyerek test ediyordu ve hastalar arasında ellerini yıkamıyordu. Hastalar birbiri ardına hastalandıkça doktor klinik yanılmazlık duygusu geliştirdi; tahminleri isabetliydi, ama profesyonel sezgi kullandığı için değil. Meehl'in klinisyenleri beceriksiz değildi; basit çözümü olmayan görevler verildiği için kötü performans gösterdiler. En iyi algoritmalar insanlardan isabetli ama hiçbir zaman çok isabetli değildi ve klinisyenlerin yüksek geçerlilikli bir ipucunu tamamen kaçırdığı bir “dumanı tüten silah” vakası hiç bulunmadı; çünkü güçlü bir ipucu varsa insanlar makul bir fırsatla onu bulur. Gürültülü ortamlarda algoritmaların üstünlüğünün iki nedeni vardır: zayıf geçerli ipuçlarını yakalama olasılıkları daha yüksektir ve bu ipuçlarını tutarlı kullanarak mütevazı bir isabeti koruma olasılıkları çok daha yüksektir. Öngörülemez bir dünyada isabetli tahmin edemediği için kimseyi suçlamak yanlıştır; ama imkânsız bir işte başarılı olabileceğine inandığı için suçlamak adil görünür. Geçerli ipuçları yokken sezgisel “isabetler” ya şanstan ya yalandan kaynaklanır.",
+   "noktalar": [
+    "Wicked ortam: deneyim yanlış ders öğretir (Hogarth)",
+    "Tifo doktoru: isabet sezgiden değil, yıkanmayan ellerden",
+    "Algoritma gürültüde üstün: zayıf ipucunu yakalar, tutarlı kullanır",
+    "Güçlü ipucu varsa insan onu bulur",
+    "Geçerli ipucu yokken isabet = şans ya da yalan"
+   ]
+  },
+  {
+   "baslik": "Geri bildirim ve pratik; uzmanlığın sınırları",
+   "metin": "Bazı düzenlilikleri keşfetmek diğerlerinden kolaydır. Arabada viraj alırken frene ne zaman ve ne kadar basacağını nasıl öğrendiğini düşün: virajlar farklıdır ve öğrenirken yaşadığın çeşitlilik seni her virajda doğru zamanda ve doğru güçte frenlemeye hazırlar. Koşullar idealdir, çünkü her virajda anında ve net geri bildirim alırsın: rahat bir dönüşün küçük ödülü ya da fazla ya da az frenin küçük cezası. Büyük gemileri yönlendiren liman kılavuzlarının karşılaştığı durumlar da düzenlidir, ama eylemle fark edilir sonuç arasındaki uzun gecikme yüzünden beceriyi deneyimle edinmek çok daha zordur. Uzmanlık tek bir beceri değil bir beceriler topluluğudur; aynı profesyonel bazı görevlerde çok uzman, bazılarında acemi olabilir. Psikoterapistler söyledikleri şeye hastanın anlık tepkisini görür ve öfkeyi yatıştıracak sözleri, tonu bulmayı öğrenir; ama hangi genel tedavi yaklaşımının hangi hastaya uygun olduğunu öğrenemezler, çünkü uzun vadeli sonuçlardan gelen geri bildirim seyrek, gecikmeli ya da çoğunlukla yoktur. Anestezi uzmanları iyi geri bildirim alır; radyologlar teşhislerinin doğruluğu hakkında az bilgi alır. Bu yüzden bir anestezi uzmanı “Bir şeylerin ters gittiğini hissediyorum” derse ameliyathanedeki herkes acil duruma hazırlanmalıdır. Uzmanlar uzmanlıklarının sınırlarını bilmeyebilir: hastasının bir sonraki cümlesini sezen terapist, gelecek yıl nasıl olacağını da bilebileceğini sanabilir; finans uzmanı işinin pek çok yönünde becerili olup hisse seçmede becerisiz, Orta Doğu uzmanı pek çok şey bilip geleceği bilmeyebilir. Fark edilmeyen sınırlar uzmanların neden sık sık aşırı güvenli olduğunu açıklar.",
+   "noktalar": [
+    "Fren öğrenmek: anlık ve net geri bildirim = ideal",
+    "Liman kılavuzu: düzen var ama geri bildirim gecikmeli",
+    "Terapist: anlık tepkiyi öğrenir, uzun vadeli sonucu öğrenemez",
+    "Anestezi uzmanı iyi geri bildirim alır, radyolog almaz",
+    "Kısa vadeli sezgi ≠ uzun vadeli tahmin; sınırlar görünmez"
+   ]
+  },
+  {
+   "baslik": "Geçerliliği değerlendirmek: eserin kökenine bak",
+   "metin": "Yolculuğun sonunda Klein ve Kahneman ortak bir cevapta anlaştı: çoğu durumda geçerli olması muhtemel sezgileri sahte olanlardan ayırmak mümkündür. Bir sanat eserinin sahte olup olmadığına karar verirken olduğu gibi, eserin kendisine bakmaktansa kökenine (provenance) odaklanmak genellikle daha iyi sonuç verir. Ortam yeterince düzenliyse ve yargıç bu düzenlilikleri öğrenme fırsatı bulduysa, çağrışımsal makine durumları tanır ve hızlı, isabetli tahminler üretir; bu koşullarda birinin sezgisine güvenebilirsin. Ama çağrışımsal bellek öznel olarak ikna edici ama yanlış sezgiler de üretir: yetenekli bir gencin satranç gelişimini izleyen herkes, mükemmelliğe giden yolda bazı hataların büyük bir güvenle yapıldığını bilir. Daha az düzenli, düşük geçerlilikli ortamlarda ise yargı buluşsalları devreye girer: Sistem 1 zor sorulara ikame yoluyla hızlı cevaplar üretir ve olmayan yerde tutarlılık yaratır. Örneğin bir şirketin ticari geleceğini değerlendirdiğini sanırken aslında yöneticilerinin enerjisi ve yetkinliği hakkındaki izlenimini değerlendiriyor olabilirsin. Yanlış soruyu cevaplayan yargılar da yüksek güvenle verilebildiği için öznel güven isabetin iyi bir göstergesi değildir. Kahneman'ın dürüst notu: çözümün hatları baştan belliydi ve anlaşmaları yıllar sürdü; ama iyi biten her projede olduğu gibi sonuç anlaşılınca hep belliymiş gibi görünür. Duygusal farkları ise pek değişmedi: Klein “yanlılık” kelimesini duyunca hâlâ irkiliyor, Kahneman ise sıfır geçerlilikli durumlarda sezgisel güç iddia eden kibirli uzmanların hak ettiğini bulmasından daha çok keyif alıyor.",
+   "noktalar": [
+    "Sezgiyi değil kökenini değerlendir: ortam + öğrenme geçmişi",
+    "İki koşul sağlanıyorsa sezgiye güvenilebilir",
+    "Düzenli ortamda bile öğrenme sürecinde emin hatalar olur",
+    "Düşük geçerlilikte ikame: yanlış soruya emin cevap",
+    "Öznel güven isabet göstergesi değildir"
+   ]
+  },
+  {
+   "baslik": "Günlük dilde uzman sezgisi (Speaking of Expert Intuition)",
+   "metin": "Bölüm, bir uzmanın sezgisini sorgularken kullanabileceğimiz sorularla biter. Onun bu belirli görevde ne kadar uzmanlığı var, ne kadar pratik yaptı? Girişim dünyasının, temel oranlara aykırı bir sezgiyi haklı çıkaracak kadar düzenli olduğuna gerçekten inanıyor mu? Kararından çok emin, ama öznel güven bir yargının isabetinin zayıf bir göstergesidir. Gerçekten öğrenme fırsatı oldu mu; yargıları hakkında aldığı geri bildirim ne kadar hızlı ve ne kadar netti?",
+   "noktalar": [
+    "“Bu belirli görevde ne kadar uzman, ne kadar pratik yaptı?”",
+    "“Girişim ortamı, temel oranlara aykırı bir sezgiyi haklı çıkaracak kadar düzenli mi?”",
+    "“Çok emin; ama öznel güven isabetin zayıf göstergesi.”",
+    "“Gerçekten öğrenme fırsatı oldu mu? Geri bildirim ne kadar hızlı ve netti?”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir uzmanın sezgisini dinlerken üç soru sor: Ortam düzenli mi? Bu düzeni öğrenecek kadar pratik yaptı mı? Hızlı ve net geri bildirim aldı mı?",
+  "Uzmanın ne kadar emin olduğuna değil, sezgisinin nereden geldiğine (kökenine) bak.",
+  "Kendi sezgine güvenmeden önce aynı soruları kendin için de sor; güven duygusu tek başına kanıt değildir.",
+  "Bir alanda gerçekten uzmansan, uzmanlığının hangi görevleri kapsadığını ve hangilerini kapsamadığını açıkça ayır.",
+  "Kısa vadeli tepkileri iyi okuyorsan bu, uzun vadeli sonucu da tahmin edebileceğin anlamına gelmez.",
+  "Beceri geliştirmek istediğin her alanda geri bildirimi hızlandırmanın ve netleştirmenin yolunu ara.",
+  "Geri bildirimi yanıltıcı olabilecek “kötü” ortamlarda isabetin gerçekten senin becerinden mi kaynaklandığını sorgula.",
+  "Bir şirket ya da proje hakkında yargıya varırken, aslında yöneticilerin enerjisi gibi daha kolay bir soruyu cevaplayıp cevaplamadığını kontrol et.",
+  "Düzenli bir ortamda deneyimli bir uygulayıcı “bir şeyler ters” diyorsa (ör. anestezi uzmanı) onu ciddiye al.",
+  "Anlaşamadığın biriyle tartışmak yerine ortak bir soru tanımlayıp birlikte cevabı aramayı dene (hasımsal işbirliği).",
+  "Bir yerden ya da birinden açıklayamadığın bir tedirginlik duyuyorsan, bunun eski bir duygusal öğrenmeden gelebileceğini bil; sonradan “sezgim doğru çıktı” demeden önce düşün."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın, on beş yıldır satranç turnuvalarına katılan bir oyuncunun bir hamleyi “içgüdüsel olarak” zayıf bulduğunu anlatıyor; aynı kişi yeni bir girişimin beş yıl sonra başarılı olacağından da emin.",
+   "soru": "Kahneman ve Klein'ın ölçütlerine göre hangisi doğrudur?",
+   "secenekler": [
+    "Her iki sezgiye de aynı derecede güvenilebilir",
+    "Satranç sezgisi; girişim ortamı düzensiz ve yavaş",
+    "Girişim sezgisi daha güvenilir; çünkü hayat deneyimine dayanır",
+    "Hiçbir sezgiye hiçbir koşulda güvenilmemelidir"
+   ],
+   "aciklama": "Satranç düzenli bir ortamdır ve oyuncu düzeni uzun pratikle öğrenmiştir. Girişimlerin uzun vadeli başarısı ise düşük geçerlilikli bir ortamdır; uzmanlık sınırları görünmez."
+  },
+  {
+   "durum": "Ameliyat sırasında deneyimli bir anestezi uzmanı, monitörlerde belirgin bir sorun görünmemesine rağmen “Bir şeyler ters gidiyor gibi hissediyorum” diyor.",
+   "soru": "Kitaba göre ekip nasıl davranmalı?",
+   "secenekler": [
+    "Veri olmadığı için uyarıyı görmezden gelmeli",
+    "Uyarıyı bir radyoloğa danışarak doğrulamalı",
+    "Acil bir duruma hazırlanmalı",
+    "Ameliyatı hemen sonlandırmalı"
+   ],
+   "aciklama": "Anestezi uzmanları eylemlerinin etkisini hızla gördükleri için iyi geri bildirim alır ve güvenilir sezgi geliştirir; kitaba göre böyle bir uyarıda herkes acil duruma hazırlanmalıdır."
+  },
+  {
+   "durum": "Bir yatırım danışmanı, şirket raporlarını okumada ve müşteri ilişkilerinde gerçekten çok iyi. Bu yüzden önümüzdeki yıl hangi hisselerin yükseleceğini de sezebileceğini düşünüyor.",
+   "soru": "Bu düşüncedeki hata nedir?",
+   "secenekler": [
+    "Danışmanın raporları yanlış okuyor olması",
+    "Müşteri ilişkilerinin önemsiz olması",
+    "Uzmanlığın tek bir beceri olduğunu sanması",
+    "Danışmanın yeterince deneyimli olmaması"
+   ],
+   "aciklama": "Uzmanlık bir beceriler topluluğudur; finans uzmanı pek çok konuda becerili olup hisse seçmede becerisiz olabilir. Fark edilmeyen sınırlar aşırı güveni açıklar."
+  },
+  {
+   "durum": "Yeni bir satış müdürü, işe aldığı kişilerin çoğunun iyi çıktığını ve bunun sezgisinin isabetini kanıtladığını söylüyor. Oysa şirkette işe yeni başlayanlara yoğun mentorluk veriliyor ve neredeyse herkes başarılı oluyor.",
+   "soru": "Bu durum hangi kavrama en çok benzer?",
+   "secenekler": [
+    "Sezgiyi doğrulayan düzenli bir ortam",
+    "Hızlı ve net geri bildirimle öğrenme",
+    "Tanıma güdümlü karar modeli",
+    "Yanlış dersler veren “kötü” bir ortam"
+   ],
+   "aciklama": "Tifo doktoru örneğindeki gibi isabet, sezgiden değil başka bir nedenden geliyor; Hogarth'ın “kötü” ortamlarında profesyoneller deneyimden yanlış dersler çıkarır."
+  },
+  {
+   "durum": "Bir itfaiye komutanı, yangın yerinde seçenekleri tek tek karşılaştırmadan ilk aklına gelen planı zihninde hızla canlandırıp uyguluyor.",
+   "soru": "Klein'ın modeline göre bu süreç nasıl işler?",
+   "secenekler": [
+    "Sistem 1 planı tanır, Sistem 2 onu zihinde test eder",
+    "Sistem 2 tüm seçenekleri karşılaştırıp en iyisini seçer",
+    "Komutan rastgele bir plan seçip şansına güvenir",
+    "Sistem 1 tek başına karar verir, test yapılmaz"
+   ],
+   "aciklama": "Tanıma güdümlü kararda çağrışımsal bellek (Sistem 1) geçici bir plan getirir; plan bilinçli olarak zihinde canlandırılarak (Sistem 2) test edilir, gerekirse değiştirilir."
+  },
+  {
+   "durum": "Kurucu ortağın, sektörün başarısızlık oranlarının yüksek olduğunu biliyor ama “Benim sezgilerim bu işin tutacağını söylüyor” diyor.",
+   "soru": "Bölüm sonundaki örnek cümleye göre ona hangi soruyu sormalısın?",
+   "secenekler": [
+    "“Bu sezgiyi ilk ne zaman ve nerede hissettin?”",
+    "“Girişim ortamı bu kadar düzenli mi?”",
+    "“Rakiplerimiz bu konuda ne düşünüyor olabilir?”",
+    "“Bu sezgiyi destekleyen başka kim var ekipte?”"
+   ],
+   "aciklama": "Bölüm sonundaki cümle: Girişim ortamının, temel oranlara aykırı giden bir sezgiyi haklı çıkaracak kadar düzenli olduğuna gerçekten inanıyor mu?"
+  },
+  {
+   "durum": "Bir psikoterapist, seanslarda hastasının ne diyeceğini sık sık önceden sezdiğini fark ediyor ve hastanın bir yıl sonra ne durumda olacağını da tahmin edebileceğini düşünüyor.",
+   "soru": "Kitaba göre bu çıkarım neden haklı değildir?",
+   "secenekler": [
+    "Terapistlerin kısa vadeli sezgileri de güvenilmez olduğu için",
+    "Kısa vadeli tahmin ile uzun vadeli tahmin farklı görevler olduğu için",
+    "Hastalar terapistlerine her zaman yanlış bilgi verdiği için",
+    "Uzun vadeli tahmin için daha çok seans gerektiği için"
+   ],
+   "aciklama": "Terapist kısa vadeli tahmini öğrenme fırsatı bulmuştur ama uzun vadeli sonuçlardan gelen geri bildirim seyrek, gecikmeli ya da yoktur; bunlar farklı görevlerdir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'ın bilimsel anlaşmazlıklar için önerdiği yönteme ne ad verilir?",
+   "secenekler": [
+    "Hasımsal işbirliği",
+    "Açık hakem değerlendirmesi",
+    "Karşılıklı eleştiri turu",
+    "Bağımsız tekrar çalışması"
+   ],
+   "aciklama": "Anlaşamayan araştırmacılar farklılıkları üzerine ortak bir makale yazar, bazen birlikte araştırma yapar; gerekirse bir hakem süreci yönetir."
+  },
+  {
+   "soru": "Kahneman ve Klein'ın ortak makalesinin başlığı nedir?",
+   "secenekler": [
+    "“Expert Judgment and Its Limits: A Joint Critique”",
+    "“Intuition and Its Discontents: A Reply”",
+    "“Conditions for Intuitive Expertise: A Failure to Disagree”",
+    "“Heuristics on the Fireground: A Debate”"
+   ],
+   "aciklama": "Başlık hikâyeyi anlatıyor: gerçekten anlaşamadıkları bir konu bulamadılar, ama tam da anlaşmadılar."
+  },
+  {
+   "soru": "Kouros heykeli hikâyesi hakkında Kahneman ve Klein ne düşünür?",
+   "secenekler": [
+    "Sezginin sihirli olduğunun kanıtıdır",
+    "Uzmanların hiçbir şey bilmediğini gösterir",
+    "Heykelin aslında gerçek olduğunu gösterir",
+    "İpucu sistematik aramayla muhtemelen bulunabilirdi"
+   ],
+   "aciklama": "Hikâye ipucunun bulunamayacağını ima eder gibidir; Kahneman ve Klein bunu reddeder: doğru bir araştırma muhtemelen başarılı olurdu."
+  },
+  {
+   "soru": "Harding örneği hangi mekanizmayı gösterir?",
+   "secenekler": [
+    "Bir soruyu daha kolay bir soruyla değiştirmeyi",
+    "Uzun pratikle kazanılan sezgisel beceriyi",
+    "Algoritmaların seçimlerde başarısızlığını",
+    "Temel oranların aşırı kullanımını"
+   ],
+   "aciklama": "Seçmenler “iyi başkan olur mu?” sorusu yerine “güçlü ve kararlı görünüyor mu?” sorusunu cevapladı."
+  },
+  {
+   "soru": "Klein'ın itfaiye komutanları çalışmasında ilk hipotez neydi ve sonuç ne çıktı?",
+   "secenekler": [
+    "Hipotez tek seçenekti; sonuç birçok seçenek çıktı",
+    "Hipotez iki seçenekti; komutanlar genelde tek seçenek üretti",
+    "Hipotez rastgele seçimdi; sonuç sistematik analiz çıktı",
+    "Hipotez hiç seçenek yoktu; sonuç iki seçenek çıktı"
+   ],
+   "aciklama": "Analizi iki seçenekle sınırladıkları düşünüldü; aslında genellikle tek bir seçenek üretiyor ve onu test ediyorlardı."
+  },
+  {
+   "soru": "Tanıma güdümlü karar modelinde Sistem 2'nin rolü nedir?",
+   "secenekler": [
+    "Bellekten otomatik olarak plan getirmek",
+    "Uzmanın duygularını bastırmak",
+    "Planı zihinde canlandırarak sınamak",
+    "Tüm olası seçenekleri listelemek"
+   ],
+   "aciklama": "İlk aşamada Sistem 1 planı getirir, ikinci aşamada Sistem 2 onu bilinçli olarak zihinde canlandırarak sınar."
+  },
+  {
+   "soru": "Herbert Simon'a göre sezgi nedir?",
+   "secenekler": [
+    "Bilinçdışı bir mantık yürütme",
+    "Duyguların rasyonel düşünceyi yönetmesi",
+    "Açıklanamayan altıncı his",
+    "Tanımadan ne fazla ne eksik bir şey"
+   ],
+   "aciklama": "Durum bir ipucu sağlar, ipucu bellekteki bilgiye erişim verir, bilgi cevabı sağlar: sezgi tanımadır."
+  },
+  {
+   "soru": "Kahneman'ın “arkadaşımız Peter” örneği neyi gösterir?",
+   "secenekler": [
+    "Bilmeden bilmenin zihinsel hayatın normu olduğunu",
+    "Yüz tanımanın yıllarca pratik gerektirdiğini",
+    "Arkadaşları tanımanın yanılgıya açık olduğunu",
+    "Sezginin yalnızca uzmanlarda bulunduğunu"
+   ],
+   "aciklama": "Odaya girince Peter'ı nasıl anında tanıdığımızı da bilmeyiz; bilmeden bilmenin gizemi sezgiye özgü değildir."
+  },
+  {
+   "soru": "Kahneman'a göre hangi tür öğrenme çok hızlı gerçekleşebilir?",
+   "secenekler": [
+    "Üst düzey satranç ustalığı",
+    "Duygusal öğrenme, özellikle korku",
+    "Büyük gemilerde liman kılavuzluğu",
+    "Karmaşık ameliyatlarda cerrahi uzmanlık"
+   ],
+   "aciklama": "Tek bir deneyim uzun süreli kaçınma ve korku yerleştirmeye yetebilir; öğrenilmiş korkular öğrenilmiş umuttan da kolay edinilir."
+  },
+  {
+   "soru": "Pavlov'un köpeklerinin öğrendiği şey kitapta nasıl adlandırılır?",
+   "secenekler": [
+    "Öğrenilmiş korku",
+    "Öğrenilmiş çaresizlik",
+    "Öğrenilmiş umut",
+    "Öğrenilmiş kaçınma"
+   ],
+   "aciklama": "Köpekler zil sesini yemeğin geleceği işareti olarak öğrendi: öğrenilmiş umut. Kahneman'a göre korkular daha da kolay öğrenilir."
+  },
+  {
+   "soru": "Savaş deneyimi olmayan genç takım komutanının daralan vadide gerilmesi neyi gösterir?",
+   "secenekler": [
+    "Korkunun yalnızca deneyimle öğrenildiğini",
+    "Askerî eğitimin işe yaramadığını",
+    "Sezginin hiçbir zaman güvenilir olmadığını",
+    "Korkunun sözcüklerle de öğrenilebildiğini"
+   ],
+   "aciklama": "Araziyi pusuya elverişli diye tanıması öğretildiği için gerilir; öğrenme için çok az tekrar gerekir."
+  },
+  {
+   "soru": "Satranç ustaları üzerine çalışmalara göre en üst düzeye ulaşmak için ne kadar özel pratik gerekir?",
+   "secenekler": [
+    "En az 10.000 saat",
+    "Yaklaşık 1.000 saat",
+    "En az 50.000 saat",
+    "Yaklaşık 3.000 saat"
+   ],
+   "aciklama": "En az 10.000 saat; günde 5 saat oynayarak yaklaşık 6 yıl."
+  },
+  {
+   "soru": "Kahneman satranç ustalığını neye benzetir?",
+   "secenekler": [
+    "Bisiklete binmeyi öğrenmeye",
+    "Okumayı öğrenmeye",
+    "Bir müzik aleti çalmaya",
+    "Yabancı dil kelimesi ezberlemeye"
+   ],
+   "aciklama": "Tekrarlayan taş kalıpları harfler, pozisyonlar kelime ve cümlelerdir; usta okur gibi usta oyuncu da pozisyonu bir bakışta okur."
+  },
+  {
+   "soru": "Kahneman ve Klein'ın başlangıçtaki anlaşmazlığının bir nedeni neydi?",
+   "secenekler": [
+    "Farklı ülkelerde çalışmaları",
+    "Farklı istatistik yöntemleri kullanmaları",
+    "Farklı türde uzmanları düşünmeleri",
+    "Farklı dergilerde yayın yapmaları"
+   ],
+   "aciklama": "Klein itfaiyeciler ve hemşireler gibi gerçek uzmanlarla, Kahneman ise klinisyenler, hisse seçiciler ve siyaset bilimcilerle ilgilenmişti."
+  },
+  {
+   "soru": "Kahneman ve Klein'ın üzerinde anlaştığı önemli ilke nedir?",
+   "secenekler": [
+    "Uzmanlar her zaman sınırlarını bilir",
+    "Sezgiler algoritmalardan her zaman iyidir",
+    "Deneyim süresi sezgi geçerliliğini garanti eder",
+    "Sezgiye duyulan güven geçerliliği göstermez"
+   ],
+   "aciklama": "Kimseye, kendin dahil, yargısına ne kadar güvenmen gerektiğini sorma."
+  },
+  {
+   "soru": "Beceri edinmenin iki temel koşulu nelerdir?",
+   "secenekler": [
+    "Düzenli ortam ve düzeni uzun pratikle öğrenmek",
+    "Yüksek zekâ ve iyi bir üniversite eğitimi",
+    "Güçlü motivasyon ve iyi bir öğretmen",
+    "Uzun yıllık deneyim ve yüksek özgüven"
+   ],
+   "aciklama": "Ortam öngörülebilir olacak kadar düzenli olmalı ve düzenlilikler uzun pratikle öğrenilebilmeli."
+  },
+  {
+   "soru": "Kitaba göre hangi grup sıfır geçerlilikli bir ortamda çalışır?",
+   "secenekler": [
+    "Yangın yerindeki itfaiye komutanları",
+    "Uzun vadeli tahmin yapan siyaset bilimciler",
+    "Yoğun bakımdaki klinik hemşireler",
+    "Turnuvalarda yarışan briç oyuncuları"
+   ],
+   "aciklama": "Uzun vadeli tahmin yapan hisse seçiciler ve siyaset bilimciler sıfır geçerlilikli ortamda çalışır."
+  },
+  {
+   "soru": "Hogarth'ın “kötü” (wicked) ortam kavramı neyi anlatır?",
+   "secenekler": [
+    "Rekabetin çok sert olduğu ortamları",
+    "Geri bildirimin anında geldiği ortamları",
+    "Deneyimin yanlış ders öğrettiği ortamları",
+    "Hiçbir düzenliliğin olmadığı rastgele ortamları"
+   ],
+   "aciklama": "Tifo doktoru örneğinde isabet, sezgiden değil yıkanmayan ellerin hastalığı bulaştırmasından geliyordu."
+  },
+  {
+   "soru": "Kitaba göre algoritmalar gürültülü ortamlarda insanları neden geçer?",
+   "secenekler": [
+    "Daha çok veri kullandıkları ve daha hızlı oldukları için",
+    "İnsanların güçlü ipuçlarını sistematik olarak kaçırdığı için",
+    "Uzmanların bilerek yanlış tahmin yaptığı için",
+    "Zayıf ipuçlarını yakalayıp onları tutarlı kullandıkları için"
+   ],
+   "aciklama": "İki neden: zayıf geçerli ipuçlarını yakalamaları ve bunları tutarlı kullanarak mütevazı isabeti korumaları. Güçlü bir ipucunu insanlar zaten bulur."
+  },
+  {
+   "soru": "Geçerli ipuçları yokken sezgisel “isabetler” kitaba göre nereden kaynaklanır?",
+   "secenekler": [
+    "Şanstan ya da yalandan",
+    "Bilinçdışı uzmanlıktan",
+    "Uzun yılların deneyiminden",
+    "Gizli istatistiksel öğrenmeden"
+   ],
+   "aciklama": "Öngörülemez bir durumda doğru sezgi iddiaları en iyi ihtimalle kendini kandırmaktır."
+  },
+  {
+   "soru": "Viraj alırken fren kullanmayı öğrenmek neden ideal bir öğrenme örneğidir?",
+   "secenekler": [
+    "Virajların hepsi birbirine benzediği için",
+    "Geri bildirim anında ve net olduğu için",
+    "Sürücü kurslarında öğretildiği için",
+    "Hata yapmanın sonucu ağır olduğu için"
+   ],
+   "aciklama": "Rahat bir dönüşün küçük ödülü ya da yanlış frenin küçük cezası anında gelir; çeşitlilik de her virajda doğru frenlemeyi öğretir."
+  },
+  {
+   "soru": "Liman kılavuzlarının beceriyi deneyimle edinmesi neden zordur?",
+   "secenekler": [
+    "Ortam düzensiz olduğu için",
+    "Yeterince pratik yapamadıkları için",
+    "Eylem ile sonuç arasında uzun gecikme olduğu için",
+    "Gemilerin her birinin farklı olduğu için"
+   ],
+   "aciklama": "Durumlar düzenlidir; ama eylemlerle fark edilir sonuçları arasındaki uzun gecikme öğrenmeyi zorlaştırır."
+  },
+  {
+   "soru": "Kitaba göre hangi tıp uzmanı daha iyi geri bildirim alır?",
+   "secenekler": [
+    "Radyolog",
+    "Patolog",
+    "Psikiyatrist",
+    "Anestezi uzmanı"
+   ],
+   "aciklama": "Anestezi uzmanlarının eylemlerinin etkisi çabuk ortaya çıkar; radyologlar ise teşhislerinin doğruluğu hakkında az bilgi alır."
+  },
+  {
+   "soru": "Kahneman'a göre bir sezginin geçerliliğini değerlendirmenin en iyi yolu nedir?",
+   "secenekler": [
+    "Ortamın düzenliliğine ve uzmanın öğrenme geçmişine bakmak",
+    "Uzmanın ne kadar emin olduğuna bakmak",
+    "Sezginin ne kadar ayrıntılı olduğuna bakmak",
+    "Diğer uzmanların aynı fikirde olup olmadığına bakmak"
+   ],
+   "aciklama": "Sanat eserinde olduğu gibi esere değil kökenine bak: ortam yeterince düzenli mi, uzman bu düzeni öğrenme fırsatı buldu mu?"
+  },
+  {
+   "soru": "Kitaptaki ikame örneğinde bir şirketin ticari geleceğini değerlendirdiğini sanan kişi aslında neyi değerlendirir?",
+   "secenekler": [
+    "Şirketin geçmiş yıllardaki kârlılığını",
+    "Yöneticilere dair izlenimini",
+    "Sektörün büyüme oranını",
+    "Rakiplerin pazar payını"
+   ],
+   "aciklama": "Düşük geçerlilikli ortamda Sistem 1 zor soruyu daha kolay bir soruyla değiştirir; yanlış soruya verilen cevap da yüksek güvenle verilebilir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Hasımsal işbirliği (adversarial collaboration)",
+   "arka": "Anlaşamayan araştırmacıların farklılıkları üzerine ortak makale yazması; gerekirse bir hakemle."
+  },
+  {
+   "on": "Natüralist Karar Verme (NDM)",
+   "arka": "Gary Klein'ın okulu: gerçek ortamda uzmanları inceler, yanlılık odağını ve katı algoritmaları sevmez."
+  },
+  {
+   "on": "Kahneman–Klein makalesi",
+   "arka": "“Conditions for Intuitive Expertise: A Failure to Disagree” — yedi sekiz yıllık tartışmanın ürünü."
+  },
+  {
+   "on": "Kouros heykeli",
+   "arka": "Uzmanlar sahteliği nasıl bildiklerini bilmeden sezdi; Kahneman ve Klein'a göre ipucu sistematik aramayla bulunabilirdi."
+  },
+  {
+   "on": "Harding örneği",
+   "arka": "Lider gibi göründüğü için seçildi: “iyi başkan mı?” yerine “güçlü görünüyor mu?” sorusu cevaplandı (ikame)."
+  },
+  {
+   "on": "Tanıma güdümlü karar (RPD)",
+   "arka": "Sistem 1 kalıp repertuvarından tek bir plan getirir, Sistem 2 onu zihinde canlandırıp test eder."
+  },
+  {
+   "on": "Herbert Simon'ın sezgi tanımı",
+   "arka": "Durum ipucu verir, ipucu bellekteki bilgiye erişim sağlar, bilgi cevabı verir: sezgi tanımadır."
+  },
+  {
+   "on": "Bilmeden bilmek",
+   "arka": "Sezgiye özgü değil, zihinsel hayatın normudur (Peter'ı anında tanımak gibi)."
+  },
+  {
+   "on": "Hızlı duygusal öğrenme",
+   "arka": "Korku tek bir deneyimle, hatta sözcüklerle öğrenilebilir; öğrenilmiş korku, öğrenilmiş umuttan kolaydır."
+  },
+  {
+   "on": "Sonradan “sezgi” etiketi",
+   "arka": "Kaynağını hatırlamadığımız bir tedirginlik, ardından kötü bir şey olursa “sezgi” diye adlandırılır."
+  },
+  {
+   "on": "Satranç uzmanlığı",
+   "arka": "En az 10.000 saat (~6 yıl, günde 5 saat); binlerce taş düzenini tanımak."
+  },
+  {
+   "on": "Okuma benzetmesi",
+   "arka": "Harfler → kelimeler → cümleler; taş kalıpları harf, pozisyon cümle; usta bir bakışta okur."
+  },
+  {
+   "on": "Ortak ilke",
+   "arka": "İnsanların sezgilerine duyduğu güven, sezgilerin geçerliliğinin güvenilir rehberi değildir."
+  },
+  {
+   "on": "Becerinin iki koşulu",
+   "arka": "1) Öngörülebilir, düzenli ortam. 2) Bu düzeni uzun pratikle öğrenme fırsatı."
+  },
+  {
+   "on": "Sıfır geçerlilikli ortam",
+   "arka": "Uzun vadeli hisse ve siyasi tahminler; başarısızlık olayların temel öngörülemezliğinden gelir."
+  },
+  {
+   "on": "Kötü (wicked) ortam",
+   "arka": "Hogarth: deneyimin yanlış ders verdiği ortam (dil yoklayan, el yıkamayan tifo doktoru)."
+  },
+  {
+   "on": "Algoritmanın gürültüdeki iki avantajı",
+   "arka": "Zayıf geçerli ipuçlarını yakalar ve onları tutarlı biçimde kullanır."
+  },
+  {
+   "on": "Geçerli ipucu yokken isabet",
+   "arka": "Ya şanstır ya yalan; sezgi sihir değildir."
+  },
+  {
+   "on": "Geri bildirimin kalitesi",
+   "arka": "Fren (anlık, net) → beceri kolay; liman kılavuzu (gecikmeli) → beceri zor."
+  },
+  {
+   "on": "Anestezi uzmanı vs radyolog",
+   "arka": "Anestezi uzmanı hızlı geri bildirim alır, sezgisi güvenilirdir; radyolog teşhis doğruluğu hakkında az bilgi alır."
+  },
+  {
+   "on": "Uzmanlığın sınırları",
+   "arka": "Terapist kısa vadeli tepkide uzman, uzun vadeli sonuçta değil; sınırların fark edilmemesi aşırı güveni açıklar."
+  },
+  {
+   "on": "Sezgiyi değerlendirmek",
+   "arka": "Esere değil kökenine bak: ortam düzenli mi, uzman öğrenme fırsatı buldu mu?"
+  },
+  {
+   "on": "Neden güven isabeti göstermez?",
+   "arka": "Yanlış soruyu (ikame) cevaplayan yargılar da yüksek güvenle verilebilir."
+  }
+ ],
+ "gorsel_sorular": []
+}

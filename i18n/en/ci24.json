@@ -1,0 +1,471 @@
+{
+"id": "ci24",
+"kitap": "cialdini",
+"bolum": "Chapter 3 — Commitment and Consistency: Hobgoblins of the Mind",
+"baslik": "The Inner Choice and the Lowball: Decisions That Stand on Their Own Legs",
+"alt": "Why large rewards and threats fail, and how decisions generate their own justifications",
+"ozet": "According to Cialdini, a commitment is powerful when it is active, public and effortful; but most important of all is that the person owns it as their own choice. In this module you will learn, through Freedman's robot experiment, why large rewards and threats do not create lasting change. Then we examine how decisions grow their own supporting legs and the “lowball” tactic that exploits this, from car dealerships to an energy-conservation study in Iowa.",
+"dersler": [
+{
+"baslik": "The fourth and most important property of effective commitment",
+"metin": "The look at the Chinese camps and college fraternities showed that commitments change self-image and future behavior most when they are active, public and effortful. According to Cialdini, there is one more property, and it is more important than the other three combined: inner responsibility. To understand it, two puzzles must be solved. First: why don't fraternities include public service in their initiations? Work in hospitals and old-age homes is strenuous and unpleasant enough; and since, according to one survey, there were five negative newspaper stories for every positive one about Hell Week, it would make sense even for public-relations reasons. Second: if the Chinese wanted many entrants in their essay contests, why did they give a few cigarettes or a little fruit instead of large rewards such as warm clothing, special mail privileges or freedom of movement in camp?",
+"noktalar": [
+"Effective commitment: active, public, effortful",
+"Most important: inner responsibility",
+"Puzzle 1: Why is public service absent from the ceremony?",
+"Puzzle 2: Why are the prizes so small?",
+"Five negative stories for every positive Hell Week story"
+]
+},
+{
+"baslik": "The answer: owning the act (inner responsibility)",
+"metin": "The answer to both puzzles is the same: both the fraternities and the Chinese wanted people to own what they had done. No excuses and no ways out could be left. A man who endured an arduous hazing could not be allowed to think he had done it for charitable purposes; a prisoner who added a few anti-American comments to his essay could not be permitted to shrug it off as motivated by a big reward. This understanding continues: after the 1989 massacre in Tiananmen Square, nine state-run newspapers and television stations in Beijing alone sponsored essay competitions on the “quelling of the counterrevolutionary rebellion,” and left the prizes unspecified. According to social scientists, we accept inner responsibility for a behavior when we think we chose it without strong outside pressure. A large reward and a strong threat are both outside pressures: they may produce immediate compliance, but they do not create long-term commitment.",
+"noktalar": [
+"The goal: for the person to own the act as their own",
+"No excuses or ways out are left",
+"After Tiananmen: 9 outlets, essay contests with no prizes specified",
+"Large reward and strong threat = outside pressure",
+"Outside pressure produces compliance, not commitment"
+]
+},
+{
+"baslik": "Freedman's robot experiment: a prohibition with and without a threat",
+"metin": "Jonathan Freedman wondered whether he could keep second- to fourth-grade boys from playing with a fascinating toy just because he had said, six weeks earlier, that it was wrong. The toy was an extremely expensive, battery-controlled robot; the other toys were a cheap plastic submarine, a child's baseball glove without a ball, an unloaded toy rifle and a toy tractor. The 22 boys in the first group were warned: “It is wrong to play with the robot. If you play with the robot, I'll be very angry and will have to do something about it.” When Freedman left the room, 21 of the 22 boys never touched the robot. The 22 boys in the second group were told only “It is wrong to play with the robot,” with no threat added; again, only one boy touched the robot. So in the short term, both methods worked equally well.",
+"noktalar": [
+"22 boys in each group",
+"Threat group: 21 of 22 did not touch it",
+"No-threat group: again only 1 boy touched it",
+"No difference in the short term"
+]
+},
+{
+"baslik": "Six weeks later: 77 percent versus 33 percent",
+"metin": "The real difference came six weeks later. A young woman, whose connection with Freedman was never mentioned, came to the school, took the boys one at a time to the same room, gave them a drawing test, and told them that while she scored it they were free to play with any toy they liked. Of the boys in the threatened group who played with a toy, 77 percent chose the forbidden robot; once no one was left to punish them, the threat had lost almost all its effect. Among the boys who had not been threatened, only 33 percent played with the robot, even though it was by far the most attractive toy. Cialdini's interpretation: the threat had not taught the boys that playing with the robot was wrong, only that it was unwise to do so when the possibility of punishment existed. The boys who were not threatened decided that they hadn't touched the robot because they didn't want to; they had been changed inside.",
+"noktalar": [
+"Threat group: 77% played with the robot",
+"No-threat group: only 33%",
+"The threat taught not “wrong” but “risk of being caught”",
+"Without an outside reason, people take ownership of their behavior"
+]
+},
+{
+"baslik": "A lesson for raising children: a “barely sufficient” reason",
+"metin": "This finding matters for raising children: we should not heavily bribe or threaten children into doing the things we want them truly to believe in; such pressures bring only temporary compliance. For example, if parents want to teach their daughter that lying is wrong, a harsh threat may work while they are around, but it will not make her not want to lie because she thinks it is wrong. That requires a reason just strong enough to get her to be truthful most of the time, but not so strong that she sees it as the obvious reason for her truthfulness. The right reason varies from child to child: for one, a simple appeal is enough (“It's bad to lie, honey; so I hope you won't do it”); for another, it may help to add that you would be disappointed; a third may need a mild warning. The less noticeable the outside pressure, the better; this is the difference between short-lived compliance and long-term commitment.",
+"noktalar": [
+"Large reward/threat → temporary compliance",
+"The reason must be strong enough to start the behavior",
+"But weak enough not to be the obvious cause of it",
+"The right reason varies from child to child"
+]
+},
+{
+"baslik": "Decisions grow their own legs",
+"metin": "Compliance professionals love commitments that produce inner change, because that change both spreads to many related situations and lasts. There is one more advantage: these commitments grow their own legs. A person who comes to see himself as public-spirited begins to notice facts he had not noticed before, listens to arguments he had not heard before, and finds them more persuasive. The need for consistency assures him, on its own, that his choice was right. What matters is that these new reasons are genuinely new: even if the original reason is taken away, the newly found reasons may be enough by themselves to keep the decision standing.",
+"noktalar": [
+"Inner change spreads and lasts",
+"Commitment generates its own justifications",
+"The new reasons are genuinely new",
+"The decision can stand even if the original reason is withdrawn"
+]
+},
+{
+"baslik": "Throwing a lowball: the car-dealership trick",
+"metin": "Cialdini observed this technique while posing as a sales trainee at a Chevrolet dealership. Some customers are offered a very good price, perhaps four hundred dollars below competitors'; but the offer is not genuine, and its only purpose is to get the customer to decide to buy. Once the decision is made, activities that deepen the customer's commitment begin: forms are filled out, financing is arranged, and sometimes the customer is encouraged to drive the car for a day. Then something happens: an “error” in the calculations is found, for instance the cost of the air conditioner was not added; to avoid suspicion, the bank handling the financing is sometimes allowed to find the mistake. Or the salesman's boss cancels the deal because “We'd be losing money.” In its most insidious form, an inflated trade-in value is offered on the old car, and then the used-car manager knocks four hundred dollars off it, bringing it down to the real value. The author even witnessed such a customer apologize to the salesman.",
+"noktalar": [
+"A false advantage induces the purchase decision",
+"Forms, financing and a test drive deepen the commitment",
+"Then the advantage is withdrawn via an “error” or the “boss's approval”",
+"The trade-in value trick is the most insidious form"
+]
+},
+{
+"baslik": "The common sequence of the lowball and why it works",
+"metin": "Whichever variety is used, the sequence is the same: first an advantage is offered that induces a favorable purchase decision; then, after the decision has been made but before the bargain is sealed, the advantage is deftly removed. It doesn't work on everybody, but it is effective enough to be a staple procedure in many showrooms. Dealers know that a personal commitment builds its own support system of new justifications. The salesman reminds the customer, “This is the car you chose, right?”; four hundred dollars looks small in a multithousand-dollar deal. The decision stands on so many new legs that it does not collapse when the dealer pulls away only the original one. It never occurs to the buyer that those additional reasons might never have existed had the choice not been made.",
+"noktalar": [
+"The sequence: advantage → decision → withdrawal of the advantage",
+"The withdrawal happens before the deal is final",
+"The decision stays up on new justifications",
+"The extra reasons are a product of the decision, not its cause"
+]
+},
+{
+"baslik": "Sara again: the lowball in a relationship",
+"metin": "According to Cialdini, the impressive thing about the lowball is its ability to make a person feel pleased with a poor choice; that is why those who have only poor choices to offer are especially fond of it and use it in business, social and personal situations. His neighbor Tim is a true lowball aficionado: with the promise to change his ways, he got Sara to cancel her wedding and won her back. Tim has not fulfilled his promises, yet Sara is more devoted to him than ever and says she has come to see all sorts of positive qualities in him she had never recognized before. The author says that, just as he watched buyers fall for the give-it-and-take-it-away-later strategy in the car showroom, he watched Sara fall for the same trick. He has never told Sara; although he believes that in general more information is better than less, he is confident that if he said a word she would hate him for it.",
+"noktalar": [
+"The lowball can make a poor choice feel satisfying",
+"Tim's promises: the original leg, later withdrawn",
+"Sara found (or created) new reasons",
+"The tactic is used in relationships too"
+]
+},
+{
+"baslik": "The lowball for good: Pallak's Iowa energy study",
+"metin": "The techniques can also be used for good purposes. At the start of the Iowa winter, Dr. Michael Pallak's team gave energy-conservation tips to households that heated with natural gas and asked them to save fuel; all agreed to try, but the meters showed no real savings. A second group received the same tips and was also told that those who conserved would have their names publicized in the newspaper as public-spirited citizens. One month later, these households had saved an average of 422 cubic feet of natural gas, a 12.2 percent saving in the first month. Then the researchers pulled out the rug: each household received a letter saying the names could not be publicized after all. The households did not return to their old habits; they increased their savings to 15.5 percent for the rest of the winter. In a summer repeat with air-conditioned homes, those promised newspaper publicity cut electricity use by 27.8 percent in July; when the promise was canceled, savings rose to 41.6 percent in August.",
+"noktalar": [
+"Information + good intentions alone: no savings",
+"Newspaper promise: 12.2% in the first month (avg. 422 cubic feet)",
+"After the promise was canceled: 15.5% for the rest of the winter",
+"Summer repeat: 27.8% → 41.6%"
+]
+},
+{
+"baslik": "Why did savings increase? New legs and the removal of the outside reason",
+"metin": "Cialdini's explanation: the households had been lowballed into a conservation commitment through the newspaper promise. The commitment began generating its own support: they acquired new energy habits, felt good about their public-spirited efforts, became convinced of the importance of reducing dependence on foreign fuel, appreciated the savings on their bills, felt proud of their self-control and, most important, began to see themselves as conservation-minded people. The author's favorite interpretation of why savings actually increased is this: the newspaper promise was the only outside reason, and it prevented the households from thinking “I'm doing this because I believe in it.” When the letter removed that obstacle, the unqualified image of themselves as energy-conscious citizens pushed them even further. The author notes that this interpretation is not certain, but that the repeat study shows this hidden benefit is no fluke.",
+"noktalar": [
+"The commitment produced new reasons: habit, pride, savings, identity",
+"The newspaper promise was the only outside reason",
+"Once the outside reason was gone, the behavior was fully owned",
+"The interpretation is not certain, but the repeat study supports it"
+]
+}
+],
+"puf": [
+"If you want a child or an employee to acquire a lasting behavior, use a reason just big enough to start the behavior rather than a large reward or a heavy threat.",
+"If you want your team to own a value, don't set up big incentives that lead them to think they do it only for the bonus.",
+"If the price or terms change “because of an error” after a purchase decision, ask yourself, “Would I have decided this way with these terms from the start?”",
+"For big purchases such as a car or a house, make sure before signing that every item (air conditioning, taxes, trade-in value) is written down and final.",
+"If the salesperson reminds you, “This is the car you chose, right?”, recognize that they are trying to use your commitment.",
+"If you are offered an unexpectedly high trade-in value for your old car, factor in, before celebrating, that it may be lowered later.",
+"Remember that some of the new reasons that come to mind after a decision are its result, not its cause.",
+"If your commitment in a relationship keeps growing even though the promises made have not been kept, honestly review which reasons are carrying that commitment.",
+"When changing your own habits, you can use a small starting incentive; even after the incentive is gone, the new reasons can carry the behavior.",
+"If you run a campaign for the public good, offering a chance for recognition at the start, as in the Pallak example, can get participation going; but manage the promises you make honestly.",
+"In a negotiation, if the other side withdraws an advantage before the deal is final, explicitly consider walking away as an option.",
+"You own a behavior more when you do it without reward or punishment; when motivating yourself, leave room for your inner reasons too."
+],
+"senaryolar": [
+{
+"durum": "You've decided to buy a car at a dealership at a very good price, filled out the forms, arranged financing and kept the car at home for a day. Before signing, the salesperson says, “The manager didn't approve this price, but it's only a four-hundred-dollar difference. After all, this is the car you chose, right?”",
+"soru": "According to Cialdini, which question is most useful here?",
+"secenekler": [
+"“I already like the car; does the difference really matter?”",
+"“If this had been the price from the start, would I still choose it?”",
+"“Should I accept so as not to upset the salesperson?”",
+"“I've already filled out the forms; wouldn't backing out be rude?”"
+],
+"aciklama": "In a lowball, the decision stands on reasons found afterward. The real question is whether you would make the same decision without the withdrawn advantage; the other options are exactly the voices of the consistency trap."
+},
+{
+"durum": "You want your seven-year-old to tidy up their toys, and to do so even when you are not around.",
+"soru": "According to Freedman's experiment, which approach gives the most lasting result?",
+"secenekler": [
+"Threatening harshly that all their toys will be thrown away if they don't tidy up",
+"Buying them a big, expensive present every time they tidy up",
+"Giving a short, gentle reason and leaving them room to choose",
+"Standing over them and supervising every step until they finish"
+],
+"aciklama": "Threatened boys broke the prohibition at a rate of 77 percent once supervision was gone; among boys who were not threatened, the rate stayed at 33 percent. A barely sufficient reason lets the child take ownership of the behavior."
+},
+{
+"durum": "As a manager, you want your team to genuinely care about customer satisfaction. HR is considering offering a high bonus for every positive customer review.",
+"soru": "Based on this chapter, what is the possible risk of a large bonus?",
+"secenekler": [
+"They explain the behavior by the bonus instead of internalizing it",
+"Employees start being rude to customers",
+"The bonus cannot legally be applied in any way",
+"Customers stop writing reviews altogether"
+],
+"aciklama": "A large reward is a strong outside pressure: it may start the behavior but prevents the person from owning it internally. When the bonus goes away, the behavior may go too."
+},
+{
+"durum": "You've gone to a dealership to trade in your old car. The salesperson quotes a trade-in price far above market value, and you decide to buy the new car. Before signing, the used-car manager says, “My colleague overestimated the value by four hundred dollars,” and lowers the price.",
+"soru": "According to the book, what should you notice in this scene?",
+"secenekler": [
+"That the salesperson made an honest mistake and you should apologize",
+"That since the new price is fair, the decision is still entirely right",
+"That the manager is actually doing you a favor and protecting you",
+"That the high offer may have been used to bind you to the decision"
+],
+"aciklama": "Cialdini describes this as the most insidious form of the lowball: the customer sees that the reduced offer is fair and may even feel guilty and apologize; yet the high offer was used to get the decision."
+},
+{
+"durum": "A friend ended another relationship on the strength of her partner's promises to quit drinking and marry her. Two years have passed; the promises weren't kept, but your friend says, “I've discovered so many wonderful sides of him I never saw before.”",
+"soru": "According to Cialdini's Sara example, which explanation fits this situation best?",
+"secenekler": [
+"The choice generates new reasons and stands on its own",
+"Your friend is not happy with the relationship at all and is pretending",
+"The partner actually kept his promises in secret",
+"This has nothing to do with commitment and consistency"
+],
+"aciklama": "Sara, too, became more devoted to Tim even though his promises were not kept; the decision grew its own supporting legs. This does not mean her satisfaction is fake, but the reasons are worth questioning."
+},
+{
+"durum": "You work for the city and are designing a campaign to encourage residents to save water. You've seen that handing out information leaflets alone doesn't work.",
+"soru": "Which idea drawn from Pallak's study is most appropriate?",
+"secenekler": [
+"Fining those who don't conserve heavily",
+"Printing longer and more detailed leaflets",
+"Offering a chance for recognition at the start to launch the commitment",
+"Making conservation fully mandatory and supervised"
+],
+"aciklama": "In Iowa, information and good intentions alone did not work; the promise of recognition in the newspaper started the savings, and savings rose even after the promise was withdrawn. But managing the promises made honestly is ethically important."
+}
+],
+"sorular": [
+{
+"soru": "According to Cialdini, which property of effective commitment is more important than the other three combined?",
+"secenekler": [
+"Being public",
+"Requiring effort",
+"Inner responsibility",
+"Being made in writing"
+],
+"aciklama": "Active, public and effortful commitments are powerful; but the person owning the act as their own choice is more important than all of these combined."
+},
+{
+"soru": "According to the book, how many negative newspaper stories about Hell Week appeared for every positive one?",
+"secenekler": [
+"Two",
+"Five",
+"Twenty",
+"Three"
+],
+"aciklama": "According to one survey, there were five negative stories for every positive one; even so, fraternities did not include public service in their ceremonies."
+},
+{
+"soru": "Why did the Chinese use small prizes rather than large ones in the essay contests?",
+"secenekler": [
+"Because there were no large prizes in the camps",
+"So prisoners wouldn't attribute their writing to the prize",
+"Because large prizes would make prisoners jealous",
+"So that few people would enter the contests"
+],
+"aciklama": "A large prize would have let the prisoner shrug off his act by saying “I wrote it for the prize”; the Chinese wanted prisoners to own what they wrote."
+},
+{
+"soru": "What were the prizes like in the essay contests held in Beijing after the 1989 Tiananmen events?",
+"secenekler": [
+"Very large cash prizes",
+"Trips abroad",
+"The prizes were left unspecified",
+"Only certificates were given"
+],
+"aciklama": "Nine state-run newspapers and television stations sponsored contests; in keeping with its tradition of de-emphasizing rewards, the government left the prizes unspecified."
+},
+{
+"soru": "According to social scientists, when do we accept inner responsibility for a behavior?",
+"secenekler": [
+"When we think we chose it without outside pressure",
+"When we receive a large reward for the behavior",
+"When we are threatened into performing it",
+"When we perform it on a superior's orders"
+],
+"aciklama": "Large rewards and strong threats are both outside pressures; inner responsibility forms only when we feel we chose without them."
+},
+{
+"soru": "In Freedman's experiment, how many of the 22 threatened boys did not touch the robot while Freedman was out of the room?",
+"secenekler": [
+"11",
+"16",
+"All of them (22)",
+"21"
+],
+"aciklama": "Twenty-one of the 22 threatened boys did not touch the robot when Freedman left the room."
+},
+{
+"soru": "Six weeks later, what percentage of the boys from the threatened group who played with a toy chose the robot?",
+"secenekler": [
+"33 percent",
+"77 percent",
+"About 50 percent",
+"21 percent"
+],
+"aciklama": "With no one left to punish them, the threat's effect vanished; 77 percent of those who played with a toy chose the forbidden robot."
+},
+{
+"soru": "Six weeks later, what percentage of the boys from the non-threatened group who played with a toy chose the robot?",
+"secenekler": [
+"33 percent",
+"77 percent",
+"About 50 percent",
+"10 percent"
+],
+"aciklama": "Although the robot was the most attractive toy, only 33 percent of the non-threatened boys played with it."
+},
+{
+"soru": "According to Cialdini, what did the threat actually teach the boys?",
+"secenekler": [
+"That playing with the robot was morally wrong",
+"That the other toys were more fun",
+"That adults are always right",
+"Not to play when there was a risk of being caught"
+],
+"aciklama": "The threat taught not that playing with the robot was wrong, but that it was unwise to play when punishment was possible."
+},
+{
+"soru": "Who conducted the test six weeks later?",
+"secenekler": [
+"Freedman himself, in the same room",
+"The boys' own classroom teacher",
+"A young woman whose connection was concealed",
+"The boys' parents, at home"
+],
+"aciklama": "A young woman whose connection with Freedman was never mentioned gave the boys a drawing test and allowed them to play with the toys."
+},
+{
+"soru": "According to the book, what should the ideal reason in child-rearing be like?",
+"secenekler": [
+"As harsh and frightening as possible",
+"Just strong enough, and no more",
+"Always tied to a concrete material reward",
+"Exactly the same for all children"
+],
+"aciklama": "The reason should be strong enough to get the child to behave correctly most of the time, but mild enough not to be the obvious cause of the behavior; the right level varies from child to child."
+},
+{
+"soru": "According to Cialdini, what is an extra attraction, for compliance professionals, of commitments that produce inner change?",
+"secenekler": [
+"They generate their own supporting reasons",
+"They require constant, costly reinforcement",
+"They stay limited to a single situation",
+"They fade away on their own quickly"
+],
+"aciklama": "These commitments “grow their own legs”; the pressure for consistency produces new reasons, and no constant reinforcement is needed."
+},
+{
+"soru": "Where did Cialdini first encounter the lowball technique?",
+"secenekler": [
+"At a real estate office",
+"At a Chevrolet dealership",
+"At an insurance company",
+"At an encyclopedia company"
+],
+"aciklama": "The author trained at a Chevrolet dealership while posing as a sales trainee and observed the lowball there."
+},
+{
+"soru": "In a lowball, when is the advantage withdrawn?",
+"secenekler": [
+"Before the customer sets foot in the dealership",
+"After the decision, before the signing",
+"Once the contract is signed and the car delivered",
+"At the first meeting, while the price is discussed"
+],
+"aciklama": "First an advantage that induces the decision is offered; after the decision is made but before the deal is final, the advantage is deftly removed."
+},
+{
+"soru": "According to the book, which is the “most insidious” form of the lowball?",
+"secenekler": [
+"Failing to include the price of the air conditioner",
+"The manager canceling the deal at the last moment",
+"Lowering an inflated trade-in value",
+"The bank finding an error in the financing"
+],
+"aciklama": "The inflated trade-in value is later lowered to the real value; the customer sees the new offer as fair and accepts it, and may even feel guilty."
+},
+{
+"soru": "In Pallak's study, how much did the households that were only given conservation tips and asked to save actually save?",
+"secenekler": [
+"About 12.2 percent",
+"About 15.5 percent",
+"No meaningful savings",
+"About 27.8 percent"
+],
+"aciklama": "All agreed to try, but the meters showed no real savings; good intentions and information were not enough."
+},
+{
+"soru": "In Pallak's winter study, what happened to the savings rate after the newspaper promise was canceled?",
+"secenekler": [
+"It rose from 12.2% to 15.5%",
+"It quickly fell to zero",
+"It stayed fixed at 12.2%",
+"It rose gradually to 41.6%"
+],
+"aciklama": "In the first month, households saved 12.2 percent in anticipation of the newspaper; after the letter, savings rose to 15.5 percent for the rest of the winter."
+},
+{
+"soru": "In Pallak's summer repeat, what happened to electricity savings in August after the newspaper promise was canceled?",
+"secenekler": [
+"They stayed fixed at 27.8 percent",
+"They fell back to 15.5 percent",
+"They disappeared completely",
+"They rose to 41.6 percent"
+],
+"aciklama": "Savings that were 27.8 percent in July rose to 41.6 percent in August once the promise was canceled."
+},
+{
+"soru": "How does Cialdini chiefly explain the increase in savings after the newspaper promise was removed?",
+"secenekler": [
+"By the households' anger at the researchers",
+"By the winter months being milder than expected",
+"By the removal of the only outside reason",
+"By a sudden rise in energy prices"
+],
+"aciklama": "The newspaper promise was the only outside reason and prevented households from saying “I do it because I believe in it”; once it was gone, their energy-conscious identity pushed them further."
+}
+],
+"kartlar": [
+{
+"on": "The 4 properties of effective commitment",
+"arka": "Active, public, effortful and, most important, owned through inner responsibility."
+},
+{
+"on": "The two puzzles",
+"arka": "1) Why don't fraternities include public service in the ceremony? 2) Why did the Chinese give small prizes? Answer: so that people would own the act."
+},
+{
+"on": "Inner responsibility",
+"arka": "Taking a behavior as our own when we think we chose it without strong outside pressure."
+},
+{
+"on": "Large reward and strong threat",
+"arka": "Both are outside pressures: they bring immediate compliance, not long-term commitment."
+},
+{
+"on": "Post-Tiananmen contests (1989)",
+"arka": "In Beijing, 9 state-run newspapers and TV stations sponsored essay contests; the prizes were left unspecified."
+},
+{
+"on": "Freedman robot experiment — short term",
+"arka": "In the threat group 21 of 22, and in the no-threat group again 21 of 22, did not touch the robot."
+},
+{
+"on": "Freedman robot experiment — 6 weeks later",
+"arka": "77% of the threatened boys played with the robot; only 33% of those not threatened."
+},
+{
+"on": "The toys other than the robot",
+"arka": "A cheap plastic submarine, a baseball glove without a ball, an unloaded toy rifle, a toy tractor."
+},
+{
+"on": "What the threat taught",
+"arka": "Not that it was “wrong,” but that playing was unwise when there was a risk of being caught."
+},
+{
+"on": "A barely sufficient reason",
+"arka": "A reason strong enough to start the behavior, but mild enough not to count as its obvious cause."
+},
+{
+"on": "A commitment that grows its own legs",
+"arka": "After the decision, the person finds new reasons; even if the original reason goes, the decision stands on new legs."
+},
+{
+"on": "The lowball sequence",
+"arka": "False advantage → purchase decision → commitment-deepening activities → advantage withdrawn before the deal is sealed."
+},
+{
+"on": "Three dealership versions of the lowball",
+"arka": "1) A calculation “error” (e.g., air conditioning) 2) The boss's cancellation (“We'd be losing money”) 3) Lowering an inflated trade-in value."
+},
+{
+"on": "“This is the car you chose, right?”",
+"arka": "The salesperson's line that reminds the customer of their commitment and makes the lost advantage look small."
+},
+{
+"on": "Sara and the lowball",
+"arka": "Tim's promises were the original leg; they were withdrawn, but Sara's decision stayed up on new reasons."
+},
+{
+"on": "Pallak — winter study",
+"arka": "Newspaper promise: 12.2% in the first month (an average of 422 cubic feet). After the promise was canceled, the rest of the winter: 15.5%."
+},
+{
+"on": "Pallak — summer study",
+"arka": "Newspaper promise: 27.8% electricity savings in July. After cancellation, August: 41.6%."
+},
+{
+"on": "The new reasons for conserving in Pallak",
+"arka": "New habits, a sense of public good, concern about foreign dependence, savings on bills, pride in self-control, a conservation-minded identity."
+}
+],
+"gorsel_sorular": []
+}

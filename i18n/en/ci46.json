@@ -1,0 +1,554 @@
+{
+ "id": "ci46",
+ "kitap": "cialdini",
+ "bolum": "Chapter 7 — Scarcity",
+ "baslik": "Scarcity II: Banned Information, When Scarcity Is Strongest, and Defense",
+ "alt": "Censorship, new scarcity, competition and auction fever; and the lesson that “the scarce cookies did not taste any better”",
+ "ozet": "According to the book, scarcity works not only on products but also on information: we believe more in information that is banned or told exclusively to us. The cookie experiment shows the two conditions under which scarcity is strongest: newly arising scarcity and scarcity that comes from competition. This module covers the censorship, jury and beef experiments, the examples of revolutions and the Soviet coup, parental consistency, auction fever and Cialdini's two-stage defense, along with his brother Richard's car-selling trick and the Blacksburg reader's report.",
+ "dersler": [
+  {
+   "baslik": "We believe banned information more: Censorship and the First Amendment",
+   "metin": "According to the book, the tendency to want what is banned and to presume it more valuable is not limited to products like detergent; it extends to restrictions on information. In an age when the ability to acquire and manage information increasingly determines wealth and power, it is important to understand how we react to censorship. The results of the few studies on the subject are consistent: we almost always respond to the banning of information with a greater desire to receive it and a more favorable attitude toward it. What is striking is that we come to believe it more without ever having received it: when University of North Carolina students learned that a speech against coed dorms would be banned, they became more opposed to coed dorms. According to Cialdini, this raises the troubling possibility that shrewd people holding a weak or unpopular position could win support by arranging to have their message restricted and publicizing the censorship. In the author's view, the framers of the U.S. Constitution's highly permissive free-speech provision (the First Amendment) may have acted like master social psychologists who wanted to minimize the chance that new political ideas would gain support through reactance.",
+   "noktalar": [
+    "We want banned information more and view it more favorably",
+    "We believe information more without ever receiving it",
+    "UNC: support grew for the view of the speech that was to be banned",
+    "Publicizing censorship can win support for a weak position",
+    "In the author's view, the First Amendment reduces this risk"
+   ]
+  },
+  {
+   "baslik": "“Adults only, 21 and over”: The Purdue book experiment and school censorship",
+   "metin": "Access to sexually relevant material is also frequently limited; parents and citizens' groups apply pressure to censor sexual content in everything from textbooks to school library shelves. Cialdini acknowledges that both sides seem well intentioned and that the issues are not simple, since they involve morality, art, parental control and free speech; but from a psychological standpoint he draws attention to an experiment at Purdue University. Students were shown advertisements for a novel; for half of them, the copy included the statement “a book for adults only, restricted to those 21 years and over.” Those who read about the restriction wanted to read the book more and believed they would like it more. The author does not think this is peculiar to college students: the tendency to resist adult control begins early in adolescence (Shakespeare placed Romeo and Juliet at the ages of fifteen and thirteen), and the same pattern appeared with the phosphate ban and the censored speech. Cialdini therefore argues that officially banning sexual content from the school curriculum may increase students' desire for such material and lead them to see themselves as people who like it; in other words, it may defeat its own purpose.",
+   "noktalar": [
+    "Purdue: the “21 and over” restriction increased the desire to read",
+    "Those who saw the restriction believed they would like the book more",
+    "Resistance to adult control begins early in adolescence",
+    "The pattern is general: what is restricted is desired and viewed favorably",
+    "In the author's view, official censorship may defeat its own purpose"
+   ]
+  },
+  {
+   "baslik": "The judge's instruction to “disregard”: The Chicago jury study",
+   "metin": "According to the book, there is another kind of official censorship that takes place after the fact: a piece of evidence or testimony presented at trial is ruled inadmissible by the judge, and the jury is told to disregard it. Here what is banned is not the presentation of the information but the jury's use of it. In a large-scale study by the University of Chicago Law School, people who were actually serving on jury duty at the time sat on experimental juries, listened to recordings of past trials and reached verdicts. Thirty juries heard the case of a woman injured by a careless male driver. When the driver said he had insurance, the juries awarded an average of $37,000; when he said he had no insurance, $33,000. So knowing that an insurance company would pay increased the award by $4,000. But when the driver said he was insured and the judge ruled the information inadmissible, the instruction to “disregard” had a boomerang effect, and the average award rose to $46,000: an increase of $13,000. According to the book, even proper, official censorship in a courtroom creates problems for the censor; we value banned information more than ever.",
+   "noktalar": [
+    "The judge's instruction is a form of censorship that bans the use of information",
+    "Insured: $37,000; uninsured: $33,000",
+    "Insurance information + “disregard”: $46,000",
+    "The ban magnified the information's effect (boomerang)"
+   ]
+  },
+  {
+   "baslik": "Commodity theory and “exclusive information”: The beef experiment",
+   "metin": "Recognizing that we value limited information allows us to apply the scarcity principle to messages, communications and knowledge as well. Information doesn't have to be censored to seem more valuable; it only has to be scarce. According to the scarcity principle, we find a piece of information more persuasive if we think we can't get it elsewhere; psychologists Timothy Brock and Howard Fromkin's “commodity theory” rests on this idea. A student of Cialdini's who was also a beef importer ran an experiment with his own sales staff. One group of supermarket buyers heard the standard sales presentation; a second group also learned that imported beef would be in short supply over the coming months; a third group heard both about the shortage and that this news was not generally available but came from the company's exclusive contacts. Those who heard about the scarcity bought more than twice as much as those who heard only the standard presentation; those who heard the scarcity news as “exclusive information” bought six times as much. According to the book, the fact that the news of scarcity was itself scarce made it particularly persuasive.",
+   "noktalar": [
+    "For information to gain value, it only has to be scarce",
+    "Commodity theory (Brock and Fromkin): exclusive information is more persuasive",
+    "Scarcity information: more than twice as much purchased",
+    "Scarcity + exclusive information: six times as much (double scarcity)"
+   ]
+  },
+  {
+   "baslik": "The cookie experiment: A jar with two cookies",
+   "metin": "The scarcity principle is more effective under some conditions than others; to understand this, Cialdini turns to an experiment by social psychologist Stephen Worchel. In a consumer-preference study, participants were given a chocolate-chip cookie from a jar and asked to rate its quality. For half of the participants the jar held ten cookies; for the other half, just two. As the scarcity principle predicts, a cookie that was one of only two was rated more favorably than one that was one of ten: it was more desired as something to eat in the future, and rated as more attractive as a consumer item and more costly. According to the author, this alone tells us nothing we didn't know; the experiment's real value comes from two additional findings: the effects of new scarcity and of competition.",
+   "noktalar": [
+    "Worchel: a jar of 10 cookies and a jar of 2",
+    "The scarce cookie was more desired and rated more attractive and costly",
+    "The real value lies in two further findings: new scarcity and competition"
+   ]
+  },
+  {
+   "baslik": "New scarcity is stronger: Revolutions and the 1960s",
+   "metin": "In the experiment, some participants were first given a jar of ten cookies, which was then replaced with a jar of two; others saw two cookies from the start. The drop from abundance to scarcity produced a decidedly more positive reaction to the cookies than constant scarcity did. According to the book, this holds far beyond the experiment; social scientists see newly experienced scarcity as one of the primary causes of political turmoil and violence. According to James C. Davies, revolutions are most likely when a period of improving economic and social conditions is followed by a short, sharp reversal; those who rebel are not the most downtrodden but those who have been given a taste of a better life. Davies demonstrates this in the French, Russian and Egyptian revolutions, Dorr's Rebellion in Rhode Island, the American Civil War and the urban black riots of the 1960s. In the fifteen years after 1940, black family income rose from 56 percent to 80 percent of that of equally educated white families, and legal discrimination was rolled back. But social change came more slowly than legal change: in the four years after the 1954 school integration decision there were 530 acts of violence, and a community that in the past had suffered lynchings at an average rate of seventy-eight a year once again had to worry about its basic safety. In 1962 income fell back to 74 percent; the next year the Birmingham riots began, followed by Watts, Newark and Detroit. Davies's lesson is that where freedoms are concerned, giving them for a while and then taking them away is more dangerous than never giving them at all.",
+   "noktalar": [
+    "A drop from abundance to scarcity is more powerful than constant scarcity",
+    "Davies: revolution erupts in a sharp reversal following improvement",
+    "Black family income: 56% → 80% → 74% in 1962",
+    "A short-term decline is more decisive than long-term gains",
+    "Giving and then taking away is more dangerous than never giving"
+   ]
+  },
+  {
+   "baslik": "The Soviet coup and consistency at home: Granted freedoms are not surrendered without a fight",
+   "metin": "According to the book, this rule held in recent history as well. After decades of repression, Mikhail Gorbachev granted the Soviet people new freedoms, privileges and choices through the policies of glasnost and perestroika. Alarmed at the direction things were taking, a group of government, military and KGB officials staged a coup; they placed Gorbachev under house arrest and announced on August 19, 1991, that they had seized power and would restore the old order. Most of the world imagined that the Soviet people would yield as they always had; Time magazine editor Lance Morrow described his own first reaction as a dark shock followed by a depressed sense of resignation. But Gorbachev had ceded the people certain rights; when these now-established freedoms were threatened, the people lashed out the way a dog would if someone tried taking a fresh bone from its mouth: within hours thousands were in the streets, erecting barricades, surrounding tanks and defying curfews, and after only three days the coup leaders surrendered. The same lesson applies to family politics: a parent who applies privileges or rules inconsistently unwittingly grants the child a freedom; for a parent who occasionally allows sweets between meals, enforcing the rule now means taking away an established right. According to the book, research shows that parents who enforce discipline inconsistently generally produce rebellious children.",
+   "noktalar": [
+    "Glasnost and perestroika granted new freedoms",
+    "The 1991 coup: the people repelled it in three days",
+    "Granted freedoms are not given up without a fight",
+    "An inconsistent parent unwittingly creates new rights",
+    "Inconsistent discipline is associated with rebellious children"
+   ]
+  },
+  {
+   "baslik": "Competition makes scarcity sweetest: The jealous lover, the real estate agent and the feeding frenzy",
+   "metin": "In the cookie experiment, the cookies were reduced in two ways: some participants were told they had to give up cookies to meet other participants' demand, while others were told the researcher had given them the wrong jar. The cookies that became scarce because of social demand were liked significantly more than those that became scarce by mistake, and they were the most attractive cookies in the study. According to the book, we want something more when it is scarce, and most of all when we are in competition for it. Ads show “heavy demand,” crowds massed at store doors or hands grabbing products quickly off the shelf; the message is more than social proof: we are in direct competition with those people. According to the author, the passion of an uninterested lover surges when a rival appears; this is why some partners strategically reveal, or fabricate, the attentions of a new admirer. It is a tactic reported in the book, but in relationships it is a manipulation that poisons trust. Real estate agents call an undecided prospect with news of another buyer who has seen the house, liked it and is coming back the next day to talk terms; when wholly fabricated, this person is commonly “an out-of-state investor buying for tax purposes” or “a physician and his wife moving into town.” In some circles the tactic is called “goosing 'em off the fence.” In the crush of a bargain sale, people struggle over merchandise they would otherwise disdain; fishermen throw loose bait (chum) to a school to whip the fish into a frenzy and then drop bare, unbaited hooks into the water. Stores create the same frenzy with a few heavily advertised, very cheap items (loss leaders).",
+   "noktalar": [
+    "The cookies reduced because of demand were rated most attractive",
+    "Scarcity + competition: the strongest desire",
+    "The fabricated rival buyer: “goosing 'em off the fence”",
+    "The jealousy tactic appears in the book, but it poisons trust",
+    "Chum and the loss leader: a competitive frenzy"
+   ]
+  },
+  {
+   "baslik": "The Great Poseidon Auction: Scarcity + competition = auction fever",
+   "metin": "To show that competitive fever is not confined to tuna and bargain counters, Cialdini cites a 1973 decision by Barry Diller, ABC's vice president for prime-time programming. Diller agreed to pay $3.3 million for a single television showing of the film “The Poseidon Adventure”; this far exceeded the record of $2 million paid for “Patton,” and ABC expected to lose $1 million on the showing. NBC's Bill Storke said: “There's no way they can get their money back, no way at all.” The reason was that, for the first time, a film had been offered to the three major networks at an open auction. Diller then announced, as if through clenched teeth, that ABC would never again enter into an auction situation. CBS president Robert Wood described the bidding: ABC opened with two million, Wood came back with two point four, ABC went to two point eight. Wood said they had been very rational at the start and had priced the movie out, but once the bidding began, “Like a guy who had lost his mind, I kept bidding”; at three point two he asked himself, “Good grief, if I get it, what the heck am I going to do with it?”, and when ABC topped him his main feeling was relief. He was smiling when he said, “It's been very educational.” According to the book, there is a general rule: whenever the dust settles and we find losers looking and speaking like winners, we should be especially wary of the conditions that kicked up the dust; in this case, open competition for a scarce resource.",
+   "noktalar": [
+    "Diller paid $3.3 million for a single showing (previous record $2 million)",
+    "ABC expected to lose $1 million",
+    "The first open auction: three networks competed for a scarce resource",
+    "Wood: “Like a guy who had lost his mind, I kept bidding”; he was relieved to lose",
+    "When the loser talks like a winner, beware of the conditions"
+   ]
+  },
+  {
+   "baslik": "How to say no: Use arousal as a signal and separate “tasting” from “possessing”",
+   "metin": "According to the book, it is easy to feel properly warned against scarcity pressures but much harder to act on that warning, because our reaction to scarcity hinders our ability to think. When we watch something we want become less available, especially when there is direct competition, the blood comes up, the focus narrows, emotions rise, and the cognitive, rational side retreats. As CBS president Robert Wood put it: “You get caught up in the mania of the thing, the acceleration of it. Logic goes right out the window.” That is why knowing how scarcity works may not be enough on its own; knowing is a cognitive thing, and cognitive processes are suppressed by our emotional reaction. Cialdini again proposes a jujitsu-style solution: use the rising arousal itself as the prime warning signal, and when you notice it, calm yourself and proceed with care. The cookie experiment then tells us what to base the decision on: the scarce cookies were more desired and rated as more costly, but they were not rated as any better-tasting. According to the book, the joy is not in experiencing a scarce commodity but in possessing it; we must not confuse the two. If we want something for the social, economic or psychological benefits of possessing something rare, scarcity is a good indication of how much to pay. But very often we want it to eat, drink, hear, drive or otherwise use; then it is vital to remember that scarce things do not taste or work any better.",
+   "noktalar": [
+    "Scarcity produces physical arousal that suppresses thinking",
+    "Wood: “Logic goes right out the window”",
+    "Knowing is not enough; use arousal as an alarm",
+    "The scarce cookies were more desired but not rated as tasting better",
+    "Do I want it to possess it or to use it?"
+   ]
+  },
+  {
+   "baslik": "My brother Richard's car sales and the two-stage defense",
+   "metin": "Cialdini's brother Richard paid his way through school by working only a few hours each weekend. One weekend he would buy a couple of used cars sold privately through newspaper ads and, adding nothing but soap and water, sell them at a profit the next weekend. To do this he had to know three things: how to pick cars offered at the bottom of their price range that could legitimately be resold for more, how to write an ad that stimulated interest, and how to use the scarcity principle on arriving buyers to generate more desire for the car than it perhaps deserved. Everyone who called on Sunday morning and wanted to see the car was given the same appointment time; if there were six, all of them at two o'clock. The first buyer would leisurely point out flaws and try to negotiate, but when the second buyer drove up the situation changed radically; the first would say, “Just a minute, now. I was here first,” and if he didn't, Richard would say it for him and invite the second buyer to wait on the other side of the driveway. The first buyer's calm assessment turned into a now-or-never rush; by the time the third buyer arrived, the pressure was usually unbearable, and the first would either accept Richard's price or abruptly leave, whereupon the second would pounce with relief and a new sense of rivalry. According to the book, the buyers did not realize that their desire had nothing to do with the car's merits: their emotional reaction made thinking hard, and they forgot that they wanted the car not to possess it but to use it. The two-stage defense Cialdini recommends is this: first, notice the emotional surge from scarcity and use it as a signal to stop, calm down and regain a rational perspective. Then ask why you want the item: if you want it in order to own it, use its availability as a gauge of how much to pay; if you want it for its function, remember that it will work the same whether it is scarce or plentiful.",
+   "noktalar": [
+    "Several appointments for the same time: competition for a scarce resource",
+    "“I was here first”: the rival hurries the first buyer",
+    "With the third buyer, the pressure becomes unbearable",
+    "Stage 1: make the emotional surge a signal to stop",
+    "Stage 2: to possess or to use? The scarce cookies did not taste any better"
+   ]
+  },
+  {
+   "baslik": "Reader's report: A young woman from Blacksburg and the Romeo and Juliet effect",
+   "metin": "A nineteen-year-old reader from Blacksburg, Virginia, writes that last Christmas she met a twenty-seven-year-old man. He wasn't really her type; she went out with him most likely because dating an older man was a kind of status symbol. But she only became genuinely interested in him when her parents expressed concern about the age difference: the more her parents got on her case, the more in love she became. The relationship lasted five months; in her words, about four months longer than it would have lasted if her parents hadn't said anything. According to Cialdini, although Romeo and Juliet have long since passed away, the “Romeo and Juliet effect” is alive and well and making regular appearances in places like Blacksburg.",
+   "noktalar": [
+    "Her interest began with her parents' objection",
+    "The more the pressure grew, the more her love grew",
+    "Thanks to the objection, the relationship lasted four months longer",
+    "Reactance affects romantic decisions too"
+   ]
+  }
+ ],
+ "puf": [
+  "If information reaches you as “don't tell anyone, this is just for you,” double scarcity is at work; check the information's source and accuracy separately.",
+  "If a view starts to seem more correct to you because it has been banned or censored, go back to the view's own evidence.",
+  "Accept that you cannot fully put out of your mind information that a meeting decides to “set aside”; tie your decision to written criteria.",
+  "If you genuinely have exclusive, verified market information in your work, sharing it is legitimate; fabricated “exclusive information” is an abuse of the beef experiment in the book.",
+  "If you are going to grant your team or your child a right, make sure you can maintain it consistently; giving and then taking away provokes more reaction than never giving.",
+  "If you find yourself scrambling in a bargain-sale crowd, stop and go through your basket item by item, asking whether you would buy each one without the crowd.",
+  "When a real estate agent or salesperson says “another buyer is coming tomorrow,” ask how you can verify it; if it can't be verified, don't base your decision on it.",
+  "Don't invent an admirer to make your partner jealous; the book reports this tactic, but it is a manipulation that destroys trust.",
+  "Before entering a tender or auction, write down your upper limit and stick to it; in the Poseidon auction, rational calculation was forgotten once the bidding began.",
+  "The moment you feel your heart racing and yourself being rushed is the alarm of scarcity pressure; postpone the decision for a few hours or a day.",
+  "Ask yourself: “Do I want this to own it or to use it?” If you are going to use it, scarcity doesn't make it any better.",
+  "When selling something, informing several genuine buyers at the same time is legitimate; but creating fake rivals or false urgency is deception.",
+  "If your family or friends oppose a relationship of yours, honestly consider that part of the intensity of your feelings may come from that opposition."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A social media account shares a health claim, saying, “This video will be banned soon; watch it now to learn the truth.” The claim would have seemed absurd to you before; now you're thinking, “Maybe it's true.”",
+   "soru": "According to the book, what is the most likely reason for this change?",
+   "secenekler": [
+    "The claim being based on new and strong evidence",
+    "The video being very professionally produced",
+    "The news of a ban increasing trust in the information",
+    "The account that shared it having a large number of followers"
+   ],
+   "aciklama": "UNC students moved toward the view of the speech that was to be banned without ever hearing it. Censorship, or a claim of censorship, can lead us to believe information without receiving it."
+  },
+  {
+   "durum": "A supplier calls you: “We're not telling anyone this, but according to our exclusive source there will be a raw-material shortage next month; stock up now.”",
+   "soru": "As someone who knows the beef experiment, what is the right response?",
+   "secenekler": [
+    "Place a large order immediately because it is exclusive information",
+    "Stop working with this supplier completely and immediately",
+    "Verify the information through an independent source and decide accordingly",
+    "Pass the information to your competitors and watch how they react"
+   ],
+   "aciklama": "In the experiment, “exclusive” scarcity information increased purchases sixfold. The information may be true, but its value should come from being verifiable, not from being “exclusive.”"
+  },
+  {
+   "durum": "For two years, employees at your company have had the right to work remotely on Fridays. Management is considering abolishing this right suddenly.",
+   "soru": "According to Davies's finding on new scarcity, what should management know?",
+   "secenekler": [
+    "There will be as little reaction as from employees who never had the right",
+    "Taking back a right that was granted can provoke a strong reaction",
+    "Most employees won't even notice the change",
+    "The reaction will come only from new hires"
+   ],
+   "aciklama": "According to the book, giving and then taking away is more dangerous than never giving; new scarcity produces stronger desire and reaction than constant scarcity."
+  },
+  {
+   "durum": "While you are undecided about a house, the real estate agent calls: “A doctor and his wife loved the house and are coming tomorrow to discuss terms. I wanted to call you first.”",
+   "soru": "According to the book, what is the healthiest approach?",
+   "secenekler": [
+    "Treat the rival as a possibility and decide based on the house's value",
+    "Put down a deposit immediately, without thinking, so as not to lose the house",
+    "Accuse the agent of lying and break off contact",
+    "Raise your offer to get ahead of the doctor and his wife"
+   ],
+   "aciklama": "The book describes the fabricated rival-buyer tactic (“goosing 'em off the fence”). The rival may or may not be real; the decision should rest on whether the house suits you."
+  },
+  {
+   "durum": "You are at an art auction. At the start you decided to pay at most 50,000 lira; now the bid has reached 70,000, and your hand is about to go up again.",
+   "soru": "According to the Poseidon auction and the book's defense, what should you do?",
+   "secenekler": [
+    "Keep bidding so as not to lose to the rival",
+    "Ask a friend to bid on your behalf",
+    "Double the bid at once to scare off the rival completely",
+    "Treat the excitement as an alarm and stop at your preset limit"
+   ],
+   "aciklama": "CBS's Wood kept bidding “like a guy who had lost his mind” and was relieved when he lost. Using arousal as a signal to stop and sticking to a preset limit is the best defense."
+  },
+  {
+   "durum": "You looked at a used-car ad. The seller gave you a 2:00 p.m. appointment; when you arrive, you see two other people have come at the same time. A sense of urgency starts building inside you.",
+   "soru": "According to the Richard example, what is the right two-stage approach?",
+   "secenekler": [
+    "Notice the urgency and calm down, then weigh the car's usefulness",
+    "As the first to arrive, accept the price at once and grab the car",
+    "Argue with the other buyers to settle the order",
+    "Make the seller a higher offer to knock out the rivals"
+   ],
+   "aciklama": "Scheduling everyone at the same time creates competition and scarcity. First make the emotional surge a signal to stop; then remember that you want the car to use, not to possess."
+  },
+  {
+   "durum": "Your teenage son hangs out with a group of friends you don't approve of. You notice that every time you forbid it, he becomes more attached to the group.",
+   "soru": "According to the book's findings on reactance, which step would be more constructive?",
+   "secenekler": [
+    "Toughen the bans and stop him from going out at all",
+    "Explain your concerns and set consistent limits together",
+    "Follow him everywhere without saying anything",
+    "Call the other kids' parents and complain"
+   ],
+   "aciklama": "In the Romeo and Juliet effect, commitment grew as interference grew. Consistent, reasoned limits reduce the sense that freedom is threatened."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the book, how do people usually react when information is banned?",
+   "secenekler": [
+    "They quickly forget the information",
+    "They want it more and view it more favorably",
+    "They feel deep suspicion toward the information",
+    "They consider the information completely unimportant"
+   ],
+   "aciklama": "The consistent result of the few studies: a ban increases desire and favorable attitudes."
+  },
+  {
+   "soru": "What happened when UNC students learned that a speech against coed dorms would be banned?",
+   "secenekler": [
+    "They protested in order to hear the speech",
+    "They lost all interest in the subject",
+    "They supported coed dorms much more than before",
+    "They moved toward the speech's view without hearing it"
+   ],
+   "aciklama": "Without ever hearing the speech, the students became more opposed to coed dorms."
+  },
+  {
+   "soru": "Why does Cialdini see the framers of the First Amendment as acting like “master social psychologists”?",
+   "secenekler": [
+    "Because they were very successful at persuading the public",
+    "Because they carefully censored political ideas one by one",
+    "Because they kept the press under strict control",
+    "Because by not restricting speech they reduced the risk of reactance"
+   ],
+   "aciklama": "In the author's view, not restricting free speech reduces the chance that new ideas will gain support through reactance."
+  },
+  {
+   "soru": "In the Purdue experiment, what did students who read the phrase “for adults only, restricted to those 21 years and over” think?",
+   "secenekler": [
+    "They didn't want to read the book at all",
+    "They thought the book was a poor-quality work",
+    "They wanted to read it more and thought they would like it",
+    "They found the restriction justified and stayed away from the book"
+   ],
+   "aciklama": "The restriction increased both the desire to read and the expectation of liking the book."
+  },
+  {
+   "soru": "In the Chicago jury study, what was the average award when the driver said he was insured?",
+   "secenekler": [
+    "$33,000",
+    "$46,000",
+    "$37,000",
+    "About $50,000"
+   ],
+   "aciklama": "Insured: $37,000; uninsured: $33,000; insured + the “disregard” instruction: $46,000."
+  },
+  {
+   "soru": "What happened when the judge ruled the insurance information inadmissible and asked the jury to disregard it?",
+   "secenekler": [
+    "The award fell to $33,000",
+    "The award rose to $46,000",
+    "The award did not change at all",
+    "The jury failed to reach a verdict and was dismissed"
+   ],
+   "aciklama": "The instruction had a boomerang effect; the juries used the banned information even more."
+  },
+  {
+   "soru": "According to Brock and Fromkin's commodity theory, which information is more persuasive?",
+   "secenekler": [
+    "The most recently dated information",
+    "The most detailed and lengthy information",
+    "Information that cannot be found elsewhere",
+    "Information from academic experts"
+   ],
+   "aciklama": "According to the scarcity principle, we find information more persuasive if we think we can't get it anywhere else."
+  },
+  {
+   "soru": "In the beef experiment, how much did customers buy who heard the scarcity news as “exclusive information”?",
+   "secenekler": [
+    "Twice as much as the standard group",
+    "About the same as the standard group",
+    "Six times as much as the standard group",
+    "Ten times as much as the standard group"
+   ],
+   "aciklama": "Scarcity information alone brought more than twice as many purchases; scarcity + exclusive information brought six times as many."
+  },
+  {
+   "soru": "In Worchel's cookie experiment, on which dimension was the scarce cookie NOT rated differently?",
+   "secenekler": [
+    "Desire to eat it in the future",
+    "Its taste",
+    "Its estimated price",
+    "Its attractiveness as a consumer item"
+   ],
+   "aciklama": "The scarce cookies were more desired and rated as more costly, but they were not rated as tasting better."
+  },
+  {
+   "soru": "According to the cookie experiment, which produced the most positive reaction?",
+   "secenekler": [
+    "The jar that dropped from ten to two",
+    "Seeing two cookies from the start",
+    "Keeping the jar of ten cookies",
+    "Seeing no cookies at all"
+   ],
+   "aciklama": "A drop from abundance to scarcity was decidedly more powerful than constant scarcity."
+  },
+  {
+   "soru": "According to James C. Davies, when are revolutions most likely to break out?",
+   "secenekler": [
+    "In periods of the deepest poverty",
+    "Just before changes of government",
+    "At the moment of fastest economic growth",
+    "In a sudden reversal following improvement"
+   ],
+   "aciklama": "Those who rebel are not the most downtrodden but those who have tasted a better life and begin to lose it."
+  },
+  {
+   "soru": "In Davies's analysis, what happened to black families' relative income in 1962?",
+   "secenekler": [
+    "It fell from 80 percent to 74",
+    "It dropped as low as 56 percent",
+    "It rose as high as 90 percent",
+    "It stayed exactly the same"
+   ],
+   "aciklama": "Income had risen from 56% to 80%; the 74% of 1962 was a long-term gain but a short-term decline."
+  },
+  {
+   "soru": "How does the book explain the failure of the 1991 Soviet coup within three days?",
+   "secenekler": [
+    "By the army's refusal to support the plotters",
+    "By the people's refusal to give up the freedoms they had gained",
+    "By direct Western military intervention",
+    "By disagreements among the coup leaders"
+   ],
+   "aciklama": "When the freedoms Gorbachev had granted were threatened, the people poured into the streets; freedoms once granted are not given up without a fight."
+  },
+  {
+   "soru": "According to the book, what are the children of parents who enforce discipline inconsistently generally like?",
+   "secenekler": [
+    "More rebellious",
+    "More compliant",
+    "More independent and calm",
+    "More shy and quiet"
+   ],
+   "aciklama": "Inconsistency creates an established right for the child; enforcing the rule then means taking that right away."
+  },
+  {
+   "soru": "Which cookies were rated most attractive in the cookie experiment?",
+   "secenekler": [
+    "Those reduced because of the researcher's mistake",
+    "Those reduced because of others' demand",
+    "Those that were few in number from the start",
+    "Those offered in abundance"
+   ],
+   "aciklama": "The cookies reduced because of social demand were the most attractive in the study: the effect of competition."
+  },
+  {
+   "soru": "What is the real estate agents' tactic of “goosing 'em off the fence”?",
+   "secenekler": [
+    "Telling an undecided buyer about a rival",
+    "Offering the buyer free renovations",
+    "Cutting the house's price suddenly and sharply",
+    "Taking the buyer to see other houses"
+   ],
+   "aciklama": "When fabricated, the rival buyer is usually described as a wealthy out-of-state investor or a physician and his wife moving into town."
+  },
+  {
+   "soru": "In stores, what corresponds to fishermen throwing loose bait (chum) to a school of fish?",
+   "secenekler": [
+    "Very cheap loss-leader items",
+    "Loyalty card programs",
+    "Free shipping promotions",
+    "Long-term installment sales"
+   ],
+   "aciklama": "Loss leaders draw a crowd; in the competitive frenzy, people go after everything."
+  },
+  {
+   "soru": "How much did Barry Diller pay for a single showing of “The Poseidon Adventure”?",
+   "secenekler": [
+    "$2 million",
+    "$2.8 million",
+    "$3.2 million",
+    "$3.3 million"
+   ],
+   "aciklama": "ABC paid $3.3 million; the previous record was $2 million for “Patton,” and a $1 million loss was expected."
+  },
+  {
+   "soru": "According to the book, what should we be wary of when losers talk like winners?",
+   "secenekler": [
+    "The winner's luck and fortune",
+    "Commentary and assessments in the media",
+    "The loser's insincere attitude",
+    "Open competition for a scarce resource"
+   ],
+   "aciklama": "In the Poseidon auction, the smiling man was the loser, Wood; the combination of scarcity and competition is dangerous."
+  },
+  {
+   "soru": "According to Cialdini, why may knowing about scarcity pressure not be enough on its own?",
+   "secenekler": [
+    "Because the tactics are carried out very secretly",
+    "Because people usually don't notice scarcity at all",
+    "Because arousal suppresses cognitive thinking",
+    "Because the law strongly protects salespeople"
+   ],
+   "aciklama": "Scarcity produces physical arousal; as arousal rises, the rational side retreats."
+  },
+  {
+   "soru": "How did Richard create competition among buyers arriving at the same time?",
+   "secenekler": [
+    "By quoting a different price to each buyer",
+    "By giving everyone the same appointment time",
+    "By making the car look better than in the ad",
+    "By showing buyers fake written offers"
+   ],
+   "aciklama": "If there were six people, they were all given a two o'clock appointment; when the second buyer arrived, the first one's calm assessment turned into a rush."
+  },
+  {
+   "soru": "In the second stage of Cialdini's two-stage defense, what question is asked?",
+   "secenekler": [
+    "To possess it or to use it?",
+    "Are other people buying this product too?",
+    "Is the salesperson trustworthy in this business?",
+    "Is there a cheaper one on the market?"
+   ],
+   "aciklama": "If we want it for its function, the product works the same whether scarce or plentiful: the scarce cookies did not taste any better."
+  },
+  {
+   "soru": "In the Blacksburg reader's report, what mainly increased the young woman's interest?",
+   "secenekler": [
+    "The man's wealth and status",
+    "Her friends' approval of the relationship",
+    "Her parents' objection to the age difference",
+    "The man buying her expensive gifts"
+   ],
+   "aciklama": "The more her parents got on her case, the more in love she became; thanks to the objection, the relationship lasted four months longer."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Reaction to censorship",
+   "arka": "We want banned information more and believe it more, even without receiving it."
+  },
+  {
+   "on": "The UNC speech ban",
+   "arka": "When an anti-coed-dorm speech was banned, students moved toward its view without hearing it."
+  },
+  {
+   "on": "The First Amendment (the author's interpretation)",
+   "arka": "Not restricting free speech prevents ideas from gaining support through reactance."
+  },
+  {
+   "on": "The Purdue book experiment",
+   "arka": "The phrase “restricted to those 21 years and over” increased the desire to read and the expectation of liking."
+  },
+  {
+   "on": "The Chicago jury study",
+   "arka": "Uninsured $33,000, insured $37,000, insured + “disregard” $46,000."
+  },
+  {
+   "on": "Commodity theory",
+   "arka": "Information that can't be obtained elsewhere is more persuasive (Brock and Fromkin)."
+  },
+  {
+   "on": "The beef experiment",
+   "arka": "Scarcity information: more than twice the purchases; scarcity + exclusive information: six times."
+  },
+  {
+   "on": "Worchel's cookie experiment",
+   "arka": "A cookie from the two-cookie jar was more desired and rated more attractive and costly."
+  },
+  {
+   "on": "New scarcity",
+   "arka": "A drop from abundance to scarcity produces stronger desire than constant scarcity."
+  },
+  {
+   "on": "Davies's theory of revolution",
+   "arka": "A short, sharp reversal after a period of improvement triggers rebellion."
+  },
+  {
+   "on": "Black family income (Davies)",
+   "arka": "56% → 80% → 74% in 1962; then Birmingham, Watts, Newark, Detroit."
+  },
+  {
+   "on": "The 1991 Soviet coup",
+   "arka": "When granted freedoms were threatened, the people repelled the coup in three days."
+  },
+  {
+   "on": "The inconsistent parent",
+   "arka": "Occasional permission creates an established right; inconsistent discipline is associated with rebellious children."
+  },
+  {
+   "on": "Social-demand cookies",
+   "arka": "Cookies reduced because of others' demand were rated most attractive: the effect of competition."
+  },
+  {
+   "on": "“Goosing 'em off the fence”",
+   "arka": "Telling an undecided buyer that there is a (often fabricated) rival buyer."
+  },
+  {
+   "on": "Chum and loss leaders",
+   "arka": "Like the fisherman's chum, a store's loss leader creates a competitive frenzy."
+  },
+  {
+   "on": "The Poseidon auction",
+   "arka": "ABC paid $3.3 million for a single showing; the losing CBS president was relieved."
+  },
+  {
+   "on": "Arousal under scarcity",
+   "arka": "The blood comes up, the focus narrows; “Logic goes right out the window” (Wood)."
+  },
+  {
+   "on": "The scarce-cookie lesson",
+   "arka": "The scarce cookies were more desired but not rated better-tasting: possessing ≠ experiencing."
+  },
+  {
+   "on": "Richard's tactic",
+   "arka": "The same appointment time for every buyer: artificial competition for a scarce resource."
+  },
+  {
+   "on": "The two-stage defense",
+   "arka": "1) Make the emotional surge a signal to stop. 2) Do I want it to possess it or to use it?"
+  },
+  {
+   "on": "The Blacksburg reader's report",
+   "arka": "Her parents' objection increased her interest; the relationship lasted four months longer."
+  }
+ ],
+ "gorsel_sorular": []
+}

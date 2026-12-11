@@ -1,0 +1,589 @@
+{
+ "id": "dk72",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Risk Policies",
+ "alt": "The cost of narrow framing and the mantra “you win a few, you lose a few”",
+ "ozet": "Making decisions one at a time and separately (narrow framing) systematically leads us to worse choices than considering them together (broad framing). With Samuelson’s coin-toss bet, Kahneman shows how loss aversion melts away in aggregated gambles; he advises investors to check their portfolios less often, and decision makers to adopt a risk policy rather than constructing a new preference every time.",
+ "dersler": [
+  {
+   "baslik": "Two concurrent decisions: a sure gain and a sure loss",
+   "metin": "The reader is asked to examine two decisions together and then choose. Decision (i): A) a sure gain of $240, or B) a 25% chance to gain $1,000 and a 75% chance to gain nothing. Decision (ii): C) a sure loss of $750, or D) a 75% chance to lose $1,000 and a 25% chance to lose nothing. “Sure gain” is attractive and “sure loss” aversive; this emotional evaluation is an automatic reaction of System 1, and it comes before the effortful and optional computation of the expected values (+$250 for B, −$750 for D). As with other moderate and high probabilities, people are risk averse in the domain of gains and risk seeking in the domain of losses. In Kahneman and Tversky’s original experiment, 73% of respondents chose A and D; only 3% chose the combination of B and C.",
+   "noktalar": [
+    "A: a sure +$240 / B: +$1,000 with 25% (expected +$250)",
+    "C: a sure −$750 / D: −$1,000 with 75% (expected −$750)",
+    "Risk aversion for gains, risk seeking for losses",
+    "73% chose A+D, only 3% B+C"
+   ]
+  },
+  {
+   "baslik": "The dominant option: AD versus BC",
+   "metin": "Even if you read the two problems together, there is one thing you did not do: compute the outcomes of the four combinations (A-C, A-D, B-C, B-D) and pick the best. Each preference is intuitively compelling on its own, and combining them is a laborious exercise that requires paper and pencil. Now look at the combined options: AD = a 25% chance to win $240 and a 75% chance to lose $760; BC = a 25% chance to win $250 and a 75% chance to lose $750. This choice is easy: BC clearly dominates AD, that is, it is better in every case. The dominant BC is the combination of the two options rejected in the first two problems and was the preference of only 3% in the original study; the inferior AD was the combination chosen by 73%. In other words, two separate preferences that feel intuitively right turn into a clearly bad package when viewed together.",
+   "noktalar": [
+    "No one computes the four combinations: it seems laborious and unnecessary",
+    "AD: 25% +$240, 75% −$760",
+    "BC: 25% +$250, 75% −$750 → BC is better in every case",
+    "The majority’s separate preferences led to the inferior combination"
+   ]
+  },
+  {
+   "baslik": "Narrow framing and broad framing",
+   "metin": "This example shows that the logical consistency of Human preferences is a hopeless mirage: every simple choice formulated in terms of gains and losses can be decomposed in countless ways into sub-choices that produce inconsistent preferences. It is also costly to be risk averse for gains and risk seeking for losses: on one side you pay a premium for a sure gain, on the other you pay a premium in expected value to avoid a sure loss; both payments come out of the same pocket. Kahneman names two ways of construing the decisions: narrow framing (treating two simple decisions separately) and broad framing (a single comprehensive decision with four options). When several decisions are to be considered together, broad framing is always superior, or at least not inferior. If five binary decisions are to be made at once, the broad frame is a single choice with 32 options; the sequence produced by narrow framing is one of these 32, and it is not very likely to be the best. A rational agent uses broad framing, but Humans are by nature narrow framers; because of our susceptibility to WYSIATI and our aversion to mental effort, we solve problems as they arise, even when told to consider them together.",
+   "noktalar": [
+    "Our limited mind cannot reach the ideal of consistency",
+    "Two separate premiums come out of the same pocket",
+    "Narrow framing: decisions one by one; broad framing: all at once",
+    "5 binary decisions = a single choice with 32 options",
+    "Humans are by nature narrow framers"
+   ]
+  },
+  {
+   "baslik": "Samuelson’s problem: not one bet but a hundred",
+   "metin": "The great economist Paul Samuelson offered a friend a coin-toss bet in which he could lose $100 or win $200. His friend replied, “I won’t bet because I would feel the $100 loss more than the $200 gain. But I’ll take you on if you promise to let me make 100 such bets.” Unless you are a decision theorist, you probably also feel that playing a very favorable but risky gamble many times reduces the subjective risk. Samuelson analyzed this answer and proved that under some very specific conditions, a utility maximizer who rejects a single bet should also reject the offer of many. Matthew Rabin and Richard Thaler pointed out that the package of a hundred bets has an expected return of $5,000, with only a 1/2,300 chance of losing any money and a 1/62,000 chance of losing more than $1,000. In their view, if utility theory can be consistent with such a foolish preference under any circumstances, then something is wrong with it as a model of rational choice; Samuelson’s very willingness to consider that rejecting the package might be rational shows the powerful hold of the rational model on minds.",
+   "noktalar": [
+    "The bet: −$100 / +$200 on a coin toss",
+    "The friend: no to one bet, yes to 100",
+    "The expected return of 100 bets is $5,000",
+    "Chance of losing money 1/2,300; of losing more than $1,000, 1/62,000"
+   ]
+  },
+  {
+   "baslik": "Sam’s table: when losses are weighted twice",
+   "metin": "Let us call Samuelson’s friend Sam and assume a simple value function: because Sam is loss averse, he rewrites the bet by multiplying each loss by 2, and then computes the expected value. For a single toss, the bet’s expected value is $50, but once the losses are doubled (50% −200, 50% +200), its value is zero; a single toss is worth nothing to Sam. With two tosses, the chance of losing drops to 25%: the extreme outcomes (−200 and +400) are equally likely and cancel out when the loss is weighted twice, but the intermediate outcome (one loss, one gain) is positive. Two bets that are individually worth zero are worth $50 to Sam when bundled; this is the cost of narrow framing and the magic of aggregating gambles. With three tosses, the third toss, worthless on its own, adds $62.50 to the package (value 112.5 with losses doubled). With five bets, the expected value is $250, the probability of losing anything is 18.75%, and Sam’s cash equivalent is $203.125. The key point: Sam’s loss aversion never changes; but aggregation rapidly lowers the probability of losing, and the effect of loss aversion on his preference diminishes.",
+   "noktalar": [
+    "One toss: expected 50, value 0 with losses ×2",
+    "Two tosses: expected 100, 50 with losses ×2",
+    "Three tosses: expected 150, 112.5 with losses ×2 (+62.50)",
+    "Five tosses: expected $250, probability of loss 18.75%, cash equivalent $203.125",
+    "Loss aversion stays the same; its effect melts away with aggregation"
+   ]
+  },
+  {
+   "baslik": "Are you on your deathbed? The mantra and its three conditions",
+   "metin": "Kahneman prepares a sermon for Sam, who rejects a single favorable gamble, and for the reader who shares his feeling: I sympathize with your aversion to losing any gamble, but it is costing you a lot of money. Are you on your deathbed? Is this the last small favorable gamble you will ever consider? You may never be offered exactly this bet again, but you will have many opportunities to consider attractive gambles with stakes that are small relative to your wealth. You will do yourself a large financial favor if you see each of them as part of a bundle of small gambles and repeat the mantra “you win a few, you lose a few.” The main purpose of the mantra is to control your emotional response when you lose. It has three conditions: the gambles must be genuinely independent of each other (multiple investments in the same industry can all go bad together); the possible loss must not make you worry about your total wealth (watch out if you would take the loss as bad news about your economic future); and it should not be applied to long shots, where the probability of winning each bet is very small.",
+   "noktalar": [
+    "Mantra: you win a few, you lose a few",
+    "Purpose: controlling the emotional response at the moment of loss",
+    "Condition 1: the bets must be genuinely independent (not the same industry)",
+    "Condition 2: the loss must not be big enough to worry about total wealth",
+    "Condition 3: it does not apply to long shots"
+   ]
+  },
+  {
+   "baslik": "Think like a trader",
+   "metin": "This advice is not impossible to follow: experienced traders in financial markets live by it every day, shielding themselves from the pain of losses through broad framing. It is known that experimental subjects could be almost cured of their loss aversion in a particular context by inducing them to “think like a trader,” just as experienced baseball card traders are less susceptible to the endowment effect than novices. In one experiment, students accepted or rejected gambles in which they could lose. In the narrow-framing condition they were told to “make each decision as if it were the only one” and to accept their emotions. The broad-framing instructions included the phrases “imagine yourself as a trader,” “you do this all the time,” and “treat it as one of many monetary decisions, which will sum together to produce a ‘portfolio.’” The emotional response to gains and losses was measured by physiological indices, such as changes in the electrical conductance of the skin that are also used in lie detection. As expected, broad framing blunted the emotional reaction to losses and increased the willingness to take risks.",
+   "noktalar": [
+    "Experienced traders shield themselves from the pain of losses through broad framing",
+    "Narrow instruction: make each decision as if it were the only one",
+    "Broad instruction: be a trader, you do this all the time, think of a portfolio",
+    "Skin conductance measure: broad framing blunted the response to losses",
+    "Result: greater willingness to take risks"
+   ]
+  },
+  {
+   "baslik": "Check your portfolio less often",
+   "metin": "The combination of loss aversion and narrow framing is a costly curse. Individual investors can avoid this curse by checking how their investments are doing less often; they get the emotional benefits of broad framing and also save time and agony. Closely following daily fluctuations is a losing proposition, because the pain of frequent small losses exceeds the pleasure of equally frequent small gains. According to Kahneman, once a quarter is enough, and may be more than enough for individual investors. Deliberately avoiding exposure to short-term outcomes improves both the emotional quality of life and the quality of decisions and outcomes; the typical short-term reaction to bad news is increased loss aversion. Investors who receive aggregated feedback get bad news much less often, are less risk averse, and are likely to end up richer. If you don’t know how every stock is doing every day (or every week or month), you are also less prone to useless churning of your portfolio; a commitment not to change one’s position for several periods (“locking in” an investment) also improves financial performance.",
+   "noktalar": [
+    "The pain of small losses exceeds the pleasure of equally frequent small gains",
+    "Once a quarter is enough, perhaps more than enough",
+    "Short-term reaction to bad news: more loss aversion",
+    "Those with aggregated feedback are less risk averse and end up richer",
+    "Locking a position in for several periods improves performance"
+   ]
+  },
+  {
+   "baslik": "A risk policy: don’t construct a new preference every time",
+   "metin": "Decision makers prone to narrow framing construct a new preference every time they face a risky choice. They would do better with a risk policy they routinely apply whenever a relevant problem arises. Familiar examples: “always take the highest possible deductible when purchasing insurance” and “never buy extended warranties.” A risk policy is a broad frame. In the insurance examples, you expect the occasional loss of the entire deductible, or the occasional failure of an uninsured product. The real issue is being able to reduce or eliminate the pain of the occasional loss by thinking that the policy that left you exposed to it will almost certainly be profitable in the long run. Kahneman likens a risk policy that aggregates decisions to the outside view of planning problems: the outside view shifts the focus from the specifics of the current situation to the statistics of outcomes in similar situations; a risk policy likewise embeds a particular risky choice in a set of similar choices.",
+   "noktalar": [
+    "Risk policy = a broad frame applied routinely",
+    "Example: always the highest deductible",
+    "Example: never an extended warranty",
+    "Occasional losses are expected; the policy pays off in the long run",
+    "The outside view is a broad frame for plans, the risk policy for risky choices"
+   ]
+  },
+  {
+   "baslik": "Two biases balance each other: optimism and loss aversion",
+   "metin": "The outside view and the risk policy are remedies against two different biases: the exaggerated optimism of the planning fallacy and the exaggerated caution produced by loss aversion. These two biases work in opposite directions. Exaggerated optimism protects individuals and organizations from the paralyzing effects of loss aversion; loss aversion protects them from the follies of overconfident optimism. The upshot is rather comfortable for the decision maker: optimists believe their decisions are more prudent than they really are, and loss-averse decision makers correctly reject marginal propositions they might otherwise accept. Of course, there is no guarantee that the biases cancel out in every situation. According to Kahneman, an organization that could eliminate both excessive optimism and excessive loss aversion should do so; the goal should be the combination of the outside view with a risk policy.",
+   "noktalar": [
+    "Outside view → a remedy for the planning fallacy (excessive optimism)",
+    "Risk policy → a remedy for loss aversion (excessive caution)",
+    "The two biases work in opposite directions and partly balance",
+    "Balance is not guaranteed: the goal is to remove both"
+   ]
+  },
+  {
+   "baslik": "Thaler, the 25 division managers and the CEO",
+   "metin": "Richard Thaler tells of a discussion about decision making he had with the top managers of the 25 divisions of a large company. He asked them to consider a risky option in which, with equal probabilities, they could lose a large amount of the capital they controlled or earn double that amount. None of the executives was willing to take such a dangerous gamble. Thaler then turned to the CEO, who was also present, and asked for his opinion. Without hesitation, the CEO answered, “I would like all of them to accept their risks.” In the context of that conversation, it was natural for the CEO to adopt a broad frame encompassing all 25 bets; like Sam facing 100 coin tosses, he could count on statistical aggregation to reduce the overall risk. The book’s “Speaking of” line sums this up: each of the executives is loss averse in his or her own domain; that is natural, but the result is that the organization is not taking enough risk.",
+   "noktalar": [
+    "The offer: with equal probability, a large loss or double the gain",
+    "None of the 25 executives accepted",
+    "CEO: I would like all of them to accept the risk",
+    "The CEO looks from a broad frame: 25 bets together",
+    "Individual loss aversion → the organization takes too little risk"
+   ]
+  }
+ ],
+ "puf": [
+  "If you are making several risky decisions in the same period (e.g., several investments, several offers), put them into a single table and look at their combined outcomes.",
+  "When you are about to reject a small, favorable risk, ask yourself: “Am I on my deathbed; is this the last chance?”",
+  "When you suffer a loss, remember the mantra “you win a few, you lose a few”; the aim is to manage your emotional response.",
+  "Use the mantra only for independent bets; several positions in the same industry are a single bet that can go bad all at once.",
+  "If the loss would count as serious bad news for your economic future, the mantra does not work; use it for bets that are small relative to your wealth.",
+  "With long shots where the chance of winning is very small each time (lotteries, series of deep out-of-the-money options), do not rely on the logic of “I’ll win once it adds up.”",
+  "Review your portfolio once a quarter, not daily; opening the price screen often feeds loss aversion.",
+  "Set a lock-in commitment for your positions in advance, such as “I won’t change this for a given period”; unnecessary trading (churning) decreases.",
+  "Set yourself a written risk policy, e.g., “the highest deductible on insurance,” “no extended warranties.”",
+  "When the policy leaves you exposed to an individual loss, ease the pain by remembering the policy’s long-term profitability.",
+  "Use the outside view (statistics of similar projects) for plans and a risk policy for risky choices; the goal is the combination of the two.",
+  "If you manage a team, remember that each division being overly cautious in its own domain can add up to the organization taking too little risk.",
+  "When making a single decision, thinking “I do this all the time, this is part of a portfolio” blunts the emotional response to losses."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A portfolio manager watches the real-time profit and loss of every position from the morning open to the close; on every day he sees red numbers, he cuts his positions.",
+   "soru": "According to the book, what is the most appropriate advice for this manager?",
+   "secenekler": [
+    "Check more often and cut losing positions earlier",
+    "Check less often and lock in positions for several periods",
+    "Keep a separate, detailed emotional account for each position",
+    "Watch only the losing positions and forget the winning ones entirely"
+   ],
+   "aciklama": "Frequent monitoring increases loss aversion, because the pain of small losses exceeds the pleasure of small gains. Aggregated feedback and a commitment to lock in positions improve performance."
+  },
+  {
+   "durum": "You work at a venture capital fund. In front of you are 20 startup opportunities, each small relative to your wealth, independent of one another, and with positive expected value. Evaluating each one individually, the chance of losing frightens you.",
+   "soru": "According to Kahneman’s advice, how should you look at them?",
+   "secenekler": [
+    "Treat each opportunity as a single decision and choose only those that look certain",
+    "Reject the riskiest opportunity and weigh the rest one by one, separately",
+    "See them all as a bundle and say, “I’ll win a few, I’ll lose a few”",
+    "Remove every opportunity that carries a chance of loss from the list at the outset"
+   ],
+   "aciklama": "When independent, small and favorable gambles are viewed as a bundle, the probability of losing falls rapidly; the mantra helps manage the emotion at the moment of loss."
+  },
+  {
+   "durum": "Relying on the mantra, an investor opens a small position in each of five similar bank stocks and says, “I’ll win a few and lose a few anyway.”",
+   "soru": "According to the book, what is the problem with this reasoning?",
+   "secenekler": [
+    "The positions are not independent; the same industry can go bad together",
+    "Five positions are too many for the mantra to work properly",
+    "The mantra is a rule that applies only to gambles in the domain of losses",
+    "Because bank stocks count as long shots, the mantra does not work at all"
+   ],
+   "aciklama": "The first condition of the mantra is that the bets be genuinely independent; multiple investments in the same industry can all go bad together."
+  },
+  {
+   "durum": "You are buying a new refrigerator. At the checkout, the salesperson offers a three-year extended warranty and says, “You’ll really regret it if it breaks down.”",
+   "soru": "According to the risk policy approach, what is the most consistent stance?",
+   "secenekler": [
+    "Take the warranty if the product is expensive, refuse it if it is cheap",
+    "Decide according to the feeling of regret and intuition of the moment",
+    "Consider how vivid the salesperson’s breakdown story is",
+    "Apply the rule you set in advance: “I don’t buy extended warranties”"
+   ],
+   "aciklama": "A risk policy is a broad frame applied routinely instead of constructing a new preference every time; even if a product occasionally breaks down, the policy is profitable in the long run."
+  },
+  {
+   "durum": "A holding company’s CEO notices that the general manager of each of its 12 subsidiaries systematically rejects risky projects with positive expected value.",
+   "soru": "According to the book, what is the most accurate interpretation of the situation?",
+   "secenekler": [
+    "The general managers are overly optimistic; they exaggerate the projects’ returns",
+    "Each manager is loss averse in his own domain; the organization takes too little risk",
+    "The projects’ expected value must actually be negative; the calculation is wrong",
+    "The managers are completely right, because the organization already takes too much risk"
+   ],
+   "aciklama": "As in Thaler’s example of the 25 division managers: each executive is loss averse in his own domain, while the CEO, looking from a broad frame, wants all the risks to be taken."
+  },
+  {
+   "durum": "A friend refuses a single coin-toss bet of “lose $100 or win $200,” but says, “I’m in if we play it 100 times.”",
+   "soru": "According to Rabin and Thaler’s calculation, what is true of the 100-bet package?",
+   "secenekler": [
+    "Its expected return is 500, and the chance of losing is about 10%",
+    "Its expected return is 5,000, and the chance of losing is about 1/2,300",
+    "Its expected return is 20,000, and the chance of losing is about 1/62",
+    "Its expected return is zero, but its variance stays very low"
+   ],
+   "aciklama": "The book’s figures, in dollars: an expected return of $5,000, a 1/2,300 chance of losing any money, and a 1/62,000 chance of losing more than $1,000."
+  },
+  {
+   "durum": "After suffering her first big trading loss, a teammate weighs every new trade on its own, asking “what if this one loses too?”, and cannot open any position.",
+   "soru": "Which of the book’s “Speaking of” lines could be said to her?",
+   "secenekler": [
+    "“Make each decision as if it were the only one and accept your emotions.”",
+    "“Don’t open a new position before closing the loss; close the account first.”",
+    "“Think like a trader! You win a few, you lose a few.”",
+    "“Weighting losses twice is completely rational behavior.”"
+   ],
+   "aciklama": "“Tell her to think like a trader! You win a few, you lose a few.” Broad framing blunts the emotional reaction to losses and increases the willingness to take risks."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In decision (i), what is the expected value of option B (a 25% chance of $1,000)?",
+   "secenekler": [
+    "$240",
+    "$250",
+    "$750",
+    "$1,000 (sure)"
+   ],
+   "aciklama": "0.25 × 1,000 = $250; the sure option A is $240."
+  },
+  {
+   "soru": "In the original experiment, what percentage of respondents chose the combination of A and D?",
+   "secenekler": [
+    "3%",
+    "27%",
+    "50.5%",
+    "73%"
+   ],
+   "aciklama": "73% chose A and D; only 3% chose B and C."
+  },
+  {
+   "soru": "How is the combined option AD defined?",
+   "secenekler": [
+    "A 25% chance to gain $240, a 75% chance to lose $760",
+    "A 25% chance to gain $250, a 75% chance to lose $750",
+    "A 75% chance to gain $240, a 25% chance to lose $760",
+    "A 50% chance to gain $240, a 50% chance to lose $1,000"
+   ],
+   "aciklama": "The combination of A (a sure +240) and D (−1,000 with 75%): +240 with 25% probability, −760 with 75% probability."
+  },
+  {
+   "soru": "What does the statement “BC dominates AD” mean?",
+   "secenekler": [
+    "That BC’s expected value is exactly zero",
+    "That BC’s risk is higher than AD’s",
+    "That BC gives a better outcome in every possible case",
+    "That those who chose BC were the majority in the experiment"
+   ],
+   "aciklama": "Dominance is one option being unequivocally better than the other: in BC the gain is $10 higher and the loss $10 lower."
+  },
+  {
+   "soru": "According to Kahneman, why is it costly to be risk averse for gains and risk seeking for losses?",
+   "secenekler": [
+    "Because both attitudes increase expected value",
+    "Because it eliminates a tax advantage",
+    "Because it prevents paying a premium in the domain of losses",
+    "Because two separate premiums come out of the same pocket"
+   ],
+   "aciklama": "You pay a premium in expected value both for a sure gain and to avoid a sure loss; when the two problems come together, these attitudes are not optimal."
+  },
+  {
+   "soru": "Five binary decisions to be made at the same time become a single choice with how many options under broad framing?",
+   "secenekler": [
+    "10",
+    "25",
+    "32",
+    "128"
+   ],
+   "aciklama": "2⁵ = 32; the sequence produced by narrow framing is only one of these 32 options."
+  },
+  {
+   "soru": "According to the book, why are people prone to narrow framing?",
+   "secenekler": [
+    "Because of susceptibility to WYSIATI and aversion to mental effort",
+    "Because broad framing always gives worse results",
+    "Because people who study economics learn narrow framing",
+    "Because decisions usually come one at a time"
+   ],
+   "aciklama": "Because of the WYSIATI tendency (what you see is all there is) and our reluctance to make mental effort, we solve problems as they arise."
+  },
+  {
+   "soru": "What bet did Samuelson offer his friend?",
+   "secenekler": [
+    "Lose $200 or win $100 on a coin toss",
+    "Lose $100 or win $200 on a coin toss",
+    "Lose $100 or win $300 on a roll of a die",
+    "A chance to lose $50 or win $500 at roulette"
+   ],
+   "aciklama": "−$100 / +$200 on a coin toss; the friend refused a single bet but agreed to 100 bets."
+  },
+  {
+   "soru": "According to Rabin and Thaler, what is the chance that the 100-bet package loses more than $1,000?",
+   "secenekler": [
+    "1/2,300",
+    "1/6,200",
+    "1/230,000",
+    "1/62,000"
+   ],
+   "aciklama": "The chance of losing any money is 1/2,300; the chance of losing more than $1,000 is 1/62,000."
+  },
+  {
+   "soru": "When Sam multiplies losses by 2, what is the value of the single-toss bet?",
+   "secenekler": [
+    "0",
+    "25",
+    "50",
+    "−50"
+   ],
+   "aciklama": "50% × (−200) + 50% × 200 = 0; the bet’s true expected value is 50."
+  },
+  {
+   "soru": "With two tosses, what is the package worth to Sam (losses doubled)?",
+   "secenekler": [
+    "$0",
+    "$25",
+    "$50",
+    "$100"
+   ],
+   "aciklama": "25% × (−400) + 50% × 100 + 25% × 400 = $50; two bets that are worthless separately are worth $50 together."
+  },
+  {
+   "soru": "How much value does the third toss add to the package, although it is worthless on its own?",
+   "secenekler": [
+    "$12.50",
+    "$50.00",
+    "$62.50",
+    "$112.50"
+   ],
+   "aciklama": "The value rises from 50 with two tosses to 112.5 with three: +$62.50."
+  },
+  {
+   "soru": "According to the book, with five bets, what is Sam’s probability of losing anything?",
+   "secenekler": [
+    "6.25%",
+    "12.5%",
+    "18.75%",
+    "31.25%"
+   ],
+   "aciklama": "With five bets, the expected value is $250, the probability of losing is 18.75%, and the cash equivalent is $203.125."
+  },
+  {
+   "soru": "According to Kahneman, what is the main purpose of the mantra “you win a few, you lose a few”?",
+   "secenekler": [
+    "To directly increase the bet’s expected value",
+    "To control the emotional response when you lose",
+    "To make long shots more attractive and accessible",
+    "To treat losses advantageously for tax purposes"
+   ],
+   "aciklama": "The mantra’s main function is to control the emotional response at the moment of loss."
+  },
+  {
+   "soru": "Which of the following is NOT one of the mantra’s three conditions in the book?",
+   "secenekler": [
+    "The bets must be genuinely independent of each other",
+    "The possible loss must not cause worry about total wealth",
+    "Each of the bets must be chosen from the same industry",
+    "It must not be applied to bets with a very small chance of winning"
+   ],
+   "aciklama": "On the contrary, investments in the same industry are not independent, because they can all go bad together."
+  },
+  {
+   "soru": "In the “think like a trader” experiment, how was the emotional response measured?",
+   "secenekler": [
+    "By self-report through a detailed questionnaire",
+    "By tracking eye movements and pupil size",
+    "By measuring amygdala activity with a brain scan",
+    "With physiological measures such as skin conductance"
+   ],
+   "aciklama": "Physiological measures were used, such as the changes in skin conductance that are also used in lie detection."
+  },
+  {
+   "soru": "What was observed in subjects who received the broad-framing instruction?",
+   "secenekler": [
+    "The response to losses was blunted and the willingness to take risks increased",
+    "The response to losses increased and the willingness to take risks decreased",
+    "The response to gains was blunted and the response to losses did not change",
+    "No physiological difference was observed"
+   ],
+   "aciklama": "Broad framing blunted the emotional reaction to losses and increased the willingness to take risks."
+  },
+  {
+   "soru": "How often does Kahneman consider it enough for individual investors to check their portfolios?",
+   "secenekler": [
+    "Every day at the close",
+    "Every weekend",
+    "Once a quarter",
+    "Once a year, only in December"
+   ],
+   "aciklama": "Once a quarter is enough, and may be more than enough for individual investors."
+  },
+  {
+   "soru": "Why is following daily fluctuations a losing proposition?",
+   "secenekler": [
+    "Because transaction costs are recalculated every day and deducted from the portfolio",
+    "Because the pain of small losses exceeds the pleasure of equally frequent gains",
+    "Because daily price movements are always downward in the long run",
+    "Because gains come much less often and are smaller than losses"
+   ],
+   "aciklama": "The pain of frequent small losses is greater than the pleasure of equally frequent small gains; bad news increases loss aversion."
+  },
+  {
+   "soru": "Which of the following is one of the risk policy examples given in the book?",
+   "secenekler": [
+    "Always buying insurance with the lowest deductible",
+    "Buying extended warranties for expensive products",
+    "Never selling a losing stock",
+    "Never buying extended warranties"
+   ],
+   "aciklama": "The book’s examples: always the highest deductible on insurance, and never buying extended warranties."
+  },
+  {
+   "soru": "Kahneman likens a risk policy to which concept?",
+   "secenekler": [
+    "The outside view",
+    "The endowment effect",
+    "Anchoring",
+    "Hindsight bias"
+   ],
+   "aciklama": "The outside view is a broad frame for plans; a risk policy is a broad frame for risky choices."
+  },
+  {
+   "soru": "According to the book, what is the relationship between exaggerated optimism and loss aversion?",
+   "secenekler": [
+    "They work in the same direction and reinforce each other",
+    "They work in opposite directions and partly balance each other",
+    "When one disappears, the other also disappears on its own",
+    "Both are seen only in individuals, not in organizations"
+   ],
+   "aciklama": "Optimism protects against the paralyzing effect of loss aversion, and loss aversion against the follies of overconfidence; but the balance is not guaranteed."
+  },
+  {
+   "soru": "In Thaler’s story, what was the CEO’s answer?",
+   "secenekler": [
+    "“I wouldn’t want any of them to take this risk.”",
+    "“Only the most successful divisions should accept it.”",
+    "“I would like all of them to accept their risks.”",
+    "“Let’s try it first in a pilot division and see.”"
+   ],
+   "aciklama": "Because the CEO looked from a broad frame that saw the 25 bets together, he could count on statistical aggregation."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Decisions (i) and (ii)",
+   "arka": "A: a sure +$240 / B: 25% +$1,000. C: a sure −$750 / D: 75% −$1,000. The majority choose A and D (73%); B+C only 3%."
+  },
+  {
+   "on": "AD and BC",
+   "arka": "AD: 25% +$240, 75% −$760. BC: 25% +$250, 75% −$750. BC dominates; yet in separate decisions the majority end up with AD."
+  },
+  {
+   "on": "Dominance",
+   "arka": "One option being unequivocally better than another, in every case."
+  },
+  {
+   "on": "Narrow framing",
+   "arka": "Treating decisions that should be considered together one at a time and separately."
+  },
+  {
+   "on": "Broad framing",
+   "arka": "Treating decisions as a single comprehensive choice; when there are several decisions, always superior or at least equal."
+  },
+  {
+   "on": "5 binary decisions",
+   "arka": "A single choice with 32 options under broad framing; the result of narrow framing is one of these 32 and is not very likely to be the best."
+  },
+  {
+   "on": "Samuelson’s bet",
+   "arka": "−$100 / +$200 on a coin toss. His friend: no to one bet, yes to 100."
+  },
+  {
+   "on": "Rabin and Thaler’s calculation",
+   "arka": "100 bets: expected return $5,000, chance of losing money 1/2,300, chance of losing more than $1,000 1/62,000."
+  },
+  {
+   "on": "Sam: one toss",
+   "arka": "Expected value 50; value 0 with losses ×2."
+  },
+  {
+   "on": "Sam: two tosses",
+   "arka": "Probability of loss 25%; expected value 100, $50 with losses ×2."
+  },
+  {
+   "on": "Sam: three tosses",
+   "arka": "Expected 150; 112.5 with losses ×2. The third toss adds $62.50 to the package."
+  },
+  {
+   "on": "Sam: five tosses",
+   "arka": "Expected value $250, probability of losing 18.75%, cash equivalent $203.125."
+  },
+  {
+   "on": "The mantra",
+   "arka": "“You win a few, you lose a few” — to control the emotional response at the moment of loss."
+  },
+  {
+   "on": "The mantra’s three conditions",
+   "arka": "1) The bets are genuinely independent; 2) the loss is small enough not to worry you about your total wealth; 3) it does not apply to long shots."
+  },
+  {
+   "on": "The deathbed question",
+   "arka": "“Are you on your deathbed? Is this the last offer of a small favorable gamble that you will ever consider?”"
+  },
+  {
+   "on": "The think-like-a-trader experiment",
+   "arka": "The broad-framing instruction (be a trader, you do this all the time, think of a portfolio) blunted the loss response measured by skin conductance and increased risk taking."
+  },
+  {
+   "on": "How often to check a portfolio",
+   "arka": "Once a quarter is enough; frequent checking increases loss aversion, through the pain of small losses, and unnecessary trading (churning)."
+  },
+  {
+   "on": "Locking in a position",
+   "arka": "A commitment not to change one’s position for several periods improves financial performance."
+  },
+  {
+   "on": "Risk policy",
+   "arka": "A broad frame applied routinely to every relevant problem. Examples: the highest deductible; never an extended warranty."
+  },
+  {
+   "on": "The outside view and the risk policy",
+   "arka": "The outside view is a remedy for excessive optimism (the planning fallacy), the risk policy for excessive caution (loss aversion); the goal is to combine the two."
+  },
+  {
+   "on": "Thaler’s 25 division managers",
+   "arka": "None accepted the gamble of a large loss or double gain with equal probability; the CEO wanted all of them to accept."
+  },
+  {
+   "on": "Speaking of: the portfolio",
+   "arka": "“I decided to evaluate my portfolio only once a quarter. I am too loss averse to make sensible decisions in the face of daily price fluctuations.”"
+  },
+  {
+   "on": "Speaking of: the warranty",
+   "arka": "“They never buy extended warranties. That’s their risk policy.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "In the second row of the table, Sam rewrites the single-toss bet by doubling each loss (50% −200; 50% +200). What is the expected value of this row?",
+   "secenekler": [
+    "0",
+    "50",
+    "100",
+    "−50"
+   ],
+   "aciklama": "0.5 × (−200) + 0.5 × 200 = 0. Although the bet’s true expected value is 50, a single toss is worthless to Sam."
+  },
+  {
+   "soru": "In the table’s two-toss distribution (25% −400; 50% +100; 25% +400), losses are weighted twice. What is the expected value of this row?",
+   "secenekler": [
+    "0",
+    "25",
+    "100",
+    "50"
+   ],
+   "aciklama": "−100 + 50 + 100 = 50. Two bets worth zero separately are worth 50 to Sam when combined."
+  },
+  {
+   "soru": "What is the expected value for the last row of the table (three tosses, losses doubled)?",
+   "secenekler": [
+    "75",
+    "112.5",
+    "150",
+    "56.25"
+   ],
+   "aciklama": "0.125 × (−600) + 0.375 × 0 + 0.375 × 300 + 0.125 × 600 = −75 + 112.5 + 75 = 112.5."
+  },
+  {
+   "soru": "What idea does the table show as a whole?",
+   "secenekler": [
+    "Sam’s loss aversion decreases as the number of tosses increases",
+    "The probability of losing rises as the number of tosses increases",
+    "With a constant loss coefficient, aggregation increases the package’s value",
+    "Doubling losses does not change the expected value at all"
+   ],
+   "aciklama": "Sam’s loss coefficient is always 2; what changes is that aggregation lowers the probability of losing and the package’s value increases."
+  }
+ ]
+}

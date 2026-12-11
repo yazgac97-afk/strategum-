@@ -1,0 +1,555 @@
+{
+ "id": "dk06",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Bilişsel Rahatlık",
+ "alt": "Rahat–zorlanmış göstergesi, tanıdıklık ve hakikat yanılsamaları, ikna edici mesaj, salt maruz kalma, ruh hali ve sezgi",
+ "ozet": "Sistem 1'in gösterge panelindeki kadranlardan biri bilişsel rahatlıktır: “rahat” ile “zorlanmış” arasında gidip gelir. Bu modülde rahatlığın nedenlerini ve sonuçlarını, tanıdıklık ve hakikat yanılsamalarını, kitabın ikna edici mesaj yazma önerilerini, kötü fontun düşünmeyi nasıl iyileştirdiğini, salt maruz kalma etkisini ve ruh halinin sezgiyle ilişkisini öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Kokpit göstergeleri: rahat mı, zorlanmış mı?",
+   "metin": "Bilinçliyken, hatta belki bilinçsizken bile, beyninde bazı temel soruların cevaplarını sürdüren ve güncelleyen çok sayıda hesaplama yürür: Yeni bir şey oluyor mu? Bir tehdit var mı? İşler yolunda mı? Dikkatimi başka yere çevirmeli miyim? Bu görev için daha fazla çaba gerekiyor mu? Bunu her biri temel bir değişkenin anlık değerini gösteren kadranlardan oluşan bir kokpit gibi düşünebilirsin. Değerlendirmeleri Sistem 1 otomatik olarak yapar ve işlevlerinden biri Sistem 2'den ek çaba gerekip gerekmediğine karar vermektir. Kadranlardan biri bilişsel rahatlığı (cognitive ease) ölçer ve aralığı “rahat” ile “zorlanmış” arasındadır. Rahat, işlerin yolunda olduğunun işaretidir: tehdit yok, büyük haber yok, dikkati yönlendirmeye ya da çaba seferber etmeye gerek yok. Zorlanmış ise bir sorun olduğunu ve Sistem 2'nin daha çok seferber edilmesi gerekeceğini gösterir. Bilişsel zorlanmayı hem o anki çaba düzeyi hem de karşılanmamış talepler etkiler. Şaşırtıcı olan, tek bir bilişsel rahatlık kadranının geniş ve çeşitli bir girdi-çıktı ağına bağlı olmasıdır. Kitaptaki Şekil 5'e göre açık bir fontla basılmış, tekrarlanmış ya da hazırlanmış bir cümle bilişsel rahatlıkla akıcı biçimde işlenir. İyi bir ruh halindeyken bir konuşmacıyı dinlemek, hatta “gülümsemek” için ağzına çapraz bir kalem sıkıştırmak da rahatlık yaratır. Tersine kötü bir fontla, soluk renklerle ya da karmaşık bir dille yazılmış talimatları okurken, kötü bir ruh halindeyken, hatta kaşlarını çatarken bilişsel zorlanma yaşarsın.",
+   "noktalar": [
+    "Sistem 1 sürekli temel soruları izler: yeni bir şey var mı, tehdit var mı, işler yolunda mı?",
+    "Bilişsel rahatlık kadranı: rahat ↔ zorlanmış",
+    "Rahat = her şey yolunda; zorlanmış = Sistem 2'yi seferber et",
+    "Rahatlık nedenleri: tekrarlanmış deneyim, net görüntü, hazırlanmış fikir, iyi ruh hali",
+    "Zorlanma nedenleri: kötü font, soluk renk, karmaşık dil, kötü ruh hali, kaş çatmak"
+   ]
+  },
+  {
+   "baslik": "Nedenler birbirinin yerine geçer: rahatken ve zorlanırken",
+   "metin": "Rahatlığın ya da zorlanmanın farklı nedenlerinin etkileri birbirinin yerine geçebilir. Bilişsel rahatlık hâlindeyken muhtemelen iyi bir ruh halindesin; gördüğünü seversin, duyduğuna inanırsın, sezgilerine güvenirsin ve içinde bulunduğun durumu rahatlatıcı biçimde tanıdık hissedersin. Düşüncende görece rahat ve yüzeysel olman da olasıdır. Zorlandığında ise daha tetikte ve şüpheci olursun, yaptığın işe daha çok çaba harcarsın, kendini daha az rahat hissedersin ve daha az hata yaparsın; ama aynı zamanda her zamankinden daha az sezgisel ve daha az yaratıcı olursun. Şekil 5'in sağ tarafı bu sonuçları özetler: Rahatlık hâlinde bir şey tanıdık gelir, doğru gelir, iyi hissettirir ve zahmetsiz gelir.",
+   "noktalar": [
+    "Rahatlık: iyi ruh hali, beğenme, inanma, sezgiye güven, tanıdıklık",
+    "Rahatlık aynı zamanda rahat ve yüzeysel düşünme demektir",
+    "Zorlanma: tetikte, şüpheci, daha çok çaba, daha az hata",
+    "Zorlanmanın bedeli: daha az sezgisel, daha az yaratıcı",
+    "Rahat olan tanıdık, doğru, iyi ve zahmetsiz gelir"
+   ]
+  },
+  {
+   "baslik": "Hatırlama yanılsamaları: “Bir gecede ünlü olmak”",
+   "metin": "Yanılsama denince görsel yanılsamalar akla gelir; ama bellek de, genel olarak düşünce de yanılsamalara açıktır. Kahneman birkaç isim uyduruyor: David Stenbill, Monica Bigoutski, Shana Tirana. Bunlarla önümüzdeki birkaç dakika içinde karşılaşırsan nerede gördüğünü hatırlarsın ve bunların küçük ünlülerin adları olmadığını bilirsin. Ama birkaç gün sonra sana bazı küçük ünlülerin ve hiç duymadığın “yeni” isimlerin bulunduğu uzun bir liste gösterildiğini ve ünlüleri işaretlemen istendiğini düşün. David Stenbill'i tanınmış biri olarak işaretleme olasılığın azımsanmayacak kadar yüksektir; ama onu filmlerden mi, spordan mı, politikadan mı bildiğini bilemezsin. Bu bellek yanılsamasını laboratuvarda ilk gösteren psikolog Larry Jacoby makalesine “Bir Gecede Ünlü Olmak” (Becoming Famous Overnight) adını verdi. Birinin ünlü olup olmadığını nasıl bilirsin? Gerçekten ünlü biri (Einstein, Bono, Hillary Clinton) için zengin bilgi içeren bir zihinsel dosyan vardır; David Stenbill için ise yalnızca bir tanıdıklık hissin olur: Bu ismi bir yerde görmüşsün. Jacoby'ye göre tanıdıklık deneyiminin basit ama güçlü bir “geçmişlik” (pastness) niteliği vardır ve bu nitelik önceki deneyimin doğrudan yansıması gibi görünür. Bu geçmişlik bir yanılsamadır: İsim tanıdık görünür çünkü onu daha net görürsün. Daha önce gördüğün kelimeler tekrar daha kolay görülür; çok kısa gösterildiklerinde ya da gürültüyle maskelendiklerinde daha iyi tanınır, saniyenin yüzde birkaçı kadar daha hızlı okunur. Yani daha önce gördüğün bir kelimeyi algılarken daha fazla bilişsel rahatlık yaşarsın ve tanıdıklık izlenimini veren bu rahatlıktır. Tamamen yeni bir kelimeyi daha kolay görünür kılarsan (birkaç milisaniye önceden bilinçsizce göstererek ya da daha keskin kontrastla basarak) onun da geçmişlik niteliği kazanma olasılığı artar. Bağ ters yönde de çalışır: Bulanık kelimeler arasında yakın zamanda gördüğün kelime diğerlerinden daha net görünür. Nedenler birbirinin yerine geçtiği için rahatlığın kaynağını tam bilemezsin; tanıdıklık yanılsaması böyle doğar.",
+   "noktalar": [
+    "Uydurma isimler birkaç gün sonra “ünlü” gibi gelebilir (Jacoby)",
+    "Ünlüler için zengin bilgi dosyası vardır; yeni isimde yalnızca tanıdıklık hissi",
+    "Tanıdıklığın “geçmişlik” niteliği bir yanılsamadır",
+    "Daha önce görülen kelime daha kolay algılanır; bu rahatlık tanıdıklık izlenimi verir",
+    "Yeni bir kelimeyi daha net göstermek onu tanıdık hissettirir"
+   ]
+  },
+  {
+   "baslik": "Hakikat yanılsamaları: tekrar edilen doğru gibi gelir",
+   "metin": "“New York ABD'de büyük bir şehirdir.” “Ay, Dünya'nın etrafında döner.” “Tavuğun dört bacağı vardır.” Bunları okurken çoğu bir yönü gösteren pek çok ilgili bilgiyi hızla çağırdın ve ilk ikisinin doğru, sonuncunun yanlış olduğunu çabucak bildin. Ama dikkat: “Tavuğun üç bacağı vardır” cümlesi “dört bacağı vardır” cümlesinden daha bariz biçimde yanlıştır. Çağrışım makinen ikincisinin yargısını yavaşlatır, çünkü pek çok hayvanın dört bacağı olduğunu, belki marketlerin tavuk butlarını dörtlü paketlerde sattığını da hatırlatır. Kahneman ehliyet sınavlarını hatırlatıyor: Üç tondan ağır bir araç için özel ehliyet gerekir mi? Yeni bir eyalete taşındığında kural kitapçığını bir kez hızlıca okuyup şansına güvenirmiş. Bazı cevapları uzun sürüş deneyiminden biliyormuş; ama iyi bir cevabın akla gelmediği sorularda elinde yalnızca bilişsel rahatlık varmış: Cevap tanıdık geliyorsa muhtemelen doğru olduğunu varsaymış, yeni (ya da akla yatmayacak kadar aşırı) görünüyorsa reddetmiş. Tanıdıklık izlenimini Sistem 1 üretir, Sistem 2 de doğru/yanlış yargısı için bu izlenime dayanır. Şekil 5'in dersi: Yargı bilişsel rahatlık ya da zorlanma izlenimine dayanıyorsa öngörülebilir yanılsamalar kaçınılmazdır. Çağrışım makinesinin akıcı çalışmasını kolaylaştıran her şey inançları da çarpıtır. İnsanlara yanlışlara inandırmanın güvenilir bir yolu sık tekrardır, çünkü tanıdıklık doğruluktan kolayca ayırt edilemez. Otoriter kurumlar ve pazarlamacılar bunu hep bilmiştir. Psikologların keşfettiği şey, bir ifadenin tamamını tekrarlamanın gerekmediğidir: “Tavuğun vücut sıcaklığı” ifadesine tekrar tekrar maruz kalanlar, “tavuğun vücut sıcaklığı 144°'dir” (ya da herhangi bir keyfi sayı) ifadesini doğru kabul etmeye daha yatkın oldu. Bir ifadenin kaynağını hatırlamıyor ve onu bildiğin başka şeylerle ilişkilendiremiyorsan, bilişsel rahatlık hissiyle gitmekten başka seçeneğin kalmaz.",
+   "noktalar": [
+    "“Tavuğun üç bacağı var” daha bariz yanlıştır; “dört bacak” yargıyı yavaşlatır",
+    "Ehliyet sınavı: tanıdık gelen cevap doğru kabul edildi",
+    "Tanıdıklığı Sistem 1 üretir; Sistem 2 doğru/yanlış yargısında ona dayanır",
+    "Sık tekrar yanlışları doğru gibi gösterir; tanıdıklık doğruluktan zor ayrılır",
+    "İfadenin bir parçasını tekrarlamak bile yeter (“tavuğun vücut sıcaklığı”)"
+   ]
+  },
+  {
+   "baslik": "İkna edici mesaj yazmak 1: okunaklılık ve sade dil",
+   "metin": "İnsanların inanmasını istediğin bir mesaj yazdığını düşün. Mesajın elbette doğru olacak, ama bu, insanların ona inanması için her zaman yeterli değildir. Kahneman'a göre bilişsel rahatlığı lehine kullanman tamamen meşrudur ve hakikat yanılsamalarına dair çalışmalar somut öneriler sunar. Genel ilke: Bilişsel zorlanmayı azaltmak için yapabileceğin her şey yardımcı olur; önce okunaklılığı en üst düzeye çıkar. İki ifadeyi karşılaştır: “Adolf Hitler 1892'de doğdu.” ve “Adolf Hitler 1887'de doğdu.” İkisi de yanlıştır (Hitler 1889'da doğdu), ama deneyler birincisine (kitapta kalın ve daha okunaklı basılan) inanılma olasılığının daha yüksek olduğunu gösterdi. Mesajın basılacaksa karakterler ile arka plan arasındaki kontrastı artırmak için kaliteli kâğıt kullan. Renk kullanıyorsan, metnin orta tonlarda yeşil, sarı ya da açık mavi yerine parlak mavi ya da kırmızıyla basıldığında inanılma olasılığı daha yüksektir. Güvenilir ve zeki görünmeyi önemsiyorsan, sade dil yeterliyken karmaşık dil kullanma. Kahneman'ın Princeton'dan meslektaşı Danny Oppenheimer, öğrenciler arasında yaygın olan, profesörlerin süslü kelimelerden etkilendiği efsanesini çürüttü. “Gereksiz Yere Kullanılan Erudit Kelime Dağarcığının Sonuçları: Uzun Kelimeleri Gereksiz Kullanmanın Sorunları” başlıklı makalesinde, tanıdık fikirleri iddialı bir dille sunmanın düşük zekâ ve düşük güvenilirlik işareti olarak algılandığını gösterdi.",
+   "noktalar": [
+    "Doğru olmak inanılmak için yeterli değildir; rahatlığı kullanmak meşrudur",
+    "Okunaklılığı artır: kalın/net yazılan ifadeye daha çok inanılır (Hitler örneği)",
+    "Kaliteli kâğıt, yüksek kontrast; parlak mavi ya da kırmızı",
+    "Gereksiz karmaşık dil düşük zekâ ve düşük güvenilirlik izlenimi verir (Oppenheimer)"
+   ]
+  },
+  {
+   "baslik": "İkna edici mesaj yazmak 2: kafiye, kolay isim ve sınırlar",
+   "metin": "Mesajını sadeleştirmenin yanında akılda kalıcı yapmaya da çalış. Fikirlerini mümkünse kafiyeli söyle; doğru kabul edilme olasılıkları artar. Çok atıf yapılan bir deneyde katılımcılar onlarca bilinmeyen özdeyiş okudu: “Woes unite foes” (dertler düşmanları birleştirir), “Little strokes will tumble great oaks” (küçük darbeler büyük meşeleri devirir), “A fault confessed is half redressed” (itiraf edilen kusurun yarısı düzelmiştir). Diğer öğrenciler aynı özdeyişlerin kafiyesiz versiyonlarını okudu (foes yerine enemies, oaks yerine trees, confessed yerine admitted). Kafiyeli özdeyişler daha derin anlamlı bulundu. Son olarak bir kaynak alıntılayacaksan adı kolay telaffuz edilen birini seç. Bir deneyde katılımcılardan iki aracı kurumun raporlarına dayanarak hayali Türk şirketlerinin geleceğini değerlendirmeleri istendi. Her hisse için raporlardan biri kolay telaffuz edilen bir isimden (ör. Artan), diğeri talihsiz bir isimden (ör. Taahhut) geliyordu ve raporlar bazen çelişiyordu. En doğru yöntem iki raporun ortalamasını almak olurdu, ama katılımcılar bunu yapmadı: Artan'ın raporuna Taahhut'unkinden çok daha fazla ağırlık verdiler. Sistem 2 tembeldir ve zihinsel çaba iticidir; mesajının alıcıları mümkünse çabayı hatırlatan her şeyden, karmaşık isimli bir kaynaktan bile uzak durmak ister. Ama abartmamak gerekir: Kaliteli kâğıt, parlak renkler, kafiyeli ya da sade dil, mesajın bariz biçimde saçmaysa ya da dinleyicinin doğru bildiği gerçeklerle çelişiyorsa pek işe yaramaz. Psikologlar insanların aptal ya da sonsuz saf olduğuna inanmaz; inandıkları şey, hepimizin hayatımızın büyük kısmını Sistem 1'in izlenimleriyle yaşadığımız ve çoğu zaman bu izlenimlerin kaynağını bilmediğimizdir. Bir ifade inançlarına mantık ya da çağrışımla güçlü biçimde bağlıysa ya da güvendiğin ve sevdiğin bir kaynaktan geliyorsa rahatlık hissedersin; sorun, bu hissin fontun kalitesi ya da düzyazının hoş ritmi gibi başka nedenleri de olabilmesi ve hislerini kaynağına kadar izlemenin kolay bir yolunun olmamasıdır. Zor ama imkânsız değil: Güçlü motivasyonla insanlar yüzeysel etkenlerin bir kısmını aşabilir; ama çoğu zaman tembel Sistem 2, Sistem 1'in önerilerini benimseyip yoluna devam eder.",
+   "noktalar": [
+    "Kafiyeli özdeyişler daha derin anlamlı bulunur",
+    "Kolay telaffuz edilen kaynak (Artan) zor olandan (Taahhut) daha ağır basar",
+    "Doğrusu iki raporun ortalamasını almaktı",
+    "Saçma ya da bilinen gerçeklerle çelişen mesajı rahatlık kurtarmaz",
+    "Rahatlık hissinin kaynağını ayırt etmek zordur ama güçlü motivasyonla mümkündür"
+   ]
+  },
+  {
+   "baslik": "Zorlanma Sistem 2'yi uyandırır: kötü font, daha iyi sonuç",
+   "metin": "Çağrışımsal bağların simetrisi burada da görülür: Kalem ya da kaşların arasına sıkıştırılan bir topla “gülümsetilen” ya da “kaşı çattırılan” insanlar bu ifadelerin duygularını yaşar. Bilişsel rahatlıkta da aynı karşılıklılık vardır. Bir yandan, Sistem 2'nin çabalı işlemleri devreye girdiğinde bilişsel zorlanma yaşanır. Öte yandan, kaynağı ne olursa olsun bilişsel zorlanma deneyimi Sistem 2'yi harekete geçirir ve insanların sorunlara yaklaşımını rahat, sezgisel bir moddan daha katılımcı ve analitik bir moda kaydırır. Shane Frederick'in Bilişsel Yansıtma Testi (CRT), sopa-top bilmecesi ve hemen akla gelen ama yanlış sezgisel cevaplar uyandıran iki sorudan oluşur. Birincisi: 5 makine 5 widget'ı (küçük parça) 5 dakikada yapıyorsa, 100 makine 100 widget'ı ne kadar sürede yapar? 100 dakika mı, 5 dakika mı? İkincisi: Bir gölde nilüfer yaprağı öbeği var ve her gün iki katına çıkıyor. Öbeğin bütün gölü kaplaması 48 gün sürüyorsa, gölün yarısını kaplaması ne kadar sürer? 24 gün mü, 47 gün mü? (Kitapta cevaplar dipnotta veriliyor; mantıkla bulunabilir: Her makine 5 dakikada bir widget yaptığı için 100 makine 100 widget'ı yine 5 dakikada yapar. Öbek her gün iki katına çıktığı için 48. günde tam gölü kaplıyorsa bir gün önce, yani 47. günde yarısını kaplar.) Araştırmacılar 40 Princeton öğrencisine CRT uyguladı; yarısı soruları küçük, soluk gri bir fontla gördü. Sorular okunabiliyordu ama font bilişsel zorlanma yaratıyordu. Sonuçlar açık: Normal fontla görenlerin yüzde 90'ı testte en az bir hata yaptı; zor okunan fontta bu oran yüzde 35'e düştü. Evet, doğru okudun: Kötü fontla performans daha iyiydi. Kaynağı ne olursa olsun bilişsel zorlanma Sistem 2'yi harekete geçirir ve Sistem 2 de Sistem 1'in önerdiği sezgisel cevabı reddetmeye daha yatkındır.",
+   "noktalar": [
+    "Zorlanma hem Sistem 2'nin çalışmasının sonucu hem de onu harekete geçiren şeydir",
+    "CRT soruları: sopa-top, 5 makine-5 widget, nilüfer öbeği",
+    "Doğru cevaplar: 5 dakika ve 47 gün",
+    "Normal fontta %90 en az bir hata; soluk küçük fontta %35",
+    "Zorlanma, sezgisel cevabın reddedilmesini kolaylaştırır"
+   ]
+  },
+  {
+   "baslik": "Rahatlığın keyfi: kolay isimler ve borsa",
+   "metin": "“Rahat Zihin Yüze Gülümseme Getirir” (Mind at Ease Puts a Smile on the Face) başlıklı bir makale şu deneyi anlatıyor: Katılımcılara nesne resimleri kısa süre gösterildi; bazı resimlerin tanınması, tam resimden hemen önce nesnenin dış hatlarını fark edilemeyecek kadar kısa göstererek kolaylaştırıldı. Duygusal tepkiler, gözlemcilerin fark edemeyeceği kadar küçük ve kısa ifade değişikliklerini kaydeden yüz kaslarındaki elektriksel uyarılarla ölçüldü. Beklendiği gibi insanlar resimler daha kolay görüldüğünde hafifçe gülümsedi ve kaşlarını gevşetti. Bilişsel rahatlığın iyi duygularla ilişkili olması Sistem 1'in bir özelliği gibi görünüyor. Beklendiği gibi kolay telaffuz edilen kelimeler olumlu bir tutum uyandırır. Kitaba göre telaffuz edilebilir isimli şirketler, hisse ihraç edildikten sonraki ilk hafta diğerlerinden daha iyi performans gösterir; etki zamanla kaybolur. Telaffuzu kolay işlem kodlarına sahip hisseler (KAR ya da LUNMOO gibi) dil sürçtüren kodlara sahip olanlardan (PXG ya da RDO gibi) daha iyi performans gösterir ve bir süre küçük bir avantajı korur gibi görünür. İsviçre'de yapılan bir çalışma da yatırımcıların Emmi, Swissfirst ve Comet gibi akıcı isimli hisselerin, Geberit ve Ypsomed gibi hantal isimli olanlardan daha yüksek getiri sağlayacağına inandığını buldu.",
+   "noktalar": [
+    "Kolay tanınan resim, fark edilmeyen hafif bir gülümseme yaratır",
+    "Bilişsel rahatlık iyi duygularla ilişkilidir",
+    "Telaffuzu kolay şirket isimleri ilk hafta daha iyi performans gösterir (sonra kaybolur)",
+    "Kolay işlem kodları (KAR, LUNMOO) zor olanlardan (PXG, RDO) iyi performans",
+    "İsviçre: Emmi, Swissfirst, Comet'ten daha yüksek getiri beklentisi"
+   ]
+  },
+  {
+   "baslik": "Salt maruz kalma etkisi (mere exposure effect)",
+   "metin": "Şekil 5'te gördüğümüz gibi tekrar, bilişsel rahatlık ve rahatlatıcı bir tanıdıklık hissi yaratır. Ünlü psikolog Robert Zajonc kariyerinin büyük kısmını keyfi bir uyaranın tekrarı ile insanların sonunda ona duyduğu hafif sevgi arasındaki bağı incelemeye adadı; buna salt maruz kalma etkisi (mere exposure effect) adını verdi. Kahneman'ın en sevdiği deneylerden biri Michigan Üniversitesi ve Michigan State Üniversitesi öğrenci gazetelerinde yapıldı. Birkaç hafta boyunca gazetenin ön sayfasında reklam benzeri bir kutu çıktı; içinde şu Türkçe (ya da Türkçe gibi duran) kelimelerden biri vardı: kadirga, saricik, biwonjni, nansoma, iktitaf. Kelimelerin tekrar sıklığı farklıydı: Biri yalnızca bir kez, diğerleri iki, beş, on ya da yirmi beş kez gösterildi (bir gazetede en sık gösterilen kelimeler, diğerinde en seyrek olanlardı). Hiçbir açıklama yapılmadı; okurların sorularına “reklam veren kimliğinin gizli kalmasını istiyor” cevabı verildi. Gizemli reklamlar bitince araştırmacılar üniversite topluluklarına anket gönderip her kelimenin “iyi” bir şey mi yoksa “kötü” bir şey mi ifade ettiği izlenimini sordu. Sonuçlar muhteşemdi: Daha sık gösterilen kelimeler bir iki kez gösterilenlerden çok daha olumlu değerlendirildi. Bulgu Çince ideogramlar, yüzler ve rastgele şekilli çokgenlerle yapılan pek çok deneyde doğrulandı. Salt maruz kalma etkisi bilinçli tanıdıklık deneyimine bağlı değildir; hatta bilince hiç bağlı değildir: Tekrarlanan kelimeler ya da resimler gözlemcilerin gördüklerinin farkına varmayacağı kadar hızlı gösterilse bile ortaya çıkar. Hatta etki, kişinin bilinçli olarak hiç görmediği uyaranlarda daha güçlüdür. Sistem 1, Sistem 2'nin farkında olmadığı olayların izlenimlerine tepki verebilir.",
+   "noktalar": [
+    "Zajonc: tekrar edilen keyfi uyarana karşı hafif bir sevgi oluşur",
+    "Gazete deneyi: kadirga, saricik, biwonjni, nansoma, iktitaf",
+    "Sık gösterilen kelimeler daha “iyi” anlamlı bulundu",
+    "Çince ideogramlar, yüzler ve çokgenlerle de doğrulandı",
+    "Etki bilinç gerektirmez; bilinçsiz görülen uyaranlarda daha güçlüdür"
+   ]
+  },
+  {
+   "baslik": "Salt maruz kalmanın evrimsel mantığı: civciv deneyi",
+   "metin": "Zajonc, tekrarın sevgi üzerindeki etkisinin son derece önemli bir biyolojik gerçek olduğunu ve bütün hayvanlara uzandığını savundu. Sık sık tehlikeli bir dünyada hayatta kalmak için bir organizma yeni bir uyarana temkinle, geri çekilme ve korkuyla tepki vermelidir; yenilikten şüphelenmeyen bir hayvanın hayatta kalma şansı düşüktür. Ama uyaran gerçekten güvenliyse ilk temkinin zamanla azalması da uyum sağlayıcıdır. Zajonc'a göre salt maruz kalma etkisi, tekrarlanan bir uyaranın ardından kötü bir şey gelmediği için ortaya çıkar; böyle bir uyaran sonunda bir güvenlik sinyaline dönüşür ve güvenlik iyidir. Bu argümanın yalnızca insanlarla sınırlı olmadığını göstermek için Zajonc'un bir meslektaşı iki grup döllenmiş tavuk yumurtasını farklı seslere (tonlara) maruz bıraktı. Yumurtadan çıktıktan sonra civcivler, kabuktayken duydukları tonu duyduklarında tutarlı olarak daha az sıkıntı çığlığı attı. Zajonc araştırma programını şöyle özetledi: Tekrarlanan maruz kalmanın sonuçları organizmanın canlı ve cansız çevresiyle ilişkilerine fayda sağlar; güvenli nesne ve ortamları güvensiz olanlardan ayırt etmesine izin verir ve sosyal bağlanmanın en ilkel temelidir; bu yüzden sosyal örgütlenme ve dayanışmanın, psikolojik ve sosyal istikrarın temel kaynaklarının temelini oluşturur. Kahneman'a göre Sistem 1'deki olumlu duygu ile bilişsel rahatlık arasındaki bağın uzun bir evrimsel geçmişi vardır.",
+   "noktalar": [
+    "Yeniliğe temkinle yaklaşmak hayatta kalmayı artırır",
+    "Tekrarlanan ve ardından kötü bir şey gelmeyen uyaran güvenlik sinyaline dönüşür",
+    "Civcivler kabuktayken duydukları tonda daha az sıkıntı çığlığı attı",
+    "Zajonc: tekrarlanan maruz kalma sosyal bağlanmanın en ilkel temelidir"
+   ]
+  },
+  {
+   "baslik": "Rahatlık ve sezgi: Uzak Çağrışım Testi (RAT)",
+   "metin": "1960 civarında genç psikolog Sarnoff Mednick yaratıcılığın özünü bulduğunu düşündü: Yaratıcılık, olağanüstü iyi çalışan çağrışımsal bellektir. Yaratıcılık araştırmalarında hâlâ sık kullanılan Uzak Çağrışım Testi'ni (Remote Association Test, RAT) geliştirdi. Kolay bir örnek: cottage, Swiss, cake. Üçüyle de ilişkili bir kelime bulabilir misin? Cevap: cheese (peynir; cottage cheese, Swiss cheese, cheesecake). Daha zoru: dive, light, rocket. Bunun da İngilizce konuşan herkesin tanıyacağı tek bir doğru cevabı var, ama bir öğrenci örnekleminin yüzde 20'sinden azı onu 15 saniye içinde buldu: sky (gökyüzü; skydive, skylight, sky rocket). Elbette her üçlünün çözümü yoktur: dream, ball, book kelimelerinin herkesin geçerli kabul edeceği ortak bir çağrışımı yoktur. Son yıllarda RAT'ı inceleyen Alman psikolog ekipleri bilişsel rahatlık hakkında dikkat çekici keşifler yaptı. Ekiplerden biri iki soru sordu: İnsanlar bir üçlünün çözümü olduğunu, çözümü bilmeden hissedebilir mi? Ruh hali bu görevdeki performansı nasıl etkiler? Önce bazı katılımcıları birkaç dakika hayatlarındaki mutlu, diğerlerini üzücü anları düşündürerek mutlu ya da üzgün yaptılar. Sonra yarısı bağlantılı (dive, light, rocket gibi), yarısı bağlantısız (dream, ball, book gibi) bir dizi üçlü gösterip, üçlünün bağlantılı olup olmadığına dair tahminlerini çok hızlı bir şekilde iki tuştan birine basarak belirtmelerini istediler. Tahmin için verilen 2 saniye, gerçek çözümün kimsenin aklına gelmesi için çok kısaydı. İlk sürpriz: İnsanların tahminleri şans düzeyinden çok daha isabetliydi. Kahneman bunu şaşırtıcı buluyor: Bilişsel rahatlık hissi, çağrışım makinesinden gelen çok zayıf bir sinyalle üretiliyor gibi görünüyor; makine, çağrışım geri çağrılmadan çok önce üç kelimenin tutarlı olduğunu (ortak bir çağrışımı paylaştığını) “biliyor”. Rahatlığın bu yargıdaki rolü başka bir Alman ekibince deneysel olarak doğrulandı: Bilişsel rahatlığı artıran müdahaleler (hazırlama, net font, kelimeleri önceden gösterme) kelimeleri bağlantılı görme eğilimini artırdı.",
+   "noktalar": [
+    "Mednick: yaratıcılık = çok iyi çalışan çağrışımsal bellek",
+    "cottage/Swiss/cake → cheese; dive/light/rocket → sky (%20'den azı 15 sn'de buldu)",
+    "dream/ball/book: ortak çağrışım yok",
+    "2 saniyelik tahminler şans düzeyinden çok daha isabetli",
+    "Rahatlığı artıran müdahaleler (hazırlama, net font, ön gösterim) bağlantı görmeyi artırır"
+   ]
+  },
+  {
+   "baslik": "Ruh hali, sezgi ve tutarlılığın gülümsemesi",
+   "metin": "Bir başka dikkat çekici keşif, ruh halinin bu sezgisel performans üzerindeki güçlü etkisidir. Araştırmacılar isabeti ölçmek için bir “sezgi endeksi” hesapladı. Katılımcıları testten önce mutlu düşüncelerle iyi bir ruh haline sokmak isabeti iki katından fazla artırdı. Daha da çarpıcı olanı: Mutsuz katılımcılar sezgisel görevi isabetli biçimde yapmakta tamamen başarısız oldu; tahminleri rastgele olandan iyi değildi. Ruh hali Sistem 1'in işleyişini etkiliyor: Rahatsız ve mutsuzken sezgimizle bağımızı kaybederiz. Bu bulgular, iyi ruh hali, sezgi, yaratıcılık, saflık ve Sistem 1'e artan güvenin bir küme oluşturduğuna dair kanıtlara ekleniyor. Öbür kutupta üzüntü, tetikte olma, şüphe, analitik yaklaşım ve artan çaba birlikte gider. Mutlu bir ruh hali Sistem 2'nin performans üzerindeki denetimini gevşetir: İnsanlar daha sezgisel ve yaratıcı, ama daha az tetikte ve mantık hatalarına daha açık olur. Bu bağ da biyolojik olarak anlamlıdır: İyi ruh hali işlerin genel olarak yolunda olduğunun, ortamın güvenli olduğunun ve gardı indirmenin sorun olmadığının işaretidir; kötü ruh hali ise işlerin pek iyi gitmediğini, bir tehdit olabileceğini ve tetikte olmak gerektiğini gösterir. Bilişsel rahatlık hoş bir duygunun hem nedeni hem sonucudur. İki üçlüye kısaca bak: sleep, mail, switch ve salt, deep, foam. Yüz kaslarının elektriksel etkinliği ölçülseydi muhtemelen ikincisini okurken hafifçe gülümsediğin görülürdü; çünkü o üçlü tutarlıdır (çözüm: sea, deniz). Bu gülümseme, ortak çağrışım hakkında hiçbir şey söylenmeyen, yalnızca dikey dizilmiş üçlüyü okuyup boşluk tuşuna basmaları istenen katılımcılarda da görülür. Bu kanıtlar ilişkiseldir ama nedensel olması gerekmez; peki iyi duygular gerçekten tutarlılık sezgisine yol açıyor mu? Evet: Bazı katılımcılara iyi hislerine alternatif bir açıklama sunan bir kapak hikâyesi verildi; kulaklıklarında çalan müziğin “önceki araştırmalara göre bireylerin duygusal tepkilerini etkilediği” söylendi. Bu hikâye tutarlılık sezgisini tamamen ortadan kaldırdı. Demek ki üçlünün ardından gelen kısa duygusal tepki (tutarlıysa hoş, değilse tatsız) tutarlılık yargısının asıl temeli. Duygusal değişimler artık beklendiği için şaşırtıcı değildir ve kelimelere nedensel olarak bağlanmaz. Kahneman, kötü fontun doğruluk yargısını etkilemesinin ve performansı iyileştirmesinin otuz kırk yıl önce bilimkurgu gibi geleceğini söylüyor.",
+   "noktalar": [
+    "İyi ruh hali sezgi endeksini iki katından fazla artırdı; mutsuzlar şans düzeyinde",
+    "Küme 1: iyi ruh hali, sezgi, yaratıcılık, saflık, Sistem 1'e güven",
+    "Küme 2: üzüntü, tetiktelik, şüphe, analitik yaklaşım, çaba",
+    "Tutarlı üçlü (salt/deep/foam → sea) fark edilmeyen bir gülümseme yaratır",
+    "Müzik kapak hikâyesi duyguyu açıklayınca tutarlılık sezgisi kayboldu"
+   ]
+  }
+ ],
+ "puf": [
+  "Önemli bir mesajı yazarken önce okunaklılığı artır: net font, yüksek kontrast, sade cümleler.",
+  "Karmaşık kelimelerle etkilemeye çalışma; Oppenheimer'ın bulgusuna göre gereksiz süslü dil seni daha az zeki ve daha az güvenilir gösterir.",
+  "Akılda kalmasını istediğin ana fikri kısa ve mümkünse ritmik/kafiyeli bir cümleye dök.",
+  "Bir iddia sana tanıdık geldiği için doğru gibi geliyorsa, kaynağını hatırlayıp hatırlamadığını kendine sor; tanıdıklık doğruluk değildir.",
+  "Bir yatırım fikrini ya da iş planını, yalnızca okuması zor diye eleme; ve okuması kolay diye de hemen kabul etme.",
+  "Önemli bir analizde hatayı azaltmak istiyorsan biraz zorlanmayı kabul et: Rahatlık yüzeysel düşünmeyi kolaylaştırır.",
+  "Çok iyi bir ruh halindeyken önemli bir karar veriyorsan ekstra dikkatli ol; kitaba göre Sistem 2 o an daha gevşektir.",
+  "Yaratıcı fikir üretme (beyin fırtınası) oturumlarını rahat ve olumlu bir ortamda, eleştirel değerlendirmeyi ise ayrı bir oturumda yap.",
+  "Bir hisseyi ya da şirketi ismi kolay ve tanıdık diye daha güvenilir bulma eğilimini fark et; isim akıcılığı getiri garantisi değildir.",
+  "Sık duyduğun bir sloganı ya da iddiayı, sırf tekrar edildiği için doğru kabul etme; tekrar, tanıdıklık yaratır.",
+  "Yeni biriyle tanışırken ilk mesafenin zamanla azalması normaldir: Tekrarlanan güvenli temas sevgiyi artırır (salt maruz kalma).",
+  "Bir ekip arkadaşının iki çelişkili raporu varsa, kaynak isminin ya da sunumunun kolaylığına göre değil, içeriğe göre ağırlık ver."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yatırım komitesinde iki girişimcinin planı değerlendiriliyor. Birinin sunumu sade ve şık; diğerininki küçük puntolu, dağınık ve okunması zor. Komite üyeleri ikinci planı hemen elemek istiyor.",
+   "soru": "Kitaptaki “Speaking of Cognitive Ease” cümlelerine göre ne söylemek yerinde olur?",
+   "secenekler": [
+    "“Okunması zor bir plan büyük olasılıkla zayıf bir plandır, eleyelim.”",
+    "“Fontu okumayı zorlaştırıyor diye iş planını reddetmeyelim.”",
+    "“Sade sunum her zaman daha sağlam bir iş modelinin işaretidir.”",
+    "“İkinci planı okumak çaba istediği için kesinlikle yanlıştır.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Fontu okumayı zorlaştırıyor diye iş planlarını reddetmeyelim.” Okuma kolaylığı içerik kalitesinin değil bilişsel rahatlığın göstergesidir."
+  },
+  {
+   "durum": "Bir sosyal medya iddiası haftalardır her yerde paylaşılıyor ve artık çoğu insana “herkesin bildiği bir gerçek” gibi geliyor. Kaynağını kimse hatırlamıyor.",
+   "soru": "Bölüme göre bu iddianın doğru gibi gelmesinin olası nedeni nedir?",
+   "secenekler": [
+    "Sık tekrar tanıdıklık yaratır; tanıdıklık doğrulukla karışır",
+    "Çok paylaşılan iddialar genellikle bağımsız olarak doğrulanmıştır",
+    "İnsanlar kaynağı hatırlamasa da doğruluğunu bilinçli olarak test etmiştir",
+    "Sosyal medya algoritmaları yalnızca doğru içerikleri öne çıkarır"
+   ],
+   "aciklama": "Yanlışlara inandırmanın güvenilir yolu sık tekrardır; tanıdıklık doğruluktan kolayca ayırt edilemez. Kaynağı hatırlamıyorsan rahatlık hissine güvenmekten başka seçeneğin kalmaz."
+  },
+  {
+   "durum": "Bir ekip lideri, ekibinin raporlardaki hesap hatalarını kaçırdığını fark ediyor. Raporlar şık bir şablonla, büyük ve net puntolarla hazırlanıyor.",
+   "soru": "CRT font deneyine göre hata yakalamayı artırmak için ne düşünülebilir?",
+   "secenekler": [
+    "Raporları daha da şık, renkli ve kolay okunur hale getirmek",
+    "Raporları daha kısa sürede gözden geçirmelerini istemek",
+    "İncelemede biraz zorlanma yaratmak; bu Sistem 2'yi uyandırır",
+    "Ekibi incelemeden önce özellikle neşeli bir ruh haline sokmak"
+   ],
+   "aciklama": "Normal fontta öğrencilerin %90'ı CRT'de en az bir hata yaparken soluk küçük fontta oran %35'e düştü. Zorlanma Sistem 2'yi harekete geçirir ve sezgisel cevabın reddedilmesini kolaylaştırır."
+  },
+  {
+   "durum": "Bir analist iki aracı kurumdan çelişkili hisse raporları alıyor: Biri “Artan Yatırım”, diğeri adı telaffuz etmesi zor “Xqzhtrv Capital”. Farkında olmadan yalnızca Artan'ın tahminini kullanıyor.",
+   "soru": "Kitaptaki deneye göre en doğru yöntem ne olurdu?",
+   "secenekler": [
+    "Telaffuzu kolay kaynağa daha çok güvenmek; kolay isim güven işaretidir",
+    "Raporların ortalamasını alıp isme göre ağırlık vermemek",
+    "Telaffuzu zor kaynağı tercih etmek; zorlanma Sistem 2'yi uyandırır",
+    "Çelişki olduğu için iki raporu da tamamen yok saymak"
+   ],
+   "aciklama": "Deneyde en iyi yöntem iki raporun ortalamasını almaktı; ama katılımcılar Artan'a Taahhut'tan çok daha fazla ağırlık verdi. Tembel Sistem 2 çabayı hatırlatan her şeyden, zor isimden bile kaçınır."
+  },
+  {
+   "durum": "Bir arkadaşın yeni taşındığı mahallede ilk başta komşularına mesafeli olduğunu, ama her gün aynı kişileri gördükçe onlara karşı içinde bir sıcaklık oluştuğunu anlatıyor; hâlâ hiçbiriyle konuşmamış.",
+   "soru": "Bu durum hangi etkiyle açıklanır?",
+   "secenekler": [
+    "Hale etkisi",
+    "Hazırlama etkisi",
+    "Kullanılabilirlik sezgisi",
+    "Salt maruz kalma etkisi"
+   ],
+   "aciklama": "Zajonc'un salt maruz kalma etkisi: Tekrarlanan ve ardından kötü bir şey gelmeyen uyaran güvenlik sinyaline dönüşür ve hafif bir sevgi uyandırır."
+  },
+  {
+   "durum": "Bir yönetici, harika bir haber aldığı gün çok neşeli bir ruh haliyle büyük bir satın alma sözleşmesini hızla onaylamak üzere.",
+   "soru": "Bölümün ruh hali bulgularına göre ona ne önerilebilir?",
+   "secenekler": [
+    "İyi ruh halinin sezgileri en güvenilir hale getirdiğini bilip hemen onaylaması",
+    "Kararı tamamen sezgilerine bırakıp ayrıntıları hiç incelememesi",
+    "Ruh halinin karar kalitesini hiç etkilemediğini bilerek devam etmesi",
+    "Sistem 2'sinin o gün daha gevşek olabileceğini bilip ekstra dikkat etmesi"
+   ],
+   "aciklama": "Kitaptaki cümle: “Bugün çok iyi bir ruh halindeyim ve Sistem 2'm her zamankinden zayıf. Ekstra dikkatli olmalıyım.” İyi ruh hali sezgi ve yaratıcılığı artırırken tetikteliği azaltır ve mantık hatalarına açıklığı artırır."
+  },
+  {
+   "durum": "Bir pazarlama ekibi yeni ürünün sloganı için iki seçenek arasında kalıyor: “Az yorgunluk, çok mutluluk” ve “Daha az yorgunluk, daha çok memnuniyet”.",
+   "soru": "Kafiyeli özdeyiş deneyine göre hangisi daha “doğru” ve anlamlı algılanmaya yatkındır?",
+   "secenekler": [
+    "Kafiyesiz olan, çünkü daha ciddi ve güvenilir görünür",
+    "İkisi de aynı algılanır; kafiyenin etkisi yoktur",
+    "Kafiyeli olan; kafiye fikri derin gösterir",
+    "Daha uzun olan, çünkü daha çok bilgi içerir"
+   ],
+   "aciklama": "Deneyde kafiyeli özdeyişler (Woes unite foes) kafiyesiz versiyonlarından (Woes unite enemies) daha derin anlamlı bulundu. Kafiye akılda kalıcılığı ve bilişsel rahatlığı artırır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Bilişsel rahatlık kadranı “rahat” gösterdiğinde bu neye işaret eder?",
+   "secenekler": [
+    "Bir sorun olduğuna ve Sistem 2'nin seferber edilmesi gerektiğine",
+    "İşlerin yolunda olduğuna, ek çabaya gerek olmadığına",
+    "Kişinin ciddi bir tehditle karşı karşıya olduğuna",
+    "Zihnin aşırı yüklendiğine ve dinlenmesi gerektiğine"
+   ],
+   "aciklama": "Rahat, işlerin yolunda olduğunun işaretidir: tehdit yok, büyük haber yok, dikkati yönlendirmeye ya da çaba seferber etmeye gerek yok."
+  },
+  {
+   "soru": "Şekil 5'e göre aşağıdakilerden hangisi bilişsel rahatlığın nedenlerinden biridir?",
+   "secenekler": [
+    "Kötü bir ruh hali",
+    "Soluk renkli bir yazı",
+    "Karmaşık bir dil",
+    "Tekrarlanan deneyim"
+   ],
+   "aciklama": "Rahatlık nedenleri: tekrarlanmış deneyim, net görüntü, hazırlanmış fikir, iyi ruh hali. Diğerleri zorlanma yaratır."
+  },
+  {
+   "soru": "Bilişsel zorlanma yaşayan biri için aşağıdakilerden hangisi doğrudur?",
+   "secenekler": [
+    "Daha yaratıcı ve sezgisel düşünmeye başlar",
+    "Duyduğu her şeye daha kolay inanır",
+    "Daha şüpheci olur, az hata yapar",
+    "Durumu daha tanıdık hisseder"
+   ],
+   "aciklama": "Zorlanma tetikteliği, şüpheyi ve çabayı artırır, hataları azaltır; ama sezgiselliği ve yaratıcılığı da azaltır."
+  },
+  {
+   "soru": "Larry Jacoby'nin “Bir Gecede Ünlü Olmak” deneyinde uydurma bir isim neden ünlü gibi gelir?",
+   "secenekler": [
+    "Önceden görülen isim kolay algılanır; bu rahatlık tanıdık gelir",
+    "İnsanlar ünlülerin adlarını hiçbir zaman tam olarak hatırlamaz",
+    "İsim gerçek bir ünlünün adına çok benzediği için karıştırılır",
+    "Katılımcılar ünlü olmayan isimleri işaretlemekten bilinçli olarak çekinir"
+   ],
+   "aciklama": "Daha önce görülen kelime daha net görülür; bu bilişsel rahatlık “geçmişlik” niteliğiyle tanıdıklık izlenimi yaratır."
+  },
+  {
+   "soru": "“Tavuğun dört bacağı vardır” cümlesinin yanlışlığını fark etmek neden “üç bacağı vardır” cümlesine göre daha yavaştır?",
+   "secenekler": [
+    "Dört rakamı yazıda ve sözde üçten daha zor okunduğu için",
+    "Çağrışımlar dört bacaklı hayvanları hatırlattığı için",
+    "Tavuğun gerçekten dört bacağı olduğu düşünüldüğü için",
+    "Uzun cümleler her zaman daha yavaş işlendiği için"
+   ],
+   "aciklama": "Çağrışım makinesi dört bacaklı hayvanları, belki dörtlü butları hatırlatarak yargıyı yavaşlatır."
+  },
+  {
+   "soru": "“Tavuğun vücut sıcaklığı” deneyi neyi gösterir?",
+   "secenekler": [
+    "Bilimsel bilgiler tekrar edildikçe daha iyi öğrenilir",
+    "Keyfi sayılar içeren ifadeler her zaman yanlış kabul edilir",
+    "İnsanlar sıcaklık birimlerini karıştırır",
+    "Bir parçayı tekrarlamak bütün ifadeyi doğru gösterir"
+   ],
+   "aciklama": "“Tavuğun vücut sıcaklığı” ifadesine tekrar tekrar maruz kalanlar, keyfi bir sayıyla tamamlanan ifadeyi doğru kabul etmeye daha yatkındı."
+  },
+  {
+   "soru": "Hitler'in doğum yılıyla ilgili iki yanlış ifadeden birine neden daha çok inanılır?",
+   "secenekler": [
+    "Rakamı gerçeğe daha yakın olduğu için",
+    "Daha okunaklı basıldığı için",
+    "Daha önce okunduğu için",
+    "Daha yuvarlak bir sayı içerdiği için"
+   ],
+   "aciklama": "İkisi de yanlıştır (doğrusu 1889); deneyler kitapta daha okunaklı basılan ifadeye daha çok inanıldığını gösterdi. İlke: okunaklılığı en üst düzeye çıkar."
+  },
+  {
+   "soru": "Kitaba göre basılı bir mesajda hangi renkler inanılırlığı artırır?",
+   "secenekler": [
+    "Orta tonlarda yeşil ve sarı",
+    "Açık mavi ve gri",
+    "Parlak mavi ya da kırmızı",
+    "Pastel pembe ve lila"
+   ],
+   "aciklama": "Metin parlak mavi ya da kırmızıyla basıldığında, orta tonlarda yeşil, sarı ya da açık maviye göre daha inanılır bulunur."
+  },
+  {
+   "soru": "Danny Oppenheimer'ın makalesine göre tanıdık fikirleri iddialı bir dille anlatmak nasıl algılanır?",
+   "secenekler": [
+    "Yüksek zekâ ve entelektüel otorite işareti olarak",
+    "Düşük zekâ ve güvenilirlik işareti olarak",
+    "Akademik ciddiyet ve titizlik işareti olarak",
+    "Algıyı hiç etkilemeyen bir üslup tercihi olarak"
+   ],
+   "aciklama": "Öğrenciler arasındaki efsanenin aksine, gereksiz uzun kelimeler düşük zekâ ve düşük güvenilirlik izlenimi verir."
+  },
+  {
+   "soru": "Artan ve Taahhut deneyinde katılımcılar ne yaptı?",
+   "secenekler": [
+    "İki raporun ortalamasını aldılar",
+    "Taahhut'un raporuna daha çok güvendiler",
+    "Artan'ın raporuna çok daha fazla güvendiler",
+    "Çelişen raporların ikisini de tamamen yok saydılar"
+   ],
+   "aciklama": "En doğrusu ortalama almaktı ama katılımcılar telaffuzu kolay Artan'ın raporuna çok daha fazla ağırlık verdi."
+  },
+  {
+   "soru": "CRT'deki makine sorusunun doğru cevabı nedir? (5 makine 5 widget'ı 5 dakikada yapıyorsa 100 makine 100 widget'ı...)",
+   "secenekler": [
+    "100 dakikada",
+    "20 dakikada",
+    "1 dakikada",
+    "5 dakikada"
+   ],
+   "aciklama": "Her makine 5 dakikada bir widget yapar; 100 makine aynı anda 100 widget'ı yine 5 dakikada yapar. Sezgisel cevap 100 dakika yanlıştır."
+  },
+  {
+   "soru": "Nilüfer öbeği her gün iki katına çıkıp 48 günde gölü kaplıyorsa, gölün yarısını kaç günde kaplar?",
+   "secenekler": [
+    "24 gün",
+    "47 gün",
+    "46 gün",
+    "36 gün"
+   ],
+   "aciklama": "Her gün iki katına çıktığı için 48. günden bir gün önce, 47. günde gölün yarısını kaplar. 24 gün sezgisel ama yanlış cevaptır."
+  },
+  {
+   "soru": "CRT font deneyinde normal fontla görenlerin yüzde kaçı en az bir hata yaptı?",
+   "secenekler": [
+    "%35",
+    "%50",
+    "%90",
+    "%10"
+   ],
+   "aciklama": "Normal fontta %90 en az bir hata yaptı; soluk, küçük fontta bu oran %35'e düştü."
+  },
+  {
+   "soru": "Kitaba göre telaffuzu kolay isimli şirketlerin hisseleri ne zaman daha iyi performans gösterir?",
+   "secenekler": [
+    "İhraçtan sonraki ilk hafta; sonra kaybolur",
+    "Yalnızca on yıllık uzun vadede, kalıcı biçimde",
+    "Yalnızca piyasa çöküşlerinde",
+    "Hiçbir dönemde ölçülebilir bir fark yoktur"
+   ],
+   "aciklama": "Telaffuz edilebilir isimli şirketler ihraçtan sonraki ilk hafta daha iyi performans gösterir; etki zamanla kaybolur."
+  },
+  {
+   "soru": "Michigan'daki gazete deneyinde kullanılan kelimeler hangileriydi?",
+   "secenekler": [
+    "Kadirga, saricik, biwonjni, nansoma",
+    "Stenbill, Bigoutski, Tirana, Artan",
+    "Emmi, Swissfirst, Comet, Geberit",
+    "Cottage, Swiss, cake, dive"
+   ],
+   "aciklama": "Zajonc'un salt maruz kalma deneyinde Türkçe ya da Türkçe gibi duran beş kelime farklı sıklıkta yayımlandı."
+  },
+  {
+   "soru": "Salt maruz kalma etkisi hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Yalnızca bilinçli olarak tanınan uyaranlarda görülür",
+    "Bilinçsizce görülen uyaranlarda daha da güçlüdür",
+    "Yalnızca insanlarda görülür, hayvanlarda görülmez",
+    "Tekrar sayısı arttıkça beğeni azalır"
+   ],
+   "aciklama": "Etki bilince bağlı değildir; kişinin bilinçli olarak hiç görmediği uyaranlarda daha güçlüdür. Civciv deneyi hayvanlarda da görüldüğünü gösterir."
+  },
+  {
+   "soru": "Zajonc'a göre salt maruz kalma etkisinin evrimsel açıklaması nedir?",
+   "secenekler": [
+    "Yeni uyaranlar her zaman bir ödül getirir",
+    "Tekrar eden uyaran merak uyandırır",
+    "Tekrar eden zararsız uyaran güvenlik sinyali olur",
+    "Tekrar eden uyaranlar sıkıcı olduğu için önemsiz hale gelir"
+   ],
+   "aciklama": "Yenilikten şüphelenmek hayatta kalmayı artırır; ama güvenli olduğu anlaşılan uyarana karşı temkin azalır ve uyaran güvenlik sinyali olur."
+  },
+  {
+   "soru": "RAT'ta “dive, light, rocket” üçlüsünün ortak çağrışımı nedir?",
+   "secenekler": [
+    "Water",
+    "Sky",
+    "Fire",
+    "Space"
+   ],
+   "aciklama": "Cevap sky (skydive, skylight, sky rocket). Öğrencilerin %20'sinden azı 15 saniyede buldu."
+  },
+  {
+   "soru": "Alman ekibinin RAT deneyinde üzgün ruh haline sokulan katılımcıların sezgisel tahminleri nasıldı?",
+   "secenekler": [
+    "Mutlu katılımcılardan daha isabetli",
+    "Şans düzeyinden iyi değil",
+    "Mutlu katılımcılarla aynı",
+    "Şansın iki katı isabetli"
+   ],
+   "aciklama": "Mutsuz katılımcılar sezgisel görevi isabetli yapamadı; tahminleri rastgele olandan iyi değildi. İyi ruh hali ise isabeti iki katından fazla artırdı."
+  },
+  {
+   "soru": "Müzik kapak hikâyesi deneyi neyi kanıtladı?",
+   "secenekler": [
+    "Müziğin yaratıcılığı doğrudan artırdığını",
+    "İyi ruh halinin tutarlılık sezgisini tamamen engellediğini",
+    "Kısa duygusal tepkinin yargının temeli olduğunu",
+    "Katılımcıların müziği hiç fark etmediğini"
+   ],
+   "aciklama": "Duygu müzikle açıklanınca tutarlılık sezgisi tamamen kayboldu; demek ki üçlüye verilen kısa duygusal tepki yargının temeliydi."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Bilişsel rahatlık kadranı",
+   "arka": "Sistem 1'in gösterge panelinde “rahat” ile “zorlanmış” arasında değişen kadran; Sistem 2'den ek çaba gerekip gerekmediğini belirler."
+  },
+  {
+   "on": "Rahatlığın nedenleri (Şekil 5)",
+   "arka": "Tekrarlanmış deneyim, net görüntü, hazırlanmış fikir, iyi ruh hali."
+  },
+  {
+   "on": "Rahatlığın sonuçları (Şekil 5)",
+   "arka": "Tanıdık gelir, doğru gelir, iyi hissettirir, zahmetsiz gelir."
+  },
+  {
+   "on": "Zorlanmanın sonuçları",
+   "arka": "Tetiktelik, şüphe, daha çok çaba, daha az hata; ama daha az sezgi ve yaratıcılık."
+  },
+  {
+   "on": "Bir gecede ünlü olmak (Jacoby)",
+   "arka": "Uydurma isimler (David Stenbill) birkaç gün sonra tanıdıklık yüzünden ünlü sanılabilir."
+  },
+  {
+   "on": "Geçmişlik (pastness)",
+   "arka": "Tanıdıklık hissinin önceki deneyimi doğrudan yansıtıyormuş gibi gelen niteliği; aslında algılama rahatlığından doğan bir yanılsama."
+  },
+  {
+   "on": "Hakikat yanılsaması",
+   "arka": "Tekrar ve tanıdıklık doğruluk hissi yaratır; ifadenin bir parçasını tekrarlamak bile yeter (“tavuğun vücut sıcaklığı”)."
+  },
+  {
+   "on": "İkna edici mesaj: okunaklılık",
+   "arka": "Net font, kaliteli kâğıt, yüksek kontrast, parlak mavi ya da kırmızı renk."
+  },
+  {
+   "on": "Oppenheimer'ın makalesi",
+   "arka": "Gereksiz uzun kelimeler kullanmak düşük zekâ ve düşük güvenilirlik izlenimi verir."
+  },
+  {
+   "on": "Kafiye etkisi",
+   "arka": "“Woes unite foes” gibi kafiyeli özdeyişler kafiyesiz versiyonlarından daha derin anlamlı bulunur."
+  },
+  {
+   "on": "Artan ve Taahhut",
+   "arka": "Hayali Türk şirketleri deneyi: Telaffuzu kolay kurumun raporuna çok daha fazla ağırlık verildi; doğrusu ortalama almaktı."
+  },
+  {
+   "on": "CRT'nin diğer iki sorusu",
+   "arka": "5 makine-5 widget-5 dakika → 100 makine 100 widget'ı 5 dakikada yapar. Her gün ikiye katlanan nilüfer 48 günde gölü kaplıyorsa yarısını 47 günde kaplar."
+  },
+  {
+   "on": "Kötü font deneyi",
+   "arka": "40 Princeton öğrencisi: normal fontta %90 en az bir hata, soluk küçük fontta %35. Zorlanma Sistem 2'yi uyandırır."
+  },
+  {
+   "on": "Rahat zihin gülümser",
+   "arka": "Kolay tanınan resimler, gözlemcilerin fark edemeyeceği kadar hafif bir gülümseme ve gevşemiş kaşlar yaratır."
+  },
+  {
+   "on": "İsim akıcılığı ve borsa",
+   "arka": "Telaffuzu kolay şirketler ilk hafta daha iyi performans; KAR, LUNMOO gibi kodlar PXG, RDO'dan iyi (kitaba göre)."
+  },
+  {
+   "on": "Salt maruz kalma etkisi (Zajonc)",
+   "arka": "Keyfi bir uyarana tekrar tekrar maruz kalmak ona karşı hafif bir sevgi yaratır; bilinçsiz görülen uyaranlarda daha güçlüdür."
+  },
+  {
+   "on": "Civciv deneyi",
+   "arka": "Kabuktayken bir tona maruz kalan civcivler, yumurtadan çıkınca o tonu duyduklarında daha az sıkıntı çığlığı attı."
+  },
+  {
+   "on": "Uzak Çağrışım Testi (RAT)",
+   "arka": "Mednick: üç kelimenin ortak çağrışımını bulmak (cottage/Swiss/cake → cheese; dive/light/rocket → sky)."
+  },
+  {
+   "on": "Ruh hali ve sezgi",
+   "arka": "İyi ruh hali sezgisel isabeti iki katından fazla artırdı; üzgün katılımcılar şans düzeyindeydi."
+  },
+  {
+   "on": "İki küme",
+   "arka": "İyi ruh hali–sezgi–yaratıcılık–saflık–Sistem 1 / üzüntü–tetiktelik–şüphe–analitik yaklaşım–çaba."
+  },
+  {
+   "on": "Söz: “Fontu okumayı zorlaştırıyor diye iş planlarını reddetmeyelim.”",
+   "arka": "Okuma kolaylığı içerik kalitesinin göstergesi değildir."
+  },
+  {
+   "on": "Söz: “Bu kadar sık tekrarlandığı için inanmaya meyilliyiz, ama bir kez daha düşünelim.”",
+   "arka": "Tekrar tanıdıklık, tanıdıklık da doğruluk hissi yaratır."
+  },
+  {
+   "on": "Söz: “Tanıdıklık sevgi doğurur. Bu bir salt maruz kalma etkisi.”",
+   "arka": "Tekrarlanan güvenli uyaran hafif bir sevgi uyandırır."
+  },
+  {
+   "on": "Söz: “Bugün çok iyi bir ruh halindeyim ve Sistem 2'm her zamankinden zayıf. Ekstra dikkatli olmalıyım.”",
+   "arka": "İyi ruh hali Sistem 2'nin denetimini gevşetir."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu şemada solda bilişsel rahatlığa yol açan girdiler gösteriliyor. Kitaba göre aşağıdakilerden hangisi bu girdilerden biri değildir?",
+   "secenekler": [
+    "Tekrarlanmış deneyim",
+    "Net görüntü",
+    "Kötü bir ruh hali",
+    "Hazırlanmış fikir"
+   ],
+   "aciklama": "Şekil 5'teki girdiler tekrarlanmış deneyim, net görüntü, hazırlanmış fikir ve iyi ruh halidir. Kötü ruh hali tam tersine bilişsel zorlanma yaratır."
+  },
+  {
+   "soru": "Şemanın sağ tarafı bilişsel rahatlığın sonuçlarını gösteriyor. Aşağıdakilerden hangisi bu sonuçlardan biri değildir?",
+   "secenekler": [
+    "Doğru gelir",
+    "Kuşku uyandırır",
+    "Tanıdık hissettirir",
+    "İyi hissettirir"
+   ],
+   "aciklama": "Rahatlık hâlinde bir şey tanıdık, doğru, iyi ve zahmetsiz gelir. Şüphe ve tetiktelik ise bilişsel zorlanmanın sonuçlarıdır."
+  }
+ ]
+}

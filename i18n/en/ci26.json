@@ -1,0 +1,426 @@
+{
+"id": "ci26",
+"kitap": "cialdini",
+"bolum": "Chapter 4 — Social Proof: Truths Are Us",
+"baslik": "The Principle of Social Proof: Whatever Others Do Is Right",
+"alt": "From canned laughter to the tip jar to children who overcome their fear of dogs",
+"ozet": "According to Cialdini, one of the ways we decide what is correct is by looking at what other people think is correct. In this module you will learn why canned laughter, which everyone says they hate, actually works, why tip jars are “salted” in advance, and how social proof has been used to treat phobias and shyness. The principle's greatest strength and its greatest weakness come from the same place.",
+"dersler": [
+{
+"baslik": "No one likes canned laughter, yet television won't give it up",
+"metin": "One day Cialdini asks the students, telephone repairmen, professors and janitor who come into his office what they think of canned laughter; the reaction is invariably negative: stupid, phony, obvious. So why do television executives, who are experts at giving the public what it wants, insist on laugh tracks that viewers dislike and that even their most talented directors, writers and actors sometimes fight to have removed? The answer is simple: they know what the research says. Experiments show that canned laughter makes audiences laugh longer and more often and rate the material as funnier. Some evidence indicates that canned laughter is most effective for poor jokes. So it is no surprise that television, full of weak situation comedies, is full of canned laughter.",
+"noktalar": [
+"Viewers say they don't like canned laughter",
+"Yet it makes them laugh more often and longer",
+"The material is rated as funnier",
+"Most effective for poor jokes"
+]
+},
+{
+"baslik": "Defining the principle of social proof",
+"metin": "What is really strange is not the executives but the audience: why does a laugh that is obviously fake, produced by a technician at the push of a button, make us laugh? Cialdini explains it with the principle of social proof: one means we use to determine what is correct is to find out what other people think is correct. The principle applies especially to deciding what constitutes correct behavior: we view a behavior as more correct in a given situation to the degree that we see others performing it. Whether the question is what to do with an empty popcorn box in a movie theater, how fast to drive on a certain stretch of highway, or how to eat the chicken at a dinner party, the actions of those around us are decisive.",
+"noktalar": [
+"Social proof: determining what is correct by looking at what others find correct",
+"Especially powerful in questions of “correct behavior”",
+"The more people do it, the more correct it seems",
+"Everyday examples: litter, speed, table manners"
+]
+},
+{
+"baslik": "Strength and weakness from the same source: a shortcut and fake evidence",
+"metin": "The tendency to see an action as more appropriate when others are doing it normally works quite well: as a rule, we make fewer mistakes by acting in accord with social evidence than contrary to it; usually, when a lot of people are doing something, it is the right thing to do. This feature is simultaneously the principle's major strength and its major weakness. Like the other weapons of influence, it provides a convenient shortcut for deciding how to behave, but it leaves those who use the shortcut open to profiteers lying in wait along its path. With canned laughter, the problem is not that we look to others' laughter, but that we do so automatically even in response to patently fake laughter. One disembodied feature of humor, a sound, works like the essence of humor.",
+"noktalar": [
+"Following the majority usually means fewer mistakes",
+"Shortcut = strength + weakness",
+"The problem is not using the principle but responding to fake proof too",
+"A sound alone stands in for humor"
+]
+},
+{
+"baslik": "The turkey and the polecat: sound standing in for substance",
+"metin": "Cialdini returns to the example from Chapter 1: mother turkeys display or withhold maternal care based on the particular “cheep-cheep” of their chicks. That is why a stuffed polecat playing a recorded “cheep-cheep” could even be mothered. According to the author, the relationship between the average viewer and the laugh-track-playing television executive is uncomfortably similar. We have become so accustomed to taking others' laughter as evidence of what is funny that we, too, can be made to respond to the sound and not to the substance of the real thing. The executives exploit our preference for shortcuts: their tapes cue our tapes; click, whirr.",
+"noktalar": [
+"The mother turkey responds to the “cheep-cheep” sound",
+"Even a stuffed polecat playing the sound was mothered",
+"Canned laughter = a human “cheep-cheep”",
+"Automatic response to partial evidence: click, whirr"
+]
+},
+{
+"baslik": "Social proof for profit: the tip jar, the collection basket, the ringers",
+"metin": "Bartenders often “salt” their tip jars with a few dollar bills at the beginning of the evening to give the impression that previous customers left folding money; this suggests that tipping with bills is proper barroom behavior. Church ushers sometimes salt collection baskets for the same reason, and proceeds go up. Evangelical preachers are known to seed their audiences with “ringers,” rehearsed to come forward at a specified time to give witness and donations. According to an Arizona State University research team that infiltrated the Billy Graham organization, by the time Graham arrived in town and made his altar call, “an army of six thousand wait with instructions on when to come forth at varying intervals to create the impression of a spontaneous mass outpouring.”",
+"noktalar": [
+"The tip jar is filled in advance",
+"Collection baskets are “salted” in advance",
+"Rehearsed fake participants (ringers)",
+"The Graham organization: a ready-made crowd of 6,000"
+]
+},
+{
+"baslik": "Advertising, telethons, discos and sales training",
+"metin": "Advertisers love to say that a product is the “fastest-growing” or “largest-selling,” because instead of proving directly that the product is good, they need only say that many others think so. The producers of charity telethons devote inordinate amounts of time to listing viewers who have already pledged; the message to the holdouts is clear: “Look at all the people who have decided to give. It must be the correct thing to do.” At the height of the disco craze, certain discotheque owners manufactured visible social proof of their clubs' quality by creating long waiting lines outside when there was plenty of room inside. Salespeople are taught to spice their pitches with accounts of individuals who have bought the product. Sales consultant Cavett Robert's advice sums up the principle: “Since 95 percent of the people are imitators and only 5 percent initiators, people are persuaded more by the actions of others than by any proof we can offer.”",
+"noktalar": [
+"“Largest-selling” = the message that many people like it",
+"Telethons: the list of donors is read out",
+"Discos: a line outside while it's empty inside",
+"Cavett Robert: 95% imitators, 5% initiators"
+]
+},
+{
+"baslik": "Bandura: overcoming a fear of dogs by watching",
+"metin": "Researchers, too, have used procedures based on social proof, sometimes with astounding results. Psychologist Albert Bandura and his colleagues showed that people with phobias can be rid of these extreme fears in an amazingly simple way. In an early study, nursery-school-age children who were terrified of dogs watched a little boy playing happily with a dog for twenty minutes a day. After only four days, 67 percent of these children were willing to climb into a playpen with a dog and stay there petting it even when everyone else left the room. When tested again one month later, the improvement had not disappeared; in fact, the children were more willing than ever to interact with dogs.",
+"noktalar": [
+"Watching a child play with a dog, 20 minutes a day",
+"After 4 days, 67% of the children stayed in a playpen with a dog",
+"A month later the effect persisted, and had even grown",
+"Modeling reduces fear"
+]
+},
+{
+"baslik": "Film works too, and more people are better",
+"metin": "A second study of children who were exceptionally afraid of dogs produced an important practical finding: to reduce their fear, it was not necessary to show another child playing with a dog live; film clips had the same effect. And the most effective clips showed not one child but a variety of children interacting with their dogs. According to Cialdini, this shows that the principle of social proof works best when the proof is provided by the actions of many other people.",
+"noktalar": [
+"A live demonstration isn't necessary; film works too",
+"Many models are more effective than one",
+"Social proof grows stronger as the amount of proof increases",
+"Practical upshot: scalable therapy"
+]
+},
+{
+"baslik": "O'Connor: a 23-minute film for withdrawn children",
+"metin": "Psychologist Robert O'Connor worked with very shy preschool children who stood alone at the fringes of their peers' games. He worried that this early pattern of isolation would create social discomfort lasting into adulthood. He made a film of eleven different scenes set in a nursery school: in each, a solitary child first watched an ongoing social activity, then joined it, to everyone's enjoyment. He selected the most withdrawn children from four preschools and showed them the film. The children immediately began interacting with their peers at the level of the normal children. When he returned six weeks later, the withdrawn children who had not seen the film were still isolated, while those who had seen it were now among the leaders of their schools in social activity. According to the author, a twenty-three-minute film viewed just once was enough to reverse a pattern that might have lasted a lifetime.",
+"noktalar": [
+"11 scenes: a lone child watches, then joins, and everyone is happy",
+"The most withdrawn children from four preschools",
+"Immediate interaction at a normal level",
+"6 weeks later: among the leaders in social activity",
+"A single viewing, 23 minutes"
+]
+}
+],
+"puf": [
+"A product being presented as “bestselling” or “most popular” does not mean it is right for you; compare it with your own needs.",
+"Remember that the crowd you see in a tip jar, a donation box or a comment section may have been placed there in advance.",
+"A line in front of a venue may indicate quality, but it may also be artificial; look at how full it is inside and at genuine reviews too.",
+"Ask yourself why you find something funny or good: is it really, or because the people around you are reacting that way?",
+"For ethical persuasion: sharing the experiences of people who have genuinely adopted a product or idea is powerful social proof; never resort to made-up testimonials.",
+"If you want to help someone overcome a fear, show them examples of other people overcoming the same fear; this is Bandura's method.",
+"Showing several examples from different people, rather than a single success story, increases persuasive power.",
+"For a shy child or a new employee, showing similar people joining the group and enjoying it can be more effective than long lectures.",
+"For your own social anxiety: watching someone like you join a conversation and be well received can give you courage; seek out such models deliberately.",
+"If a salesperson keeps telling stories about other customers, know that this is a sales technique and ask separately for concrete information.",
+"If a “thousands have joined” message in a telethon or campaign is speeding up your decision, pause and evaluate the cause itself.",
+"Don't reject social proof altogether; it usually works. The real skill is noticing the moments when the proof is fake or partial."
+],
+"senaryolar": [
+{
+"durum": "You walk past a newly opened restaurant. There is a long line at the door, but looking through the window you see many empty tables inside.",
+"soru": "Based on what Cialdini describes, how should you interpret this?",
+"secenekler": [
+"The line proves the restaurant is definitely very good",
+"The line may be artificial; other information is needed too",
+"The empty tables definitively show the kitchen is inadequate",
+"You should always stay away from places with long lines"
+],
+"aciklama": "During the disco craze, some club owners created an impression of quality by forming lines outside while there was room inside. A line can be information, but on its own it is not reliable proof."
+},
+{
+"durum": "You run a small café and want customers to leave tips. A friend suggests filling the jar with a few bills every morning.",
+"soru": "From the perspective of this chapter, which approach is most honest and effective?",
+"secenekler": [
+"Filling the jar with fake bills and hiding the fact",
+"Making customers feel rude if they don't tip",
+"Keeping the real tips visible without creating a false impression",
+"Removing the tip jar entirely and never raising the subject"
+],
+"aciklama": "The book describes bartenders salting their jars in advance and says it works. But keeping real tips visible provides the same social proof without deception."
+},
+{
+"durum": "Your young nephew is very afraid of dogs and doesn't want to go to the park. His family doesn't know how to persuade him.",
+"soru": "According to Bandura's studies, which approach is most effective?",
+"secenekler": [
+"Having him watch videos of various children playing happily with dogs",
+"Telling him his fear is silly and forcing him to touch a dog",
+"Keeping him completely away from dogs until his fear passes",
+"Explaining that dogs can be dangerous and telling him to be careful"
+],
+"aciklama": "Sixty-seven percent of fearful children who watched a child playing with a dog stayed in a playpen with a dog after four days; films worked too, and films showing several children were the most effective."
+},
+{
+"durum": "You are watching a recorded comedy show at home. The audience laughter in the background is very loud, and you find yourself laughing often. Afterward, you think the jokes were actually quite weak.",
+"soru": "According to the book, which explanation fits this experience best?",
+"secenekler": [
+"The jokes were actually very good; you are misremembering",
+"The laughter triggered laughing even at weak jokes",
+"Watching a recording is always a funnier experience",
+"Laugh tracks affect only children, not adults"
+],
+"aciklama": "According to research, canned laughter makes audiences laugh more and longer and rate the material as funnier; some evidence indicates it is most effective for poor jokes."
+},
+{
+"durum": "You are preparing a web page promoting a software product. The product genuinely has a large number of satisfied users.",
+"soru": "What is the ethical way to use the principle of social proof?",
+"secenekler": [
+"Buying hundreds of fake positive reviews",
+"Having negative reviews written about competitors' products",
+"Repeatedly claiming the product is the best without evidence",
+"Sharing the experiences of real users"
+],
+"aciklama": "Social proof works best when it comes from the behavior of many different people. Sharing real users' experiences is both effective and honest; fake reviews are exactly the kind of counterfeit proof the book warns about."
+},
+{
+"durum": "You are a preschool teacher. There is a child in your class who never joins in the games and stands alone at the edge.",
+"soru": "Which step, inspired by O'Connor's study, is most appropriate?",
+"secenekler": [
+"Forcing the child to join in front of the class every day",
+"Showing scenes of children joining a group and enjoying it",
+"Leaving the child completely alone and waiting",
+"Telling the parents the child has a serious problem"
+],
+"aciklama": "O'Connor's film showed eleven scenes of solitary children joining activities and enjoying them; withdrawn children who watched it once became more social immediately and lastingly."
+}
+],
+"sorular": [
+{
+"soru": "What did the people Cialdini asked in his office think about canned laughter?",
+"secenekler": [
+"Most found it entertaining",
+"All of them judged it negatively",
+"Half liked it, half didn't",
+"Most said they didn't notice it"
+],
+"aciklama": "The students, repairmen, professors and janitor said they found canned laughter stupid, phony and obvious."
+},
+{
+"soru": "According to research, for which kind of material is canned laughter most effective?",
+"secenekler": [
+"For poor jokes",
+"For very good jokes",
+"For political satire",
+"For children's programs"
+],
+"aciklama": "Some evidence indicates that canned laughter works best for weak jokes."
+},
+{
+"soru": "What does the principle of social proof say?",
+"secenekler": [
+"We determine what is correct by looking at others",
+"Expert opinion always outweighs the majority",
+"People imitate those unlike themselves",
+"Scarce things seem more valuable"
+],
+"aciklama": "One of the ways we decide what is correct is by finding out what other people think is correct."
+},
+{
+"soru": "According to the book, what is both the greatest strength and the greatest weakness of the principle of social proof?",
+"secenekler": [
+"It works only for experts",
+"It appeals directly to emotions",
+"It requires long thought every time",
+"The majority is usually right"
+],
+"aciklama": "When many people do something, it is usually the right thing; this handy shortcut also leaves the door open to profiteers."
+},
+{
+"soru": "How does the turkey-and-polecat example relate to canned laughter?",
+"secenekler": [
+"Both involve animals",
+"A partial sound takes the place of reality",
+"In neither is the response learned at all",
+"In both the response occurs only once"
+],
+"aciklama": "The mother turkey responds to the “cheep-cheep” sound; we too respond to recorded laughter even in the absence of a real audience."
+},
+{
+"soru": "Why do bartenders put a few dollars in their tip jars at the beginning of the evening?",
+"secenekler": [
+"To cover the need for change during the day",
+"To make tipping with bills seem normal",
+"So the jar doesn't look empty and get stolen",
+"To show their boss how much they earn"
+],
+"aciklama": "The impression that previous customers left bills suggests that this is the proper behavior."
+},
+{
+"soru": "According to the Arizona State team, how large a ready-made crowd was waiting at Billy Graham's altar call?",
+"secenekler": [
+"Six thousand",
+"Six hundred",
+"About a thousand",
+"Ten thousand"
+],
+"aciklama": "An army of six thousand was waiting with instructions on when to come forth at varying intervals to create the impression of a spontaneous mass outpouring."
+},
+{
+"soru": "Why do advertisers love to say a product is the “largest-selling”?",
+"secenekler": [
+"Because they are legally required to say so",
+"Because they can easily raise the price",
+"Because it indirectly disparages competitors",
+"Because they don't have to prove the product is good"
+],
+"aciklama": "Instead of proving directly that the product is good, saying that many people think so seems proof enough."
+},
+{
+"soru": "During the disco craze, what did some club owners do to manufacture social proof?",
+"secenekler": [
+"Let celebrities in free every night",
+"Created lines outside while it was empty inside",
+"Suddenly raised the entrance fee sharply",
+"Had fake press members wait at the door"
+],
+"aciklama": "They manufactured visible proof of their quality by creating long lines outside while there was plenty of room inside."
+},
+{
+"soru": "According to Cavett Robert, what percentage of people are imitators?",
+"secenekler": [
+"About 50 percent",
+"75 percent",
+"95 percent",
+"5 percent"
+],
+"aciklama": "According to Robert, 95 percent of people are imitators and only 5 percent are initiators."
+},
+{
+"soru": "In Bandura's early study, how long did the dog-fearing children watch the model each day?",
+"secenekler": [
+"About five minutes",
+"Twenty minutes",
+"One hour",
+"Two hours"
+],
+"aciklama": "Each day, the children watched a little boy playing happily with a dog for twenty minutes."
+},
+{
+"soru": "In Bandura's study, what percentage of the children were willing to climb into a playpen with a dog after four days?",
+"secenekler": [
+"33 percent",
+"About 50 percent",
+"67 percent",
+"90 percent"
+],
+"aciklama": "After only four days, 67 percent of the children were willing to climb into a playpen with a dog and stay there even when everyone left."
+},
+{
+"soru": "In Bandura's study, what did the measurement one month later show?",
+"secenekler": [
+"The children were even more willing with dogs",
+"The fears had completely returned",
+"The effect had been cut in half",
+"The measurement could not be made"
+],
+"aciklama": "The improvement had not disappeared; the children had become more willing than ever to interact with dogs."
+},
+{
+"soru": "In the second study on fear of dogs, which film clips were most effective?",
+"secenekler": [
+"Those showing a single child",
+"Those showing many children",
+"Those showing an adult trainer",
+"Those showing only dogs"
+],
+"aciklama": "Clips showing a variety of children interacting with their dogs, rather than a single child, were most effective; social proof grows stronger when it comes from many people."
+},
+{
+"soru": "How many scenes did O'Connor's film contain?",
+"secenekler": [
+"Five",
+"Seven",
+"Eleven",
+"Twenty-three"
+],
+"aciklama": "The film consisted of eleven scenes, each showing a solitary child joining an activity; its total length was twenty-three minutes."
+},
+{
+"soru": "When O'Connor returned six weeks later, what did he find about the withdrawn children who had seen the film?",
+"secenekler": [
+"They had gone back to their old isolation",
+"They were leading their schools in social activity",
+"They were talking only to their teachers",
+"They were at the same level as the other withdrawn children"
+],
+"aciklama": "While the withdrawn children who had not seen the film were still isolated, those who had seen it were among the leaders of their schools in social activity."
+},
+{
+"soru": "According to Cialdini, what is the real “folly” regarding canned laughter?",
+"secenekler": [
+"Never looking at others' laughter",
+"Enjoying watching comedy",
+"Responding even to patently fake laughter",
+"Fighting laugh tracks in court"
+],
+"aciklama": "Looking to others' laughter is in keeping with the principle; the folly is that we do so automatically even in response to patently fake laughter."
+}
+],
+"kartlar": [
+{
+"on": "The principle of social proof",
+"arka": "When deciding what is correct, we look at what others think is correct, especially regarding correct behavior."
+},
+{
+"on": "The effect of canned laughter",
+"arka": "It makes people laugh longer and more often and makes material seem funnier; it is most effective for poor jokes."
+},
+{
+"on": "The principle's strength and weakness",
+"arka": "The majority is usually right (strength); this shortcut is easily fooled by fake proof (weakness)."
+},
+{
+"on": "The real folly",
+"arka": "Not looking at others' reactions, but responding automatically even to an obviously fake reaction."
+},
+{
+"on": "The turkey and the polecat",
+"arka": "A mother turkey mothered a stuffed polecat that played a “cheep-cheep” sound; canned laughter is our “cheep-cheep.”"
+},
+{
+"on": "Salting the tip jar",
+"arka": "Bartenders put in a few dollars at the start of the evening; this creates the impression that tipping with bills is normal."
+},
+{
+"on": "Ringers",
+"arka": "People rehearsed to come forward at a specified moment in a sermon to give witness and donations."
+},
+{
+"on": "The Billy Graham organization",
+"arka": "According to the Arizona State team, a ready-made crowd of 6,000 was waiting to create the impression of spontaneous enthusiasm."
+},
+{
+"on": "“Fastest-growing / largest-selling”",
+"arka": "Advertising language that says many people like a product instead of proving that it is good."
+},
+{
+"on": "Reading names on telethons",
+"arka": "The message to the holdouts: “Look at all the people who have decided to give. It must be the correct thing to do.”"
+},
+{
+"on": "Disco lines",
+"arka": "Creating an impression of quality by forming a line outside while there is room inside."
+},
+{
+"on": "Cavett Robert's maxim",
+"arka": "95% of people are imitators, 5% initiators; people are persuaded more by others' actions than by proof."
+},
+{
+"on": "Bandura — fear of dogs",
+"arka": "Of fearful children who watched a child play with a dog for 20 minutes a day, 67% stayed in a playpen with a dog after 4 days."
+},
+{
+"on": "Bandura — one month later",
+"arka": "The improvement persisted; the children were more willing than ever with dogs."
+},
+{
+"on": "The film-clip finding",
+"arka": "A live model isn't necessary; clips showing several children were the most effective."
+},
+{
+"on": "O'Connor's film",
+"arka": "11 scenes, 23 minutes: a lone child watches, joins, everyone enjoys it. Shown to the most withdrawn children of four preschools."
+},
+{
+"on": "O'Connor — the result",
+"arka": "Immediate interaction at a normal level; 6 weeks later the viewers were leaders in social activity, while non-viewers were still isolated."
+}
+],
+"gorsel_sorular": []
+}

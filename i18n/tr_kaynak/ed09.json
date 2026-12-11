@@ -1,0 +1,445 @@
+{
+ "id": "ed09",
+ "kitap": "ekmanduygu",
+ "bolum": "Bölüm 4 — Duygusal Davranmak",
+ "baslik": "Eylem Dürtüleri, Beden ve Kaçınılmaz Değişimler",
+ "alt": "Yüz ve sesin ötesinde: duygu bedeni, düşünceyi ve düzenlemeyi nasıl değiştirir?",
+ "ozet": "Ekman duygunun yüz ve ses dışındaki bileşenlerini anlatıyor: her duygunun evrensel eylem dürtüleri, kültüre ve kişiye özgü öğrenilmiş eylemler, otonom sinir sistemindeki değişimler, düşünce ve hafızadaki kaymalar ve erken öğrenilen düzenleme örüntüleri. Bütün bunlar, seçmeden yaşadığımız “kaçınılmaz” bir değişimler çağlayanı oluşturur.",
+ "dersler": [
+  {
+   "baslik": "Eylem dürtüleri: her duygunun bedendeki eğilimi",
+   "metin": "Yüz ve ses sinyallerine ek olarak tanınabilen duygusal eylem dürtüleri de vardır. Ekman bunların yüz ve ses ifadeleri kadar evrensel olduğuna inanıyor, ama pek araştırılmadıklarını söylüyor. Öfkede ve bazı keyif türlerinde duygu tetikleyicisine yaklaşma dürtüsü vardır. Korkuda, fark edilmemeyi sağlayacaksa donma, sağlamayacaksa tehlikeden uzaklaşma dürtüsü vardır. Tiksintide benzer ama daha zayıf bir dürtü vardır; amaç uzaklaşmaktan çok iğrenç şeyden kurtulmaktır: görselse başını çevirmek, tat ya da kokuysa öğürmek, hatta kusmak. Üzüntüde, ıstırapta değil, genel kas tonusu kaybolur; duruş çöker, eylemsiz bir geri çekilme olur. Küçümsemede nesneye tepeden bakma dürtüsü, şaşkınlık ve hayranlıkta (wonderment) nesneye sabitlenmiş dikkat görülür. Rahatlamada beden gevşer; dokunsal hazda kaynağa doğru hareket, diğer duyusal hazlarda ise belki yalnızca bakışla kaynağa yönelme olur. Zor bir sayı alan sporcuları izlemek, bir başarıdan gurur duyulan anda çoğu zaman ellerin katıldığı bir eylem dürtüsü olabileceğini düşündürür. Yoğun eğlenmedeki kahkaha, kahkaha spazmlarıyla birlikte tekrarlı beden hareketleri üretir.",
+   "noktalar": [
+    "Öfke ve bazı keyifler: yaklaşma",
+    "Korku: donma ya da kaçma",
+    "Tiksinti: kurtulma, baş çevirme, öğürme",
+    "Üzüntü (ıstırap değil): kas tonusu kaybı, çökmüş duruş",
+    "Küçümseme: tepeden bakma; şaşkınlık: sabit dikkat",
+    "Rahatlama: gevşeme; gurur: eller; kahkaha: tekrarlı hareket"
+   ]
+  },
+  {
+   "baslik": "Eylem dürtüleri neden “sinyal” sayılmaz?",
+   "metin": "Teknik olarak bu dürtülerin hiçbiri sinyal sayılmaz, çünkü evrim boyunca özellikle bilgiyi açıkça iletmek amacıyla geliştirilmemişlerdir. Ekman onları yine de anlatıyor, çünkü hangi duygunun yaşandığına dair bilgi verebilirler. Yüz ve ses sinyalleri gibi istemsizdirler, ama muhtemelen bastırılmaları çok daha kolaydır. Onlar da evrensel ve önceden ayarlıdır (preset); yani öğrenmemiz gerekmez.",
+   "noktalar": [
+    "Evrim onları bilgi iletmek için “tasarlamadı”",
+    "Yine de hangi duygu olduğunu gösterir",
+    "İstemsiz ama bastırması daha kolay",
+    "Evrensel ve önceden ayarlı"
+   ]
+  },
+  {
+   "baslik": "Öğrenilmiş eylemler ve alışkanlıklar",
+   "metin": "Duygusalken yaptığımız diğer her şey öğrenilmiştir ve büyük olasılıkla kültüre ya da kişiye özgüdür. Fiziksel etkinlikleri ve söylediğimiz sözleri içeren bu öğrenilmiş eylemler, duygunun tetikleyicisiyle ve duygusal anda gelişen olaylarla başa çıkmada neyin işe yaradığına dair ömür boyu süren deneyimimizin (ve değerlendirmemizin) ürünüdür. Önceden ayarlı, otomatik duygusal eylemlerimizle uyumlu eylemleri öğrenmek daha kolay ve hızlıdır: korku için saldırıdan çok gerçek ya da mecazi geri çekilme içeren bir eylem örüntüsü daha kolay öğrenilir. Ama herhangi bir eylem örüntüsü herhangi bir duygu için yerleşebilir ve bir kez öğrenildi mi önceden ayarlıymış gibi otomatik çalışır. Duygusal ifade ve eylemlere bilerek müdahale edebiliriz; müdahale, düşünülmeden, aşırı öğrenilmiş bir alışkanlıkla da olabilir: duvar ören adam bunu bilinçli seçim olmadan yapabilir. Ekman'a göre çoğu insan için bir eylemi önlemek, yüzdeki ya da sesteki her duygu izini tamamen silmekten daha kolaydır, çünkü iskelet kaslarımız üzerinde mükemmel bir istemli kontrolümüz vardır; sözlerimiz ve beden kaslarımız, yüz kaslarımızdan ve ses ayarlarımızdan çok daha iyi kontrol edilir. İstemsiz olan her şey de evrimin ürünü değildir: alışkanlıklar öğrenilir ve çoğu zaman farkındalık dışında otomatik çalışır. Duygunun ilk bir-iki saniyesi genellikle önceden ayarlı yüz ve ses ifadelerini, önceden ayarlı ve öğrenilmiş eylemleri ve görünmeyen diğer değişimleri bir arada içerir.",
+   "noktalar": [
+    "Diğer her şey öğrenilmiş ve kültüre/kişiye özgü",
+    "Önceden ayarlı eğilime uyan eylem daha kolay öğrenilir (korku → geri çekilme)",
+    "Öğrenilen eylem otomatikleşir",
+    "Eylemi önlemek, yüz/ses izini silmekten kolay",
+    "İstemsiz ≠ evrimsel; alışkanlık da istemsizdir"
+   ]
+  },
+  {
+   "baslik": "Otonom sinir sistemi (ANS) değişimleri",
+   "metin": "Duygu sırasında bazı içsel fizyolojik değişimler de görünür ya da duyulur işaretler üretir. Robert Levenson ve Ekman, otonom sinir sisteminde (autonomic nervous system, ANS) duygu sırasında olan değişimleri incelediler: bazen görebildiğimiz ya da kokusunu alabildiğimiz terleme, duyabildiğimiz solunum ve görünmeyen kalp etkinliği ile deri sıcaklığı. İncelenen her duygu için farklı ANS etkinliği örüntüleri bulmaları, önceden ayarlı eylemler fikrini de destekliyor. Hem öfkede hem korkuda kalp hızlanır ve kişiyi harekete hazırlar. Öfkede ellere kan akışı artar, eller ısınır ve vurmaya ya da öfkenin nesnesiyle uğraşmaya hazırlanır. Korkuda kan bacaklara gider, eller soğur ve bacak kasları kaçmaya hazırlanır. Terleme, özellikle yoğun olduklarında, korku ve öfkeyle artar. Solunum korku, öfke ve ıstırapta hızlanır; rahatlamada ise farklı bir nefes, iç çekme görülür. Ekman kızarmayı (blushing) da görünür bir işaret olarak anıyor ama bunu kitabın sonuç bölümüne bırakıyor.",
+   "noktalar": [
+    "ANS: terleme, solunum, kalp, deri sıcaklığı",
+    "Her duygunun ayrı ANS örüntüsü",
+    "Öfke: kalp hızlı, eller ısınır (vurmaya hazırlık)",
+    "Korku: kalp hızlı, kan bacaklara, eller soğur (kaçış)",
+    "Solunum: korku, öfke, ıstırapta artar; rahatlamada iç çekme"
+   ]
+  },
+  {
+   "baslik": "Düşüncedeki değişimler ve ilk düzenleme örüntüsü",
+   "metin": "Görülemeyen ve duyulamayan içsel değişimlere gelince: düşüncenin duygusal an boyunca nasıl değiştiğine dair pek araştırma yok, ama Ekman çevremizi yorumlama biçimimizde köklü bir değişim olduğundan neredeyse emin. Araştırmalar, yaşanan duyguyla ilgili anıların, o duyguyu yaşamıyorken kolay erişilemeyen anılar dâhil, geri çağrıldığını gösteriyor. En önemlisi, olanı duygumuzla tutarlı biçimde değerlendirir, onu haklı çıkarır ve sürdürürüz; beklentiler ve yargılar genellikle duyguyu azaltmak yerine korumaya hizmet eder. Bir başka içsel değişim duygusal davranışı düzenleme girişimidir. Geleneksel olarak düzenlemenin duygu başladıktan sonra olduğu düşünülür; bilinçli kontrol girişimleri gerçekten de duygu fark edildikten sonra olur. Ama Richard Davidson düzenlemenin sinyal, düşünce değişimi ve eylem dürtüleriyle eşzamanlı da gerçekleştiğini öne sürüyor. Ekman buna katılıyor: başlangıçta, öteki değişimlerle iç içe, istemsiz bir düzenleme evresi var; ancak Davidson bu süreçlerin ne olduğunu ve nasıl yerleştiğini henüz netleştirmedi. Ekman'a göre bu ilk düzenleme örüntüsü öğrenmeye, muhtemelen erken toplumsal öğrenmeye dayanıyor ve potansiyel olarak değiştirilebilir. İçinde, bir duyguyu yaşadığımızın ne kadar çabuk bilincine vardığımız, bilince varınca durumumuzu ne kadar kolay tanıyıp adlandırdığımız ve eyleme hemen bir fren mi koyduğumuz, yoksa tersine dürtüsel eylemlere mi kapıldığımız olabilir. Bu örüntüler o kadar iyi öğrenilmiştir ki istemsiz çalışır ve değişime dirençlidir; ne kadar dirençli bilinmiyor, ama biraz bile değişebiliyorlarsa duygusal hayatı değiştirmek için büyük bir fırsat demektir.",
+   "noktalar": [
+    "Duyguyla ilgili anılar geri çağrılır",
+    "Değerlendirme duyguyu haklı çıkarıp sürdürür",
+    "Davidson: düzenleme duyguyla eşzamanlı başlar",
+    "İlk düzenleme örüntüsü erken öğrenilir, değişebilir olabilir",
+    "İçeriği: fark etme hızı, adlandırma, fren ya da dürtüsellik"
+   ]
+  },
+  {
+   "baslik": "Duygusuz adam: mizaç mı, öğrenme mi?",
+   "metin": "Ekman, duygusal tepkilerinde o kadar ölçülü ki hayatından memnun olmayan ve daha duygusal tepki verebilmek isteyen birini düşünmemizi istiyor. Mizaç (temperament), yani genetik temelli duygusal yatkınlık, bu soluk duygusal hayatın bir açıklaması olabilir. Ama duygusal düzenleme hayatın çok erken döneminde öğreniliyorsa, belki bu adam duygularını aşırı kontrol etmeye yol açan deneyimler yaşamıştır: belki en küçük duygu işaretinde cezalandırılmış, küçümsenmiş ya da görmezden gelinmiştir. Davranışı öğrenilmiş düzenlemeden kaynaklanıyorsa tepkilerini değiştirme ihtimali vardır; doğal mizacına dayanıyorsa değişim şansı azdır. Bu tür ilk düzenleme örüntülerinin varlığı, bebeğin ve çocuğun başkalarıyla etkileşiminin kişinin sonraki duygusal hayatını yapılandırmada ne kadar önemli olduğunu gösterir; bu, konuyla ilgili pek çok başka araştırmayla ve psikanalizin temel bir ilkesiyle uyumludur.",
+   "noktalar": [
+    "Mizaç = genetik temelli duygusal yatkınlık",
+    "Aşırı kontrol: duygu gösterince cezalandırılmış, küçümsenmiş, görmezden gelinmiş olmak",
+    "Öğrenilmişse değişebilir; mizaçsa zor",
+    "Erken etkileşimler duygusal hayatı biçimlendirir"
+   ]
+  },
+  {
+   "baslik": "Kaçınılmaz değişimler çağlayanı",
+   "metin": "Bir duygunun pençesindeyken, seçmeden ve hemen farkına varmadan, saniyenin kesirlerinde bir değişimler çağlayanı yaşanır: yüz ve sesteki duygusal sinyaller; önceden ayarlı eylemler; öğrenilmiş eylemler; bedenimizi düzenleyen otonom sinir sistemi etkinliği; davranışımızı sürekli değiştiren düzenleme örüntüleri; ilgili anıların ve beklentilerin geri çağrılması; ve içimizde ve dünyada olanı nasıl yorumladığımız. Ekman bir dipnotta nörokimyamızda da değişimler olduğunu ama bunları ele almadığını belirtiyor. Bu değişimler istemsizdir, onları seçmeyiz; psikolog Robert Zajonc bunlara kaçınılmaz (inescapable) diyor. Onların farkına vararak, ki genellikle duygusal an bitmeden bir noktada varırız, istersek onlara müdahale etmeyi seçme şansı buluruz. Ama önce bu kaçınılmaz etkinlik çağlayanını neyin yönettiğini anlamak gerekir.",
+   "noktalar": [
+    "Yedi değişim: sinyaller, preset eylemler, öğrenilmiş eylemler, ANS, düzenleme, anılar/beklentiler, yorum",
+    "Hepsi istemsiz ve saniyenin kesirlerinde",
+    "Zajonc: kaçınılmaz değişimler",
+    "Farkındalık müdahale şansı verir"
+   ]
+  }
+ ],
+ "puf": [
+  "Bedenini dinle: kendini birine doğru eğilirken buluyorsan öfke ya da ilgi, geri çekilip donuyorsan korku, çöküp kalıyorsan üzüntü işareti olabilir.",
+  "Öfkeliyken ellerinin ısındığını, korkarken ellerinin soğuduğunu fark et; bu bedensel ipuçları duyguyu erken tanımana yardım eder.",
+  "Duyguyu yüzünden tamamen silmeye çalışmak yerine eylemini kontrol etmeye odaklan; iskelet kaslarını yönetmek yüz ve sesi yönetmekten kolaydır.",
+  "Duygusalken aklına gelen anıların ve beklentilerin o duyguyu besleyecek şekilde seçildiğini bil; “Hep böyle yapıyor” düşüncesi çoğu zaman duygunun sesidir.",
+  "Duygularını göstermekte çok zorlanıyorsan bunun her zaman mizaç olmadığını, çocuklukta öğrenilmiş bir aşırı kontrol olabileceğini ve değişebileceğini düşün.",
+  "Biri sana tepeden bakıyorsa bunun küçümsemenin eylem dürtüsü olabileceğini bil; kendini savunmadan önce bağlamı değerlendir.",
+  "Bir ortamda gözlerin bir şeye kilitlenip kaldıysa ve nefesin değiştiyse duygunun ne olduğunu adlandırmayı dene: şaşkınlık mı, korku mu?",
+  "Kızgınken yumruklarını sıktığını ya da birine doğru adım attığını fark ettiğinde dur; bu, öfkenin yaklaşma dürtüsüdür ve eylemi önlemek yüzü kontrol etmekten kolaydır.",
+  "Bir duygudan sonra kendine “Bu durumu duygumu haklı çıkaracak şekilde mi yorumluyorum?” diye sor; duygu, beklentilerini ve yargılarını kendini korumak için şekillendirir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir toplantıda eleştirildiğinde ellerinin ısındığını, bedeninin öne doğru eğildiğini ve kalbinin hızlandığını fark ediyorsun.",
+   "soru": "Kitaba göre bu bedensel işaretler hangi duyguya en çok uyar?",
+   "secenekler": [
+    "Korku",
+    "Öfke",
+    "Rahatlama",
+    "Üzüntü"
+   ],
+   "aciklama": "Öfkede kalp hızlanır, ellere kan akışı artıp eller ısınır ve tetikleyiciye yaklaşma dürtüsü vardır. Korkuda ise eller soğur ve kan bacaklara gider."
+  },
+  {
+   "durum": "Bir yakının çok zor bir haber aldıktan sonra hareketsizce oturuyor, omuzları çökmüş, hiçbir şey yapmıyor.",
+   "soru": "Kitaptaki eylem dürtülerine göre bu görünüm en çok hangi duyguya uyar?",
+   "secenekler": [
+    "Öfke",
+    "Küçümseme",
+    "Üzüntü",
+    "Şaşkınlık"
+   ],
+   "aciklama": "Üzüntüde (ıstırapta değil) genel kas tonusu kaybolur; duruş çöker ve eylemsiz bir geri çekilme görülür."
+  },
+  {
+   "durum": "Bir arkadaşın “Ben hiç duygusal tepki veremiyorum; ailemde ağlamak ya da kızmak hep ayıplanırdı. Bu hep böyle mi kalacak?” diye soruyor.",
+   "soru": "Kitabın bakış açısına en uygun cevap hangisi?",
+   "secenekler": [
+    "Duygusuz olmak her zaman sağlıklıdır, değiştirmeye gerek yok",
+    "Bu yalnızca bir ruh hâlidir, yarın geçer",
+    "Kesinlikle genetik bir mizaçtır, hiçbir şey değişmez",
+    "Öğrenilmiş aşırı kontrolse değişme ihtimali var"
+   ],
+   "aciklama": "Ekman, düzenleme erken öğreniliyorsa duygu gösterince cezalandırılmış ya da küçümsenmiş birinin aşırı kontrolü öğrenmiş olabileceğini ve bunun değişebileceğini, mizaca bağlıysa ise değişim şansının az olduğunu söyler."
+  },
+  {
+   "durum": "Partnerin bir tartışmanın ortasında kollarını kavuşturup bir adım geri çekiliyor, bedeni kaskatı kesiliyor ve sesini çıkarmıyor.",
+   "soru": "Kitaptaki eylem dürtülerine göre bu beden dili en çok neye işaret edebilir?",
+   "secenekler": [
+    "Korkudaki donma ya da çekilme dürtüsüne",
+    "Küçümsemenin tepeden bakma dürtüsüne",
+    "Öfkenin tetikleyiciye yaklaşma dürtüsüne",
+    "Rahatlamanın getirdiği beden gevşemesine"
+   ],
+   "aciklama": "Korkuda, fark edilmemeyi sağlayacaksa donma, değilse tehlikeden uzaklaşma dürtüsü vardır. Bu bir ipucudur; kesin yorum için bağlam ve diğer sinyaller gerekir."
+  },
+  {
+   "durum": "Bir arkadaşın çok sinirlendiği bir anda sandalyeyi tekmelemek üzere, ama yüzündeki öfkeyi saklayamıyor. “Yüzümü kontrol edemiyorsam hiçbir şeyi kontrol edemem” diyor.",
+   "soru": "Ekman'ın görüşüne göre ona ne söylemek doğru olur?",
+   "secenekler": [
+    "Sandalyeyi tekmelemek öfkeyi her zaman yok eder",
+    "Eylemi durdurmak yüzü kontrol etmekten kolaydır",
+    "Yüzünü kontrol edemiyorsa eylemini de kesinlikle kontrol edemez",
+    "Önce yüz ifadesini tamamen silmeyi öğrenmesi şarttır"
+   ],
+   "aciklama": "Ekman iskelet kasları üzerinde mükemmel istemli kontrolümüz olduğunu, bu yüzden bir eylemi önlemenin yüz ya da sesteki her izi silmekten daha kolay olduğunu söyler."
+  },
+  {
+   "durum": "Bir yakının öfkelendiği her konuşmada aklına sadece seninle ilgili eski kötü anıların geldiğini, sakinken ise bunları neredeyse hiç düşünmediğini söylüyor.",
+   "soru": "Kitaba göre bu durum nasıl açıklanır?",
+   "secenekler": [
+    "Bu durum yalnızca ruhsal bir bozuklukta görülür",
+    "Öfke hafızayı tamamen siler, yalnızca yalan anılar kalır",
+    "Duygu, kendisiyle uyumlu anıları geri çağırır",
+    "Bu anılar o an tamamen yeni oluşmaktadır"
+   ],
+   "aciklama": "Araştırmalar, yaşanan duyguyla ilgili, normalde kolay erişilemeyen anıların bile duygu sırasında geri çağrıldığını gösterir; bu, duyguyu haklı çıkarıp sürdürür."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Korkudaki eylem dürtüsü hangisidir?",
+   "secenekler": [
+    "Tetikleyiciye doğru yaklaşmak",
+    "Donmak ya da uzaklaşmak",
+    "Nesneye tepeden bakmak",
+    "Kas tonusunu kaybedip çökmek"
+   ],
+   "aciklama": "Korkuda donma (saklanmayı sağlayacaksa) ya da tehlikeden uzaklaşma dürtüsü vardır."
+  },
+  {
+   "soru": "Tiksintideki eylem dürtüsünün asıl amacı nedir?",
+   "secenekler": [
+    "Ona doğru yaklaşmak",
+    "Ona saldırmak",
+    "Nesneden kurtulmak",
+    "Onu dikkatle incelemek"
+   ],
+   "aciklama": "Tiksintide amaç uzaklaşmaktan çok iğrenç nesneden kurtulmaktır: baş çevirme, öğürme, kusma."
+  },
+  {
+   "soru": "Ekman'a göre kas tonusunun kaybı ve çökmüş duruş hangi duyguya özgüdür?",
+   "secenekler": [
+    "Istırap ve acıya",
+    "Korkuya",
+    "Rahatlamaya",
+    "Üzüntüye"
+   ],
+   "aciklama": "Üzüntüde, ıstırapta değil, genel kas tonusu kaybolur ve duruş çöker."
+  },
+  {
+   "soru": "Küçümsemedeki eylem dürtüsü nedir?",
+   "secenekler": [
+    "Nesneye tepeden bakmak",
+    "Nesneye dokunmak",
+    "Nesneye sabit dikkat",
+    "Nesneden kaçmak"
+   ],
+   "aciklama": "Küçümsemede nesneye tepeden bakma dürtüsü vardır."
+  },
+  {
+   "soru": "Eylem dürtüleri neden teknik olarak “sinyal” sayılmaz?",
+   "secenekler": [
+    "Tamamen bilinçli oldukları için",
+    "Bilgi iletmek için evrilmedikleri için",
+    "Hiçbir zaman görülemedikleri için",
+    "Her kültürde farklı biçimde öğrenildikleri için"
+   ],
+   "aciklama": "Evrim boyunca özellikle bilgiyi açıkça iletmek amacıyla geliştirilmemişlerdir; yine de duygu hakkında bilgi verirler."
+  },
+  {
+   "soru": "Eylem dürtüleri ile yüz-ses sinyalleri karşılaştırıldığında hangisi doğrudur?",
+   "secenekler": [
+    "Dürtüler hiç bastırılamaz; sinyaller kolay bastırılır",
+    "Dürtüler yalnızca çocuklarda görülür",
+    "İkisi de istemsiz; dürtü daha kolay bastırılır",
+    "Dürtüler tamamen öğrenilmiştir; sinyaller evrenseldir"
+   ],
+   "aciklama": "Eylem dürtüleri de istemsiz, evrensel ve önceden ayarlıdır, ama muhtemelen bastırılmaları çok daha kolaydır."
+  },
+  {
+   "soru": "Ekman'a göre korku için hangi eylem örüntüsü daha kolay öğrenilir?",
+   "secenekler": [
+    "Saldırı içeren",
+    "Kahkaha içeren",
+    "Yaklaşma içeren",
+    "Geri çekilme"
+   ],
+   "aciklama": "Önceden ayarlı eğilimle uyumlu eylemler daha kolay öğrenilir; korku için bu, gerçek ya da mecazi geri çekilmedir."
+  },
+  {
+   "soru": "Çoğu insan için hangisi daha kolaydır?",
+   "secenekler": [
+    "Bir eylemi önlemek",
+    "Sesteki duygu izini tamamen silmek",
+    "Otonom değişimleri durdurmak",
+    "Yüzdeki duygu izini tamamen silmek"
+   ],
+   "aciklama": "İskelet kasları üzerindeki istemli kontrolümüz sayesinde bir eylemi önlemek, yüz ya da sesteki her izi silmekten kolaydır."
+  },
+  {
+   "soru": "“İstemsiz olan her şey evrimin ürünüdür” ifadesine Ekman nasıl yaklaşır?",
+   "secenekler": [
+    "Yalnızca yüz ifadeleri için doğru bulur",
+    "Yanlış bulur; alışkanlık da istemsizdir",
+    "Yalnızca çocuklar için doğru bulur",
+    "Tamamen doğru bulur"
+   ],
+   "aciklama": "Alışkanlıklar öğrenilir ve çoğu zaman farkındalık dışında otomatik çalışır; istemsiz olmak evrimsel olmak demek değildir."
+  },
+  {
+   "soru": "Öfkede ellerde ne olur?",
+   "secenekler": [
+    "Kan çekilir ve eller soğur",
+    "Eller tamamen uyuşur",
+    "Kan akışı artar, eller ısınır",
+    "Hiçbir değişiklik olmaz"
+   ],
+   "aciklama": "Öfkede ellere kan akışı artar, eller ısınır ve vurmaya hazırlanır."
+  },
+  {
+   "soru": "Korkuda kanın bacaklara gitmesinin işlevi nedir?",
+   "secenekler": [
+    "Dengeyi korumak",
+    "Saldırıya hazırlık",
+    "Isınma",
+    "Kaçmaya hazırlık"
+   ],
+   "aciklama": "Korkuda kan bacaklara gider, eller soğur ve bacak kasları kaçmaya hazırlanır."
+  },
+  {
+   "soru": "Rahatlamada görülen farklı solunum türü hangisidir?",
+   "secenekler": [
+    "İç çekme",
+    "Nefesi tutmak",
+    "Hıçkırık",
+    "Hızlı ve sığ nefes"
+   ],
+   "aciklama": "Solunum korku, öfke ve ıstırapta artar; rahatlamada ise iç çekme görülür."
+  },
+  {
+   "soru": "Duygusal an boyunca hafızada ne olur?",
+   "secenekler": [
+    "Bütün anılar geçici olarak silinir",
+    "Duyguyla ilgili anılar geri çağrılır",
+    "Yalnızca mutlu anılar hatırlanır",
+    "Hafıza hiç değişmez"
+   ],
+   "aciklama": "Yaşanan duyguyla ilgili, normalde kolay erişilemeyen anılar bile geri çağrılır."
+  },
+  {
+   "soru": "Richard Davidson'ın duygusal düzenleme hakkındaki önerisi nedir?",
+   "secenekler": [
+    "Düzenlemenin yalnızca duygu bittikten sonra olduğu",
+    "Düzenlemenin tamamen genetik olduğu",
+    "Düzenlemenin duyguyla eşzamanlı başladığı",
+    "Düzenlemenin yalnızca yetişkinlikte öğrenildiği"
+   ],
+   "aciklama": "Davidson düzenlemenin sinyal, düşünce değişimi ve eylem dürtüleriyle eşzamanlı gerçekleştiğini öne sürer; Ekman katılır."
+  },
+  {
+   "soru": "Ekman'a göre ilk düzenleme örüntüsünün içerebileceği şeylerden biri hangisidir?",
+   "secenekler": [
+    "Duygu kelimelerinin dili",
+    "Yüz kaslarının sayısı",
+    "Kişinin boyu ve kilosu",
+    "Duyguyu fark etme hızı"
+   ],
+   "aciklama": "Fark etme hızı, duyguyu tanıyıp adlandırma kolaylığı ve eyleme fren koyma ya da dürtüselliğe kapılma bu örüntüye dahil olabilir."
+  },
+  {
+   "soru": "Mizaç (temperament) nedir?",
+   "secenekler": [
+    "Genetik temelli duygusal yatkınlık",
+    "Çocuklukta öğrenilen gösterim kuralları",
+    "Geçici bir ruh hâli",
+    "Bir duygu senaryosu"
+   ],
+   "aciklama": "Ekman mizacı genetik temelli bir duygusal yatkınlık olarak tanımlar."
+  },
+  {
+   "soru": "Robert Zajonc duygu sırasındaki değişimleri nasıl niteliyor?",
+   "secenekler": [
+    "Öğretilebilir",
+    "Kaçınılmaz",
+    "Rastlantısal",
+    "İsteğe bağlı"
+   ],
+   "aciklama": "Zajonc bu istemsiz değişimlere kaçınılmaz (inescapable) der."
+  },
+  {
+   "soru": "Ekman'a göre öfkede ve hangi duyguda tetikleyiciye yaklaşma dürtüsü vardır?",
+   "secenekler": [
+    "Tiksinti ve iğrenmede",
+    "Üzüntü ve yasta",
+    "Bazı keyif türlerinde",
+    "Korku ve dehşette"
+   ],
+   "aciklama": "Öfkede ve bazı keyif türlerinde duygu tetikleyicisine yaklaşma dürtüsü vardır."
+  },
+  {
+   "soru": "Dokunsal hazda görülen eylem dürtüsü nedir?",
+   "secenekler": [
+    "Kaynaktan uzaklaşma",
+    "Tamamen hareketsiz kalma",
+    "Kaynağa tepeden bakma",
+    "Kaynağa doğru hareket"
+   ],
+   "aciklama": "Dokunsal hazda kaynağa doğru hareket, diğer duyusal hazlarda ise belki yalnızca bakışla kaynağa yönelme olur."
+  },
+  {
+   "soru": "Duygunun ilk bir-iki saniyesinde tipik olarak ne bulunur?",
+   "secenekler": [
+    "Hazır ifadeler ve eylemlerin karışımı",
+    "Hiçbir görünür değişim",
+    "Yalnızca öğrenilmiş sözler",
+    "Yalnızca bilinçli olarak seçilmiş eylemler"
+   ],
+   "aciklama": "İlk bir-iki saniye genellikle önceden ayarlı yüz ve ses ifadelerini, önceden ayarlı ve öğrenilmiş eylemleri ve görünmeyen değişimleri birleştirir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Öfke dürtüsü",
+   "arka": "Tetikleyiciye yaklaşmak."
+  },
+  {
+   "on": "Korku dürtüsü",
+   "arka": "Donmak (gizlenmeyi sağlıyorsa) ya da kaçmak."
+  },
+  {
+   "on": "Tiksinti dürtüsü",
+   "arka": "Kurtulmak: baş çevirmek, öğürmek, kusmak."
+  },
+  {
+   "on": "Üzüntü dürtüsü",
+   "arka": "Kas tonusu kaybı, çökmüş duruş, eylemsiz geri çekilme (ıstırapta değil)."
+  },
+  {
+   "on": "Küçümseme dürtüsü",
+   "arka": "Tepeden bakmak."
+  },
+  {
+   "on": "Şaşkınlık/hayranlık dürtüsü",
+   "arka": "Nesneye sabit dikkat."
+  },
+  {
+   "on": "Rahatlama dürtüsü",
+   "arka": "Bedenin gevşemesi."
+  },
+  {
+   "on": "Gurur dürtüsü",
+   "arka": "Çoğu zaman elleri içeren bir eylem (sporcu örneği)."
+  },
+  {
+   "on": "Eylem dürtüsü neden sinyal değil?",
+   "arka": "Bilgi iletmek için evrimleşmedi; ama bilgi verir."
+  },
+  {
+   "on": "Önlemek mi, silmek mi?",
+   "arka": "Eylemi önlemek, yüz/ses izini silmekten kolaydır."
+  },
+  {
+   "on": "İstemsiz ≠ evrimsel",
+   "arka": "Alışkanlıklar da öğrenilir ve istemsizleşir."
+  },
+  {
+   "on": "ANS (otonom sinir sistemi)",
+   "arka": "Terleme, solunum, kalp, deri sıcaklığı."
+  },
+  {
+   "on": "Öfkede beden",
+   "arka": "Kalp hızlı, eller sıcak (vurmaya hazırlık)."
+  },
+  {
+   "on": "Korkuda beden",
+   "arka": "Kalp hızlı, kan bacaklara, eller soğuk (kaçmaya hazırlık)."
+  },
+  {
+   "on": "Rahatlamada nefes",
+   "arka": "İç çekme."
+  },
+  {
+   "on": "Davidson'ın görüşü",
+   "arka": "Düzenleme duyguyla eşzamanlı başlar."
+  },
+  {
+   "on": "İlk düzenleme örüntüsü",
+   "arka": "Erken öğrenilen fark etme, adlandırma ve fren/dürtüsellik kalıbı."
+  },
+  {
+   "on": "Mizaç (temperament)",
+   "arka": "Genetik temelli duygusal yatkınlık."
+  },
+  {
+   "on": "Kaçınılmaz değişimler (Zajonc)",
+   "arka": "Duygu sırasında seçmeden yaşanan değişimler çağlayanı."
+  }
+ ],
+ "gorsel_sorular": []
+}

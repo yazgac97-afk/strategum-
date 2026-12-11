@@ -1,0 +1,499 @@
+{
+ "id": "ey01",
+ "kitap": "ekmanyuz",
+ "bolum": "Temeller — yüzü okumaya hazırlık",
+ "baslik": "Giriş: Yüzler ve duygular",
+ "alt": "Kitabın iki odağı, kimler için yazıldığı ve neden bir yüz el kitabına ihtiyaç olduğu",
+ "ozet": "Ekman ve Friesen kitabı iki eksene oturtur: altı temel duygunun yüzdeki “planları” (blueprints) ve bu duyguların içeriden nasıl yaşandığı. Bu modül, kitabın kimin işine yarayacağını, okumakla çalışmak arasındaki farkı ve yüz okumayı neden kimsenin bize öğretmediğini anlatır.",
+ "dersler": [
+  {
+   "baslik": "Birinci odak: yüzün duygu planları (facial blueprints)",
+   "metin": "Kitabın ilk odağı, duyguların yüzde nasıl göründüğüdür. Şaşkınlık, korku, öfke, iğrenme, üzüntü ve mutluluk; alında, kaşlarda, göz kapaklarında, yanaklarda, burunda, dudaklarda ve çenede belirli değişikliklerle kendini gösterir. Yazarlar bu değişiklik desenlerine “plan” (blueprint) diyor. Kitap, en sık karıştırılan çiftleri özellikle ayırır: şaşkınlık-korku, öfke-iğrenme, üzüntü-korku. Ayrıca her duygunun bir “ifade ailesi” vardır; örneğin tek bir şaşkınlık yüzü yoktur: soru soran, ağzı açık kalmış (dumbfounded), sersem (dazed), hafif, orta ve aşırı şaşkınlık ayrı ayrı görünür. Son olarak iki duygunun tek yüzde birleştiği karışımlar (blends) gösterilir: üzgün-öfkeli, öfkeli-korkmuş, şaşkın-korkmuş gibi.",
+   "noktalar": [
+    "Altı temel duygu: şaşkınlık, korku, öfke, iğrenme, üzüntü, mutluluk",
+    "Yüz değişiklikleri: alın, kaş, göz kapağı, yanak, burun, dudak, çene",
+    "En sık karışan çiftler: şaşkınlık-korku, öfke-iğrenme, üzüntü-korku",
+    "İfade ailesi: bir duygunun birden çok görünümü (ör. soru soran, sersem, aşırı şaşkınlık)",
+    "Karışım (blend): iki duygu aynı yüzde"
+   ]
+  },
+  {
+   "baslik": "Planları kendine ve başkalarına uygulamak: üç ifade üslubu",
+   "metin": "Yüz planlarını bilmek, insanlar duygularını saklamaya çalışırken bile ne hissettiklerini anlamaya yardım eder; kitap bunu “Yüzde Aldatma” (Facial Deceit, 11. bölüm) başlığında işler. Aynı bilgi kendi yüzünü tanımak için de kullanılabilir: yüzün sana ve başkalarına ne söylüyor? 12. bölüm, kişinin belirli bir ifade üslubu olup olmadığını kontrol etmeyi anlatır. Yazarlar üç örnek verir: hiçbir şeyi yüzüne yansıtmayan “yüz saklayıcı” (facial withholder), bir duyguyu gösterdiğini fark etmeyen “farkında olmadan ifade eden” (unwitting expressor) ve öfkeli baktığını sanırken aslında üzgün görünen “yerine ifade eden” (substitute expressor).",
+   "noktalar": [
+    "Başkaları için: saklanan duyguyu yakalamak (11. bölüm)",
+    "Kendin için: yüzünün ne yansıttığını fark etmek (12. bölüm)",
+    "Facial withholder: yüzünde hiçbir şey göstermez",
+    "Unwitting expressor: gösterdiğinin farkında değildir",
+    "Substitute expressor: öfke sandığı yüz üzüntü gibi görünür"
+   ]
+  },
+  {
+   "baslik": "İkinci odak: duyguların içeriden yaşanışı",
+   "metin": "Kitabın ikinci odağı duyguların kendisidir. Herkes öfke, korku, üzüntü kelimelerini kullanır ama çok az kişi bu duyguları kendi içinde nasıl yaşadığını gerçekten bilir. Yazarlar korku üzerinden bir soru listesi açar: Korku bedende nasıl hissedilir, hangi durumlar seni korkutur, korkunun geleceğini önceden sezebilir misin, aynı anda hem korkup hem öfkelenebilir misin, korkunca saldırgan mı, içine kapanık mı, düşünceli mi olursun, korku filmlerinden zevk alır mısın? Bu sorulara cevap vermek zordur; ya duygularla temas kopmuştur ya da kişi kendi deneyiminin ne kadar kendine özgü olduğunu fark etmemiştir. Çoğu insanın açıkça paylaşmadığı en az bir duygusu vardır: yaşamaktan korktuğu, kontrol edemediği, hiç düşünmediği ya da tamamen içinde yaşadığı bir duygu. Kitap bunu evlilik örneğiyle somutlaştırır: flört dönemi bitince eşler öfkeyi farklı yaşadıklarını görür; patlayan taraf içine atanı, fitili uzun olan da fitili kısa olanı kabullenemeyebilir.",
+   "noktalar": [
+    "Duyguyu bilmek ≠ kelimesini bilmek",
+    "Zorluk iki kaynaktan: duygudan kopukluk ya da deneyimin özgünlüğünü fark etmemek",
+    "Çoğu insanın paylaşmadığı en az bir duygusu vardır",
+    "Örnek: öfkeyi patlatan eş ile içine atan eş birbirini anlamayabilir",
+    "Amaç: kendi duygu deneyimini ve başkalarınınkinden farkını keşfetmek"
+   ]
+  },
+  {
+   "baslik": "Kitap kimler için? Meslekler",
+   "metin": "Yazarlar kitabı önce yüze ve duyguya meslek gereği bakan kişilere hitap ederek tanıtır. Psikoterapist hastasının sözlerine tek başına güvenemez; hasta duygusunu anlatamayacak kadar sarsılmış olabilir, kelimesi olmayabilir ya da ne hissettiğini bilmeyebilir; yüz yine de gösterir. Din görevlisi ve danışmanlık yapan herkes aynı ihtiyaca sahiptir. Hekim ve hemşire için korku kritik: hastalık ihtimaline verilen korku ağrıyı artırabilir, erken teşhisi engelleyebilir, tedaviyi aksatabilir; herkes de kanserden ya da ameliyattan aynı şekilde korkmaz. Kalıcı sakatlıkta üzüntüyü tanımak iyileşmeye katkı sağlayabilir; psikosomatik kuramlar doğruysa öfke de önemlidir. Hastalar korkularını, üzüntülerini, kendilerinden iğrenmelerini söylemekten çekinir; bu yüzden yüzdeki kontrol işaretlerini okumak gerekir. Avukat tanığın sözüne güvenemez; jüri seçerken ve jürinin argümanlara tepkisini ölçerken yüze bakar. İnsan kaynakları yöneticisi adayın güveninin gerçek mi yoksa sinir bozukluğunu örten bir maske mi olduğunu, satış elemanı da satın alma kararını gerçekte neyin yönlendirdiğini merak eder. Öğretmen ilgiyi, yoğunlaşmayı ve kafa karışıklığını yüzde görür. Oyuncu kişisel duygularının performansa sızmasını önlemek ve ifadesinin herkesçe anlaşılır olduğundan emin olmak ister. Hepsi, kendi yüzlerinin “seyircilerine” verdiği izlenimin de farkında olmalıdır.",
+   "noktalar": [
+    "Terapist: hasta anlatamasa da yüz gösterir",
+    "Hekim/hemşire: korku ağrıyı artırır, teşhisi geciktirir, tedaviyi aksatabilir",
+    "Avukat: jüri seçimi ve jürinin tepkisi",
+    "İK ve satış: güven gerçek mi, gerçek motivasyon ne?",
+    "Öğretmen: ilgi, yoğunlaşma, kafa karışıklığı",
+    "Oyuncu: sızıntıyı önlemek, anlaşılır ifade"
+   ]
+  },
+  {
+   "baslik": "Kitap kimler için? Gündelik roller",
+   "metin": "Kitap yalnızca uzmanlar için değil, değerlendirilen ya da karar veren sıradan roller için de yazılmış. İş başvurusu yapan ve kredi isteyen kişi, mercek altında olduğunu bilir; yüzünün nasıl bir izlenim bıraktığını bilmek ve karşısındaki yöneticinin ya da banka görevlisinin tepkisini okumak ister. Müşteri satıcının dürüstlüğünü merak eder; yazarların esprili örneğiyle, o araba gerçekten tek bir yaşlı hanımefendi tarafından mı kullanılmış? Seçmen, adayın vaatlerine güvenilip güvenilemeyeceğini sorgular; televizyon siyaseti çağında bu daha da önemlidir. Jüri üyesi tanığın gerçeği söylediğini ya da bildiğini varsayamaz; yüz, kişinin gerçekten hissettiğini göstermek istediğinden ayırmaya yardım edebilir. Ayrıca hafifletici sebepler sanığın duygusal durumuna, tanığın güvenilirliği de suç anındaki ve ifade anındaki duygularına bağlı olabilir.",
+   "noktalar": [
+    "Başvuran / kredi isteyen: kendi izlenimini ve karşısındakinin tepkisini okumak",
+    "Müşteri: satıcı dürüst mü?",
+    "Seçmen: vaatlere güvenilir mi? (TV siyaseti)",
+    "Jüri üyesi: hissedilen ile gösterilmek istenen duygu",
+    "Hafifletici sebepler ve tanık güvenilirliği duygusal duruma bağlı olabilir"
+   ]
+  },
+  {
+   "baslik": "Yakın ilişkiler ve kendinle ilişkin",
+   "metin": "Mekanik, iş odaklı ilişkilerde duygu paylaşılmaz; birinin duygusunu öğrenmeye çalışmak orada saygısızlık sayılır. Yakın ilişkilerde ise duygu paylaşımı ilişkinin özüdür. Yazarlar bunun izlerini sayar: yakınlıkta yüzler birbirine yaklaşır, yakınlar birbirinin yüzüne daha çok bakar, sevdiklerimizin yüz fotoğraflarını göz önünde tutarız; önemli bir haberi (düğün, boşanma, ölüm, terfi) verirken mektup yerine telefonu, telefon yerine yüz yüzeyi isteriz. Ama paylaşma isteği işi kolaylaştırmaz: sevdiğimiz insanların bir duyguyu bizden farklı yaşadığını kabullenmek zordur (“Buna öfkelenemezsin!”, “Korktuysan neden söylemedin?”). İfadeler yanlış okunur ya da hiç görülmez, düşüncesizlik gibi algılanır. Kitap kendini her derde deva (panacea) olarak sunmaz; ama farklılıkları anlamaya yardım edebilir. Kendinle ilişkin açısından da duygular hayatının büyük bir gücüdür: işini, cinsel ve temel ihtiyaçlarını, hatta ölümü etkileyebilir; olağanüstü çabalara da yol açabilir. Yine de yazarlara göre duygularımızı dişlerimizden, arabamızdan ya da komşumuzun maceralarından daha az biliyoruz. Kitap bir kişisel gelişim kitabı değildir ama kendi duygu hayatını anlamaya götürebilir.",
+   "noktalar": [
+    "Yakınlıkta yüzler yaklaşır, bakış artar, yüz fotoğrafları saklanır",
+    "Önemli haberde karşının yüzünü görmek isteriz",
+    "Sevdiklerimizin duyguyu farklı yaşaması yanlış anlamayı çoğaltır",
+    "Kitap her derde deva değil",
+    "Duygularımızı dişlerimizden ve arabamızdan daha az tanıyoruz"
+   ]
+  },
+  {
+   "baslik": "Okumak mı, çalışmak mı? Bilgi ile beceri",
+   "metin": "Yazarlar iki yol sunar: kitabı okuyabilir ya da çalışabilirsin. Birkaç saatte okuyup resimlere bakarsan duygular hakkında çok şey öğrenirsin, ama yüzlerdeki duyguyu şimdikinden çok daha iyi yakalayamazsın. Hafif duygu işaretlerini, karışımları, kontrol işaretlerini ve sızıntıyı (leakage) yakalamak için yüz planlarını düşünmeden kullanacak kadar iyi öğrenmek gerekir; bu bir beceri haline gelmelidir ve bilgiden daha uzun sürer. Bazı duygularda iyi, bazılarında zayıf olabilirsin. Kitabın 4-9. bölümlerinin yüz görünümü kısımlarında alıştırma talimatları ve yüzü kendin oluşturarak nasıl çalıştığını öğrenmeye yönelik yönergeler bulunur; 4-9. bölümlerdeki yüzleri doğru tanıyabildiğinde 10. bölüm yeni yüzlerle pratik yaptırır.",
+   "noktalar": [
+    "Okumak: bilgi verir, birkaç saat sürer",
+    "Çalışmak: beceri kazandırır, daha uzun sürer",
+    "Hedef: planları düşünmeden, otomatik kullanmak",
+    "Hafif işaret, karışım, kontrol ve sızıntıyı yakalamak beceri ister",
+    "4-9. bölümlerde alıştırma, 10. bölümde yeni pratik yüzleri"
+   ]
+  },
+  {
+   "baslik": "Popüler beden dili kitaplarından farkı",
+   "metin": "Yazarlara göre bu kitapla popüler beden dili/sözsüz iletişim kitapları arasında pek örtüşme yoktur; o kitaplar yüz hakkında neredeyse hiçbir şey söylemez, çünkü bu bilgi daha önce mevcut değildi. Yazarların önceki iki kitabı (Emotion in the Human Face ve Darwin and Facial Expression) araştırmacılara yöneliktir; ifadelerin evrensel olup olmadığını ve yüzden duygunun doğru okunup okunamayacağını tartışır ama evrensel ifadelerin neye benzediğini göstermez. Temel ayrım şudur: duygular öncelikle yüzde görünür; beden ise kişinin duyguyla nasıl başa çıktığını gösterir. Öfkeyi ya da korkuyu her zaman işaret eden belirli bir beden hareketi yoktur ama her duyguya özgü yüz desenleri vardır. Öfkeli biri gergin ve kasılmış (kollarda bacaklarda gerginlik, dik duruş), geri çekilmiş, sözlü saldırıya geçmiş (sözlere eşlik eden el hareketleri) ya da fiziksel saldırıya yakın (duruş, yönelim, eller) olabilir; ama bunların hepsi korkan birinde de görülebilir. Beden ayrıca tutumları ve kişilerarası yönelimi yansıtır; yazarlara göre popüler kitaplar bunun bir kısmını iyi, bir kısmını kötü ya da yanlış anlatmış. Yazarlar birkaç yıl içinde beden hareketi, yüz ifadesi, ses tonu ve sözlerin nasıl birleştiğini gösteren ayrı bir kitap planladıklarını da söyler; hepsi önemlidir, ama yüz duygusal ifadeyi anlamanın anahtarıdır ve ayrı bir kitabı hak edecek kadar karmaşık ve inceliklidir.",
+   "noktalar": [
+    "Duygu → yüzde; başa çıkma biçimi → bedende",
+    "Öfkeye ya da korkuya özgü sabit beden hareketi yok",
+    "Gergin duruş, geri çekilme, saldırı hareketleri hem öfkede hem korkuda olabilir",
+    "Önceki iki kitap araştırmacılar için; bu kitap uygulamaya yönelik ilk deneme",
+    "Beden tutum ve kişilerarası yönelimi de gösterir"
+   ]
+  },
+  {
+   "baslik": "Yüz okumayı neden kimse öğretmedi?",
+   "metin": "Duyguları anlamak herkesin önemsediği bir şeydir ama ciddi bir sorun yaşamadıkça kimse öğretmez; terapiler de yalnızca kendi kuramlarının ilgilendiği birkaç duyguya odaklanır. Yazarlara göre bu bilgiyle doğmuyoruz, sonradan ediniyoruz. Bildiklerimizin çoğunu ailemiz şekillendirdi: anne-baba, kardeşler, bakıcılar çok ifadeli ya da çok kapalı olabilir; bazı duyguları hiç göstermemiş olabilirler; biri tuhaf bir iğrenme ya da korku yüzü geliştirmiş olabilir ve bu bugün bile tanımanı etkileyebilir. Bazı çocuklara ağlayan birine bakmaması öğretilir. Yetişkinken bazı duygulara daha duyarlı olabilirsin; televizyon, filmler ya da yakın bir arkadaş bilgini geliştirmiş olabilir. Ama çoğu insan yanıldığında bunu ve nedenini fark etmez. Yazarlar yüz okumayı araba kullanmaya benzetir: ne yaptığını düşünmeden yaparsın. Farkı şu: ne başta öğretildi, ne kontrol edeceğin bir el kitabı var, ne de sinyali kaçırdığında seni uyaran bir trafik polisi.",
+   "noktalar": [
+    "Yüz okuma doğuştan değil, sonradan öğrenilir",
+    "İlk öğretmenler: aile yüzleri (ifadeli ya da kapalı)",
+    "Bazı çocuklara belli ifadelere bakmamaları öğretilir",
+    "Araba benzetmesi: otomatik ama hiç öğretilmemiş, el kitabı ve trafik polisi yok",
+    "İnsanlar yanıldıklarını ve nedenini çoğu zaman fark etmez"
+   ]
+  },
+  {
+   "baslik": "Önsezi, kelime eksikliği ve “omega kırışığı” örneği",
+   "metin": "Çoğu zaman bir kişi hakkındaki önsezimizin bir yüz ifadesine dayandığını bilmeyiz; izlenimin kaynağını izleyemeyiz. Kaynağı bilmediğin bir yargı yanlış çıkarsa onu düzeltemezsin. Bazen bir ifadeyi çözemez, bazen çözer ama güvenip güvenmeyeceğine karar veremeyiz. İzlenimleri başkalarıyla karşılaştırmak da zordur, çünkü yüzün kendisini tarif edecek kelime azdır: mesajlar için çok kelime vardır (korkmuş, dehşete düşmüş, endişeli, kaygılı...), ama kaynağı anlatan terimler (gülümseme, sırıtma, kaş çatma, gözleri kısma) sınırlıdır. Yazarların örneği: “Kaşlarının iç uçları kalkıp birbirine yaklaştığı için korktuğunu sandın; ama alnındaki omega kırışığını ve kaşların dış uçlarının yukarı değil aşağı olduğunu görseydin üzgün olduğunu anlardın.” Bu tür açıklamalar doğru ama son derece hantaldır; yüz görsel bir olgu olduğu için fotoğraflar gerekir.",
+   "noktalar": [
+    "Önsezinin kaynağını bilmeyen, hatasını düzeltemez",
+    "Mesaj kelimeleri bol, yüz tarif kelimeleri az",
+    "Kaş iç uçları kalkık + birbirine yakın tek başına korku demek değildir",
+    "Omega kırışığı + dış kaş uçları aşağı → üzüntü (kitabın örneği)",
+    "Yüz görseldir; öğrenmek için fotoğraf şart"
+   ]
+  },
+  {
+   "baslik": "Kitabın altı hedefi ve sıradaki sorunlar",
+   "metin": "Yazarlar yüzlerce özenle seçilmiş fotoğrafla şu hedefleri koyar: Zaten farkında olmadan yaptığın şeye dikkat çekmek; tamamen kaçırdığın şeyleri göstermek; yanlış yorumladıklarını düzeltmek; incelikleri (ifade aileleri) ve karmaşıklıkları (tek yüzde iki duygu) göstermek; yüz kontrolünün işaretlerine karşı uyarmak ve bir niteleyicinin (qualifier) kullanıldığını, ifadenin ayarlandığını (modulated) ya da sahte olduğunu (falsified) fark etmeyi öğretmek; kendi yüzünde duyguyu alışılmadık biçimde gösterip göstermediğini öğrenme teknikleri sunmak. Bir sonraki bölümün ön izlemesi de verilir: yüzlere ya da bazı yüzlere bakmamak üzere yetiştirilmiş olabilirsin; sözler, ses ve beden dikkatini dağıtabilir; kontrollü ve kontrolsüz ifadeyi ayırt edemeyebilirsin; nereye bakacağını bilmeyebilirsin; duygunun ruh hali, tutum ve karakter özelliğinden farkını bilmeyebilirsin.",
+   "noktalar": [
+    "1) Farkında olmadan yaptığına dikkat",
+    "2) Kaçırdığını göster  3) Yanlış yorumu düzelt",
+    "4) İncelikler (aileler) ve karmaşıklıklar (karışımlar)",
+    "5) Kontrol işaretleri: niteleme, ayarlama, sahtecilik",
+    "6) Kendi yüzündeki alışılmadık ifade üslubunu keşfet"
+   ]
+  }
+ ],
+ "puf": [
+  "Birinin duygusunu merak ediyorsan sözünü değil, yüzündeki kısa süreli değişiklikleri izle; kitap duygunun öncelikle yüzde göründüğünü söylüyor.",
+  "Beden diline bakarken “öfke mi korku mu?” sorusunu bedene sorma; beden daha çok kişinin duyguyla nasıl başa çıktığını gösterir.",
+  "Bir kişi hakkında içinde bir his oluştuysa durup kaynağını ara: kaş mı, göz kapağı mı, ağız mı? Kaynağı bulursan yanılıyorsan düzeltebilirsin.",
+  "Şaşkınlık-korku, öfke-iğrenme, üzüntü-korku çiftlerinde ilk izlenimine hemen güvenme; bunlar en sık karıştırılan çiftler.",
+  "Kendi ailende hangi duyguların hiç gösterilmediğini düşün; o duyguları başkalarında okumakta zorlanıyor olabilirsin.",
+  "Okumakla yetinme: her duygunun yüz planını otomatikleşene kadar tekrar et; beceri bilgiden uzun sürer.",
+  "Partnerinle ya da yakın bir arkadaşınla öfkeyi, korkuyu nasıl yaşadığınızı konuşun; farkı bilmek “buna nasıl öfkelenirsin?” kavgasını azaltır.",
+  "Önemli bir haberi verirken ya da alırken mümkünse yüz yüze ol; kitaba göre insanlar böyle anlarda yüzü görmek ve görülmek ister.",
+  "Mülakatta, kredi görüşmesinde ya da sunumda yalnızca karşı tarafı değil, kendi yüzünün verdiği izlenimi de düşün.",
+  "Kendi ifade üslubunu sorgula: hiçbir şey göstermiyor musun, gösterdiğinin farkında değil misin, yoksa öfke sandığın yüzün üzgün mü görünüyor?",
+  "Yüz okumada tek bir işarete (ör. iç kaş uçları) değil, alın kırışığı ve dış kaş uçları gibi eşlik eden işaretlere de bak."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir hemşiresin. Ameliyat öncesi hasta “her şey yolunda” diyor ama gözlerinde ve yüzünde bir gerginlik var.",
+   "soru": "Kitabın yaklaşımına göre en uygun tutum hangisi?",
+   "secenekler": [
+    "Hasta iyi olduğunu açıkça söylediği için konuyu nazikçe kapatıp hazırlık işlemlerine kaldığın yerden devam etmek",
+    "Sözüyle yetinmeyip yüzdeki kontrol işaretini dikkate almak ve korkusunu konuşmasına alan açmak",
+    "Hastaya korkusunu doğrudan söyleyip gerçek duygusunu itiraf etmeye zorlamak",
+    "Yüz ifadesinin hastalığın fiziksel belirtisi olduğunu varsayıp doktora iletmek"
+   ],
+   "aciklama": "Kitap, hastaların korku ve üzüntülerini söylemekten çekindiğini, korkunun ağrıyı artırıp tedaviyi aksatabileceğini, bu yüzden yüzdeki kontrol işaretlerinin okunması gerektiğini anlatır."
+  },
+  {
+   "durum": "Eşin bir olay karşısında hemen patlıyor; sen ise öfkeni içine atıyorsun. Sık sık “Nasıl bu kadar sakin kalabiliyorsun?” diye tartışıyorsunuz.",
+   "soru": "Kitabın giriş bölümüne göre bu çatışmanın kaynağı ne olabilir?",
+   "secenekler": [
+    "Sizden birinin öfkeyi aslında hiç hissetmemesi ve bunu karşı taraftan özenle gizlemeye çalışması",
+    "Öfkenin yüzde değil yalnızca seste görünen bir duygu olması",
+    "İkinizin öfkeyi farklı yaşayıp ifade etmesi ve bu farkın anlaşılmaması",
+    "Evlilikte öfke paylaşımının her zaman ilişkiye zarar vermesi"
+   ],
+   "aciklama": "Yazarlar evlilik örneğinde patlayan tarafın içine atanı, fitili uzun olanın kısa olanı kabullenemeyebileceğini anlatır; sorun farkın anlaşılmamasıdır."
+  },
+  {
+   "durum": "Bir arkadaşın “Bu adamdan hoşlanmadım ama nedenini bilmiyorum” diyor. Daha sonra yanıldığı ortaya çıkıyor.",
+   "soru": "Kitaba göre bu tür hataları düzeltmeyi zorlaştıran nedir?",
+   "secenekler": [
+    "Yüz ifadelerinin kültürden kültüre tamamen değişmesi",
+    "İlk izlenimlerin her zaman doğru olması gerektiği inancı",
+    "Yüzden duygu okumanın bilimsel olarak imkânsız olması",
+    "İzlenimin hangi yüz işaretine dayandığının bilinmemesi"
+   ],
+   "aciklama": "Kitap, önsezinin kaynağını bilmeyen kişinin yanlış çıkan yargısını düzeltemeyeceğini söyler."
+  },
+  {
+   "durum": "Bir öğretmensin; ders anlatırken bazı öğrencilerin kaşları çatılıyor, bazıları dikkatle bakıyor.",
+   "soru": "Kitabın öğretmenlere dair vurgusu nedir?",
+   "secenekler": [
+    "İlgi, yoğunlaşma ve kafa karışıklığının yüzde görülebilmesi",
+    "Yalnızca soru soran öğrencilerin anlamadığının kabul edilmesi",
+    "Öğrencilerin yüzüne bakmanın kaba sayıldığı için kaçınılması",
+    "Öğrencilerin beden duruşunun yüzden daha bilgilendirici olması"
+   ],
+   "aciklama": "Yazarlar öğretmenin, öğrencilerin anlayıp anlamadığını bilmesi gerektiğini; ilgi, yoğunlaşma ve kafa karışıklığının yüzde göründüğünü belirtir."
+  },
+  {
+   "durum": "Bir sunum kursuna gidiyorsun. Hoca “öfkeyi gösteren kesin bir el hareketi var” diyor.",
+   "soru": "Ekman ve Friesen'e göre bu iddiaya nasıl yaklaşılmalı?",
+   "secenekler": [
+    "Şüpheyle; çünkü el hareketleri yalnızca yalan söylerken görülür",
+    "Kabul ederek; ama bu hareketin sadece Batı kültürlerinde aynı anlama geldiğini akılda tutarak",
+    "Şüpheyle; onlara göre belirli bir duyguya özgü sabit beden hareketi yoktur",
+    "Kabul ederek; onlara göre beden duyguları yüzden daha net gösterir"
+   ],
+   "aciklama": "Kitaba göre duygular öncelikle yüzde görünür; beden kişinin duyguyla nasıl başa çıktığını gösterir ve aynı hareket hem öfkede hem korkuda görülebilir."
+  },
+  {
+   "durum": "Kitabı bir hafta sonunda bitirdin, resimlere de baktın. Ama gündelik hayatta hafif ifadeleri yine kaçırıyorsun.",
+   "soru": "Yazarlara göre bunun nedeni ve çözümü nedir?",
+   "secenekler": [
+    "Hafif ifadeler zaten anlamsızdır; yalnızca güçlü ifadelere bakmak yeterlidir",
+    "Okumak bilgi verir; beceri için planları otomatikleşene kadar çalışmak gerekir",
+    "Kitap yalnızca terapist ve avukat gibi uzmanlar içindir; sıradan okur bu beceriyi kazanamaz",
+    "Yüz okuma doğuştan gelir; kazanılmamışsa sonradan geliştirilemez"
+   ],
+   "aciklama": "Yazarlar kitabı okumanın birkaç saat sürdüğünü ama yüzdeki duyguyu yakalamayı pek geliştirmeyeceğini; bunun için planların beceri haline gelmesi gerektiğini söyler."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitabın ilk odağı olan “facial blueprints” neyi ifade eder?",
+   "secenekler": [
+    "Beden duruşuyla yüz ifadesinin uyumu",
+    "Yüz kaslarının anatomik çizim atlası",
+    "Kişinin kalıcı yüz hatlarından kişilik özelliklerini okuma yöntemi",
+    "Her duygunun yüz bölgelerindeki değişiklik deseni"
+   ],
+   "aciklama": "Yazarlar, duyguların alın, kaş, göz kapağı, yanak, burun, dudak ve çenedeki değişikliklerle nasıl kaydedildiğini “plan” olarak adlandırır."
+  },
+  {
+   "soru": "Kitaba göre en sık karıştırılan duygu çiftleri arasında hangisi yoktur?",
+   "secenekler": [
+    "Öfke ve iğrenme",
+    "Üzüntü ve korku",
+    "Mutluluk ve üzüntü",
+    "Şaşkınlık ile korku"
+   ],
+   "aciklama": "Giriş, şaşkınlık-korku, öfke-iğrenme ve üzüntü-korku karışıklıklarının fotoğraflarla açıklığa kavuşturulacağını söyler."
+  },
+  {
+   "soru": "“Şaşkınlığın büyük bir ailesi vardır” ifadesiyle ne kastedilir?",
+   "secenekler": [
+    "Aynı duygunun birçok farklı yüz görünümü olması",
+    "Şaşkınlığın ailede öğrenilen bir duygu olması",
+    "Şaşkınlığın en uzun süren duygu olması",
+    "Şaşkınlığın diğer tüm duygularla aynı anda yaşanabilmesi"
+   ],
+   "aciklama": "Tek bir şaşkınlık yüzü yoktur; soru soran, ağzı açık kalmış, sersem, hafif, orta ve aşırı şaşkınlık gibi bir aile vardır."
+  },
+  {
+   "soru": "Öfkeli göründüğünü sanan ama aslında üzgün görünen kişiye kitap ne ad verir?",
+   "secenekler": [
+    "Taklitçi ifade eden (mock expressor)",
+    "Yerine ifade eden (substitute expressor)",
+    "Farkında olmadan ifade eden (unwitting expressor)",
+    "Yüz saklayıcı (facial withholder)"
+   ],
+   "aciklama": "Substitute expressor, bir duyguyu gösterdiğini sanırken yüzü başka bir duyguyu yansıtan kişidir."
+  },
+  {
+   "soru": "Hiçbir şeyi yüzüne yansıtmayan ifade üslubunun adı nedir?",
+   "secenekler": [
+    "Unwitting expressor",
+    "Facial withholder",
+    "Substitute expressor",
+    "Micro expressor"
+   ],
+   "aciklama": "Facial withholder (yüz saklayıcı) yüzünde hiçbir şey göstermeyen kişidir."
+  },
+  {
+   "soru": "Kitaba göre hekim ve hemşirenin korkuyu anlaması neden önemlidir?",
+   "secenekler": [
+    "Korku ağrıyı artırabilir, erken teşhisi ve tedaviyi aksatabilir",
+    "Korkan hastalar tedaviye her zaman daha iyi uyum sağlar",
+    "Korku yalnızca ameliyat sonrasında ortaya çıkar",
+    "Korku, altta yatan hastalığın kesin ve ölçülebilir bir fiziksel belirtisidir"
+   ],
+   "aciklama": "Yazarlar korkunun ağrıyı artırabileceğini, erken teşhisi engelleyebileceğini ve tedavi planlarını aksatabileceğini belirtir."
+  },
+  {
+   "soru": "Yazarlar, yüz ile beden arasındaki temel farkı nasıl özetler?",
+   "secenekler": [
+    "Beden duyguyu gösterir; yüz ise yalnızca kişinin tutumunu yansıtır",
+    "Yüz ve beden aynı duygu bilgisini eşit netlikte verir",
+    "Duygu yüzde görünür; beden başa çıkma biçimini gösterir",
+    "Beden duyguyu daha hızlı, yüz daha yavaş yansıtır"
+   ],
+   "aciklama": "Kitaba göre duygular öncelikle yüzde görünür; beden kişinin duyguyla nasıl başa çıktığını gösterir."
+  },
+  {
+   "soru": "Kitapta öfkeli bir kişinin bedeninde görülebilecek hareketlerle ilgili hangi tespit yer alır?",
+   "secenekler": [
+    "Bu hareketler yüz ifadesinden daha güvenilirdir",
+    "Bu hareketler sadece çocuklarda gözlenir",
+    "Bu hareketler yalnızca öfkede ortaya çıkar",
+    "Aynı hareketler korkan birinde de görülebilir"
+   ],
+   "aciklama": "Gerginlik, geri çekilme, sözlü ya da fiziksel saldırı hareketleri korkan birinde de aynı şekilde görülebilir."
+  },
+  {
+   "soru": "Yazarlar yüz okumayı neden araba kullanmaya benzetir ve fark nerededir?",
+   "secenekler": [
+    "İkisi de trafik kurallarına benzer; ama yüz evrenseldir",
+    "İkisi de bir el kitabıyla öğrenilir; ama yüz okuma çok daha karmaşıktır",
+    "İkisi de doğuştan bilinir; ama araba daha zordur",
+    "İkisi de otomatik yapılır; ama yüz okuma hiç öğretilmemiştir"
+   ],
+   "aciklama": "İkisinde de ne yaptığını düşünmeden hareket edersin; ama yüz okumada ne bir öğrenme dönemi, ne el kitabı, ne de uyarıcı bir trafik polisi vardır."
+  },
+  {
+   "soru": "Kitaba göre insanlar yüz okumayı nereden öğrenir?",
+   "secenekler": [
+    "Yalnızca ergenlikte akranlardan",
+    "Doğuştan, öğrenmeye gerek olmadan",
+    "Başta aile olmak üzere sonradan, deneyimle",
+    "Okulda verilen sözsüz iletişim derslerinden"
+   ],
+   "aciklama": "Yazarlar bu bilgiyle doğmadığımızı; ebeveyn, kardeş ve bakıcıların yüzlerinden başlayarak sonradan edindiğimizi söyler."
+  },
+  {
+   "soru": "“Omega kırışığı” örneğinde gözden kaçan işaretler fark edilseydi ifade hangi duygu olarak okunurdu?",
+   "secenekler": [
+    "Öfke",
+    "Üzüntü",
+    "Şaşkınlık",
+    "Korku"
+   ],
+   "aciklama": "Örnekte kaşların iç uçları kalkıp birleştiği için korku sanılır; omega kırışığı ve aşağıdaki dış kaş uçları fark edilseydi üzüntü anlaşılırdı."
+  },
+  {
+   "soru": "Yazarlara göre yüz izlenimlerini başkalarıyla karşılaştırmayı zorlaştıran nedir?",
+   "secenekler": [
+    "Yüzün kendisini tarif eden kelimelerin azlığı",
+    "İnsanların yüz ifadelerini hiç hatırlamaması",
+    "Duygu mesajlarını anlatan sıfatların ve kelimelerin azlığı",
+    "Fotoğrafların yüzü yanlış yansıtması"
+   ],
+   "aciklama": "Mesajlar için çok kelime vardır ama kırışık desenlerini ve geçici şekilleri tarif eden terimler azdır."
+  },
+  {
+   "soru": "Kitabın altı hedefinden biri olan “karmaşıklıklar” neyi ifade eder?",
+   "secenekler": [
+    "Kültürlere göre değişen gösterim kurallarını",
+    "Yüzdeki kalıcı kırışıklıkların anlamını",
+    "Bir duygunun farklı yoğunluk derecelerini",
+    "İki duygunun tek yüz ifadesinde birleşmesi"
+   ],
+   "aciklama": "İncelikler ifade ailelerini, karmaşıklıklar ise iki duygunun tek ifadede karışımını (blend) anlatır."
+  },
+  {
+   "soru": "Kitabı okumakla çalışmak arasındaki farkla ilgili yazarların görüşü nedir?",
+   "secenekler": [
+    "Okumak yalnızca uzmanlar için anlamlı bir yoldur",
+    "Okumak bilgi verir; tanıma becerisi ise ayrıca çalışma ister",
+    "Çalışmak gereksizdir; resimlere bir kez bakmak yeterlidir",
+    "Okumak tanıma becerisini kendiliğinden belirgin biçimde artırır"
+   ],
+   "aciklama": "Birkaç saatlik okuma duygular hakkında bilgi verir ama hafif işaretleri, karışımları ve sızıntıyı yakalamak beceri ister."
+  },
+  {
+   "soru": "Kitapta, yeni bir pratik yüz setiyle becerileri geliştirmeye ayrılan bölüm hangisidir?",
+   "secenekler": [
+    "On ikinci bölüm",
+    "Dördüncü bölüm",
+    "Onuncu bölüm",
+    "On birinci bölüm"
+   ],
+   "aciklama": "4-9. bölümlerdeki yüzleri tanıyabildikten sonra 10. bölüm yeni yüzlerle pratik yaptırır."
+  },
+  {
+   "soru": "Yazarlara göre yakın ilişkilerde duygu paylaşımının bir göstergesi değildir?",
+   "secenekler": [
+    "Yüz yüze konuşmadan kaçınmak",
+    "Yüzlerin birbirine yaklaşması",
+    "Birbirinin yüzüne daha çok bakmak",
+    "Sevilenlerin yüz fotoğraflarını saklamak"
+   ],
+   "aciklama": "Yakınlıkta yüzler yaklaşır, bakış artar, yüz fotoğrafları göz önünde tutulur ve önemli anlarda yüz yüze olmak istenir."
+  },
+  {
+   "soru": "Kitaba göre avukatlar yüz okumayı özellikle hangi aşamada önemser?",
+   "secenekler": [
+    "Sadece kendi müvekkillerinin mahkemedeki ifadesini prova ederken",
+    "Yalnızca hâkimin yüz ifadesini izlerken",
+    "Yalnızca kararın açıklandığı anda",
+    "Jüri seçerken ve jürinin argümanlara tepkisini ölçerken"
+   ],
+   "aciklama": "Avukatlar jüri seçiminde ve seçilen jürinin farklı argümanlara tepkisini değerlendirirken duygusal tepkileri okumanın önemini vurgular."
+  },
+  {
+   "soru": "Kitap, yüz kontrolünün işaretleri arasında hangisini öğretmeyi hedeflemez?",
+   "secenekler": [
+    "İfadenin ayarlanıp ayarlanmadığını (modulated)",
+    "Sahte (falsified) ifadeyi",
+    "Kişinin zekâsını yüzünden belirlemeyi",
+    "Niteleyici (qualifier) kullanımını"
+   ],
+   "aciklama": "Hedefler arasında niteleyici, ayarlanmış ve sahte ifadeyi fark etmek vardır; zekâ okumak kitabın konusu değildir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kitabın iki odağı",
+   "arka": "1) Duyguların yüzdeki planları (blueprints)  2) Duyguların içeriden yaşanışı"
+  },
+  {
+   "on": "Altı temel duygu",
+   "arka": "Şaşkınlık, korku, öfke, iğrenme, üzüntü, mutluluk"
+  },
+  {
+   "on": "En sık karışan çiftler",
+   "arka": "Şaşkınlık-korku, öfke-iğrenme, üzüntü-korku"
+  },
+  {
+   "on": "İfade ailesi",
+   "arka": "Bir duygunun farklı görünümleri; ör. soru soran, ağzı açık kalmış, sersem, hafif/orta/aşırı şaşkınlık"
+  },
+  {
+   "on": "Karışım (blend)",
+   "arka": "İki duygunun tek yüz ifadesinde birleşmesi; ör. üzgün-öfkeli, şaşkın-korkmuş"
+  },
+  {
+   "on": "Facial withholder",
+   "arka": "Yüz saklayıcı: yüzünde hiçbir şey göstermeyen kişi"
+  },
+  {
+   "on": "Unwitting expressor",
+   "arka": "Bir duyguyu gösterdiğini fark etmeyen kişi"
+  },
+  {
+   "on": "Substitute expressor",
+   "arka": "Öfkeli göründüğünü sanırken aslında üzgün görünen kişi"
+  },
+  {
+   "on": "11. ve 12. bölüm",
+   "arka": "11: Yüzde aldatma (Facial Deceit)  12: Kendi yüz ifadeni kontrol etmek"
+  },
+  {
+   "on": "Yüz ve beden farkı",
+   "arka": "Duygu yüzde görünür; beden duyguyla nasıl başa çıkıldığını ve tutumları gösterir"
+  },
+  {
+   "on": "Öfkede beden",
+   "arka": "Gerginlik, geri çekilme, sözlü/fiziksel saldırı hareketleri — ama hepsi korkuda da görülebilir"
+  },
+  {
+   "on": "Hekim için korku",
+   "arka": "Ağrıyı artırabilir, erken teşhisi engelleyebilir, tedaviyi aksatabilir"
+  },
+  {
+   "on": "Öğretmen yüzde neyi görür?",
+   "arka": "İlgi, yoğunlaşma ve kafa karışıklığı"
+  },
+  {
+   "on": "Araba benzetmesi",
+   "arka": "Yüz okuma da otomatik yapılır; ama hiç öğretilmedi, el kitabı ve trafik polisi yok"
+  },
+  {
+   "on": "Omega kırışığı örneği",
+   "arka": "İç kaş uçları kalkık+yakın → korku sanılabilir; omega kırışığı + dış uçlar aşağı → üzüntü"
+  },
+  {
+   "on": "Okumak vs çalışmak",
+   "arka": "Okumak bilgi verir; planları otomatikleştirmek beceri kazandırır"
+  },
+  {
+   "on": "Yüz okumanın ilk okulu",
+   "arka": "Aile: ifadeli ya da kapalı yüzler, hiç gösterilmeyen duygular, tuhaf ifadeler"
+  },
+  {
+   "on": "Kelime sorunu",
+   "arka": "Mesaj kelimeleri bol (korkmuş, endişeli...), yüzün kendisini tarif eden kelimeler az"
+  },
+  {
+   "on": "Kitabın 6 hedefi",
+   "arka": "Dikkat çek, kaçırılanı göster, yanlışı düzelt, incelik/karmaşıklık, kontrol işaretleri, kendi üslubunu keşfet"
+  },
+  {
+   "on": "Önceki iki kitap",
+   "arka": "Emotion in the Human Face ve Darwin and Facial Expression — araştırmacılar için"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu yüz, kitabın ele aldığı altı temel duygudan hangisinin tam yüz ifadesidir?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Mutluluk",
+    "Korku",
+    "İğrenme"
+   ],
+   "aciklama": "Kalkık ve kavisli kaşlar, beyazı üstte görünen açık gözler ve gevşekçe düşmüş çene şaşkınlığın tam yüz planıdır (Şekil 11)."
+  },
+  {
+   "soru": "Girişte söz edilen karışım (blend) türlerinden hangisi bu yüze en çok uyar?",
+   "secenekler": [
+    "Öfkeli-korkmuş",
+    "Şaşkın-korkmuş",
+    "Mutlu-iğrenmiş",
+    "Üzgün-öfkeli"
+   ],
+   "aciklama": "Bu birleşik fotoğrafta kaş/alın şaşkınlıktan, gözler ve ağız korkudan alınmıştır (Şekil 20E); girişteki “surprise-fearful” karışımına örnektir."
+  }
+ ]
+}

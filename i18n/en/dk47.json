@@ -1,0 +1,577 @@
+{
+ "id": "dk47",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "The Outside View and the Planning Fallacy",
+ "alt": "Look not at your own project, but at what happened to similar projects",
+ "ozet": "Chapter 23 draws three lessons from an embarrassing experience Kahneman had with a textbook project: the distinction between the inside view and the outside view, the planning fallacy, and irrational perseverance. This module covers real cases of budget overruns, Flyvbjerg’s method of reference class forecasting and the role of optimism in risk taking.",
+ "dersler": [
+  {
+   "baslik": "The textbook project and the private estimates",
+   "metin": "In the early years of his collaboration with Amos, Kahneman persuaded some officials in the Israeli Ministry of Education that high schools needed a course on judgment and decision making. The team he assembled included experienced teachers, psychology students and Seymour Fox, the dean of the Hebrew University’s School of Education and an expert in curriculum development. After meeting every Friday afternoon for about a year, they had drawn up a detailed outline of the course, written a couple of chapters and run a few sample lessons in the classroom; they felt they were making good progress. One day, while discussing methods for estimating uncertain quantities, Kahneman asked everyone to write down how long it would take to submit a finished draft to the ministry. In doing so he followed a procedure they planned to put in the curriculum: the proper way to elicit information from a group is not to start with a public discussion but to collect each person’s judgment privately. This method makes better use of the group’s knowledge than open discussion. The estimates clustered around two years; the lowest was one and a half years and the highest two and a half.",
+   "noktalar": [
+    "A high school curriculum and textbook project",
+    "The team included the curriculum expert Seymour Fox",
+    "Group knowledge: first collect everyone’s estimate privately",
+    "The estimates: 1.5–2.5 years, about 2 years on average"
+   ]
+  },
+  {
+   "baslik": "Seymour’s second answer: 40% failure, 7–10 years",
+   "metin": "Kahneman then asked Seymour whether he could think of similar teams that had developed a curriculum from scratch; it was a time when pedagogical innovations such as the “new math” were common, and Seymour knew many of them. He asked him to think of those teams at the point they had reached when they were as far along as this team was, and how long it had taken them to finish from that point. Seymour fell silent; finally, as if embarrassed by his own answer, he said that not all the teams at that stage had finished the job, and that a substantial share had failed. He estimated the share at about 40%. He could not recall any of those that finished doing so in less than seven years, or any taking more than ten. As a last hope, Kahneman asked him to compare their team with the others; without much hesitation, Seymour said, “We’re below average, but not by much.” This came as a complete surprise to everyone, Seymour included: his own first estimate had been well within the group’s optimistic consensus. Until Kahneman asked, there had been no connection in his mind between his knowledge of the history of other teams and his forecast of their own project’s future.",
+   "noktalar": [
+    "~40% of similar teams did not finish",
+    "Those that finished took 7–10 years",
+    "“We’re below average, but not by much”",
+    "Seymour had the information but did not use it in his own estimate"
+   ]
+  },
+  {
+   "baslik": "They should have quit: the outcome and three lessons",
+   "metin": "They all “knew” that a minimum of seven years with a 40% chance of failure was a more plausible forecast than the numbers they had written on their slips of paper a few minutes earlier; but they did not acknowledge what they knew. The new forecast felt unreal, because they could not imagine how a project that seemed so manageable could take so long. What they had heard was base-rate information; they should have inferred a causal story from it: if so many teams had failed, and those that succeeded had taken so long, writing a curriculum was far harder than they had thought. The statistics were noted and promptly set aside, as base rates usually are. According to Kahneman, they should have quit that day; none of them would have wanted to invest six more years in a project with a 40% chance of failure. After a few minutes of desultory debate, they carried on as if nothing had happened. The book was completed eight(!) years later; by then Kahneman had left Israel, the ministry’s enthusiasm had waned and the book was never used. Kahneman drew three lessons from this experience: the difference between the inside view and the outside view; that their initial estimates of about two years were an instance of the planning fallacy; and the folly of failing to abandon the project, which he calls irrational perseverance. Facing a choice, they gave up rationality rather than give up the enterprise.",
+   "noktalar": [
+    "The base rate was noted and set aside",
+    "The book was finished 8 years later and never used",
+    "Lesson 1: the inside view vs. the outside view",
+    "Lesson 2: the planning fallacy (an estimate close to the best case)",
+    "Lesson 3: irrational perseverance — giving up rationality rather than the enterprise"
+   ]
+  },
+  {
+   "baslik": "The pull of the inside view and the “unknown unknowns”",
+   "metin": "Seymour had made two judgments about the same problem and arrived at very different answers. The inside view was the one they had all adopted spontaneously: they focused on their own specific circumstances and looked for evidence in their own experience. They had a rough plan; they knew how many chapters they would write and how long the two chapters already written had taken. The more cautious among them had added a few months as a margin of error. According to Kahneman, extrapolating in this way was a mistake. They were forecasting from the information in front of them (WYSIATI); yet the first chapters were probably easier to write than the others, and their commitment to the project was then at its peak. The main problem was that they failed to allow for what Donald Rumsfeld famously called the “unknown unknowns.” There was no way to foresee, that day, the chain of events that would drag the project out for so long: divorces, illnesses, crises of coordination with the bureaucracy. Such events not only slow down the writing but also cause long periods with no progress at all. The same was true of the other teams Seymour knew about; they too had been unaware of the odds they faced. There are many ways for any plan to fail; most of them are too improbable to anticipate individually, but in a large project the probability that something will go wrong is high.",
+   "noktalar": [
+    "The inside view: focusing on one’s own circumstances and experience",
+    "The first chapters are easy and commitment peaks: extrapolation misleads",
+    "Unknown unknowns: divorce, illness, bureaucracy",
+    "Such events can halt progress altogether",
+    "Each is improbable, but together something is likely to go wrong"
+   ]
+  },
+  {
+   "baslik": "The outside view, the reference class and the baseline prediction",
+   "metin": "Kahneman’s second question directed Seymour’s attention away from their own team and toward a class of similar cases. Seymour estimated the base rate of success in this reference class: 40% failure and seven to ten years to completion. His informal survey was not up to scientific standards of evidence, but it was a reasonable basis for a baseline prediction: the prediction you make about a case if you know nothing except the category to which it belongs. The baseline prediction should be the anchor for further adjustments. For example, if you are asked to guess the height of a woman about whom you know only that she lives in New York, your baseline prediction is the average height of women in the city. If you then learn that her son is the starting center of his high school basketball team, you adjust your estimate away from the average in the appropriate direction. Seymour’s comparison of their team with the others suggested that the outcome would be somewhat worse than the already grim baseline prediction. Kahneman stresses that the striking accuracy of the outside-view forecast in this case was a fluke and should not be counted as evidence for the validity of the outside view. The argument for the outside view rests on general grounds: if the reference class is properly chosen, the outside view will show where the ballpark is, and it may reveal that inside-view forecasts are not even close to it.",
+   "noktalar": [
+    "The outside view: statistics for a class of similar cases",
+    "Baseline prediction: the forecast made when only the category is known",
+    "The baseline is the anchor; it is adjusted with specific information",
+    "The New York woman and the basketball-playing son example",
+    "A properly chosen reference class shows “the ballpark”"
+   ]
+  },
+  {
+   "baslik": "Why don’t we use the outside view? “Every case is unique”",
+   "metin": "To a psychologist, the gap between Seymour’s two judgments is striking. He had in his head all the knowledge needed to estimate the statistics of an appropriate reference class, but he reached his first estimate without using that knowledge at all. His inside-view forecast was not an adjustment from a baseline prediction, which had never occurred to him; it was based on the particular circumstances of their efforts. Like the participants in the Tom W experiment, he knew the relevant base rate but did not think of applying it. The others did not have access to the outside view; but neither did they feel they needed information about other teams to make their forecasts. Kahneman’s request for the outside view surprised everyone, himself included. This is a common pattern: people who have information about an individual case rarely feel the need to know the statistics of the class to which the case belongs. When they were finally exposed to the outside view, they collectively ignored it. This resembles the experiment that suggests the futility of teaching psychology: Nisbett and Borgida’s students completely neglected the general results they had just learned when predicting for individuals about whom they knew a little. “Pallid” statistical information is routinely discarded when it clashes with personal impressions; in competition with the inside view, the outside view does not stand a chance. The preference for the inside view sometimes carries a moral tone. Kahneman once asked his cousin, a distinguished lawyer, a reference-class question: “What is the probability of the defendant winning in cases like this one?” His sharp answer was that “every case is unique,” and his look made clear that he found the question inappropriate and superficial. A proud emphasis on the uniqueness of cases is also common in medicine, even though recent developments in evidence-based medicine point the other way. Medical statistics and baseline predictions are increasingly part of patient–doctor conversations. But the medical profession’s lingering ambivalence about the outside view is expressed in concerns about the impersonality of procedures guided by statistics and checklists.",
+   "noktalar": [
+    "Seymour had the information but did not use it (like Tom W)",
+    "Whoever knows the case feels no need for the class statistics",
+    "“Pallid” statistics lose to personal impressions",
+    "In competition with the inside view, the outside view stands no chance",
+    "The lawyer cousin: “Every case is unique”",
+    "The objection: statistics and checklists are “impersonal”"
+   ]
+  },
+  {
+   "baslik": "The planning fallacy and frightening examples",
+   "metin": "Kahneman and Amos coined the term planning fallacy for plans and forecasts that have two features: they are unrealistically close to best-case scenarios, and they could be improved by consulting the statistics of similar cases. The examples are endless. In July 1997, the new Scottish Parliament building in Edinburgh was estimated to cost up to £40 million. In June 1999 the budget was £109 million; in April 2000 a “cost cap” of £195 million was imposed; in November 2001 a “final cost” of £241 million was requested. That figure rose twice in 2002, ending the year at £294.6 million, and three more times in 2003, reaching £375.8 million in June; the building was completed in 2004 at a cost of roughly £431 million. A 2005 study examined rail projects undertaken worldwide between 1969 and 1998: in more than 90% of the cases, the number of passengers had been overestimated. Even though these shortfalls were widely publicized, forecasts did not improve over the thirty years; planners overestimated passenger numbers by 106% on average, and the average cost overrun was 45%. American homeowners who remodeled their kitchens in 2002 had expected an average of $18,658 and ended up paying an average of $38,769.",
+   "noktalar": [
+    "Definition: too close to the best case + improvable by looking at similar cases",
+    "The Scottish Parliament: £40 million → ~£431 million",
+    "Rail projects: passengers overestimated in 90%+ of projects; 106% too many on average",
+    "Rail projects: average cost overrun of 45%, no improvement in 30 years",
+    "Kitchen remodeling: $18,658 expected → $38,769 actual"
+   ]
+  },
+  {
+   "baslik": "Other causes of overruns: growing wishes and budgets that are not innocent",
+   "metin": "The optimism of planners is not the only cause of overruns. Contractors for kitchen remodeling and weapon systems readily admit (though not to their clients) that they make most of their profit from additions to the original plan. The forecasting errors in these cases reflect the customers’ inability to imagine how much their wishes will grow over time; in the end they pay much more than they would have if they had made a realistic plan and stuck to it. Errors in the initial budget are also not always innocent. The authors of unrealistic plans are often driven by the desire to get the plan approved, supported by the knowledge that projects are rarely abandoned unfinished merely because of overruns in costs or completion times. In such cases, the greatest responsibility for avoiding the planning fallacy lies with the decision makers who approve the plan. If they do not recognize the need for an outside view, they are the ones committing the planning fallacy.",
+   "noktalar": [
+    "Contractors make their profit from additions",
+    "Customers cannot imagine how their wishes will grow",
+    "Some optimistic budgets are deliberately made to win approval",
+    "Projects are rarely abandoned because of overruns",
+    "The responsibility lies with the decision maker who approves the plan"
+   ]
+  },
+  {
+   "baslik": "The remedy: reference class forecasting (Flyvbjerg) and the budget reserve",
+   "metin": "The diagnosis and the remedy have not changed since that Friday afternoon, but the practice has come a long way. According to Bent Flyvbjerg, a Danish planning expert at Oxford, the tendency to underweight or ignore distributional information is perhaps the major source of error in forecasting; planners should frame the forecasting problem so as to make it easy to use all the distributional information available. Using such distributional information from similar ventures is called taking an “outside view,” and it is the cure for the planning fallacy. The technical name of the treatment is now reference class forecasting. Flyvbjerg has applied it to transportation projects in several countries; a large database containing the plans and outcomes of hundreds of projects provides statistics on likely cost and time overruns. The method has three steps: identify an appropriate reference class (kitchen renovations, large railway projects, etc.); obtain the statistics of the reference class (such as the cost per kilometer of railway or the percentage by which budgets were exceeded) and use them to generate a baseline prediction; and, if there are specific reasons to expect the optimistic bias to be more or less pronounced in this project than in others, adjust the baseline prediction with case-specific information. Flyvbjerg’s analyses aim to guide the authorities that commission public projects by providing statistics on overruns in similar projects. Decision makers need a realistic assessment of a proposal’s costs and benefits before approving it. They may also want to estimate the budget reserve to set aside for overruns; but such precautions often become self-fulfilling prophecies. As one official told Flyvbjerg, “A budget reserve is to contractors as red meat is to lions, and they will devour it.” Organizations face the challenge of controlling the tendency of executives competing for resources to present overly optimistic plans. A well-run organization rewards planners for precise execution and penalizes them for failing to anticipate difficulties, and for failing to allow for difficulties they could not have anticipated: the unknown unknowns.",
+   "noktalar": [
+    "Step 1: identify an appropriate reference class",
+    "Step 2: generate a baseline prediction from the class statistics",
+    "Step 3: adjust with case-specific information",
+    "“A budget reserve is to contractors as red meat is to lions”",
+    "A good organization rewards precise execution",
+    "It also penalizes failing to allow for the unknown unknowns"
+   ]
+  },
+  {
+   "baslik": "Decisions and errors: optimism as a source of risk taking",
+   "metin": "About fifteen years after he and Amos first reported the planning fallacy, Kahneman returned to the topic with Dan Lovallo. Together they sketched a theory of decision making in which the optimistic bias is a significant source of risk taking. In the standard rational model of economics, people take risks because the odds are favorable: they accept some probability of a costly failure because the probability of success is sufficient. Kahneman and Lovallo proposed an alternative idea. When forecasting the outcomes of risky projects, executives easily fall victim to the planning fallacy. They then make decisions based on delusional optimism rather than on a rational weighting of gains, losses and probabilities. They overestimate benefits and underestimate costs, and they spin scenarios of success while overlooking the potential for mistakes and miscalculations. As a result, they pursue initiatives that are unlikely to come in on budget or on time, to deliver the expected returns, or even to be completed. In this view, people often (but not always) take on risky projects because they are overly optimistic about the odds they face; according to Kahneman, this may help explain why people litigate, why they start wars and why they open small businesses.",
+   "noktalar": [
+    "The standard model: risks are taken because the odds are favorable",
+    "Kahneman–Lovallo: risks are often taken out of optimism",
+    "Benefits are overestimated, costs underestimated",
+    "The result: projects that miss budget, schedule and return targets",
+    "A contribution to explaining lawsuits, wars and small businesses"
+   ]
+  },
+  {
+   "baslik": "Failing the test: sunk costs and lethargy",
+   "metin": "For many years Kahneman thought the main lesson of this story was what he had learned about his friend Seymour; in his telling, he was the clever questioner and astute psychologist. Only recently did he realize that he had actually played the roles of chief dunce and inept leader. The project was his initiative; it was his responsibility to make sure it made sense and that the major problems were discussed by the team, and he failed that test. His problem was no longer the planning fallacy; he was cured of it as soon as he heard Seymour’s statistical summary. Had he been pressed, he would have admitted that their earlier estimates had been absurdly optimistic; pressed further, that they had started on faulty premises and should at least seriously consider the option of declaring defeat and going home. But nobody pressed him; there was no discussion, and they tacitly agreed to carry on without an explicit forecast of how long the effort would last. Had they had a reasonable baseline prediction at the start, they would not have embarked on it; but they had already invested a great deal of effort. This was an instance of the sunk-cost fallacy, which is discussed later in the book. Giving up would have been embarrassing, especially for Kahneman, and there was no urgent reason to quit immediately. It is easier to change direction in a crisis, but this was not a crisis, only some new facts about people they did not know; ignoring the outside view was much easier than ignoring bad news about their own effort. He describes their state best as a form of lethargy, an unwillingness to think about what had happened. Particularly troubling for a team dedicated to teaching rationality, they made no further attempt at rational planning afterward. Kahneman hopes he is wiser today and has acquired the habit of looking for the outside view; but he adds that it will never be the natural thing to do.",
+   "noktalar": [
+    "Kahneman later sees himself as the “chief dunce”",
+    "He was cured of the planning fallacy but opened no discussion",
+    "The sunk-cost fallacy: continuing because effort has been invested",
+    "Changing direction is easy in a crisis, but not with slow bad news",
+    "Lethargy: an unwillingness to think about what had happened"
+   ]
+  },
+  {
+   "baslik": "The outside view in everyday language (Speaking of the Outside View)",
+   "metin": "The sentences at the end of the chapter carry the outside view into everyday conversation. Someone taking an inside view should forget about his own case and look at what happened in other cases. Someone assuming a best-case scenario is a victim of the planning fallacy; there are too many different ways for the plan to fail, and she cannot foresee them all. When discussing a legal case, one could ask: If you knew nothing about this case except that it is a malpractice claim by an individual against a surgeon, what would your baseline prediction be? How many such cases are won in court, how many settle, and for what amounts? Is the case we are discussing stronger or weaker than similar claims? Finally: if we are making an additional investment because we do not want to admit failure, this is the sunk-cost fallacy.",
+   "noktalar": [
+    "“He’s taking an inside view. He should forget about his own case and look for what happened in other cases.”",
+    "“She’s assuming a best-case scenario, but there are too many different ways for the plan to fail, and she cannot foresee them all.”",
+    "“Suppose you did not know a thing about this particular legal case, only that it involves a malpractice claim by an individual against a surgeon. What would be your baseline prediction?”",
+    "“We are making an additional investment because we do not want to admit failure. This is an instance of the sunk-cost fallacy.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Before setting a schedule or budget for a project, ask: “How long did similar projects usually take, and what percentage of them were finished?”",
+  "First write down the average of the reference class (the baseline prediction), then adjust that figure for the features of your own project.",
+  "When asking your team for estimates, first collect everyone’s number privately and then discuss; open discussion converges around whoever speaks first.",
+  "Do not extend the pace of the first chapters or first months to the whole project; the early stages are usually easy and motivation is at its peak.",
+  "Add an explicit margin to your plan for “unknown unknowns” such as illness, people leaving the team or bureaucratic delays.",
+  "In jobs like a kitchen remodel, accept from the start that your wishes will grow over time, and fix the scope in writing.",
+  "If you are the one approving a proposal, it is your responsibility to compare the plan with overrun statistics for similar projects.",
+  "Even when you hear the objection “every case is unique,” first ask for the base rate of similar cases.",
+  "When new, bad information arrives, explicitly remake the decision to continue the project; silently carrying on is irrational perseverance.",
+  "Do not continue just because a lot of effort and money has been spent; sunk costs should not determine decisions about the future.",
+  "When you build an optimistic scenario for an investment or a venture idea, look at the actual success rate of ventures of the same kind.",
+  "When evaluating plans on your team, reward not only reaching the goal but also anticipating difficulties and leaving room for the unforeseeable."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Your team thinks it can finish a new software product in 6 months; the first two modules were written very quickly. Most similar projects in the company’s history, however, took 12–18 months.",
+   "soru": "According to Kahneman’s advice, how should you make the estimate?",
+   "secenekler": [
+    "Apply the speed of the first two modules to the whole project",
+    "Assume the team is more experienced this time and keep the 6 months",
+    "Start from a 12–18-month baseline and adjust with project-specific information",
+    "Start without an estimate and see how it goes"
+   ],
+   "aciklama": "Reference class forecasting: first generate a baseline prediction from the statistics of similar projects, then adjust it with case-specific information. The speed of the early stages is misleading."
+  },
+  {
+   "durum": "In a meeting you are going to estimate the length of a project. The manager speaks first, saying “I think three months will be enough,” and the discussion starts to revolve around that figure.",
+   "soru": "According to the method described in the chapter, how should you have gathered the information?",
+   "secenekler": [
+    "First have everyone write down their estimate privately and collect them",
+    "Base it on the most senior person’s estimate",
+    "Find the average of the estimates by an open vote",
+    "Leave the estimate to an outside consultant"
+   ],
+   "aciklama": "The right way to elicit information from a group is not to start with open discussion but to collect everyone’s judgment privately; this makes better use of the group’s knowledge."
+  },
+  {
+   "durum": "You are going to remodel your kitchen. The contractor gave you a quote of $20,000, and you set that figure aside as your budget.",
+   "soru": "According to the findings in the chapter, what should you take into account?",
+   "secenekler": [
+    "That contractors usually quote too high",
+    "That material prices will always fall",
+    "That similar jobs seriously exceed their budgets",
+    "That the quote always equals the final cost"
+   ],
+   "aciklama": "In the 2002 survey, homeowners expected an average of $18,658 and paid $38,769; contractors make most of their profit from additions, and customers cannot imagine how their wishes will grow."
+  },
+  {
+   "durum": "A manager deliberately submits an optimistic budget to get his project approved; he knows that projects are rarely cut short because of overruns.",
+   "soru": "According to Kahneman, who bears the responsibility for avoiding the planning fallacy in this case?",
+   "secenekler": [
+    "The finance team that prepared the budget",
+    "The contractor who will carry out the project",
+    "The users who will be affected by the project",
+    "The decision maker who approves the plan"
+   ],
+   "aciklama": "Errors in the initial budget are not always innocent; in such cases the greatest responsibility lies with the decision makers who approve the plan. If they do not recognize the need for an outside view, they are the ones committing the planning fallacy."
+  },
+  {
+   "durum": "You have put great effort into a project that has been running for two years. New data show that most similar projects failed; but people say, “After so much effort, we can’t just quit.”",
+   "soru": "This thinking is an example of which fallacy?",
+   "secenekler": [
+    "The planning fallacy",
+    "The sunk-cost fallacy",
+    "The anchoring effect",
+    "The availability heuristic"
+   ],
+   "aciklama": "Continuing because we do not want to admit failure and have invested a lot is the sunk-cost fallacy; Kahneman’s team carried on for the same reason."
+  },
+  {
+   "durum": "When asked about the probability that his client’s case will win, a lawyer says, “Every case is unique; statistics don’t apply.”",
+   "soru": "From Kahneman’s perspective, what is the best approach?",
+   "secenekler": [
+    "Trusting the lawyer’s experience completely",
+    "Listening to the details of the case for longer",
+    "Asking for outcome statistics for similar cases",
+    "Accepting that the case is unique and not asking for an estimate"
+   ],
+   "aciklama": "As in the example at the end of the chapter, first ask for the base rate of similar cases (how many are won, how many settle, for what amounts), then consider whether this case is stronger or weaker than its peers."
+  },
+  {
+   "durum": "Your company added a 30% “contingency reserve” to the budget for a large infrastructure project. The contractors know the reserve exists.",
+   "soru": "According to the experience reported to Flyvbjerg, what may happen?",
+   "secenekler": [
+    "The project finishes early without the reserve being used",
+    "The reserve becomes a self-fulfilling prophecy and is spent",
+    "The contractors try to cut costs",
+    "Thanks to the reserve, the planning fallacy disappears entirely"
+   ],
+   "aciklama": "As one official put it, a budget reserve is to contractors as red meat is to lions, and they will devour it. Such precautions often become self-fulfilling prophecies."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In what range were the team’s initial estimates?",
+   "secenekler": [
+    "6 months – 1 year",
+    "3 – 5 years",
+    "1.5 – 2.5 years",
+    "7 – 10 years"
+   ],
+   "aciklama": "The estimates clustered around two years; the lowest was 1.5 and the highest 2.5 years."
+  },
+  {
+   "soru": "According to Seymour, roughly what share of teams at a similar stage failed to finish the job?",
+   "secenekler": [
+    "10%",
+    "25%",
+    "60%",
+    "40%"
+   ],
+   "aciklama": "About 40% failed; those that finished took 7–10 years."
+  },
+  {
+   "soru": "What did Seymour say when he compared their team with similar ones?",
+   "secenekler": [
+    "“We’re below average, but not by much”",
+    "“We’re well above average, don’t worry”",
+    "“I’d say we’re right at the average”",
+    "“Comparison is impossible; every team is different”"
+   ],
+   "aciklama": "This was a surprise to everyone, Seymour included; his first estimate had been within the group’s optimistic consensus."
+  },
+  {
+   "soru": "What eventually happened to the textbook?",
+   "secenekler": [
+    "It was finished in two years and used in schools",
+    "It was finished eight years later and never used",
+    "It was never finished and the project was cancelled",
+    "It was finished twelve years later and sold very well"
+   ],
+   "aciklama": "The book was completed eight(!) years later; the ministry’s enthusiasm had waned and the book was never used."
+  },
+  {
+   "soru": "What does Kahneman mean by “irrational perseverance”?",
+   "secenekler": [
+    "Continuing to work tirelessly and with determination on a hard task",
+    "Constantly updating estimates",
+    "Giving up rationality rather than the enterprise",
+    "Keeping the team’s morale high"
+   ],
+   "aciklama": "Facing a choice, they gave up rationality rather than the enterprise; failing to abandon the project was folly."
+  },
+  {
+   "soru": "What is the main feature of the inside view?",
+   "secenekler": [
+    "Using statistics for similar cases",
+    "Getting opinions from outside experts",
+    "Examining rival projects",
+    "Focusing on one’s own specific circumstances and experience"
+   ],
+   "aciklama": "In the inside view, a person makes forecasts by looking at their own plan, progress and experience."
+  },
+  {
+   "soru": "According to Kahneman, why was extrapolating from the pace of the first chapters a mistake?",
+   "secenekler": [
+    "The first chapters were easy and commitment was at its peak",
+    "The first chapters were actually the hardest ones",
+    "Some of the authors were later replaced",
+    "The ministry later asked for more chapters"
+   ],
+   "aciklama": "The first chapters were probably easier than the others, commitment to the project was at its peak at the time, and the unknown unknowns were not taken into account."
+  },
+  {
+   "soru": "Who is the phrase “unknown unknowns” associated with?",
+   "secenekler": [
+    "Bent Flyvbjerg",
+    "Donald Rumsfeld",
+    "Dan Lovallo",
+    "Seymour Fox"
+   ],
+   "aciklama": "It is Donald Rumsfeld’s famous phrase; the book uses it for unforeseeable events such as divorces, illnesses and crises with the bureaucracy."
+  },
+  {
+   "soru": "What is a baseline prediction?",
+   "secenekler": [
+    "The project’s best possible scenario",
+    "The average of the experts’ opinions",
+    "The forecast made when only the category is known",
+    "An exact repetition of last year’s result"
+   ],
+   "aciklama": "It is the forecast you would make about a case if you knew nothing except the category it belongs to; it should be the anchor for further adjustments."
+  },
+  {
+   "soru": "In the example of the height of a woman living in New York, what should be done on learning that her son is the center of his basketball team?",
+   "secenekler": [
+    "Abandon the baseline prediction completely",
+    "Stick to the city average",
+    "Raise the estimate to the level of the tallest woman",
+    "Shift the estimate away from the average in the appropriate direction"
+   ],
+   "aciklama": "When case-specific information arrives, the estimate is adjusted away from the baseline in the appropriate direction."
+  },
+  {
+   "soru": "What does Kahneman say about the striking accuracy of the outside-view forecast in this case?",
+   "secenekler": [
+    "It was a fluke and should not count as evidence",
+    "It proves that the outside view is always accurate",
+    "It came from Seymour’s special talent",
+    "It shows that the inside view is completely worthless"
+   ],
+   "aciklama": "The argument for the outside view rests on general grounds: the right reference class shows the right ballpark."
+  },
+  {
+   "soru": "Why was Seymour’s first estimate not an adjustment from a baseline prediction?",
+   "secenekler": [
+    "Because he did not know the base rate",
+    "Because the baseline prediction never occurred to him",
+    "Because he was jealous of the team",
+    "Because the ministry wanted a different date"
+   ],
+   "aciklama": "He had the necessary information in his head but did not use it; like the participants in the Tom W experiment, he knew the base rate but did not think of applying it."
+  },
+  {
+   "soru": "According to the book, what happens to “pallid” statistical information?",
+   "secenekler": [
+    "It always beats personal impressions",
+    "It is carefully weighed by experts",
+    "It is discarded when it clashes with personal impressions",
+    "It is used only by academics"
+   ],
+   "aciklama": "In competition with the inside view, the outside view does not stand a chance; Nisbett and Borgida’s students also completely neglected the general results."
+  },
+  {
+   "soru": "How did Kahneman’s lawyer cousin answer the reference-class question?",
+   "secenekler": [
+    "“The chance of winning is fifty percent”",
+    "“Ask a statistician about that”",
+    "“We’ll definitely win this case”",
+    "“Every case is unique”"
+   ],
+   "aciklama": "The look that accompanied his answer showed that he found the question inappropriate and superficial; the preference for the inside view sometimes carries a moral tone."
+  },
+  {
+   "soru": "What are the two defining features of the planning fallacy?",
+   "secenekler": [
+    "Close to the best case; correctable by looking at similar cases",
+    "Being pessimistic and relying only on expert opinion",
+    "Being random; impossible to correct by any method",
+    "Being short-term; found only in individuals"
+   ],
+   "aciklama": "Plans and forecasts are unrealistically close to the best case and could be improved with the statistics of similar cases."
+  },
+  {
+   "soru": "What were the initial estimate and the final cost of the Scottish Parliament building?",
+   "secenekler": [
+    "£40 million → £109 million",
+    "£40 million → roughly £431 million",
+    "£109 million → £241 million",
+    "£195 million → £375.8 million"
+   ],
+   "aciklama": "Estimated in 1997 to cost up to £40 million, the building was completed in 2004 at roughly £431 million."
+  },
+  {
+   "soru": "In the study of rail projects from 1969–1998, by how much on average did planners overestimate passenger numbers?",
+   "secenekler": [
+    "45%",
+    "25%",
+    "106%",
+    "300%"
+   ],
+   "aciklama": "Passenger numbers were overestimated by 106% on average; the average cost overrun was 45%, and forecasts did not improve over thirty years."
+  },
+  {
+   "soru": "In the 2002 kitchen remodeling survey, what did homeowners expect and what did they pay, on average?",
+   "secenekler": [
+    "Expected $10,000 and paid $12,000",
+    "Expected $25,000 and paid $30,000",
+    "Expected $38,769 and paid $18,658",
+    "Expected $18,658 and paid $38,769"
+   ],
+   "aciklama": "The average expectation was $18,658; the actual payment was $38,769."
+  },
+  {
+   "soru": "According to the book, where do contractors admit they make most of their profit?",
+   "secenekler": [
+    "From additions to the original plan",
+    "From discounts on materials",
+    "From labor costs",
+    "From early-delivery bonuses"
+   ],
+   "aciklama": "Kitchen and weapon-system contractors make most of their profit from additions; customers cannot imagine how their wishes will grow."
+  },
+  {
+   "soru": "What is the technical name of the remedy for the planning fallacy?",
+   "secenekler": [
+    "Scenario analysis",
+    "Reference class forecasting",
+    "Monte Carlo simulation",
+    "Sensitivity analysis"
+   ],
+   "aciklama": "The method Flyvbjerg applied: reference class forecasting."
+  },
+  {
+   "soru": "What is the first step in Flyvbjerg’s method?",
+   "secenekler": [
+    "Collecting case-specific information in detail",
+    "Setting the budget reserve",
+    "Identifying an appropriate reference class",
+    "Assembling a panel of experts"
+   ],
+   "aciklama": "First the reference class is identified, then a baseline prediction is generated from its statistics, and finally it is adjusted with case-specific information."
+  },
+  {
+   "soru": "What comparison does the book use for a budget reserve?",
+   "secenekler": [
+    "Gasoline poured on a fire",
+    "Water draining into a hole",
+    "Gold placed in a safe",
+    "Red meat thrown to lions"
+   ],
+   "aciklama": "“A budget reserve is to contractors as red meat is to lions, and they will devour it.”"
+  },
+  {
+   "soru": "According to Kahneman and Lovallo’s theory, why do people often take on risky projects?",
+   "secenekler": [
+    "Because they are overly optimistic about the odds",
+    "Because the odds really are in their favor",
+    "Because they are mostly playing with other people’s money",
+    "Because they are not at all afraid of losses"
+   ],
+   "aciklama": "Contrary to the standard model, they take risks because delusional optimism leads them to overestimate benefits and underestimate costs."
+  },
+  {
+   "soru": "How does Kahneman, years later, describe his own role in the story?",
+   "secenekler": [
+    "The clever questioning psychologist",
+    "The chief dunce and inept leader",
+    "The hero who saved the team",
+    "A neutral observer"
+   ],
+   "aciklama": "The project was his initiative, and he failed to ensure that the major problems were discussed; he failed that test."
+  },
+  {
+   "soru": "How does Kahneman best describe the team’s state after hearing the outside view?",
+   "secenekler": [
+    "Panic and haste",
+    "Anger and disappointment",
+    "Lethargy",
+    "Enthusiasm and determination"
+   ],
+   "aciklama": "An unwillingness to think about what had happened; it is easy to change direction in a crisis, but this was not a crisis."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The right way to collect group estimates",
+   "arka": "Collecting everyone’s judgment privately before any open discussion."
+  },
+  {
+   "on": "The textbook project figures",
+   "arka": "Inside view: ~2 years. Outside view: 40% failure, 7–10 years. Reality: 8 years, never used."
+  },
+  {
+   "on": "Kahneman’s three lessons",
+   "arka": "1) The inside view vs. the outside view. 2) The planning fallacy. 3) Irrational perseverance."
+  },
+  {
+   "on": "Irrational perseverance",
+   "arka": "Facing a choice, giving up rationality rather than the enterprise."
+  },
+  {
+   "on": "The inside view",
+   "arka": "Forecasting by looking at one’s own specific circumstances, plan and experience."
+  },
+  {
+   "on": "The outside view",
+   "arka": "Forecasting by looking at the statistics of the class of similar cases to which the case belongs."
+  },
+  {
+   "on": "Unknown unknowns",
+   "arka": "Rumsfeld’s phrase: unforeseeable delays such as divorce, illness or a bureaucratic crisis."
+  },
+  {
+   "on": "Baseline prediction",
+   "arka": "The forecast made when only the category is known; the anchor for further adjustments."
+  },
+  {
+   "on": "If the reference class is chosen properly...",
+   "arka": "The outside view shows the ballpark the forecast should fall in; the inside view may not even be close to it."
+  },
+  {
+   "on": "The trap of knowing the case",
+   "arka": "Someone who knows a case feels no need for the statistics of its class; even when the outside view is heard, it is discarded."
+  },
+  {
+   "on": "“Every case is unique”",
+   "arka": "A morally tinged expression of the preference for the inside view; common in medicine too."
+  },
+  {
+   "on": "The planning fallacy",
+   "arka": "Plans and forecasts too close to the best case that could be improved with the statistics of similar cases."
+  },
+  {
+   "on": "The Scottish Parliament",
+   "arka": "Up to £40 million in 1997 → roughly £431 million in 2004."
+  },
+  {
+   "on": "Rail projects (1969–1998)",
+   "arka": "Passengers overestimated in 90%+ of projects; 106% too many passengers on average, 45% cost overrun."
+  },
+  {
+   "on": "Kitchen remodeling (2002)",
+   "arka": "Average expectation $18,658, actual payment $38,769."
+  },
+  {
+   "on": "Budgets that are not innocent",
+   "arka": "Deliberately made optimistic to win approval; the responsibility lies with the person who approves the plan."
+  },
+  {
+   "on": "The 3 steps of reference class forecasting",
+   "arka": "1) Choose the reference class. 2) Generate a baseline from its statistics. 3) Adjust with case-specific information."
+  },
+  {
+   "on": "The budget reserve",
+   "arka": "“As red meat is to lions” for contractors; it can become a self-fulfilling prophecy."
+  },
+  {
+   "on": "The well-run organization",
+   "arka": "Rewards precise execution; penalizes failing to account for difficulties and unknown unknowns."
+  },
+  {
+   "on": "The Kahneman–Lovallo theory",
+   "arka": "People often take on risky projects not because the odds are favorable, but because they are overly optimistic."
+  },
+  {
+   "on": "The sunk-cost fallacy",
+   "arka": "Continuing because a lot has been invested and one does not want to admit failure."
+  },
+  {
+   "on": "Lethargy",
+   "arka": "An unwillingness to think about what has happened; ignoring the outside view is easier than ignoring one’s own bad news."
+  }
+ ],
+ "gorsel_sorular": []
+}

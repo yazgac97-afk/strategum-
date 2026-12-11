@@ -1,0 +1,75 @@
+STRATEGUM — Human Intelligence Academy · 6.1
+=============================================
+Gözlem · Psikoloji · Strateji · İletişim
+
+Başlatma (Windows)
+------------------
+1. Python 3.8 veya üstü kurulu olmalı (python.org). Ek kütüphane gerekmez.
+2. Klasördeki baslat.vbs (ya da baslat.bat) dosyasına çift tıkla. İlk açılışta masaüstüne ve Başlat menüsüne
+   "Strategum" kısayolu eklenir.
+3. Uygulama kendi penceresinde açılır (http://127.0.0.1:8765/). Sunucu yalnızca bu bilgisayardan erişilebilir.
+
+Android
+-------
+Strategum.apk mevcut uygulamanın (com.eray.bedendili) üzerine güncelleme olarak kurulur; aynı imza, ilerleme korunur.
+Telefonda her şey çevrimdışı çalışır; yalnızca yapay zekâ asistanı internet ister.
+
+6.0'da neler yeni?
+------------------
+- Yeni marka: vektör logo, simge seti, uygulama simgesi; yeni tasarım sistemi (anlamsal renk belirteçleri) ve
+  12 tema: Strategum Obsidian (varsayılan), Midnight Navy, Classical Bronze, Professional Graphite, OLED Black,
+  Editorial Ivory, Forest Library, iki yüksek kontrast teması, sistem teması ve korunan v5 klasik koyu/açık.
+- Tipografi: Inter (arayüz), Source Serif 4 (başlıklar), Literata (uzun okuma), Manrope (marka), IBM Plex Mono
+  (sayılar, süreler). Arayüz, ders, okuyucu, soru, açıklama ve görsel boyutu ayrı ayrı ölçeklenir.
+- Yeni gezinme: Bugün · Akademi · Pratik · Hafıza · Kütüphane · Kişisel. Eski tüm adresler çalışır.
+  Kenar çubuğu yeniden boyutlandırılır ve daraltılır.
+- Komut paleti (Ctrl+K ya da /): kitap, modül, ders, püf noktası, senaryo, soru, kart, görsel, alıntı ve ayarlarda
+  arama. Türkçe karakter gerekmez ("goz" → göz).
+- Odak modu: dersi, testi, okuyucuyu ve kartları dikkat dağıtmadan çalış; Esc ile çık.
+- Türkçe/İngilizce: arayüz dili, ders dili (TR / EN / iki dilli), soru dili, açıklama dili ve yapay zekâ dili ayrı
+  ayrı seçilir. İngilizce içerik şu an 7 öncelikli kitapta hazır (Pease, Voss, Cialdini, Kahneman, Greene, Ekman ×2;
+  208 modül). Bu çeviriler Türkçe derslerden üretildi, yayımlanmış çeviri değildir; alıntılar kitabın İngilizce
+  aslından alındı. Dil değişince ilerleme bölünmez.
+- Bugün ekranı: süre (5–90 dk) ve profile göre günlük antrenman planı; her adımın neden seçildiği gerçek ilerlemene
+  göre yazılır. Geniş/sade görünüm.
+- Kütüphane: arama, konu filtresi (6 konu), durum filtresi (çalışılıyor/tamamlanan/başlanmamış/favori), ızgara/liste.
+- Öğrenme yolları: Gözlem Ustalığı, Müzakere Ustalığı, Karizma ve İletişim, Bilişsel Yanlılıklar, Stratejik Literatür,
+  Sosyal Özgüven. Yollar mevcut modüllere bağlanır; içerik çoğaltılmaz.
+- Kitap sayfası: gerçek sayılar, bölümleri aç/kapa, kitap içi arama, filtreler (okunmamış/tamamlanan/zorlandıklarım).
+  Kilitli modüle dokununca açıklama ve seçenekler çıkar (gizli çift dokunma kaldırıldı).
+- Test merkezi: 26 kitaplık uzun düğme listesi yerine aranabilir, gruplu çoklu seçici (tümünü seç, temizle, son
+  kullanılanlar, kayıtlı seçimler). 5 soruluk test seçeneği.
+- Görsel sorular geniş ekranda (Galaxy Z Fold iç ekranı, tablet, masaüstü) görsel solda, soru sağda; görsele
+  dokununca büyür.
+- Yapay zekâ asistanı: yüzen pencere, sağa sabitlenmiş panel ya da tam ekran; modele giden sayfa bağlamı görünür ve
+  kaldırılabilir; öğretim kısayolları (basitçe/akademik açıkla, örnek ve karşı örnek, iddiayı sorgula, yazar
+  karşılaştır, Sokratik sorular, alıştırma). Gözlem ile çıkarımı ayırması ve kaynak uydurmaması istenir.
+- Telefon/kapak ekranı: alt gezinme (5 düğme, Ayarlar'dan değiştirilebilir), alt sayfalar, Android geri tuşu önce
+  açık pencereyi kapatır; aktif testten çıkmadan önce sorar.
+
+6.1 — İki yeni kitap
+--------------------
+- The Natural (Richard La Ruina): 15 modül. Daygame Mastery (Nick Krauser): 25 modül. Her ikisi kitabı baştan sona
+  kapsar; dersler, püf noktaları, senaryolar, test soruları, kartlar ve görsel sorular içerir. Orijinal metin
+  okuyucuda ve aramada (Daygame Mastery taranmış PDF olduğu için OCR metni; açık cinsel içerikli birkaç sayfa hariç).
+- Kitaplardaki baskı, manipülasyon ve rızayı çiğneyen öneriler aktarılırken açıkça eleştirilir ve rıza temelli
+  alternatifleri verilir; aşağılayıcı ifadeler aktarılmaz. Yeni kitapların içerik dili Türkçe (EN arayüzde ad/açıklama var).
+- Toplam: 28 kitap, 600 modül, 5.907 ders, 7.355 püf noktası, 4.163 senaryo, 12.648 soru, 1.254 görsel soru, 13.053 kart.
+
+Korunanlar
+----------
+26 kitap, 560 modül, 5.547 ders, 6.878 püf noktası, 3.930 senaryo, 11.939 test sorusu, 1.242 görsel soru, 990 gözlem
+sorusu, 12.362 kart — kimlikleri ve içerikleri 5.0 ile birebir aynı (araclar/koruma_raporu.py). İlerleme, XP, seri,
+rozetler, SM-2 kart takvimi, alıntılar, test geçmişi ve ayarlar korunur.
+
+İlerleme
+--------
+veri/ilerleme.json dosyasında tutulur; her gün otomatik yedek alınır (veri/yedek_GGGGAAGG.json).
+API anahtarı ilerleme dosyasına ve yedeklere yazılmaz.
+
+Klavye
+------
+Ctrl+K ya da / : komut paleti · testte 1-4 (A-D) şık · Enter/→ devam · kartlarda boşluk çevirir, 1-4 değerlendirir ·
+Esc: pencereyi / odak modunu kapatır.
+
+Görseller ve sayfa görüntüleri senin kendi kitaplarından kişisel çalışma için çıkarıldı; paylaşma.

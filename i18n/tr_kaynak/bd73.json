@@ -1,0 +1,561 @@
+{
+ "id": "bd73",
+ "kitap": "beden",
+ "bolum": "Bölüm 14: Beden, Aklın Gitmek İstediği Yeri Gösterir",
+ "baslik": "Beden ve Ayak Yönlendirme",
+ "alt": "Açık ve kapalı pozisyonlar, üçgen kurmak, dışlama, diz ve ayak yönü",
+ "ozet": "Kişinin gövdesini ve ayaklarını çevirdiği yön, aslında gitmek istediği yeri gösterir. Bu modülde 45 derecelik açık pozisyonu, yüz yüze kapalı pozisyonu, gruplara nasıl kabul edildiğimizi ya da dışlandığımızı, oturarak diz yönlendirmeyi ve ayakların en ilginç bulunan kişiyi nasıl işaret ettiğini öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Baş sende, beden kapıda",
+   "metin": "Birinin seninle konuşurken aslında başka bir yerde olmak istediğini hissettiğin oldu mu? Kitaba göre o anın fotoğrafı iki şeyi gösterir: kişinin başı sana dönüktür, gülümseme ve baş sallama gibi yüz sinyalleri vardır; ama gövdesi ve ayakları senden uzağa, başka birine ya da çıkışa doğru bakar. Kişinin gövdesini ya da ayaklarını çevirdiği yön, gitmeyi tercih ettiği yönün işaretidir. Kitaptaki kapı eşiği çiziminde soldaki adam diğerinin dikkatini tutmaya çalışır; sağdaki adam başını nezaketen çevirmiştir ama gövdesi yürüdüğü yöne bakar. Karşılıklı ilgi çekici bir sohbet ancak sağdaki adam gövdesini de diğerine döndürdüğünde başlar. Yüz yüze görüşmede biri sohbeti bitirmeye karar verdiğinde gövdesini ya da ayaklarını en yakın çıkışa çevirir. Bunu görürsen ya onu sohbete gerçekten dahil edecek bir şey yap ya da konuşmayı kendi kontrolünde bitir.",
+   "noktalar": [
+    "Baş sana dönük, gövde ve ayaklar başka yöne: gitmek istiyor",
+    "Gövde ve ayak yönü, gitmek istenen yönü gösterir",
+    "Gerçek sohbet, gövdeler de birbirine dönünce başlar",
+    "Çıkışa dönen ayaklar: sohbeti bitirme kararı",
+    "Ya ilgisini çek ya da konuşmayı sen bitir"
+   ]
+  },
+  {
+   "baslik": "Açık pozisyon: 45 derece ve üçgen",
+   "metin": "İnsanlar arasındaki mesafe ilgi ve yakınlık derecesiyle ilgilidir; gövdelerin birbirine göre açısı da tutum ve ilişki hakkında ipucu verir. Kitaba göre hayvanların çoğu kavga etmek istediğinde rakibine kafa kafaya yaklaşır; meydan okumayı kabul eden de karşısına dik durur. Saldırmadan sadece yakından tanımak isteyen hayvan ise dost köpeklerin yaptığı gibi yandan yaklaşır. İnsanlarda da karşısındakine dimdik ve tam karşıdan güçlü bir mesaj veren konuşmacı saldırgan algılanır; aynı mesajı gövdesini biraz yana çevirerek veren kişi ise kendinden emin ve hedef odaklı görünür ama saldırgan görünmez. Dostça karşılaşmalarda iki kişi gövdelerini birbirine 45 derece açıyla çevirir ve aralarında 90 derecelik bir açı oluşur. Gövdeler hayali bir üçüncü noktaya yönelerek bir üçgen çizer; bu hem saldırgan olmayan bir sohbet olduğunu hem de benzer statüyü gösterir ve üçüncü bir kişiyi sohbete davet eder. Dördüncü kişi katılınca kare, beşinci ve altıncıyla bir çember ya da iki yeni üçgen oluşur. Asansör ya da dolu otobüs gibi dönmenin mümkün olmadığı yerlerde gövde yerine başımızı bu açıya çeviririz.",
+   "noktalar": [
+    "Kafa kafaya yaklaşmak: meydan okuma; yandan yaklaşmak: dostluk",
+    "Tam karşıdan dimdik konuşmak saldırgan algılanır",
+    "Dostça sohbette her biri 45°, aradaki açı 90°",
+    "Üçgen, üçüncü kişiye açık davettir",
+    "Dar alanlarda gövde yerine baş açıya döner"
+   ]
+  },
+  {
+   "baslik": "Kapalı pozisyon: sıfır derece",
+   "metin": "İki kişi yakınlık istediğinde gövde açısı 45 dereceden sıfıra iner, yani tam yüz yüze dururlar. Bir kişinin dikkatini tekeline almak isteyen kişi de bu pozisyonu, başka kur sinyalleriyle birlikte kullanır. Kitaba göre erkek yalnızca gövdesini kadına çevirmekle kalmaz, mesafeyi de kapatarak onun mahrem alanına girer. Yazarlar burada kritik bir noktayı vurgular: yaklaşımın kabul edildiğini gösteren şey, kadının da gövdesini sıfır dereceye çevirip bu alana izin vermesidir. Yani karşı taraf gövdesini dönmüyorsa kabul sinyali yoktur ve mesafeyi zorlamamak gerekir. Kapalı pozisyonda iki kişi arasındaki mesafe açık pozisyondakinden genelde daha azdır; ikisi de ilgiliyse birbirinin hareketlerini aynalar ve göz temasını artırır. Aynı pozisyon birbirine düşman iki kişi arasında meydan okumak için de kullanılabilir.",
+   "noktalar": [
+    "Yakınlık isteği: açı 0°, tam yüz yüze",
+    "Dikkati tekele almak için doğrudan gövde yönlendirme",
+    "Kabul sinyali: karşı tarafın da gövdesini dönmesi",
+    "Karşı taraf dönmüyorsa mesafeyi zorlama",
+    "Aynı pozisyon düşmanlar arasında meydan okuma da olabilir"
+   ]
+  },
+  {
+   "baslik": "Erkeklere önden, kadınlara arkadan yaklaşma",
+   "metin": "Kitapta aktarılan araştırmalara göre erkekler saldırının önden gelmesinden korkar ve önden yaklaşmaya karşı daha temkinlidir; kadınlar ise saldırının arkadan gelmesinden korkar ve arkadan yaklaşılmasından rahatsız olur. Bu yüzden yazarlar, yeni tanıştığın bir erkeğin tam karşısında durmamanı önerir. Erkek, karşısına dikilen bir erkeği saldırgan, bir kadını ise cinsel ilgi gösteriyor gibi algılayabilir. Kitaba göre erkekseniz bir kadına önden yaklaşmak kabul edilebilir, ama sonrasında gövdenizi 45 dereceye açmalısınız. Böylece karşı taraf kendini köşeye sıkışmış hissetmez ve kendi tercihine göre yaklaşıp uzaklaşabilir. Özetle: erkeklere tam karşıdan, kadınlara arkadan yaklaşma.",
+   "noktalar": [
+    "Erkekler önden, kadınlar arkadan saldırıdan çekinir",
+    "Yeni tanıştığın erkeğin tam karşısında durma",
+    "Erkeğe göre karşıdan duran erkek saldırgan, kadın ilgili görünür",
+    "Kadına önden yaklaş, sonra 45°'ye aç",
+    "Kadınlara arkadan yaklaşmaktan kaçın"
+   ]
+  },
+  {
+   "baslik": "Gruba kabul ve dışlama",
+   "metin": "45 derecelik açık pozisyonda duran iki kişi, aralarındaki üçgenle üçüncü bir kişiyi sohbete davet eder. Kapalı pozisyonda duran iki kişiye katılmak isteyen üçüncü kişi ise ancak o ikisi gövdelerini açıp üçgeni oluşturduğunda davet edilmiş olur. Kitaba göre üçüncü kişi kabul edilmiyorsa diğer ikisi kapalı pozisyonu korur, yalnızca başlarını ona çevirerek varlığını kabul eder ve büyük olasılıkla dudak sıkarak gülümser. Bu, “şimdi değil” demenin sessiz yoludur. Üç kişilik bir sohbet açık üçgenle başlayıp zamanla ikisinin kapalı pozisyona geçmesiyle de sürebilir; bu da üçüncü kişiye utanç yaşamamak için gruptan ayrılması gerektiğini söyleyen açık bir sinyaldir. Bu sinyali okuyup zarifçe ayrılmak, hem senin hem onların rahatı için en doğrusudur.",
+   "noktalar": [
+    "Açık üçgen: üçüncü kişiye davet",
+    "Kabul: ikisi gövdesini açıp üçgen kurar",
+    "Ret: kapalı pozisyon sürer, sadece başlar döner, dudak sıkılı gülümseme",
+    "Sonradan kapanan ikili: üçüncü kişiye ayrılma işareti",
+    "Sinyali görünce zarifçe ayrıl"
+   ]
+  },
+  {
+   "baslik": "Oturarak beden yönlendirme",
+   "metin": "Otururken dizleri karşıdaki kişiye doğru çaprazlamak, o kişiye ilgi ya da kabul gösterir. Kitaba göre diğer kişi de ilgilenirse dizlerini ilk kişiye doğru çaprazlar. İki kişi birbirine daha çok kaptırdıkça hareketlerini ve jestlerini aynalamaya başlar. Kitaptaki çizimde soldaki kadın ve erkek, dizleri ve gövdeleriyle birbirine dönerek herkesi dışarıda bırakan kapalı bir pozisyon oluşturmuştur; sağdaki adam bu çiftten dışlanmıştır. Sağdaki adamın sohbete katılmasının tek yolu, sandalyesini çiftin önüne çekip bir üçgen kurmaya çalışmak ya da kapalı düzeni başka bir hamleyle kırmaktır. Ama yazarlar esprili biçimde, çiftin şu an onun uzaklaşmasını tercih edeceğini ekler; yani bu sinyali okuyup araya girmemek çoğu zaman en zarif seçenektir.",
+   "noktalar": [
+    "Dizleri birine doğru çaprazlamak: ilgi ve kabul",
+    "Karşılık: diğer kişi de dizlerini ona çevirir",
+    "İlgi arttıkça aynalama başlar",
+    "Kapalı oturan çift üçüncü kişiyi dışlar",
+    "Dışarıdan katılmak için sandalyeyle üçgen kurmak gerekir"
+   ]
+  },
+  {
+   "baslik": "Ayak yönlendirme (Foot Pointing)",
+   "metin": "Ayaklar yalnızca aklın gitmek istediği yönü göstermez, en ilginç ya da çekici bulduğumuz kişiyi de işaret eder. Kitaptaki örnekte bir partide üç erkek ve bir kadından oluşan bir grup vardır; sohbete erkekler hâkimdir, kadın sadece dinler. Ama dikkatli bakınca üç erkeğin de öndeki ayağını kadına çevirdiği görülür. Bu basit sözsüz ipucuyla erkeklerin her biri kadına ilgilendiğini söylemektedir. Kadın bu ayak jestlerini bilinçaltında algılar ve büyük olasılıkla bu ilgiyi aldığı sürece grupta kalır. Kadın ise iki ayağı bitişik, nötr duruştadır; zamanla en ilginç bulduğu erkeğe bir ayağını çevirebilir. Yani ayakları izlemek, bir grupta kimin kime ilgi duyduğunu çoğu zaman sözlerden daha net gösterir.",
+   "noktalar": [
+    "Ayaklar en ilginç bulunan kişiyi işaret eder",
+    "Gruptaki erkeklerin öndeki ayağı kadına dönük: ilgi",
+    "Kadın bu ilgiyi bilinçaltında algılar",
+    "İki ayak bitişik: nötr duruş",
+    "Zamanla seçtiği kişiye bir ayağını çevirebilir"
+   ]
+  },
+  {
+   "baslik": "Bölümün özü: rahatlatmak için 45°, baskı için doğrudan yön",
+   "metin": "Kitaba göre çok az insan beden ve ayak yönlendirmenin başkalarının tutum ve tepkilerini nasıl etkilediğini düşünür. Karşındakini rahatlatmak istiyorsan 45 derecelik açık pozisyonu kullan; baskı kurman gerektiğinde ise gövdeni doğrudan ona çevir. 45 derece, karşı tarafın baskı hissetmeden bağımsız düşünüp hareket etmesine izin verir. Yazarların temel kuralı: erkeklere tam karşıdan, kadınlara arkadan yaklaşma. Bu beceriler biraz pratik ister ama kısa sürede doğallaşır. Ayak ve beden yönlendirmeyi açık kollar, görünen avuç içleri, öne eğilme, baş eğme ve gülümseme gibi olumlu jest kümeleriyle birleştirdiğinde, insanlar hem senin yanında rahat eder hem de bakış açına daha kolay açılır.",
+   "noktalar": [
+    "Rahatlatmak için 45° açık pozisyon",
+    "Baskı gerektiğinde doğrudan gövde yönlendirme",
+    "45° karşı tarafa bağımsız düşünme alanı bırakır",
+    "Erkeklere önden, kadınlara arkadan yaklaşma",
+    "Olumlu küme: açık kollar, görünen avuçlar, öne eğilme, baş eğme, gülümseme"
+   ]
+  }
+ ],
+ "puf": [
+  "Sohbet ederken karşındakinin ayaklarına bir göz at: ayaklar kapıya dönükse konuşmayı ya canlandır ya da nazikçe kendin bitir.",
+  "Birine ilk kez yaklaşırken tam karşısına dikilme; gövdeni hafifçe yana açarak 45 derecelik bir açı kur.",
+  "Bir grubun yanına gittiğinde kimse gövdesini açmıyor ve sadece başlarını çeviriyorsa bu bir “şimdi değil” sinyalidir; kısa bir selamla uzaklaş.",
+  "Bir sohbete üçüncü kişiyi katmak istiyorsan gövdeni biraz açarak üçgen oluştur; bu sessiz bir davettir.",
+  "Biriyle konuşurken sana kur yapma niyetiyle mesafeyi kapatıyorsan, karşı tarafın gövdesini sana çevirmediğini görürsen geri çekil; kabul sinyali yok demektir.",
+  "Erkek bir müşteriyle ilk görüşmede yan yana ya da hafif açılı dur; kitaba göre tam karşıdan duruş saldırgan algılanabilir.",
+  "Kadınlara arkadan yaklaşma; görüş alanına önden girip sonra açıyı genişlet.",
+  "Hassas bir konuyu konuşacaksan gövdeni 45 derece açık tut; baskı hissetmeyen insan daha açık konuşur.",
+  "Net ve hızlı bir cevaba ihtiyacın varsa gövdeni doğrudan karşındakine çevir, ama bunu sürekli yapma.",
+  "Asansörde ya da kalabalık metroda yabancılarla tam yüz yüze kalırsan başını hafifçe yana çevirmek gerilimi azaltır.",
+  "Otururken birinin dizleri sana dönükse sohbete ilgili demektir; dizler başka birine dönükse sözü ona bırak.",
+  "Bir partide kimin kime ilgi duyduğunu anlamak için yüzlere değil ayaklara bak."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Ofis koridorunda bir iş arkadaşına yeni projeni anlatıyorsun. Gülümseyip başını sallıyor, başı sana dönük; ama gövdesi ve iki ayağı asansöre doğru bakıyor.",
+   "soru": "Kitaba göre en iyi hamle hangisidir?",
+   "secenekler": [
+    "Önüne geçip gövdeni tamamen ona çevirmek",
+    "Projeyi daha da ayrıntılı anlatmaya devam etmek",
+    "Kısa bir özetle konuşmayı kendin bitirmek",
+    "Neden dikkatinin dağınık olduğunu sormak"
+   ],
+   "aciklama": "Gövde ve ayaklar gitmek istediği yönü gösteriyor. Kitap, bu durumda ya kişiyi gerçekten ilgilendirecek bir şey yapmayı ya da konuşmayı kendi kontrolünde bitirmeyi önerir."
+  },
+  {
+   "durum": "Bir partide iki kişinin yüz yüze, birbirine çok yakın durarak konuştuğunu görüyorsun. Yanlarına gidiyorsun; ikisi de sadece başını sana çeviriyor, dudaklarını sıkarak gülümsüyor ve gövdelerini hiç oynatmıyor.",
+   "soru": "Kitaba göre ne yapmalısın?",
+   "secenekler": [
+    "Kısa bir selamdan sonra zarifçe uzaklaşmak",
+    "Aralarına girip kendini tanıtmaya devam etmek",
+    "Bir içecek alıp orada beklemeye başlamak",
+    "Sesini yükseltip ilginç bir konu açmak"
+   ],
+   "aciklama": "Kapalı pozisyonun korunması, sadece başların dönmesi ve dudak sıkılı gülümseme, üçüncü kişinin kabul edilmediğini gösterir. Zarifçe ayrılmak en doğrusu."
+  },
+  {
+   "durum": "Bir barda ilgini çeken biriyle sohbete başladın. Ona doğru dönüp biraz yaklaştın; o ise gövdesini 45 derecede tutuyor, arada bir arkadaşlarına doğru bakıyor ve hafifçe geri çekiliyor.",
+   "soru": "Kitabın beden yönlendirme ilkelerine göre en sağlıklı davranış hangisidir?",
+   "secenekler": [
+    "Önüne geçerek arkadaşlarıyla arasına girmek",
+    "Açıyı ve mesafeyi genişletip ona alan bırakmak",
+    "Mesafeyi daha da kapatıp kararlılığını göstermek",
+    "Kolunu tutarak dikkatini yeniden kendine çekmek"
+   ],
+   "aciklama": "Kitaba göre yakınlığın kabulü, karşı tarafın da gövdesini sıfır dereceye çevirip alana izin vermesidir. Bu sinyal yoksa ve geri çekiliyorsa, alan bırakmak hem saygılı hem doğru hamledir."
+  },
+  {
+   "durum": "İlk kez görüştüğün erkek bir tedarikçiyle ayakta, fuar standında konuşacaksın.",
+   "soru": "Kitaba göre nasıl konumlanmalısın?",
+   "secenekler": [
+    "Tam karşısına dimdik geçip göz göze bakmak",
+    "Arkasından yaklaşıp omzuna dokunarak başlamak",
+    "Ona sırtını dönüp ürünleri göstermek",
+    "Hafif açılı durup bir üçgen oluşturmak"
+   ],
+   "aciklama": "Kitaba göre erkekler önden yaklaşmaya karşı temkinlidir ve tam karşıdan duruş saldırgan algılanabilir. 45 derecelik açı saldırgan olmayan bir sohbet sağlar."
+  },
+  {
+   "durum": "Üç kişi oturuyorsunuz. Soldaki iki arkadaşın dizlerini birbirine doğru çaprazlamış, birbirlerinin hareketlerini aynalıyor; sen sağda kalmışsın ve kimse sana dönmüyor.",
+   "soru": "Kitaba göre durumu en iyi hangisi açıklar?",
+   "secenekler": [
+    "İkisi de sana kızgın ve seni cezalandırıyor",
+    "İkisi kapalı bir düzen kurmuş, sen dışarıdasın",
+    "Sana kur yapıyorlar ve ilk adımı bekliyorlar",
+    "Sohbet nötr; bir anlam yüklememek gerekir"
+   ],
+   "aciklama": "Dizleri birbirine dönük ve aynalayan iki kişi kapalı bir pozisyon oluşturur. Katılmak için sandalyeyle üçgen kurmak gerekir; çoğu zaman onları baş başa bırakmak daha zariftir."
+  },
+  {
+   "durum": "Bir yöneticisin ve bir çalışanınla performansındaki hassas bir konuyu konuşacaksın. Onun savunmaya geçmeden açık konuşmasını istiyorsun.",
+   "soru": "Kitaba göre gövdeni nasıl konumlandırmalısın?",
+   "secenekler": [
+    "Sırtını dönüp pencereden dışarı bakarak sormak",
+    "Ayağa kalkıp tepesinde dikilerek konuşmak",
+    "Gövdeni 45 derece açarak baskıyı azaltmak",
+    "Doğrudan ona dönüp göz temasını hiç kesmemek"
+   ],
+   "aciklama": "45 derecelik açık pozisyon karşı tarafa baskı hissetmeden düşünme alanı bırakır; doğrudan yönlendirme ise baskı kurmak içindir."
+  },
+  {
+   "durum": "Bir partide üç erkek ve bir kadın sohbet ediyor. Erkeklerin üçünün de ön ayağı kadına dönük. Kadının iki ayağı bitişik; bir süre sonra bir ayağını en sessiz duran erkeğe çeviriyor.",
+   "soru": "Kitaba göre bu sahne en çok neyi gösterir?",
+   "secenekler": [
+    "Kadın ortamdan sıkılmış ve gitmek istiyor",
+    "Erkekler birbirleriyle çatışmaya hazırlanıyor",
+    "Ayakların yönünün burada bir anlamı yok",
+    "Kadın en çok sessiz erkeğe ilgi duyuyor"
+   ],
+   "aciklama": "Ayaklar en ilginç bulunan kişiyi işaret eder. Erkekler kadına ilgilerini gösteriyor; kadın nötr duruştan çıkıp seçtiği kişiye ayağını çeviriyor."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre kişinin gövde ve ayaklarını çevirdiği yön neyi gösterir?",
+   "secenekler": [
+    "En çok güvendiği arkadaşını",
+    "Kimden en çok çekindiğini",
+    "O anki yorgunluk düzeyini",
+    "Gitmeyi tercih ettiği yönü"
+   ],
+   "aciklama": "Gövde ve ayaklar, kişinin aklının gitmek istediği yönü gösterir."
+  },
+  {
+   "soru": "Başı sana dönük ama gövdesi ve ayakları çıkışa dönük biri büyük olasılıkla ne istiyordur?",
+   "secenekler": [
+    "Ayrılmak ya da bitirmek",
+    "Sana biraz daha yakınlaşmak",
+    "Sohbeti daha da derinleştirmek",
+    "Konuyu tamamen değiştirmek"
+   ],
+   "aciklama": "Baş nezaketen dönüktür; gövde ve ayakların çıkışa yönelmesi bitirme ya da ayrılma isteğini gösterir."
+  },
+  {
+   "soru": "Hayvanlar dünyasında kafa kafaya yaklaşmak kitaba göre neyin sinyalidir?",
+   "secenekler": [
+    "Barış ve tam teslimiyet",
+    "Kavga ve meydan okuma",
+    "Oyun oynama isteği",
+    "Kur ve eş arama isteği"
+   ],
+   "aciklama": "Kavga etmek isteyen hayvan rakibine kafa kafaya yaklaşır; dostça inceleme ise yandan yaklaşarak yapılır."
+  },
+  {
+   "soru": "Aynı sert mesajı veren iki konuşmacıdan hangisi daha az saldırgan algılanır?",
+   "secenekler": [
+    "Kollarını sıkıca kavuşturup konuşan",
+    "Dinleyiciye fazlaca yaklaşan",
+    "Gövdesini biraz yana çeviren",
+    "Tam karşıdan dimdik durarak konuşan"
+   ],
+   "aciklama": "Gövdesini dinleyiciden biraz yana çeviren konuşmacı kendinden emin ama saldırgan olmayan biri olarak algılanır."
+  },
+  {
+   "soru": "Dostça bir sohbette iki kişinin gövdeleri arasındaki toplam açı kaç derecedir?",
+   "secenekler": [
+    "45 derece",
+    "180 derece",
+    "0 derece",
+    "90 derece"
+   ],
+   "aciklama": "Her biri 45 derece döner ve aralarında 90 derecelik bir açı oluşur."
+  },
+  {
+   "soru": "İki kişinin 45 derecelik açık pozisyonla oluşturduğu üçgen ne işe yarar?",
+   "secenekler": [
+    "Üçüncü kişiyi sohbete davet eder",
+    "Statü farkını açıkça ortaya koyar",
+    "Bir tartışmanın başladığını gösterir",
+    "Üçüncü kişiyi kibarca uzak tutar"
+   ],
+   "aciklama": "Üçgen, saldırgan olmayan bir sohbeti ve benzer statüyü gösterir; üçüncü kişiye açık bir davettir."
+  },
+  {
+   "soru": "Gruba beşinci ve altıncı kişi katıldığında kitaba göre hangi şekil oluşur?",
+   "secenekler": [
+    "Herkesi kapsayan tek bir üçgen",
+    "Omuz omuza dizilen düz bir sıra",
+    "Çember ya da iki yeni üçgen",
+    "Yan yana duran iki ayrı kare"
+   ],
+   "aciklama": "Dördüncü kişiyle kare, beşinci ve altıncıyla çember ya da iki yeni üçgen oluşur."
+  },
+  {
+   "soru": "Asansör gibi dar alanlarda gövdemizi 45 dereceye çeviremediğimizde ne yaparız?",
+   "secenekler": [
+    "Yüksek sesle konuşmaya başlarız",
+    "Başımızı o açıya çeviririz",
+    "Gözlerimizi kapatıp bekleriz",
+    "Kollarımızı sıkıca kavuştururuz"
+   ],
+   "aciklama": "Gövdeyi çeviremediğimiz yerlerde başımızı bu açıya çeviririz."
+  },
+  {
+   "soru": "Kapalı pozisyonda gövde açısı kaç derecedir?",
+   "secenekler": [
+    "45 derece",
+    "0 derece",
+    "135 derece",
+    "90 derece"
+   ],
+   "aciklama": "Yakınlık isteyen iki kişi 45 dereceden sıfır dereceye, yani tam yüz yüzeye geçer."
+  },
+  {
+   "soru": "Kitaba göre bir yaklaşımın kabul edildiğini gösteren sinyal nedir?",
+   "secenekler": [
+    "Dudaklarını sıkarak gülümsemesi",
+    "Ayaklarını çıkışa doğru çevirmesi",
+    "Başını hafifçe sana çevirmesi",
+    "Gövdesini de tam sana dönmesi"
+   ],
+   "aciklama": "Kabul, karşı tarafın da gövdesini sıfır dereceye çevirip alana izin vermesiyle gösterilir; bu yoksa zorlamamak gerekir."
+  },
+  {
+   "soru": "Kapalı pozisyon hangi iki durumda görülebilir?",
+   "secenekler": [
+    "Yakınlıkta ve düşmanca meydan okumada",
+    "Sadece statüsü eşit iş ortaklarında",
+    "Sadece birbirine kur yapan çiftlerde",
+    "Yalnızca asansör ve otobüslerde"
+   ],
+   "aciklama": "Sıfır derece hem yakınlık ve kur için hem de birbirine düşman iki kişi arasında meydan okuma için kullanılır."
+  },
+  {
+   "soru": "Kitaba göre erkekler hangi yönden gelen yaklaşımdan daha çok çekinir?",
+   "secenekler": [
+    "Sağ yandan gelenden",
+    "Sol yandan gelenden",
+    "Tam önden gelenden",
+    "Arkadan gelenden"
+   ],
+   "aciklama": "Erkekler önden, kadınlar arkadan gelecek saldırıdan çekinir."
+  },
+  {
+   "soru": "Kitaba göre bir erkek, karşısına tam önden dikilen başka bir erkeği nasıl algılar?",
+   "secenekler": [
+    "Dost canlısı ve samimi",
+    "Cinsel ilgi duyan biri",
+    "Saldırgan ve tehditkâr",
+    "Çekingen ve fazla ürkek"
+   ],
+   "aciklama": "Önden dikilen erkek saldırgan, önden dikilen kadın ise cinsel ilgi gösteriyor gibi algılanır."
+  },
+  {
+   "soru": "Kapalı pozisyondaki iki kişiye yaklaşan üçüncü kişi kabul edilmiyorsa ne görülür?",
+   "secenekler": [
+    "Gövdeler kapalı kalır, sadece başlar döner",
+    "İkisi hemen gövdelerini açıp üçgen kurar",
+    "İkisi de ayaklarını hemen ona doğru çevirir",
+    "İkisi de ayağa kalkıp onu sıcakça selamlar"
+   ],
+   "aciklama": "Ret durumunda kapalı pozisyon korunur, yalnızca başlar döner ve dudak sıkılarak gülümsenir."
+  },
+  {
+   "soru": "Üçlü bir sohbette iki kişinin sonradan kapalı pozisyona geçmesi üçüncü kişiye ne söyler?",
+   "secenekler": [
+    "Söz sırasının artık ona geldiğini",
+    "Konuşmayı onun yönetmesi gerektiğini",
+    "Yeni birini çağırması gerektiğini",
+    "Gruptan ayrılması gerektiğini"
+   ],
+   "aciklama": "Bu düzen, üçüncü kişiye utanç yaşamamak için ayrılması gerektiğini anlatan açık bir sinyaldir."
+  },
+  {
+   "soru": "Otururken dizleri birine doğru çaprazlamak ne anlama gelir?",
+   "secenekler": [
+    "Üstünlük ve güç",
+    "İlgi ve kabul",
+    "Sıkıntı ve acele",
+    "Savunma ve ret"
+   ],
+   "aciklama": "Dizleri birine doğru çaprazlamak ilgi ya da kabul göstergesidir; karşılık gelirse aynalama başlar."
+  },
+  {
+   "soru": "Kapalı oturan bir çifte dışarıdan katılmak isteyen kişi kitaba göre ne yapabilir?",
+   "secenekler": [
+    "Arkalarına geçip omuzlarına dokunmak",
+    "Sandalyesini önlerine çekip üçgen kurmak",
+    "Ayaklarını çıkışa doğru çevirip beklemek",
+    "Çifti yüksek sesle sohbete davet etmek"
+   ],
+   "aciklama": "Tek yol, sandalyesini çiftin önüne çekip üçgen kurmaya çalışmak ya da kapalı düzeni başka bir hamleyle kırmaktır."
+  },
+  {
+   "soru": "Ayaklar hangi kişiyi işaret etme eğilimindedir?",
+   "secenekler": [
+    "En ilginç bulunan kişiyi",
+    "Odanın en yaşlı kişisini",
+    "En son konuşan kişiyi",
+    "En çok korkulan kişiyi"
+   ],
+   "aciklama": "Ayaklar en ilginç ya da çekici bulduğumuz kişiye yönelir."
+  },
+  {
+   "soru": "Kitaptaki örnekte iki ayağı bitişik duran kadının duruşu nasıl yorumlanır?",
+   "secenekler": [
+    "Meydan okuyan duruş",
+    "Kapalı, düşmanca duruş",
+    "Tarafsız, nötr duruş",
+    "Kur dolu bir duruş"
+   ],
+   "aciklama": "İki ayak bitişik duruş nötrdür; kadın zamanla en ilginç bulduğu kişiye bir ayağını çevirebilir."
+  },
+  {
+   "soru": "Bölüm özetine göre baskı kurman gerektiğinde ne yapmalısın?",
+   "secenekler": [
+    "Ayaklarını bitiştirip nötr durmalısın",
+    "45 derecelik açık pozisyonu kullanmalısın",
+    "Sırtını dönüp pencereye bakmalısın",
+    "Gövdeni doğrudan ona çevirmelisin"
+   ],
+   "aciklama": "Rahatlatmak için 45 derece, baskı gerektiğinde doğrudan gövde yönlendirme kullanılır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Gövde ve ayak yönü",
+   "arka": "Kişinin gitmeyi tercih ettiği yönü gösterir."
+  },
+  {
+   "on": "Baş sana, ayaklar çıkışa",
+   "arka": "Nezaketen dinliyor ama gitmek istiyor; ilgisini çek ya da konuşmayı sen bitir."
+  },
+  {
+   "on": "Kafa kafaya yaklaşmak (hayvanlarda)",
+   "arka": "Kavga ve meydan okuma sinyali."
+  },
+  {
+   "on": "Yandan yaklaşmak (hayvanlarda)",
+   "arka": "Saldırmadan tanıma isteği; dost köpekler böyle yaklaşır."
+  },
+  {
+   "on": "Açık pozisyon",
+   "arka": "Her biri 45°, aradaki açı 90°; saldırgan olmayan sohbet ve benzer statü."
+  },
+  {
+   "on": "Üçgen formasyonu",
+   "arka": "Üçüncü kişiyi sohbete davet eder; 4 kişi kare, 5-6 kişi çember ya da iki üçgen."
+  },
+  {
+   "on": "Dar alanda açı",
+   "arka": "Asansör ya da dolu otobüste gövde yerine baş 45°'ye döner."
+  },
+  {
+   "on": "Kapalı pozisyon",
+   "arka": "0°, tam yüz yüze; yakınlık isteği ya da düşmanca meydan okuma."
+  },
+  {
+   "on": "Yakınlaşmanın kabul sinyali",
+   "arka": "Karşı tarafın da gövdesini sana çevirip alana izin vermesi; yoksa zorlama."
+  },
+  {
+   "on": "Erkeklerin çekindiği yön",
+   "arka": "Önden; tam karşıdan dikilmek saldırgan algılanır."
+  },
+  {
+   "on": "Kadınların çekindiği yön",
+   "arka": "Arkadan; kadınlara arkadan yaklaşma."
+  },
+  {
+   "on": "Kadına yaklaşma (kitaba göre)",
+   "arka": "Önden yaklaş, sonra gövdeni 45°'ye aç."
+  },
+  {
+   "on": "Gruba kabul edilmek",
+   "arka": "İkili gövdesini açıp üçgen kurar."
+  },
+  {
+   "on": "Gruba kabul edilmemek",
+   "arka": "Kapalı pozisyon sürer, sadece başlar döner, dudak sıkılı gülümseme."
+  },
+  {
+   "on": "Sonradan kapanan ikili",
+   "arka": "Üçüncü kişiye ayrılma zamanının geldiğini söyler."
+  },
+  {
+   "on": "Dizleri birine çaprazlamak",
+   "arka": "İlgi ve kabul; karşılık gelirse aynalama başlar."
+  },
+  {
+   "on": "Kapalı oturan çifte katılmak",
+   "arka": "Sandalyeyi önlerine çekip üçgen kurmak gerekir."
+  },
+  {
+   "on": "Ayak yönlendirme",
+   "arka": "Ayaklar en ilginç ya da çekici bulunan kişiyi işaret eder."
+  },
+  {
+   "on": "İki ayak bitişik",
+   "arka": "Nötr duruş."
+  },
+  {
+   "on": "Rahatlatmak mı, baskı mı?",
+   "arka": "Rahatlatmak için 45°, baskı için doğrudan gövde yönlendirme."
+  },
+  {
+   "on": "Olumlu jest kümesi",
+   "arka": "Açık kollar, görünen avuç içleri, öne eğilme, baş eğme, gülümseme."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu çizimde adamın gövdesi ile başı arasındaki fark kitaba göre neyi anlatır?",
+   "secenekler": [
+    "Kadından korkup ondan kaçtığını gösterir",
+    "Bedeni bir yöne giderken aklı başka yerde",
+    "Kadına açıkça meydan okuduğunu gösterir",
+    "Hiçbir şey; sadece yürüyüş sırasında baktı"
+   ],
+   "aciklama": "Bölümün açılış çizimi: beden bir yöne giderken akıl başka yöne gider. Baş ilgi duyulan yere döner, gövde yolunda ilerler."
+  },
+  {
+   "soru": "Sağdaki adamın duruşu kitaba göre ne söylüyor?",
+   "secenekler": [
+    "Sohbete tamamen dahil ve çok istekli",
+    "Soldaki adama üstünlük kurmaya çalışıyor",
+    "Soldaki adama meydan okuyor ve kızgın",
+    "Başı nezaketen dönük ama gitmek istiyor"
+   ],
+   "aciklama": "Sağdaki adamın başı soldakine dönük ama gövdesi ve ayakları yürüdüğü yöne bakıyor; ayrılmak istiyor."
+  },
+  {
+   "soru": "Bu iki adamın duruşu kitaba göre neyi gösterir?",
+   "secenekler": [
+    "Birbirlerine açıkça kur yapıyorlar",
+    "Birbirlerine meydan okuyorlar",
+    "Saldırgan olmayan eşit sohbet",
+    "Üçüncü kişiyi uzak tutuyorlar"
+   ],
+   "aciklama": "Gövdeler 45 derece açılarak hayali bir üçgen oluşturuyor; bu saldırgan olmayan bir sohbeti ve benzer statüyü gösterir, üçüncü kişiye de açıktır."
+  },
+  {
+   "soru": "Bu çizimdeki adamın gövde yönlendirmesi kitaba göre neyi amaçlar?",
+   "secenekler": [
+    "Kadının dikkatini tekeline almayı",
+    "Kadından uzaklaşıp kapıya gitmeyi",
+    "Kadına alan bırakıp onu rahatlatmayı",
+    "Kadını sohbete davet edip üçgen kurmayı"
+   ],
+   "aciklama": "Doğrudan gövde yönlendirme (kapalı pozisyon) karşıdakinin dikkatini tekeline alma girişimidir. Kabul, kadının da gövdesini dönmesiyle gösterilir."
+  },
+  {
+   "soru": "Bu sahnede kenardaki iki kişinin ayak ve gövde açıları ortadaki kişiye ne söylüyor?",
+   "secenekler": [
+    "Gruptan ayrılması gerektiğini",
+    "Sohbete davetli olduğunu",
+    "Ona meydan okuduklarını",
+    "Ona açıkça kızgın olduklarını"
+   ],
+   "aciklama": "Açık üçgen pozisyonu üçüncü kişinin katılımını teşvik eder."
+  },
+  {
+   "soru": "Ortadaki adamın durumu kitaba göre nasıl yorumlanır?",
+   "secenekler": [
+    "Grubun lideri; herkes onu dinliyor",
+    "İki kişi aynı anda ona kur yapıyor",
+    "Grup onu kabul etmiyor; ayrılmalı",
+    "Üçgenin tam merkezinde; davet edilmiş"
+   ],
+   "aciklama": "Diğer ikisi gövdelerini açmıyor, sadece başlarını çeviriyor; yeni kişi kabul edilmemiştir."
+  },
+  {
+   "soru": "Kitaba göre sağdaki adam bu sohbete katılmak isterse ne yapması gerekir?",
+   "secenekler": [
+    "Kollarını kavuşturup beklemek",
+    "Bacaklarını çifte doğru uzatmak",
+    "Sesini yükseltip araya girmek",
+    "Önlerine geçip üçgen kurmak"
+   ],
+   "aciklama": "Soldaki çift dizleri ve gövdeleriyle kapalı bir düzen kurmuş. Katılmanın tek yolu önlerine geçip üçgen oluşturmak; ama çoğu zaman onları baş başa bırakmak daha zariftir."
+  },
+  {
+   "soru": "Bu gruptaki erkeklerin ayakları kitaba göre ne söylüyor?",
+   "secenekler": [
+    "Hepsi kadına ilgi duyuyor",
+    "Kadından açıkça çekiniyorlar",
+    "Hepsi gruptan ayrılmak istiyor",
+    "Birbirlerine meydan okuyorlar"
+   ],
+   "aciklama": "Erkeklerin öndeki ayakları kadına dönük; bu basit sinyalle her biri ilgisini belli ediyor."
+  }
+ ]
+}

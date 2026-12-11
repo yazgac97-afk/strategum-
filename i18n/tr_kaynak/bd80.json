@@ -1,0 +1,587 @@
+{
+ "id": "bd80",
+ "kitap": "beden",
+ "bolum": "Bölüm 18: Mülakatlar, Güç Oyunları ve Ofis Politikası",
+ "baslik": "Ofis Güç Politikası: Sandalyeler, Masa ve Oda Düzeni",
+ "alt": "Sandalyenin gücü, masa bölgesine izinle girmek, oturarak açı ayarlamak ve John'un ofisi",
+ "ozet": "Bir mülakatta kendini küçük hissettiysen, bunun nedeni odanın düzeni olabilir. Bu modülde sandalye boyutu, yüksekliği ve konumunun statüyü nasıl değiştirdiğini, karşındakinin masa bölgesine ancak izin aldığında nasıl gireceğini, bir görüşmede 45 derece ve doğrudan açıların ne işe yaradığını ve kitaptaki John örneğiyle soğuk bir ofisin nasıl dostça bir alana dönüştürüldüğünü öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Ziyaretçi koltuğunda neden küçük hissederiz?",
+   "metin": "Kitap şu soruyla başlar: bir iş görüşmesinde ziyaretçi koltuğuna oturduğunda kendini ezilmiş ya da çaresiz, mülakatçıyı ise kocaman ve baskın hissettin mi? Yazarlara göre büyük olasılıkla mülakatçı ofis eşyalarını kendi statüsünü ve gücünü yükseltecek, seninkini düşürecek şekilde ustaca düzenlemişti. Sandalyeler ve oturma düzeniyle bu atmosfer yaratılabilir. Kitaba göre sandalyelerle algılanan statü ve gücü yükseltmenin üç faktörü vardır: sandalyenin boyutu ve aksesuarları, yerden yüksekliği ve diğer kişiye göre konumu. Bu bilgiyi iki yönlü kullanabilirsin: başkasının ofisinde neden gerildiğini anlamak ve kendi ofisini istediğin atmosfere göre düzenlemek.",
+   "noktalar": [
+    "Ziyaretçi koltuğundaki küçüklük hissi çoğu zaman düzenden kaynaklanır",
+    "Eşyalar statüyü yükseltmek ya da düşürmek için düzenlenebilir",
+    "Üç faktör: boyut ve aksesuar, yükseklik, konum",
+    "Bilgiyi hem okumak hem kendi ofisini düzenlemek için kullan"
+   ]
+  },
+  {
+   "baslik": "Sandalyenin boyutu ve aksesuarları",
+   "metin": "Kitaba göre sandalyenin sırt yüksekliği, oturanın statüsünü yükseltir ya da düşürür: sırt ne kadar yüksekse oturan o kadar güçlü ve statülü algılanır. Kral, kraliçe, papa ve diğer yüksek statülü kişilerin tahtlarının ya da resmî koltuklarının sırtı herkese göre statülerini göstermek için iki buçuk metreyi bile bulabilir. Üst düzey yöneticinin yüksek sırtlı deri koltuğu vardır, ziyaretçi koltuğunun sırtı ise alçaktır; yazarların sorusuyla, kraliçe ya da papa hep küçük bir piyano taburesinde otursaydı ne kadar güçleri olurdu? Döner sandalyeler sabit sandalyelerden daha güçlü ve statülüdür, çünkü baskı altındayken kullanıcıya hareket özgürlüğü verir. Sabit sandalyeler neredeyse hiç hareket izni vermez ve oturan bu hareketsizliği tutum ve duygularını ele veren beden jestleriyle telafi eder. Kolçaklı, arkaya yaslanan ve tekerlekli sandalyeler de daha güçlüdür.",
+   "noktalar": [
+    "Sırt yüksekliği arttıkça algılanan statü artar",
+    "Tahtların sırtı 2,5 metreyi bulabilir",
+    "Döner sandalye sabitten güçlüdür: baskıda hareket özgürlüğü",
+    "Sabit sandalyede oturan, duygularını jestleriyle ele verir",
+    "Kolçak, yaslanma ve tekerlek güç katar"
+   ]
+  },
+  {
+   "baslik": "Sandalyenin yüksekliği ve konumu",
+   "metin": "Boy yoluyla güç kazanmak 16. Bölüm'de anlatıldı; kitaba göre sandalyen karşındakinden daha yüksek ayarlanmışsa statü kazanırsın. Bazı reklam yöneticilerinin en yükseğe ayarlanmış yüksek sırtlı koltuklarda oturduğu, ziyaretçilerin ise karşılarında, savunma pozisyonunda, gözleri yöneticinin masa hizasına gelecek kadar alçak bir kanepe ya da sandalyede oturduğu bilinir. Konuma gelince, oturma düzeni bölümünde anlatıldığı gibi ziyaretçinin sandalyesi doğrudan karşıya, rekabet pozisyonuna yerleştirildiğinde ona en çok güç uygulanır. Yaygın bir güç oyunu da ziyaretçi sandalyesini yöneticinin masasından olabildiğince uzağa, sosyal ya da kamusal mesafe bölgesine koymaktır; bu ziyaretçinin statüsünü daha da düşürür.",
+   "noktalar": [
+    "Daha yüksek ayarlı sandalye statü kazandırır",
+    "Alçak kanepedeki ziyaretçinin gözleri masa hizasında kalır",
+    "Karşılıklı (rekabet) konum ziyaretçiye en çok gücü uygular",
+    "Ziyaretçi sandalyesini uzağa koymak statüsünü düşürür",
+    "Bu düzenleri fark etmek, neden gerildiğini anlamanı sağlar"
+   ]
+  },
+  {
+   "baslik": "Masa bölgesine izinle girmek",
+   "metin": "Kitaba göre iki kişi bir masada karşılıklı oturduğunda masayı bilinçsizce iki eşit bölgeye ayırır; her biri kendi yarısını sahiplenir ve diğerinin oraya taşmasına karşı çıkar. Köşe pozisyonuna geçmenin zor ya da uygunsuz olduğu durumlar olabilir. Diyelim ki dikdörtgen bir masanın arkasında oturan birine bir dosya, kitap, teklif ya da numune sunacaksın ve sunum için en iyi konuma geçmek istiyorsun. Önce nesneyi masaya, iki bölgenin sınır çizgisine koy; kişi ya öne eğilip ona bakar, ya kendi tarafına alır ya da senin bölgene geri iter. Öne eğilip bakıyor ama almıyorsa, kendi tarafına geçmeni istemiyordur; sunumunu oturduğun yerden yap ve gövdeni 45 derece açarak anlat. Nesneyi kendi tarafına alırsa, bu onun bölgesine girmek için izin isteme fırsatıdır; izin alınca köşe ya da işbirliği pozisyonuna geçebilirsin. Nesneyi sana geri iterse kendi tarafında kal. Kitabın temel kuralı: sözlü ya da sözsüz izin almadan başkasının bölgesine asla girme, yoksa onu karşına alırsın.",
+   "noktalar": [
+    "Karşılıklı oturanlar masayı iki eşit bölgeye ayırır",
+    "Nesneyi sınır çizgisine koy ve tepkiyi izle",
+    "Bakıp almıyorsa: yerinden ve 45° açıyla sun",
+    "Kendi tarafına alırsa: izin isteyip köşeye ya da yanına geç",
+    "Geri iterse yerinde kal; izinsiz bölgeye girme"
+   ]
+  },
+  {
+   "baslik": "Oturarak beden yönlendirme: üç açı",
+   "metin": "Kitap bir örnek verir: bir yöneticisin ve performansı yetersiz olan bir çalışanınla danışmanlık görüşmesi yapacaksın. Doğrudan cevap gerektiren doğrudan sorular soracaksın ve bu onu baskı altına sokabilir; ama zaman zaman ona anlayış göstermen ve düşüncelerine katıldığını belirtmen de gerekecek. Görüşme senin ofisinde; çalışan, tutumlarını anlamanı sağlayacak jestler kullanmasına yol açan, sabit bacaklı ve kolçaksız bir sandalyede, sen ise kendi jestlerini azaltmana ve hareket etmene izin veren kolçaklı bir döner koltukta oturuyorsun. Kitaba göre kullanabileceğin üç ana açı vardır. Ayakta üçgen pozisyonda olduğu gibi 45 derece oturmak görüşmeye gayriresmî ve rahat bir hava verir ve iyi bir açılıştır; bu konumda onun hareketlerini aynalayarak sözsüz onay gösterebilirsin. Koltuğunu çevirip gövdeni doğrudan ona yöneltmek, doğrudan sorularına doğrudan cevap istediğini sözsüzce söyler. Gövdeni ondan 45 derece uzağa çevirmek ise baskıyı kaldırır; bu, hassas ya da utandırıcı soruları sormak ve baskı hissetmeden daha açık cevap almak için mükemmel bir konumdur.",
+   "noktalar": [
+    "Danışmanlık örneği: çalışan sabit sandalyede, yönetici döner koltukta",
+    "45° açılış: rahat ve gayriresmî; aynalama ile onay",
+    "Doğrudan gövde yönü: doğrudan cevap beklentisi",
+    "45° uzağa dönmek: baskıyı kaldırır",
+    "Hassas soruları 45° uzak konumdan sor"
+   ]
+  },
+  {
+   "baslik": "John'un ofisi: sorun nerede?",
+   "metin": "Kitaptaki vaka çalışmasında John büyük bir finans şirketinde yöneticiliğe terfi etmiş ve kendine ait bir ofis almıştı. Birkaç ay sonra çalışanların onunla iş yapmaktan hoşlanmadığını, özellikle ofisindeyken ilişkinin gergin olduğunu, talimatlarını uygulatmakta zorlandığını ve arkasından konuşulduğunu fark etti. Yazarlar John'un yönetim becerilerini bir kenara bırakıp sorunun sözsüz yönlerine odaklandı ve şunları gözlemledi: ziyaretçi sandalyesi John'a göre rekabet pozisyonundaydı; ofisin bir duvarı genel ofise bakan şeffaf bir cam bölmeydi, bu da John'un statüsünü düşürüyor ve diğer çalışanlar ziyaretçinin arkasında, “onun tarafında” kaldığı için ziyaretçiye güç veriyordu. John'un masasının önü kapalıydı, alt bedenini gizliyor ve çalışanların onun alt jestlerini görüp nasıl hissettiğini anlamasını engelliyordu. Ziyaretçi sandalyesi, ziyaretçinin sırtı açık kapıya dönük olacak şekilde yerleştirilmişti. John, bir çalışan odadayken sık sık Mancınık (Catapult) ya da bacağını koltuk koluna atma jestlerini kullanıyordu. John'un yüksek sırtlı, kolçaklı, tekerlekli döner koltuğu vardı; ziyaretçi sandalyesi ise alçak sırtlı, sabit bacaklı ve kolçaksızdı.",
+   "noktalar": [
+    "Ziyaretçi sandalyesi rekabet pozisyonunda",
+    "Şeffaf cam bölme John'un statüsünü düşürüyordu",
+    "Kapalı masa önü alt jestleri gizliyordu",
+    "Ziyaretçinin sırtı açık kapıya dönüktü",
+    "Mancınık ve bacak koltuk kolunda; koltuk farkı aşırı"
+   ]
+  },
+  {
+   "baslik": "John'un ofisi: yeniden düzenleme ve sonuç",
+   "metin": "Yazarlara göre kullanıcı dostu, sözsüz bir bakış açısından John'un ofisi bir felaketti ve giren herkese soğuk geliyordu. John'un yönetim tarzını daha dostça hale getirmek için şu değişiklikler yapıldı: masası cam bölmenin önüne alındı; ofis daha büyük görünüyor ve girenler önce masayla değil John'la karşılaşıyordu. “Sıcak koltuk” köşe pozisyonuna alındı; iletişim açıldı ve köşe, kendini güvensiz hisseden çalışanlar için kısmi bariyer oldu. Cam bölme ayna filmiyle kaplandı; John dışarıyı görebiliyor ama içerisi görünmüyordu, bu da bölgesini güvenceye alıp statüsünü yükseltti ve odaya daha samimi bir hava kattı. Ofisin diğer ucuna, gayriresmî toplantılar için alçak, yuvarlak bir masa ve üç aynı döner koltuk kondu. Eski düzende masanın yarısı ziyaretçiye kalırken yeni düzende tüm masa John'a geri döndü. John açık pozisyonlarda oturmayı, ince Steeple jestleri kullanmayı ve konuşurken bilinçli olarak avuçlarını göstermeyi çalıştı. Sonuç: yönetici–çalışan ilişkileri belirgin biçimde düzeldi ve bazı çalışanlar John'u “uyumlu”, birlikte çalışması rahat biri olarak tanımlamaya başladı. Kitaba göre çoğu yönetici ofisi John'unki gibi düzenlenir, çünkü ofisleri insan etkileşimini anlayanlar değil, ofis tasarımcıları tasarlar.",
+   "noktalar": [
+    "Masa cam bölmenin önüne: girenler önce John'u görür",
+    "Sıcak koltuk köşeye: açık iletişim ve kısmi bariyer",
+    "Cam bölmeye ayna filmi: bölge ve statü güvencesi",
+    "Yuvarlak masa ve üç aynı koltuk: gayriresmî toplantı alanı",
+    "Açık oturuş, ince Steeple, görünen avuç: “uyumlu” John"
+   ]
+  },
+  {
+   "baslik": "Bölümün özü: güç oyunlarını önceden görmek",
+   "metin": "Kitaba göre güç oyunları ve ofis politikalarının en önemli yanı, onları önceden tahmin edebilmen ve hatta kendi planını önceden yapabilmendir. Bölümün başındaki Adam'a dönersek: yazarlara göre Adam, Batı kültürlerinde çikolata kahvesi takım giyen erkeklerin kadınları soğuttuğunu, keçi sakalın bir moda ifadesi olsa da şeytanla çağrışımı nedeniyle yaşlıları bilinçaltında ittiğini bilmiyordu. Küpe ve tıka basa dolu evrak çantası ise kitaba göre ancak sözsüz iletişimden habersiz olanların mülakata götürdüğü eşyalardı. Bu yargılar yazarların kendi gözlemleri ve genellemeleridir; ama ana fikir sağlam: mülakattan ya da önemli bir görüşmeden önce kıyafetini, aksesuarlarını, çantanı, oturacağın yeri ve odanın düzenini düşün. Kendi ofisini de, insanların orada kendini nasıl hissetmesini istediğine göre bilinçli olarak düzenle.",
+   "noktalar": [
+    "Güç oyunlarını önceden tahmin et ve planla",
+    "Kitaba göre kahverengi takım ve keçi sakal olumsuz etkileyebilir",
+    "Küpe ve dolu çanta “sözsüz habersizliğin” işareti (kitaba göre)",
+    "Kıyafet, aksesuar, çanta ve oturacağın yeri önceden düşün",
+    "Kendi ofisini istediğin atmosfere göre düzenle"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir görüşmede kendini küçük hissedersen sandalyeleri, yükseklikleri ve konumu fark et; his çoğu zaman düzenden gelir, senden değil.",
+  "Kendi ofisinde ziyaretçi sandalyesini masanın tam karşısına değil köşesine koy; konuşmalar daha açık geçer.",
+  "Ziyaretçine kendininkinden belirgin şekilde alçak, sabit ve kolçaksız bir sandalye verme; bu bilinçli ya da bilinçsiz bir güç mesajıdır.",
+  "Masanın arkasındaki birine belge sunarken önce belgeyi masanın ortasına koy ve tepkisine bak; kendi tarafına alırsa yanına geçmek için izin iste.",
+  "Karşındaki belgeyi sana geri itiyorsa onun tarafına geçme; yerinden, gövdeni 45 derece açarak sun.",
+  "Zor bir performans görüşmesine 45 derecelik açıyla başla; karşındakinin jestlerini aynalamak onay hissi verir.",
+  "Net bir cevaba ihtiyacın olduğunda koltuğunu çevirip ona doğrudan dön; cevabı aldıktan sonra yeniden açıyı yumuşat.",
+  "Hassas ya da utandırıcı bir soruyu sorarken gövdeni ondan biraz uzağa çevir; baskı hissetmeyen insan daha dürüst konuşur.",
+  "Ofisinde gayriresmî görüşmeler için alçak, yuvarlak bir masa ve eşit koltuklar bulundur.",
+  "Çalışanlar ofisindeyken Mancınık (eller başın arkasında) ya da bacağı koltuk koluna atma gibi üstünlük jestlerinden kaçın.",
+  "Ziyaretçiyi sırtı açık kapıya dönük oturtma; kitaba göre bu gerginliği artırır.",
+  "Mülakattan önce kıyafetini, aksesuarlarını ve çantanı “ilk izlenim” gözüyle kontrol et."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir müşteriye teklif dosyasını sunacaksın. Müşteri geniş masasının arkasında; sen karşısındasın. Dosyayı masanın ortasına koydun; müşteri öne eğilip bakıyor ama dosyayı almıyor.",
+   "soru": "Kitaba göre ne yapmalısın?",
+   "secenekler": [
+    "Dosyayı onun önüne kadar itmek",
+    "Masayı dolaşıp yanına geçmek",
+    "Yerinden ve gövdeni 45° açarak sunmak",
+    "Sunumu bırakıp yeni randevu istemek"
+   ],
+   "aciklama": "Bakıp almıyorsa onun tarafına geçmeni istemiyordur. Kitap yerinden, gövdeyi 45 derece açarak sunmayı önerir."
+  },
+  {
+   "durum": "Aynı durumda müşteri bu kez dosyayı kendi tarafına çekiyor ve sayfaları çevirmeye başlıyor.",
+   "soru": "Kitaba göre şimdi ne yapabilirsin?",
+   "secenekler": [
+    "Ayağa kalkıp tepeden anlatmaya başlamak",
+    "İzin isteyip köşeye ya da yanına geçmek",
+    "Dosyayı geri alıp yeniden ortaya koymak",
+    "Hiçbir şey söylemeden onun tarafına oturmak"
+   ],
+   "aciklama": "Dosyayı kendi bölgesine alması sözsüz kabuldür; bu, izin isteyip köşe ya da işbirliği pozisyonuna geçme fırsatıdır. İzinsiz geçmek ise onu karşına alır."
+  },
+  {
+   "durum": "Bir çalışanınla performans görüşmesi yapacaksın. Ondan belli bir proje hakkında net ve doğrudan cevaplar alman gerekiyor.",
+   "soru": "Bu soruları sorarken kitaba göre gövdeni nasıl konumlandırmalısın?",
+   "secenekler": [
+    "Ondan 45 derece uzağa dönerek",
+    "Sırtını dönüp pencereye bakarak",
+    "Ayağa kalkıp odada dolaşarak",
+    "Doğrudan ona dönerek"
+   ],
+   "aciklama": "Doğrudan gövde yönü, doğrudan sorulara doğrudan cevap beklediğini söyler. Baskıyı azaltmak gerektiğinde açıyı yeniden yumuşatabilirsin."
+  },
+  {
+   "durum": "Aynı görüşmede çalışanına kişisel bir sorun yaşayıp yaşamadığını sormak istiyorsun; konu hassas ve utandırıcı olabilir.",
+   "soru": "Kitaba göre bu soru için en uygun konum hangisidir?",
+   "secenekler": [
+    "Gövdeni ondan 45 derece uzağa çevirmek",
+    "Onun yanına geçip omzuna dokunmak",
+    "Masanın arkasında dimdik oturmak",
+    "Doğrudan ona dönüp göz temasını hiç kesmemek"
+   ],
+   "aciklama": "Kitaba göre gövdeyi 45 derece uzağa çevirmek görüşmeden baskıyı kaldırır ve hassas sorulara daha açık cevap alınmasını sağlar."
+  },
+  {
+   "durum": "Yeni bir yönetici olarak ofisini düzenliyorsun. Kendine yüksek sırtlı, tekerlekli bir koltuk aldın; ziyaretçiler için alçak, sabit ve kolçaksız bir sandalye düşünüyorsun ve onu masanın karşısına, kapıya sırtı dönük koymayı planlıyorsun.",
+   "soru": "Çalışanlarla iyi ilişki kurmak istiyorsan kitaba göre ne değiştirmelisin?",
+   "secenekler": [
+    "Hiçbir şey; bu düzen otoriteni güçlendirir",
+    "Kendi koltuğunu daha yükseğe ayarlamak",
+    "Ziyaretçiyi köşeye alıp düzeni eşitlemek",
+    "Ziyaretçi sandalyesini kapıya daha da yakın koymak"
+   ],
+   "aciklama": "John örneğinde rekabet pozisyonu, kapıya dönük ziyaretçi ve aşırı koltuk farkı ilişkileri bozuyordu. Köşe pozisyonu ve daha eşit koltuklar ilişkileri düzeltti."
+  },
+  {
+   "durum": "Bir mülakata çağrıldın. Mülakatçı yüksek, döner koltuğunda; senin sandalyen alçak ve masadan epey uzakta, odanın ortasında duruyor.",
+   "soru": "Kitaptaki bilgiler ışığında bu durumu en iyi hangisi açıklar?",
+   "secenekler": [
+    "Oda küçük olduğu için tesadüfen böyle",
+    "Mülakatçı seni rahatlatmaya çalışıyor",
+    "Bu düzen eşitlik ve işbirliği gösterir",
+    "Düzen statünü düşürüp onunkini yükseltiyor"
+   ],
+   "aciklama": "Alçak sandalye, yüksek döner koltuk ve ziyaretçiyi sosyal ya da kamusal mesafeye uzaklaştırmak, kitaba göre klasik güç oyunlarıdır. Bunu fark etmek, gerginliğinin nedenini anlamanı sağlar."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre sandalyelerle algılanan statüyü belirleyen üç faktör nedir?",
+   "secenekler": [
+    "Ağırlık, genişlik ve yumuşaklık",
+    "Renk, malzeme ve fiyat etiketi",
+    "Boyut, yükseklik ve konum",
+    "Marka, üretim yılı ve konfor"
+   ],
+   "aciklama": "Üç faktör: sandalyenin boyutu ve aksesuarları, yerden yüksekliği ve diğer kişiye göre konumu."
+  },
+  {
+   "soru": "Sandalyenin sırt yüksekliği arttıkça kitaba göre ne olur?",
+   "secenekler": [
+    "Oturanın konuşmaları kısalır",
+    "Oturan daha statülü algılanır",
+    "Oturan olduğundan yaşlı görünür",
+    "Oturan daha rahat ve sakin görünür"
+   ],
+   "aciklama": "Sırt ne kadar yüksekse oturan o kadar güçlü ve statülü algılanır."
+  },
+  {
+   "soru": "Kitaba göre döner sandalyeler sabit sandalyelerden neden daha güçlüdür?",
+   "secenekler": [
+    "Baskıda hareket özgürlüğü verdikleri için",
+    "Çok daha rahat ve yumuşak oldukları için",
+    "Daha pahalı ve gösterişli oldukları için",
+    "Yerden daha yüksek oldukları için"
+   ],
+   "aciklama": "Döner sandalye baskı altındayken kullanıcıya hareket özgürlüğü verir."
+  },
+  {
+   "soru": "Sabit sandalyede oturan kişi kitaba göre hareketsizliği nasıl telafi eder?",
+   "secenekler": [
+    "Daha yüksek sesle konuşarak",
+    "Sık sık ayağa kalkıp oturarak",
+    "Gözlerini uzun süre kapatarak",
+    "Ele veren beden jestleriyle"
+   ],
+   "aciklama": "Sabit sandalyede hareket edemeyen kişi, tutum ve duygularını ele veren beden jestleri kullanır."
+  },
+  {
+   "soru": "Hangisi kitaba göre sandalyeye güç katan bir özellik değildir?",
+   "secenekler": [
+    "Tekerlek",
+    "Sabit bacaklar",
+    "Arkaya yaslanabilme",
+    "Kolçak"
+   ],
+   "aciklama": "Kolçaklı, yaslanan ve tekerlekli sandalyeler daha güçlüdür; sabit bacaklar hareket özgürlüğünü kısıtlar."
+  },
+  {
+   "soru": "Bazı reklam yöneticilerinin kitapta anlatılan güç oyunu nedir?",
+   "secenekler": [
+    "Ziyaretçiyle aynı koltuğu paylaşmak",
+    "Ofiste hiç sandalye bulundurmamak",
+    "Ziyaretçiyi alçak kanepeye oturtmak",
+    "Ziyaretçiyi kendi koltuğuna oturtmak"
+   ],
+   "aciklama": "Yönetici en yükseğe ayarlı koltukta, ziyaretçi gözleri masa hizasında kalan alçak bir kanepede oturur."
+  },
+  {
+   "soru": "Ziyaretçi sandalyesini masadan olabildiğince uzağa koymak kitaba göre ne yapar?",
+   "secenekler": [
+    "Görüşmenin süresini fazla uzatır",
+    "Ziyaretçiyi belirgin biçimde rahatlatır",
+    "Eşitlik ve saygı mesajı verir",
+    "Ziyaretçinin statüsünü düşürür"
+   ],
+   "aciklama": "Sandalyeyi sosyal ya da kamusal bölgeye uzaklaştırmak ziyaretçinin statüsünü düşürür."
+  },
+  {
+   "soru": "Kitaba göre karşılıklı oturan iki kişi masayı nasıl algılar?",
+   "secenekler": [
+    "İki eşit bölgeye ayrılmış olarak",
+    "Tamamen karşı tarafın alanı olarak",
+    "Ortak bir çalışma alanı olarak",
+    "Önemsiz ve sıradan bir eşya olarak"
+   ],
+   "aciklama": "Masa bilinçsizce iki eşit bölgeye ayrılır; her biri kendi yarısını sahiplenir."
+  },
+  {
+   "soru": "Masanın arkasındakine bir nesne sunarken kitaba göre ilk adım nedir?",
+   "secenekler": [
+    "Nesneyi sınır çizgisine koymak",
+    "Nesneyi doğrudan onun eline vermek",
+    "Nesneyi kendi kucağında tutmak",
+    "Hemen onun yanına geçip oturmak"
+   ],
+   "aciklama": "Nesneyi sınır çizgisine koyup tepkisine bakarsın: öne eğilme, kendi tarafına alma ya da geri itme."
+  },
+  {
+   "soru": "Karşı taraf nesneyi kendi tarafına alırsa kitaba göre bu neyi gösterir?",
+   "secenekler": [
+    "Nesneyi beğenmediğini",
+    "Görüşmeyi bitirmek istediğini",
+    "Seni açıkça reddettiğini",
+    "Sözsüz bir kabul"
+   ],
+   "aciklama": "Nesneyi kendi bölgesine alması, izin isteyip köşe ya da işbirliği pozisyonuna geçme fırsatıdır."
+  },
+  {
+   "soru": "Kitabın masa bölgesiyle ilgili temel kuralı nedir?",
+   "secenekler": [
+    "Masanın tamamını baştan sahiplen",
+    "Sunumu her zaman ayakta yap",
+    "İzinsiz başkasının bölgesine girme",
+    "Her zaman karşı tarafın yanına otur"
+   ],
+   "aciklama": "Sözlü ya da sözsüz izin almadan başkasının bölgesine girersen onu karşına alırsın."
+  },
+  {
+   "soru": "Danışmanlık örneğinde çalışan neden sabit ve kolçaksız bir sandalyeye oturtulur?",
+   "secenekler": [
+    "Rahat ve sakin etmesi için",
+    "Tutumunu ele veren jestler için",
+    "Görüşmeden hızlı ayrılması için",
+    "Olduğundan uzun görünmesi için"
+   ],
+   "aciklama": "Sabit, kolçaksız sandalye çalışanın tutumlarını anlamanı sağlayan jestler kullanmasına yol açar."
+  },
+  {
+   "soru": "Danışmanlık görüşmesine kitaba göre hangi açıyla başlamak iyidir?",
+   "secenekler": [
+    "Yan yana bitişik",
+    "45 derece",
+    "Doğrudan karşıdan",
+    "Sırt sırta"
+   ],
+   "aciklama": "45 derece rahat ve gayriresmî bir hava verir; iyi bir açılıştır."
+  },
+  {
+   "soru": "Koltuğunu çevirip doğrudan çalışanına dönmek kitaba göre ne söyler?",
+   "secenekler": [
+    "Doğrudan cevap beklediğini",
+    "Onunla aynı fikirde olduğunu",
+    "Görüşmenin bittiğini",
+    "Onu rahatlatmak istediğini"
+   ],
+   "aciklama": "Doğrudan gövde yönü, doğrudan sorularına doğrudan cevap istediğini sözsüzce söyler."
+  },
+  {
+   "soru": "Hassas soruları sormak için kitaba göre en iyi açı hangisidir?",
+   "secenekler": [
+    "Ayakta, tepesinde",
+    "Doğrudan ona dönük",
+    "45° uzağa dönük",
+    "Ona sırtını dönmüş"
+   ],
+   "aciklama": "45 derece uzağa dönmek baskıyı kaldırır ve daha açık cevaplar alınmasını sağlar."
+  },
+  {
+   "soru": "John'un ofisindeki şeffaf cam bölme kitaba göre neden sorundu?",
+   "secenekler": [
+    "Çok pahalı ve kırılgan olduğu için",
+    "Odayı fazlasıyla aydınlattığı için",
+    "Dışarıdaki gürültüyü artırdığı için",
+    "John'un statüsünü düşürdüğü için"
+   ],
+   "aciklama": "John görünür olduğu için statüsü düşüyor; diğer çalışanlar ziyaretçinin arkasında, onun tarafında kalıyordu."
+  },
+  {
+   "soru": "John'un masasının kapalı önü kitaba göre neye yol açıyordu?",
+   "secenekler": [
+    "Masanın daha güzel görünmesine",
+    "Alt jestlerinin görülememesine",
+    "Odanın daha büyük görünmesine",
+    "Ziyaretçinin daha rahat etmesine"
+   ],
+   "aciklama": "Kapalı masa önü John'un alt bedenini gizliyor, çalışanların onun nasıl hissettiğini anlamasını engelliyordu."
+  },
+  {
+   "soru": "John çalışanları odasındayken hangi jestleri sık kullanıyordu?",
+   "secenekler": [
+    "Açık avuç ve ince Steeple",
+    "Öne eğilme ve aynalama",
+    "Mancınık, bacak kolçakta",
+    "Baş eğme ve sık gülümseme"
+   ],
+   "aciklama": "John sık sık Mancınık (Catapult) ve bacağı koltuk koluna atma gibi üstünlük jestleri kullanıyordu."
+  },
+  {
+   "soru": "Yeniden düzenlemede “sıcak koltuk” nereye alındı?",
+   "secenekler": [
+    "Köşe pozisyonuna",
+    "Odanın tam ortasına",
+    "Kapının hemen yanına",
+    "Masanın tam karşısına"
+   ],
+   "aciklama": "Sıcak koltuk köşeye alındı; iletişim açıldı ve köşe güvensiz çalışanlar için kısmi bariyer oldu."
+  },
+  {
+   "soru": "Cam bölmeye ayna filmi kaplanmasının etkisi neydi?",
+   "secenekler": [
+    "Odayı karanlık ve soğuk bir yere çevirdi",
+    "John'un dışarıyı görmesini engelledi",
+    "Çalışanların içeriyi izlemesini sağladı",
+    "Bölgesini güvenceye alıp statüsünü artırdı"
+   ],
+   "aciklama": "John dışarıyı görebiliyor ama içerisi görünmüyordu; bölgesi güvenceye alındı, statüsü yükseldi ve oda daha samimi oldu."
+  },
+  {
+   "soru": "Ofisin diğer ucuna gayriresmî toplantılar için ne kondu?",
+   "secenekler": [
+    "Yuvarlak masa ve üç aynı koltuk",
+    "Ayakta toplantı için yüksek masa",
+    "Tek bir yüksek tabure ve sehpa",
+    "Uzun bir dikdörtgen toplantı masası"
+   ],
+   "aciklama": "Gayriresmî toplantılar için alçak, yuvarlak bir masa ve üç aynı döner koltuk yerleştirildi."
+  },
+  {
+   "soru": "Kitaba göre çoğu yönetici ofisinin John'unki gibi kötü düzenlenmesinin nedeni nedir?",
+   "secenekler": [
+    "Yöneticilerin bilerek böyle istemesi",
+    "Ofis binalarının genelde küçük olması",
+    "Tasarımcıların insan ilişkisini bilmemesi",
+    "Şirket bütçelerinin çok kısıtlı olması"
+   ],
+   "aciklama": "Ofisleri insan etkileşimini anlayanlar değil, ofis tasarımcıları tasarlar."
+  },
+  {
+   "soru": "Kitaba göre keçi sakal hangi gruba bilinçaltında itici gelebilir?",
+   "secenekler": [
+    "Çocuklara",
+    "Yaşlılara",
+    "Kadın yöneticilere",
+    "Gençlere"
+   ],
+   "aciklama": "Yazarlara göre keçi sakal, şeytan çağrışımı nedeniyle yaşlıları bilinçaltında itebilir; bu kitabın genellemesidir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Ziyaretçi koltuğunda küçüklük hissi",
+   "arka": "Çoğu zaman eşyaların statüyü değiştirecek şekilde düzenlenmesinden kaynaklanır."
+  },
+  {
+   "on": "Sandalye gücünün üç faktörü",
+   "arka": "Boyut ve aksesuar, yerden yükseklik, diğer kişiye göre konum."
+  },
+  {
+   "on": "Sırt yüksekliği",
+   "arka": "Yükseldikçe algılanan statü artar; tahtların sırtı 2,5 metreyi bulabilir."
+  },
+  {
+   "on": "Döner sandalye",
+   "arka": "Sabitten güçlü; baskı altında hareket özgürlüğü verir."
+  },
+  {
+   "on": "Sabit sandalye",
+   "arka": "Hareket kısıtlı; oturan duygularını jestleriyle ele verir."
+  },
+  {
+   "on": "Güç katan aksesuarlar",
+   "arka": "Kolçak, arkaya yaslanma, tekerlek."
+  },
+  {
+   "on": "Sandalye yüksekliği",
+   "arka": "Daha yüksek ayarlı olan statü kazanır; alçak kanepedeki ziyaretçi masa hizasında kalır."
+  },
+  {
+   "on": "Sandalye konumu",
+   "arka": "Karşılık en çok güç uygular; ziyaretçiyi uzağa koymak statüsünü düşürür."
+  },
+  {
+   "on": "Masa bölgeleri",
+   "arka": "Karşılıklı oturanlar masayı bilinçsizce iki eşit bölgeye ayırır."
+  },
+  {
+   "on": "Nesneyi sınıra koy",
+   "arka": "Tepkiyi izle: öne eğilip bakma, kendi tarafına alma ya da geri itme."
+  },
+  {
+   "on": "Bakıp almıyorsa",
+   "arka": "Yerinden ve gövdeni 45° açarak sun."
+  },
+  {
+   "on": "Kendi tarafına alırsa",
+   "arka": "Sözsüz kabul; izin isteyip köşe ya da yanına geç."
+  },
+  {
+   "on": "Geri iterse",
+   "arka": "Kendi tarafında kal; izinsiz bölgeye girme."
+  },
+  {
+   "on": "Danışmanlık düzeni (kitap örneği)",
+   "arka": "Çalışan sabit, kolçaksız sandalyede; yönetici kolçaklı döner koltukta."
+  },
+  {
+   "on": "45° açılış",
+   "arka": "Rahat, gayriresmî; aynalama ile sözsüz onay."
+  },
+  {
+   "on": "Doğrudan gövde yönü",
+   "arka": "Doğrudan sorulara doğrudan cevap beklentisi."
+  },
+  {
+   "on": "45° uzağa dönmek",
+   "arka": "Baskıyı kaldırır; hassas ve utandırıcı sorular için ideal."
+  },
+  {
+   "on": "John'un ofisindeki sorunlar",
+   "arka": "Rekabet konumu, şeffaf cam, kapalı masa önü, kapıya dönük ziyaretçi, Mancınık, aşırı koltuk farkı."
+  },
+  {
+   "on": "Şeffaf cam bölme",
+   "arka": "John'un statüsünü düşürüyor, çalışanları ziyaretçinin tarafına koyuyordu."
+  },
+  {
+   "on": "John'un yeni düzeni",
+   "arka": "Masa cam önünde, sıcak koltuk köşede, camda ayna filmi, yuvarlak masa ve üç aynı koltuk."
+  },
+  {
+   "on": "John'un yeni davranışları",
+   "arka": "Açık oturuş, ince Steeple, görünen avuçlar; sonuç: “uyumlu” yönetici."
+  },
+  {
+   "on": "Ofisler neden kötü düzenlenir?",
+   "arka": "İnsan etkileşimini bilenler değil, ofis tasarımcıları tasarlar."
+  },
+  {
+   "on": "Adam'ın hataları (kitaba göre)",
+   "arka": "Kahverengi takım, keçi sakal, küpe ve tıka basa dolu çanta."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu çizimde sağdaki adam belgeyi neden masanın ortasına koyuyor?",
+   "secenekler": [
+    "Belgeyi ondan gizlice saklamak için",
+    "Masanın üstünü biraz temizlemek için",
+    "Tepkisine bakıp izin almak için",
+    "Görüşmeyi nazikçe bitirmek için"
+   ],
+   "aciklama": "Belge bölge sınırına konur; karşı tarafın öne eğilmesi, alması ya da geri itmesi bir sonraki adımı belirler."
+  },
+  {
+   "soru": "Masanın arkasındaki adamın belgeyi kendi tarafına alması kitaba göre ne anlama gelir?",
+   "secenekler": [
+    "Belgeyi saklamak istediğini",
+    "Bölgesine girişe sözsüz kabul",
+    "Sunumu açıkça reddettiğini",
+    "Konuşmanın artık bittiğini"
+   ],
+   "aciklama": "Belgeyi kendi bölgesine almak sözsüz kabuldür; sunan kişi izin isteyip yanına geçebilir."
+  },
+  {
+   "soru": "Kesik okla gösterilen hareket kitaba göre ne zaman yapılmalıdır?",
+   "secenekler": [
+    "Karşı taraf belgeyi geri ittiğinde",
+    "Hemen, görüşmenin en başında",
+    "Hiçbir koşulda yapılmamalıdır",
+    "İzin alındıktan sonra yapılır"
+   ],
+   "aciklama": "Kişinin bölgesine ancak izin alındıktan sonra girilir; izinsiz girmek onu karşına alır."
+  },
+  {
+   "soru": "Bu oturma açısı bir danışmanlık görüşmesinde kitaba göre ne işe yarar?",
+   "secenekler": [
+    "Rahat bir açılış yapmaya",
+    "Karşıdakini tamamen dışlamaya",
+    "Görüşmeyi hemen bitirmeye",
+    "Sert ve doğrudan cevap almaya"
+   ],
+   "aciklama": "45 derecelik açı görüşmeye rahat bir hava verir ve iyi bir açılış konumudur."
+  },
+  {
+   "soru": "Kadının gövdesini doğrudan adama çevirmesi kitaba göre neyi iletir?",
+   "secenekler": [
+    "Ona açıkça kur yaptığını",
+    "Doğrudan cevap beklediğini",
+    "Onu rahatlatmak istediğini",
+    "Ondan iyice sıkıldığını"
+   ],
+   "aciklama": "Doğrudan gövde yönlendirme, doğrudan sorulara doğrudan cevap beklendiğini söyler; görüşmeyi ciddileştirir."
+  },
+  {
+   "soru": "Kadının gövdesini adamdan uzağa çevirmesi kitaba göre hangi tür sorular için uygundur?",
+   "secenekler": [
+    "Hassas, utandırıcı sorular",
+    "Hiçbir soru türü için değil",
+    "Kısa evet/hayır soruları",
+    "Sert ve suçlayıcı sorular"
+   ],
+   "aciklama": "45 derece uzağa dönmek baskıyı kaldırır; hassas sorulara daha açık cevap alınır."
+  },
+  {
+   "soru": "John'un ilk ofis düzenindeki ziyaretçi sandalyesinin konumu kitaba göre neden sorunluydu?",
+   "secenekler": [
+    "Pencereye fazla yakın duruyordu",
+    "Kitaplığın önünü kapatıyordu",
+    "Rekabet konumu, sırt kapıya",
+    "Köşede olup iletişimi kesiyordu"
+   ],
+   "aciklama": "Ziyaretçi masanın tam karşısında (rekabet konumu) ve sırtı açık kapıya dönüktü; bu gerginliği artırıyordu."
+  },
+  {
+   "soru": "Yeni düzende soldaki yuvarlak masa ve üç koltuk ne amaçla eklendi?",
+   "secenekler": [
+    "John'un öğle yemeği yemesi için",
+    "Ziyaretçileri uzak tutmak için",
+    "Bekleme salonu olarak kullanılsın diye",
+    "Gayriresmî, eşit toplantılar için"
+   ],
+   "aciklama": "Alçak yuvarlak masa ve üç aynı döner koltuk, eşit statülü ve gayriresmî görüşmeler içindir."
+  }
+ ]
+}

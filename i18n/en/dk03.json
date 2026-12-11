@@ -1,0 +1,498 @@
+{
+ "id": "dk03",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "Attention and Effort",
+ "alt": "The Add-1 task, the pupil as “window to the soul,” the law of least effort and the limits of System 2",
+ "ozet": "The defining feature of System 2 is that it requires effort, and its main character trait is laziness. In this module you learn how Kahneman studied mental effort with Jackson Beatty through measurements of the pupil, how effort creates blindness, the law of least effort, task sets, and the cost of switching tasks and of time pressure.",
+ "dersler": [
+  {
+   "baslik": "The supporting actor who thinks he is the hero",
+   "metin": "Kahneman says that if the book were made into a film, System 2 would be a supporting character who believes himself to be the hero. In this story, the defining feature of System 2 is that its operations are effortful, and one of its main character traits is laziness: a reluctance to invest more effort than is strictly necessary. As a result, the thoughts and actions that System 2 believes it has chosen are often guided by System 1, the figure at the center of the story. Even so, there are vital tasks that only System 2 can perform: tasks that require effort and self-control, in which the intuitions and impulses of System 1 must be overcome.",
+   "noktalar": [
+    "System 2: a supporting character who thinks he is the hero",
+    "Defining feature: its operations require effort",
+    "Main character trait: laziness, a reluctance to invest more effort than necessary",
+    "Only System 2 performs the vital tasks that require self-control"
+   ]
+  },
+  {
+   "baslik": "Add-1 and Add-3: the task that pushes System 2 to its limit",
+   "metin": "To experience System 2 working at full capacity, Kahneman suggests an exercise. Write several strings of four digits on cards, each string made of different digits, and place a blank card on top of the deck. Keep a steady rhythm (ideally a metronome set to one beat per second). Lift the blank card, read the four digits aloud, wait for two beats, and then say a new string in which each digit is increased by one: if the card says 5294, the correct answer is 6305. Keeping the rhythm is important. Very few people can cope with more than four digits in Add-1; if you want a harder challenge, try Add-3, in which you add three to each digit. If you would like to see what your body is doing, put two stacks of books on a sturdy table, place a camera on one and rest your chin on the other, and look into the camera lens while you do Add-1 or Add-3. Afterward you will find a faithful record of how hard you worked in the changing size of your pupils.",
+   "noktalar": [
+    "Add-1: read four digits, wait two beats, say each one increased by one",
+    "Example: 5294 → 6305",
+    "The rhythm (metronome) is part of what makes the task hard",
+    "Add-3 is much harder",
+    "Pupil size is a faithful record of the effort being expended"
+   ]
+  },
+  {
+   "baslik": "Eckhard Hess: the pupil as the “window to the soul”",
+   "metin": "Early in his career, while spending a year as a visitor in a laboratory at the University of Michigan that studied hypnosis, Kahneman came across an article in Scientific American by the psychologist Eckhard Hess, who described the pupil of the eye as a window to the soul. The article begins with Hess's wife noticing that his pupils widened as he looked at beautiful nature pictures, and it ends with two photographs of the same attractive woman: she looks far more attractive in one of them, and the only difference is that her pupils are dilated in one picture and constricted in the other. Hess also mentions belladonna, a pupil-dilating substance once used as a cosmetic, and bazaar shoppers who wear dark glasses to hide their level of interest from merchants. The finding that interested Kahneman most was that the pupils are sensitive indicators of mental effort: they dilate substantially when people multiply two-digit numbers, and even more if the problem is hard. Hess's observations indicated that this response was different from emotional arousal. The topic had nothing to do with hypnosis, but a visible indicator of mental effort seemed promising, and Jackson Beatty, a graduate student in the lab, shared the enthusiasm.",
+   "noktalar": [
+    "Hess: the pupil is a window to the soul",
+    "The photograph with dilated pupils looks more attractive",
+    "Belladonna was used as a cosmetic; at the bazaar, dark glasses hide interest",
+    "The pupil dilates more for a hard problem: an indicator of mental effort",
+    "The effort response is distinct from emotional arousal"
+   ]
+  },
+  {
+   "baslik": "The lab with Beatty: the inverted V",
+   "metin": "Kahneman and Beatty set up something resembling an optometrist's examination room: the participant rested his head on a chin-and-forehead rest and looked at a camera while listening to recorded information and answering questions on the beats of a metronome. Each beat triggered an infrared flash and a photograph; at the end of a session they had the film developed, projected the images of the pupil onto a screen and measured them with a ruler. They focused on paced tasks such as Add-1, so that they knew at every moment what was on the participant's mind. Pupil size mirrored the changing demands of the task second by second, and the shape of the response was an inverted V: effort builds up with each digit heard, reaches an almost intolerable peak during and immediately after the pause, and relaxes gradually as short-term memory is “unloaded.” Longer strings produced larger dilations, and the transformation task multiplied the effort. Add-1 with four digits caused a larger dilation than holding seven digits for immediate recall. The most demanding task they ever observed was Add-3: in the first 5 seconds the pupil area expanded by about 50% and heart rate rose by about 7 beats per minute. This is as hard as people can work; if asked for more, they give up. When participants were given more digits than they could remember, their pupils stopped dilating or even shrank. They projected the image of the pupil onto a screen in the corridor; during mental multiplication the pupil stayed large, and it contracted at once when a solution was found or the person gave up. To surprise visitors, they would ask the person inside, “Why did you stop working just now?” and when the answer was “How did you know?” they would reply, “We have a window to your soul.” Beatty later became the leading authority in the field of “cognitive pupillometry,” and Kahneman wrote a book titled Attention and Effort, based in large part on this work.",
+   "noktalar": [
+    "Paced tasks: you know at every moment what is on the participant's mind",
+    "The effort curve is an inverted V: it rises, peaks, and relaxes as memory is unloaded",
+    "Add-3: in the first 5 seconds pupil area rises ~50%, heart rate ~7 beats/min",
+    "When capacity is exceeded, the pupil stops dilating or contracts",
+    "“We have a window to your soul”",
+    "Beatty: cognitive pupillometry; Kahneman: Attention and Effort"
+   ]
+  },
+  {
+   "baslik": "The eureka moment: conversation is a stroll, Add-3 is a sprint",
+   "metin": "Casual observations made from the corridor were sometimes as informative as the formal experiments. During a break between two tasks, as Kahneman was idly watching a woman's pupil, he noticed something important. She had stayed in the chin rest and was having an ordinary conversation with the person running the experiment. Her pupil remained small and did not dilate noticeably as she talked and listened. Ordinary conversation required hardly any effort, no more than holding two or three digits in mind. This was a eureka moment: the tasks they had chosen to study were exceptionally effortful. An image came to his mind: mental life (what he would today call the life of System 2) normally proceeds at the comfortable pace of a stroll, sometimes interrupted by episodes of jogging and, on rare occasions, by a frantic sprint. Add-1 and Add-3 are sprints; casual chatting is a stroll.",
+   "noktalar": [
+    "In ordinary conversation the pupil barely dilates",
+    "The effort of conversation is about that of holding 2–3 digits in mind",
+    "Mental life: mostly a stroll, sometimes a jog, rarely a sprint",
+    "Add-1/Add-3 = sprint, conversation = stroll"
+   ]
+  },
+  {
+   "baslik": "Blindness during a mental sprint: the letter K experiment",
+   "metin": "The authors of The Invisible Gorilla made the gorilla “invisible” by keeping viewers intensely busy counting passes. Kahneman and Beatty reported a less dramatic example of blindness during Add-1. While participants were working, a series of rapidly flashing letters was shown on a screen. They were told to give the digit task complete priority, but at the end of the task to report whether the letter K had appeared at any time. The ability to detect the target letter changed over the 10-second exercise: a K shown at the beginning of the task or near its end was almost never missed, but at the peak of mental effort the target was missed almost half the time, even though cameras showed that the eye was looking right at it. Detection failures followed the same inverted-V pattern as the pupil. This similarity confirmed that the pupil is a good measure of the physical arousal that accompanies mental effort.",
+   "noktalar": [
+    "During Add-1, participants look for a K among rapidly flashing letters",
+    "At the beginning and end, the K is almost never missed",
+    "At the peak of effort, the K is missed almost half the time, even while the eye is on it",
+    "Detection failures also follow the inverted-V shape"
+   ]
+  },
+  {
+   "baslik": "The electricity meter analogy and selective protection",
+   "metin": "Like the electricity meter outside your house, the pupils show the current rate at which mental energy is being used. Your use of electricity depends on what you choose to do; when you turn on a light bulb or a toaster, the device draws the energy it needs, and no more. In the same way, we decide what to do, but we have limited control over the effort spent in doing it. Suppose you are shown 9462 and told that your life depends on holding these four digits in mind for 10 seconds; however much you want to live, you cannot exert as much effort as you would if you were forced to do Add-3 with the same digits. System 2 and the electrical circuits in your home both have limited capacity, but they respond differently to threatened overload: when a fuse blows, all the devices on that circuit lose power at once. The response to mental overload, by contrast, is selective and precise: System 2 protects the most important activity, which receives the attention it needs, and “spare capacity” is allocated second by second to other tasks. In their experiments participants had been told to give priority to the digit task, and they obeyed: the timing of the visual target had no effect on the main task. If the critical letter was shown at a time of high demand, it simply was not seen; when the transformation task was less demanding, detection was better. This sophisticated allocation of attention has been honed by a long evolutionary history: orienting quickly to the most serious threats or most promising opportunities improved the chance of survival. In modern humans too, System 1 takes over in emergencies and gives complete priority to self-protective actions: imagine your car suddenly skidding on a large oil slick; you will have responded to the threat before you are fully aware of it.",
+   "noktalar": [
+    "The pupil = a meter of the current use of mental energy",
+    "We choose what to do, not how much effort it needs (the 9462 example)",
+    "A fuse shuts everything off; System 2 protects the most important task",
+    "Spare capacity is allocated to other tasks second by second",
+    "In an emergency System 1 takes over (skidding on an oil slick)"
+   ]
+  },
+  {
+   "baslik": "Skill, talent and the law of least effort",
+   "metin": "As you become skilled in a task, its demand for energy diminishes. Studies of the brain show that the pattern of activity associated with an action changes as skill increases, with fewer brain regions involved. Talent has similar effects: highly intelligent individuals need less effort to solve the same problems, as indicated both by pupil size and by brain activity. A general “law of least effort” holds for mental and physical exertion alike: when the same goal can be reached in more than one way, people end up drifting toward the way that asks the least of them. In this accounting, effort counts as a cost, and whether we acquire a skill depends on weighing what it brings against what it costs. Kahneman concludes that laziness runs deep in human nature.",
+   "noktalar": [
+    "As you master a task, its energy demand falls and fewer brain regions are involved",
+    "Intelligent people solve the same problem with less effort",
+    "Law of least effort: when there are several routes, we gravitate to the least demanding",
+    "Effort is a cost; laziness is part of our nature"
+   ]
+  },
+  {
+   "baslik": "How much effort does each task require?",
+   "metin": "The tasks studied had very different effects on the pupil. At baseline, participants were awake, aware and ready to engage in a task, probably at a higher level of arousal and readiness than usual. Holding one or two digits in memory, or learning to associate a word with a digit (3 = door), produced reliable but minuscule effects: only about 5% of the increase in pupil diameter seen in Add-3. Discriminating between the pitch of two tones produced significantly larger dilations. Recent research shows that suppressing the tendency to read distracting words (as in Figure 2 in the previous chapter) also requires moderate effort. Tests of short-term memory for six or seven digits were more effortful. Retrieving and saying aloud your phone number or your spouse's birthday also requires a brief but significant effort, because the entire string must be held in memory while the response is organized. Mental multiplication of two-digit numbers and Add-3 are near the limit of what most people can do.",
+   "noktalar": [
+    "Holding 1–2 digits: only ~5% of the effect of Add-3",
+    "Discriminating the pitch of two tones produces larger dilation",
+    "Suppressing the reading of a distracting word requires moderate effort",
+    "Saying your phone number requires brief but significant effort",
+    "Mental two-digit multiplication and Add-3 are at the limit"
+   ]
+  },
+  {
+   "baslik": "What System 2 can do and System 1 cannot",
+   "metin": "What makes some cognitive operations more effortful than others? According to Kahneman, effort is required to hold several ideas in memory at the same time when they call for separate actions or need to be combined according to a rule. Examples: rehearsing your shopping list as you enter the supermarket, choosing between the fish and the veal at a restaurant, or combining a surprising result from a survey with the information that the sample was small. System 2 is the only system that can follow rules, compare objects on several attributes, and make deliberate choices between options. The automatic System 1 detects simple relations (“they are all alike,” “the son is much taller than the father”) and excels at integrating information about one thing; but it does not deal with multiple distinct topics at once, and it is not adept at using purely statistical information. System 1 will detect that someone described as a “meek and tidy soul, with a need for order and structure, and a passion for detail” resembles a caricature librarian; but combining that intuition with the knowledge that librarians are few in number is a task that only System 2 can perform. That is, if System 2 knows how to do so, which is true of few people.",
+   "noktalar": [
+    "Effort: holding several ideas at once and combining them according to a rule",
+    "Following rules, comparing on several attributes, deliberate choice: System 2 only",
+    "System 1 detects simple relations and integrates information about one thing",
+    "System 1 is poor at handling multiple topics at once and pure statistics",
+    "Combining resemblance with the base rate is System 2's job"
+   ]
+  },
+  {
+   "baslik": "Task sets and the cost of switching",
+   "metin": "An important capability of System 2 is the adoption of “task sets”: it can program memory to obey an instruction that overrides habitual responses. Take the instruction “Count all occurrences of the letter f on this page.” You have never done this before and it will not come naturally, but System 2 can take it on. Setting yourself for the task is effortful, and so is maintaining it, although you will surely improve with practice. Psychologists call the adoption and termination of task sets “executive control.” Neuroscientists have identified the main brain regions that serve the executive function: one is engaged when a conflict must be resolved; another is the prefrontal area, which is substantially more developed in humans than in other primates and is involved in operations we associate with intelligence. Now imagine that at the end of the page you get a new instruction: count all the commas on the next page. This will be harder, because you will have to overcome the newly acquired tendency to focus on the letter f. One of the significant discoveries of recent decades is that switching from one task to another is effortful, especially under time pressure. Part of the reason Add-3 and mental multiplication are so difficult is the need for rapid switching: some digits are waiting to be transformed, one is being transformed, and the transformed ones are held for reporting. Modern tests of working memory require repeated switching between two demanding tasks; people who do well on these tests tend to do well on tests of general intelligence. But the ability to control attention is not simply a measure of intelligence: efficiency in controlling attention predicts the performance of air traffic controllers and Israeli Air Force pilots beyond the effects of intelligence.",
+   "noktalar": [
+    "Task set: programming memory to follow an instruction that overrides habit",
+    "Executive control: adopting and terminating task sets",
+    "The prefrontal area is far more developed in humans than in other primates",
+    "Switching tasks is effortful, especially under time pressure (letter f → commas)",
+    "Attention control predicts pilot and air traffic controller performance beyond intelligence"
+   ]
+  },
+  {
+   "baslik": "Time pressure: the most effortful slow thinking is the kind that requires speed",
+   "metin": "Time pressure is another source of effort. In Add-3, the hurry came partly from the metronome and partly from the load on memory. Like a juggler with several balls in the air, you cannot afford to slow down; the rate at which material decays in memory sets the pace and forces you to refresh and rehearse information before it is lost. Every task that makes you hold several ideas in mind at once shares this rushed quality. If your working memory is not especially large, you may find yourself working uncomfortably hard. As Kahneman puts it concisely: “The most effortful forms of slow thinking are those that require you to think fast.” If you tried Add-3, you will have noticed how unusual it is for your mind to work that hard. Even if you think for a living, few of the mental tasks of a working day are as demanding as Add-3, or even as holding six digits in mind. Normally we keep out of mental overload by splitting a task into many simple steps and parking intermediate results in long-term memory or on paper, instead of in a working memory that fills up quickly. We get through long stretches at an unhurried pace, and our mental life as a whole is governed by the law of least effort.",
+   "noktalar": [
+    "Time pressure increases effort; memory decay dictates the pace",
+    "The juggler analogy: you cannot slow down",
+    "The most effortful slow thinking is the kind that requires fast thinking",
+    "Avoiding overload: break the work into easy steps and write intermediate results on paper"
+   ]
+  }
+ ],
+ "puf": [
+  "When solving a hard problem, write intermediate results on paper; freeing up your working memory reduces errors and fatigue.",
+  "Do not do complex mental arithmetic while driving or walking; in Kahneman's phrase, this is a “pupil-dilating” task.",
+  "If you notice someone not responding to you, consider that they may be absorbed in intense mental work at that moment; they may genuinely not have heard you.",
+  "Do not give an important instruction or a meeting time while the other person is buried in another task; the chance they miss it is high.",
+  "Avoid switching tasks frequently during the day; every switch, especially under time pressure, means extra effort. Group similar tasks together.",
+  "Plan a long job at walking pace, not as a mental sprint: break the big task into small, easy steps.",
+  "As you master a skill, the same work takes less effort; when learning a new skill, treat the early fatigue as normal.",
+  "Label your own first intuition: “this came quickly from System 1.” If it matters, search your memory deliberately from the start.",
+  "Expect people to follow the law of least effort: when designing a process, make the right behavior the easiest path.",
+  "When mental capacity is exceeded, performance does not cut out completely like a fuse, but secondary things are missed; tie critical secondary checks to a checklist."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A manager realizes that while reviewing the weekly budget spreadsheet, he did not hear the new meeting time his assistant told him, and then missed the meeting. The assistant says, “But I told you!”",
+   "soru": "Based on the chapter's “Speaking of” sentences, which explanation is most plausible?",
+   "secenekler": [
+    "The manager deliberately forgot because he did not care about the meeting",
+    "He was completely focused on another task at that moment and did not hear",
+    "The assistant must not have said it loudly enough",
+    "Recall failed because the budget spreadsheet was occupying System 1"
+   ],
+   "aciklama": "The book's sentence says exactly this: she did not forget about the meeting; she was completely focused on something else when the meeting was set and just didn't hear you. During a mental sprint, people can be effectively blind and deaf."
+  },
+  {
+   "durum": "An analyst standing on the subway is trying to build a complex valuation model in his head, but he keeps losing the thread.",
+   "soru": "Based on Kahneman's experiments, what would be the most suitable approach for the analyst?",
+   "secenekler": [
+    "Keep holding the model in mind by trying harder",
+    "Try to refresh memory by repeating the model aloud",
+    "Sit down and break the work into steps, writing intermediate results on paper",
+    "Estimate the model purely intuitively, without calculating"
+   ],
+   "aciklama": "We normally avoid mental overload by breaking tasks into easy steps and moving intermediate results to paper or long-term memory; for complex work, stopping and sitting down also helps."
+  },
+  {
+   "durum": "A customer service representative is simultaneously listening to a complaint on the phone, searching for a customer record on screen and typing to another customer in a chat window. By evening she realizes she has made many small mistakes.",
+   "soru": "What is the best explanation for these mistakes?",
+   "secenekler": [
+    "Effortful tasks interfere with each other, and switching tasks takes extra effort",
+    "The representative is not intelligent enough for this job",
+    "The chat window has switched off System 1's automatic operations",
+    "The mistakes come only from fatigue at the end of the day"
+   ],
+   "aciklama": "Effortful activities interfere with each other, and switching tasks is effortful, especially under time pressure. This has more to do with the capacity of attention than with a lack of intelligence."
+  },
+  {
+   "durum": "A team leader complains that new employees always follow the shortest but riskiest procedure; the correct procedure requires two extra screens and a few more clicks.",
+   "soru": "According to the law of least effort, what should the leader do?",
+   "secenekler": [
+    "Remind employees that they need to try harder",
+    "Hire only intelligent employees",
+    "Penalize those who use the risky procedure",
+    "Make the correct procedure the least demanding path"
+   ],
+   "aciklama": "If there are several ways of achieving the same goal, people eventually gravitate to the least demanding one. Effort is a cost; making the right behavior easy is the most effective solution."
+  },
+  {
+   "durum": "A trader following a very heavy order flow realizes afterward that he did not see a risk-limit warning that appeared in the corner of his screen. The camera recording shows his eyes were looking right at that area.",
+   "soru": "How does Kahneman and Beatty's letter K experiment explain this?",
+   "secenekler": [
+    "The trader's vision was temporarily impaired at that moment",
+    "At the peak of mental effort, even a stimulus you are looking at can be missed",
+    "System 1 filtered out the warning because it was not bright enough",
+    "The trader saw the warning but deliberately disregarded it"
+   ],
+   "aciklama": "In the experiment, at the peak of effort participants missed the letter K almost half the time even though their eyes were looking right at it. System 2 protects the most important task, and secondary stimuli go unseen."
+  },
+  {
+   "durum": "A teacher observes that students make many more mistakes on an exam as the time limit tightens, while they solve the same questions almost flawlessly as untimed homework.",
+   "soru": "Which idea from the chapter explains this difference?",
+   "secenekler": [
+    "Time pressure forces faster thinking and increases effort",
+    "Students use System 1 for homework and System 2 in the exam",
+    "The exam setting shrinks the pupils and reduces attention",
+    "With untimed homework, students escape the law of least effort completely"
+   ],
+   "aciklama": "Time pressure is an important source of effort; like a juggler, you cannot slow down. According to Kahneman, the most effortful forms of slow thinking are those that require you to think fast."
+  },
+  {
+   "durum": "Two sales consultants make the same product comparison. The experienced one does it easily while chatting; the newcomer frowns, falls silent and becomes very tired.",
+   "soru": "According to the book, what explains this difference?",
+   "secenekler": [
+    "The newcomer's System 1 is lazier",
+    "The experienced consultant is not actually making a comparison",
+    "As you master a task, its energy demand decreases",
+    "The fatigue comes solely from differences in personality"
+   ],
+   "aciklama": "As skill increases, the brain activity associated with an action changes and fewer regions are involved; the same task requires less effort."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the book, which of the following is one of System 2's main character traits?",
+   "secenekler": [
+    "Impulsiveness",
+    "Laziness",
+    "Excessive skepticism",
+    "Emotionality"
+   ],
+   "aciklama": "System 2's operations require effort, and one of its main traits is laziness: a reluctance to invest more effort than necessary."
+  },
+  {
+   "soru": "In the Add-1 task, if the card says 5294, what is the correct answer?",
+   "secenekler": [
+    "4183",
+    "6395",
+    "6305",
+    "5305"
+   ],
+   "aciklama": "Each digit is increased by one: 5→6, 2→3, 9→0, 4→5; that is, 6305."
+  },
+  {
+   "soru": "What was the only difference between the two photographs of the woman in Eckhard Hess's article?",
+   "secenekler": [
+    "The woman's slight smile",
+    "The direction of the light in the photograph",
+    "Her hairstyle",
+    "The size of her pupils"
+   ],
+   "aciklama": "The same woman looked much more attractive in the photograph with dilated pupils; that was the only difference."
+  },
+  {
+   "soru": "According to Hess, why do some shoppers at the bazaar wear dark glasses?",
+   "secenekler": [
+    "To hide their interest from merchants",
+    "To protect themselves from the sun",
+    "To look authoritative while bargaining",
+    "To hide the effect of the belladonna they use"
+   ],
+   "aciklama": "Because pupils dilate with interest, some shoppers wear dark glasses to hide their level of interest from merchants."
+  },
+  {
+   "soru": "In Kahneman and Beatty's pupil measurements, what was the shape of the effort curve?",
+   "secenekler": [
+    "A flat line",
+    "A continuously rising curve",
+    "An inverted V",
+    "A U shape"
+   ],
+   "aciklama": "Effort rises with each digit, peaks during and just after the pause, and relaxes gradually as memory is unloaded: an inverted V."
+  },
+  {
+   "soru": "What happens in the first 5 seconds of Add-3?",
+   "secenekler": [
+    "Pupil area rises about 10%, heart rate does not change at all",
+    "Pupil area rises ~50%, heart rate rises ~7 beats/min",
+    "The pupil contracts, heart rate rises ~15 beats/min",
+    "The pupil doubles in size, heart rate falls"
+   ],
+   "aciklama": "Add-3 is the most demanding task Kahneman observed: in the first 5 seconds, pupil area expands ~50% and heart rate rises ~7 beats."
+  },
+  {
+   "soru": "What happened to participants' pupils when they were given more digits than they could remember?",
+   "secenekler": [
+    "They kept dilating and peaked",
+    "They doubled in size",
+    "They stopped dilating or contracted",
+    "They stayed fixed at their baseline size"
+   ],
+   "aciklama": "When capacity is exceeded, people give up; the pupils stop dilating or even shrink."
+  },
+  {
+   "soru": "What observation was Kahneman's “eureka moment” based on?",
+   "secenekler": [
+    "The pupil hardly dilating at all during ordinary conversation",
+    "The pupils of hypnotized people contracting",
+    "The pupil reacting more strongly to emotional photographs than to Add-3",
+    "Participants doing the task faster while chatting"
+   ],
+   "aciklama": "The pupil of a woman chatting during a break stayed small; Kahneman realized that the tasks they had chosen were exceptionally effortful."
+  },
+  {
+   "soru": "In Kahneman's analogy, what does everyday conversation correspond to?",
+   "secenekler": [
+    "A light jog",
+    "A frantic sprint",
+    "A long marathon run",
+    "A comfortable stroll"
+   ],
+   "aciklama": "Mental life mostly proceeds at the pace of a comfortable walk; Add-1/Add-3 are sprints, and conversation is a stroll."
+  },
+  {
+   "soru": "When was success at detecting the letter K during Add-1 lowest?",
+   "secenekler": [
+    "At the very beginning of the task, in the first seconds",
+    "At the peak of mental effort",
+    "At the very end of the task",
+    "Just before the task"
+   ],
+   "aciklama": "At the peak of effort, the K was missed almost half the time, even though the eye was looking right at the letter."
+  },
+  {
+   "soru": "According to the book, how does System 2's response to overload differ from that of a household fuse?",
+   "secenekler": [
+    "It stops all activities at once",
+    "It protects the most important task and allocates spare capacity",
+    "It finishes the easiest task first, then moves on to the hard one",
+    "It automatically hands the load over to System 1 and shuts down"
+   ],
+   "aciklama": "When a fuse blows, all the devices shut off; System 2 is selective and precise: it protects the most important task."
+  },
+  {
+   "soru": "What does the 9462 example show?",
+   "secenekler": [
+    "We always remember vitally important information flawlessly",
+    "Four digits is a task as hard as Add-3",
+    "We choose what to do, but can hardly choose the effort it takes",
+    "As motivation increases, effort can increase without limit"
+   ],
+   "aciklama": "Even if your life depended on holding the four digits, you could not exert as much effort as you would doing Add-3 with the same digits; effort depends on the task's demand."
+  },
+  {
+   "soru": "What does the “law of least effort” state?",
+   "secenekler": [
+    "Hard tasks are always left until last",
+    "Intelligent people expend no effort at all",
+    "As effort increases, learning increases linearly",
+    "If there are several routes, the least demanding is eventually chosen"
+   ],
+   "aciklama": "If there are several ways of achieving the same goal, people gravitate to the least demanding one; effort is a cost."
+  },
+  {
+   "soru": "The effect on the pupil of holding one or two digits in mind is roughly what fraction of the effect of Add-3?",
+   "secenekler": [
+    "5%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "aciklama": "These effects are reliable but minuscule: only about 5% of the increase in pupil diameter seen in Add-3."
+  },
+  {
+   "soru": "According to the book, which of the following can only System 2 do?",
+   "secenekler": [
+    "Detecting a simple relation such as “the son is taller than the father”",
+    "Noticing that a person resembles an occupational stereotype",
+    "Comparing options on several attributes",
+    "Integrating information about an object into a single impression"
+   ],
+   "aciklama": "Following rules, comparing objects on several attributes and making deliberate choices are things only System 2 can do."
+  },
+  {
+   "soru": "After the instruction “Count the letter f on this page,” why is the instruction “Count the commas” harder?",
+   "secenekler": [
+    "Because commas are smaller and fainter than the letter f",
+    "Because the newly established set for the letter f must be overcome",
+    "Because counting commas is a task for System 1",
+    "Because the second page is always longer"
+   ],
+   "aciklama": "Switching tasks is effortful: the newly formed task set must be dropped and another established."
+  },
+  {
+   "soru": "Efficiency in controlling attention predicts the performance of which groups beyond the effects of intelligence?",
+   "secenekler": [
+    "Chess masters and math olympiad competitors",
+    "Surgeons and intensive-care anesthetists",
+    "Stock investors and senior financial analysts",
+    "Air traffic controllers and Israeli pilots"
+   ],
+   "aciklama": "The book gives these two groups as examples: measures of attention control predict their performance beyond the effect of intelligence."
+  },
+  {
+   "soru": "According to Kahneman, which are the most effortful forms of slow thinking?",
+   "secenekler": [
+    "Those that require thinking fast",
+    "Those that require emotional decisions",
+    "Those that require verbal expression",
+    "Those that require lasting for hours"
+   ],
+   "aciklama": "Time pressure and memory decay dictate the pace; holding several ideas at once while working quickly is the most exhausting."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "System 2's main character",
+   "arka": "It requires effort and is lazy: it does not want to invest more effort than necessary."
+  },
+  {
+   "on": "The Add-1 task",
+   "arka": "Read four digits, wait two beats, say each digit increased by one (5294 → 6305). Add-3 is much harder."
+  },
+  {
+   "on": "The pupil = the window to the soul",
+   "arka": "Eckhard Hess's phrase; the pupils are sensitive indicators of mental effort and dilate more for a hard problem."
+  },
+  {
+   "on": "Belladonna",
+   "arka": "A pupil-dilating substance once used as a cosmetic (mentioned in Hess's article)."
+  },
+  {
+   "on": "The inverted-V curve",
+   "arka": "Effort rises with each digit, peaks at the pause and relaxes as memory is unloaded; the pupil and detection failures follow this shape."
+  },
+  {
+   "on": "The price of Add-3",
+   "arka": "In the first 5 seconds pupil area grows ~50% and heart rate rises ~7 beats/min; the upper limit of how hard people can work."
+  },
+  {
+   "on": "“We have a window to your soul”",
+   "arka": "The researchers' reply after they saw the pupil contract on the corridor screen and asked the participant, “Why did you stop working just now?”"
+  },
+  {
+   "on": "Stroll – jog – sprint",
+   "arka": "Mental life mostly proceeds at the pace of a stroll; conversation is a stroll, while Add-1/Add-3 are sprints."
+  },
+  {
+   "on": "The letter K experiment",
+   "arka": "At the peak of effort in Add-1, the target letter was missed almost half the time, even when the eye was looking at it."
+  },
+  {
+   "on": "The electricity meter analogy",
+   "arka": "The pupils show the current use of mental energy; we choose what to do, but not the effort it requires."
+  },
+  {
+   "on": "Fuse versus System 2",
+   "arka": "A fuse shuts everything off; System 2 protects the most important task and allocates spare capacity second by second."
+  },
+  {
+   "on": "The law of least effort",
+   "arka": "If there are several ways to the same goal, people eventually gravitate to the least demanding one; laziness is in our nature."
+  },
+  {
+   "on": "Task set",
+   "arka": "Programming memory to follow an instruction that overrides habitual responses (e.g., counting the letter f on a page)."
+  },
+  {
+   "on": "Executive control",
+   "arka": "Adopting and terminating task sets; the prefrontal area and a region engaged in resolving conflict play a role."
+  },
+  {
+   "on": "The cost of switching tasks",
+   "arka": "Moving from one task to another requires effort, especially under time pressure."
+  },
+  {
+   "on": "Time pressure",
+   "arka": "Like a juggler, you cannot slow down; the most effortful slow thinking is the kind that requires thinking fast."
+  },
+  {
+   "on": "How to avoid overload",
+   "arka": "Break the work into easy steps; write intermediate results to long-term memory or paper instead of working memory."
+  },
+  {
+   "on": "Saying: “I won’t try to solve this while driving. This is a pupil-dilating task. It requires mental effort!”",
+   "arka": "Tasks that require mental effort interfere with other effortful tasks (such as difficult driving)."
+  },
+  {
+   "on": "Saying: “The law of least effort is operating here. He will think as little as possible.”",
+   "arka": "When given the chance, people choose the least demanding path."
+  },
+  {
+   "on": "Saying: “She did not forget about the meeting. She was completely focused on something else when the meeting was set and she just didn’t hear you.”",
+   "arka": "During a mental sprint, a person can be effectively blind and deaf."
+  },
+  {
+   "on": "Saying: “What came quickly to my mind was an intuition from System 1. I’ll have to start over and search my memory deliberately.”",
+   "arka": "Notice the first intuition and, if it matters, replace it with a deliberate search of memory."
+  }
+ ],
+ "gorsel_sorular": []
+}

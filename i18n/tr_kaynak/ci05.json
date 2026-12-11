@@ -1,0 +1,524 @@
+{
+ "id": "ci05",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 2 — Karşılıklılık (Reciprocation)",
+ "baslik": "Karşılıklı Ödünler: Önce Reddedil, Sonra Geri Çekil",
+ "alt": "İzci çikolatası, hayvanat bahçesi deneyi, sansürcüler ve Watergate",
+ "ozet": "Karşılıklılık kuralının ikinci kullanım yolu, ödüne ödünle karşılık verme yükümlülüğü. Önce büyük bir istekte bulunup reddedildikten sonra asıl istenen küçük isteğe “geri çekilmek”, karşı tarafı ödün vermeye iter. Bu modül tekniği, onu güçlendiren karşıtlık ilkesini ve yapısal “yazı gelirse ben kazanırım” avantajını; izci, sendika, televizyon, kapı kapı satış, Watergate ve bilardo masası örnekleriyle anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "İzci, çikolata ve iki dolar",
+   "metin": "Yazar sokakta yürürken on bir on iki yaşlarında bir erkek çocuk yanına geliyor; cumartesi akşamı yapılacak yıllık İzciler sirkinin biletlerini satıyor, tanesi beş dolar. Cumartesi akşamını geçirmek isteyeceği son yerlerden biri İzcilerin yanı olduğu için yazar reddediyor. Çocuk “Bilet almak istemiyorsanız, büyük çikolatalarımızdan alır mısınız? Tanesi sadece bir dolar” diyor. Yazar iki tane alıyor ve hemen dikkate değer bir şey olduğunu fark ediyor; çünkü (a) çikolata sevmiyor, (b) doları seviyor, (c) elinde çocuğun iki çikolatası var ve (d) çocuk onun iki dolarıyla uzaklaşıyor. Yazar ofisine dönüp araştırma asistanlarını topluyor ve ne olduğunu birlikte çözüyorlar. Yazarın esprisiyle, bu sırada “kanıtı da yiyorlar”.",
+   "noktalar": [
+    "Önce 5 dolarlık bilet istendi, reddedildi",
+    "Sonra 1 dolarlık çikolata istendi, iki tane alındı",
+    "Yazar çikolata sevmiyordu",
+    "Olay, ödüne ödünle karşılık verme kuralını gösteriyordu"
+   ]
+  },
+  {
+   "baslik": "Ödüne ödünle karşılık verme yükümlülüğü",
+   "metin": "Genel kural, bize belli bir biçimde davranan kişinin benzer bir karşılığı hak ettiğini söyler. İyiliği geri ödemek bunun bir sonucu; bir başka sonucu ise bize ödün veren kişiye ödün verme yükümlülüğü. İzcinin bir dolarlık çikolata isteği, beş dolarlık bilet isteğinden bir geri çekilme, yani bir ödün olarak sunulmuştu. Kurala uymak için yazarın da bir ödün vermesi gerekiyordu ve verdi: Çocuk büyük istekten küçüğüne geçince yazar da “hayır”dan “evet”e geçti, iki teklifle de aslında ilgilenmediği hâlde. Tık, vızz. Yazar bu eğilimin herkeste her zaman işlemediğini, kitaptaki hiçbir silahın o kadar güçlü olmadığını da ekliyor; ama o gün onu elinde istemediği ve pahalı iki çikolatayla bırakmaya yetmişti.",
+   "noktalar": [
+    "Kuralın ikinci sonucu: ödüne ödünle karşılık verme",
+    "Küçük istek, büyük istekten bir ödün gibi sunuldu",
+    "Yazar “hayır”dan “evet”e geçerek karşılık verdi",
+    "Hiçbir etki silahı herkeste her zaman işlemez"
+   ]
+  },
+  {
+   "baslik": "Ödün kuralının toplumsal işlevi",
+   "metin": "Neden bir ödüne karşılık vermek için baskı hissederiz? Yanıt yine toplumsal yararda: Her insan grubu, üyelerinin ortak hedefler için birlikte çalışmasından yarar sağlar. Ama birçok etkileşimde taraflar, birbirine kabul edilemez gelen taleplerle başlar. Toplum, bu ilk uyumsuz isteklerin toplumsal açıdan yararlı işbirliği için kenara konmasını sağlamalıdır; bu da uzlaşmayı teşvik eden yöntemlerle olur ve karşılıklı ödün bunların en önemlilerinden biri. Kural bunu iki yolla yapar; birincisi açık: Ödün alan kişiyi karşılık vermeye zorlar. İkincisi daha az görünür ama çok önemli: İlk fedakârlığı yapan kişinin sömürülmeyeceğini güvence altına alır. Ödüne karşılık verme yükümlülüğü olmasaydı kim ilk fedakârlığı yapmak isterdi? Kural sayesinde ilk adımı güvenle atabiliriz.",
+   "noktalar": [
+    "Taraflar çoğu zaman uyumsuz taleplerle başlar",
+    "Karşılıklı ödün, uzlaşmanın temel aracıdır",
+    "Yol 1: ödün alan karşılık vermeye zorlanır",
+    "Yol 2: ilk ödünü veren sömürülmekten korunur"
+   ]
+  },
+  {
+   "baslik": "Reddedil-sonra-geri-çekil tekniği (rejection-then-retreat)",
+   "metin": "Kural uzlaşma sürecini yönettiği için, bir ilk ödün çok etkili bir itaat tekniğinin parçası olabilir. Yazar buna “reddedil-sonra-geri-çekil tekniği” diyor. Benden bir şey istiyorsan, önce büyük olasılıkla reddedeceğim daha büyük bir istekte bulunursun. Ben reddedince, baştan beri asıl istediğin daha küçük isteği yaparsın. İstekleri ustaca kurguladıysan ikinci isteğini bir ödün olarak görür ve benim de bir ödün vermem gerektiğini hissederim; elimdeki tek ödün de ikinci isteğine uymaktır. İzcinin geri çekilmesi kasıtlı mıydı? İlk izci liyakat rozetini hâlâ atmayan yazar, öyle olmadığını içtenlikle umuyor. Ama planlı olsun olmasın etkisi aynıydı ve işe yaradığı için bazı insanlar onu bilerek kullanacaktır.",
+   "noktalar": [
+    "Önce reddedilecek büyük bir istek",
+    "Ret sonrası asıl istenen küçük istek",
+    "Küçük istek bir ödün gibi algılanır",
+    "Karşı tarafın tek ödün imkânı: kabul etmek",
+    "Planlı olsun olmasın etki aynıdır"
+   ]
+  },
+  {
+   "baslik": "Hayvanat bahçesi deneyi: yüzde 17'den yüzde 50'ye",
+   "metin": "Yazar ve ekibi tekniği test etmek için bir deney tasarlıyor. İki soruları var: Teknik yeterince çok insanda işe yarıyor mu ve ne kadar güçlü? Onlara göre kritik olan geri çekilmenin bir ödün gibi görünmesiydi; yani ikinci istek küçük olmak zorunda değildi, yalnızca birincisinden küçük olmalıydı. “İlçe Gençlik Danışma Programı” temsilcisi gibi davranarak kampüsteki öğrencilere bir grup suça karışmış gence hayvanat bahçesine günübirlik bir gezide gönüllü refakatçilik yapıp yapmayacaklarını sordular. Yaşları belirsiz bir grup gencin saatlerce, ücretsiz, kalabalık bir yerde sorumluluğunu almak pek cazip değildi; beklendiği gibi büyük çoğunluk (yüzde 83) reddetti. Benzer bir öğrenci grubuna ise önce çok daha büyük bir şey soruldu: en az iki yıl boyunca haftada iki saat suça karışmış bir gence danışmanlık yapmak. Hepsi reddetti; ardından hayvanat bahçesi isteği geldi. Bu şekilde sorulanların gönüllü olma oranı üç katına çıktı: yüzde 17'den yüzde 50'ye.",
+   "noktalar": [
+    "Hedef: büyük bir isteğe bile işe yarıyor mu?",
+    "Sadece hayvanat bahçesi isteği: yüzde 83 ret (yüzde 17 kabul)",
+    "Önce “iki yıl, haftada iki saat danışmanlık” istendi; herkes reddetti",
+    "Sonra hayvanat bahçesi isteği: yüzde 50 kabul",
+    "İkinci istek küçük değil, sadece daha küçük olmalı"
+   ]
+  },
+  {
+   "baslik": "İlk istek ne kadar büyük olmalı? Sendikalar ve Bar-Ilan",
+   "metin": "Bir istekteki kabul oranını üçe katlayabilen bir strateji doğal ortamlarda da sık kullanılır. Sendika müzakerecileri, örneğin, kazanmayı beklemedikleri aşırı taleplerle başlar; sonra karşı taraftan gerçek ödünler koparmak için bir dizi görünüşte ödünle geri çekilirler. Buradan ilk istek ne kadar büyükse o kadar iyi gibi bir sonuç çıkabilir; çünkü sahte ödünler için daha çok alan olur. Ama bu yalnızca bir noktaya kadar doğru. İsrail'deki Bar-Ilan Üniversitesi'nde yapılan araştırmaya göre ilk talepler mantıksız görülecek kadar aşırıysa teknik ters tepiyor: Aşırı talebi yapan taraf iyi niyetle pazarlık etmiyor gibi görünüyor ve bu tamamen gerçek dışı pozisyondan yapılan geri çekilme gerçek bir ödün sayılmadığı için karşılık görmüyor. Yazara göre gerçekten yetenekli müzakereci, karşılıklı ödünlere yetecek kadar abartılı ama baştan meşruiyetini yitirecek kadar uçuk olmayan bir pozisyonla başlayan kişi.",
+   "noktalar": [
+    "Sendikalar aşırı taleple başlayıp “ödünlerle” geri çekilir",
+    "İlk istek büyüdükçe sahte ödün alanı büyür",
+    "Bar-Ilan: aşırı uçuk ilk talep ters teper",
+    "Uçuk talebin ardından gelen geri çekilme ödün sayılmaz",
+    "Usta müzakereci: abartılı ama makul bir başlangıç"
+   ]
+  },
+  {
+   "baslik": "Televizyon yapımcıları ve sansürcüler",
+   "metin": "Grant Tinker ve Garry Marshall gibi başarılı televizyon yapımcıları, sansürcülerle pazarlıkta bu sanatın ustaları. TV Guide yazarı Dick Russell'a verdikleri bir röportajda, sansürcünün kesinlikle keseceği satırları senaryoya bilerek eklediklerini, sonra asıl istedikleri satırlara geri çekildiklerini itiraf ettiler. Marshall bu hilelerle övünüyor bile. Laverne and Shirley dizisinde aceleyle kızlarla buluşmaya giden Squiggy'nin “Acele et, yoksa şehvetimi kaybedeceğim” demesi isteniyor; senaryoya bundan çok daha sert bir şey yazıyorlar, sansürcüler onu kesince masum masum “şehvetimi kaybetmek”e ne dersiniz diye soruyorlar ve “Bu iyi” cevabını alıyorlar. Happy Days dizisindeki en büyük sansür kavgası “bakire” kelimesi üzerineydi: Marshall kelimeyi senaryoya yedi kez koyuyor, altısını kesip birini bırakmalarını umuyor ve işe yarıyor. Aynı yöntemi “hamile” kelimesi için de kullanıyorlar.",
+   "noktalar": [
+    "Yapımcılar kesileceğini bildikleri satırları bilerek ekledi",
+    "Laverne and Shirley: daha sert satır kesildi, “şehvetimi kaybetmek” kaldı",
+    "Happy Days: “bakire” yedi kez yazıldı, biri kaldı",
+    "Aynı yöntem “hamile” kelimesinde de kullanıldı",
+    "Kaynak: Dick Russell, TV Guide"
+   ]
+  },
+  {
+   "baslik": "Kapı kapı satış: reddedilen satıştan referans isteğine",
+   "metin": "Yazar kapı kapı satış örgütlerindeki araştırmalarında tekniğin daha az kurgulanmış, daha fırsatçı bir versiyonunu görüyor. Bu şirketlerde birinci hedef satış; ama eğitim programlarının vurguladığı ikinci önemli hedef, müşteri adaylarından referans, yani aranabilecek arkadaş, akraba ya da komşu isimleri almak. Satıcı, ziyareti “öneren” tanıdık birinin adını verebildiğinde satış oranı etkileyici biçimde artıyor (nedenleri Bölüm 5'te ele alınıyor). Yazar stajyerken satışın reddedilmesini sağlayıp sonra referansa geri çekilmesi hiç öğretilmedi; ama birkaç programda müşterinin satın almayı reddetmesinin sunduğu fırsatı kullanması öğretildi: “Peki, güzel bir ansiklopedi takımı şu an size uygun değilse, belki bu fırsattan yararlanmak isteyecek başka tanıdıklarınızın isimlerini vererek bana yardımcı olabilirsiniz?” Normalde arkadaşlarını baskıcı bir satış sunumuna maruz bırakmayacak birçok kişi, istek az önce reddettikleri satıştan bir ödün olarak sunulunca isim veriyor.",
+   "noktalar": [
+    "İkinci hedef: arkadaş, akraba, komşu isimleri",
+    "Tanıdık birinin adını anmak satışları artırır",
+    "Satış reddedilince referans istemek fırsatçı bir geri çekilme",
+    "Ret sonrası referans isteği ödün gibi algılanır"
+   ]
+  },
+  {
+   "baslik": "Karşıtlık ilkesiyle güç birliği: 10 dolar mı, 5 dolar mı?",
+   "metin": "Tekniğin başarısının bir nedeni karşılıklılık; ama büyükten küçüğe istek stratejisi iki nedenle daha etkili. Birincisi, Bölüm 1'deki algı karşıtlığı ilkesi: Takım elbiseden sonra kazağın ucuz görünmesi gibi, büyük istekten sonra küçük istek daha da küçük görünür. Senden beş dolar borç istiyorsam, önce on dolar isteyerek beşi daha küçük gösterebilirim. Bu taktiğin güzelliği, on istemek ve beşe inmekle aynı anda iki gücü harekete geçirmesi: Beş dolarlık isteğim hem karşılık verilmesi gereken bir ödün gibi görünür hem de doğrudan isteseydim olacağından daha küçük görünür. Yazara göre bu iki gücün birleşimi gerçekten şaşırtıcı sonuçlar doğurabiliyor.",
+   "noktalar": [
+    "Büyükten küçüğe istek karşıtlık ilkesini de kullanır",
+    "Büyük istekten sonra küçük istek daha küçük görünür",
+    "Örnek: önce 10 dolar, sonra 5 dolar istemek",
+    "Karşılıklılık ve karşıtlık aynı anda devreye girer"
+   ]
+  },
+  {
+   "baslik": "Watergate 1: neden bu kadar akılsızca bir karar?",
+   "metin": "Yazar, karşılıklılık ve karşıtlığın birleşik gücünün, Richard Nixon'ın başkanlığını yıkan Demokratik Ulusal Komite'nin Watergate ofislerine izinsiz girme kararının tek gerçekten makul açıklaması olduğunu düşünüyor. Karara katılanlardan Jeb Stuart Magruder, hırsızların yakalandığını duyunca “Nasıl bu kadar aptal olabildik?” diye sormuştu. Kararın ne kadar kötü düşünülmüş olduğunu gösteren gerçekler şunlar: Fikir, Başkanı Yeniden Seçtirme Komitesi'nde (CRP) istihbarattan sorumlu, yönetimde biraz “kaçık” olarak tanınan, dengesi ve muhakemesi sorgulanan G. Gordon Liddy'ye aitti. Plan son derece pahalıydı: izi sürülemeyecek 250.000 dolar nakit. Mart sonunda plan onaylandığında Nixon'ın kazanma ihtimali hiç bu kadar parlak olmamıştı; anketlerin şans tanıdığı tek aday Edmund Muskie ön seçimlerde kötü gitmiş, en yenilebilir aday George McGovern'ın aday olacağı görünüyordu. Plan on kişinin katılımını ve sır tutmasını gerektiren son derece riskli bir operasyondu. Ve komite başkanı Lawrence O'Brien'ın ofisinde Başkanı yenebilecek kadar zarar verici bilgi yoktu; yönetim çok aptalca bir şey yapmadıkça da olmayacaktı.",
+   "noktalar": [
+    "Magruder: “Nasıl bu kadar aptal olabildik?”",
+    "Fikir sahibi: muhakemesi sorgulanan G. Gordon Liddy",
+    "Maliyet: izi sürülemeyen 250.000 dolar nakit",
+    "Nixon'ın zaferi neredeyse kesindi; plan 10 kişilik riskli bir operasyondu",
+    "O'Brien'ın ofisinde işe yarar zarar verici bilgi yoktu"
+   ]
+  },
+  {
+   "baslik": "Watergate 2: Liddy'nin üç planı ve LaRue'nun farkı",
+   "metin": "Az bilinen bir gerçek kararı açıklıyor: Onaylanan 250.000 dolarlık plan Liddy'nin ilk önerisi değildi, iki devasa önerinin ardından gelen önemli bir ödündü. İki ay önce Mitchell, Magruder ve John Dean'e sunulan ilk plan 1 milyon dolarlıktı: Watergate'in dinlenmesine ek olarak özel donanımlı bir iletişim “takip uçağı”, hırsızlıklar, adam kaçırma ve dayak ekipleri, Demokrat politikacılara şantaj yapmak için “yüksek sınıf hayat kadınları” bulunan bir yat. Bir hafta sonra aynı gruba sunulan ikinci plan bazı kısımları çıkarıp maliyeti 500.000 dolara indirdi. Mitchell bunları reddettikten sonra Liddy “en sade” 250.000 dolarlık planını Mitchell, Magruder ve Frederick LaRue'ya sundu ve plan onaylandı. Magruder'a göre kimse projeye pek hevesli değildi ama 1 milyon dolardan başladıktan sonra 250.000 kabul edilebilir göründü; Liddy'yi eli boş göndermek istemediler. Magruder geriye bakınca şöyle diyor: Liddy en baştan sadece dinleme planıyla gelseydi belki hemen reddederlerdi; o bütün her şeyi istemişti ama yarısına, hatta çeyreğine razıydı. Gruptan yalnızca LaRue açıkça karşı çıktı: “Bu riske değeceğini sanmıyorum.” Aralarındaki pek çok farktan biri göze çarpıyor: Üç kişiden yalnızca LaRue önceki iki toplantıda bulunmamıştı; belki bu yüzden üçüncü planı, karşılıklılık ve karşıtlık etkisinden uzak, olduğu gibi görebildi. Yazar kendini ve Mitchell'ı yan yana koyuyor: Biri izcinin çikolatasıyla, öbürü siyasi felaketle aynı taktiğe yakalanmıştı.",
+   "noktalar": [
+    "Plan 1: 1 milyon dolar (takip uçağı, kaçırma ekipleri, şantaj yatı)",
+    "Plan 2: bir hafta sonra 500.000 dolar",
+    "Plan 3: 250.000 dolar, onaylandı",
+    "“Liddy'yi eli boş göndermek istemedik”",
+    "Önceki toplantılarda olmayan tek kişi LaRue karşı çıktı"
+   ]
+  },
+  {
+   "baslik": "Yazı gelirse ben kazanırım: yapısal avantaj ve bilardo masaları",
+   "metin": "Tekniğin üçüncü avantajı psikolojik değil, yapısal. Senden beş dolar borç istiyorum ve on dolarla başlıyorum: Kaybedemem. Kabul edersen istediğimin iki katını almışımdır; reddedersen beşe geri çekilir, karşılıklılık ve karşıtlık sayesinde şansımı büyük ölçüde artırırım. Her iki durumda da kazanırım: “yazı gelirse ben kazanırım, tura gelirse sen kaybedersin.” Bunun en açık kullanımı perakendedeki “serinin tepesinden konuşmak” (talking the top of the line): Müşteriye önce lüks model gösterilir; alırsa mağaza için pastanın kreması olur, almazsa daha makul fiyatlı bir model önerilir. Sales Management dergisinde çıkan ve Consumer Reports'ta yorumsuz yeniden basılan bir rapor bunu kanıtlıyor: Brunswick'te yeni iş geliştirme müdürü G. Warren Kelley'nin aktardığına göre, 329 dolarlık ve 3.000 dolarlık bilardo masalarının satıldığı bir mağazada ilk hafta müşterilere önce ucuz modeller gösterilip yukarı doğru gidildi; ortalama satış 550 dolar oldu. İkinci hafta müşteriler ne görmek isterse istesin önce 3.000 dolarlık masaya götürüldü, sonra fiyat ve kalite sırasına göre aşağı inildi; ortalama satış 1.000 doları aştı.",
+   "noktalar": [
+    "Büyük istek kabul edilirse kazanç; reddedilirse geri çekilme",
+    "“Yazı gelirse ben kazanırım, tura gelirse sen kaybedersin”",
+    "“Serinin tepesinden konuşmak”: önce lüks model",
+    "Brunswick: yukarı satışta ortalama 550 dolar",
+    "Aşağı satışta (önce 3.000 dolarlık masa) ortalama 1.000 doları aştı"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir isteği reddettikten hemen sonra gelen “daha küçük” isteğe karşı dikkatli ol; içindeki “ben de bir adım atmalıyım” hissi kuralın sesidir.",
+  "Küçük isteği kendi başına değerlendir: “Bu istekle doğrudan gelseydi kabul eder miydim?”",
+  "Bir pazarlıkta karşı taraf çok uçuk bir rakamla açarsa, o rakamdan yapılan indirimleri gerçek ödün sayma; Bar-Ilan bulgusu bunu destekler.",
+  "Kendi pazarlıklarında abartılı ama savunulabilir bir başlangıç yap; uçuk bir açılış güvenini ve ödün etkisini yok eder.",
+  "Yeni bir toplantıya, önceki görüşmelere katılmamış birini davet etmek LaRue etkisi yaratır: Teklifi önceki büyük rakamlardan bağımsız görür.",
+  "Mağazada önce en pahalı model gösteriliyorsa bu “serinin tepesinden konuşmak” tekniğidir; bütçeni girmeden önce kendine sabitle.",
+  "Satış görüşmesinde ürünü reddettikten sonra “Peki, size uyabilecek tanıdıklarınız var mı?” sorusuna isim vermek zorunda değilsin; bu da bir geri çekilme taktiğidir.",
+  "Takım arkadaşından büyük bir yardım isteyeceksen dürüst ol: Gerçekten ihtiyacın olan şeyi iste; sahte büyük istekler fark edilirse güveni yıkar.",
+  "Gerçek bir pazarlıkta ödün vermek kötü değildir; kural uzlaşmayı mümkün kılmak için var. Sorun, sahte ödünlerle karşılık koparmaktır.",
+  "Bir teklife “Liddy'yi eli boş göndermeyelim” duygusuyla evet demeye başladığını fark edersen dur; bu duygu kararın kalitesini değil kuralın baskısını gösterir.",
+  "Bir şirket olarak premium paketi önce göstermek meşrudur; ama müşterinin görmek istediğini tamamen yok saymak ve sahte paketler uydurmak değildir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın önce senden bir hafta boyunca köpeğine bakmanı istiyor. Reddediyorsun. Ardından “O zaman sadece cumartesi günü bakar mısın?” diyor.",
+   "soru": "Reddedil-sonra-geri-çekil tekniğini bilen biri ne yapmalı?",
+   "secenekler": [
+    "İlk isteği reddettiği için ikinciyi mutlaka kabul etmek",
+    "İkinci isteği yalnızca kendi müsaitliğine göre ayrıca tartmak",
+    "Taktik kullandığı için arkadaşına sert çıkışmak",
+    "İki isteği de reddedip konuyu hemen kapatmak"
+   ],
+   "aciklama": "Arkadaşın kasıtlı olmayabilir; yine de ikinci isteğe evet demeden önce onu kendi değerine ve müsaitliğine göre tartmak, kuralın otomatik çekiminden korur."
+  },
+  {
+   "durum": "Maaş görüşmesine gidiyorsun. Piyasa araştırmana göre pozisyon için makul aralık 60-70 bin.",
+   "soru": "Bar-Ilan bulgusu ışığında en etkili açılış hangisi?",
+   "secenekler": [
+    "Piyasanın üç katı bir rakamla açıp sonra hızla aşağı inmek",
+    "Kendini ucuzlatmamak için hiç rakam vermemek",
+    "Aralığın en alt rakamını isteyip orada sabit kalmak",
+    "Aralığın biraz üstünde ama savunulabilir bir rakamla açmak"
+   ],
+   "aciklama": "Ödünlere alan bırakan ama uçuk görünmeyen bir açılış en etkilisidir. Aşırı uçuk talep iyi niyetsizlik gibi görünür ve geri çekilme ödün sayılmaz."
+  },
+  {
+   "durum": "Bir kapı satıcısının ansiklopedi teklifini reddettin. Satıcı “Peki, bu fırsattan yararlanabilecek üç tanıdığınızın adını verir misiniz?” diyor.",
+   "soru": "Kitaba göre bu isteğe nasıl yaklaşmalısın?",
+   "secenekler": [
+    "Satıcıyı reddettiğin için en azından isim vermek",
+    "Bunu ödün değil taktik sayıp rahatça reddetmek",
+    "Sadece bir isim verip vicdanını rahatlatmak",
+    "Rastgele isimler uydurup satıcıyı oyalamak"
+   ],
+   "aciklama": "Satıcıların reddedilen satıştan referansa geri çekilmesi kitapta anlatılan fırsatçı bir taktiktir. Onu ödün değil taktik olarak görmek borç hissini ortadan kaldırır."
+  },
+  {
+   "durum": "Şirketinde bir yatırım komitesindesin. Bir ekip geçen iki toplantıda çok büyük bütçeli iki proje sundu, reddedildi. Şimdi “küçültülmüş” bir projeyle geldi.",
+   "soru": "Watergate örneğinden çıkan en yararlı önlem hangisi?",
+   "secenekler": [
+    "Önceki toplantılarda olmayan birine danışmak",
+    "Ekibi kırmamak için bu sefer mutlaka onay vermek",
+    "Önceki iki projeyle kıyaslayıp ucuz olduğu için onaylamak",
+    "Ekibin çabasını ödüllendirmek için bütçeyi biraz artırmak"
+   ],
+   "aciklama": "Önceki toplantılarda olmayan LaRue, planın kötü olduğunu görebilen tek kişiydi. Bağımsız bir göz, karşıtlık ve ödün baskısından etkilenmez."
+  },
+  {
+   "durum": "Bir mobilya mağazasında “sadece fikir almak” için dolaşıyorsun. Satıcı seni doğrudan en pahalı yemek odası takımına götürüyor, sonra aşağıya doğru modelleri gösteriyor.",
+   "soru": "Brunswick bilardo örneğini bilen biri ne yapmalı?",
+   "secenekler": [
+    "İlk gösterilen takımı kalite ölçütü sayıp ona yakın olanı almak",
+    "Satıcıya güvenip önerdiği orta segment modeli hemen almak",
+    "Bütçesini önceden belirleyip modelleri ona göre tartmak",
+    "Pahalı model gösterildiği için mağazadan hemen çıkmak"
+   ],
+   "aciklama": "Aşağı satış ortalama satışı 550 dolardan 1.000 doların üstüne çıkardı. Önceden sabitlenmiş bir bütçe, ilk görülen yüksek fiyatın etkisini kırar."
+  },
+  {
+   "durum": "Bir dernekte gönüllü koordinatörüsün ve hafta sonu etkinliği için yardım arıyorsun. Gerçekten iki tür ihtiyacın var: uzun dönem gönüllüler ve tek seferlik yardımcılar.",
+   "soru": "Tekniği etik sınırlar içinde kullanmanın yolu hangisi?",
+   "secenekler": [
+    "Hiç ihtiyacın olmayan uçuk bir istek uydurup sonra küçültmek",
+    "Herkese yalnızca küçük isteği sorup büyükten hiç söz etmemek",
+    "Reddedenlere suçluluk hissettirerek küçük isteği dayatmak",
+    "Gerçek büyük ihtiyacı sorup ret gelince küçüğüne geçmek"
+   ],
+   "aciklama": "Kitaptaki deneylerde büyük istek de gerçek bir ihtiyaçtı. Gerçek ihtiyaçlar arasında büyükten küçüğe geçmek meşrudur; uydurma bir istek ise aldatmacaya dönüşür."
+  },
+  {
+   "durum": "Bir arkadaşın senden önce 2.000 lira borç istedi, “olmaz” dedin. Hemen “Peki 1.000 olur mu?” dedi ve içinden “ben de biraz yumuşamalıyım” sesi geliyor.",
+   "soru": "Bu his hakkında doğru yorum hangisi?",
+   "secenekler": [
+    "Bu his, karşılıklı ödün kuralının otomatik çekimidir",
+    "Bu his, arkadaşının kesinlikle seni kandırdığını gösterir",
+    "Bu his, 1.000 liranın mutlaka uygun olduğunu gösterir",
+    "Bu his, borç vermeyi reddetmenin yanlış olduğunu gösterir"
+   ],
+   "aciklama": "Büyükten küçüğe geçiş bir ödün gibi algılanır ve karşılık verme isteği uyandırır. Hissi fark edip 1.000 lirayı kendi koşullarına göre değerlendirmek gerekir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "İzci yazara ilk olarak ne satmaya çalıştı?",
+   "secenekler": [
+    "Tanesi beş dolarlık sirk bileti",
+    "Tanesi bir dolarlık çikolata",
+    "Tanesi on dolarlık kamp bileti",
+    "Tanesi iki dolarlık piyango bileti"
+   ],
+   "aciklama": "Önce beş dolarlık İzci sirki bileti istendi; reddedilince bir dolarlık çikolataya geçildi."
+  },
+  {
+   "soru": "Yazar, çikolata alımında bir tuhaflık olduğunu nereden anladı?",
+   "secenekler": [
+    "Çikolataların bayat olduğunu fark ettiği için",
+    "Çocuğun gerçek bir izci olmadığını sonradan öğrendiği için",
+    "Sevmediği bir ürüne para verdiğini fark ettiği için",
+    "Çocuk ona yanlış para üstü verdiği için"
+   ],
+   "aciklama": "Çikolata sevmiyordu, doları seviyordu; ama elinde iki çikolata, çocuğun elinde onun iki doları vardı."
+  },
+  {
+   "soru": "Karşılıklılık kuralının ikinci sonucu nedir?",
+   "secenekler": [
+    "Sevdiğimiz kişilere daha çok yardım etmek",
+    "Bize ödün veren kişiye ödün verme yükümlülüğü",
+    "Pahalı ürünleri daha kaliteli görmek",
+    "Çoğunluğun davranışını taklit etmek"
+   ],
+   "aciklama": "İyiliği geri ödemenin yanı sıra, ödün veren kişiye ödün verme yükümlülüğü de kuralın sonucudur."
+  },
+  {
+   "soru": "Kitaba göre ödün kuralının görünmeyen ama önemli işlevi nedir?",
+   "secenekler": [
+    "Pazarlıkların daha uzun sürmesini sağlamak",
+    "İlk ödünü verenin sömürülmesini engellemek",
+    "Taraflardan birinin her zaman kazanmasını sağlamak",
+    "Talepleri baştan uyumlu hâle getirmek"
+   ],
+   "aciklama": "Kural, ilk fedakârlığı yapan kişinin karşılık alacağını güvenceye alır; yoksa kimse ilk adımı atmazdı."
+  },
+  {
+   "soru": "Reddedil-sonra-geri-çekil tekniğinde asıl istenen şey hangisidir?",
+   "secenekler": [
+    "İlk yapılan büyük istek",
+    "Her iki isteğin toplamı",
+    "Hedef kişinin karşı teklifi",
+    "İkinci yapılan daha küçük istek"
+   ],
+   "aciklama": "Büyük istek reddedilmek için yapılır; asıl hedef baştan beri ikinci, daha küçük istektir."
+  },
+  {
+   "soru": "Yazar ekibine göre tekniğin işe yaraması için ikinci istek nasıl olmalıdır?",
+   "secenekler": [
+    "Mutlaka küçük ve ucuz olmalıdır",
+    "İlkinden tamamen farklı konuda olmalıdır",
+    "Yalnızca ilk istekten daha küçük olmalıdır",
+    "İlkiyle aynı büyüklükte olmalıdır"
+   ],
+   "aciklama": "Kritik olan geri çekilmenin ödün gibi görünmesidir; ikinci istek nesnel olarak büyük olabilir."
+  },
+  {
+   "soru": "Hayvanat bahçesi deneyinde yalnızca küçük istek sorulduğunda öğrencilerin yüzde kaçı reddetti?",
+   "secenekler": [
+    "Yüzde 83",
+    "Yüzde 17",
+    "Yüzde 50",
+    "Yüzde 100"
+   ],
+   "aciklama": "Yüzde 83 reddetti, yani yalnızca yüzde 17 kabul etti."
+  },
+  {
+   "soru": "Hayvanat bahçesi deneyinde önce sorulan büyük istek neydi?",
+   "secenekler": [
+    "Bir yıl boyunca her gün gençlere ders vermek",
+    "En az iki yıl haftada iki saat danışmanlık",
+    "Bir hafta boyunca kampta gönüllü çalışmak",
+    "Programa her ay düzenli bağış yapmak"
+   ],
+   "aciklama": "En az iki yıl boyunca haftada iki saat suça karışmış bir gence danışmanlık; herkes reddetti."
+  },
+  {
+   "soru": "Büyük istekten sonra sorulduğunda hayvanat bahçesi isteğini kabul oranı ne oldu?",
+   "secenekler": [
+    "Yüzde 17",
+    "Yüzde 33",
+    "Yüzde 50",
+    "Yüzde 83"
+   ],
+   "aciklama": "Kabul oranı üç katına çıktı: yüzde 17'den yüzde 50'ye."
+  },
+  {
+   "soru": "Bar-Ilan Üniversitesi araştırmasına göre ilk talep çok uçuk olursa ne olur?",
+   "secenekler": [
+    "Teknik çok daha güçlü biçimde işler",
+    "Karşı taraf ilk talebi olduğu gibi kabul eder",
+    "Teknik ters teper, ödün karşılık görmez",
+    "Pazarlık hiç başlamadan anında biter"
+   ],
+   "aciklama": "Aşırı talep iyi niyetsizlik gibi görülür; ondan geri çekilmek gerçek bir ödün sayılmaz."
+  },
+  {
+   "soru": "Garry Marshall Happy Days'te “bakire” kelimesini senaryoya kaç kez koydu?",
+   "secenekler": [
+    "On iki kez",
+    "Üç kez",
+    "Beş kez",
+    "Yedi kez"
+   ],
+   "aciklama": "Yedi kez koydu, altısını kesip birini bırakmalarını umdu ve işe yaradı."
+  },
+  {
+   "soru": "Yapımcıların sansürcülere karşı kullandığı yöntem nedir?",
+   "secenekler": [
+    "Kesilecek satırlar ekleyip asıl satıra geri çekilmek",
+    "Sansürcülere hediyeler gönderip onları kazanmak",
+    "Senaryoyu son dakikada teslim edip incelemeyi engellemek",
+    "Sorunlu sahneleri yalnızca tekrar yayınlarında göstermek"
+   ],
+   "aciklama": "Sansürcünün keseceği satırları bilerek ekleyip sonra asıl istedikleri satırlara “ödün” verircesine geri çekiliyorlardı."
+  },
+  {
+   "soru": "Kapı kapı satış eğitimlerinde reddedilen satıştan sonra ne istemek öğretiliyordu?",
+   "secenekler": [
+    "Daha ucuz bir ürün",
+    "Bir sonraki ziyaret tarihi",
+    "Tanıdıkların isimleri",
+    "Müşteri memnuniyet anketi"
+   ],
+   "aciklama": "Satış reddedilince, istek bir ödün gibi sunularak arkadaş, akraba ya da komşu isimleri isteniyordu."
+  },
+  {
+   "soru": "10 dolar isteyip 5 dolara inmek hangi iki gücü birden harekete geçirir?",
+   "secenekler": [
+    "Kıtlık ve otorite ilkeleri",
+    "Karşılıklılık ve karşıtlık",
+    "Sosyal kanıt ve sevme ilkeleri",
+    "Tutarlılık ve kıtlık ilkeleri"
+   ],
+   "aciklama": "Beş dolarlık istek hem karşılık verilecek bir ödün gibi hem de karşıtlıkla daha küçük görünür."
+  },
+  {
+   "soru": "Liddy'nin ilk Watergate planı kaç dolarlıktı?",
+   "secenekler": [
+    "250.000 dolar",
+    "500.000 dolar",
+    "1,5 milyon dolar",
+    "1 milyon dolar"
+   ],
+   "aciklama": "İlk plan 1 milyon dolar, ikincisi 500.000 dolar, onaylanan üçüncüsü 250.000 dolardı."
+  },
+  {
+   "soru": "Watergate planına açıkça karşı çıkan tek kişi kimdi?",
+   "secenekler": [
+    "John Mitchell",
+    "Jeb Stuart Magruder",
+    "John Dean",
+    "Frederick LaRue"
+   ],
+   "aciklama": "LaRue “Bu riske değeceğini sanmıyorum” dedi; önceki iki toplantıda bulunmayan tek kişiydi."
+  },
+  {
+   "soru": "Yazara göre LaRue'yu diğerlerinden ayıran belirgin fark neydi?",
+   "secenekler": [
+    "Daha deneyimli bir avukat olması",
+    "Önceki iki toplantıda bulunmamış olması",
+    "Liddy'yi kişisel olarak sevmemesi",
+    "Nixon'a herkesten daha yakın bir danışman olması"
+   ],
+   "aciklama": "Önceki büyük planları duymadığı için üçüncü plana karşıtlık ve ödün baskısı olmadan bakabildi."
+  },
+  {
+   "soru": "Magruder'a göre 250.000 dolarlık planı neden onayladılar?",
+   "secenekler": [
+    "Plan çok parlak ve iyi hazırlanmış olduğu için",
+    "Seçimi kaybetmekten çok korktukları için",
+    "1 milyondan sonra makul göründüğü için",
+    "Nixon onlara doğrudan emir verdiği için"
+   ],
+   "aciklama": "1 milyon dolardan başlayınca 250.000 “küçük bir şey” gibi geldi; Liddy'yi eli boş göndermek istemediler."
+  },
+  {
+   "soru": "Tekniğin “yazı gelirse ben kazanırım” avantajı neye dayanır?",
+   "secenekler": [
+    "Hedef kişinin büyük isteği hiçbir zaman kabul etmemesine",
+    "İstek kabul edilse de reddedilse de kazanılmasına",
+    "İsteklerin her zaman yazılı olarak yapılmasına",
+    "Hedef kişinin kendi isteğiyle teklif vermesine"
+   ],
+   "aciklama": "Kabul edilirse daha fazlası alınır; reddedilirse küçük isteğe geri çekilip şans artırılır."
+  },
+  {
+   "soru": "Brunswick örneğinde ilk hafta (ucuzdan pahalıya) ortalama satış ne kadardı?",
+   "secenekler": [
+    "329 dolar",
+    "550 dolar",
+    "1.000 dolar",
+    "3.000 dolar"
+   ],
+   "aciklama": "Yukarı satışta ortalama 550 dolar; önce 3.000 dolarlık masa gösterilen ikinci hafta ortalama 1.000 doları aştı."
+  },
+  {
+   "soru": "“Serinin tepesinden konuşmak” (talking the top of the line) nedir?",
+   "secenekler": [
+    "Müşteriye önce en lüks modeli göstermek",
+    "Yalnızca mağazanın müdürüyle konuşmak",
+    "Ürünün en iyi özelliğini ilk başta söylemek",
+    "Müşteriye en çok satılan modeli göstermek"
+   ],
+   "aciklama": "Önce lüks model gösterilir; alınırsa kazanç, alınmazsa daha makul modele geri çekilme."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İzci örneği",
+   "arka": "5 dolarlık sirk bileti reddedildi; ardından 1 dolarlık çikolatadan iki tane satıldı."
+  },
+  {
+   "on": "Karşılıklı ödün (reciprocal concessions)",
+   "arka": "Bize ödün veren kişiye ödün verme yükümlülüğü; karşılıklılık kuralının ikinci sonucu."
+  },
+  {
+   "on": "Ödün kuralının iki işlevi",
+   "arka": "Ödün alanı karşılık vermeye zorlar; ilk ödünü vereni sömürülmekten korur."
+  },
+  {
+   "on": "Reddedil-sonra-geri-çekil (rejection-then-retreat)",
+   "arka": "Önce reddedilecek büyük istek, sonra asıl istenen küçük istek; küçük istek ödün gibi algılanır."
+  },
+  {
+   "on": "İkinci istek ne kadar küçük olmalı?",
+   "arka": "Küçük olması gerekmez; yalnızca ilkinden küçük olması yeterlidir."
+  },
+  {
+   "on": "Hayvanat bahçesi deneyi",
+   "arka": "Tek istek: yüzde 17 kabul. Önce iki yıllık danışmanlık istenince: yüzde 50 kabul."
+  },
+  {
+   "on": "Hayvanat bahçesi deneyindeki büyük istek",
+   "arka": "En az iki yıl boyunca haftada iki saat suça karışmış bir gence danışmanlık; herkes reddetti."
+  },
+  {
+   "on": "Sendika müzakerecileri",
+   "arka": "Aşırı taleplerle başlayıp görünüşte ödünlerle geri çekilerek gerçek ödün koparırlar."
+  },
+  {
+   "on": "Bar-Ilan bulgusu",
+   "arka": "İlk talep mantıksız derecede uçuksa teknik ters teper; geri çekilme ödün sayılmaz."
+  },
+  {
+   "on": "Usta müzakereci",
+   "arka": "Ödünlere yetecek kadar abartılı ama meşruiyetini yitirmeyecek bir pozisyonla başlar."
+  },
+  {
+   "on": "Garry Marshall ve sansürcüler",
+   "arka": "Kesileceği kesin satırlar eklendi; Happy Days'te “bakire” yedi kez yazıldı, biri kaldı."
+  },
+  {
+   "on": "Kapı kapı satışta referans",
+   "arka": "Satış reddedilince tanıdık isimleri istemek; istek ödün gibi algılanır."
+  },
+  {
+   "on": "10 dolar – 5 dolar",
+   "arka": "Önce 10 isteyip 5'e inmek hem karşılıklılığı hem karşıtlığı devreye sokar."
+  },
+  {
+   "on": "Watergate'in maliyetleri",
+   "arka": "Plan 1: 1 milyon dolar; Plan 2: 500.000 dolar; onaylanan Plan 3: 250.000 dolar."
+  },
+  {
+   "on": "Watergate'e karşı akılcı gerekçeler",
+   "arka": "Liddy'nin şüpheli muhakemesi, yüksek maliyet, kesin görünen zafer, 10 kişilik risk, işe yarar bilgi olmaması."
+  },
+  {
+   "on": "Frederick LaRue",
+   "arka": "“Bu riske değeceğini sanmıyorum.” Önceki iki toplantıda bulunmayan tek kişi."
+  },
+  {
+   "on": "Magruder'ın itirafı",
+   "arka": "Liddy her şeyi istemişti ama yarısına, hatta çeyreğine razıydı; onu eli boş göndermek istemediler."
+  },
+  {
+   "on": "Yazı gelirse ben kazanırım",
+   "arka": "Büyük istek kabul edilirse fazlası alınır; reddedilirse küçük isteğe geri çekilinir."
+  },
+  {
+   "on": "Serinin tepesinden konuşmak",
+   "arka": "Müşteriye önce lüks modeli göstermek; almazsa daha makul modele inmek."
+  },
+  {
+   "on": "Brunswick bilardo masaları",
+   "arka": "Yukarı satış: ortalama 550 dolar. Önce 3.000 dolarlık masa: ortalama 1.000 doların üstü."
+  }
+ ],
+ "gorsel_sorular": []
+}

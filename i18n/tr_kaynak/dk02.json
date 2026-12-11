@@ -1,0 +1,533 @@
+{
+ "id": "dk02",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Hikâyenin Karakterleri: Sistem 1 ve Sistem 2",
+ "alt": "Öfkeli yüz ve 17 × 24, görünmez goril, çatışma, Müller-Lyer ve faydalı kurgular",
+ "ozet": "Kahneman zihni iki karakterli bir psikodrama gibi anlatıyor: hızlı, otomatik ve zahmetsiz Sistem 1 ile yavaş, dikkat isteyen ve çabalı Sistem 2. Bu modülde iki sistemin örnek faaliyetlerini, sınırlı dikkat bütçesini, görünmez goril deneyini, sistemler arası çatışmayı, görsel ve bilişsel yanılsamaları ve bu “kurgusal karakterlerin” neden işe yaradığını öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Öfkeli kadın yüzü: hızlı düşünmenin bir örneği",
+   "metin": "Bölüm bir fotoğrafla açılıyor: genç bir kadının yüzü. Saçlarının koyu olduğunu gördüğün anda, aynı hız ve kesinlikle onun öfkeli olduğunu da bilirsin. Dahası, gördüğün şey geleceğe uzanır: Kadının birazdan yüksek ve sert bir sesle kırıcı sözler söyleyeceğini sezersin. Bu sezgi otomatik ve zahmetsiz biçimde gelir. Kadının ruh halini değerlendirmeye ya da ne yapacağını tahmin etmeye niyet etmedin; tepkin bir şey yapıyormuşsun gibi değil, sana olan bir şey gibi hissettirdi. Kahneman'a göre bu, görme ile sezgisel düşünmenin pürüzsüzce birleştiği bir hızlı düşünme örneğidir.",
+   "noktalar": [
+    "Görmek ve sezgisel düşünmek pürüzsüzce birleşir",
+    "Öfkeyi saç rengini gördüğün hızla bilirsin",
+    "Sezgi geleceğe uzanır: ne olacağına dair bir önsezi",
+    "Niyet etmeden olur; yapılan değil, sana olan bir şey gibidir"
+   ]
+  },
+  {
+   "baslik": "17 × 24: yavaş düşünmenin bir örneği",
+   "metin": "Sonra bir çarpma problemi gelir: 17 × 24. Bunun bir çarpma olduğunu ve kâğıt kalemle çözebileceğini hemen bilirsin; sonucun kabaca aralığına dair belirsiz bir sezgin de vardır. 12.609 ya da 123'ün mantıksız olduğunu çabucak anlarsın; ama biraz uğraşmadan cevabın 568 olmadığından emin olamazsın. Kesin bir cevap kendiliğinden gelmez ve hesaplamaya girişip girişmemek senin seçimindir. Hesaplarken okulda öğrendiğin çarpma programını bellekten çağırıp adım adım uygularsın. Nerede olduğunu, nereye gittiğini ve ara sonucu aynı anda akılda tutmak bir yük gibi gelir. Bu süreç bilinçli, çabalı ve düzenlidir: yavaş düşünmenin prototipi. Beden de işin içindedir: Kasların gerilir, kan basıncın ve nabzın yükselir, göz bebeklerin büyür. Cevabı bulduğunda (408) ya da vazgeçtiğinde göz bebeklerin hemen normal boyutuna döner.",
+   "noktalar": [
+    "Cevabın aralığını sezersin ama kesin sonucu bilmezsin",
+    "Hesaplamaya girişmek gönüllü bir seçimdir",
+    "Adım adım, çabalı ve düzenli: yavaş düşünmenin prototipi",
+    "Bedensel belirtiler: kas gerginliği, nabız ve kan basıncı artışı, büyüyen göz bebekleri",
+    "17 × 24 = 408"
+   ]
+  },
+  {
+   "baslik": "İki sistemin tanımı ve psikodrama",
+   "metin": "Kahneman, psikologlar Keith Stanovich ve Richard West'in önerdiği terimleri benimsiyor: Sistem 1 ve Sistem 2. Sistem 1 otomatik ve hızlı çalışır; çok az ya da hiç çaba gerektirmez ve gönüllü kontrol hissi vermez. Sistem 2 ise dikkati, karmaşık hesaplamalar gibi çaba gerektiren zihinsel faaliyetlere ayırır; işleyişi çoğu zaman irade, seçim ve konsantrasyon deneyimiyle birlikte gelir. Kendimizi düşündüğümüzde Sistem 2 ile, yani inançları olan, seçim yapan ve neyi düşüneceğine karar veren bilinçli, akıl yürüten benlikle özdeşleşiriz. Oysa kitabın kahramanı Sistem 1'dir: İzlenimleri ve duyguları zahmetsizce üretir ve bunlar Sistem 2'nin açık inançlarının ve bilinçli seçimlerinin ana kaynağıdır. Sistem 1 şaşırtıcı derecede karmaşık fikir örüntüleri üretebilir, ama düşünceleri düzenli bir adımlar dizisi halinde yalnızca yavaş Sistem 2 kurabilir. Kitabı iki karakterli bir psikodrama gibi okuyabilirsin.",
+   "noktalar": [
+    "Terimler Stanovich ve West'ten",
+    "Sistem 1: otomatik, hızlı, zahmetsiz, gönüllü kontrol hissi yok",
+    "Sistem 2: dikkati çabalı faaliyetlere ayırır; irade, seçim, konsantrasyon",
+    "Kendimizi Sistem 2 ile özdeşleştiririz ama kahraman Sistem 1'dir",
+    "Adım adım düşünce zincirini yalnızca Sistem 2 kurabilir"
+   ]
+  },
+  {
+   "baslik": "Sistem 1'in otomatik faaliyetleri",
+   "metin": "Kahneman, kabaca karmaşıklık sırasına göre Sistem 1'e atfedilen faaliyetleri sıralıyor: Bir nesnenin diğerinden daha uzakta olduğunu algılamak; ani bir sesin kaynağına yönelmek; “ekmek ve…” ifadesini tamamlamak; korkunç bir resim görünce tiksinti yüzü yapmak; bir sesteki düşmanlığı sezmek; 2 + 2'nin cevabını vermek; büyük reklam panolarındaki kelimeleri okumak; boş bir yolda araba sürmek; (satranç ustasıysan) güçlü bir hamle bulmak; basit cümleleri anlamak; “ayrıntı tutkunu, uysal ve düzenli bir ruhun” bir meslek kalıp yargısına benzediğini fark etmek. Bunların bazıları doğuştandır ve diğer hayvanlarla paylaştığımız becerilerdir: Etrafı algılamaya, nesneleri tanımaya, dikkati yöneltmeye, kayıplardan kaçınmaya ve örümceklerden korkmaya hazır doğarız. Diğerleri uzun pratikle hızlı ve otomatik hale gelir: Fikirler arası öğrenilmiş çağrışımlar (Fransa'nın başkenti?), okuma ve sosyal durumların inceliklerini anlama gibi. Satrançta güçlü hamle bulmak gibi bazı beceriler yalnızca uzmanlarda olur. Bazı işlemler tamamen istemsizdir: Kendi dilindeki basit cümleleri anlamaktan, yüksek bir sese yönelmekten, 2 + 2 = 4'ü bilmekten kendini alıkoyamazsın. Çiğnemek gibi bazıları ise gönüllü kontrole açıktır ama normalde otomatik pilotta çalışır. Dikkatin kontrolü iki sistem arasında paylaşılır: Yüksek bir ses Sistem 1'in istemsiz yönelmesini başlatır ve hemen Sistem 2'nin gönüllü dikkatini harekete geçirir. Kalabalık bir partide kaba bir yorumun kaynağına başını çevirmeyebilirsin ama dikkatin bir süre oraya gider; dikkati istenmeyen hedeften uzaklaştırmanın yolu başka bir hedefe yoğunlaşmaktır.",
+   "noktalar": [
+    "Örnekler: uzaklığı algılamak, sese yönelmek, “ekmek ve…”, 2 + 2, boş yolda sürüş",
+    "Bazı beceriler doğuştan: örümcekten korkmak, kayıplardan kaçınmak",
+    "Bazıları uzun pratikle otomatikleşir: okuma, sosyal incelikler, satranç ustalığı",
+    "Bazı işlemler tamamen istemsizdir (basit cümleyi anlamak)",
+    "Dikkatin kontrolü iki sistem arasında paylaşılır"
+   ]
+  },
+  {
+   "baslik": "Sistem 2'nin faaliyetleri ve zihni programlamak",
+   "metin": "Sistem 2'nin çok farklı işlemlerinin ortak noktası dikkat gerektirmeleri ve dikkat dağılınca bozulmalarıdır. Kitaptaki örnekler: Yarışta başlama tabancasına hazırlanmak; sirkte palyaçolara odaklanmak; gürültülü bir odada belirli bir kişinin sesine odaklanmak; beyaz saçlı bir kadın aramak; şaşırtıcı bir sesi tanımak için belleği taramak; doğal hızından daha hızlı yürümeyi sürdürmek; sosyal bir ortamda davranışının uygunluğunu izlemek; bir sayfadaki “a” harflerini saymak; birine telefon numaranı söylemek; dar bir yere park etmek (otopark görevlileri hariç); iki çamaşır makinesini genel değer açısından karşılaştırmak; vergi beyannamesi doldurmak; karmaşık bir mantıksal argümanın geçerliliğini kontrol etmek. Bunların hepsinde dikkat etmen gerekir; hazır değilsen ya da dikkatin yanlış yöne çevrildiyse daha kötü yaparsın veya hiç yapamazsın. Sistem 2, normalde otomatik olan dikkat ve bellek işlevlerini programlayarak Sistem 1'in çalışmasını bir ölçüde değiştirebilir. Kalabalık bir tren istasyonunda bir akrabanı beklerken kendini beyaz saçlı bir kadın ya da sakallı bir adam aramaya ayarlayabilir, böylece onu uzaktan fark etme şansını artırırsın. Belleğini N ile başlayan başkentleri ya da Fransız varoluşçu romanlarını aramaya ayarlayabilirsin. Londra Heathrow'da araba kiralarken görevli muhtemelen “Burada yolun solundan gidiyoruz” diye hatırlatır. Bütün bu durumlarda doğal gelmeyen bir şey yapman istenir ve bir ayarı (set) tutarlı biçimde sürdürmek sürekli bir miktar çaba gerektirir.",
+   "noktalar": [
+    "Ortak özellik: dikkat gerektirir, dikkat dağılınca bozulur",
+    "Örnekler: gürültüde bir sese odaklanmak, dar yere park, vergi formu, mantık kontrolü",
+    "Sistem 2 dikkati ve belleği programlayabilir (istasyonda beyaz saçlı kadını aramak)",
+    "Doğal olmayan bir ayarı sürdürmek sürekli çaba ister (Heathrow'da soldan gitmek)"
+   ]
+  },
+  {
+   "baslik": "Sınırlı dikkat bütçesi: “dikkat etmek” (pay attention)",
+   "metin": "İngilizcedeki “pay attention”, yani dikkat “ödemek” deyimi yerindedir: Faaliyetlere dağıtabileceğin sınırlı bir dikkat bütçen vardır ve bütçeyi aşmaya çalışırsan başarısız olursun. Çabalı faaliyetlerin ayırt edici özelliği birbirleriyle çakışmalarıdır; bu yüzden birkaçını aynı anda yapmak zor ya da imkânsızdır. 17 × 24'ü yoğun trafikte sola dönerken hesaplayamazsın ve kesinlikle denememelisin. Birkaç işi aynı anda yapabilirsin ama ancak kolay ve az talepkârlarsa: Boş otoyolda yolcuyla sohbet etmek muhtemelen güvenlidir; pek çok ebeveyn çocuğa masal okurken başka bir şey düşünebildiğini biraz suçluluk duyarak keşfetmiştir. Sosyal davranışımız da bu sınırı hesaba katar: Sürücü dar bir yolda kamyonu sollarken yetişkin yolcular akıllıca susar. Sürücünün dikkatini dağıtmanın iyi olmadığını bilirler ve o an sürücünün geçici olarak “sağır” olduğundan, söylenenleri duymayacağından şüphelenirler.",
+   "noktalar": [
+    "Dikkat sınırlı bir bütçedir; aşınca başarısız olursun",
+    "Çabalı faaliyetler birbiriyle çakışır",
+    "Ancak kolay işler aynı anda yapılabilir",
+    "Sollama sırasında yolcuların susması: sınırın sosyal olarak bilinmesi"
+   ]
+  },
+  {
+   "baslik": "Görünmez goril deneyi (The Invisible Gorilla)",
+   "metin": "Bir göreve yoğun odaklanmak insanı, normalde dikkat çeken uyaranlara bile etkili biçimde kör edebilir. En çarpıcı gösterimi Christopher Chabris ve Daniel Simons “Görünmez Goril” kitaplarında anlattı. Kısa bir filmde biri beyaz, diğeri siyah tişörtlü iki takım birbirine basketbol topu pas veriyor. İzleyicilerden beyaz takımın paslarını saymaları ve siyah oyuncuları görmezden gelmeleri isteniyor; görev zor ve insanı tamamen içine çekiyor. Videonun ortasında goril kostümlü bir kadın sahneye girip sahayı geçiyor, göğsünü yumrukluyor ve çıkıyor; goril 9 saniye görünür kalıyor. Videoyu izleyen binlerce kişinin yaklaşık yarısı olağandışı hiçbir şey fark etmiyor. Körlüğe yol açan şey sayma görevi, özellikle de takımlardan birini görmezden gelme talimatıdır; bu görev olmadan izleyen hiç kimse gorili kaçırmaz. Görmek ve yönelmek Sistem 1'in otomatik işlevleridir ama ilgili uyarana bir miktar dikkat ayrılmasına bağlıdır. Yazarlara göre en dikkat çekici gözlem, insanların sonuçları çok şaşırtıcı bulmasıdır: Gorili görmeyenler başta onun orada olmadığından emindir. Deney iki gerçeği gösterir: Apaçık olana kör olabiliriz ve körlüğümüze de körüzdür.",
+   "noktalar": [
+    "Görev: beyaz takımın paslarını saymak, siyah takımı görmezden gelmek",
+    "Goril 9 saniye görünür; izleyenlerin yaklaşık yarısı fark etmez",
+    "Körlüğün nedeni sayma görevi ve bir takımı yok sayma talimatı",
+    "Görmek otomatiktir ama bir miktar dikkat ayrılmasını gerektirir",
+    "Apaçık olana kör olabiliriz ve körlüğümüze de körüzdür"
+   ]
+  },
+  {
+   "baslik": "Olay örgüsünün özeti: iki sistemin iş bölümü",
+   "metin": "Uyanık olduğumuz sürece iki sistem de etkindir. Sistem 1 otomatik çalışır; Sistem 2 normalde kapasitesinin küçük bir kısmının kullanıldığı rahat, düşük çaba modundadır. Sistem 1 sürekli olarak Sistem 2'ye öneriler üretir: izlenimler, sezgiler, niyetler ve duygular. Sistem 2 onaylarsa izlenimler ve sezgiler inanca, dürtüler gönüllü eyleme dönüşür. Her şey yolundaysa, ki çoğu zaman öyledir, Sistem 2 bu önerileri pek değiştirmeden kabul eder. Sistem 1 zorlandığında Sistem 2'yi daha ayrıntılı bir işleme için çağırır: Sistem 1'in cevap veremediği bir soru (17 × 24 gibi) ortaya çıktığında ya da Sistem 1'in dünya modelini ihlal eden bir olay (zıplayan lamba, havlayan kedi, basketbol sahasını geçen goril) fark edildiğinde. Sürpriz dikkati harekete geçirir: Bakakalırsın ve olayı anlamlandıracak bir hikâye için belleğini tararsın. Sistem 2 aynı zamanda kendi davranışını sürekli izlemekle görevlidir: Öfkeliyken kibar kalmanı, gece araba sürerken tetikte olmanı sağlar ve yapılmak üzere olan bir hatayı fark edince çabasını artırır. Bu iş bölümü çok verimlidir; çabayı en aza indirir ve performansı en iyiler. Sistem 1 genelde işinde iyidir: Tanıdık durum modelleri ve kısa vadeli tahminleri isabetli, ilk tepkileri hızlı ve genellikle yerindedir. Ama önyargıları vardır: Bazen sorulandan daha kolay soruları yanıtlar, mantık ve istatistikten pek anlamaz. Bir sınırı daha vardır: Kapatılamaz. Bildiğin bir dilde bir kelime görürsen, dikkatin tamamen başka yerde değilse onu okursun.",
+   "noktalar": [
+    "Sistem 1 öneri üretir: izlenim, sezgi, niyet, duygu",
+    "Sistem 2 onaylarsa izlenimler inanca, dürtüler eyleme dönüşür",
+    "Sistem 2'yi çağıran durumlar: cevapsız soru, sürpriz, olası hata",
+    "Sistem 2 kendi davranışını izler ve genellikle son sözü söyler",
+    "Sistem 1'in zaafları: önyargılar, mantık/istatistik zayıflığı, kapatılamaması"
+   ]
+  },
+  {
+   "baslik": "Çatışma: niyet ile otomatik tepki",
+   "metin": "Kitaptaki Şekil 2, klasik bir deneyin varyasyonu: İki sütun kelime var. Önce her kelimenin küçük harfle mi büyük harfle mi yazıldığını söylemen, sonra her kelimenin ortanın solunda mı sağında mı durduğunu söylemen isteniyor. Büyük/küçük harf görevinde sol sütun (LEFT/right kelimeleri) kolaydır, sağ sütun (upper/lower kelimeleri) seni yavaşlatır, belki kekeletir. Konum görevinde ise tersine sol sütun zor, sağ sütun kolaydır. Bu görevler Sistem 2'yi devreye sokar, çünkü bir kelime sütununa bakarken “büyük/küçük” ya da “sağ/sol” demek alışık olduğun şey değildir. Görev için belleğini programlarsın ve ilgili kelimeler “dilinin ucuna” gelir. Ama diğer sütunda tam da ayarlandığın kelimeler vardır ve onları görmezden gelemezsin. Çoğunlukla doğru cevap verirsin ama rakip tepkiyi bastırmak bir zorlanmadır ve seni yavaşlatır: Yapmaya niyet ettiğin görev ile ona karışan otomatik tepki arasında bir çatışma yaşarsın. Hayatta bu çatışma çok yaygındır: Restoranda yan masadaki tuhaf giyimli çifte bakmamaya çalışmak, sıkıcı bir kitaba dikkatini zorla vermek, buzda kayan arabada doğal tepkinin tersini yapmak (“Kaymanın yönüne çevir ve ne yaparsan yap frene basma!”), birine “cehennemin dibine git” dememek. Sistem 2'nin görevlerinden biri Sistem 1'in dürtülerini aşmaktır; yani öz denetimden Sistem 2 sorumludur.",
+   "noktalar": [
+    "Şekil 2: kelimenin anlamı ile istenen cevap çakıştığında yavaşlarsın",
+    "Görev için bellek programlanır; ilgili kelimeler dilinin ucunda olur",
+    "Rakip otomatik tepkiyi bastırmak zorlanma yaratır",
+    "Günlük örnekler: tuhaf çifte bakmamak, buzda frene basmamak, hakaret etmemek",
+    "Öz denetim Sistem 2'nin görevidir"
+   ]
+  },
+  {
+   "baslik": "Yanılsamalar: Müller-Lyer ve izlenim–inanç ayrımı",
+   "metin": "Şekil 3'te uçlarına farklı yönlere bakan oklar eklenmiş iki yatay çizgi var. Alttaki çizgi açıkça daha uzun görünür; herkes böyle görür ve doğal olarak gördüğümüze inanırız. Oysa bu ünlü Müller-Lyer yanılsamasıdır: Cetvelle ölçersen yatay çizgilerin tamamen aynı uzunlukta olduğunu görürsün. Ölçtükten sonra Sistem 2'nin, yani “ben” dediğin bilinçli varlığın yeni bir inancı olur: Çizgiler eşittir. Sorulursa bildiğini söylersin. Ama alttaki çizgiyi hâlâ daha uzun görürsün. Ölçüme inanmayı seçtin ama Sistem 1'in işini yapmasını engelleyemezsin; çizgileri eşit görmeye karar veremezsin. Yanılsamaya direnmek için yapabileceğin tek şey, uçlarına oklar eklenmiş çizgilerin uzunluğuna dair izlenimlerine güvenmemeyi öğrenmektir. Bunun için örüntüyü tanıman ve bildiğini hatırlaman gerekir. Bunu yapabilirsen bir daha kanmazsın; ama bir çizgiyi yine de daha uzun görürsün.",
+   "noktalar": [
+    "Müller-Lyer: eşit çizgiler, oklar yüzünden farklı görünür",
+    "İzlenim (Sistem 1) ile inanç (Sistem 2) ayrışabilir",
+    "Ölçüm bilgisi algıyı değiştirmez",
+    "Tek çare: örüntüyü tanıyıp izlenime güvenmemeyi öğrenmek"
+   ]
+  },
+  {
+   "baslik": "Bilişsel yanılsamalar: “Bu hastayı kabul etme!”",
+   "metin": "Yanılsamalar yalnızca görsel değildir; düşüncenin yanılsamalarına bilişsel yanılsama denir. Kahneman, lisansüstü öğrenciyken katıldığı bir psikoterapi dersindeki uyarıyı anlatıyor. Hoca şöyle demiş: Bazen önceki tedavilerindeki bir sürü hatayı anlatan bir hastayla karşılaşacaksınız. Birkaç klinisyene gitmiş ve hepsi onu hayal kırıklığına uğratmış. Terapistlerin onu nasıl yanlış anladığını açık seçik anlatıyor ama sizin farklı olduğunuzu hemen sezmiş. Siz de aynı şeyi hissediyor, onu anladığınıza ve ona yardım edebileceğinize inanıyorsunuz. Sonra sesini yükseltmiş: “Bu hastayı kabul etmeyi aklınızdan bile geçirmeyin! Muayenehaneden çıkarın! Büyük olasılıkla bir psikopattır ve ona yardım edemezsiniz.” Kahneman yıllar sonra hocanın psikopatik cazibeye karşı uyardığını öğrendi; psikopati alanının önde gelen otoritesi de tavsiyenin yerinde olduğunu doğruladı. Benzerlik Müller-Lyer'e çok yakındır: Hissedilen sempati Sistem 1'den doğar ve kontrol edilemez. Öğretilen, genel olarak duygulardan şüphe etmek değil, tekrarlanan başarısız tedavi öyküsü olan bir hastaya duyulan güçlü çekimin, çizgilerdeki oklar gibi bir tehlike işareti olduğunu tanımaktı. Bilişsel yanılsamalar aşılabilir mi? Mesaj pek cesaret verici değil: Sistem 1 kapatılamadığı için sezgisel hataları önlemek zordur, Sistem 2 hatadan habersiz olabilir; ipuçları olsa bile hata ancak artırılmış izleme ve çabayla önlenir. Sürekli tetikte olmak da hem yorucu hem pratik değildir; Sistem 2 rutin kararlarda Sistem 1'in yerini alamayacak kadar yavaştır. En iyisi bir uzlaşmadır: Hata olasılığı yüksek durumları tanımayı öğrenmek ve riskler büyükken önemli hatalardan kaçınmak için daha çok çabalamak.",
+   "noktalar": [
+    "Bilişsel yanılsama = düşüncenin yanılsaması",
+    "Tekrarlanan başarısız tedavi öyküsü + “siz farklısınız” cazibesi = tehlike işareti",
+    "Duygu kontrol edilemez; öğrenilen, işareti tanıyıp ona göre davranmamaktır",
+    "Sürekli tetikte olmak imkânsız ve yorucu",
+    "Uzlaşma: hata olasılığı yüksek durumları tanı, riskler büyükken daha çok çabala",
+    "Başkasının hatasını görmek kendininkini görmekten kolaydır"
+   ]
+  },
+  {
+   "baslik": "Faydalı kurgular: neden “Sistem 1” ve “Sistem 2”?",
+   "metin": "Kahneman “Sistem 2 çarpımları hesaplar” gibi, sistemlerin özne olduğu cümleler kuracağını söylüyor. Meslektaşlarına göre bu bir günahtır, çünkü insanın düşüncesini kafasındaki küçük insanlarla açıklıyormuş gibi görünür; dilbilgisel olarak “Uşak bozuk paraları çalıyor” cümlesine benzer. Ama uşağın eylemi paranın yok oluşunu gerçekten açıklarken, Sistem 2 cümlesi çarpmanın nasıl yapıldığını açıklamaz. Yazarın cevabı: Bu cümle açıklama değil tarif amaçlıdır; “Zihinden aritmetik gönüllü ve çaba isteyen bir faaliyettir, sola dönerken yapılmamalıdır, büyüyen göz bebekleri ve hızlanan nabızla ilişkilidir” demenin kısaltmasıdır. Benzer şekilde “rutin otoyol sürüşü Sistem 1'e bırakılır” demek virajı dönmenin otomatik olduğu ve deneyimli bir sürücünün boş otoyolda sohbet edebileceği anlamına gelir. “Sistem 2, James'in hakarete aptalca tepki vermesini engelledi” ise çaba isteyen kontrol kapasitesi bozulsaydı (örneğin sarhoş olsaydı) daha saldırgan davranacağı anlamına gelir. Sistemler kurgusal karakterlerdir: Etkileşen parçaları olan gerçek sistemler değildir ve beynin onlara “ev” olan tek bir bölgesi yoktur. Peki neden kullanılıyorlar? Çünkü bir cümle bir ajanın ne yaptığını anlatınca, bir şeyin ne olduğunu anlatmasından daha kolay anlaşılır; zihin, özellikle Sistem 1, kişilikleri ve alışkanlıkları olan aktif ajanlara dair hikâyeleri kurmaya ve yorumlamaya özel bir yatkınlık gösterir. Hırsız uşak hakkında hemen kötü bir fikir edindin ve onu bir süre hatırlayacaksın. Neden “otomatik sistem” ve “çabalı sistem” değil? Çünkü bunları söylemek daha uzun sürer ve çalışan bellekte daha çok yer kaplar; çalışan belleği meşgul eden her şey düşünme yeteneğini azaltır. “Sistem 1” ve “Sistem 2”yi Bob ve Joe gibi lakaplar olarak düşün.",
+   "noktalar": [
+    "Sistem cümleleri açıklama değil, tarif kısaltmasıdır",
+    "Sistemler kurgusaldır; beynin onlara ait tek bir bölgesi yoktur",
+    "Zihin aktif ajanlar hakkındaki hikâyeleri daha kolay anlar ve hatırlar (uşak örneği)",
+    "Kısa adlar çalışan bellekte daha az yer kaplar",
+    "Sistem 1 ve Sistem 2'yi Bob ve Joe gibi lakaplar olarak düşün"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir karar anında “Bu izlenim mi, yoksa kontrol ettiğim bir inanç mı?” diye sor; Müller-Lyer'de olduğu gibi ikisi farklı olabilir.",
+  "Yoğun trafikte, önemli bir telefon görüşmesinde ya da karmaşık bir hesapta aynı anda iki çabalı işi yapma; dikkat bütçen sınırlı.",
+  "Sürücü zor bir manevra yaparken susmak nezaket değil, dikkat ekonomisidir; sen de zor iş yapan birinin dikkatini bölme.",
+  "Bir şeye çok odaklandığında “gorilleri” kaçırabileceğini unutma; kritik işlerde ikinci bir göz iste.",
+  "Kalabalıkta birini arayacaksan kendini onun belirgin bir özelliğine (saç rengi, kıyafet) ayarla; Sistem 2 dikkati programlayabilir.",
+  "Yeni bir kurala (ör. soldan trafik, yeni bir yazılım kısayolu) alışırken ilk günler fazladan çaba harcayacağını kabul et ve dikkat dağıtıcıları azalt.",
+  "“Benim farklı olduğumu hemen anladı” gibi güçlü bir çekim hissi, tekrar eden başarısızlık öyküsüyle birleşiyorsa bunu bir uyarı işareti say.",
+  "Her düşünceni sorgulamaya çalışma; bu imkânsız ve yorucu. Riskin yüksek olduğu ve hatanın olası olduğu durumları seç.",
+  "Öfkeliyken bir e-postayı göndermeden önce bekle: Kibar kalmanı sağlayan Sistem 2'nin izleme işlevine zaman tanı.",
+  "Kendi kör noktaların olduğunu kabul et: Gorili görmeyenler orada olmadığından emindi.",
+  "İki sistem dilini ekipte ortak bir kısaltma olarak kullan: “Bu Sistem 1 tepkisi, bir de yavaşça bakalım” demek tartışmayı yumuşatır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın, karmaşık bir sözleşmeyi otoyolda hızla araba kullanırken telefonda müzakere etmeye çalışıyor.",
+   "soru": "Bölümdeki dikkat bütçesi fikrine göre en doğru değerlendirme hangisi?",
+   "secenekler": [
+    "Deneyimli bir sürücü için sürüş otomatik olduğundan hiçbir risk yoktur",
+    "Müzakere çabalı bir iştir; trafik zorlaşınca ikisi birden aksayabilir",
+    "Telefonla konuşmak yalnızca Sistem 1'i meşgul ettiği için sorun olmaz",
+    "Müzakere sırasında Sistem 2 sürüşü de kendiliğinden daha iyi denetler"
+   ],
+   "aciklama": "Boş yolda sürüş Sistem 1'e bırakılabilir, ama çabalı faaliyetler birbiriyle çakışır. Trafik zorlaştığında sürüş de dikkat ister ve bütçe aşılır; kitaptaki örnek: 17 × 24'ü yoğun trafikte sola dönerken hesaplamaya çalışmamalısın."
+  },
+  {
+   "durum": "Bir güvenlik görevlisi, kamera kayıtlarında belirli bir kırmızı çantayı ararken kayıtta aynı anda yaşanan bir kavgayı fark etmiyor. Sonra kaydı izleyen müdür “Bunu nasıl kaçırdın?” diye şaşırıyor.",
+   "soru": "Görünmez goril deneyi bu durumu nasıl açıklar?",
+   "secenekler": [
+    "Görevli tembellik ettiği için kavgayı görmezden gelmiştir",
+    "Kavga yeterince belirgin olmadığı için görülemez",
+    "Yoğun bir arama görevi dikkati tüketip apaçık olana kör edebilir",
+    "Görme otomatik olduğu için görevli aslında kavgayı görmüş olmalıdır"
+   ],
+   "aciklama": "Gorili görmeyenlerin körlüğüne sayma görevi yol açıyordu. Görmek otomatiktir ama uyarana bir miktar dikkat ayrılmasını gerektirir; tamamen bir göreve odaklanan kişi apaçık olanı kaçırabilir."
+  },
+  {
+   "durum": "Satış toplantısında bir müşteri temsilcisine çok kaba bir yorum yapılıyor. Temsilci içinden sert bir cevap vermek geliyor ama sakin bir sesle konuyu toparlıyor.",
+   "soru": "Bölüme göre temsilcinin kibar kalmasını sağlayan nedir?",
+   "secenekler": [
+    "Sistem 2'nin davranışı izleyip dürtüyü bastırması",
+    "Sistem 1'in öfke duygusunu o anda otomatik olarak kapatması",
+    "Kaba yorumu duymamasını sağlayan seçici dikkat",
+    "Öfkenin ancak gürültülü ortamlarda ortaya çıkması"
+   ],
+   "aciklama": "Sistem 2 kendi davranışını sürekli izler; öfkeliyken kibar kalmanı sağlayan odur. Herkesin birine “cehenneme git” dememe deneyimi vardır: Öz denetim Sistem 2'nin görevidir."
+  },
+  {
+   "durum": "Bir yatırım danışmanı, geçmişte dört farklı danışmanla çalışıp hepsinden memnun kalmamış bir müşteriyle tanışıyor. Müşteri “Siz ötekilerden farklısınız, beni hemen anladınız” diyor ve danışman da gerçekten büyük bir yakınlık hissediyor.",
+   "soru": "Kahneman'ın psikoterapi hocasının uyarısından hangi ders bu duruma uyarlanabilir?",
+   "secenekler": [
+    "Duyulan yakınlık, müşterinin dürüst olduğunun güçlü bir kanıtıdır",
+    "Genel olarak bütün müşterilere karşı duygulara şüpheyle bakılmalıdır",
+    "Önceki danışmanların hepsi büyük olasılıkla yetersizdi",
+    "Tekrarlanan başarısızlık öyküsüyle gelen güçlü çekim uyarıdır"
+   ],
+   "aciklama": "Ders, duygulardan genel olarak şüphe etmek değil; belirli bir örüntüyü (tekrarlanan başarısızlık öyküsü + güçlü çekim) çizgilerdeki oklar gibi bir tehlike işareti olarak tanımaktır."
+  },
+  {
+   "durum": "Bir tasarım ekibi iki logo seçeneği arasında kalıyor. Bir ekip üyesi ölçüm yaparak iki ikonun aynı genişlikte olduğunu gösteriyor ama ekip hâlâ birini daha geniş görüyor.",
+   "soru": "Müller-Lyer dersine göre ekibin yapabileceği en makul şey nedir?",
+   "secenekler": [
+    "Ölçümü yok sayıp algıya güvenmek; sonuçta kullanıcı da öyle görecek",
+    "Algıyı değiştirmek için ikonlara daha uzun süre bakmak",
+    "Algının değişmeyeceğini bilip ölçüm gerekiyorsa ölçüme güvenmek",
+    "İkonları birkaç kez yeniden ölçüp algının düzelmesini beklemek"
+   ],
+   "aciklama": "Ölçümü bilmek Sistem 1'in algısını değiştirmez. Yapılabilecek şey, yanıltıcı örüntüyü tanıyıp izlenime güvenmemektir. (Kullanıcı algısı tasarım açısından ayrıca önemli olabilir; ama ölçüm sorusu algıyla çözülmez.)"
+  },
+  {
+   "durum": "Bir ekip lideri, karmaşık bir bütçe dosyasını incelerken ekip arkadaşının sürekli soru sorması yüzünden hesapta kaybolduğunu ve baştan başlamak zorunda kaldığını söylüyor.",
+   "soru": "Bu durum bölümdeki hangi fikri en iyi örnekler?",
+   "secenekler": [
+    "Sistem 1'in kapatılamaması",
+    "Çabalı işlerin birbiriyle çakışması",
+    "Sezgilerin çoğu durumda genellikle doğru olması",
+    "Güçlü duyguların düşünceyi bozması"
+   ],
+   "aciklama": "Çabalı faaliyetler birbirine karışır; dikkat bütçesi aşılınca iş bozulur. Bu yüzden zor bir hesap yaparken başka bir çabalı işe dikkat ayırmak zordur."
+  },
+  {
+   "durum": "Kış lastiği olmayan bir sürücü buzda kaymaya başlıyor. Eğitimde öğrendiği “kaymanın yönüne direksiyonu çevir, frene basma” kuralını uygulamakta zorlanıyor.",
+   "soru": "Bu zorluk hangi kavramla açıklanır?",
+   "secenekler": [
+    "Niyet ile otomatik tepki arasındaki çatışma",
+    "Kullanılabilirlik sezgisinin devreye girmesi",
+    "Hale etkisinin karara yayılması",
+    "Sistem 2'nin sürekli tetikte olması"
+   ],
+   "aciklama": "Kitap bu örneği, öğrenilmiş talimatı doğal tepkinin tersine uygulama mücadelesi olarak verir: Sistem 2, Sistem 1'in dürtüsünü aşmaya çalışır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre Sistem 1'in temel özelliği hangisidir?",
+   "secenekler": [
+    "Yavaş, düzenli ve her zaman adım adım ilerleyerek çalışması",
+    "Otomatik, hızlı ve gönüllü kontrol hissi olmadan çalışması",
+    "Yalnızca uzmanlık gerektiren durumlarda devreye girmesi",
+    "İnançları ve bilinçli seçimleri doğrudan yapması"
+   ],
+   "aciklama": "Sistem 1 otomatik ve hızlı çalışır; çok az çaba gerektirir ve gönüllü kontrol hissi vermez."
+  },
+  {
+   "soru": "Kahneman Sistem 1 ve Sistem 2 terimlerini kimden aldığını söyler?",
+   "secenekler": [
+    "Amos Tversky ve Shane Frederick",
+    "Christopher Chabris ve Daniel Simons",
+    "Herbert Simon ve Gary Klein",
+    "Keith Stanovich ve Richard West"
+   ],
+   "aciklama": "Terimler ilk olarak psikologlar Keith Stanovich ve Richard West tarafından önerildi."
+  },
+  {
+   "soru": "17 × 24 problemiyle uğraşırken bedende ne olur?",
+   "secenekler": [
+    "Nabız yavaşlar ve kaslar gevşer",
+    "Göz bebekleri küçülür, kan basıncı ve nabız belirgin şekilde düşer",
+    "Kaslar gerilir, nabız artar, göz bebekleri büyür",
+    "Bedende ölçülebilir hiçbir değişiklik olmaz"
+   ],
+   "aciklama": "Zihinsel çaba bedeni de etkiler: kas gerginliği, artan nabız ve kan basıncı, büyüyen göz bebekleri. İş bitince göz bebekleri normale döner."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi kitapta Sistem 1'in faaliyetleri arasında sayılır?",
+   "secenekler": [
+    "Bir sesteki düşmanlığı sezmek",
+    "Vergi beyannamesi doldurmak",
+    "İki çamaşır makinesini karşılaştırmak",
+    "Bir sayfadaki “a” harflerini saymak"
+   ],
+   "aciklama": "Bir sesteki düşmanlığı sezmek otomatiktir. Diğer üçü kitapta Sistem 2 örnekleri olarak geçer."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi kitapta Sistem 2 örneği olarak verilir?",
+   "secenekler": [
+    "“Ekmek ve…” ifadesini tamamlamak",
+    "Ani bir sesin kaynağına yönelmek",
+    "Yol kenarındaki büyük reklam panolarındaki kelimeleri okumak",
+    "Doğalından hızlı yürümeyi sürdürmek"
+   ],
+   "aciklama": "Doğal olandan hızlı yürümeyi sürdürmek dikkat ve çaba ister; diğerleri Sistem 1'in otomatik işlemleridir."
+  },
+  {
+   "soru": "Satrançta güçlü bir hamle bulmak hangi koşulda Sistem 1 faaliyetidir?",
+   "secenekler": [
+    "Her zaman, herkes için",
+    "Kişi bir satranç ustasıysa",
+    "Oyun zaman baskısı altındaysa",
+    "Hamle önceden ezberlenmişse"
+   ],
+   "aciklama": "Kitap bunu “satranç ustasıysan” kaydıyla Sistem 1 listesine koyar; bazı beceriler yalnızca uzmanlarda otomatikleşir."
+  },
+  {
+   "soru": "Görünmez goril deneyinde izleyicilerden istenen görev neydi?",
+   "secenekler": [
+    "Siyah tişörtlü takımın yaptığı pasları tek tek saymak",
+    "Topun kaç kez yere değdiğini saymak",
+    "Beyazların paslarını sayıp siyahları yok saymak",
+    "Sahadaki oyuncu sayısını tahmin etmek"
+   ],
+   "aciklama": "İzleyiciler beyaz tişörtlü takımın paslarını sayacak ve siyah takımı görmezden gelecekti; körlüğe yol açan bu görevdi."
+  },
+  {
+   "soru": "Görünmez goril videosunu izleyenlerin yaklaşık ne kadarı olağandışı bir şey fark etmez?",
+   "secenekler": [
+    "Yaklaşık onda biri",
+    "Yaklaşık yarısı",
+    "Neredeyse tamamı",
+    "Yaklaşık dörtte biri"
+   ],
+   "aciklama": "Binlerce izleyicinin yaklaşık yarısı 9 saniye görünen gorili fark etmez."
+  },
+  {
+   "soru": "Yazara göre goril deneyi hangi iki gerçeği gösterir?",
+   "secenekler": [
+    "Dikkat sınırsızdır ve görme kusursuzdur",
+    "Sistem 1 kapatılabilir ve Sistem 2 hiç yorulmaz",
+    "Hafıza güvenilmezdir ve güçlü duygular algıyı sistematik olarak bozar",
+    "Apaçık olana kör olabiliriz ve körlüğümüze de körüzdür"
+   ],
+   "aciklama": "Gorili görmeyenler onun orada olmadığından emindir: Hem apaçık olana hem de bu körlüğe körüzdür."
+  },
+  {
+   "soru": "Kitaba göre aşağıdakilerden hangisi Sistem 2'yi harekete geçirmez?",
+   "secenekler": [
+    "Sistem 1'in cevap veremediği bir soru",
+    "Dünya modelini ihlal eden şaşırtıcı bir olay",
+    "Boş bir yolda alışılmış rotada araba sürmek",
+    "Yapılmak üzere olan bir hatanın fark edilmesi"
+   ],
+   "aciklama": "Boş yolda rutin sürüş Sistem 1'e bırakılır. Cevapsız sorular, sürprizler ve olası hatalar Sistem 2'yi devreye sokar."
+  },
+  {
+   "soru": "Şekil 2'deki büyük/küçük harf görevinde hangi sütun insanları yavaşlatır?",
+   "secenekler": [
+    "Sağ sütun, çünkü kelimeler “upper/lower” der",
+    "Sol sütun, çünkü kelimeler farklı konumlarda durur",
+    "İki sütun da eşit hızda okunur",
+    "Sol sütun, çünkü oradaki kelimeler “left/right” anlamı taşır"
+   ],
+   "aciklama": "Büyük/küçük harf söylenirken sağ sütundaki “upper/lower” kelimeleri, ayarlandığın cevaplarla çakışır ve seni yavaşlatır."
+  },
+  {
+   "soru": "Müller-Lyer yanılsamasında çizgileri ölçtükten sonra ne olur?",
+   "secenekler": [
+    "Çizgiler bir süre sonra artık eşit görünmeye başlar",
+    "Eşit olduklarını bilirsin ama alttakini hâlâ uzun görürsün",
+    "Yanılsama bir süre için tamamen kaybolur",
+    "Bu kez üstteki çizgi daha uzun görünmeye başlar"
+   ],
+   "aciklama": "Sistem 2 yeni bir inanç edinir ama Sistem 1'in algısı değişmez; çizgileri eşit görmeye karar veremezsin."
+  },
+  {
+   "soru": "Psikoterapi hocasının uyarısında öğrencilere öğretilen asıl şey neydi?",
+   "secenekler": [
+    "Bütün hastalara karşı duygularından her zaman şüphe etmek",
+    "Hastaya duyulan sempatiyi bastırmayı öğrenmek",
+    "Önceki terapistlerin hatalarını araştırmak",
+    "Belirli örüntüdeki güçlü çekimi uyarı saymak"
+   ],
+   "aciklama": "Sempati Sistem 1'den gelir ve kontrol edilemez; öğretilen, tekrarlanan başarısız tedavi öyküsü olan hastaya duyulan güçlü çekimi bir uyarı işareti olarak tanımaktı."
+  },
+  {
+   "soru": "Kahneman'a göre bilişsel yanılsamalarla başa çıkmanın en iyi yolu nedir?",
+   "secenekler": [
+    "Her düşünceyi gün boyu sürekli ve sistemli olarak sorgulamak",
+    "Sistem 1'i tamamen devre dışı bırakmayı öğrenmek",
+    "Hataya açık durumları tanıyıp yüksek riskte daha çok çabalamak",
+    "Rutin kararların hepsini bilinçli olarak Sistem 2'ye devretmek"
+   ],
+   "aciklama": "Sürekli tetikte olmak imkânsız ve yorucudur; Sistem 2 rutin işler için fazla yavaştır. En iyisi bir uzlaşmadır."
+  },
+  {
+   "soru": "Yazar “Sistem 2 çarpımları hesaplar” cümlesini nasıl savunur?",
+   "secenekler": [
+    "Cümle açıklama değil, bilinen özelliklerin kısa tarifidir",
+    "Beynin çarpma işlemini yapan belirli bölgesi gerçekten Sistem 2'dir",
+    "Uşak örneği gibi, cümle olayın nedenini tam olarak açıklar",
+    "Cümle yalnızca okurun dikkatini çekmek için abartılmıştır"
+   ],
+   "aciklama": "Bu cümle, zihinden aritmetiğin gönüllü, çabalı, sola dönerken yapılmaması gereken ve büyüyen göz bebekleriyle ilişkili bir faaliyet olduğunu söylemenin kısaltmasıdır."
+  },
+  {
+   "soru": "Neden “otomatik sistem” yerine “Sistem 1” deniyor?",
+   "secenekler": [
+    "Bilimsel literatürde başka terim olmadığı için",
+    "Kısa olduğu ve çalışan bellekte az yer kapladığı için",
+    "Sistem 1 gerçekten beyinde evrimsel olarak ilk gelişen bölge olduğu için",
+    "Sistem 1 her zaman Sistem 2'den önce çalıştığı için"
+   ],
+   "aciklama": "Uzun terimler çalışan bellekte daha çok yer kaplar ve bu, düşünme yeteneğini azaltır. Adlar Bob ve Joe gibi lakaplardır."
+  },
+  {
+   "soru": "Kitaba göre doğuştan gelen, diğer hayvanlarla paylaştığımız becerilerden biri hangisidir?",
+   "secenekler": [
+    "Okumak",
+    "Fransa'nın başkentini bilmek",
+    "Sosyal incelikleri anlamak",
+    "Örümceklerden korkmak"
+   ],
+   "aciklama": "Etrafı algılamaya, nesneleri tanımaya, dikkati yöneltmeye, kayıplardan kaçınmaya ve örümceklerden korkmaya hazır doğarız. Okuma ve çağrışımlar pratikle öğrenilir."
+  },
+  {
+   "soru": "Sürücü dar yolda kamyonu sollarken yolcuların susması neyi gösterir?",
+   "secenekler": [
+    "Yolcuların kendilerinin de o an çok korktuğunu",
+    "Dikkatin sınırlı olduğunun bilindiğini",
+    "Sürücünün Sistem 1'inin kapandığını",
+    "Konuşmanın sürüşü hiç etkilemediğini"
+   ],
+   "aciklama": "Yolcular sürücünün dikkatini dağıtmamak gerektiğini ve onun o an geçici olarak “sağır” olduğunu sezer; sosyal davranış dikkatin sınırına göre ayarlanır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sistem 1",
+   "arka": "Otomatik ve hızlı çalışır; çok az ya da hiç çaba gerektirmez, gönüllü kontrol hissi vermez."
+  },
+  {
+   "on": "Sistem 2",
+   "arka": "Dikkati çabalı zihinsel faaliyetlere ayırır; irade, seçim ve konsantrasyon deneyimiyle ilişkilidir."
+  },
+  {
+   "on": "Kitabın kahramanı kim?",
+   "arka": "Sistem 1. Sistem 2 kendini kahraman sanır ama inanç ve seçimlerinin kaynağı çoğu zaman Sistem 1'in izlenimleridir."
+  },
+  {
+   "on": "17 × 24",
+   "arka": "Yavaş düşünmenin prototipi; cevap 408. Hesap sırasında göz bebekleri büyür, nabız ve kan basıncı artar."
+  },
+  {
+   "on": "Öfkeli kadın fotoğrafı",
+   "arka": "Hızlı düşünme örneği: Öfkeyi ve kadının birazdan sert sözler söyleyeceğini otomatik ve zahmetsizce sezersin."
+  },
+  {
+   "on": "Dikkat bütçesi",
+   "arka": "Sınırlı bir dikkat bütçen vardır; çabalı faaliyetler birbiriyle çakışır, bütçeyi aşınca başarısız olursun."
+  },
+  {
+   "on": "Görünmez goril",
+   "arka": "Beyaz takımın paslarını sayan izleyicilerin yaklaşık yarısı 9 saniye görünen gorili fark etmez."
+  },
+  {
+   "on": "Körlüğümüze körüz",
+   "arka": "Gorili görmeyenler onun orada olmadığından emindir; apaçık olanı kaçırdığımızı da fark etmeyiz."
+  },
+  {
+   "on": "Sistem 2'yi ne harekete geçirir?",
+   "arka": "Sistem 1'in cevap veremediği soru, dünya modelini ihlal eden sürpriz ve yapılmak üzere olan bir hata."
+  },
+  {
+   "on": "Sistem 1'in kapatılamaması",
+   "arka": "Bildiğin dilde bir kelime görürsen, dikkatin tamamen başka yerde değilse onu okursun."
+  },
+  {
+   "on": "Şekil 2 (çatışma deneyi)",
+   "arka": "Kelimenin anlamı istenen cevapla çakışınca yavaşlarsın: niyet edilen görev ile otomatik tepki arasında çatışma."
+  },
+  {
+   "on": "Öz denetim",
+   "arka": "Sistem 1'in dürtülerini aşmak; Sistem 2'nin görevidir (birine “cehenneme git” dememek)."
+  },
+  {
+   "on": "Müller-Lyer yanılsaması",
+   "arka": "Uçlarına oklar eklenmiş eşit iki çizgi farklı uzunlukta görünür; ölçtükten sonra bile algı değişmez."
+  },
+  {
+   "on": "Bilişsel yanılsama",
+   "arka": "Düşüncenin yanılsaması; örnek: tekrarlanan başarısız tedavi öyküsü olan hastaya duyulan güçlü çekim (psikopatik cazibe)."
+  },
+  {
+   "on": "Faydalı kurgu",
+   "arka": "Sistem 1 ve 2 gerçek sistemler değil, beynin onlara ait bir bölgesi yok; ajan hikâyeleri zihin için daha anlaşılır olduğu için kullanılır."
+  },
+  {
+   "on": "Uşak cümlesi",
+   "arka": "“Uşak bozuk paraları çalıyor” gibi ajan cümleleri kolay anlaşılır ve hatırlanır; yazar sistem dilini bu yüzden seçer."
+  },
+  {
+   "on": "Söz: “Bir izlenimi vardı, ama izlenimlerinin bazıları yanılsamadır.”",
+   "arka": "İzlenim (Sistem 1) ile doğru inanç farklı olabilir; Müller-Lyer dersinin gündelik kullanımı."
+  },
+  {
+   "on": "Söz: “Saf bir Sistem 1 tepkisiydi. Tehdidi tanımadan önce ona tepki verdi.”",
+   "arka": "Otomatik tepkiler bilinçli fark etmeden önce gelebilir; Sistem 1 acil durumlarda hızla devreye girer."
+  },
+  {
+   "on": "Söz: “Bu senin Sistem 1'in konuşuyor. Yavaşla ve kontrolü Sistem 2'ye bırak.”",
+   "arka": "Riskli bir anda ilk izlenimi durdurup bilinçli değerlendirmeye geçme çağrısı."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu fotoğrafa baktığında Sistem 1 sana kendiliğinden ne söyler?",
+   "secenekler": [
+    "Kadının sakin ve dikkatli biri olduğunu",
+    "Öfkeli olduğunu ve sert bir şey söyleyeceğini",
+    "Kadının çok şaşırdığını ve birazdan kahkaha atacağını",
+    "Kadının yorgun olduğunu ve uyumak istediğini"
+   ],
+   "aciklama": "Kahneman'a göre saçların koyu olduğunu gördüğün hızla kadının öfkeli olduğunu bilir, birazdan yüksek sesle kırıcı sözler söyleyeceğini sezersin. Bu, hızlı düşünmenin örneğidir."
+  },
+  {
+   "soru": "Her kelimenin büyük harfle mi küçük harfle mi yazıldığını söylemen gerekiyor. Hangi sütun seni yavaşlatır?",
+   "secenekler": [
+    "Soldaki sütun",
+    "Sağdaki sütun",
+    "İki sütun da aynı",
+    "Yalnızca en alttaki satırlar"
+   ],
+   "aciklama": "Sağ sütundaki kelimeler “upper/lower” anlamındadır ve büyük/küçük harf cevabı için ayarlandığın kelimelerle çakışır; rakip tepkiyi bastırmak seni yavaşlatır."
+  },
+  {
+   "soru": "Bu kez her kelimenin ortanın solunda mı sağında mı durduğunu söylüyorsun. Hangi sütun daha zordur?",
+   "secenekler": [
+    "Sağdaki sütun",
+    "İki sütun da eşit zorlukta",
+    "Soldaki sütun",
+    "Yalnızca büyük harfli kelimeler"
+   ],
+   "aciklama": "Sol sütundaki kelimeler “left/right” anlamı taşır; konumu söylerken kelimenin anlamı cevapla çakışır. Bu görevde sağ sütun çok daha kolaydır."
+  },
+  {
+   "soru": "Bu şekildeki iki yatay çizginin uzunluğu hakkında doğru olan hangisi?",
+   "secenekler": [
+    "Alttaki çizgi belirgin biçimde daha uzundur",
+    "Üstteki çizgi biraz daha uzundur",
+    "İki yatay çizgi tamamen aynı uzunluktadır",
+    "Uzunluk bakış açısına göre değişir"
+   ],
+   "aciklama": "Bu Müller-Lyer yanılsamasıdır: Cetvelle ölçülünce çizgiler eşittir. Bunu bilsen bile Sistem 1 alttakini daha uzun görmeye devam eder."
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "id": "dk61",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Bernoulli'nin Hataları",
+ "alt": "Servetin değil, servetteki değişimin hissettirdiği şey",
+ "ozet": "Kahneman ve Tversky'nin riskli seçimler üzerine çalışmaya nasıl başladığını, beklenti değeri ile beklenen fayda arasındaki farkı ve Bernoulli'nin üç yüz yıl ayakta kalan fayda teorisini anlatıyor. Bölümün asıl dersi şu: Bernoulli referans noktasını hesaba katmadı ve bu kusur, “teorinin yol açtığı körlük” yüzünden yüzyıllarca fark edilmedi.",
+ "dersler": [
+  {
+   "baslik": "Ekonlar ve İnsanlar (Econs and Humans)",
+   "metin": "Hikâye 1970'lerin başında, Amos Tversky'nin Kahneman'a İsviçreli ekonomist Bruno Frey'in bir makalesini vermesiyle başlıyor. Makalenin ilk cümlesi iktisat teorisindeki insanı özetliyordu: rasyonel, bencil ve zevkleri değişmeyen bir ajan. Bir psikolog için bunun tam tersi apaçıktı; insanlar ne tam rasyonel ne tamamen bencildir, zevkleri de sabit olmaktan çok uzaktır. Davranışsal iktisatçı Richard Thaler bu iki farklı “türe” Ekonlar (Econs) ve İnsanlar (Humans) adını verdi. İnsanların bir Sistem 1'i vardır; dünyaya o an elde olan bilgiyle bakarlar (WYSIATI: ne görüyorsan o var), bu yüzden Ekonlar kadar tutarlı olamazlar. Bazen cömerttirler, ait oldukları gruba katkı yapmaya isteklidirler ve gelecek yıl, hatta yarın neyi seveceklerini çoğu zaman bilmezler. Kahneman, disiplinler arası bu sohbetin kariyerini belirleyeceğini o gün tahmin etmediğini söylüyor.",
+   "noktalar": [
+    "Frey: iktisadın ajanı rasyonel, bencil, zevkleri sabit",
+    "Thaler'in ayrımı: Ekonlar (Econs) ve İnsanlar (Humans)",
+    "İnsanların Sistem 1'i ve WYSIATI'si var",
+    "İnsanlar gelecekte neyi seveceklerini çoğu zaman bilmez"
+   ]
+  },
+  {
+   "baslik": "Basit kumarlar: karar biliminin meyve sineği",
+   "metin": "Tversky ve Kahneman'ın sorusu netti: İnsanların basit kumarlar arasında ve kumarla kesin sonuç arasında yaptığı seçimleri hangi kurallar yönetir? “%40 ihtimalle 300 dolar kazan” gibi basit kumarlar, karar araştırmacıları için genetikçilerin meyve sineği gibidir; daha karmaşık kararların önemli özelliklerini taşıyan sade bir modeldir. Kumarlar, seçimlerin sonuçlarının hiçbir zaman kesin olmadığını temsil eder. Kesin görünen kararlar bile belirsizdir: bir daire satın alırken onu ileride kaça satabileceğinizi ya da komşunun oğlunun yakında tuba çalmaya başlayacağını bilemezsiniz. Kahneman bir de esprili bir gerekçe ekliyor: karar teorisyenleri basit kumarları en çok, öteki karar teorisyenleri de öyle yaptığı için inceler.",
+   "noktalar": [
+    "Araştırma sorusu: kumarlar ve kesin sonuçlar arası seçimin kuralları",
+    "Basit kumar = karar biliminin meyve sineği",
+    "Her önemli seçim belirsizlik taşır",
+    "Daire örneği: satış fiyatı ve tuba çalan komşu öngörülemez"
+   ]
+  },
+  {
+   "baslik": "Beklenen fayda teorisi (expected utility theory)",
+   "metin": "Alanın hâkim teorisi beklenen fayda teorisiydi; rasyonel ajan modelinin temeli ve Kahneman'a göre bugün bile sosyal bilimlerin en önemli teorisi. Bu teori bir psikoloji modeli olarak tasarlanmamıştı; rasyonelliğin temel kurallarına (aksiyomlara) dayanan bir seçim mantığıydı. Örnek bir aksiyom: elmayı muza tercih ediyorsanız, %10 ihtimalle elma kazanmayı da %10 ihtimalle muz kazanmaya tercih edersiniz. Matematikçi John von Neumann ile ekonomist Oskar Morgenstern rasyonel seçim teorisini birkaç aksiyomdan türetmişti. İktisatçılar teoriyi çift rolle benimsedi: kararların nasıl verilmesi gerektiğini söyleyen bir mantık ve Ekonların nasıl seçtiğinin tarifi olarak. Psikolog olan Tversky ve Kahneman ise rasyonellik hakkında hiçbir varsayım yapmadan İnsanların gerçekte nasıl seçtiğini anlamak istedi.",
+   "noktalar": [
+    "Teori bir seçim mantığıdır, psikoloji modeli değildir",
+    "Elma–muz aksiyomu: tercih, olasılık eklenince de korunur",
+    "von Neumann ve Morgenstern teoriyi aksiyomlardan türetti",
+    "Çift rol: nasıl seçilmeli (normatif) + Ekonlar nasıl seçer (betimsel)"
+   ]
+  },
+  {
+   "baslik": "Kendi sezgileriyle deney yapmak: 100 dolarlık yazı-tura",
+   "metin": "İkili, Kudüs sokaklarında uzun yürüyüşlerde basit karar problemleri uydurup kendilerine “ben ne seçerdim?” diye sordu. Örneğin: A) Yazı-tura at; yazı gelirse 100 dolar kazan, tura gelirse hiçbir şey; B) Kesin 46 dolar al. İkisi de kesin 46 doları seçerdi ve muhtemelen siz de öyle yaparsınız. Amaçları en rasyonel ya da en kârlı seçeneği bulmak değil, ilk anda cazip gelen sezgisel seçimi yakalamaktı. İkisi bir seçimde güvenle anlaştığında çoğu insanın da aynı tercihi yapacağına inandılar; bu inanç sonradan neredeyse her zaman doğru çıktı. Hem deneyci hem denek rolünü oynamak hızlı ilerlemelerini sağladı; tahminlerini elbette sonradan sistematik olarak doğruladılar.",
+   "noktalar": [
+    "Yazı-tura 100 dolar mı, kesin 46 dolar mı? İkisi de kesini seçti",
+    "Aranan: rasyonel değil, ilk anda cazip gelen seçim",
+    "Ortak sezgileri çoğu insanın tercihini doğru tahmin etti",
+    "Hem deneyci hem denek olmak hız kazandırdı"
+   ]
+  },
+  {
+   "baslik": "Beklenti teorisinin doğuşu (prospect theory)",
+   "metin": "Kumarlar üzerine çalışmaya başladıktan beş yıl sonra “Prospect Theory: An Analysis of Decision under Risk” makalesini bitirdiler. Teori fayda teorisine yakından benziyordu ama temel noktalarda ondan ayrılıyordu: tamamen betimseldi ve amacı, kumar seçimlerinde rasyonellik aksiyomlarının sistematik ihlallerini belgeleyip açıklamaktı. Makaleyi iktisat ve karar teorisinin önemli dergisi Econometrica'ya gönderdiler; Kahneman'a göre aynı makale bir psikoloji dergisinde çıksaydı iktisada etkisi muhtemelen az olurdu. Dergi seçimi iktisadı etkileme niyetiyle değil, karar konusundaki en iyi makaleler orada yayımlandığı için yapılmıştı; Kahneman bunu da şansa bağlıyor. Beklenti teorisi ikilinin en önemli çalışması oldu ve sosyal bilimlerde en çok atıf alanlar arasına girdi. İki yıl sonra Science'ta çerçeveleme etkilerini (framing effects) yayımladılar: bir seçim probleminin önemsiz ifade farklarının tercihlerde yarattığı büyük değişimler. İlk beş yılda riskli seçimler hakkında bir düzine olgu belirlemişler, sonra beklenen fayda teorisini bunları açıklamaya yetecek kadar değiştirmişlerdi.",
+   "noktalar": [
+    "Makale beş yıllık çalışmanın ürünü, Econometrica'da yayımlandı",
+    "Beklenti teorisi tamamen betimseldir",
+    "Hedef: aksiyom ihlallerini belgelemek ve açıklamak",
+    "İki yıl sonra Science'ta çerçeveleme etkileri",
+    "Bir düzine olgu → teoriyi yetecek kadar değiştirmek"
+   ]
+  },
+  {
+   "baslik": "Psikofizik ve Fechner yasası",
+   "metin": "Yaklaşımları, Alman psikolog ve mistik Gustav Fechner'in (1801–1887) kurduğu psikofizik alanının ruhunu taşıyordu. Bir yanda değişebilen fiziksel bir nicelik vardır: ışığın enerjisi, sesin frekansı ya da bir para miktarı. Öbür yanda öznel bir deneyim: parlaklık, perde ya da değer. Fechner zihindeki öznel nicelikle dünyadaki nesnel niceliği bağlayan yasaları aradı ve pek çok boyutta bu ilişkinin logaritmik olduğunu öne sürdü. Bu, uyaranı belli bir çarpanla (ör. 1,5 ya da 10 katı) artırmanın psikolojik ölçekte hep aynı artışı yaratması demektir. Ses enerjisini 10'dan 100 birime çıkarmak algılanan yoğunluğu 4 birim artırıyorsa, 100'den 1.000'e çıkarmak da yine 4 birim artırır.",
+   "noktalar": [
+    "Psikofizik: fiziksel nicelik ile öznel deneyim arasındaki yasa",
+    "Fechner'e göre ilişki çoğu boyutta logaritmik",
+    "Aynı çarpanla artış = aynı psikolojik artış",
+    "10→100 ve 100→1.000: ikisi de +4 birim"
+   ]
+  },
+  {
+   "baslik": "Bernoulli: servetin faydası logaritmiktir",
+   "metin": "Fechner'in de bildiği gibi, bu tür bir fonksiyonu arayan ilk kişi o değildi; ondan yaklaşık yüz yıl önce Bernoulli paranın psikolojik değerini (faydasını) gerçek miktarla ilişkilendirmişti. Bernoulli'ye göre 100 düka altını olan birine verilen 10 dukalık hediye, 200 dukası olan birine verilen 20 dukalık hediyeyle aynı faydayı sağlar. Gelir değişimlerinden zaten yüzdeyle söz ederiz: “%30 zam aldı” deriz, çünkü %30'luk zam zengin ve yoksulda benzer bir psikolojik tepki uyandırır, 100 dolarlık artış ise uyandırmaz. Fechner yasasında olduğu gibi servet değişimine verilen tepki başlangıç servetiyle ters orantılıdır; bu da faydanın servetin logaritmik bir fonksiyonu olduğu sonucuna götürür. Bu doğruysa 100.000 dolar ile 1 milyon arasındaki psikolojik mesafe, 10 milyon ile 100 milyon arasındakiyle aynıdır.",
+   "noktalar": [
+    "100 dukaya 10 duka = 200 dukaya 20 duka",
+    "Zamları yüzdeyle konuşmamız bu sezgiden gelir",
+    "Tepki, başlangıç servetiyle ters orantılı",
+    "100 bin → 1 milyon ile 10 milyon → 100 milyon aynı mesafe"
+   ]
+  },
+  {
+   "baslik": "Beklenen değer ve beklenen fayda; Tablo 3",
+   "metin": "Bernoulli'den önce matematikçiler kumarları beklenen değerle (expected value) ölçerdi: her sonucun olasılığıyla ağırlıklandırıldığı ortalama. %80 ihtimalle 100 dolar, %20 ihtimalle 10 dolar kazandıran kumarın beklenen değeri 82 dolardır (0,8 × 100 + 0,2 × 10). Yine de neredeyse herkes bu kumar yerine kesin 80 doları seçer. Bernoulli insanların riskten hoşlanmadığını, riskten kaçınan birinin beklenen değerden daha az olan kesin bir tutarı bile seçerek belirsizlikten kurtulmak için bir prim ödediğini gördü. Çözümü şuydu: seçimler dolar değerine değil sonuçların faydasına dayanır; kumarın değeri de faydaların olasılıkla ağırlıklı ortalamasıdır. Tablo 3'teki fayda fonksiyonunda 1 milyona 1 milyon eklemek 20 fayda puanı getirir, 9 milyona 1 milyon eklemek yalnızca 4 puan. Eşit ihtimalle 1 ya da 7 milyon veren kumarın faydası (10 + 84)/2 = 47'dir, kesin 4 milyonun faydası 60; beklenen değerleri aynı (4 milyon) olsa da kişi kesini seçer. Bernoulli'nin içgörüsü: servetin azalan marjinal faydası riskten kaçınmayı açıklar.",
+   "noktalar": [
+    "Beklenen değer: sonuçların olasılıkla ağırlıklı ortalaması",
+    "%80×100 + %20×10 = 82 dolar; çoğu kişi yine de kesin 80'i seçer",
+    "Riskten kaçınan kişi belirsizlikten kaçmak için prim öder",
+    "1 veya 7 milyon kumarı: fayda 47; kesin 4 milyon: fayda 60",
+    "Azalan marjinal fayda → riskten kaçınma"
+   ]
+  },
+  {
+   "baslik": "Sigorta, baharat gemileri ve St. Petersburg paradoksu",
+   "metin": "Bernoulli “ahlaki beklenti” (moral expectation) dediği beklenen fayda kavramını, Amsterdam'dan St. Petersburg'a baharat gönderen bir tüccarın sigortaya ne kadar ödeyeceğini hesaplamakta kullandı; o mevsimde yola çıkan yüz gemiden genellikle beşi kayboluyordu. Fonksiyonu yoksulların neden sigorta aldığını ve zenginlerin neden sigorta sattığını açıklıyordu. Tabloya göre 1 milyon kaybetmek, 10 milyonu olana 4 fayda puanı (100'den 96'ya), 3 milyonla başlayana ise 18 puan (48'den 30'a) kaybettirir. Daha yoksul olan riski zengine devretmek için memnuniyetle prim öder; sigorta tam olarak budur. Bernoulli ayrıca, beklenen değeri (duka cinsinden) sonsuz olan bir kumar için insanların yalnızca birkaç duka ödemeye razı olduğu ünlü “St. Petersburg paradoksu”na da çözüm getirdi. Servet tercihleri üzerinden risk tutumlarını açıklayan analizi, yaklaşık 300 yıl sonra bile iktisatta geçerliliğini koruyor.",
+   "noktalar": [
+    "Ahlaki beklenti (moral expectation) = beklenen fayda",
+    "Yüz gemiden beşi kaybolur: sigorta primi hesabı",
+    "1 milyon kayıp: 10 milyonluya −4, 3 milyonluya −18 puan",
+    "Yoksul riski zengine devreder = sigorta",
+    "St. Petersburg paradoksu: sonsuz beklenen değere birkaç duka"
+   ]
+  },
+  {
+   "baslik": "Jack ve Jill: referans noktasını unutan teori",
+   "metin": "Kahneman'a göre bir teorinin hataları açıkça söylediklerinde değil, görmezden geldiği ya da örtük varsaydığı şeylerde saklanır. Bugün Jack'in de Jill'in de 5 milyonu var; dün Jack'in 1 milyonu, Jill'in 9 milyonu vardı. Bernoulli'nin teorisine göre servetleri aynı olduğu için eşit derecede mutlu olmalılar; oysa Jack'in sevinçli, Jill'in umutsuz olduğunu anlamak için psikoloji diploması gerekmez. Jack bugün yalnızca 2 milyona sahip olsa bile 5 milyonlu Jill'den çok daha mutlu olurdu. Mutluluğu belirleyen, referans noktalarına göre servetteki yakın tarihli değişimdir (Jack için 1, Jill için 9 milyon). Bu referans bağımlılığı algının her yerindedir: aynı ses fısıltıdan sonra çok yüksek, kükremeden sonra çok kısık gelir; gri bir lekenin koyu mu açık mı görüneceği zemine bağlıdır.",
+   "noktalar": [
+    "Teorinin hatası çoğu zaman örtük varsayımlarında saklanır",
+    "Aynı servet, farklı geçmiş → farklı mutluluk",
+    "Mutluluğu servetteki değişim belirler",
+    "Referans bağımlılığı: fısıltı/kükreme sonrası ses, zemindeki gri leke"
+   ]
+  },
+  {
+   "baslik": "Anthony ve Betty: kazanç çerçevesi, kayıp çerçevesi",
+   "metin": "Anthony'nin şu anki serveti 1 milyon, Betty'ninki 4 milyon. İkisine de aynı seçim sunuluyor: eşit ihtimalle 1 milyon ya da 4 milyon sahibi olacağın bir kumar veya kesin 2 milyon. Bernoulli'ye göre ikisi aynı seçimle karşı karşıyadır (kumarın beklenen serveti 2,5 milyon, kesin seçenek 2 milyon) ve aynı şeyi seçmeleri gerekir. Ama Anthony için kesin seçenek servetini ikiye katlamak demektir; kumar ise ya dört katına çıkmak ya da hiçbir şey kazanmamak. Betty için kesin seçenek servetinin yarısını kaybetmektir; kumar ise ya dörtte üçünü kaybetmek ya da hiçbir şey kaybetmemek. Anthony kazançları, Betty kayıpları düşünür; Betty, çok kötü seçeneklerle karşılaşan herkes gibi büyük ihtimalle kumarı seçer. Bernoulli'nin modeli Anthony'nin riskten kaçınmasını açıklayabilir ama Betty'nin risk arayışını açıklayamaz; oysa bu davranış bütün seçenekleri kötü olan girişimcilerde ve generallerde sık görülür.",
+   "noktalar": [
+    "Aynı olası servet durumları, bambaşka psikolojik sonuçlar",
+    "Anthony için kesin 2 milyon = servetini ikiye katlamak",
+    "Betty için kesin 2 milyon = servetinin yarısını kaybetmek",
+    "Seçenekler kötüyse insan risk arar (girişimciler, generaller)",
+    "Bernoulli modeli risk arayışını açıklayamaz"
+   ]
+  },
+  {
+   "baslik": "Teorinin yol açtığı körlük (theory-induced blindness)",
+   "metin": "Bu karşı örnekler apaçık olduğu hâlde Bernoulli onları geliştirmedi, ne çağdaşları ne de sonraki akademisyenler itiraz etti. Kahneman bu gizemi kendisinde de sık gördüğü bir zaafla açıklıyor: teorinin yol açtığı körlük. Bir teoriyi kabul edip düşünme aracı olarak kullanmaya başladığınızda kusurlarını fark etmek olağanüstü zorlaşır. Modele uymayan bir gözlemle karşılaşınca, kaçırdığınız mükemmel bir açıklama olduğunu varsayar, teoriye şüpheden yararlanma hakkı tanır ve onu kabul eden uzmanlar topluluğuna güvenirsiniz. Pek çok akademisyen Jack ile Jill'e benzer hikâyeleri düşünmüş ama “faydanın yalnızca bugünkü servete değil servetin geçmişine bağlı olduğunu görmezden geldiği için bu teori ciddi biçimde yanlış” diyecek noktaya gitmemiştir. Psikolog Daniel Gilbert'in dediği gibi inanmamak zahmetli bir iştir ve Sistem 2 kolay yorulur.",
+   "noktalar": [
+    "Kabul edilen teori, kusurlarını görmeyi zorlaştırır",
+    "Uymayan gözlem → “kaçırdığım bir açıklama vardır” varsayımı",
+    "Fayda bugünkü servete değil servetin geçmişine bağlı",
+    "Gilbert: inanmamak zahmetlidir, Sistem 2 çabuk yorulur"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir kararı değerlendirirken önce “benim referans noktam ne?” diye sor; aynı sonuç farklı referansla bambaşka hissettirir.",
+  "Bir teklif karşısında kesin olanı seçme dürtüsü hissediyorsan beklenen değeri de hesapla; ödediğin “belirsizlik primini” görünür kıl.",
+  "İki aday aynı maaşı kabul etse bile memnuniyetleri farklı olur; mevcut maaşlarını (referans noktalarını) bilmeden tatmin tahmini yapma.",
+  "Geçmiş bir primle mutlu olan çalışan, maaşı arttıktan sonra aynı hazzı daha büyük bir primle yaşar; ödüllendirmeyi referansa göre ayarla.",
+  "Bütün seçenekleri kötü olan bir tarafın (dava, pazarlık, kriz) risk alma eğiliminde olacağını öngör; bu kişiler çoğu zaman kumarı seçer.",
+  "Kazanacak bir şeyi olan taraf genellikle uzlaşmaya, yalnızca kaybedebilecek olan taraf mahkemeye ya da riske yatkındır; müzakere stratejini buna göre kur.",
+  "Gelir artışlarını mutlak tutar yerine yüzde olarak düşün; 100 liralık artış herkes için aynı anlamı taşımaz.",
+  "Uzun süredir kullandığın bir modele uymayan bir gözlem gördüğünde hemen “bir açıklaması vardır” deme; teorinin yol açtığı körlüğü hatırla.",
+  "Sigorta alırken neden alıyor olduğunu düşün: riski, kaybı senden daha az hissedecek birine devrediyorsun.",
+  "Önemli bir seçimde kendine “ilk anda hangisi cazip geliyor?” diye sor ve ardından o sezgiyi rakamlarla sına.",
+  "Birinin mutluluğunu bugünkü durumundan tahmin etmeye çalışma; nereden geldiğini, yakın zamanda ne kazanıp ne kaybettiğini öğren.",
+  "Uzmanların hepsi bir teoriyi kabul ediyor diye ona şüpheden yararlanma hakkını sınırsız verme; inanmamak zahmetlidir ama gereklidir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Şirketin iki adaya aynı maaşı teklif etti. Biri şu an çok daha düşük bir maaş alıyor, diğeri ise teklifinizden belirgin şekilde yüksek bir maaştan geliyor. İkisi de teklifi kabul edeceğini söyledi.",
+   "soru": "Kahneman'ın bakışıyla hangi beklenti en isabetlidir?",
+   "secenekler": [
+    "İkisi de aynı maaşı aldığı için eşit derecede memnun olur",
+    "Yüksek maaştan gelen aday işi daha çok sahiplenir ve daha memnun olur",
+    "Referansları farklı olduğundan memnuniyetleri de farklı olur",
+    "Memnuniyet yalnızca maaşın piyasa ortalamasına göre konumuna bağlıdır"
+   ],
+   "aciklama": "Bölüm sonundaki örnekte olduğu gibi aynı maaş, referans noktası yüksek olan aday için bir kayıp, düşük olan için kazançtır. Bernoulli'nin hatası da tam olarak referans noktasını yok saymaktı."
+  },
+  {
+   "durum": "Bir çalışan üç yıl önce 20.000 dolarlık primle çok mutlu olmuştu. O zamandan beri maaşı %20 arttı. Yönetici bu yıl da aynı primi vermeyi düşünüyor.",
+   "soru": "Bölümdeki fikirlere göre aynı prim aynı faydayı sağlar mı?",
+   "secenekler": [
+    "Evet, prim tutarı aynı kaldığı için hissedilen fayda da tamamen aynı kalır",
+    "Hayır, aynı faydayı yaşaması için artık daha yüksek bir prim gerekir",
+    "Evet, çünkü maaş artışı primin algısını hiç etkilemez",
+    "Hayır, çünkü primler maaştan bağımsız olarak hep değer kaybeder"
+   ],
+   "aciklama": "Kitaptaki “Speaking of” cümlesi: maaşı %20 artan çalışanın aynı faydayı alması için daha yüksek prim gerekir. Faydayı mutlak tutar değil, referansa göre değişim belirler."
+  },
+  {
+   "durum": "Nafaka davasında kadın uzlaşmak istiyor, adam ise mahkemeye gitmeyi tercih ediyor. Kadın açısından olası sonuçların hepsi kazanç, adam açısından ise hepsi kayıp.",
+   "soru": "Bu tablo Kahneman'a göre nasıl açıklanır?",
+   "secenekler": [
+    "Yalnızca kazanabilen riskten kaçınır, seçenekleri kötü olan riski seçer",
+    "Adam daha bilgili olduğu için mahkemeye güvenir, kadın ise bilgisizdir",
+    "İki taraf da aynı servet durumlarına baktığı için aslında aynı tercihi yapmalıdır",
+    "Kadın uzlaşmayı yalnızca avukatlık masraflarından kaçmak için ister"
+   ],
+   "aciklama": "Kitabın örneği: kadın yalnızca kazanabileceği için riskten kaçınır; adamın seçenekleri hep kötüdür, bu yüzden riski göze alır. Anthony–Betty yapısının aynısıdır."
+  },
+  {
+   "durum": "Bir arkadaşın sana iki seçenek sunuyor: yazı-tura atılacak, yazı gelirse 100 dolar alacaksın, tura gelirse hiçbir şey; ya da hemen kesin 46 dolar alacaksın.",
+   "soru": "Kahneman ve Tversky'nin kendi sezgileriyle yaptığı denemeye göre çoğu kişi ne seçer?",
+   "secenekler": [
+    "Yazı-turayı, çünkü beklenen değeri 50 dolardır",
+    "Kesin 46 doları, beklenen değeri biraz düşük olsa da",
+    "İkisi arasında tamamen kayıtsız kalır ve rastgele seçer",
+    "Yazı-turayı, çünkü insanlar küçük tutarlarda risk sever"
+   ],
+   "aciklama": "İkili bu örnekte kesin seçeneği seçeceklerini fark etti; okurun da büyük ihtimalle aynısını yapacağını söylüyorlar. Beklenti değeri 50 olsa da kesin 46 dolar sezgisel olarak cazip gelir."
+  },
+  {
+   "durum": "Elinde 4 milyon var. Sana kesin 2 milyon sahibi olacağın bir seçenek ya da eşit ihtimalle 1 milyon veya 4 milyon sahibi olacağın bir kumar sunuluyor. Aynı teklif, serveti 1 milyon olan bir arkadaşına da yapılıyor.",
+   "soru": "Bölüme göre iki kişinin tercihi büyük ihtimalle nasıl olur?",
+   "secenekler": [
+    "İkisi de kesin 2 milyonu seçer, çünkü beklenen değeri daha yüksektir",
+    "İkisi de kumarı seçer, çünkü kumarın beklenen serveti daha yüksektir",
+    "Sen kesin seçeneği, arkadaşın ise kumarı seçer",
+    "Arkadaşın kesin seçeneği, sen ise büyük ihtimalle kumarı seçersin"
+   ],
+   "aciklama": "Bu, Anthony ve Betty hikâyesidir. 1 milyonlu kişi için kesin 2 milyon servetini ikiye katlar (kazanç), 4 milyonlu için yarısını kaybettirir (kayıp). Kayıp çerçevesindeki kişi riski seçmeye yatkındır."
+  },
+  {
+   "durum": "Bir ekip yıllardır kullandığı bir tahmin modeline çok güveniyor. Son çeyrekte model iki kez belirgin şekilde ıskaladı; ekip “mutlaka bizim göremediğimiz bir açıklaması vardır” diyerek konuyu kapattı.",
+   "soru": "Bu tutum bölümde hangi kavramla anlatılıyor?",
+   "secenekler": [
+    "Teorinin yol açtığı körlük",
+    "Azalan marjinal fayda ilkesi",
+    "Riskten kaçınma primi ödemek",
+    "Referans noktasına bağımlılık"
+   ],
+   "aciklama": "Teorinin yol açtığı körlük: teoriyi araç olarak kullanmaya başlayınca kusurlarını görmek zorlaşır; uymayan gözleme kaçırılmış bir açıklama atfedilir."
+  },
+  {
+   "durum": "Sana %80 ihtimalle 100 dolar, %20 ihtimalle 10 dolar veren bir kumar ya da kesin 80 dolar hediye ediliyor.",
+   "soru": "Bernoulli'nin gözlemine göre ne olur ve neden?",
+   "secenekler": [
+    "Çoğu kişi kumarı seçer, çünkü beklenen değeri 82 dolardır",
+    "Çoğu kişi kesin 80 doları seçer; sonuçlar faydaya göre değerlenir",
+    "Çoğu kişi kayıtsız kalır, çünkü iki seçeneğin değeri eşittir",
+    "Çoğu kişi kumarı seçer, çünkü en kötü sonuç bile yine de bir kazançtır"
+   ],
+   "aciklama": "Kumarın beklenen değeri 82 dolar olsa da neredeyse herkes kesin 80 doları seçer. Bernoulli bunu, insanların dolar değerine değil faydaya baktığı ve riskten kaçındığıyla açıklar."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Bruno Frey'in makalesinin ilk cümlesine göre iktisat teorisinin ajanı nasıldır?",
+   "secenekler": [
+    "Rasyonel, bencil ve zevkleri değişmeyen",
+    "Duygusal, cömert ve zevkleri sürekli değişken",
+    "Rasyonel, cömert ve geleceği bilen",
+    "Sezgisel, bencil ve riskten kaçınan"
+   ],
+   "aciklama": "Frey'in cümlesi: iktisat teorisinin ajanı rasyonel, bencildir ve zevkleri değişmez."
+  },
+  {
+   "soru": "“Ekonlar” ve “İnsanlar” ayrımını kim adlandırdı?",
+   "secenekler": [
+    "Daniel Bernoulli",
+    "Gustav Fechner",
+    "Richard Thaler",
+    "Bruno Frey"
+   ],
+   "aciklama": "Davranışsal iktisatçı Richard Thaler iki disiplinin incelediği “türlere” Econs ve Humans adını verdi."
+  },
+  {
+   "soru": "Kahneman basit kumarları karar bilimi için neye benzetiyor?",
+   "secenekler": [
+    "Fizikçilerin sarkacına",
+    "Genetikçilerin meyve sineğine",
+    "Kimyacıların turnusol kâğıdına",
+    "Astronomların teleskobuna"
+   ],
+   "aciklama": "Basit kumarlar, genetikçiler için meyve sineği ne ise karar araştırmacıları için odur: sade ama önemli özellikleri taşıyan bir model."
+  },
+  {
+   "soru": "Beklenen fayda teorisi kitaba göre aslında neydi?",
+   "secenekler": [
+    "İnsanların gerçek seçimlerini betimleyen bir psikoloji modeli",
+    "Kumarhanelerdeki davranışları gözleyerek kurulmuş bir model",
+    "Fechner'in duyum deneylerinden türetilmiş bir algı yasası",
+    "Rasyonellik aksiyomlarına dayanan bir seçim mantığı"
+   ],
+   "aciklama": "Teori bir psikoloji modeli olarak tasarlanmamıştı; aksiyomlara dayanan bir seçim mantığıydı."
+  },
+  {
+   "soru": "İktisatçılar beklenen fayda teorisini hangi çift rolle benimsedi?",
+   "secenekler": [
+    "Hem kararların nasıl verilmesi gerektiği hem Ekonların nasıl seçtiği",
+    "Hem piyasa fiyatlarını hem de faiz oranlarını isabetle tahmin etmenin aracı",
+    "Hem duyguları ölçmek hem de algı yanılsamalarını açıklamak",
+    "Hem sigorta primini hem de vergi oranlarını hesaplamak"
+   ],
+   "aciklama": "Teori hem normatif bir mantık (nasıl karar verilmeli) hem de Ekonların seçimlerinin tarifi olarak kullanıldı."
+  },
+  {
+   "soru": "Elma–muz örneği hangi tür ilkeyi gösterir?",
+   "secenekler": [
+    "Servetin azalan marjinal faydası ilkesini",
+    "Referans noktasına bağımlılık ilkesini",
+    "Olasılık eklenince tercihin korunmasını",
+    "Kayıptan kaçınma katsayısı ilkesini"
+   ],
+   "aciklama": "Elmayı muza tercih eden, %10 ihtimalle elmayı da %10 ihtimalle muza tercih eder: rasyonel seçimin bir aksiyomu."
+  },
+  {
+   "soru": "Beklenti teorisi makalesi hangi dergide yayımlandı?",
+   "secenekler": [
+    "Science",
+    "Psychological Review",
+    "American Economic Review",
+    "Econometrica"
+   ],
+   "aciklama": "Makale Econometrica'da çıktı; çerçeveleme etkileri ise iki yıl sonra Science'ta yayımlandı."
+  },
+  {
+   "soru": "Kahneman'a göre makale bir psikoloji dergisinde çıksaydı ne olurdu?",
+   "secenekler": [
+    "Psikolojide daha çok atıf alırdı",
+    "İktisada etkisi muhtemelen az olurdu",
+    "Daha hızlı yayımlanır, daha çok okunurdu",
+    "Hakemlerce büyük ihtimalle reddedilirdi"
+   ],
+   "aciklama": "Kahneman, aynı makale psikoloji dergisinde çıksaydı iktisada etkisinin büyük ihtimalle az olacağını söylüyor."
+  },
+  {
+   "soru": "Fechner yasasına göre ses enerjisini 10'dan 100'e çıkarmak algıyı 4 birim artırıyorsa, 100'den 1.000'e çıkarmak ne yapar?",
+   "secenekler": [
+    "Algıyı 40 birim artırır",
+    "Algıyı 4 birim artırır",
+    "Algıyı 2 birim artırır",
+    "Algıda hiçbir fark yaratmaz"
+   ],
+   "aciklama": "Logaritmik ilişkide aynı çarpanla (10 kat) artış hep aynı psikolojik artışı (+4) getirir."
+  },
+  {
+   "soru": "Bernoulli'ye göre 100 dukası olana verilen 10 dukalık hediye hangisiyle aynı faydayı sağlar?",
+   "secenekler": [
+    "200 dukası olana 10 dukalık hediye",
+    "200 dukası olana 20 dukalık hediye",
+    "50 dukası olana 20 dukalık hediye",
+    "1.000 dukası olana 10 dukalık hediye"
+   ],
+   "aciklama": "Tepki başlangıç servetiyle ters orantılıdır: 100'e 10 ile 200'e 20 aynı oransal değişimdir."
+  },
+  {
+   "soru": "%80 ihtimalle 100 dolar ve %20 ihtimalle 10 dolar veren kumarın beklenen değeri nedir?",
+   "secenekler": [
+    "80 dolar",
+    "100 dolar",
+    "82 dolar",
+    "55 dolar"
+   ],
+   "aciklama": "0,8 × 100 + 0,2 × 10 = 80 + 2 = 82 dolar."
+  },
+  {
+   "soru": "Tablo 3'e göre eşit ihtimalle 1 milyon ya da 7 milyon veren kumarın faydası kaçtır?",
+   "secenekler": [
+    "60",
+    "47",
+    "73,5",
+    "94"
+   ],
+   "aciklama": "1 milyonun faydası 10, 7 milyonunki 84; (10 + 84)/2 = 47. Kesin 4 milyonun faydası ise 60'tır."
+  },
+  {
+   "soru": "Bernoulli'nin tablosunda 1 milyon kaybetmek, 3 milyonla başlayan birine kaç fayda puanı kaybettirir?",
+   "secenekler": [
+    "4 puan",
+    "10 puan",
+    "18 puan",
+    "12,5 puan"
+   ],
+   "aciklama": "3 milyonla başlayan kişi 48'den 30'a iner: 18 puan. 10 milyonlu kişi ise yalnızca 4 puan (100→96) kaybeder."
+  },
+  {
+   "soru": "Bernoulli'nin fonksiyonu sigortayı nasıl açıklar?",
+   "secenekler": [
+    "Zenginler aynı kaybı daha şiddetli hissettikleri için sigortaya başvurur",
+    "Yoksul, kaybı daha az hissedecek zengine riski devretmek için prim öder",
+    "Sigortacılar beklenen değerin altında prim aldıkları için kazanır",
+    "İnsanlar yalnızca yasal zorunluluk nedeniyle sigorta yaptırır"
+   ],
+   "aciklama": "Aynı kayıp yoksulun faydasını çok daha fazla düşürür; bu yüzden yoksul riski zengine devretmek için memnuniyetle prim öder."
+  },
+  {
+   "soru": "St. Petersburg paradoksunda insanlar ne yapar?",
+   "secenekler": [
+    "Beklenen değeri sonsuz kumara yalnızca birkaç duka öder",
+    "Beklenen değeri sıfır kumara büyük paralar öder",
+    "Kesin kazancı reddedip her zaman kumarı seçer",
+    "Gemi sigortasına beklenen kayıptan çok daha az prim ödemeyi seçer"
+   ],
+   "aciklama": "Beklenen değeri (duka cinsinden) sonsuz olan kumar için insanlar yalnızca birkaç duka ödemeye razıdır; Bernoulli buna çözüm önerdi."
+  },
+  {
+   "soru": "Jack (dün 1 milyon) ve Jill (dün 9 milyon) bugün 5'er milyona sahip. Kitaba göre hangisi doğrudur?",
+   "secenekler": [
+    "İkisi de aynı servete sahip olduğu için eşit mutludur",
+    "Jill daha deneyimli olduğu için bu durumu çok daha iyi karşılar",
+    "Mutlulukları yalnızca harcama alışkanlıklarına bağlıdır",
+    "Jack 2 milyona sahip olsa bile Jill'den daha mutlu olurdu"
+   ],
+   "aciklama": "Mutluluk servetteki değişime bağlıdır; Kahneman, Jack'in bugün 2 milyonu olsa bile 5 milyonlu Jill'den çok daha mutlu olacağını söylüyor."
+  },
+  {
+   "soru": "Anthony'nin 1, Betty'nin 4 milyonu var; kumar (1 ya da 4 milyon) ile kesin 2 milyon arasında seçecekler. Bernoulli'nin hatası nedir?",
+   "secenekler": [
+    "Betty'nin risk arayışını öngörememesi",
+    "Kumarın beklenen değerini yanlış hesaplaması",
+    "Anthony'nin riskten kaçınmasını açıklayamaması",
+    "Servet yerine geliri esas alması"
+   ],
+   "aciklama": "Bernoulli'nin modeli Anthony'nin riskten kaçınmasını açıklar ama referans noktası olmadığı için Betty'nin kumarı tercih etmesini açıklayamaz."
+  },
+  {
+   "soru": "Kitaba göre bütün seçenekleri kötü olduğunda risk arayışı özellikle kimlerde görülür?",
+   "secenekler": [
+    "Emekliler ve memurlarda",
+    "Girişimciler ve generallerde",
+    "Öğrenciler ve akademisyenlerde",
+    "Bankacılar ve sigortacılarda"
+   ],
+   "aciklama": "Kahneman, Betty'nin davranışının bütün seçenekleri kötü olan girişimcilerde ve generallerde sık gözlendiğini söylüyor."
+  },
+  {
+   "soru": "Daniel Gilbert'in bölümde aktarılan gözlemi nedir?",
+   "secenekler": [
+    "İnsanlar mutluluklarını doğru tahmin eder",
+    "Uzmanlar teorilerin kusurlarını her zaman hızla görür",
+    "İnanmamak zahmetlidir ve Sistem 2 kolay yorulur",
+    "Sezgiler uzun vadede her zaman doğru çıkar"
+   ],
+   "aciklama": "Gilbert'e göre inanmamak emek ister; Sistem 2 kolay yorulur. Bu, teorinin yol açtığı körlüğün sürmesine katkı yapar."
+  },
+  {
+   "soru": "Kahneman'a göre bir teorinin hataları genellikle nerede saklanır?",
+   "secenekler": [
+    "Açıkça ileri sürdüğü matematiksel formüllerde",
+    "Görmezden geldiği ya da örtük varsaydığı şeylerde",
+    "Yazarının kişisel önyargılarını yansıtan örneklerde",
+    "Sonradan yapılan çevirilerdeki anlam kaymalarında"
+   ],
+   "aciklama": "Kahneman: bir teorinin hataları açıkça söylediklerinde nadiren bulunur; görmezden geldiği ya da örtük varsaydığı şeylerde saklanır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Ekonlar (Econs)",
+   "arka": "İktisat teorisinin rasyonel, bencil, zevkleri sabit ajanı (Thaler'in adlandırması)."
+  },
+  {
+   "on": "İnsanlar (Humans)",
+   "arka": "Sistem 1'i olan, WYSIATI ile sınırlı, bazen cömert, gelecekte neyi seveceğini bilmeyen gerçek insanlar."
+  },
+  {
+   "on": "Araştırmanın temel sorusu",
+   "arka": "Basit kumarlar arasında ve kumarla kesin sonuç arasındaki seçimleri hangi kurallar yönetir?"
+  },
+  {
+   "on": "Basit kumarın benzetmesi",
+   "arka": "Karar araştırmacıları için genetikçilerin meyve sineği gibi bir model."
+  },
+  {
+   "on": "Beklenen fayda teorisi",
+   "arka": "Rasyonellik aksiyomlarına dayanan seçim mantığı; rasyonel ajan modelinin temeli (von Neumann ve Morgenstern)."
+  },
+  {
+   "on": "Elma–muz aksiyomu",
+   "arka": "Elmayı muza tercih ediyorsan %10 ihtimalle elmayı da %10 ihtimalle muza tercih edersin."
+  },
+  {
+   "on": "Yazı-tura 100 dolar mı, kesin 46 dolar mı?",
+   "arka": "Kahneman ve Tversky ikisi de kesin 46 doları seçerdi; çoğu kişi de öyle yapar."
+  },
+  {
+   "on": "Beklenti teorisi (prospect theory)",
+   "arka": "Kumar seçimlerindeki aksiyom ihlallerini belgeleyip açıklayan, tamamen betimsel teori (Econometrica)."
+  },
+  {
+   "on": "Çerçeveleme etkileri (framing effects)",
+   "arka": "Bir seçim probleminin önemsiz ifade farklarının tercihlerde yarattığı büyük değişimler (Science, iki yıl sonra)."
+  },
+  {
+   "on": "Psikofizik",
+   "arka": "Fechner'in kurduğu alan: fiziksel nicelik ile öznel deneyim arasındaki yasaları arar."
+  },
+  {
+   "on": "Fechner'in logaritmik yasası",
+   "arka": "Uyaranı aynı çarpanla artırmak hep aynı psikolojik artışı verir (10→100 ve 100→1.000: +4)."
+  },
+  {
+   "on": "Bernoulli'nin duka örneği",
+   "arka": "100 dukalıya 10 duka = 200 dukalıya 20 duka; fayda servetin logaritmik fonksiyonudur."
+  },
+  {
+   "on": "Beklenen değer",
+   "arka": "Sonuçların olasılıklarıyla ağırlıklandırılmış ortalaması (ör. %80×100 + %20×10 = 82 dolar)."
+  },
+  {
+   "on": "Riskten kaçınma",
+   "arka": "Beklenen değere eşit ya da biraz düşük kesin tutarı kumara tercih etmek; belirsizlikten kaçmak için prim ödemek."
+  },
+  {
+   "on": "Azalan marjinal fayda",
+   "arka": "Servet arttıkça ek bir milyonun faydası azalır (1→2 milyon +20, 9→10 milyon +4 puan)."
+  },
+  {
+   "on": "1 veya 7 milyon kumarı vs. kesin 4 milyon",
+   "arka": "Kumarın faydası (10+84)/2 = 47, kesin 4 milyonunki 60; beklenen değerler eşit, kesin olan seçilir."
+  },
+  {
+   "on": "Ahlaki beklenti (moral expectation)",
+   "arka": "Bernoulli'nin beklenen fayda kavramına verdiği ad; baharat gemisi sigortası hesabında kullandı."
+  },
+  {
+   "on": "St. Petersburg paradoksu",
+   "arka": "Beklenen değeri sonsuz olan bir kumar için insanların yalnızca birkaç duka ödemeye razı olması."
+  },
+  {
+   "on": "Referans bağımlılığı",
+   "arka": "Bir sonucun hissettirdiği, onu karşılaştırdığımız önceki duruma bağlıdır (Jack ve Jill)."
+  },
+  {
+   "on": "Anthony ve Betty dersi",
+   "arka": "Aynı servet durumları: biri kazanç, öteki kayıp olarak görür; kayıp çerçevesindeki kişi riski seçer."
+  },
+  {
+   "on": "Teorinin yol açtığı körlük",
+   "arka": "Bir teoriyi düşünme aracı olarak benimseyince kusurlarını fark etmenin olağanüstü zorlaşması."
+  },
+  {
+   "on": "“Speaking of” — nafaka davası",
+   "arka": "Yalnızca kazanabilen kadın riskten kaçınır, bütün seçenekleri kötü olan adam riski göze alır."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Tablo 3'e göre 1 milyonun faydası 10, 4 milyonunki 60, 7 milyonunki 84'tür. Bu iki seçenek arasında Bernoulli'nin karar vericisi hangisini seçer?",
+   "secenekler": [
+    "Kumarı, çünkü faydası 60'tan yüksektir",
+    "Kesin 4 milyonu, çünkü faydası 47'den yüksektir",
+    "Kayıtsız kalır, çünkü beklenen değerleri eşittir",
+    "Kumarı, çünkü beklenen değeri daha yüksektir"
+   ],
+   "aciklama": "Beklenen değerler eşit (4 milyon) ama kumarın faydası (10+84)/2 = 47, kesin 4 milyonunki 60. Azalan marjinal fayda yüzünden kesin olan seçilir."
+  }
+ ]
+}

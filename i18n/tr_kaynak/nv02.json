@@ -1,0 +1,459 @@
+{
+ "id": "nv02",
+ "kitap": "voss",
+ "bolum": "Aktif dinleme ve taktik empati",
+ "baslik": "Ayna ol (1): Varsayımlar, dinlemek ve ses tonu",
+ "alt": "Brooklyn banka soygunu: hipotezlerle düşünmek, yavaşlamak ve gece yarısı FM DJ sesi",
+ "ozet": "Voss'un ilk gerçek rehine olayı, varsayımların nasıl körleştirdiğini ve iyi dinlemenin neden bir ekip işi olduğunu gösterir. Bu modülde müzakereyi bir keşif süreci olarak görmeyi, aceleyi bırakmayı ve üç ses tonunu (DJ sesi, olumlu/oyunbaz ses, doğrudan/iddialı ses) doğru yerde kullanmayı öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Brooklyn'deki ilk rehine olayı",
+   "metin": "30 Eylül 1993 sabahı saat sekiz buçuk civarında iki maskeli soyguncu Brooklyn'deki Chase Manhattan şubesine girer. Silahsız 60 yaşındaki güvenlik görevlisini ve veznedarlardan birini tabancayla yaralar; diğer veznedarın ağzına boş tabancayı dayayıp tetiği çeker ve kasayı açmasını ister. New York'ta neredeyse yirmi yıldır böyle bir rehineli banka soygunu yaşanmamıştır. Bu, Voss'un yaklaşık bir buçuk yıllık eğitimden sonraki ilk gerçek rehine olayıdır; aynı yıl Ortak Terörle Mücadele Görev Gücü'nde tünelleri ve BM'yi hedef alan bir bomba planını engelleyen soruşturmada da yer almıştır. Olay yerine NYPD, FBI ve SWAT ekipleri gelir; keskin nişancılar çevredeki binaların çatılarındadır. Bölüm boyunca bu hikâye, varsayımların, dinlemenin, sesin ve aynalamanın dersleri için kullanılır.",
+   "noktalar": [
+    "Tarih: 30 Eylül 1993, Brooklyn Chase Manhattan şubesi",
+    "Voss'un ilk gerçek rehine müzakeresi",
+    "Bölümün tüm teknikleri bu olay üzerinden anlatılır"
+   ]
+  },
+  {
+   "baslik": "Varsayımlar körleştirir, hipotezler yol gösterir",
+   "metin": "Kitaba göre iyi müzakereci olası sürprizlere hazırlıklı gider; büyük müzakereci ise var olduğundan emin olduğu sürprizleri becerileriyle ortaya çıkarmayı hedefler. Bunun için aynı anda birden fazla hipotezi aklında tutar ve gelen her yeni bilgiyle doğruyu yanlıştan ayıklar. Müzakereye keşif zihniyetiyle girmek gerekir; başlangıçtaki hedef olabildiğince çok bilgi çıkarmak ve gözlemlemektir. Yazar, çok zeki insanların bu yüzden zorlandığını söyler: Keşfedecek bir şeyleri olmadığını düşünürler. Varsayımlar algı penceremizi kirletir ve bize değişmeyen, çoğu zaman hatalı bir resim gösterir; büyük müzakereciler diğerlerinin sorgusuz kabul ettiği varsayımları sorgular. Brooklyn'de herkes olayın on dakikada bitecek bir teslim olma olduğunu sanıyordu; bu, elebaşının zaman kazanmak için yaydığı bir yalandı. Komuta bu erken iyimserliği basınla paylaştığı için, işler uzayınca mahcup oldu. Kısacası: Neyle karşı karşıya olduğunu bilene kadar, neyle karşı karşıya olduğunu bilemezsin.",
+   "noktalar": [
+    "İyi müzakereci sürprize hazırlanır; büyük müzakereci sürprizi ortaya çıkarır",
+    "Varsayımlara bağlanma; onları hipotez olarak test et",
+    "Başlangıç hedefi: olabildiğince çok bilgi toplamak",
+    "Çok zeki insanlar keşfedecek bir şey olmadığını sanabilir",
+    "Erken iyimserliği dışarıya (basına, patrona) duyurma"
+   ]
+  },
+  {
+   "baslik": "Zamir kullanımına dikkat: “biz/onlar” ve “ben”",
+   "metin": "Soygunun elebaşı gün boyunca diğer dört soyguncunun kendisi üzerindeki etkisinden bahsetti; karar verenin kendisi olmadığını, ortaklarının ondan çok daha tehlikeli olduğunu ve farklı ülkelerden suç ortakları bulunduğunu ima etti. Korkmuş ya da çekingen gibi davransa da sesi baştan sona sakin ve kendinden emindi. Voss o zamanlar karşı tarafın kişi zamirlerini (biz/onlar ya da ben) aşırı kullanmasına dikkat etmeyi henüz öğrenmemişti. Kitaba göre kişi kendini ne kadar önemsiz gösterirse muhtemelen o kadar önemlidir (ve tersi). Sonradan içeride yalnızca bir soyguncu daha olduğu, onun da kandırılarak işe sokulduğu ortaya çıktı; kaçış şoförü ise ekipler gelmeden kaçmıştı. Elebaşı, çıkış yolu bulana kadar FBI'ı şaşırtmak için kendi “karşı istihbarat operasyonunu” yürütüyordu.",
+   "noktalar": [
+    "“Biz/onlar” ya da “ben” zamirlerinin aşırı kullanımına dikkat et",
+    "Kendini önemsiz gösteren kişi muhtemelen önemlidir (ve tersi)",
+    "Söylenen içerikle ses tonunun çelişmesi bir ipucudur",
+    "Karşı taraf bilinçli olarak yanlış bilgi verebilir"
+   ]
+  },
+  {
+   "baslik": "Şizofreni durumu: Kafandaki sesleri susturmak",
+   "metin": "FBI'da kimse tek başına müzakere etmez; Brooklyn'de telefondaki polis müzakereci Joe'yu üç dört kişi daha dinliyor, not alıyor, karşı tarafın ruh halini ve ağzından kaçırdıklarını (tells) yakalamaya çalışıyordu. Öğrenciler “Birini dinlemek için koca bir ekip mi lazım?” diye itiraz ettiğinde Voss, bunun bir uyandırma çağrısı olması gerektiğini söyler: İyi dinlemek kolay değildir. Kolayca dikkatimiz dağılır, sadece duymak istediğimizi duyarız (seçici dinleme) ve zihnimiz gerçekten çok tutarlılığa yönelir. George A. Miller'ın ünlü çalışmasına göre bilinçli zihnimiz aynı anda yaklaşık yedi bilgi parçasını işleyebilir. Müzakereyi bir argüman savaşı olarak görenler, konuşmadıklarında argümanlarını düşünür, konuştuklarında argüman yapar; iki taraf da böyle yapınca odada iki değil, aynı anda konuşan dört kişi vardır. Voss buna “şizofreni durumu” der. Çözüm, iki hastayı tek hapla tedavi etmektir: Başlangıçta ne söyleyeceğini düşünmeyi bırakıp tüm dikkatini karşındakine ve söylediklerine ver; böylece onu silahsızlandırır, kendini güvende hissettirirsin ve onun kafasındaki ses de susmaya başlar.",
+   "noktalar": [
+    "İyi dinlemek zordur; FBI bu yüzden ekip hâlinde dinler",
+    "Seçici dinleme: sadece duymak istediğimizi duyarız",
+    "Miller: bilinçli zihin aynı anda ~7 bilgi işler",
+    "Argüman savaşı = odada aynı anda konuşan dört ses",
+    "Tek hap: tüm dikkatini karşındakine ver"
+   ]
+  },
+  {
+   "baslik": "İstekler (wants) ve ihtiyaçlar (needs)",
+   "metin": "Amaç, karşı tarafın gerçekte neye ihtiyaç duyduğunu (parasal, duygusal ya da başka) belirlemek ve onu, ne istediği hakkında konuşmaya devam edecek kadar güvende hissettirmektir; isteklerden bahsetmesi ihtiyaçlarını keşfetmeni sağlar. Kitaba göre istekler konuşması kolay şeylerdir: kendi yolumuzu bulma arzusu ve kontrol yanılsamamızı sürdürme isteği. İhtiyaçlar ise hayatta kalmayı, bizi harekete geçirecek asgari şartı ifade eder; bu yüzden insanı savunmasız kılar. Ama başlangıç noktası ne istekler ne ihtiyaçlardır: Dinlemekle, konuyu karşı tarafa odaklamakla, duygularını doğrulamakla ve gerçek bir sohbet için yeterli güveni kurmakla başlanır. Brooklyn'de elebaşı adını vermiyor, sesini değiştiriyor, telefonu aniden kapatıyor ve “karakola gidip teslim olmak için” bir minibüs istiyordu; bu aslında bir teslim değil kaçış planıydı. Sonradan anlaşıldı ki elebaşı bankaya hizmet veren bir para kuryesiydi ve ortaklarına sadece ATM'yi soyacaklarını söylemişti; rehine almak onların planında yoktu. Soyguncular arasındaki bu kopukluk, aralarına kama sokup kilitlenmeyi çözmeye yardım etti.",
+   "noktalar": [
+    "İstekler (wants): konuşması kolay hedefler, kontrol yanılsaması",
+    "İhtiyaçlar (needs): anlaşma için gereken asgari şart; insanı savunmasız kılar",
+    "İsteklerini konuşturmak ihtiyaçları ortaya çıkarır",
+    "Başlangıç: dinlemek, duyguları doğrulamak, güven kurmak",
+    "Karşı taraftaki iç kopukluklar fırsat olabilir"
+   ]
+  },
+  {
+   "baslik": "Yavaşla (Slow. It. Down.)",
+   "metin": "Elebaşı, rehinelerle konuşma isteklerini “kızların tuvalete gitmesi lazım”, “ailelerini aramak istiyorlar”, “bir şeyler yemek istiyorlar” gibi bahanelerle geçiştiriyor, bunları telefonu kapatmak için kullanıyordu. Joe iyi iş çıkarıyordu ama dönemin polis yaklaşımıyla sınırlıydı: Yarısı MSU (Making Shit Up, yani uydurmak), yarısı da ikna etmeye, zorlamaya ya da manipüle etmeye dayanan bir satış yaklaşımıydı. Sorun, hızlı bir çözüme çok aceleyle koşmaktı: insanları harekete geçiren biri değil, problem çözen biri olmaya çalışmak. Kitaba göre aşırı hız tüm müzakerecilerin yatkın olduğu hatalardan biridir; acele edersen karşı taraf dinlenmediğini hisseder ve kurduğun uyum ile güven zarar görür. Araştırmalar zamanın geçmesini müzakerecinin en önemli araçlarından biri olarak doğrular; süreci yavaşlatmak onu sakinleştirir. Voss'un deyişiyle: Biri konuşuyorsa ateş etmiyordur. Yemek konusu bile başlı başına bir müzakereye dönüştü; elebaşı en sonunda vazgeçti. Bu arada müfettişler sokaktaki tüm araçların sahiplerine ulaştı; yalnızca Chris Watts adına kayıtlı bir araba kaldı. Watts'ı tanıyan biri olay yerine getirildi ve onu sesinden tanıdı (görgü değil “kulak tanığı”).",
+   "noktalar": [
+    "Acele, karşı tarafa dinlenmediği hissini verir",
+    "Problem çözücü değil, insanları harekete geçiren ol",
+    "Yavaşlatmak sakinleştirir: zaman en güçlü araçlardan biridir",
+    "“Biri konuşuyorsa ateş etmiyordur”",
+    "Konuşma uzarken arka planda bilgi topla"
+   ]
+  },
+  {
+   "baslik": "Gece yarısı FM DJ sesi (Late-Night FM DJ Voice)",
+   "metin": "Beş saat sonra tıkandıklarında komutan Voss'tan telefonu devralmasını istedi. Voss, gece yarısı FM DJ sesine geçti: derin, yumuşak, yavaş ve güven veren bir ses. Watts “Joe'ya ne oldu?” diye sorunca Voss şöyle dedi: “Joe gitti. Ben Chris. Artık benimle konuşuyorsun.” Bunu soru gibi değil, aşağı doğru inen bir tonla, bir ifade olarak söyledi. Kitaba göre müzakere stratejisi düşünülürken insanlar ne söyleyeceklerine odaklanır; oysa nasıl olduğumuz (genel tavrımız ve sunuşumuz) hem uygulaması en kolay hem de en hızlı etki eden şeydir. Beynimiz başkalarının sözlerini olduğu kadar duygularını ve niyetlerini de neredeyse istemsiz bir “nörolojik telepati” ile kavrar. Sıcaklık ve kabul yaydığımızda sohbet akar; sokakta birine gülümsersen refleks olarak sana gülümser. Bu yüzden sözlü iletişimdeki en güçlü aracın sesindir: Doğru sunuşla karşındakinin beyninde bir duygusal düğmeyi çevirebilirsin; güvensizden güvene, gerginden sakine.",
+   "noktalar": [
+    "DJ sesi: derin, yumuşak, yavaş, güven verici",
+    "Aşağı inen ton: “Bu konu bende” mesajı verir",
+    "Ne söylediğin kadar nasıl olduğun da etkiler (çoğu zaman daha çok)",
+    "Gülümseme refleksi: sıcaklık sıcaklık doğurur",
+    "Ses, duygusal bir düğmeyi çevirebilir"
+   ]
+  },
+  {
+   "baslik": "Üç ses tonu ve aşağı/yukarı vurgu",
+   "metin": "Kitaba göre müzakerecinin üç ses tonu vardır. Birincisi gece yarısı FM DJ sesi: Bir noktayı vurgulamak için seçici kullanılır; ses aşağı doğru vurgulanır, sakin ve yavaştır; doğru yapılırsa savunmacılığı tetiklemeden otorite ve güvenilirlik havası yaratır. İkincisi olumlu/oyunbaz ses: Varsayılan sesin olmalıdır; rahat, iyi huylu birinin hafif ve cesaretlendirici sesi. Anahtar, konuşurken gevşemek ve gülümsemektir; telefonda bile gülümseme sesten duyulur. Üçüncüsü doğrudan ya da iddialı ses: Çok nadir kullanılır; kendini tokatlamak gibidir, karşı tarafa baskınlık sinyali verir ve açıkça ya da pasif-agresif biçimde direnç doğurur. Black Swan Group eğitmenlerinden biri İstanbul'daki baharat çarşısında kız arkadaşının sürekli daha iyi fiyat aldığını fark etmişti; o her pazarlığı eğlenceli bir oyun gibi yaşıyor, ne kadar zorlarsa zorlasın gülümsemesi ve oyunbaz tavrı satıcıları anlaşmaya hazırlıyordu. Olumlu ruh hâlindeki insan daha hızlı düşünür ve iş birliğine daha yatkındır; bu, gülümseyen için de geçerlidir. Aşağı inen vurgu “kontrol bende” der; yukarı çıkan vurgu ise belirsizlik katar, cümleyi soruya çevirir ve karşı tarafa liderliği almak için kapı açar. Voss, sözleşmede kabul etmediği bir madde için düz ve dostça “Biz work-for-hire (sipariş üzerine telif devri) yapmıyoruz” der ve alternatif sunmaz, çünkü alternatif tartışmayı davet eder. Güvenli bir ses tonuyla (“ben iyiyim, sen iyisin, birlikte çözelim”) çok net ve doğrudan olabilirsin.",
+   "noktalar": [
+    "1) DJ sesi: seçici kullan, aşağı vurgu, sakin ve yavaş",
+    "2) Olumlu/oyunbaz ses: varsayılan; gevşe ve gülümse",
+    "3) Doğrudan/iddialı ses: nadiren; direnç yaratır",
+    "Aşağı vurgu kontrol, yukarı vurgu davet anlamı taşır",
+    "Pazarlık edilmeyecek konuda alternatif sunmadan düz bir ifade kullan"
+   ]
+  }
+ ],
+ "puf": [
+  "Görüşmeden önce karşı taraf hakkında tek bir senaryo değil, birkaç hipotez yaz; her yeni bilgiyle bunları ele.",
+  "Erken bir “bu iş kolay” iyimserliğini patronuna ya da çevrene duyurma; müzakere uzarsa elin zayıflar.",
+  "Karşındaki sürekli “ben karar vermiyorum, onlar istiyor” diyorsa, kararı aslında kimin verdiğini sorgula.",
+  "Konuşurken bir sonraki argümanını düşünmeyi bırak; tüm dikkatini karşındakinin ne söylediğine ver.",
+  "Önemli görüşmelere mümkünse bir kişiyle git; biri konuşurken diğeri ton ve ipuçlarını dinlesin.",
+  "Karşı tarafın istediğini (fiyat, unvan) konuşturarak asıl ihtiyacını (güvence, itibar) ortaya çıkar.",
+  "Acele ettiğini hissettiğinde bilerek yavaşla; sessizlik ve zaman sakinleştirir.",
+  "Pazarlıkta varsayılan sesin gülümseyen, oyunbaz ses olsun; telefonda bile gülümse.",
+  "“Bu madde bizim için olmaz” gibi net sınırları aşağı inen, sakin bir tonla ve alternatif sunmadan söyle.",
+  "Cümlenin sonunu yukarı kaldırırsan soru sorar gibi olursun; kararlı görünmek istediğinde sesini aşağı indir.",
+  "İddialı, emreden sesi neredeyse hiç kullanma; karşı taraf ya açıkça ya sessizce direnir.",
+  "Kapalıçarşı'da ya da ikinci el pazarlığında pazarlığı bir oyun gibi oyna; gülümseme sert tekliflerin bile yumuşak karşılanmasını sağlar."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Kapalıçarşı'da bir halı satıcısıyla pazarlık ediyorsun. Arkadaşın sert ve ciddi bir yüzle fiyatı kırmaya çalışıyor ama satıcı giderek kasılıyor.",
+   "soru": "Kitaptaki İstanbul baharat çarşısı örneğine göre hangi tavır daha iyi sonuç verir?",
+   "secenekler": [
+    "Ciddiyeti koruyup satıcıya hiç gülümsememek",
+    "Pazarlığı eğlenceli bir oyun gibi oynayıp gülümsemek",
+    "Satıcıya kararlılığını göstermek için sesini yükseltmek",
+    "Fiyatı hiç tartışmadan başka dükkâna geçmek"
+   ],
+   "aciklama": "Eğitmenin kız arkadaşı her pazarlığı eğlenceli bir oyun gibi yaşadı; ne kadar zorlarsa zorlasın gülümsemesi satıcıları anlaşmaya hazırladı. Olumlu ruh hâli iş birliğini artırır."
+  },
+  {
+   "durum": "Bir tedarikçiyle sözleşme konuşuyorsun. Taslakta kabul edemeyeceğin bir münhasırlık maddesi var.",
+   "soru": "Voss'un work-for-hire örneğine göre en iyi ifade hangisi?",
+   "secenekler": [
+    "“Münhasırlık maddesini belki biraz değiştirebilir miyiz acaba?”",
+    "“Bu maddeyi kabul edersek bize ne vereceksiniz, söyleyin?”",
+    "Sert bir sesle: “Bu maddeyi hemen çıkarmazsanız imzalamam!”",
+    "Sakin, aşağı inen tonla: “Münhasırlık maddesi bizde olmuyor.”"
+   ],
+   "aciklama": "Pazarlık konusu olmayan bir maddeyi düz, dostça ve aşağı inen bir tonla, alternatif sunmadan söylemek gerekir; alternatif sunmak tartışmayı davet eder, iddialı ses ise direnç yaratır."
+  },
+  {
+   "durum": "Yeni bir iş için maaş görüşmesine giriyorsun. Kafanda bütün argümanların hazır; karşı taraf konuşurken bir sonraki cümleni düşünüyorsun.",
+   "soru": "Kitaba göre bu durumun adı ve çözümü nedir?",
+   "secenekler": [
+    "Şizofreni durumu; tüm dikkatini karşındakine vermek",
+    "Hazırlıklı olmak; argümanları daha da güçlendirmek",
+    "Odak eksikliği; konuşmayı kısa kesip yazılı teklif istemek",
+    "Kararsızlık; hemen ilk teklifi kabul etmek"
+   ],
+   "aciklama": "Voss, iki tarafın da kafasındaki sesi dinlediği hâli “şizofreni durumu” olarak tanımlar. Tek hap: başlangıçta ne söyleyeceğini değil, karşındakini ve söylediklerini düşünmek."
+  },
+  {
+   "durum": "Ev sahibin kira artışı için arıyor ve sürekli “Ben aslında istemiyorum ama eşim ısrar ediyor, o çok sert biri” diyor. Sesi ise son derece sakin ve kendinden emin.",
+   "soru": "Brooklyn'deki elebaşından çıkan derse göre ne düşünmelisin?",
+   "secenekler": [
+    "Kararı veren eşidir, bu yüzden onunla görüşmek gerekir",
+    "Kendini önemsiz gösteren muhtemelen asıl karar vericidir",
+    "Ev sahibi dürüsttür; ses tonunun bir anlamı yoktur",
+    "Eşiyle doğrudan konuşmak için ısrar etmek gerekir"
+   ],
+   "aciklama": "Kitaba göre kişi kendini ne kadar önemsiz gösterirse muhtemelen o kadar önemlidir; sözlerle sakin ve emin ses tonunun çelişmesi de bir ipucudur. Bunu kesin bilgi değil, test edilecek bir hipotez olarak tut."
+  },
+  {
+   "durum": "Bir müşteriyle fiyat konuşurken hızla anlaşmaya varmak istiyorsun ve karşı tarafın itirazlarını hemen cevaplayıp geçiyorsun. Müşteri giderek soğuyor.",
+   "soru": "Kitaba göre ne yanlış gidiyor?",
+   "secenekler": [
+    "Yeterince ısrarcı değilsin; daha çok baskı yapmalısın",
+    "Fiyatın yüksek; hemen indirim yapmalısın",
+    "Acele ediyorsun; karşı taraf dinlenmediğini hissediyor",
+    "Yanlış kişiyle konuşuyorsun; hemen yöneticisini istemelisin"
+   ],
+   "aciklama": "Aşırı hız tüm müzakerecilerin yatkın olduğu bir hatadır; acele edersen karşı taraf dinlenmediğini hisseder ve kurduğun uyum ile güven zarar görür. Yavaşla."
+  },
+  {
+   "durum": "Gergin bir telefon görüşmesinde müşteri hizmetleri temsilcisi sana bağırıyor. Sen de sesini yükseltmek üzeresin.",
+   "soru": "Hangi ses tonu durumu sakinleştirmeye en uygun?",
+   "secenekler": [
+    "Gece yarısı FM DJ sesi: derin, yavaş, sakin ve aşağı inen",
+    "Doğrudan/iddialı ses: kimin haklı olduğunu göstermek için",
+    "Hızlı ve yüksek tempolu ses: enerjini göstermek için",
+    "Sorular gibi sonu yukarı çıkan, tereddütlü ve çekingen bir ses"
+   ],
+   "aciklama": "DJ sesi, Voss'un Watts ve Bobby ile kullandığı sakinlik ve akıl sesidir; savunmacılığı tetiklemeden güven yaratır. İddialı ses ise direnç doğurur."
+  },
+  {
+   "durum": "Partnerin bir konuda kırgın ve sen ne olduğunu tam anladığını düşünüyorsun; çünkü “zaten hep aynı şey yüzünden kırılıyor.”",
+   "soru": "“Varsayımlar körleştirir” ilkesine göre doğru yaklaşım hangisi?",
+   "secenekler": [
+    "Bildiğin sebebi hemen söyleyip özür dilemek",
+    "Konuyu kapatmak için ona hemen hak verip geçiştirmek",
+    "Fikrini bir hipotez gibi tutup dinleyerek test etmek",
+    "Aynı konu olduğunu belirtip tartışmayı bitirmek"
+   ],
+   "aciklama": "Büyük müzakereciler varsayımlara bağlanmaz, onları hipotez olarak tutar ve konuşmayı keşif süreci olarak görür. Neyle karşı karşıya olduğunu bilene kadar bilemezsin."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre iyi müzakereci ile büyük müzakereci arasındaki fark nedir?",
+   "secenekler": [
+    "İyisi sürprize hazırlanır; büyüğü sürprizi ortaya çıkarır",
+    "İyisi çok konuşur; büyüğü hiç konuşmaz",
+    "İyisi hipotez kurar; büyüğü masaya kesin bilgiyle gelir",
+    "İyisi duyguları kullanır; büyüğü sadece mantığı"
+   ],
+   "aciklama": "İyi müzakereci olası sürprizlere hazırlıklı gider; büyük müzakereci var olduğundan emin olduğu sürprizleri becerileriyle ortaya çıkarmayı hedefler."
+  },
+  {
+   "soru": "Voss neden çok zeki insanların müzakerede zorlanabileceğini söyler?",
+   "secenekler": [
+    "Duygularını masada gereğinden fazla gösterdikleri için",
+    "Rakamlarla çalışmayı sevmedikleri için",
+    "Keşfedecek bir şeyleri olmadığını sandıkları için",
+    "Karşı tarafa fazla güvendikleri için"
+   ],
+   "aciklama": "Yazara göre çok zeki insanlar keşfedecek bir şeyleri olmadığını düşündükleri için keşif zihniyetine girmekte zorlanır."
+  },
+  {
+   "soru": "Kitaba göre karşı tarafın zamir kullanımıyla ilgili kural nedir?",
+   "secenekler": [
+    "“Biz” diyen kişi her zaman ekibin lideridir",
+    "Zamir kullanımının müzakerede bir anlamı yoktur",
+    "“Ben” diyen kişi daima yalan söylüyordur",
+    "Kendini önemsiz gösteren muhtemelen önemlidir"
+   ],
+   "aciklama": "Biz/onlar ya da ben zamirlerinin aşırı kullanımına dikkat etmek gerekir: Kişi kendini ne kadar önemsiz gösterirse muhtemelen o kadar önemlidir (ve tersi)."
+  },
+  {
+   "soru": "FBI'ın bir müzakereyi neden ekip hâlinde dinlediği kitapta nasıl açıklanır?",
+   "secenekler": [
+    "Yasal kayıt tutmak zorunlu olduğu için",
+    "İyi dinlemek kolay olmadığı için",
+    "Müzakereciye güvenilmediği için",
+    "Karşı tarafı korkutmak için"
+   ],
+   "aciklama": "Voss'a göre bir kişiyi dinlemek için ekip gerekmesi bir uyandırma çağrısıdır: İyi dinlemek gerçekten kolay değildir."
+  },
+  {
+   "soru": "George A. Miller'ın çalışmasına göre bilinçli zihin aynı anda kaç bilgi parçasını işleyebilir?",
+   "secenekler": [
+    "Yaklaşık üç",
+    "Yaklaşık on iki",
+    "Yaklaşık yirmi",
+    "Yaklaşık yedi"
+   ],
+   "aciklama": "Miller, bilinçli zihnimizin herhangi bir anda yaklaşık yedi bilgi parçasını işleyebildiğini öne sürdü."
+  },
+  {
+   "soru": "Voss'un “şizofreni durumu” dediği şey nedir?",
+   "secenekler": [
+    "Herkesin kendi kafasındaki sesi dinlemesi",
+    "Müzakerecinin iki farklı rol oynaması",
+    "Karşı tarafın sürekli fikir değiştirmesi",
+    "Ekip üyelerinin müzakereciye farklı talimatlar vermesi"
+   ],
+   "aciklama": "İki taraf da konuşmadığında argümanını düşünür, konuştuğunda argüman yapar; sanki odada aynı anda konuşan dört kişi vardır."
+  },
+  {
+   "soru": "Kafandaki sesi ve karşı tarafın sesini aynı anda susturmanın yolu nedir?",
+   "secenekler": [
+    "Argümanlarını önceden yazıp ezberlemek",
+    "Tüm dikkatini karşındakine ve söylediklerine vermek",
+    "Konuşmayı yazılı ortama taşımak",
+    "Karşı tarafa önce senin konuşacağını baştan söylemek"
+   ],
+   "aciklama": "“İki şizofreniye tek hap”: Başlangıçta ne söyleyeceğini düşünmek yerine tüm odağın karşındaki kişi olsun."
+  },
+  {
+   "soru": "Kitaba göre “ihtiyaçlar” (needs) neden insanı savunmasız kılar?",
+   "secenekler": [
+    "Konuşulması herkes için çok kolay olduğu için",
+    "Her zaman yalnızca parayla ilgili olduğu için",
+    "Hayatta kalmayı, asgari şartı ifade ettiği için",
+    "Karşı tarafın kontrolünde olduğu için"
+   ],
+   "aciklama": "İstekler arzu ve kontrol yanılsamasıdır; ihtiyaçlar ise harekete geçmek için gereken asgari şartı, hayatta kalmayı ifade eder."
+  },
+  {
+   "soru": "Kitap, dönemin polis müzakere yaklaşımını nasıl tanımlar?",
+   "secenekler": [
+    "Yarı uydurma (MSU), yarı satış yaklaşımı",
+    "Tamamen empatiye dayalı bir dinleme modeli",
+    "Sadece kazan-kazan seçenekleri üretmek",
+    "Sessiz kalıp karşı tarafı yormak"
+   ],
+   "aciklama": "Yaklaşım yarı MSU (Making Shit Up — uydurmak), yarı ikna, zorlama ya da manipülasyona dayanan satış yaklaşımıydı."
+  },
+  {
+   "soru": "Voss'a göre Joe ve ekibi Brooklyn'de neyi yanlış yapıyordu?",
+   "secenekler": [
+    "Çok yavaş ilerleyip gereksiz yere zaman kaybediyorlardı",
+    "Karşı tarafa fazla empati gösteriyorlardı",
+    "Hızlı çözüme koşup problem çözücü oluyorlardı",
+    "Sadece DJ sesini kullanıyorlardı"
+   ],
+   "aciklama": "Sorun, hızlı bir çözüme çok aceleyle koşmak, insanları harekete geçiren değil problem çözen biri olmaya çalışmaktı."
+  },
+  {
+   "soru": "“Biri konuşuyorsa ateş etmiyordur” sözü hangi ilkeyi anlatır?",
+   "secenekler": [
+    "Aynalama",
+    "Suçlama denetimi",
+    "İddialı ses tonu",
+    "Süreci yavaşlatmak"
+   ],
+   "aciklama": "Süreci yavaşlatmak onu sakinleştirir; zaman müzakerecinin en önemli araçlarından biridir."
+  },
+  {
+   "soru": "Voss telefonu Joe'dan aldığında ne dedi?",
+   "secenekler": [
+    "“Joe gitti mi sence? Artık benimle mi konuşacaksın?”",
+    "“Joe gitti. Ben Chris. Artık benimle konuşuyorsun.”",
+    "“Merhaba, Joe'nun yerine geçtim, sakıncası var mı?”",
+    "“Joe biraz dinleniyor, ben kısa bir süre buradayım.”"
+   ],
+   "aciklama": "Voss bunu soru gibi değil, aşağı inen bir tonla kesin bir ifade olarak söyledi."
+  },
+  {
+   "soru": "Gece yarısı FM DJ sesinin özellikleri hangileridir?",
+   "secenekler": [
+    "Hızlı, yüksek ve heyecanlı",
+    "Sert, kesin ve emredici",
+    "Yukarı çıkan, soru soran ve tereddütlü",
+    "Derin, yumuşak, yavaş ve güven verici"
+   ],
+   "aciklama": "DJ sesi derin, yumuşak, yavaş ve güven vericidir; sakinlik ve akıl sesidir."
+  },
+  {
+   "soru": "Kitaba göre hangi ses tonu varsayılan olmalıdır?",
+   "secenekler": [
+    "Olumlu/oyunbaz ses",
+    "Gece yarısı FM DJ sesi",
+    "Doğrudan/iddialı ses",
+    "Monoton ve duygusuz ses"
+   ],
+   "aciklama": "Çoğu zaman olumlu/oyunbaz ses kullanılmalıdır; DJ sesi seçici, iddialı ses ise nadiren kullanılır."
+  },
+  {
+   "soru": "Doğrudan/iddialı ses neden nadiren kullanılmalıdır?",
+   "secenekler": [
+    "Telefonda karşı taraf tarafından iyi duyulmadığı için",
+    "Baskınlık sinyali verip direnç doğurduğu için",
+    "Sadece kadın müzakerecilere yakıştığı için",
+    "Karşı tarafı gereğinden fazla rahatlattığı için"
+   ],
+   "aciklama": "İddialı ses karşı tarafa baskınlık sinyali verir; o da açıkça ya da pasif-agresif biçimde kontrol edilmeye direnir."
+  },
+  {
+   "soru": "Cümlenin sonunu yukarı doğru vurgulamak ne etki yaratır?",
+   "secenekler": [
+    "Konunun kapandığını ve kontrolün sende olduğunu gösterir",
+    "Karşı tarafın savunmaya geçmesini her durumda engeller",
+    "Belirsizlik katar ve karşı tarafı cevap vermeye davet eder",
+    "Konuşmacıyı daha otoriter gösterir"
+   ],
+   "aciklama": "Yukarı vurgu ifadeyi soruya çevirir, belirsizlik katar ve liderliği karşı tarafa bırakacak bir kapı açar."
+  },
+  {
+   "soru": "Gülümsemenin müzakereye etkisi kitapta nasıl anlatılır?",
+   "secenekler": [
+    "Hem gülümseyenin hem karşı tarafın zihinsel çevikliğini artırır",
+    "Sadece karşı tarafı etkiler, gülümseyen kişiyi hiç etkilemez",
+    "Telefonda hiçbir etkisi yoktur",
+    "Zayıflık işareti olduğu için sert pazarlıkta kaçınılmalıdır"
+   ],
+   "aciklama": "Olumlu ruh hâlindeki insan daha hızlı düşünür ve iş birliğine yatkın olur; bu gülümseyen için de geçerlidir. Telefonda bile gülümseme sesten duyulur."
+  },
+  {
+   "soru": "Voss, sözleşmedeki work-for-hire maddesine nasıl yanıt verdiğini anlatır?",
+   "secenekler": [
+    "Maddeye karşılık bir alternatif teklif sunarak",
+    "Avukatına danışacağını söyleyip karar için zaman kazanarak",
+    "“Biz work-for-hire yapmıyoruz” diye düz bir ifadeyle",
+    "Maddeyi kabul edip başka konuda taviz isteyerek"
+   ],
+   "aciklama": "Düz, basit ve dostça bir ifade kullanır ve alternatif sunmaz; çünkü alternatif tartışmayı davet eder."
+  },
+  {
+   "soru": "Brooklyn'de kilitlenmenin çözülmesine ne yardım etti?",
+   "secenekler": [
+    "Polisin bankaya zorla girmesi",
+    "Elebaşının ailesinin araya girmesi",
+    "Rehinelerin kendi başına kaçması",
+    "Soyguncular arasındaki kopukluk"
+   ],
+   "aciklama": "Elebaşı ortaklarına sadece ATM'yi soyacaklarını söylemişti; bu kopukluk aralarına kama sokmaya yardım etti."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İyi müzakereci vs. büyük müzakereci",
+   "arka": "İyi müzakereci sürprizlere hazırlanır; büyük müzakereci var olduğundan emin olduğu sürprizleri ortaya çıkarır."
+  },
+  {
+   "on": "Varsayım mı hipotez mi?",
+   "arka": "Varsayımlara bağlanma; onları hipotez olarak tut ve müzakere boyunca titizlikle test et."
+  },
+  {
+   "on": "Keşif zihniyeti",
+   "arka": "Müzakere bir savaş değil keşif sürecidir; amaç olabildiğince çok bilgi ortaya çıkarmaktır."
+  },
+  {
+   "on": "Zamir ipucu",
+   "arka": "Biz/onlar ya da ben zamirlerinin aşırı kullanımı: Kendini ne kadar önemsiz gösteriyorsa muhtemelen o kadar önemlidir."
+  },
+  {
+   "on": "“Neyle karşı karşıya olduğunu bilene kadar…”",
+   "arka": "…neyle karşı karşıya olduğunu bilemezsin. Erken sonuçlara varma."
+  },
+  {
+   "on": "Seçici dinleme",
+   "arka": "Sadece duymak istediğimizi duymak; zihnin gerçeğe değil tutarlılığa yönelmesi."
+  },
+  {
+   "on": "Miller'ın 7'si",
+   "arka": "Bilinçli zihin aynı anda yaklaşık yedi bilgi parçası işler; kolayca bunalırız."
+  },
+  {
+   "on": "Şizofreni durumu",
+   "arka": "Herkesin kendi kafasındaki sesi dinlemesi; odada iki değil dört kişi konuşuyor gibidir."
+  },
+  {
+   "on": "İki şizofreniye tek hap",
+   "arka": "Tüm dikkatini karşındakine ve ne söylediğine ver; iki taraftaki iç ses de susar."
+  },
+  {
+   "on": "İstekler (wants)",
+   "arka": "Konuşması kolay hedefler; kendi yolunu bulma arzusu ve kontrol yanılsaması."
+  },
+  {
+   "on": "İhtiyaçlar (needs)",
+   "arka": "Anlaşma için gereken asgari şart; hayatta kalmayı ifade eder ve insanı savunmasız kılar."
+  },
+  {
+   "on": "MSU",
+   "arka": "Making Shit Up (uydurmak): Dönemin polis yaklaşımının yarısı; diğer yarısı ikna/zorlama odaklı satış yaklaşımı."
+  },
+  {
+   "on": "Slow. It. Down.",
+   "arka": "Yavaşla. Acele, dinlenmeme hissi yaratır ve güveni zayıflatır. Biri konuşuyorsa ateş etmiyordur."
+  },
+  {
+   "on": "Gece yarısı FM DJ sesi",
+   "arka": "Derin, yumuşak, yavaş, aşağı inen ses. Seçici kullan; savunmacılık yaratmadan otorite ve güven verir."
+  },
+  {
+   "on": "Olumlu/oyunbaz ses",
+   "arka": "Varsayılan sesin. Rahat, iyi huylu, hafif ve cesaretlendirici. Gevşe ve gülümse."
+  },
+  {
+   "on": "Doğrudan/iddialı ses",
+   "arka": "Nadiren kullan. Baskınlık sinyali verir ve direnç doğurur."
+  },
+  {
+   "on": "Aşağı vurgu / yukarı vurgu",
+   "arka": "Aşağı: “Bu konu bende, kontrol bende.” Yukarı: Belirsizlik katar, cevabı davet eder."
+  },
+  {
+   "on": "Nörolojik telepati",
+   "arka": "Beyin başkalarının sözleri kadar duygularını ve niyetlerini de neredeyse istemsizce kavrar; nasıl olduğun, ne söylediğin kadar etkilidir."
+  },
+  {
+   "on": "İstanbul baharat çarşısı",
+   "arka": "Pazarlığı eğlenceli bir oyun gibi oynayan, gülümseyen kişi sert zorlasa bile daha iyi fiyat aldı."
+  }
+ ],
+ "gorsel_sorular": []
+}

@@ -1,0 +1,554 @@
+{
+ "id": "nv22",
+ "kitap": "voss",
+ "bolum": "Chapter 6 — Bend Their Reality",
+ "baslik": "Six Tactics for Bending Reality, and Negotiating Your Salary",
+ "alt": "Prospect Theory, the emotional anchor, ranges, odd numbers, the surprise gift and the Angel Prado example",
+ "ozet": "The same $100 can be a triumph or an insult, depending on your point of view. In this module you learn Kahneman and Tversky's Prospect Theory, the six tactics Voss recommends for bending reality, how the Haiti ransom came down to $4,751, the three-step method for negotiating salary, and the chapter's key lessons.",
+ "dersler": [
+  {
+   "baslik": "Bending reality: the coffee mug and the $20 errand",
+   "metin": "Voss holds up a red-and-white mug with a Swiss flag on it, used but unbroken. If you were buying it, you would probably say $3.50; if the mug were yours and you were selling it, you would ask between $5 and $7. The mug is the same; the only thing that has changed is the mug's position relative to you. Similarly, if you are offered $20 for a three-minute coffee run, you are pleased to be earning $400 an hour. But if you learn that the other person made a million dollars thanks to that errand, your pleasure turns to anger. The value of the $20 hasn't changed; your point of view has. According to the author, our decisions are largely irrational, but that doesn't mean there are no consistent patterns, principles and rules behind them. Once you recognize these mental patterns, you start to see ways to influence them.",
+   "noktalar": [
+    "Buying, the mug is ~$3.50; selling, it's $5–7",
+    "$20: $400 an hour, or a rip-off? It depends on your point of view",
+    "Value changes with the position you see it from",
+    "Even irrational decisions follow consistent patterns",
+    "Whoever knows the pattern can influence it"
+   ]
+  },
+  {
+   "baslik": "Prospect Theory: the Certainty Effect and Loss Aversion (Prospect Theory)",
+   "metin": "According to the author, the theory that best explains our irrational decisions is Prospect Theory, developed in 1979 by the psychologists Daniel Kahneman and Amos Tversky. The theory describes how we make choices that involve risk, such as negotiations. People prefer what is certain even when a probability is the better option; this is called the Certainty Effect. People also take greater risks to avoid losses than to achieve gains; this is Loss Aversion. That is why people who statistically don't need insurance buy it. In the book's example, given a 95 percent chance of receiving $10,000 versus $9,499 for sure, people choose the sure thing; but given a 95 percent chance of losing $10,000 versus losing $9,499 for sure, they choose the risky option. Voss's critical lesson: in a tough negotiation it is not enough to show the other side that you can deliver what they want; you have to persuade them that they stand to lose something concrete if the deal falls through.",
+   "noktalar": [
+    "Kahneman and Tversky, 1979",
+    "Certainty Effect: we prefer certainty to probability",
+    "Loss Aversion: we take more risk to prevent a loss",
+    "We avoid risk with gains and seek risk with losses",
+    "Real leverage: showing the other side something concrete they will lose"
+   ]
+  },
+  {
+   "baslik": "Tactic 1 — Anchor their emotions (Anchor their emotions)",
+   "metin": "Bending reality starts with the basics of empathy: you open with an accusation audit that acknowledges all of the other side's fears. By anchoring their emotions in preparation for a loss, you inflame their loss aversion, and they jump at the chance to avoid it. On his first consulting project after the FBI, Voss was training the national hostage negotiation team of the United Arab Emirates; because of problems with the general contractor, he could pay his subcontractors, who normally earned $2,000 a day, only $500 for a few months. He called each of them: he said, “I got a lousy proposition for you,” and paused; then he listed everything that would be going through their minds: that he was a bad businessman, that he couldn't plan a budget, that he was a big talker, even that he might have lied. Then he played on their loss aversion: “Still, I wanted to bring this opportunity to you before I took it to someone else.” The issue was no longer dropping from $2,000 to $500, but not losing the $500 to someone else. Every one of them accepted without complaint; had he simply said “I can pay $500,” they would have hung up on him.",
+   "noktalar": [
+    "First voice all the fears with an accusation audit",
+    "Anchor emotions to low expectations",
+    "Then bring loss aversion into play",
+    "The UAE example: from $2,000 to $500, accepted without complaint",
+    "“I wanted to bring this opportunity to you before I took it to someone else”"
+   ]
+  },
+  {
+   "baslik": "Tactic 2 — Let the other guy go first… most of the time (Let the other guy go first)",
+   "metin": "Anchoring emotions is useful, but when it comes to price, going first is not always good. When Raymond Chandler, new to Hollywood, met Billy Wilder about Double Indemnity (1944), he made the first offer: $150 a week, and he said he would finish in three weeks. Wilder and the producer had planned to pay $750 a week and knew that screenplays took months; they took pity on him and found Chandler an agent. Voss's student Jerry asked a New York financial firm for $110,000, because it meant a 30 percent raise; after he started, he learned that everyone in his program had started at $125,000. The problem is that neither side comes to the table with perfect information. If you let the other side open, you might get lucky: the first offer may be higher than the closing figure you had in mind, and you avoid the winner's curse or buyer's remorse. But be prepared: a skilled counterpart will throw out an extreme anchor to bend you, the way an iPhone marked down from $600 to $400 starts to look reasonable. This is the “anchor and adjustment” effect: we estimate the sequence 8×7×6×5×4×3×2×1 as larger than the same sequence in reverse. Still, there is no rule saying “never open”; with an amateur, or with a professional who knows the market, you can open for the sake of speed. But remember, your reputation precedes you.",
+   "noktalar": [
+    "Chandler asked for $150; Wilder was ready to pay $750",
+    "Jerry asked for $110,000; the others had started at $125,000",
+    "If the other side opens, you are protected from the winner's curse",
+    "Prepare yourself psychologically for an extreme anchor",
+    "Anchor and adjustment: we estimate starting from the first numbers",
+    "“Never open” is not an absolute rule; reputation matters"
+   ]
+  },
+  {
+   "baslik": "Tactic 3 — Establish a range (Establish a range)",
+   "metin": "Opening first rarely helps, but there is a way to seem to make an offer and bend reality in the process: alluding to a range. When you are asked to name your terms or price, you recall a similar deal that establishes your “ballpark,” the best possible ballpark, of course. Instead of saying “I'm worth $110,000,” Jerry could have said, “At top places like X Corp., people in this job get between $130,000 and $170,000.” That gets the message across without pushing the other side into a defensive position, and it gets them thinking at higher levels. Research shows that people who hear an extreme anchor unconsciously adjust their expectations in that direction, and many go straight to their limit. In a study by Columbia Business School psychologists, applicants who named a range received significantly higher salaries than those who named a single number, especially when they used a “bolstering range,” in which the low end was the figure they actually wanted. If you offer a range, expect the other side to come in at the low end.",
+   "noktalar": [
+    "Instead of a single number, cite a range from similar deals",
+    "Example: “At top places, $130,000–$170,000”",
+    "A range raises expectations without creating defensiveness",
+    "Columbia study: those who named a range got higher salaries",
+    "Bolstering range: the low end = the figure you actually want",
+    "The other side will come in at the low end"
+   ]
+  },
+  {
+   "baslik": "Tactic 4 — Pivot to nonmonetary terms (Pivot to nonmonetary terms)",
+   "metin": "People get hung up on “How much?”; but talking about numbers alone leads to a series of rigid positions defined by feelings of fairness and pride, in other words, to bargaining. One of the easiest ways to bend the other side's reality is to pivot to nonmonetary terms. After you set a high anchor, you can make your offer seem reasonable by offering things that are unimportant to you but could be important to them. If their offer is low, you can ask for things that matter more to you than to them. Because this can be difficult, it helps to throw out examples to start the brainstorming. When Voss was training the Memphis Bar Association, he normally charged $25,000 a day; the association made a much lower offer, then proposed a cover story about him in its magazine. A cover reaching the country's top lawyers was priceless advertising for him; for the association it cost nothing, because they had to put something on the cover anyway. Voss gave them a significant discount, and he now uses this example to trigger the other side's brainstorming when he names a price.",
+   "noktalar": [
+    "Talking about numbers alone leads to rigid bargaining",
+    "Offer things that are cheap for you and valuable to them",
+    "Ask for things that are cheap for them and valuable to you",
+    "Memphis Bar Association: a discount in exchange for a magazine cover",
+    "Start the brainstorming by giving examples"
+   ]
+  },
+  {
+   "baslik": "Tactic 5 — When you do talk numbers, use odd ones (Use odd numbers)",
+   "metin": "Every number has a psychological significance that goes beyond its value. In negotiating terms, some numbers seem more immovable than others. Numbers that end in zero feel like temporary placeholders, guesstimates that can easily be negotiated down. A non-round figure like $37,263, by contrast, is perceived as the result of careful calculation. Numbers like these feel serious and permanent to the other side, so use them to fortify your offers. In the Haiti and Angel Prado examples at the end of the chapter, this tactic also plays a decisive role.",
+   "noktalar": [
+    "A number ending in zero = feels like a temporary guess",
+    "A non-round number = a calculated, serious figure",
+    "Example: $37,263",
+    "A number that looks precise narrows the room for bargaining"
+   ]
+  },
+  {
+   "baslik": "Tactic 6 — Surprise with a gift (Surprise with a gift)",
+   "metin": "You can put the other side in a generous mood by setting an extreme anchor and then, after their inevitable first rejection, offering a surprise gift that is completely unrelated. Unexpected conciliatory gestures are extremely effective because they introduce a dynamic of reciprocity: the other side feels the need to answer your generosity in kind. Either they raise their offer or they look for a way to repay your kindness later; people feel obliged to repay debts of kindness. An example from international politics: in 1977 the Egyptian president Anwar Sadat made a surprise speech to the Israeli Knesset, dramatically advancing the negotiations for the Egypt–Israel peace treaty. The gesture involved no real concession, but it symbolized a major step toward peace.",
+   "noktalar": [
+    "The sequence: extreme anchor → first rejection → unrelated surprise gift",
+    "The gift triggers a sense of reciprocity",
+    "The other side raises its offer or repays you later",
+    "Sadat, 1977: a Knesset speech, a gesture rather than a concession"
+   ]
+  },
+  {
+   "baslik": "The end of the Haiti ransom: from $150,000 to $4,751",
+   "metin": "The nephew said the family could not find $150,000 but could pay between $50,000 and $85,000. Voss, knowing the money was party money, was aiming for $5,000; there would be no compromise, it was a matter of professional pride. He advised the nephew to anchor the idea that he had no money, without saying “no” and without offending the kidnappers' pride. When the kidnapper made a general threat and demanded the cash, the nephew gently questioned his fairness: “I'm sorry, but how are we supposed to pay if you're going to hurt her?” That raised the aunt's death, the very thing the kidnappers most wanted to avoid, because they were commodity traders. The nephew still hadn't named a figure; this war of attrition pushed the kidnappers into naming the first number: $50,000. With the question “How can I come up with that kind of money?” they dropped to $25,000. Then the nephew made his first offer: $3,000, an extreme low anchor. The line went silent, the nephew sweated, but he held tight. The kidnapper dropped to $10,000; the nephew answered with $4,751, a number that seemed to come from deep calculation. When the kidnapper said $7,500, the nephew “spontaneously” said he would throw in a new portable CD player and repeated the $4,751. Sensing there was no more money to be had, the kidnappers accepted; six hours later the aunt came home safely.",
+   "noktalar": [
+    "Target: $5,000; the family thought it could pay $50,000–85,000",
+    "Questioning fairness with a question, without saying “no”",
+    "The kidnappers named a number first: $50,000 → $25,000",
+    "An extreme low anchor: $3,000",
+    "$10,000 → $4,751 → $7,500 → CD player + $4,751 → accepted",
+    "The odd number, the surprise gift and patience worked together"
+   ]
+  },
+  {
+   "baslik": "Negotiating a better salary: three steps",
+   "metin": "Voss tells his MBA classes that his first goal is to single-handedly raise the school's ranking by teaching them to negotiate better salaries. He breaks the process into three parts. First, pleasant persistence on nonsalary terms: this is a kind of emotional anchoring that creates empathy with the boss and prepares a constructive environment; the more you talk about nonsalary terms, the more likely you are to hear the full range of options. A French-born student of his kept asking, with a big smile, for an extra week of vacation, saying that's what French people did; the company's hands were tied on vacation, but she was so delightful that they raised her salary offer. Second, salary terms without success terms is Russian roulette: once you have set the salary, define what success in your position means and the metrics for your next raise; that is meaningful for you and free for your boss. Third, spark their interest in your success and gain an unofficial mentor: sell yourself not as a headcount but as an ambassador who proves the manager's intelligence, and ask: “What does it take to be successful here?” According to the author, the exact wording of this question is critical; interviewers who were asked it leaned forward and said, “No one ever asked us that before.” The person who guides you will watch whether you follow their advice and will have a personal stake in your success.",
+   "noktalar": [
+    "1: Pleasant persistence on nonsalary terms",
+    "The French student: asked for vacation, got a salary increase",
+    "2: Salary terms without success terms is Russian roulette",
+    "A definition of success and metrics for the next raise are free for the boss",
+    "3: “What does it take to be successful here?”",
+    "The person who advises you becomes your unofficial mentor"
+   ]
+  },
+  {
+   "baslik": "Angel Prado: a salary negotiation that pulls together all the chapter's lessons",
+   "metin": "In the final term of the MBA his company was paying for, Angel Prado told his boss that once he graduated, the roughly $31,000 a year spent on his education should go to him as salary. The boss made no promise, but with pleasant persistence Angel planted the idea as an anchor. In the big meeting after graduation, he first raised a nonmonetary issue: a new title. The boss agreed at once; together they defined the duties and responsibilities of the new role, that is, the metrics of success. Angel then went quiet and waited for the boss to name the first number: adding $31,000 to his salary, a raise of almost 50 percent. Instead of countering, Angel kept talking, labeling his boss's feelings and showing empathy for the situation of the company, which was going through tough negotiations with investors. Then he asked to step away to print the job description; this pause created a sense of pre-deadline urgency in his boss. When he came back, the bottom of the page read “$134.5k—$143k”: non-round, high and in the form of a range. The boss raised his eyebrows and said $120,000; Angel said neither yes nor no and kept building empathy. In the middle of a sentence the boss went to $127,000, and finally he agreed to $134,500, starting in three months and contingent on the board's approval. Angel used the word positively by saying “That's fair,” and presented the raise as a partnership in which the boss would be his mentor: “I'm asking you, not the board, for the promotion.” The boss's reply: “I'll fight to get you this salary.”",
+   "noktalar": [
+    "An early anchor: let the ~$31,000 going to the MBA be added to salary",
+    "A nonmonetary request first: a new title and success metrics",
+    "The boss named the first number: +$31,000",
+    "Stepping away created pre-deadline urgency",
+    "A high range with odd numbers: $134.5k–$143k",
+    "The result: $134,500; “That's fair” and the mentor framing"
+   ]
+  },
+  {
+   "baslik": "Chapter 6 key lessons (Key Lessons)",
+   "metin": "Voss acknowledges that the techniques in this chapter seem concrete and easy, but that many people shy away from them because they seem manipulative. His answer: the best negotiators use these tools because they recognize the human mind as it is. We are emotional, irrational beings, but in predictable, pattern-filled ways. Using that knowledge is, according to the author, entirely rational. The chapter's six key lessons are summarized in the points below. As you bring them into your daily life, remember that the book itself warns against using these tools to crush the other side in ways that would damage your reputation.",
+   "noktalar": [
+    "Every negotiation is defined by wants and needs beneath the surface; knowing the Haitian kidnappers wanted party money makes the difference",
+    "Splitting the difference is wearing one black and one brown shoe; meeting in the middle is often bad for both sides",
+    "Approaching deadlines push people into haste and impulsive actions against their own interests",
+    "“Fair” is an emotional word; when it is used, don't be pulled into conceding; ask them to explain how you are mistreating them",
+    "Bend reality with anchors: first an emotional anchor, then an extreme anchor or a range; value depends on where you see it from",
+    "People take more risks to avoid a loss than to make a gain; show that standing still has a loss"
+   ]
+  }
+ ],
+ "puf": [
+  "Before presenting your offer, say out loud the negative thoughts that will be going through the other side's mind; someone anchored to low expectations receives your offer better.",
+  "When you offer something, also show the possibility of losing it: “I wanted to bring this to you before I took it to someone else.”",
+  "When buying or selling something whose market value you don't know, leave the first number to the other side; an offer higher than you expected may come.",
+  "If the other side throws out an extreme anchor, be prepared in advance; the first number is trying to pull you toward your limit.",
+  "When asked about salary, cite a market range instead of a single number, and make the low end of the range the figure you actually want.",
+  "When you give a range, accept from the start that the other side will come in at the low end; build your plan around that.",
+  "When you're stuck on price, look for things that are cheap for the other side but valuable to you: publicity, flexible hours, extra leave, easier payment terms.",
+  "If you're going to name a figure, pick a number that looks calculated, like 29,850 instead of 30,000.",
+  "After the first rejection, make a small, unrelated gesture; the sense of reciprocity pushes the other side to take a step too.",
+  "In a job interview, ask “What does it take to be successful here?”; listen carefully to the answer and then act on it.",
+  "After agreeing on salary, put the success metrics and the conditions for your next raise in writing.",
+  "Present yourself to your manager as living proof of their good decision; someone with a stake in your success will work for you.",
+  "After the other side names a number, don't counter right away; keep building empathy, and they will often start negotiating with themselves."
+ ],
+ "senaryolar": [
+  {
+   "durum": "As a freelancer, you have to tell a long-standing client that this month you can only work for half your usual fee.",
+   "soru": "Which opening best fits Voss's UAE example?",
+   "secenekler": [
+    "“My fee is halved this month; if you accept, we continue, and if not, we part ways.”",
+    "“Things are a bit tough for me this month; how much could you pay, I wonder?”",
+    "“I got a lousy proposition for you; you're going to think badly of me, and you'll be right.”",
+    "“My prices are fixed, but I've put together a special promotion for you this month.”"
+   ],
+   "aciklama": "In the book, Voss first anchors emotions to low expectations with an accusation audit, then brings loss aversion into play. Opening directly with a figure comes across as an insult."
+  },
+  {
+   "durum": "You are getting your first job offer and the company asks, “What are your salary expectations?” You are not sure of market rates.",
+   "soru": "According to the chapter, what is the best move?",
+   "secenekler": [
+    "I state a clear figure 30 percent above my current salary",
+    "I refuse to answer and postpone the meeting to another day",
+    "I name a low figure to play myself down so I don't lose the job",
+    "I cite a high range that this role earns at similar companies"
+   ],
+   "aciklama": "Jerry's mistake was naming a single, low figure. The book recommends alluding to a range that raises expectations without creating defensiveness (with the low end being your real target)."
+  },
+  {
+   "durum": "An association wants you as a speaker, but its budget is far below your fee.",
+   "soru": "According to Tactic 4, what do you do?",
+   "secenekler": [
+    "I refuse to lower my fee and turn the offer down completely",
+    "I ask about nonmonetary things that would be cheap for them and valuable to me",
+    "I halve my fee and propose settling in the middle",
+    "I ask them to pressure their own management to increase the budget"
+   ],
+   "aciklama": "As in the Memphis Bar Association example, terms such as a magazine cover, which cost the other side nothing but are valuable to you, can balance out a low offer."
+  },
+  {
+   "durum": "You are setting the asking price to sell your used motorcycle.",
+   "soru": "According to Tactic 5, which price looks to the other side as if it leaves less room for bargaining?",
+   "secenekler": [
+    "Exactly $4,500",
+    "$4,475",
+    "Exactly $4,000",
+    "Exactly $5,000"
+   ],
+   "aciklama": "Numbers ending in zero look like temporary guesses; a non-round number gives the impression of a calculated, permanent figure."
+  },
+  {
+   "durum": "A seller named a very high price at the first meeting; you politely declined, and he fell into a short silence.",
+   "soru": "If the seller were applying Tactic 6, what would he do next?",
+   "secenekler": [
+    "He would cut the price in half at once and say it was his final offer",
+    "He would put the draft contract in front of you and press you to sign",
+    "He would offer a small gesture or gift unrelated to the deal",
+    "He would explain that competitors' prices are even higher"
+   ],
+   "aciklama": "In Tactic 6, an unrelated surprise gift after the extreme anchor and the first rejection triggers a sense of reciprocity; the other side then feels the need to take a step too."
+  },
+  {
+   "durum": "At the end of a job interview, you are asked, “Is there anything you'd like to ask us?”",
+   "soru": "Which question does the book recommend?",
+   "secenekler": [
+    "“What does it take to be successful here?”",
+    "“What is the company's strategy for the next five years?”",
+    "“What exactly is the salary band for this position?”",
+    "“Could you tell me when I might be promoted?”"
+   ],
+   "aciklama": "According to Voss, the exact wording of this question is critical: it turns the interviewer into an unofficial mentor who guides you and invests in your success."
+  },
+  {
+   "durum": "In your new job, you have agreed on your salary with your boss. The meeting is about to wrap up.",
+   "soru": "Under the principle “salary terms without success terms is Russian roulette,” what should the final step be?",
+   "secenekler": [
+    "Thank them quickly and leave the room fast before the deal falls apart",
+    "Ask for the salary in writing and not get into any other topics",
+    "Immediately launch a brand-new round of negotiation over extra benefits and bonuses",
+    "Define, together with the boss, what success means and the metrics for the next raise"
+   ],
+   "aciklama": "The book recommends defining the role's success metrics and the metrics for the next raise after the salary; this is valuable for you and free for the boss."
+  },
+  {
+   "durum": "In your raise meeting, your boss has named the first number; it is higher than you expected but below your target.",
+   "soru": "What had Angel Prado done?",
+   "secenekler": [
+    "He had kept the conversation going with empathy and labeling instead of countering",
+    "He had accepted the number at once and sincerely thanked his boss",
+    "He had openly threatened, saying he had a better offer from another company",
+    "He had immediately named his own figure as a round number"
+   ],
+   "aciklama": "To avoid getting stuck in a “How much?” debate, Angel labeled his boss's feelings and showed empathy for his situation; then he presented his high, odd-numbered range in writing."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What does the coffee mug example show?",
+   "secenekler": [
+    "That used items always lose value over time",
+    "That people sell their own belongings cheaply",
+    "That value changes with the object's position relative to the person",
+    "That items with flag designs attract more interest"
+   ],
+   "aciklama": "The same mug seems worth about $3.50 when buying and $5–7 when selling; all that changes is the mug's position relative to you."
+  },
+  {
+   "soru": "Who developed Prospect Theory?",
+   "secenekler": [
+    "Sinaceur and Tiedens",
+    "Malhotra and Bazerman",
+    "Ames and Wazlawek",
+    "Kahneman and Tversky"
+   ],
+   "aciklama": "Prospect Theory was put forward in 1979 by Daniel Kahneman and Amos Tversky."
+  },
+  {
+   "soru": "What does the Certainty Effect refer to?",
+   "secenekler": [
+    "Taking more risk than usual in the face of a possible loss",
+    "Trusting someone who speaks with certainty more",
+    "Making estimates based on the first number heard",
+    "Choosing what is certain even when a probability is better"
+   ],
+   "aciklama": "People are drawn to what is certain even when a probability is the better choice."
+  },
+  {
+   "soru": "In the book's $10,000 / $9,499 example, what do people do in the loss scenario?",
+   "secenekler": [
+    "They immediately prefer the certain loss of $9,499",
+    "They refuse to choose",
+    "They look for someone to share the loss with",
+    "They choose the 95 percent chance of losing $10,000"
+   ],
+   "aciklama": "People who choose the sure thing with gains go for the risky 95 percent option with losses, in order to have a chance of avoiding the loss."
+  },
+  {
+   "soru": "According to Voss, what does it take to get real leverage in a tough negotiation?",
+   "secenekler": [
+    "Proving in full detail, point by point, that you can give them what they want",
+    "Being able to stay silent longer than the other side",
+    "Persuading them they will lose something concrete if the deal falls through",
+    "Always making the first and highest offer yourself"
+   ],
+   "aciklama": "Because of loss aversion, it is not enough to show the other side only the gain; they need to see that they have something concrete to lose."
+  },
+  {
+   "soru": "On the UAE project, what daily fee did Voss have to offer his subcontractors?",
+   "secenekler": [
+    "$500 instead of $2,000 a day",
+    "$1,000 instead of $2,000",
+    "$750 instead of $2,500",
+    "$1,500 instead of $2,000"
+   ],
+   "aciklama": "He offered $500 for a few months to contractors who normally earned $2,000 a day; all of them accepted."
+  },
+  {
+   "soru": "Which sentence triggered loss aversion in the UAE calls?",
+   "secenekler": [
+    "“This offer is valid only today; I'm withdrawing it completely tomorrow morning.”",
+    "“I wanted to bring this opportunity to you before I took it to someone else.”",
+    "“Without you, the project will be cancelled entirely.”",
+    "“I'll double your fee in the future.”"
+   ],
+   "aciklama": "With this sentence, the issue was no longer dropping from $2,000 to $500 but not losing the $500 to someone else."
+  },
+  {
+   "soru": "What was Raymond Chandler's mistake in the Double Indemnity negotiation?",
+   "secenekler": [
+    "Making the first offer and asking for far less than expected",
+    "Sitting down without an agent and hastily signing the contract without reading it",
+    "Having the whole screenplay read before delivery",
+    "Talking only to the director and not to the producer"
+   ],
+   "aciklama": "Chandler asked for $150 a week; Wilder and the producer had planned to pay $750."
+  },
+  {
+   "soru": "What is the winner's curse?",
+   "secenekler": [
+    "The advantage gained by the side that makes the first offer",
+    "The belief that the winner must lose the next negotiation",
+    "The regret of feeling you overpaid or sold too cheaply",
+    "The winner of the negotiation losing the relationship"
+   ],
+   "aciklama": "If you open first and the other side accepts at once, you are left feeling you overpaid or sold too cheaply; letting the other side open protects you from this."
+  },
+  {
+   "soru": "Which effect does the 8×7×6×5×4×3×2×1 example demonstrate?",
+   "secenekler": [
+    "The Certainty Effect",
+    "The anchor and adjustment effect",
+    "The similarity principle",
+    "The principle of reciprocity"
+   ],
+   "aciklama": "Because people focus on the first numbers and extrapolate, they estimate this sequence as larger than the reverse sequence."
+  },
+  {
+   "soru": "According to the Columbia Business School study, which applicants received the highest salaries?",
+   "secenekler": [
+    "Those who named a range whose low end was their real target",
+    "Those who named no number and waited",
+    "Those who named a single, round number",
+    "Those who boldly asked for exactly double their previous salary"
+   ],
+   "aciklama": "Those who named a range received higher salaries, especially with a bolstering range whose low end was the figure they actually wanted."
+  },
+  {
+   "soru": "When you propose a range, what should you expect from the other side?",
+   "secenekler": [
+    "That they will offer the midpoint of the range",
+    "That they will come in at the low end",
+    "That they will accept the high end",
+    "That they will reject the range outright"
+   ],
+   "aciklama": "Voss warns clearly: if you give a range, expect the other side to come in at the low end; that is why the low end should be your target."
+  },
+  {
+   "soru": "In the Memphis Bar Association example, what did Voss get in return for his fee discount?",
+   "secenekler": [
+    "A second training contract for the following year",
+    "Discounted book sales for association members",
+    "All his expenses being covered by the association",
+    "A cover story about him in the association's magazine"
+   ],
+   "aciklama": "The cover story cost the association nothing but was priceless advertising for Voss."
+  },
+  {
+   "soru": "Why is it a problem to talk about numbers alone?",
+   "secenekler": [
+    "Because numbers are always open to calculation errors",
+    "Because the numbers named can be considered legally binding",
+    "Because it leads to rigid bargaining defined by fairness and pride",
+    "Because it sends the other side a clear message of distrust and suspicion"
+   ],
+   "aciklama": "Talking only about “How much?” leads to rigid positions shaped by feelings of fairness and pride."
+  },
+  {
+   "soru": "What is the effect of a number like $37,263?",
+   "secenekler": [
+    "It gives the other side an open invitation to bargain",
+    "It helps conceal who made the first offer",
+    "Because it is easy to remember, it noticeably speeds up the deal in every case",
+    "It looks like the result of careful calculation and seems permanent"
+   ],
+   "aciklama": "Non-round numbers are perceived as serious and permanent; those ending in zero look like temporary guesses."
+  },
+  {
+   "soru": "Anwar Sadat's 1977 speech to the Knesset is an example of which tactic?",
+   "secenekler": [
+    "An extreme anchor followed by an emotional anchor",
+    "Openly telling the other side your deadline",
+    "The surprise gift and reciprocity",
+    "Pivoting to nonmonetary terms"
+   ],
+   "aciklama": "The unexpected gesture, which involved no real concession but symbolized a major step toward peace, triggered reciprocity."
+  },
+  {
+   "soru": "In the Haiti ransom, what was the nephew's first offer?",
+   "secenekler": [
+    "$5,000",
+    "$3,000",
+    "$7,500",
+    "Exactly $4,751"
+   ],
+   "aciklama": "After the kidnappers dropped to $25,000, the nephew offered $3,000 as an extreme low anchor."
+  },
+  {
+   "soru": "At the close of the Haiti negotiation, what did the nephew offer in addition to the $4,751?",
+   "secenekler": [
+    "A portable CD player",
+    "A new mobile phone and line",
+    "A motorcycle",
+    "A wristwatch"
+   ],
+   "aciklama": "The nephew “spontaneously” said he would throw in a new portable CD player and repeated the $4,751; the kidnappers accepted."
+  },
+  {
+   "soru": "What does the phrase “salary terms without success terms is Russian roulette” recommend?",
+   "secenekler": [
+    "Also setting a definition of success and the metrics for the next raise",
+    "Taking big risks in salary negotiations and asking for as high a figure as possible",
+    "Tying salary entirely to a performance bonus",
+    "Not raising the salary issue at all in the first year"
+   ],
+   "aciklama": "A definition of success in the position and the metrics for the next raise are meaningful for you and free for the boss."
+  },
+  {
+   "soru": "What did Angel Prado's written salary request look like?",
+   "secenekler": [
+    "An odd-numbered range: $134.5k–$143k",
+    "A single round figure: exactly $140,000",
+    "50 percent above his previous salary",
+    "$120,000 excluding bonus"
+   ],
+   "aciklama": "This non-round, high figure in the form of a range both looked calculated and made the low end seem reasonable."
+  },
+  {
+   "soru": "What was the outcome of Angel Prado's negotiation?",
+   "secenekler": [
+    "They agreed on $127,000",
+    "$134,500, starting in three months and subject to board approval",
+    "The requested $143,000 was approved immediately",
+    "$120,000, a new title and two extra weeks of annual leave"
+   ],
+   "aciklama": "The boss agreed to $134,500, starting in three months and contingent on the board of directors' approval, and said, “I'll fight to get you this salary.”"
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The coffee mug experiment",
+   "arka": "~$3.50 when buying, $5–7 when selling: value depends on the position relative to the person."
+  },
+  {
+   "on": "The $20 errand",
+   "arka": "$400 an hour pleases you; learning the other person made a million makes you angry."
+  },
+  {
+   "on": "Prospect Theory",
+   "arka": "Kahneman and Tversky, 1979: explains how we make risky choices."
+  },
+  {
+   "on": "Certainty Effect",
+   "arka": "Preferring what is certain even when a probability is better."
+  },
+  {
+   "on": "Loss Aversion",
+   "arka": "To prevent a loss, we take bigger risks than we would for an equal gain."
+  },
+  {
+   "on": "The condition for real leverage",
+   "arka": "The other side seeing that they will lose something concrete if the deal falls through."
+  },
+  {
+   "on": "Tactic 1",
+   "arka": "Anchor their emotions: low expectations through an accusation audit, then loss aversion."
+  },
+  {
+   "on": "The UAE contractors example",
+   "arka": "$500 instead of $2,000; “I wanted to bring this to you before I took it to someone else” → everyone accepted."
+  },
+  {
+   "on": "Tactic 2",
+   "arka": "In monetary bargaining, let the other side open most of the time; but be prepared for an extreme anchor."
+  },
+  {
+   "on": "Chandler and Wilder",
+   "arka": "Chandler asked for $150 a week; the producers were ready to pay $750."
+  },
+  {
+   "on": "Jerry's salary mistake",
+   "arka": "He asked for $110,000 (a 30 percent raise); everyone in the program started at $125,000."
+  },
+  {
+   "on": "Anchor and adjustment",
+   "arka": "We adjust from the first reference points; the sequence 8×7×…×1 is estimated as larger."
+  },
+  {
+   "on": "Tactic 3",
+   "arka": "Establish a range: cite the best “ballpark” from similar deals (e.g., $130,000–$170,000)."
+  },
+  {
+   "on": "Bolstering range",
+   "arka": "A range whose low end is the figure you actually want; the other side comes in at the low end."
+  },
+  {
+   "on": "Tactic 4",
+   "arka": "Pivot to nonmonetary terms: things cheap for them and valuable to you (the Memphis Bar Association magazine cover)."
+  },
+  {
+   "on": "Tactic 5",
+   "arka": "Use non-round numbers: $37,263 looks calculated and permanent."
+  },
+  {
+   "on": "Tactic 6",
+   "arka": "An unrelated surprise gift after the extreme anchor and the first rejection: triggers reciprocity."
+  },
+  {
+   "on": "Anwar Sadat, 1977",
+   "arka": "A surprise speech at the Knesset: a gesture that was not a concession but advanced peace."
+  },
+  {
+   "on": "The Haiti ransom ladder",
+   "arka": "$150,000 → $50,000 → $25,000 → ($3,000) → $10,000 → ($4,751) → $7,500 → CD player + $4,751 → accepted."
+  },
+  {
+   "on": "The three steps of salary negotiation",
+   "arka": "Pleasant persistence on nonsalary terms; define success terms; spark interest in your success and gain a mentor."
+  },
+  {
+   "on": "The unofficial mentor question",
+   "arka": "“What does it take to be successful here?”"
+  },
+  {
+   "on": "Angel Prado's result",
+   "arka": "$134.5k–$143k range → $120,000 → $127,000 → $134,500; “I'll fight to get you this salary.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

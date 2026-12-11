@@ -1,0 +1,442 @@
+{
+ "id": "nv01",
+ "kitap": "voss",
+ "bolum": "Introduction — The new rules of negotiation",
+ "baslik": "The new rules: negotiation is an emotional game",
+ "alt": "The FBI approach that surprised Harvard professors, and the birth of tactical empathy",
+ "ozet": "Chris Voss explains that the methods the FBI developed in kidnapping negotiations also work in business and everyday life. According to the book, a human being is not a rational calculator but an emotional creature driven by fears and needs; that is why the heart of negotiation is not logic but tactical empathy.",
+ "dersler": [
+  {
+   "baslik": "The role-play at Harvard: “How am I supposed to do that?”",
+   "metin": "When Voss attends a short executive course at Harvard, Robert Mnookin invites him for coffee; then Gabriella Blum also walks into the room, and a tape recorder is placed on the table. Mnookin takes on the role of the kidnapper: “We've got your son, Voss. Give us one million dollars or he dies.” After a long, slow stare, Voss smiles and asks: “How am I supposed to do that?” He then apologizes and addresses his counterpart by his first name (“I'm sorry, Robert, how do I know he's even alive?”), which seeds warmth into the conversation and complicates the other side's plan to bulldoze him. These are the open-ended questions the book later calls calibrated questions: the other side can respond to them, but they have no fixed answer. They buy you time, give your counterpart the illusion that they are in control, and shift the frame of the conversation from “how will I respond to the threat” to the problem of “how will we arrange the money.” After three minutes both Mnookin and Blum are stuck; Mnookin finally says, “I suppose the FBI might have something to teach us.”",
+   "noktalar": [
+    "Calibrated question: an open-ended question that can be answered but has no fixed answer",
+    "It buys time and gives the other side the illusion of control",
+    "Apology + first name = seeding warmth into the conversation",
+    "The frame shifts to the other side solving your problem"
+   ]
+  },
+  {
+   "baslik": "The smartest “dumb guy” in the room",
+   "metin": "In 2006 Voss gets into Harvard Law School's Winter Negotiation Course; among 144 elite students he is the only outsider. His instructor is Sheila Heen. In a buyer-seller simulation, his counterpart Andy (a pseudonym) defends every offer with airtight logic, while Voss answers each time with some variation of “How am I supposed to do that?” In the end he gets Andy's entire budget, even though Andy's brief required him to hold a quarter of it back in reserve for future work. The next day the same thing happens with another partner. Voss compares himself to Roger Federer traveling back to a 1920s tournament of wood rackets with a titanium racket. Heen remarks that all Voss seems to do is say “No” and stare; Voss replies, “I just ask the same three or four open-ended questions over and over and over and over. They get worn out answering and give me everything I want.” These questions seem to insinuate that the other side is being dishonest and unfair, and that pushes them to negotiate with themselves.",
+   "noktalar": [
+    "Ask the same 3–4 open-ended questions again and again",
+    "These questions sound like “No” but are not hostile",
+    "The other side starts negotiating against their own offer",
+    "Intelligence and logic alone cannot beat emotional skill"
+   ]
+  },
+  {
+   "baslik": "We are all emotional animals",
+   "metin": "The lesson Voss takes away from Harvard is this: without a deep understanding of human psychology, and without accepting that we are all irrational, impulsive, emotionally driven creatures, raw intelligence and mathematical logic are of little help in a negotiation. According to the author, we may be the only animal that haggles, but we are still animals: we react first from our invisible fears, needs, perceptions, and desires. The Harvard approach, by contrast, rested on intellectual power, logic, acronyms such as BATNA and ZOPA, rational notions of value, and a moral concept of fairness. On top of this sat a script (a process) of offers and counteroffers in a set order, as if doing a, b, c, and d in sequence would get you x. In real life, however, you may have to do a, then d, and then maybe q. Voss's conclusion is striking: what is the difference between a bank robber who takes hostages and a hardball CEO driving down the price of a billion-dollar acquisition? In his view, kidnappers are just businessmen trying to get the best price.",
+   "noktalar": [
+    "A negotiator reacts first with emotion, then with logic",
+    "BATNA/ZOPA and fixed scripts miss the messiness of real life",
+    "Real negotiation may go a→d→q rather than a→b→c",
+    "Both the kidnapper and the CEO are bargainers seeking the best price"
+   ]
+  },
+  {
+   "baslik": "Old-school negotiation and the disasters that changed it",
+   "metin": "Hostage taking and hostage negotiation are as old as history: the Old Testament has hostages taken as spoils of war, and Rome had the sons of vassal princes sent to Rome as a guarantee of loyalty. According to the book, until the Nixon administration the hostage problem was essentially handled by sending in troops and trying to shoot the hostages free; the police talked only until they figured out how to intervene with guns. In 1971, when the Attica prison riot was put down by force, 39 hostages were killed; at the 1972 Munich Olympics, 11 Israeli athletes and coaches died after a botched rescue attempt. The biggest turning point came on an airport tarmac in Jacksonville on October 4, 1971: George Giffe Jr. had hijacked a chartered plane; two hostages convinced Giffe to let them off the plane, but impatient agents shot out the engine, and Giffe killed his wife, the pilot, and himself. In the 1975 Downs v. United States decision, the court wrote that the FBI had turned a successful ‘waiting game’ into a ‘shooting match’ and that a reasonable attempt at negotiation must be made before a tactical intervention. After that, the NYPD set up the country's first dedicated crisis negotiation team, and the FBI and others followed.",
+   "noktalar": [
+    "The old method: talk, then resolve it with guns (brute force)",
+    "Attica 1971 (39 hostages), Munich 1972 (11 athletes)",
+    "Jacksonville, October 4, 1971, and the Downs v. United States decision (1975)",
+    "The court: a reasonable negotiation is required before a tactical intervention",
+    "The NYPD set up the first dedicated crisis negotiation team"
+   ]
+  },
+  {
+   "baslik": "Heart vs. mind: the “Getting to Yes” model",
+   "metin": "The Harvard Negotiation Project was founded in 1979; two years later its cofounders, Roger Fisher and William Ury, published Getting to Yes. This approach aimed to systematize problem solving so that the parties could reach a mutually beneficial deal. Its core assumption was that the emotional brain could be overcome by a joint, rational problem-solving mindset. It had four tenets: separate the person (the emotion) from the problem; don't get wrapped up in the other side's position (what they are asking for) but focus on their interests (why they are asking for it); work together to generate win-win options; and establish mutually agreed-upon standards for evaluating solutions. Voss finds this synthesis brilliant and says that for years the FBI and the NYPD followed this approach too. The book's central thesis, however, is that without tools for reading the emotional foundation, this model remains incomplete.",
+   "noktalar": [
+    "Harvard Negotiation Project: 1979; Getting to Yes: two years later",
+    "1) Separate the person from the problem",
+    "2) Focus on interests, not positions",
+    "3) Generate win-win options; 4) Establish mutually agreed standards"
+   ]
+  },
+  {
+   "baslik": "Behavioral economics: feeling is a form of thinking",
+   "metin": "The economist Amos Tversky and the psychologist Daniel Kahneman launched behavioral economics by showing that man is a very irrational beast; Kahneman won a Nobel Prize. Their finding, in the book's words: feeling is a form of thinking. Kahneman and Tversky identified more than 150 cognitive biases (Cognitive Bias) that distort the way we see the world. The Framing Effect: we evaluate the same choice differently depending on how it is presented; moving from 90% to 100% feels more valuable than moving from 45% to 55%. Prospect Theory: we take unwarranted risks in the face of uncertain losses. Loss Aversion: we act to avert a loss more readily than to achieve an equal gain. In his 2011 book Thinking, Fast and Slow, Kahneman describes two systems: System 1 is fast, instinctive, and emotional; System 2 is slow, deliberative, and logical. System 1 is far more influential and feeds System 2's answers; in Voss's image, it is the spring that feeds the river. In the Andy example, the question “How am I supposed to do that?” made Andy's System 1 feel that his offer wasn't good enough, and his System 2 then made giving a better offer seem rational. According to the author, negotiating with System 2 concepts without being able to read the emotional foundation is like trying to make an omelet without first knowing how to crack an egg.",
+   "noktalar": [
+    "More than 150 cognitive biases (Kahneman and Tversky)",
+    "Framing: 90%→100% feels more valuable than 45%→55%",
+    "Loss aversion: avoiding a loss motivates more strongly than an equal gain",
+    "System 1 (fast, emotional) steers System 2 (slow, logical)",
+    "How questions are delivered affects System 1, which in turn shapes the answer"
+   ]
+  },
+  {
+   "baslik": "The FBI gets emotional: the birth of tactical empathy",
+   "metin": "The sieges at Ruby Ridge, Idaho, in 1992 and at the Branch Davidian compound in Waco in 1993 made it clear that most hostage incidents are not rational problem-solving situations; as Voss asks, have you ever tried to devise a win-win solution with a guy who thinks he's the messiah? In October 1993, deputy attorney general Philip B. Heymann issued the report “Lessons of Waco”; in 1994 FBI director Louis Freeh formed the Critical Incident Response Group (CIRG), combining the negotiation, crisis management, behavioral sciences, and hostage rescue teams. Around that time, Fred Lanceley and Gary Noesner asked thirty-five experienced officers how many had dealt with a classic bargaining situation: not one hand went up. When they asked who had negotiated with someone in emotional crisis with no clear demands, every hand went up. From then on, training shifted away from quid pro quo bargaining toward the psychological skills of crisis intervention: calming people down, establishing rapport, gaining trust, eliciting the verbalization of needs, and demonstrating empathy. Underlying it all is a universal premise: people want to be understood and accepted, and listening is the cheapest, yet most effective concession we can make. According to psychotherapy research, people who feel listened to listen to themselves more carefully, become less defensive, and open up to other points of view. The concept at the center of the book is called Tactical Empathy: listening as a martial art. According to the author, listening is not passive; it is the most active thing you can do.",
+   "noktalar": [
+    "Ruby Ridge (1992) and Waco (1993) were the turning points",
+    "CIRG was formed in 1994",
+    "None of the 35 officers had faced a “classic bargaining” situation",
+    "Listening is the cheapest, yet most effective concession",
+    "Tactical empathy: listening as a martial art"
+   ]
+  },
+  {
+   "baslik": "Life is negotiation",
+   "metin": "According to Voss, most of our interactions at work and at home are the expression of a simple, animalistic urge: “I want.” I want you to free the hostages; I want you to accept that $1 million contract; I want to pay $20,000 for that car; I want a 10 percent raise; I want you to go to sleep at 9 p.m. Negotiation has two vital functions: information gathering and behavior influencing. According to the book, negotiation is “communication with results”; since conflict is inevitable in every relationship, you need to know how to get what you want from it without inflicting damage. The first step is to get over your aversion to negotiating: you don't need to like it; it is enough to accept that this is how the world works. Negotiation is not browbeating or grinding the other side down; it is playing the emotional game that human society is set up for. You get what you ask for, but you have to ask correctly. This is also where the book's title comes from: a hostage negotiator cannot say to a bank robber, “Okay, you've taken four hostages. Let's split the difference—give me two, and we'll call it a day?” He has to get everything he asks for, without giving anything back of substance, and leave the other side feeling they have a good relationship.",
+   "noktalar": [
+    "Negotiation = information gathering + behavior influencing",
+    "Negotiation is communication with results",
+    "You don't have to like negotiating; you just have to accept it",
+    "Ask for what you want, but ask correctly",
+    "Splitting the difference is not an option in hostage negotiation"
+   ]
+  },
+  {
+   "baslik": "The book's roadmap",
+   "metin": "Voss compares the book to building a house: first the foundation, then the load-bearing walls, the roof, and the interior decoration. First come the Active Listening techniques (Mirroring, Silences, the Late-Night FM DJ Voice), then Tactical Empathy with Labeling and the Accusation Audit. Next comes why “No” starts the negotiation, the power of the phrase “That's right,” and Summaries and Paraphrasing. Later chapters cover bending reality (deadlines, the idea of fairness, anchoring), Calibrated Questions that begin with “How?” and “What?”, guaranteeing the implementation phase, the Ackerman system for hard bargaining, and the Black Swan: the three to five pieces of information in every negotiation that, were they to be uncovered, would change everything. Each chapter opens with a hostage story, followed by the theory and tools, and then real-life cases such as salary negotiations, buying a car, or problems at home. The Appendix contains a preparation tool called the Negotiation One Sheet; according to the author, preparation is critical to successful negotiation.",
+   "noktalar": [
+    "Order: active listening → tactical empathy → “No” and “That's right” → framing → questions → bargaining → Black Swan",
+    "Black Swan: 3–5 hidden pieces of information that would change everything",
+    "The Ackerman system: a process for making offers",
+    "The Negotiation One Sheet for preparation (Appendix)"
+   ]
+  }
+ ],
+ "puf": [
+  "When an offer backs you into a corner, ask in a calm voice, “How am I supposed to do that?” Without refusing, you invite the other side to solve your problem.",
+  "Don't answer a harsh opening harshly; add warmth with a short apology and your counterpart's name.",
+  "Don't hesitate to repeat the same few open-ended questions; the other side will often improve their own offer.",
+  "Don't assume your counterpart will behave “rationally”; think first about their fears and needs.",
+  "Watch the frame when you present your offer: people care more about avoiding a loss than about achieving an equal gain.",
+  "Don't memorize a ready-made script and try to follow it in order; the conversation may jump from a to d, and from there to q.",
+  "See listening as a concession: it is the cheapest, yet most effective one.",
+  "Boil conversations about a raise, rent, or a car price down to the sentence “I want”; get clear on what you actually want.",
+  "You don't have to like negotiating, but don't avoid asking. Ask for what you want, and ask correctly.",
+  "Prepare before you sit down at the table; write down your goal and your questions in the spirit of the Negotiation One Sheet at the end of the book.",
+  "Don't treat meeting in the middle (splitting the difference) as an automatic solution; first learn what the other side really needs."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A used-car salesman says, “This is the final price; if you don't buy today, someone else will,” and explains at length why his offer makes sense. It is over your budget.",
+   "soru": "Based on the book's Harvard example, what is the most effective first move?",
+   "secenekler": [
+    "State your budget openly and offer to split the difference",
+    "Try to refute the gaps in the salesman's logic one by one",
+    "Bluff by saying you saw a cheaper one at another dealership",
+    "Ask in a calm voice, “How am I supposed to pay that price?”"
+   ],
+   "aciklama": "A calibrated question like the “How am I supposed to do that?” that Voss used against Andy pushes the other side to solve your problem without you refusing, and leads them to negotiate against their own offer."
+  },
+  {
+   "durum": "At your annual review, your boss responds to your request for a raise: “You can see the state of the company; if you think rationally, you shouldn't ask for a raise this year.”",
+   "soru": "Which approach best fits the book's central thesis about human nature?",
+   "secenekler": [
+    "Prove your logic with a presentation full of numbers",
+    "First try to understand your boss's worries and pressures",
+    "Accept that your boss is deciding completely rationally",
+    "End the conversation at once and send HR a formal written request"
+   ],
+   "aciklama": "According to the author, people react first with their fears and needs (System 1). Offering logic without understanding the emotional foundation is like trying to make an omelet without knowing how to crack an egg."
+  },
+  {
+   "durum": "Your landlord wants to talk about a rent increase. You think, “I don't like haggling; I'll just accept whatever he says.”",
+   "soru": "What does Voss recommend for this attitude?",
+   "secenekler": [
+    "People who dislike haggling should not engage and should accept the increase",
+    "Pressure the landlord and keep pushing until you wear him down",
+    "Hand the matter entirely to a lawyer and skip the conversation",
+    "Accept that negotiation is unavoidable even if you dislike it, and ask"
+   ],
+   "aciklama": "According to the book, the first step is to get over your aversion to negotiating: you don't have to like it, but you must ask for what you want correctly. Negotiating does not mean grinding someone down or wearing them out."
+  },
+  {
+   "durum": "In a job interview, the other side says: “Our offer is 40,000, you asked for 50; let's meet at 45, that would be fair.”",
+   "soru": "How should you think about this in light of the principle in the book's title?",
+   "secenekler": [
+    "Understand the needs first instead of automatically splitting the difference",
+    "Meeting in the middle is always the fairest and smartest solution",
+    "If you accept right away you protect the relationship; nothing else matters",
+    "Lowering your own figure to 42 is a sign of good faith"
+   ],
+   "aciklama": "According to Voss, a hostage negotiator cannot say “let's split the difference.” Rather than an automatic midpoint, discovering the other side's real needs and constraints produces a better result."
+  },
+  {
+   "durum": "A friend buying a house follows memorized steps with the real estate agent in order: first the opening offer, then the counteroffer, then the final offer. The agent unexpectedly switches to another topic, and your friend doesn't know what to do.",
+   "soru": "How does the book explain this situation?",
+   "secenekler": [
+    "Your friend should have followed the script more strictly",
+    "Real negotiation doesn't follow a fixed order; flexibility is needed",
+    "The negotiation is void because the agent broke the rules of the game",
+    "In such situations the best thing is to leave the table at once"
+   ],
+   "aciklama": "The author criticizes the Harvard approach for relying on an a-b-c-d sequence, as if dealing with a robot; in reality you may need to jump from a to d, and then to q."
+  },
+  {
+   "durum": "You and your partner can't agree on vacation plans. You list all the logical reasons, but your partner is becoming more and more defensive.",
+   "soru": "According to the book's idea of tactical empathy, what should you do?",
+   "secenekler": [
+    "Repeat your reasons more loudly and more clearly",
+    "Close the subject completely and never bring it up again",
+    "Stop and listen to what your partner feels and why it matters",
+    "Suggest calling a mutual friend as referee and taking a vote"
+   ],
+   "aciklama": "According to the book, people who feel listened to become less defensive and open up to other points of view. Listening is the cheapest, yet most effective concession."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What was the first question Voss used against Mnookin at Harvard?",
+   "secenekler": [
+    "“How am I supposed to do that?”",
+    "“Can I hear my son's voice?”",
+    "“How much of a discount will you give?”",
+    "“Why are you asking for so much money?”"
+   ],
+   "aciklama": "After a long stare, Voss smiled and asked, “How am I supposed to do that?” This is a calibrated question."
+  },
+  {
+   "soru": "According to the book, what is the key feature of calibrated questions?",
+   "secenekler": [
+    "They can only be answered with yes or no",
+    "They are designed to make the other side feel guilty",
+    "They can be answered but have no fixed answer",
+    "They can only be used when discussing price"
+   ],
+   "aciklama": "Calibrated questions are open-ended questions that the other side can respond to but that have no single correct answer."
+  },
+  {
+   "soru": "Voss used an apology and a first name by saying “I'm sorry, Robert.” What was his aim?",
+   "secenekler": [
+    "To admit his mistake and back down",
+    "To correct himself for being disrespectful to the professor",
+    "To leave a formal statement on the tape recorder",
+    "To add warmth to the conversation and disrupt the bulldozing plan"
+   ],
+   "aciklama": "Voss used the apology and the first name to seed warmth into the interaction and complicate his counterpart's gambit to bulldoze him."
+  },
+  {
+   "soru": "What did Voss get in the simulation with Andy?",
+   "secenekler": [
+    "Exactly half of the budget",
+    "Andy's entire budget",
+    "A quarter of the budget",
+    "No agreement was reached"
+   ],
+   "aciklama": "According to Sheila Heen, Voss had taken the whole of Andy's budget, a quarter of which Andy was supposed to hold back for future work."
+  },
+  {
+   "soru": "How did Voss explain his method to the Harvard class?",
+   "secenekler": [
+    "He kept making the other side new offers",
+    "He raised his voice to apply emotional pressure",
+    "He persuaded them with charts he had prepared in advance",
+    "He repeated the same three or four open-ended questions"
+   ],
+   "aciklama": "Voss said, “I just ask the same three or four open-ended questions over and over and over and over”; the other side got worn out and gave him what he wanted."
+  },
+  {
+   "soru": "Which analogy does Voss use to describe his experience at Harvard?",
+   "secenekler": [
+    "Federer going back to the 1920s with a titanium racket",
+    "A chess master playing against beginners",
+    "A poker player laying his cards face up on the table",
+    "A soldier defeating an army single-handedly"
+   ],
+   "aciklama": "He compares himself to Roger Federer arriving at a tournament of gentlemen with wood rackets, armed with a titanium racket and modern training."
+  },
+  {
+   "soru": "Which of the following is one of the four principles of Getting to Yes?",
+   "secenekler": [
+    "Focus firmly on the other side's position",
+    "Focus on interests instead of positions",
+    "Put emotions at the center of the negotiation",
+    "Always let the other side make the first offer"
+   ],
+   "aciklama": "The principles: separate the person from the problem, focus on interests rather than positions, generate win-win options, and establish mutually agreed standards."
+  },
+  {
+   "soru": "How many cognitive biases did Kahneman and Tversky identify (according to the book)?",
+   "secenekler": [
+    "About 50",
+    "Exactly 100",
+    "More than 150",
+    "About 20"
+   ],
+   "aciklama": "According to the book, Kahneman and Tversky discovered more than 150 cognitive biases."
+  },
+  {
+   "soru": "What does Loss Aversion describe?",
+   "secenekler": [
+    "That fear of loss motivates action more than an equal gain",
+    "That people value gains more than losses",
+    "That people never take risks under uncertainty",
+    "That the same option is perceived the same way however it is presented"
+   ],
+   "aciklama": "Loss aversion is the tendency of people to act to avert a loss more readily than to achieve an equal gain."
+  },
+  {
+   "soru": "In the Framing Effect example, which change is perceived as more valuable?",
+   "secenekler": [
+    "Moving from 45% to 55%",
+    "Moving from 10% to 20%",
+    "Moving from 90% to 100%",
+    "Moving from 50% to 60%"
+   ],
+   "aciklama": "Although both are ten percentage points, moving from high probability to certainty (90%→100%) is perceived as more valuable than 45%→55%."
+  },
+  {
+   "soru": "In Kahneman's two-system model, which system is more influential?",
+   "secenekler": [
+    "System 2, because logic makes the decisions",
+    "Both carry equal weight in every situation",
+    "System 2, because it works more slowly",
+    "System 1, because it feeds System 2"
+   ],
+   "aciklama": "System 1 (fast, emotional) is far more influential; it is the spring that feeds System 2's explicit beliefs and deliberate choices."
+  },
+  {
+   "soru": "What did the court conclude in the Downs v. United States decision (1975)?",
+   "secenekler": [
+    "That the FBI's intervention was entirely appropriate",
+    "That a reasonable negotiation is required before a tactical intervention",
+    "That hijackers should never be talked to under any circumstances",
+    "That only local police should conduct negotiations"
+   ],
+   "aciklama": "The court wrote that the FBI had turned a successful ‘waiting game’ into a ‘shooting match’ and that a reasonable attempt at negotiation must be made before a tactical intervention."
+  },
+  {
+   "soru": "What was the result of the question Lanceley and Noesner asked 35 officers?",
+   "secenekler": [
+    "Most had experienced incidents resolved by classic bargaining",
+    "Half found problem solving to be the best technique",
+    "All had successfully applied the win-win model",
+    "None had experienced a classic bargaining situation"
+   ],
+   "aciklama": "Not one hand went up for a classic bargaining situation in which problem solving was the best technique; for emotional crisis situations, every hand went up."
+  },
+  {
+   "soru": "According to the book, what kind of concession is listening?",
+   "secenekler": [
+    "The cheapest, yet most effective concession",
+    "The most expensive but most guaranteed concession",
+    "A concession to be made only at the final stage",
+    "A risky concession that signals weakness"
+   ],
+   "aciklama": "According to Voss, listening is the cheapest, yet most effective concession we can make to people who want to be understood."
+  },
+  {
+   "soru": "How is tactical empathy described in the book?",
+   "secenekler": [
+    "Sympathizing with the other side and agreeing with them",
+    "Using listening as a martial art",
+    "Suppressing emotions and focusing only on numbers",
+    "Constantly complimenting the other side to soften them up"
+   ],
+   "aciklama": "Tactical empathy is listening as a martial art, balancing emotional intelligence with the assertive skills of influence."
+  },
+  {
+   "soru": "According to the book, what are the two basic functions of negotiation?",
+   "secenekler": [
+    "Setting a price and signing a contract",
+    "Beating the opponent and protecting your reputation",
+    "Information gathering and behavior influencing",
+    "Giving concessions and extracting concessions"
+   ],
+   "aciklama": "Voss defines negotiation as a process with the functions of information gathering and behavior influencing that covers almost every interaction."
+  },
+  {
+   "soru": "According to Voss, what are kidnappers really?",
+   "secenekler": [
+    "Businessmen trying to get the best price",
+    "Mentally ill people who cannot control their emotions",
+    "Fanatics who never bargain",
+    "Amateur criminals who are easily persuaded"
+   ],
+   "aciklama": "The author says kidnappers are just businessmen trying to get the best price; that is why the techniques also fit the business world."
+  },
+  {
+   "soru": "What does the book call the 3–5 hidden pieces of information that could change everything?",
+   "secenekler": [
+    "The Ackerman system",
+    "BATNA",
+    "Black Swan",
+    "The ZOPA range"
+   ],
+   "aciklama": "Black Swans are the three to five pieces of information in every negotiation that, were they to be uncovered, would change everything."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Calibrated question",
+   "arka": "An open-ended question the other side can respond to but that has no fixed answer; it buys time and gives the illusion of control."
+  },
+  {
+   "on": "“How am I supposed to do that?”",
+   "arka": "The question Voss used at Harvard; without refusing, it pushes the other side to solve your problem."
+  },
+  {
+   "on": "Apology + first name",
+   "arka": "“I'm sorry, Robert…” — adds warmth to the conversation and disrupts the other side's bulldozing tactic."
+  },
+  {
+   "on": "The Andy case",
+   "arka": "By repeating the same open-ended questions, Voss got Andy's entire budget; Andy negotiated against his own offer."
+  },
+  {
+   "on": "BATNA",
+   "arka": "Best Alternative To a Negotiated Agreement. Voss considers the concept genius but incomplete."
+  },
+  {
+   "on": "The 4 principles of Getting to Yes",
+   "arka": "Separate the person from the problem; focus on interests, not positions; generate win-win options; establish mutually agreed standards."
+  },
+  {
+   "on": "System 1 / System 2",
+   "arka": "System 1: fast, instinctive, emotional. System 2: slow, deliberative, logical. System 1 feeds System 2."
+  },
+  {
+   "on": "Framing Effect",
+   "arka": "The same choice is evaluated differently depending on how it is presented (90%→100% feels more valuable than 45%→55%)."
+  },
+  {
+   "on": "Prospect Theory",
+   "arka": "Explains why we take unwarranted risks in the face of uncertain losses."
+  },
+  {
+   "on": "Loss Aversion",
+   "arka": "People act to avert a loss more readily than to achieve an equal gain."
+  },
+  {
+   "on": "Downs v. United States (1975)",
+   "arka": "The court: a reasonable attempt at negotiation must be made before a tactical intervention. Based on the 1971 Jacksonville hijacking."
+  },
+  {
+   "on": "CIRG",
+   "arka": "Critical Incident Response Group; formed in 1994 after Ruby Ridge and Waco."
+  },
+  {
+   "on": "Tactical Empathy",
+   "arka": "Listening as a martial art; a balance of emotional intelligence and the skills of influence. Listening is the most active thing you can do."
+  },
+  {
+   "on": "The two functions of negotiation",
+   "arka": "Information gathering and behavior influencing."
+  },
+  {
+   "on": "“Life is negotiation”",
+   "arka": "Most interactions are expressions of the urge “I want”: a raise, a car price, a child's bedtime…"
+  },
+  {
+   "on": "Why not “split the difference”?",
+   "arka": "A hostage negotiator cannot say “give me two hostages and we'll split the rest”; he must get what he asks for without giving anything of substance and while preserving the relationship."
+  },
+  {
+   "on": "Black Swan",
+   "arka": "The 3–5 pieces of information present in every negotiation that, were they uncovered, would change everything."
+  },
+  {
+   "on": "Negotiation One Sheet",
+   "arka": "The preparation tool in the book's Appendix; a concise primer of the tactics and strategies that you customize for your own negotiation."
+  }
+ ],
+ "gorsel_sorular": []
+}

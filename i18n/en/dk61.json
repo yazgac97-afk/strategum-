@@ -1,0 +1,531 @@
+{
+ "id": "dk61",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Bernoulli’s Errors",
+ "alt": "What we feel is the change in wealth, not wealth itself",
+ "ozet": "How Kahneman and Tversky began studying risky choice, the difference between expected value and expected utility, and Bernoulli’s utility theory, which survived for nearly three hundred years. The real lesson of the chapter: Bernoulli left out the reference point, and this flaw went unnoticed for centuries because of “theory-induced blindness.”",
+ "dersler": [
+  {
+   "baslik": "Econs and Humans",
+   "metin": "The story begins in the early 1970s, when Amos Tversky handed Kahneman an essay by the Swiss economist Bruno Frey. Its first sentence summed up the person of economic theory: an agent who is rational, selfish, and whose tastes do not change. To a psychologist the opposite was self-evident: people are neither fully rational nor completely selfish, and their tastes are anything but stable. The behavioral economist Richard Thaler later called these two different “species” Econs and Humans. Humans have a System 1; they see the world through the information available at the moment (WYSIATI: what you see is all there is), so they cannot be as consistent as Econs. They are sometimes generous, often willing to contribute to the group they belong to, and they often have little idea of what they will like next year, or even tomorrow. Kahneman says he did not anticipate that day that this conversation across disciplines would define his career.",
+   "noktalar": [
+    "Frey: the agent of economics is rational, selfish, with stable tastes",
+    "Thaler’s distinction: Econs and Humans",
+    "Humans have a System 1 and are subject to WYSIATI",
+    "Humans often do not know what they will like in the future"
+   ]
+  },
+  {
+   "baslik": "Simple gambles: the fruit fly of decision science",
+   "metin": "Tversky and Kahneman’s question was precise: what rules govern people’s choices between simple gambles, and between gambles and sure things? Simple gambles such as “40% chance to win $300” are to students of decision making what the fruit fly is to geneticists: a simple model that shares important features with more complex decisions. Gambles represent the fact that the consequences of choices are never certain. Even decisions that look certain are uncertain: when you buy an apartment, you do not know the price at which you may later sell it, or that your neighbor’s son will soon take up the tuba. Kahneman adds a wry reason too: decision theorists study simple gambles mostly because that is what other decision theorists do.",
+   "noktalar": [
+    "Research question: the rules of choice between gambles and sure things",
+    "Simple gamble = the fruit fly of decision science",
+    "Every significant choice carries uncertainty",
+    "Apartment example: the resale price and the tuba-playing neighbor are unpredictable"
+   ]
+  },
+  {
+   "baslik": "Expected utility theory",
+   "metin": "The dominant theory of the field was expected utility theory: the foundation of the rational-agent model and, according to Kahneman, still the most important theory in the social sciences today. It was not designed as a psychological model; it was a logic of choice based on elementary rules (axioms) of rationality. An example axiom: if you prefer an apple to a banana, you also prefer a 10% chance to win an apple to a 10% chance to win a banana. The mathematician John von Neumann and the economist Oskar Morgenstern had derived the theory of rational choice from a few axioms. Economists adopted the theory in a dual role: as a logic that prescribes how decisions should be made, and as a description of how Econs choose. Tversky and Kahneman, being psychologists, wanted to understand how Humans actually choose, without assuming anything about their rationality.",
+   "noktalar": [
+    "The theory is a logic of choice, not a psychological model",
+    "Apple–banana axiom: a preference is preserved when a probability is added",
+    "von Neumann and Morgenstern derived the theory from axioms",
+    "Dual role: how one should choose (normative) + how Econs choose (descriptive)"
+   ]
+  },
+  {
+   "baslik": "Experimenting on their own intuitions: the $100 coin toss",
+   "metin": "On long walks through the streets of Jerusalem, the pair invented simple decision problems and asked themselves, “What would I choose?” For example: A) Toss a coin; heads you win $100, tails you win nothing; B) Get $46 for sure. Both of them would have picked the sure $46, and you probably would too. Their aim was not to find the most rational or most profitable option but to capture the intuitive choice, the one that seemed immediately tempting. When they confidently agreed on a choice, they believed most people would share their preference; this belief almost always turned out to be correct. Playing the roles of both experimenter and subject let them move quickly; of course, they later verified their hunches systematically.",
+   "noktalar": [
+    "Coin toss for $100 or $46 for sure? Both chose the sure thing",
+    "What they looked for: not the rational choice but the immediately tempting one",
+    "Their shared intuitions correctly predicted most people’s preferences",
+    "Being both experimenter and subject made them fast"
+   ]
+  },
+  {
+   "baslik": "The birth of prospect theory",
+   "metin": "Five years after they began working on gambles, they completed the essay “Prospect Theory: An Analysis of Decision under Risk.” The theory was closely modeled on utility theory but departed from it in fundamental ways: it was purely descriptive, and its goal was to document and explain systematic violations of the axioms of rationality in choices between gambles. They submitted it to Econometrica, an important journal of economics and decision theory; according to Kahneman, the same paper published in a psychology journal would likely have had little impact on economics. The choice of journal was made not out of a wish to influence economics but because the best papers on decision making had been published there, and Kahneman attributes this to luck as well. Prospect theory became the pair’s most significant work and one of the most cited in the social sciences. Two years later they published framing effects in Science: the large changes in preferences caused by inconsequential variations in the wording of a choice problem. In the first five years they had established a dozen facts about risky choice, and then modified expected utility theory just enough to explain them.",
+   "noktalar": [
+    "The paper was the product of five years’ work and appeared in Econometrica",
+    "Prospect theory is purely descriptive",
+    "Goal: document and explain violations of the axioms",
+    "Two years later: framing effects in Science",
+    "A dozen facts → modify the theory just enough"
+   ]
+  },
+  {
+   "baslik": "Psychophysics and Fechner’s law",
+   "metin": "Their approach was in the spirit of psychophysics, the field founded by the German psychologist and mystic Gustav Fechner (1801–1887). On one side there is a physical quantity that can vary: the energy of a light, the frequency of a tone, or an amount of money. On the other side there is a subjective experience: brightness, pitch, or value. Fechner looked for the laws that link the subjective quantity in the mind to the objective quantity in the world, and proposed that for many dimensions the relationship is logarithmic. This means that increasing a stimulus by a given factor (e.g., times 1.5 or times 10) always produces the same increment on the psychological scale. If raising sound energy from 10 to 100 units increases perceived intensity by 4 units, raising it from 100 to 1,000 will again increase it by 4 units.",
+   "noktalar": [
+    "Psychophysics: the law linking a physical quantity to subjective experience",
+    "According to Fechner, the relationship is logarithmic for most dimensions",
+    "Increase by the same factor = the same psychological increment",
+    "10→100 and 100→1,000: both +4 units"
+   ]
+  },
+  {
+   "baslik": "Bernoulli: the utility of wealth is logarithmic",
+   "metin": "As Fechner well knew, he was not the first to look for such a function; about a hundred years before him, Bernoulli had related the psychological value (utility) of money to the actual amount. According to Bernoulli, a gift of 10 ducats to someone who has 100 ducats has the same utility as a gift of 20 ducats to someone who has 200. We already speak of changes in income in percentages: we say “she got a 30% raise,” because a 30% raise evokes a similar psychological response in the rich and the poor, whereas an increase of $100 does not. As in Fechner’s law, the response to a change in wealth is inversely proportional to initial wealth, which leads to the conclusion that utility is a logarithmic function of wealth. If this is right, the psychological distance between $100,000 and $1 million is the same as that between $10 million and $100 million.",
+   "noktalar": [
+    "10 ducats to someone with 100 = 20 ducats to someone with 200",
+    "Our habit of talking about raises in percentages comes from this intuition",
+    "The response is inversely proportional to initial wealth",
+    "100 thousand → 1 million is the same distance as 10 million → 100 million"
+   ]
+  },
+  {
+   "baslik": "Expected value and expected utility; Table 3",
+   "metin": "Before Bernoulli, mathematicians assessed gambles by their expected value: the average of the outcomes, each weighted by its probability. A gamble offering an 80% chance to win $100 and a 20% chance to win $10 has an expected value of $82 (0.8 × 100 + 0.2 × 10). Yet almost everyone prefers $80 for sure to this gamble. Bernoulli saw that people dislike risk, and that a risk-averse person will choose a sure amount even less than the expected value, in effect paying a premium to escape uncertainty. His solution: choices are based not on dollar values but on the utility of outcomes, and the value of a gamble is the probability-weighted average of the utilities. In the utility function of Table 3, adding 1 million to 1 million brings 20 utility points, while adding 1 million to 9 million brings only 4. A gamble giving 1 or 7 million with equal chances has a utility of (10 + 84)/2 = 47, and a sure 4 million has a utility of 60; even though their expected values are the same (4 million), the person picks the sure thing. Bernoulli’s insight: the diminishing marginal utility of wealth explains risk aversion.",
+   "noktalar": [
+    "Expected value: the probability-weighted average of outcomes",
+    "80%×100 + 20%×10 = $82; most people still choose the sure $80",
+    "A risk-averse person pays a premium to avoid uncertainty",
+    "Gamble of 1 or 7 million: utility 47; sure 4 million: utility 60",
+    "Diminishing marginal utility → risk aversion"
+   ]
+  },
+  {
+   "baslik": "Insurance, spice ships and the St. Petersburg paradox",
+   "metin": "Bernoulli used the concept of expected utility, which he called “moral expectation,” to compute how much a merchant shipping spice from Amsterdam to St. Petersburg would pay for insurance, given that of a hundred ships sailing at that time of year, five were usually lost. His function explained why poor people buy insurance and why richer people sell it to them. According to the table, losing 1 million costs someone with 10 million 4 utility points (from 100 to 96), but costs someone starting with 3 million 18 points (from 48 to 30). The poorer person will happily pay a premium to transfer the risk to the richer one; that is exactly what insurance is. Bernoulli also offered a solution to the famous “St. Petersburg paradox,” in which people are willing to pay only a few ducats for a gamble whose expected value (in ducats) is infinite. His analysis of risk attitudes in terms of preferences for wealth is still current in economics almost 300 years later.",
+   "noktalar": [
+    "Moral expectation = expected utility",
+    "Five of a hundred ships are lost: computing the insurance premium",
+    "Losing 1 million: −4 points with 10 million, −18 points with 3 million",
+    "The poor transfer risk to the rich = insurance",
+    "St. Petersburg paradox: a few ducats for an infinite expected value"
+   ]
+  },
+  {
+   "baslik": "Jack and Jill: the theory that forgot the reference point",
+   "metin": "According to Kahneman, the errors of a theory hide not in what it asserts explicitly but in what it ignores or tacitly assumes. Today Jack and Jill each have 5 million; yesterday Jack had 1 million and Jill had 9 million. According to Bernoulli’s theory, they should be equally happy because their wealth is the same; yet you do not need a degree in psychology to know that Jack is elated and Jill despondent. Jack would be a great deal happier than Jill, who has 5 million, even if he had only 2 million today. What determines happiness is the recent change in wealth relative to the reference points (1 million for Jack, 9 million for Jill). This reference dependence is everywhere in perception: the same sound seems very loud after a whisper and quite faint after a roar; whether a gray patch looks dark or light depends on its background.",
+   "noktalar": [
+    "A theory’s error often hides in its tacit assumptions",
+    "Same wealth, different history → different happiness",
+    "Happiness is determined by the change in wealth",
+    "Reference dependence: sound after a whisper/roar, the gray patch on a background"
+   ]
+  },
+  {
+   "baslik": "Anthony and Betty: a gain frame and a loss frame",
+   "metin": "Anthony’s current wealth is 1 million, Betty’s is 4 million. Both are offered the same choice: a gamble with equal chances of ending up owning 1 million or 4 million, or a sure 2 million. According to Bernoulli, they face the same choice (the expected wealth of the gamble is 2.5 million, the sure option 2 million) and should choose the same thing. But for Anthony, the sure option means doubling his wealth, while the gamble means either quadrupling it or gaining nothing. For Betty, the sure option means losing half her wealth, while the gamble means either losing three-quarters of it or losing nothing. Anthony thinks of gains, Betty of losses; Betty, like anyone facing very bad options, will most likely take the gamble. Bernoulli’s model can explain Anthony’s risk aversion but not Betty’s risk seeking, a behavior often seen in entrepreneurs and generals when all their options are bad.",
+   "noktalar": [
+    "The same possible states of wealth, entirely different psychological outcomes",
+    "For Anthony, a sure 2 million = doubling his wealth",
+    "For Betty, a sure 2 million = losing half her wealth",
+    "When options are bad, people seek risk (entrepreneurs, generals)",
+    "Bernoulli’s model cannot explain risk seeking"
+   ]
+  },
+  {
+   "baslik": "Theory-induced blindness",
+   "metin": "Although these counterexamples are obvious, Bernoulli did not develop them, and neither his contemporaries nor later scholars objected. Kahneman explains this mystery by a weakness he has often observed in himself: theory-induced blindness. Once you have accepted a theory and started using it as a tool for thinking, it becomes extraordinarily difficult to notice its flaws. When you come upon an observation that does not fit the model, you assume there must be a perfectly good explanation you are missing, give the theory the benefit of the doubt, and trust the community of experts who accept it. Many scholars have surely thought of stories like Jack and Jill’s, but they did not go as far as saying, “This theory is seriously wrong because it ignores the fact that utility depends on the history of one’s wealth, not only on present wealth.” As the psychologist Daniel Gilbert observed, disbelieving is hard work, and System 2 is easily tired.",
+   "noktalar": [
+    "An accepted theory makes its flaws harder to see",
+    "An observation that does not fit → the assumption “there is an explanation I am missing”",
+    "Utility depends on the history of wealth, not on present wealth",
+    "Gilbert: disbelieving is hard work, and System 2 is easily tired"
+   ]
+  }
+ ],
+ "puf": [
+  "When evaluating a decision, first ask “what is my reference point?”; the same outcome feels completely different against a different reference.",
+  "If you feel the urge to take the sure thing when facing an offer, also calculate the expected value; make the “uncertainty premium” you are paying visible.",
+  "Even if two candidates accept the same salary, their satisfaction will differ; do not predict satisfaction without knowing their current salaries (their reference points).",
+  "An employee who was happy with a past bonus will need a larger bonus to feel the same pleasure after a salary increase; calibrate rewards to the reference point.",
+  "Expect a party whose options are all bad (in a lawsuit, a negotiation, a crisis) to lean toward risk; such people often choose the gamble.",
+  "A party with something to gain usually leans toward settling, while one who can only lose leans toward court or risk; build your negotiation strategy accordingly.",
+  "Think of income increases in percentages rather than absolute amounts; a raise of 100 does not mean the same thing to everyone.",
+  "When you see an observation that does not fit a model you have used for a long time, do not immediately say “there must be an explanation”; remember theory-induced blindness.",
+  "When you buy insurance, think about why you are buying it: you are transferring the risk to someone who will feel the loss less than you would.",
+  "In an important choice, ask yourself “which option is immediately tempting?” and then test that intuition with numbers.",
+  "Do not try to predict someone’s happiness from their current situation; find out where they came from and what they recently gained or lost.",
+  "Do not give a theory unlimited benefit of the doubt just because all the experts accept it; disbelieving is hard work, but it is necessary."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Your company offered the same salary to two candidates. One currently earns a much lower salary; the other comes from a salary clearly higher than your offer. Both said they would accept the offer.",
+   "soru": "From Kahneman’s perspective, which expectation is most accurate?",
+   "secenekler": [
+    "Both will be equally satisfied because they receive the same salary",
+    "The candidate coming from the higher salary will own the job more and be more satisfied",
+    "Because their reference points differ, their satisfaction will differ too",
+    "Satisfaction depends only on where the salary sits relative to the market average"
+   ],
+   "aciklama": "As in the example at the end of the chapter, the same salary is a loss for the candidate with the higher reference point and a gain for the one with the lower. Bernoulli’s error was precisely to ignore the reference point."
+  },
+  {
+   "durum": "Three years ago an employee was very happy with a $20,000 bonus. Since then his salary has gone up by 20%. The manager is thinking of giving the same bonus again this year.",
+   "soru": "According to the ideas in the chapter, will the same bonus deliver the same utility?",
+   "secenekler": [
+    "Yes, because the bonus amount is unchanged, the felt utility stays exactly the same",
+    "No, he now needs a higher bonus to get the same utility",
+    "Yes, because a salary increase has no effect on how a bonus is perceived",
+    "No, because bonuses always lose value regardless of salary"
+   ],
+   "aciklama": "The book’s “Speaking of” line: an employee whose salary has gone up by 20% needs a higher bonus to get the same utility. Utility is determined by the change relative to the reference point, not by the absolute amount."
+  },
+  {
+   "durum": "In an alimony case the woman wants to settle, while the man prefers to go to court. From the woman’s point of view all possible outcomes are gains; from the man’s, all are losses.",
+   "soru": "How does Kahneman explain this picture?",
+   "secenekler": [
+    "The one who can only gain is risk averse; the one whose options are bad chooses risk",
+    "The man trusts the court because he is better informed, while the woman is uninformed",
+    "Since both look at the same states of wealth, they should actually make the same choice",
+    "The woman wants to settle only to avoid legal fees"
+   ],
+   "aciklama": "The book’s example: the woman is risk averse because she can only gain; the man’s options are all bad, so he takes the risk. It has exactly the Anthony–Betty structure."
+  },
+  {
+   "durum": "A friend offers you two options: a coin will be tossed, and if it comes up heads you get $100, tails nothing; or you get $46 for sure right now.",
+   "soru": "According to the test Kahneman and Tversky ran on their own intuitions, what do most people choose?",
+   "secenekler": [
+    "The coin toss, because its expected value is $50",
+    "The sure $46, even though its expected value is slightly lower",
+    "They are completely indifferent between the two and choose at random",
+    "The coin toss, because people like risk with small amounts"
+   ],
+   "aciklama": "The pair realized they would pick the sure option in this example and said the reader would most likely do the same. Although the expected value is 50, the sure $46 is intuitively tempting."
+  },
+  {
+   "durum": "You have 4 million. You are offered an option in which you will own 2 million for sure, or a gamble in which you will own 1 million or 4 million with equal chances. The same offer is made to a friend whose wealth is 1 million.",
+   "soru": "According to the chapter, how are the two people most likely to choose?",
+   "secenekler": [
+    "Both choose the sure 2 million, because its expected value is higher",
+    "Both choose the gamble, because the gamble’s expected wealth is higher",
+    "You choose the sure option and your friend chooses the gamble",
+    "Your friend chooses the sure option, while you will most likely take the gamble"
+   ],
+   "aciklama": "This is the story of Anthony and Betty. For the person with 1 million, a sure 2 million doubles their wealth (a gain); for the person with 4 million, it costs half their wealth (a loss). The person in the loss frame is inclined to choose risk."
+  },
+  {
+   "durum": "A team has great confidence in a forecasting model it has used for years. Last quarter the model missed clearly twice; the team closed the matter by saying, “there must be an explanation we can’t see.”",
+   "soru": "Which concept in the chapter describes this attitude?",
+   "secenekler": [
+    "Theory-induced blindness",
+    "The principle of diminishing marginal utility",
+    "Paying a risk-aversion premium",
+    "Dependence on the reference point"
+   ],
+   "aciklama": "Theory-induced blindness: once you start using a theory as a tool, its flaws become hard to see; an observation that does not fit is attributed to an explanation you are missing."
+  },
+  {
+   "durum": "You are offered as a gift either a gamble that gives you $100 with 80% probability and $10 with 20% probability, or $80 for sure.",
+   "soru": "According to Bernoulli’s observation, what happens and why?",
+   "secenekler": [
+    "Most people choose the gamble, because its expected value is $82",
+    "Most people choose the sure $80; outcomes are valued by their utility",
+    "Most people are indifferent, because the two options have equal value",
+    "Most people choose the gamble, because even the worst outcome is still a gain"
+   ],
+   "aciklama": "Although the gamble’s expected value is $82, almost everyone chooses the sure $80. Bernoulli explains this by saying people look at utility rather than dollar value and are risk averse."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the first sentence of Bruno Frey’s essay, what is the agent of economic theory like?",
+   "secenekler": [
+    "Rational, selfish, with tastes that do not change",
+    "Emotional, generous, with constantly changing tastes",
+    "Rational, generous, and able to foresee the future",
+    "Intuitive, selfish, and risk averse"
+   ],
+   "aciklama": "Frey’s sentence: the agent of economic theory is rational, selfish, and his tastes do not change."
+  },
+  {
+   "soru": "Who named the distinction between “Econs” and “Humans”?",
+   "secenekler": [
+    "Daniel Bernoulli",
+    "Gustav Fechner",
+    "Richard Thaler",
+    "Bruno Frey"
+   ],
+   "aciklama": "The behavioral economist Richard Thaler named the “species” studied by the two disciplines Econs and Humans."
+  },
+  {
+   "soru": "What does Kahneman compare simple gambles to in decision science?",
+   "secenekler": [
+    "The physicist’s pendulum",
+    "The geneticist’s fruit fly",
+    "The chemist’s litmus paper",
+    "The astronomer’s telescope"
+   ],
+   "aciklama": "Simple gambles are to decision researchers what the fruit fly is to geneticists: a simple model that carries important features."
+  },
+  {
+   "soru": "According to the book, what was expected utility theory really?",
+   "secenekler": [
+    "A psychological model describing people’s actual choices",
+    "A model built by observing behavior in casinos",
+    "A law of perception derived from Fechner’s sensation experiments",
+    "A logic of choice based on axioms of rationality"
+   ],
+   "aciklama": "The theory was not designed as a psychological model; it was a logic of choice based on axioms."
+  },
+  {
+   "soru": "In what dual role did economists adopt expected utility theory?",
+   "secenekler": [
+    "Both how decisions should be made and how Econs choose",
+    "As a tool for accurately predicting both market prices and interest rates",
+    "Both to measure emotions and to explain perceptual illusions",
+    "To calculate both insurance premiums and tax rates"
+   ],
+   "aciklama": "The theory was used both as a normative logic (how decisions should be made) and as a description of how Econs choose."
+  },
+  {
+   "soru": "What kind of principle does the apple–banana example illustrate?",
+   "secenekler": [
+    "The principle of diminishing marginal utility of wealth",
+    "The principle of dependence on the reference point",
+    "That a preference is preserved when a probability is added",
+    "The principle of the loss aversion coefficient"
+   ],
+   "aciklama": "Someone who prefers an apple to a banana also prefers a 10% chance of an apple to a 10% chance of a banana: an axiom of rational choice."
+  },
+  {
+   "soru": "In which journal was the prospect theory paper published?",
+   "secenekler": [
+    "Science",
+    "Psychological Review",
+    "American Economic Review",
+    "Econometrica"
+   ],
+   "aciklama": "The paper appeared in Econometrica; framing effects were published in Science two years later."
+  },
+  {
+   "soru": "According to Kahneman, what would have happened if the paper had appeared in a psychology journal?",
+   "secenekler": [
+    "It would have been cited more in psychology",
+    "It would likely have had little impact on economics",
+    "It would have been published faster and read more widely",
+    "It would most likely have been rejected by the reviewers"
+   ],
+   "aciklama": "Kahneman says that if the same paper had appeared in a psychology journal, it would most likely have had little impact on economics."
+  },
+  {
+   "soru": "According to Fechner’s law, if raising sound energy from 10 to 100 increases perception by 4 units, what does raising it from 100 to 1,000 do?",
+   "secenekler": [
+    "Increases perception by 40 units",
+    "Increases perception by 4 units",
+    "Increases perception by 2 units",
+    "Makes no difference to perception"
+   ],
+   "aciklama": "In a logarithmic relationship, an increase by the same factor (10 times) always brings the same psychological increment (+4)."
+  },
+  {
+   "soru": "According to Bernoulli, a gift of 10 ducats to someone who has 100 ducats provides the same utility as which of these?",
+   "secenekler": [
+    "A gift of 10 ducats to someone who has 200 ducats",
+    "A gift of 20 ducats to someone who has 200 ducats",
+    "A gift of 20 ducats to someone who has 50 ducats",
+    "A gift of 10 ducats to someone who has 1,000 ducats"
+   ],
+   "aciklama": "The response is inversely proportional to initial wealth: 10 on 100 and 20 on 200 are the same proportional change."
+  },
+  {
+   "soru": "What is the expected value of a gamble that gives $100 with 80% probability and $10 with 20% probability?",
+   "secenekler": [
+    "$80",
+    "$100",
+    "$82",
+    "$55"
+   ],
+   "aciklama": "0.8 × 100 + 0.2 × 10 = 80 + 2 = $82."
+  },
+  {
+   "soru": "According to Table 3, what is the utility of a gamble that gives 1 million or 7 million with equal chances?",
+   "secenekler": [
+    "60",
+    "47",
+    "73.5",
+    "94"
+   ],
+   "aciklama": "The utility of 1 million is 10 and of 7 million is 84; (10 + 84)/2 = 47. The utility of a sure 4 million is 60."
+  },
+  {
+   "soru": "In Bernoulli’s table, how many utility points does losing 1 million cost someone who starts with 3 million?",
+   "secenekler": [
+    "4 points",
+    "10 points",
+    "18 points",
+    "12.5 points"
+   ],
+   "aciklama": "The person starting with 3 million drops from 48 to 30: 18 points. The person with 10 million loses only 4 points (100→96)."
+  },
+  {
+   "soru": "How does Bernoulli’s function explain insurance?",
+   "secenekler": [
+    "The rich turn to insurance because they feel the same loss more intensely",
+    "The poor pay a premium to transfer risk to the rich, who will feel the loss less",
+    "Insurers profit because they charge premiums below the expected value",
+    "People buy insurance only because the law requires it"
+   ],
+   "aciklama": "The same loss lowers the utility of the poor far more; this is why the poor happily pay a premium to transfer the risk to the rich."
+  },
+  {
+   "soru": "What do people do in the St. Petersburg paradox?",
+   "secenekler": [
+    "They pay only a few ducats for a gamble with infinite expected value",
+    "They pay large sums for a gamble with zero expected value",
+    "They reject the sure gain and always choose the gamble",
+    "They choose to pay a ship insurance premium far below the expected loss"
+   ],
+   "aciklama": "People are willing to pay only a few ducats for a gamble whose expected value (in ducats) is infinite; Bernoulli proposed a solution to this."
+  },
+  {
+   "soru": "Jack (1 million yesterday) and Jill (9 million yesterday) each have 5 million today. According to the book, which is correct?",
+   "secenekler": [
+    "Both are equally happy because they have the same wealth",
+    "Jill handles the situation much better because she is more experienced",
+    "Their happiness depends only on their spending habits",
+    "Jack would be happier than Jill even if he had 2 million"
+   ],
+   "aciklama": "Happiness depends on the change in wealth; Kahneman says Jack would be a great deal happier than Jill, who has 5 million, even if he had only 2 million today."
+  },
+  {
+   "soru": "Anthony has 1 million and Betty 4 million; they will choose between a gamble (1 or 4 million) and a sure 2 million. What is Bernoulli’s error?",
+   "secenekler": [
+    "He cannot predict Betty’s risk seeking",
+    "He miscalculates the expected value of the gamble",
+    "He cannot explain Anthony’s risk aversion",
+    "He bases the analysis on income rather than wealth"
+   ],
+   "aciklama": "Bernoulli’s model explains Anthony’s risk aversion, but because it has no reference point it cannot explain Betty’s preference for the gamble."
+  },
+  {
+   "soru": "According to the book, in whom is risk seeking especially seen when all options are bad?",
+   "secenekler": [
+    "Retirees and civil servants",
+    "Entrepreneurs and generals",
+    "Students and academics",
+    "Bankers and insurers"
+   ],
+   "aciklama": "Kahneman says Betty’s behavior is often observed in entrepreneurs and generals when all their options are bad."
+  },
+  {
+   "soru": "What is Daniel Gilbert’s observation as cited in the chapter?",
+   "secenekler": [
+    "People predict their happiness accurately",
+    "Experts always quickly see the flaws of theories",
+    "Disbelieving is hard work, and System 2 is easily tired",
+    "Intuitions always turn out to be right in the long run"
+   ],
+   "aciklama": "According to Gilbert, disbelieving takes effort; System 2 is easily tired. This helps theory-induced blindness persist."
+  },
+  {
+   "soru": "According to Kahneman, where are a theory’s errors usually hidden?",
+   "secenekler": [
+    "In the mathematical formulas it explicitly puts forward",
+    "In what it ignores or tacitly assumes",
+    "In examples that reflect its author’s personal biases",
+    "In shifts of meaning in later translations"
+   ],
+   "aciklama": "Kahneman: the errors of a theory are rarely found in what it asserts explicitly; they hide in what it ignores or tacitly assumes."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Econs",
+   "arka": "The rational, selfish agent of economic theory whose tastes are stable (Thaler’s term)."
+  },
+  {
+   "on": "Humans",
+   "arka": "Real people who have a System 1, are limited by WYSIATI, are sometimes generous, and do not know what they will like in the future."
+  },
+  {
+   "on": "The research’s core question",
+   "arka": "What rules govern choices between simple gambles, and between gambles and sure things?"
+  },
+  {
+   "on": "The analogy for the simple gamble",
+   "arka": "A model for decision researchers like the fruit fly for geneticists."
+  },
+  {
+   "on": "Expected utility theory",
+   "arka": "A logic of choice based on axioms of rationality; the foundation of the rational-agent model (von Neumann and Morgenstern)."
+  },
+  {
+   "on": "The apple–banana axiom",
+   "arka": "If you prefer an apple to a banana, you also prefer a 10% chance of an apple to a 10% chance of a banana."
+  },
+  {
+   "on": "A $100 coin toss or a sure $46?",
+   "arka": "Kahneman and Tversky would both have picked the sure $46; so do most people."
+  },
+  {
+   "on": "Prospect theory",
+   "arka": "A purely descriptive theory that documents and explains violations of the axioms in choices between gambles (Econometrica)."
+  },
+  {
+   "on": "Framing effects",
+   "arka": "The large changes in preferences caused by inconsequential variations in the wording of a choice problem (Science, two years later)."
+  },
+  {
+   "on": "Psychophysics",
+   "arka": "The field founded by Fechner: it looks for laws linking a physical quantity to subjective experience."
+  },
+  {
+   "on": "Fechner’s logarithmic law",
+   "arka": "Increasing a stimulus by the same factor always yields the same psychological increment (10→100 and 100→1,000: +4)."
+  },
+  {
+   "on": "Bernoulli’s ducat example",
+   "arka": "10 ducats to someone with 100 = 20 ducats to someone with 200; utility is a logarithmic function of wealth."
+  },
+  {
+   "on": "Expected value",
+   "arka": "The average of outcomes weighted by their probabilities (e.g., 80%×100 + 20%×10 = $82)."
+  },
+  {
+   "on": "Risk aversion",
+   "arka": "Preferring a sure amount equal to or slightly below the expected value over a gamble; paying a premium to avoid uncertainty."
+  },
+  {
+   "on": "Diminishing marginal utility",
+   "arka": "As wealth grows, the utility of an extra million shrinks (1→2 million +20, 9→10 million +4 points)."
+  },
+  {
+   "on": "Gamble of 1 or 7 million vs. a sure 4 million",
+   "arka": "The gamble’s utility is (10+84)/2 = 47, the sure 4 million’s is 60; the expected values are equal, and the sure thing is chosen."
+  },
+  {
+   "on": "Moral expectation",
+   "arka": "Bernoulli’s name for the concept of expected utility; he used it to calculate insurance for a spice shipment."
+  },
+  {
+   "on": "St. Petersburg paradox",
+   "arka": "People being willing to pay only a few ducats for a gamble with infinite expected value."
+  },
+  {
+   "on": "Reference dependence",
+   "arka": "How an outcome feels depends on the earlier state we compare it with (Jack and Jill)."
+  },
+  {
+   "on": "The lesson of Anthony and Betty",
+   "arka": "The same states of wealth: one sees a gain, the other a loss; the person in the loss frame chooses risk."
+  },
+  {
+   "on": "Theory-induced blindness",
+   "arka": "Once you adopt a theory as a tool for thinking, it becomes extraordinarily difficult to notice its flaws."
+  },
+  {
+   "on": "“Speaking of” — the alimony case",
+   "arka": "The woman, who can only gain, is risk averse; the man, whose options are all bad, takes the risk."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "According to Table 3, the utility of 1 million is 10, of 4 million 60, and of 7 million 84. Which of these two options does Bernoulli’s decision maker choose?",
+   "secenekler": [
+    "The gamble, because its utility is higher than 60",
+    "The sure 4 million, because its utility is higher than 47",
+    "Indifferent, because their expected values are equal",
+    "The gamble, because its expected value is higher"
+   ],
+   "aciklama": "The expected values are equal (4 million), but the gamble’s utility is (10+84)/2 = 47 and the sure 4 million’s is 60. Because of diminishing marginal utility, the sure thing is chosen."
+  }
+ ]
+}

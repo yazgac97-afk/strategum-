@@ -1,0 +1,577 @@
+{
+ "id": "dk49",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Rekabet İhmali, Aşırı Güven ve Ön-Otopsi",
+ "alt": "Cesur tahminler, ürkek kararlar ve kısmi bir çare",
+ "ozet": "Bölüm 24'ün ikinci yarısı, iyimserliğin bilişsel kökenlerini (WYSIATI, ikame), ortalamanın üstünde olma etkisini, rekabet ihmalini ve aşırı girişi anlatıyor. Duke'teki finans direktörleri çalışması, aşırı güveni ödüllendiren sosyal baskılar, dayanıklılık kaynağı olarak iyimserlik ve Gary Klein'ın ön-otopsi (premortem) yöntemi bu modülde.",
+ "dersler": [
+  {
+   "baslik": "İyimserliğin bilişsel kökleri: dört WYSIATI tuzağı",
+   "metin": "Girişimci iyimserliğini hüsnükuruntuyla açıklamak caziptir, ama duygu hikâyenin yalnızca bir parçasıdır. Bilişsel yanlılıklar, özellikle Sistem 1'in WYSIATI özelliği, önemli bir rol oynar. Kahneman dört tuzağı sıralar. Hedefimize odaklanır, planımıza çapa atar ve ilgili temel oranları ihmal ederiz; bu bizi planlama yanılgısına açık hâle getirir. Yapmak istediğimize ve yapabileceğimize odaklanır, başkalarının planlarını ve becerilerini ihmal ederiz. Hem geçmişi açıklarken hem geleceği tahmin ederken becerinin nedensel rolüne odaklanır, şansın rolünü ihmal ederiz; bu yüzden kontrol yanılsamasına (illusion of control) yatkınız. Bildiğimize odaklanır, bilmediğimizi ihmal ederiz; bu da inançlarımızda aşırı güvenli olmamıza yol açar.",
+   "noktalar": [
+    "Hedefe odaklan, plana çapa at, temel oranı ihmal et → planlama yanılgısı",
+    "Kendi yapabileceğine odaklan, rakipleri ihmal et",
+    "Beceriye odaklan, şansı ihmal et → kontrol yanılsaması",
+    "Bildiğine odaklan, bilmediğini ihmal et → aşırı güven"
+   ]
+  },
+  {
+   "baslik": "Ortalamanın üstünde olma etkisi (above-average effect)",
+   "metin": "“Sürücülerin %90'ı ortalamadan iyi olduğuna inanıyor” bulgusu kültüre yerleşmiş, sağlam bir psikoloji bulgusudur ve daha genel bir ortalamanın üstünde olma etkisinin baş örneği olarak sık sık anılır. Ancak son yıllarda bulgunun yorumu, kendini büyütmekten bilişsel bir yanlılığa doğru değişti. İki soruyu düşün: “İyi bir sürücü müsün?” ve “Sürücü olarak ortalamadan iyi misin?” İlki kolaydır ve cevap hızla gelir: çoğu sürücü evet der. İkincisi çok daha zordur ve çoğu kişi için ciddi ve doğru biçimde cevaplanması neredeyse imkânsızdır, çünkü sürücülerin ortalama kalitesinin değerlendirilmesini gerektirir. İnsanlar zor bir soruya daha kolay bir soruyu cevaplayarak karşılık verir: kendilerini ortalamayı hiç düşünmeden ortalamayla karşılaştırırlar. Bilişsel yorumun kanıtı, insanlara zor buldukları bir görev sorulduğunda (çoğumuz için “yabancılarla sohbet başlatmada ortalamadan iyi misin?” olabilir) kendilerini kolayca ortalamanın altında görmeleridir. Sonuç olarak insanlar, orta derecede iyi yaptıkları her faaliyette göreli konumları hakkında aşırı iyimser olma eğilimindedir.",
+   "noktalar": [
+    "“Sürücülerin %90'ı ortalamadan iyi” bulgusu",
+    "Yorum değişti: kendini büyütme değil, bilişsel yanlılık",
+    "Zor soru (ortalamadan iyi miyim?) yerine kolay soru (iyi miyim?)",
+    "Zor görevlerde insanlar kendini ortalamanın altında görür",
+    "Orta derecede iyi olduğumuz işlerde göreli konumumuzu abartırız"
+   ]
+  },
+  {
+   "baslik": "Girişimciler ve %80'lik kontrol duygusu",
+   "metin": "Kahneman, yenilikçi girişimlerin kurucularına ve çalışanlarına birkaç kez şu soruyu sorma fırsatı buldu: Çabanızın sonucu, firmanızda yaptıklarınıza ne ölçüde bağlı olacak? Bu açıkça kolay bir sorudur; cevap hızla gelir ve küçük örnekleminde hiçbir zaman %80'in altında olmadı. Başaracaklarından emin olmadıklarında bile bu cesur insanlar kaderlerinin neredeyse tamamen kendi ellerinde olduğunu düşünür. Kahneman'a göre kesinlikle yanılıyorlar: bir girişimin sonucu, kendi çabaları kadar rakiplerinin başarılarına ve piyasadaki değişimlere de bağlıdır. Ama WYSIATI devreye girer ve girişimciler doğal olarak en iyi bildikleri şeye odaklanır: planları, eylemleri ve finansmana erişim gibi en yakın tehditler ve fırsatlar. Rakipleri hakkında daha az şey bilirler; bu yüzden rekabetin pek rol oynamadığı bir gelecek hayal etmek onlara doğal gelir.",
+   "noktalar": [
+    "Soru: Sonuç ne ölçüde sizin yaptıklarınıza bağlı?",
+    "Cevap hiç %80'in altında olmadı",
+    "Gerçekte rakipler ve piyasa değişimi de eşit ölçüde belirleyici",
+    "Girişimci en iyi bildiğine odaklanır (WYSIATI)",
+    "Rakipleri az bildiği için onları zihinden çıkarır"
+   ]
+  },
+  {
+   "baslik": "Rekabet ihmali (competition neglect) ve aşırı giriş (excess entry)",
+   "metin": "Rekabet ihmali kavramını ortaya atan Colin Camerer ve Dan Lovallo, bunu dönemin Disney Studios başkanından bir alıntıyla örnekledi. Neden pek çok pahalı, büyük bütçeli filmin Memorial Day ve Bağımsızlık Günü gibi aynı günlerde vizyona girdiği sorulunca şöyle cevap verdi: “Kibir. Kibir. Sadece kendi işini düşünürsen, ‘İyi bir senaryo bölümüm, iyi bir pazarlama bölümüm var, gidip bunu yapacağız’ dersin. Herkesin aynı şekilde düşündüğünü düşünmezsin. Yılın belli bir hafta sonunda beş film vizyona girer ve herkese yetecek kadar seyirci yoktur.” Kahneman'a göre bu içten cevap kibirden söz eder ama hiçbir küstahlık ya da rakip stüdyolara üstünlük iddiası göstermez. Rekabet basitçe kararın bir parçası değildir; zor bir soru yine daha kolay bir soruyla değiştirilmiştir. Cevaplanması gereken soru şudur: Başkalarının yapacaklarını hesaba katarsak filmimizi kaç kişi izleyecek? Yöneticilerin düşündüğü soru ise daha basittir ve en kolay erişebildikleri bilgiye dayanır: İyi bir filmimiz ve onu pazarlayacak iyi bir organizasyonumuz var mı? Tanıdık Sistem 1 süreçleri olan WYSIATI ve ikame, hem rekabet ihmalini hem de ortalamanın üstünde olma etkisini üretir. Rekabet ihmalinin sonucu aşırı giriştir: piyasaya, piyasanın kârlı biçimde kaldırabileceğinden daha fazla rakip girer; bu yüzden ortalama sonuçları zarardır. Piyasaya giren tipik girişimci için sonuç hayal kırıklığıdır, ama ekonominin bütünü üzerindeki etki pekâlâ olumlu olabilir. Giovanni Dosi ve Dan Lovallo, başarısız olan ama daha nitelikli rakiplere yeni piyasaların sinyalini veren girişimci firmalara “iyimser şehitler” (optimistic martyrs) der: ekonomi için iyi, yatırımcıları için kötü.",
+   "noktalar": [
+    "Camerer ve Lovallo: rekabet ihmali kavramı",
+    "“Herkesin aynı şekilde düşündüğünü düşünmezsin”",
+    "Doğru soru: Rakipler de varken kaç kişi izleyecek?",
+    "Sorulan soru: Filmimiz ve pazarlamamız iyi mi?",
+    "Aşırı giriş: piyasaya kaldırabileceğinden fazla rakip girer",
+    "İyimser şehitler: ekonomi için iyi, yatırımcı için kötü"
+   ]
+  },
+  {
+   "baslik": "Finans direktörleri ve %80 güven aralığı",
+   "metin": "Duke Üniversitesi'ndeki profesörler yıllarca büyük şirketlerin finans direktörlerinin (CFO) bir sonraki yılın S&P endeksi getirisini tahmin ettiği bir anket yürüttü. 11.600 tahmin toplayıp isabetlerini incelediler. Sonuç açıktı: büyük şirketlerin finans direktörlerinin borsanın kısa vadeli geleceği hakkında hiçbir fikri yoktu; tahminleri ile gerçek değer arasındaki korelasyon sıfırdan biraz düşüktü! Piyasanın düşeceğini söylediklerinde yükselme olasılığı biraz daha fazlaydı. Kahneman'a göre asıl kötü haber, tahminlerinin değersiz olduğunu bilmiyor görünmeleriydi. Katılımcılar en iyi tahminlerinin yanında iki değer daha verdi: yüzde 90 emin oldukları bir üst değer ve yüzde 90 emin oldukları bir alt değer. Bu iki değer arasındaki aralığa “%80 güven aralığı” denir ve dışında kalan sonuçlar “sürpriz” sayılır. Birden çok kez güven aralığı belirleyen biri, sonuçların yaklaşık %20'sinin sürpriz olmasını bekler. Bu tür alıştırmalarda sık görüldüğü gibi sürprizler çok fazlaydı: oranları %67'ydi, yani beklenenin üç katından fazla. Kahneman'a göre aşırı güven WYSIATI'nin bir başka görünümüdür: bir nicelik tahmin ederken akla gelen bilgiye dayanır ve tahminin anlamlı olduğu tutarlı bir hikâye kurarız; akla gelmeyen, belki hiç bilinmeyen bilgiyi hesaba katmak imkânsızdır.",
+   "noktalar": [
+    "Duke anketi: 11.600 CFO tahmini",
+    "Tahmin–gerçek korelasyonu sıfırdan biraz düşük",
+    "%80 güven aralığında beklenen sürpriz oranı %20",
+    "Gerçekleşen sürpriz oranı %67 (3 katından fazla)",
+    "Aşırı güven = WYSIATI: bilinmeyeni hesaba katamayız"
+   ]
+  },
+  {
+   "baslik": "Dürüst bir aralık gülünç görünür: aşırı güvenin sosyal kökleri",
+   "metin": "Araştırmacılar sürpriz oranını %20'ye indirecek güven aralıklarını hesapladı. Sonuç çarpıcıydı: oranı istenen düzeyde tutmak için finans direktörlerinin her yıl “Gelecek yıl S&P getirisinin –%10 ile +%30 arasında olma olasılığı %80” demeleri gerekirdi. Bilgilerini, daha doğrusu cehaletlerini, doğru yansıtan güven aralığı verdikleri aralıklardan dört kattan fazla geniştir. Burada sosyal psikoloji devreye girer, çünkü dürüst bir finans direktörünün vereceği cevap düpedüz gülünçtür. Meslektaşlarına S&P getirisinin –%10 ile +%30 arasında olma ihtimalinin yüksek olduğunu söyleyen bir finans direktörü odadan gülünerek çıkarılmayı bekleyebilir. Geniş bir güven aralığı bir cehalet itirafıdır ve finans konusunda bilgili olsun diye para alan biri için toplumsal olarak kabul edilebilir değildir. Ne kadar az bildiklerini bilseler bile yöneticiler bunu itiraf ettikleri için cezalandırılırdı. Başkan Truman da net bir tavır alacak “tek kollu bir ekonomist” istemiş; sürekli “Öte yandan…” (on the other hand) diyen ekonomistlerden bıkmıştı.",
+   "noktalar": [
+    "Doğru aralık: –%10 ile +%30 (verilenden 4 kat geniş)",
+    "Dürüst aralık toplantıda gülünç karşılanır",
+    "Geniş aralık = cehalet itirafı; sosyal olarak kabul görmez",
+    "Bilseler bile itiraf etmek cezalandırılır",
+    "Truman: “tek kollu ekonomist” istiyordu"
+   ]
+  },
+  {
+   "baslik": "Aşırı güvenin bedeli: kurumlar, kriz ve yoğun bakım",
+   "metin": "Aşırı güvenli uzmanların sözüne güvenen organizasyonlar pahalı sonuçlar bekleyebilir. Finans direktörleri çalışması, S&P endeksi konusunda en güvenli ve iyimser olanların kendi firmalarının geleceği konusunda da aşırı güvenli ve iyimser olduğunu, bu firmaların da diğerlerinden fazla risk aldığını gösterdi. Nassim Taleb'in savunduğu gibi, ortamın belirsizliğini yeterince takdir etmemek ekonomik aktörleri kaçınmaları gereken riskleri almaya kaçınılmaz olarak iter. Ancak iyimserlik hem toplumsal olarak hem piyasada çok değerlidir; insanlar ve firmalar tehlikeli derecede yanıltıcı bilgi verenleri, doğruyu söyleyenlerden daha çok ödüllendirir. Büyük Durgunluk'a yol açan finans krizinin derslerinden biri, uzmanlar ve kurumlar arasındaki rekabetin risk ve belirsizliğe karşı toplu körlüğü destekleyen güçlü kuvvetler yarattığı dönemler olduğudur. Bu baskı yalnızca finansta değildir: Tetlock, en aşırı güvenli uzmanların haber programlarına davet edilme olasılığının en yüksek olduğunu gözlemledi. Aşırı güven tıpta da yaygın görünüyor: yoğun bakımda ölen hastaların otopsi sonuçlarını hastalar hayattayken konulan teşhislerle karşılaştıran bir çalışmada, teşhisten “tamamen emin” olan klinisyenler %40 oranında yanılmıştı. Burada da aşırı güveni müşteriler teşvik ediyor: klinisyenlerin emin olmaması zayıflık sayılıyor ve belirsizliği hastalara açıklamaya karşı yaygın bir kınama var.",
+   "noktalar": [
+    "En iyimser CFO'ların firmaları daha çok risk aldı",
+    "Belirsizliği küçümsemek gereksiz riske iter (Taleb)",
+    "Yanıltıcı iyimserler, doğruyu söyleyenlerden çok ödüllendirilir",
+    "Finans krizi: rekabet toplu risk körlüğü yaratabilir",
+    "Yoğun bakım: “tamamen emin” klinisyenler %40 yanılmış"
+   ]
+  },
+  {
+   "baslik": "Cesur tahminler, ürkek kararlar (bold forecasts and timid decisions)",
+   "metin": "Cehaletinin tam boyutunu kabul eden uzmanlar, müşterilerin güvenini kazanmakta daha başarılı, daha emin rakipleriyle değiştirilmeyi bekleyebilir. Belirsizliğin tarafsız biçimde takdir edilmesi rasyonelliğin temel taşlarından biridir; ama insanların ve organizasyonların istediği şey bu değildir. Tehlikeli koşullarda aşırı belirsizlik felç edicidir ve özellikle bahis yüksekken sadece tahmin yürüttüğünü kabul etmek hiç kabul görmez; sahte bir bilgiye dayanarak hareket etmek çoğu zaman tercih edilen çözümdür. Duygusal, bilişsel ve sosyal etkenler bir araya geldiğinde abartılı iyimserliği destekleyen baş döndürücü bir karışım oluşur; bu da insanları, ihtimalleri bilselerdi kaçınacakları riskleri almaya iter. Kahneman'a göre ekonomik alanda risk alanların yüksek bahisli kumarlara olağandışı bir iştahı olduğuna dair kanıt yoktur; yalnızca riskin daha ürkek insanlardan daha az farkındadırlar. Dan Lovallo ile risk almanın arka planını anlatmak için “cesur tahminler ve ürkek kararlar” ifadesini türettiler.",
+   "noktalar": [
+    "Belirsizliği itiraf eden uzman, emin rakibine kaybeder",
+    "Belirsizliği tarafsız takdir etmek rasyonelliğin temel taşı",
+    "Yüksek bahiste “tahmin ediyorum” demek kabul görmez",
+    "Risk alanların kumar iştahı yok; riskin daha az farkındalar",
+    "“Cesur tahminler ve ürkek kararlar”"
+   ]
+  },
+  {
+   "baslik": "İyimserliğin asıl faydası: dayanıklılık (Seligman)",
+   "metin": "Yüksek iyimserliğin karar verme üzerindeki etkileri en iyi ihtimalle karışık bir nimettir; ama iyimserliğin iyi uygulamaya katkısı kesinlikle olumludur. İyimserliğin ana faydası aksilikler karşısındaki dayanıklılıktır. Pozitif psikolojinin kurucusu Martin Seligman'a göre “iyimser açıklama tarzı” kişinin benlik imajını savunarak dayanıklılığa katkı sağlar. Özünde iyimser tarz, başarıların övgüsünü üstlenip başarısızlıklar için az suçlama kabul etmeyi içerir. Bu tarz en azından bir ölçüde öğretilebilir; Seligman, internet öncesi dönemde yaygın olan telefonla soğuk sigorta satışı gibi başarısızlık oranı yüksek mesleklerde eğitimin etkilerini belgeledi. Öfkeli bir ev hanımı kapıyı yüzüne çarptığında “Berbat bir kadındı” düşüncesi, “Ben beceriksiz bir satış temsilcisiyim” düşüncesinden açıkça üstündür. Kahneman, bilimsel araştırmanın da bir tür iyimserliğin başarı için şart olduğu bir alan olduğuna inanır: yaptığı işin önemini abartma yeteneğinden yoksun başarılı bir bilim insanıyla hiç karşılaşmamıştır ve sanrılı bir önem duygusundan yoksun birinin, çoğu araştırmacının kaderi olan tekrarlanan küçük başarısızlıklar ve nadir başarılar karşısında solup gideceğini düşünür.",
+   "noktalar": [
+    "Karar vermede karışık nimet, uygulamada kesin fayda",
+    "Ana fayda: aksilikler karşısında dayanıklılık",
+    "İyimser açıklama tarzı: başarıyı üstlen, başarısızlığa az suç al",
+    "Öğretilebilir: soğuk satışta eğitimin etkisi belgelendi",
+    "Bilimde de önem duygusunu abartmak dayanmayı sağlar"
+   ]
+  },
+  {
+   "baslik": "Ön-otopsi (premortem): kısmi bir çare",
+   "metin": "Aşırı güvenli iyimserlik eğitimle aşılabilir mi? Kahneman bu konuda iyimser değil. İnsanları yargılarının belirsizliğini yansıtan güven aralıkları vermeye eğitmek için çok sayıda deneme yapıldı ve yalnızca birkaç mütevazı başarı bildirildi. Sık anılan bir örnekte Royal Dutch Shell'in jeologları, sonucu bilinen çok sayıda geçmiş vakayla eğitildikten sonra olası sondaj alanları hakkındaki değerlendirmelerinde daha az aşırı güvenli oldu. Başka durumlarda yargıçlar rakip hipotezleri düşünmeye teşvik edildiğinde aşırı güven azaldı ama ortadan kalkmadı. Aşırı güven Sistem 1'in evcilleştirilebilen ama yenilemeyen özelliklerinin doğrudan sonucudur; ana engel, öznel güvenin onu destekleyen bilginin kalitesi ve miktarıyla değil, kurulan hikâyenin tutarlılığıyla belirlenmesidir. Organizasyonlar iyimserliği bireylerden daha iyi evcilleştirebilir. Bunun için en iyi fikri, genellikle sezgisel kararı savunan Gary Klein önerdi: ön-otopsi. Organizasyon önemli bir karara neredeyse varmış ama henüz resmen bağlanmamışken, kararı iyi bilen kişiler kısa bir oturumda toplanır. Oturum kısa bir konuşmayla başlar: “Bir yıl sonrasında olduğumuzu hayal edin. Planı şimdiki hâliyle uyguladık. Sonuç bir felaket oldu. Lütfen 5–10 dakika ayırıp o felaketin kısa bir tarihçesini yazın.”",
+   "noktalar": [
+    "Güven aralığı eğitimleri yalnızca mütevazı başarı sağladı",
+    "Shell jeologları: sonucu bilinen vakalarla eğitim işe yaradı",
+    "Rakip hipotezleri düşünmek aşırı güveni azaltır, yok etmez",
+    "Aşırı güven evcilleştirilebilir ama yenilemez",
+    "Ön-otopsi: “Bir yıl sonra felaket oldu; tarihçesini yazın.”"
+   ]
+  },
+  {
+   "baslik": "Ön-otopsinin iki avantajı ve sınırı",
+   "metin": "Klein'ın ön-otopsi fikri genellikle anında coşku uyandırır. Kahneman bunu Davos'taki bir oturumda gelişigüzel anlattığında arkasındaki biri “Sırf bunun için Davos'a gelmeye değdi!” diye mırıldandı; Kahneman sonradan bunu söyleyenin büyük bir uluslararası şirketin CEO'su olduğunu fark etti. Ön-otopsinin iki ana avantajı vardır: bir karar verilmiş gibi göründüğünde pek çok ekibi etkileyen grup düşüncesinin (groupthink) üstesinden gelir ve bilgili kişilerin hayal gücünü çok ihtiyaç duyulan bir yöne serbest bırakır. Bir ekip bir karara yaklaştıkça, özellikle de lider eğilimini belli ettiğinde, planlanan hamlenin akıllıca olup olmadığına dair kamusal şüpheler giderek bastırılır ve sonunda ekibe ve liderlerine sadakatsizliğin kanıtı sayılmaya başlar. Şüphenin bastırılması, yalnızca kararı destekleyenlerin sesinin duyulduğu bir grupta aşırı güvene katkıda bulunur. Kahneman'a göre ön-otopsi her derde deva değildir ve tatsız sürprizlere karşı tam koruma sağlamaz; ama WYSIATI ve eleştirisiz iyimserliğin yanlılıklarına açık planların zararını azaltmada bir yol kat eder.",
+   "noktalar": [
+    "Davos: “Sırf bunun için gelmeye değdi!”",
+    "Avantaj 1: grup düşüncesini (groupthink) kırar",
+    "Avantaj 2: bilgili kişilerin hayal gücünü doğru yöne açar",
+    "Lider eğilimini belli edince şüphe sadakatsizlik sayılır",
+    "Her derde deva değil, ama zararı azaltır"
+   ]
+  },
+  {
+   "baslik": "Günlük dilde iyimserlik (Speaking of Optimism)",
+   "metin": "Bölüm, bu kavramları gündelik dilde kullanmak için dört cümleyle biter. Engelleri ciddi biçimde küçümseyen bir ekip kontrol yanılsaması içindedir. Rakipleri hiç hesaba katmayan bir plan, ağır bir rakip ihmali vakasıdır. Gerçekte bildiklerinden fazlasını bildiklerine inanan insanlar aşırı güvenlidir. Ve son olarak bir öneri: bir ön-otopsi oturumu yapmalıyız; birisi ihmal ettiğimiz bir tehdidi bulabilir.",
+   "noktalar": [
+    "“Kontrol yanılsamaları var; engelleri ciddi biçimde küçümsüyorlar.”",
+    "“Ağır bir rakip ihmali vakası gibi görünüyor.”",
+    "“Bu bir aşırı güven vakası; bildiklerinden fazlasını bildiklerini sanıyorlar.”",
+    "“Bir ön-otopsi oturumu yapalım; biri ihmal ettiğimiz bir tehdidi bulabilir.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir plan hazırlarken ayrı bir başlık aç: “Rakipler aynı anda ne yapacak?” Bu soruyu atlamak rekabet ihmalidir.",
+  "“Ortalamadan iyi miyim?” sorusunu cevaplamadan önce ortalamanın gerçekte ne olduğunu düşün; yoksa “iyi miyim?” sorusunu cevaplarsın.",
+  "Sonucun ne kadarının senin elinde olduğunu tahmin ettiğinde, rakiplerin ve piyasanın payını da açıkça yaz.",
+  "Kalabalık bir pazara girmeden önce sor: Bu fırsatı gören başka kaç kişi var ve pazar hepimizi kaldırır mı?",
+  "Tahminlerinde %80 güven aralığı kullan ve kaçının dışarıda kaldığını takip et; %20'den çok sürpriz yaşıyorsan aralığını genişlet.",
+  "Toplantıda geniş bir aralık vermek seni “bilgisiz” gösterecek diye korkma; dürüst aralık daha iyi karar sağlar.",
+  "Bir uzmanı sırf çok emin konuştuğu için tercih etme; “tamamen emin” klinisyenlerin bile %40 yanıldığını hatırla.",
+  "Cesur tahminler yaparken kararlarını gerçek riskleri bilerek ver; risk iştahın değil, risk farkındalığın düşük olabilir.",
+  "Başarısızlık sonrası kendine “ben beceriksizim” demek yerine durumsal açıklamalar ara; iyimser açıklama tarzı dayanıklılık kazandırır.",
+  "Önemli bir karara resmen bağlanmadan önce ekiple 5–10 dakikalık bir ön-otopsi yap: “Bir yıl sonra felaket oldu, neden?”",
+  "Lider olarak eğilimini erken belli etme; ekip içi şüpheler sadakatsizlik sayılmaya başlar ve susar.",
+  "Yatırım kararlarında da ön-otopsi uygula: pozisyonun bir yıl sonra büyük zarar ettiğini varsay ve olası nedenlerini yaz."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir mobil uygulama ekibi, ürünlerinin kaliteli olduğunu ve iyi bir pazarlama ekibi olduğunu söyleyerek bayram tatilinde lansman yapmaya karar veriyor. Rakiplerin de aynı haftayı hedeflediği konuşulmuyor bile.",
+   "soru": "Bu karar hangi kavramın örneğidir?",
+   "secenekler": [
+    "Planlama yanılgısı",
+    "Rekabet ihmali",
+    "Kayıptan kaçınma",
+    "Sonradan görme yanlılığı"
+   ],
+   "aciklama": "Disney başkanının anlattığı gibi rekabet basitçe kararın parçası değildir: “Filmimiz iyi mi?” sorusu, “Rakipler de varken kaç kişi izleyecek?” sorusunun yerine geçer."
+  },
+  {
+   "durum": "Bir arkadaşın kendini “ortalamanın çok üstünde bir sürücü” olarak görüyor; ama aynı arkadaş yabancılarla sohbet başlatmada kendini ortalamanın altında sayıyor.",
+   "soru": "Kahneman'a göre bu farkın en iyi açıklaması nedir?",
+   "secenekler": [
+    "Arkadaşının gerçekten çok iyi bir sürücü olması",
+    "İnsanların her konuda kendini büyütmesi",
+    "Zor soruyu kolay soruyla değiştirmek (ikame)",
+    "Sosyal becerilerin sürüşten daha önemli olması"
+   ],
+   "aciklama": "İnsanlar ortalamayı hiç düşünmeden kendilerini ortalamayla karşılaştırır; orta derecede iyi oldukları işlerde iyimser, zor buldukları işlerde kendilerini ortalamanın altında görürler."
+  },
+  {
+   "durum": "Şirketin finans direktörü, gelecek yılın piyasa getirisi için “%80 eminim, %5 ile %9 arasında olacak” diyor.",
+   "soru": "Duke çalışmasının bulgularına göre bu aralık hakkında ne söylenebilir?",
+   "secenekler": [
+    "Muhtemelen bilgisini yansıtmayacak kadar dar",
+    "Muhtemelen gereğinden geniş",
+    "Duke'ün önerdiği aralıkla örtüşüyor",
+    "Kısa vadeli tahmin için ideal bir aralık"
+   ],
+   "aciklama": "CFO'ların sürpriz oranı %67'ydi; cehaletlerini doğru yansıtan aralık (–%10 ile +%30) verdikleri aralıkların dört katından genişti."
+  },
+  {
+   "durum": "Bir yönetim kurulu, büyük bir genişleme planını onaylamak üzere. CEO planın kesin başarılı olacağını açıkça belli etti ve itiraz eden kimse çıkmıyor.",
+   "soru": "Kahneman'ın önerdiği en iyi adım hangisidir?",
+   "secenekler": [
+    "Planı hemen onaylayıp hız kazanmak",
+    "Planı bir dış danışmana yeniden yazdırmak",
+    "Herkese planın en iyi senaryosunu yazdırmak",
+    "Resmî onaydan önce bir ön-otopsi oturumu yapmak"
+   ],
+   "aciklama": "Ön-otopsi, karar verilmiş gibi göründüğünde oluşan grup düşüncesini kırar ve bilgili kişilerin hayal gücünü olası felaket nedenlerine yöneltir."
+  },
+  {
+   "durum": "Bir sigorta satış temsilcisi, gün içinde art arda reddedildi ve “Ben bu işte beceriksizim” diye düşünmeye başladı.",
+   "soru": "Seligman'ın iyimser açıklama tarzına göre hangi düşünce dayanıklılığa daha çok katkı sağlar?",
+   "secenekler": [
+    "“Bu işi bırakmam gerek”",
+    "“Ben gerçekten beceriksizim”",
+    "“Bugünkü müşteriler zor insanlardı”",
+    "“Hiçbir zaman satış yapamayacağım”"
+   ],
+   "aciklama": "İyimser tarz başarıları üstlenip başarısızlıklar için az suç kabul etmektir; kitaptaki örnekte “Berbat bir kadındı” düşüncesi “Beceriksiz bir satıcıyım”dan üstündür."
+  },
+  {
+   "durum": "Bir hastanede, teşhis koyarken belirsizliğini dürüstçe dile getiren bir hekim hastalar tarafından “kararsız” bulunuyor; çok emin konuşan meslektaşı daha çok tercih ediliyor.",
+   "soru": "Bölüme göre bu durum neyi gösterir?",
+   "secenekler": [
+    "Emin konuşan hekimin daha isabetli olduğunu",
+    "Aşırı güvenin ödüllendirildiğini",
+    "Hastaların istatistik bilgisinin yüksek olduğunu",
+    "Dürüst hekimin daha az deneyimli olduğunu"
+   ],
+   "aciklama": "Klinisyenlerin emin görünmemesi zayıflık sayılır; cehaletini kabul eden uzmanlar, güven kazanmada daha başarılı emin rakipleriyle değiştirilmeyi bekleyebilir."
+  },
+  {
+   "durum": "Bir girişimci, şirketinin başarısının %90 oranında kendi ekibinin yapacaklarına bağlı olduğunu düşünüyor; piyasa koşullarını ve rakipleri neredeyse hiç konuşmuyor.",
+   "soru": "Bölüm sonundaki ifadeye göre bu girişimci için ne söylenebilir?",
+   "secenekler": [
+    "“Kontrol yanılsaması var; engelleri küçümsüyor.”",
+    "“Rakiplerini ve piyasayı çok iyi analiz etmiş.”",
+    "“Planı gereğinden fazla kötümser kurulmuş.”",
+    "“Dış bakışı ve temel oranları doğru kullanıyor.”"
+   ],
+   "aciklama": "Beceriye odaklanıp şansı ve rakipleri ihmal etmek kontrol yanılsamasıdır; girişimin sonucu rakiplere ve piyasa değişimine de bağlıdır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre girişimci iyimserliğini yalnızca hüsnükuruntuyla açıklamak neden eksiktir?",
+   "secenekler": [
+    "Girişimciler aslında kötümser olduğu için",
+    "Bilişsel yanlılıklar da önemli rol oynadığı için",
+    "Duyguların karar üzerinde hiç etkisi olmadığı için",
+    "İyimserlik yalnızca kalıtsal olduğu için"
+   ],
+   "aciklama": "Duygu hikâyenin yalnızca bir parçasıdır; WYSIATI gibi bilişsel yanlılıklar önemli rol oynar."
+  },
+  {
+   "soru": "Beceriye odaklanıp şansın rolünü ihmal etmek hangi yanılsamaya yol açar?",
+   "secenekler": [
+    "Geçerlilik yanılsaması",
+    "Odaklanma yanılsaması",
+    "Kontrol yanılsaması",
+    "Anlama yanılsaması"
+   ],
+   "aciklama": "Hem geçmişi açıklarken hem geleceği tahmin ederken beceriye odaklanıp şansı ihmal ettiğimiz için kontrol yanılsamasına yatkınız."
+  },
+  {
+   "soru": "Bildiğine odaklanıp bilmediğini ihmal etmek neye yol açar?",
+   "secenekler": [
+    "Kayıptan kaçınmaya",
+    "Rekabet ihmaline",
+    "Planlama yanılgısına",
+    "İnançlarda aşırı güvene"
+   ],
+   "aciklama": "Dört WYSIATI tuzağının sonuncusu: bilmediğimizi ihmal etmek inançlarımızda aşırı güvenli olmamıza yol açar."
+  },
+  {
+   "soru": "“Sürücülerin %90'ı ortalamadan iyi olduğuna inanıyor” bulgusunun yorumu nasıl değişti?",
+   "secenekler": [
+    "Kendini büyütmeden bilişsel bir yanlılığa",
+    "Bilişsel yanlılıktan kendini büyütmeye",
+    "Kültürel bir etkiden genetik bir etkiye",
+    "Bireysel bir hatadan toplumsal bir normaya"
+   ],
+   "aciklama": "Artık bu bulgu, zor bir sorunun kolay bir soruyla değiştirilmesi olarak yorumlanıyor."
+  },
+  {
+   "soru": "Ortalamanın üstünde olma etkisinin bilişsel yorumunu destekleyen kanıt nedir?",
+   "secenekler": [
+    "İnsanların her konuda kendini üstün görmesi",
+    "Zor görevlerde kendini ortalamanın altında görmek",
+    "Sürücülerin kaza istatistiklerini bilmesi",
+    "Erkeklerin kadınlardan daha çok kendini büyütmesi"
+   ],
+   "aciklama": "Örneğin yabancılarla sohbet başlatma gibi zor bir görevde insanlar kendilerini kolayca ortalamanın altında görür."
+  },
+  {
+   "soru": "Kahneman'ın sorduğu girişimcilere göre sonucun ne kadarı firmanın kendi yaptıklarına bağlıydı?",
+   "secenekler": [
+    "Hiçbir zaman %50'yi geçmedi",
+    "Ortalama %30 civarında kaldı",
+    "Hiç %80'in altında olmadı",
+    "Her seferinde tam olarak %100"
+   ],
+   "aciklama": "Cevap hızla geldi ve küçük örnekleminde hiç %80'in altında olmadı; oysa rakipler ve piyasa da eşit ölçüde belirleyicidir."
+  },
+  {
+   "soru": "“Rekabet ihmali” kavramını kimler ortaya attı?",
+   "secenekler": [
+    "Malmendier ve Tate",
+    "Dosi ve Lovallo",
+    "Barber ve Odean",
+    "Camerer ve Lovallo"
+   ],
+   "aciklama": "Colin Camerer ve Dan Lovallo; kavramı Disney Studios başkanının alıntısıyla örneklediler."
+  },
+  {
+   "soru": "Disney Studios başkanı, büyük filmlerin neden aynı günlerde vizyona girdiğini nasıl açıkladı?",
+   "secenekler": [
+    "“Kibir. Kibir.”",
+    "“Seyirci o günlerde artıyor.”",
+    "“Dağıtımcılar bunu dayatıyor.”",
+    "“Rakipleri bilerek eziyoruz.”"
+   ],
+   "aciklama": "Sadece kendi işini düşünürsen herkesin aynı şekilde düşündüğünü hesaba katmazsın; ama cevabında üstünlük iddiası yoktur."
+  },
+  {
+   "soru": "Rekabet ihmalinde stüdyo yöneticilerinin cevapladığı (kolay) soru hangisidir?",
+   "secenekler": [
+    "Rakipler de varken kaç kişi filmimizi izleyecek?",
+    "İyi bir filmimiz ve iyi bir pazarlama ekibimiz var mı?",
+    "Hangi gün en az rakip film vizyonda olacak?",
+    "Filmin bütçesi ne kadar aşılabilir?"
+   ],
+   "aciklama": "Asıl soru rakipleri hesaba katan sorudur; yöneticiler en kolay erişebildikleri bilgiye dayanan basit soruyu cevaplar."
+  },
+  {
+   "soru": "Rekabet ihmalinin sonucu olan “aşırı giriş” nedir?",
+   "secenekler": [
+    "Bir firmanın aşırı borçlanması",
+    "Bir pazara çok geç girilmesi",
+    "Pazara kaldırabileceğinden fazla rakip girmesi",
+    "Tek bir firmanın pazarı tekeline alması"
+   ],
+   "aciklama": "Fazla rakip girdiği için ortalama sonuç zarardır; tipik girişimci hayal kırıklığına uğrar."
+  },
+  {
+   "soru": "Dosi ve Lovallo'nun “iyimser şehitler” dediği firmalar nasıl firmalardır?",
+   "secenekler": [
+    "Batmadan önce yatırımcılarına büyük kâr sağlayanlar",
+    "Devlet desteğiyle ayakta kalanlar",
+    "Rakiplerini bilerek batıranlar",
+    "Batsa da yeni pazarı başkalarına gösterenler"
+   ],
+   "aciklama": "Ekonomi için iyi, yatırımcıları için kötü."
+  },
+  {
+   "soru": "CFO'ların S&P tahminleriyle gerçek getiriler arasındaki korelasyon neydi?",
+   "secenekler": [
+    "Yaklaşık .30 civarında",
+    "Sıfırdan biraz düşük",
+    "Yaklaşık .60 civarında",
+    "Tam olarak 1"
+   ],
+   "aciklama": "Piyasanın düşeceğini söylediklerinde yükselme olasılığı biraz daha fazlaydı."
+  },
+  {
+   "soru": "Kahneman'a göre CFO çalışmasındaki “asıl kötü haber” nedir?",
+   "secenekler": [
+    "Tahminlerin çok pahalıya mal olması",
+    "CFO'ların tahmin yapmayı reddetmesi",
+    "Tahminlerin değersizliğini bilmemeleri",
+    "Şirketlerin tahminleri gizlemesi"
+   ],
+   "aciklama": "Tahminlerin değersiz olması şaşırtıcı değildi; asıl kötü haber bunu bilmiyor görünmeleriydi."
+  },
+  {
+   "soru": "%80 güven aralığı kullanan birinin beklediği sürpriz oranı ile CFO'ların gerçek sürpriz oranı nedir?",
+   "secenekler": [
+    "%10 beklenen, %30 gerçek",
+    "%20 beklenen, %40 gerçek",
+    "%50 beklenen, %67 gerçek",
+    "%20 beklenen, %67 gerçek"
+   ],
+   "aciklama": "Beklenen %20, gerçekleşen %67: üç katından fazla."
+  },
+  {
+   "soru": "CFO'ların bilgisini dürüstçe yansıtan güven aralığı ne olurdu?",
+   "secenekler": [
+    "–%10 ile +%30 arası",
+    "%0 ile +%10 arası",
+    "–%2 ile +%12 arası",
+    "+%5 ile +%15 arası"
+   ],
+   "aciklama": "Bu aralık, verdikleri aralıklardan dört kattan fazla geniştir."
+  },
+  {
+   "soru": "Dürüst bir CFO neden geniş bir güven aralığı vermekten kaçınır?",
+   "secenekler": [
+    "Yasal olarak yasak olduğu için",
+    "Cehalet itirafı sayılıp cezalandırıldığı için",
+    "Hesaplaması çok zor olduğu için",
+    "Yatırımcılar bunu talep etmediği için"
+   ],
+   "aciklama": "Finans konusunda bilgili olması için para alan birinin cehaletini itiraf etmesi toplumsal olarak kabul görmez."
+  },
+  {
+   "soru": "Başkan Truman nasıl bir ekonomist istemişti?",
+   "secenekler": [
+    "Hiç tahmin yapmayan",
+    "Her zaman kötümser olan",
+    "Tek kollu, net tavır alan",
+    "Her olasılığı tartan"
+   ],
+   "aciklama": "Sürekli “Öte yandan…” (on the other hand) diyen ekonomistlerden bıkmıştı."
+  },
+  {
+   "soru": "Yoğun bakım otopsi çalışmasında teşhisten “tamamen emin” olan klinisyenler ne oranda yanılmıştı?",
+   "secenekler": [
+    "%5",
+    "%15",
+    "%25",
+    "%40"
+   ],
+   "aciklama": "“Tamamen emin” olan klinisyenler %40 oranında yanılmıştı."
+  },
+  {
+   "soru": "Kahneman ve Lovallo risk almanın arka planını hangi ifadeyle tanımladı?",
+   "secenekler": [
+    "Cesur tahminler ve ürkek kararlar",
+    "Ürkek tahminler ve cesur kararlar",
+    "Akıllı tahminler ve hızlı kararlar",
+    "Gerçekçi tahminler ve cesur kararlar"
+   ],
+   "aciklama": "Risk alanların yüksek bahisli kumara olağandışı bir iştahı yoktur; yalnızca riskin daha az farkındadırlar."
+  },
+  {
+   "soru": "Seligman'ın “iyimser açıklama tarzı” neyi içerir?",
+   "secenekler": [
+    "Başarısızlıkları tamamen kendine mal etmeyi",
+    "Başarıyı üstlenip başarısızlığa az suç almayı",
+    "Her olayı şansa bağlamayı",
+    "Hiçbir zaman başarısızlık beklememeyi"
+   ],
+   "aciklama": "Benlik imajını savunarak dayanıklılığa katkı sağlar ve bir ölçüde öğretilebilir."
+  },
+  {
+   "soru": "Kahneman'a göre iyimserliğin ana faydası nedir?",
+   "secenekler": [
+    "Daha isabetli ve net tahminler",
+    "Daha düşük risk ve daha az kayıp",
+    "Aksilikler karşısında dayanıklılık",
+    "Daha iyi ve hızlı istatistik yorumu"
+   ],
+   "aciklama": "Karar vermedeki etkisi karışıktır ama uygulamaya katkısı kesin olumludur; ana faydası dayanıklılıktır."
+  },
+  {
+   "soru": "Royal Dutch Shell jeologları hangi eğitimden sonra daha az aşırı güvenli oldu?",
+   "secenekler": [
+    "Meditasyon ve farkındalık eğitimi",
+    "İstatistik teorisi dersleri",
+    "Rakip şirketlerin raporlarını okuma",
+    "Sonucu bilinen geçmiş vakalarla çalışma"
+   ],
+   "aciklama": "Sonucu bilinen geçmiş sondaj vakalarıyla eğitildikten sonra değerlendirmeleri daha az aşırı güvenli oldu."
+  },
+  {
+   "soru": "Kahneman'a göre aşırı güvenle mücadeledeki ana engel nedir?",
+   "secenekler": [
+    "Güvenin tutarlılıktan doğması",
+    "İnsanların eğitime direnç göstermesi",
+    "Bilginin her zaman eksik olması",
+    "Uzmanların sayısının az olması"
+   ],
+   "aciklama": "Öznel güven, onu destekleyen bilginin kalitesi ve miktarıyla değil, kurulan hikâyenin tutarlılığıyla belirlenir."
+  },
+  {
+   "soru": "Ön-otopsi oturumu ne zaman yapılmalıdır?",
+   "secenekler": [
+    "Proje başarısız olduktan sonra",
+    "Karar resmîleşmeden hemen önce",
+    "Proje fikri ilk ortaya çıktığında",
+    "Proje tamamlandıktan bir yıl sonra"
+   ],
+   "aciklama": "Organizasyon önemli bir karara neredeyse varmış ama henüz resmen bağlanmamışken."
+  },
+  {
+   "soru": "Ön-otopsinin iki ana avantajı nedir?",
+   "secenekler": [
+    "Maliyeti düşürmek ve süreyi kısaltmak",
+    "Lideri güçlendirmek ve ekibi birleştirmek",
+    "Grup düşüncesini kırmak ve hayal gücünü doğru yöne açmak",
+    "Riskleri tamamen ortadan kaldırmak ve hızı artırmak"
+   ],
+   "aciklama": "Karar verilmiş gibi göründüğünde oluşan grup düşüncesini kırar ve bilgili kişilerin hayal gücünü serbest bırakır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Dört WYSIATI tuzağı",
+   "arka": "Plana çapa (planlama yanılgısı), rakipleri ihmal, şansı ihmal (kontrol yanılsaması), bilinmeyeni ihmal (aşırı güven)."
+  },
+  {
+   "on": "Kontrol yanılsaması (illusion of control)",
+   "arka": "Geçmişi açıklarken ve geleceği tahmin ederken beceriye odaklanıp şansın rolünü ihmal etmek."
+  },
+  {
+   "on": "Ortalamanın üstünde olma etkisi",
+   "arka": "“Ortalamadan iyi miyim?” yerine “iyi miyim?” sorusunu cevaplamak; orta derecede iyi olduğumuz işlerde göreli konumu abartmak."
+  },
+  {
+   "on": "Bilişsel yorumun kanıtı",
+   "arka": "Zor görevlerde (yabancılarla sohbet başlatmak gibi) insanlar kendini ortalamanın altında görür."
+  },
+  {
+   "on": "Girişimcilerin %80'i",
+   "arka": "Sonucun en az %80'inin kendi yaptıklarına bağlı olduğunu düşünürler; oysa rakipler ve piyasa da belirleyicidir."
+  },
+  {
+   "on": "Rekabet ihmali (competition neglect)",
+   "arka": "Camerer ve Lovallo: kararda rakiplerin ne yapacağını hesaba katmamak."
+  },
+  {
+   "on": "Disney başkanı",
+   "arka": "“Kibir. Kibir.” — Herkes aynı şekilde düşündüğü için beş film aynı hafta sonu çıkar ve seyirci yetmez."
+  },
+  {
+   "on": "Aşırı giriş (excess entry)",
+   "arka": "Pazara kârlı biçimde kaldırabileceğinden fazla rakip girer; ortalama sonuç zarardır."
+  },
+  {
+   "on": "İyimser şehitler (optimistic martyrs)",
+   "arka": "Dosi ve Lovallo: başarısız olup yeni pazarı daha nitelikli rakiplere gösteren firmalar; ekonomi için iyi, yatırımcı için kötü."
+  },
+  {
+   "on": "Duke CFO anketi",
+   "arka": "11.600 tahmin; korelasyon sıfırdan biraz düşük; CFO'lar tahminlerinin değersiz olduğunu bilmiyordu."
+  },
+  {
+   "on": "%80 güven aralığı ve sürpriz",
+   "arka": "Beklenen sürpriz oranı %20; CFO'larda gerçekleşen %67."
+  },
+  {
+   "on": "Dürüst CFO aralığı",
+   "arka": "–%10 ile +%30; verilenlerden dört kat geniş — ve toplantıda gülünç karşılanır."
+  },
+  {
+   "on": "Truman'ın tek kollu ekonomisti",
+   "arka": "“Öte yandan…” demeyen, net tavır alan ekonomist isteği; belirsizlik itirafına toplumsal tahammülsüzlük."
+  },
+  {
+   "on": "Yoğun bakım otopsi çalışması",
+   "arka": "Teşhisten “tamamen emin” olan klinisyenler %40 oranında yanılmıştı."
+  },
+  {
+   "on": "Aşırı güveni ödüllendiren sistem",
+   "arka": "Yanıltıcı iyimserler doğruyu söyleyenlerden çok ödüllendirilir; belirsizliği kabul eden uzman rakibine kaybeder."
+  },
+  {
+   "on": "Cesur tahminler ve ürkek kararlar",
+   "arka": "Risk alanların kumar iştahı yüksek değildir; yalnızca riskin daha az farkındadırlar."
+  },
+  {
+   "on": "İyimser açıklama tarzı (Seligman)",
+   "arka": "Başarıyı üstlen, başarısızlığa az suç al; dayanıklılık sağlar, öğretilebilir."
+  },
+  {
+   "on": "“Berbat bir kadındı” vs “Beceriksizim”",
+   "arka": "Kapı yüzüne çarpılan satıcı için ilk düşünce dayanıklılık açısından açıkça üstündür."
+  },
+  {
+   "on": "Aşırı güvenle eğitim",
+   "arka": "Çoğunlukla mütevazı başarı; Shell jeologları geçmiş vakalarla gelişti. Evcilleştirilebilir, yenilemez."
+  },
+  {
+   "on": "Ön-otopsi (premortem)",
+   "arka": "Gary Klein: “Bir yıl sonra planı uyguladık ve felaket oldu. 5–10 dakikada tarihçesini yazın.”"
+  },
+  {
+   "on": "Ön-otopsinin iki avantajı",
+   "arka": "Grup düşüncesini (groupthink) kırar; bilgili kişilerin hayal gücünü olası tehditlere yöneltir."
+  },
+  {
+   "on": "Şüphenin bastırılması",
+   "arka": "Lider eğilimini belli edince şüpheler sadakatsizlik sayılır; yalnızca destekçilerin sesi duyulur ve aşırı güven artar."
+  }
+ ],
+ "gorsel_sorular": []
+}

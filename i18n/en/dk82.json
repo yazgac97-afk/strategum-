@@ -1,0 +1,487 @@
+{
+"id": "dk82",
+"kitap": "kahneman",
+"bolum": "Part 5 — Two Selves",
+"baslik": "Chapter 36 — Life as a Story",
+"alt": "The remembering self writes stories, and in a story the ending matters, not the duration",
+"ozet": "Starting from the last ten minutes of La Traviata, Kahneman shows that we evaluate lives as we evaluate stories: in Diener's Jen experiment, doubling a lifespan changes nothing, while adding five “slightly happy” years to a happy life makes it look worse. Vacations, too, are chosen by the remembering self, and thought experiments in which memories are erased reveal how little we actually value the experiencing self.",
+"dersler": [
+{
+"baslik": "La Traviata: why do we care about the last ten minutes?",
+"metin": "In Verdi's opera, Violetta pretends to leave her lover in order to protect the honor of his family, and she is dying of tuberculosis. In the final act she learns that her lover is rushing to Paris, and the audience is gripped by the tension of the moment: Will the young lover arrive in time? He does, some marvelous love duets are sung, and ten minutes later Violetta dies. On his way home, Kahneman noticed something: had he learned that Violetta died at 27 rather than 28, the lost happy year would not have moved him at all; but the possibility of missing the last ten minutes mattered enormously. His feelings would not have changed if he had learned that the lovers had a week together rather than ten minutes; if the lover had come too late, however, it would have been an altogether different story. A story is about significant events and memorable moments, not about time passing; duration neglect is normal in a story, and the ending often defines its character.",
+"noktalar": [
+"One more year of life is not cared about; the last ten minutes matter enormously",
+"A story = significant events and memorable moments",
+"Duration neglect is normal in a story",
+"The ending defines the character of the story"
+]
+},
+{
+"baslik": "Seeing life as a story and caring about other people's stories",
+"metin": "The remembering self composes stories and keeps them for future reference; the same rules appear in memories of colonoscopies, vacations and films. When we hear of the death of a woman who had been estranged from her daughter for many years, we want to know whether they were reconciled before she died; what we care about is not only the daughter's feelings but the mother's life story. Caring for people often takes the form of concern for the quality of their stories rather than for their feelings. We feel pity for a man who died believing in his wife's love, when it turns out she had had a lover for many years and stayed with him only for his money; yet the man had lived a happy life. We feel the humiliation of a scientist whose important discovery was proved false after her death, even though she did not live to experience it. Most important, we all care intensely about the narrative of our own life and very much want it to be a good story, with a decent hero.",
+"noktalar": [
+"Estranged mother and daughter: we wonder whether they reconciled",
+"The deceived husband: we pity him although he lived happily",
+"A discovery refuted after the scientist's death upsets us",
+"We want our own story to have a decent hero"
+]
+},
+{
+"baslik": "The Jen experiment: lives, too, are judged by peak and end",
+"metin": "The psychologist Ed Diener and his students tested whether duration neglect and the peak-end rule also govern evaluations of entire lives. They used a short biography of Jen, a fictitious woman who never married, had no children, and died instantly and painlessly in a car accident. In one version, Jen was extremely happy throughout her life of 30 or 60 years: she enjoyed her work, took vacations, and spent time with her friends and on her hobbies. Participants were asked two questions: How desirable was Jen's life as a whole, and how much happiness or unhappiness did Jen experience in her life in total? In a between-subjects design, in which different participants saw different versions, doubling the lifespan had no effect at all on either the desirability of the life or the judgment of total happiness. Jen's life was represented by a prototypical slice of time, not by a sum of slices.",
+"noktalar": [
+"Ed Diener and his students, the biography of the fictitious Jen",
+"A life of 30 or 60 years: no difference in judgment",
+"“Total happiness” = the happiness of a typical period",
+"Duration neglect in a between-subjects design"
+]
+},
+{
+"baslik": "Do five “slightly happy” years make a life worse?",
+"metin": "In another version, 5 years were added to Jen's life; she now died at 35 or 65, and the extra years were pleasant but less happy than before. The result was a less-is-more effect: adding 5 “slightly happy” years to a very happy life caused a substantial drop in evaluations of the total happiness of that life. This is a strong indication that an average (a prototype) has been substituted for a sum. At Kahneman's urging, a within-subject experiment was also run, in which the same person evaluated both versions in immediate succession. The author believed that reasonable people would not make such a judgment under these conditions; he was wrong. Diener's team initially attributed the pattern to the folly of the young students, but the students' parents and older friends showed the same pattern.",
+"noktalar": [
+"+5 pleasant but less happy years → the life is “worse”",
+"Average instead of sum: less is more",
+"The effect persisted in a within-subject design; Kahneman admitted he was wrong",
+"Parents and older people made the same judgment"
+]
+},
+{
+"baslik": "Objection: labor pains and the length of a vacation",
+"metin": "Two examples are always raised against duration neglect: it is much worse for childbirth to last 24 hours than 6; and 6 days at a good resort are better than 3. According to Kahneman, duration appears to matter here, but only because the quality of the end changes with duration. After 24 hours the mother is much more exhausted and helpless than after 6; after 6 days the vacationer is much more rested and refreshed than after 3. What really matters when we evaluate such episodes intuitively is the progressive deterioration or improvement of the ongoing experience, and how the person feels at the end.",
+"noktalar": [
+"A long labor seems worse, a long vacation better",
+"The reason is not duration but the change in the ending",
+"What matters is the trajectory: deterioration or improvement?",
+"And the feeling at the end"
+]
+},
+{
+"baslik": "A vacation: relaxation, or collecting memories?",
+"metin": "Would you prefer a relaxing week at the familiar beach you went to last year, or would you rather enrich your store of memories? Distinct industries have developed to serve these two options: resorts offer restorative relaxation, while tourism is about helping people construct stories and collect memories. The frenetic picture taking of many tourists suggests that storing memories is often an important goal. The photographer does not view the scene as a moment to be savored but as a future memory to be designed. Pictures may be useful to the remembering self, although we rarely look at them for very long, or as often as we expected, or even at all; but picture taking is not necessarily the best way for the experiencing self to enjoy a view. The word “memorable,” often used to describe vacation highlights, explicitly reveals the goal of the experience. In other situations, such as love, declaring that the present moment will never be forgotten, though not always accurate, changes the character of the moment; a self-consciously memorable experience gains a weight and significance that it would not otherwise have.",
+"noktalar": [
+"Resort = relaxation; tourism = stories and memories",
+"The photographer does not live the moment but designs a future memory",
+"We look at photos less than we expect",
+"The word “memorable” shows that the goal is the memory"
+]
+},
+{
+"baslik": "It is the remembering self that chooses vacations: spring-break diaries",
+"metin": "Ed Diener's team provided evidence that it is the remembering self that chooses vacations. Students kept daily diaries during spring break and rated each day's experience. When the vacation was over, they gave it a global rating and stated whether they intended to repeat the same vacation. Statistical analysis showed that intentions for future vacations were entirely determined by the final global evaluation, even when that score did not accurately represent the quality of the experience described in the diaries. As in the cold-hand experiment, right or wrong, we choose by memory when we decide whether or not to repeat an experience.",
+"noktalar": [
+"Daily ratings + an end-of-vacation global rating + intention to repeat",
+"Only the global (remembered) rating determined the intention",
+"Even when the diaries said something else",
+"Memory makes decisions about repeating"
+]
+},
+{
+"baslik": "Thought experiment 1: the vacation whose memories are erased",
+"metin": "Imagine that at the end of your next vacation all pictures and videos will be destroyed, and that you will also swallow a potion that wipes out all your memories of the vacation. How would this affect your plans, and how much would you pay for it compared with a normal, memorable vacation? Kahneman has not studied this formally, but his impression from conversations with people is that erasing the memories greatly reduces the value of the experience. Some people treat themselves as they would treat another amnesic person, choosing to maximize overall pleasure by returning to a place where they have been happy in the past. Others say they would not bother to go at all; in other words, they care only about their remembering self and value their amnesic experiencing self even less than an amnesic stranger. Many point out that they would not send either themselves or another amnesic to climb mountains or trek through the jungle, because these experiences are mostly painful in real time and gain their value from the expectation that both the pain and the joy of reaching the goal will be memorable.",
+"noktalar": [
+"If the memories are erased, the vacation loses much of its value",
+"Some return to an old happy place: they maximize total pleasure",
+"Some would not go at all: only the remembering self matters",
+"Mountain climbing and jungle trekking draw their value from memory"
+]
+},
+{
+"baslik": "Thought experiment 2: the surgery that will not be remembered",
+"metin": "Imagine that you face a painful operation during which you will remain conscious; you will scream in pain and beg the surgeon to stop, but you are promised a drug that will completely wipe out every memory of the episode. How do you feel about this prospect? Kahneman's informal observation is that most people are remarkably indifferent to the pains of their experiencing self. Some say they don't care at all. Others share the author's feeling: they feel pity for their suffering self, but not more than they would feel for a stranger in pain. The odd conclusion Kahneman reaches is this: “I am my remembering self,” and the experiencing self, who does my living, is like a stranger to me.",
+"noktalar": [
+"Most people are indifferent to pain that will be forgotten",
+"Some pity their suffering self as they would pity a stranger",
+"Kahneman: “I am my remembering self”",
+"The experiencing self is like a stranger to us"
+]
+},
+{
+"baslik": "The chapter in everyday language: story, duration neglect and Alzheimer's",
+"metin": "At the end of the chapter Kahneman illustrates how the concepts can be used in everyday conversation. Someone who is desperately trying to protect the narrative of a life of integrity, endangered by the latest episode, is protecting his story. Someone who goes to great lengths for a one-night encounter displays total duration neglect. Someone who devotes an entire vacation to the construction of memories might be advised to put away the camera and enjoy the moment, even if it is not very memorable. A patient with Alzheimer's disease no longer maintains a narrative of her life, but her experiencing self is still sensitive to beauty and gentleness.",
+"noktalar": [
+"Protecting a narrative of integrity = protecting the story",
+"An excessive price for a short experience = duration neglect",
+"Put the camera away and live the moment",
+"Alzheimer's: no narrative, but an experiencing self"
+]
+}
+],
+"puf": [
+"When you evaluate a project, job or relationship, do not substitute the answer to “How did it end?” for the answer to “How was it?”",
+"When planning a vacation, first ask yourself: do I want to rest, or to collect stories? The two call for different choices.",
+"If you notice that you are missing the view in order to take pictures, put the camera away for a while; you will look at the photos less than you think.",
+"Evaluate an experience you are thinking of repeating (a hotel, a restaurant, a course) not only by your final impression but by the average of the days you lived; keep short notes if necessary.",
+"Do not belittle a long, good period because its ending was a little dull: the Jen experiment shows that extra “slightly good” years do not make a life worse, even though they make it look worse.",
+"When designing an experience for a customer or a team, keep the trajectory rising and finish strong; intuitive evaluation looks at the trajectory and the end.",
+"When you are about to pay a disproportionate price for a brief pleasure, ask yourself whether you are committing duration neglect.",
+"When choosing a hard but meaningful goal (a marathon, a demanding project), know that much of its value comes from the memory; decide while accepting that the experience in the moment will be painful.",
+"Remember that your interest in other people's life stories may differ from their actual feelings; when you support someone, care about how they feel in the moment too.",
+"When spending time with loved ones whose memory is failing, do not treat moments as worthless because they will be forgotten; the experiencing self is sensitive to beauty and gentleness.",
+"Know that a moment gains weight when you say “I will never forget this,” but that this is a prediction; many such moments are forgotten years later."
+],
+"senaryolar": [
+{
+"durum": "A friend cannot decide between two vacations: a quiet seaside town where she rested wonderfully last year, or a tiring backpacking tour that will leave her with “plenty to tell.”",
+"soru": "Within the book's framework, which question would best clarify this decision?",
+"secenekler": [
+"Which one is cheaper and shorter?",
+"Is the priority the experiencing self or the remembering self?",
+"Which one's photos will look better on social media?",
+"Which one offers more chances to meet new people?"
+],
+"aciklama": "Kahneman says that resorts serve relaxation (the experiencing self) and tourism serves stories and memories (the remembering self). Knowing which self you are investing in clarifies the choice."
+},
+{
+"durum": "A business owner wants to increase hotel guests' intention to return. Small mishaps occur during their stays, but checkout day usually goes smoothly.",
+"soru": "According to Diener's spring-break finding, what most determines the intention to return?",
+"secenekler": [
+"The quality of each day as it was lived",
+"The total length of the stay",
+"The price paid at the time of booking",
+"The global evaluation at the end"
+],
+"aciklama": "In Diener's study, the intention to repeat was determined entirely by the global rating at the end of the vacation, even when the daily records painted a different picture."
+},
+{
+"durum": "After a highly successful 30-year career, a writer spends his last 5 years on quieter, middling work. People around him say, “If only he had stopped in year 30, his career would look more brilliant.”",
+"soru": "This judgment is an example of which phenomenon?",
+"secenekler": [
+"Neglect of prior probability (the base rate)",
+"Anchoring and insufficient adjustment",
+"The less-is-more effect",
+"The effect of loss aversion"
+],
+"aciklama": "As in the Jen experiment, adding less good years to a good period leads to the whole being judged worse, even though the total contribution grows."
+},
+{
+"durum": "A friend records every moment of her vacation on her phone and says at the end, “I didn't really experience anything.”",
+"soru": "From Kahneman's perspective, which advice is most appropriate?",
+"secenekler": [
+"Buy a better camera and take fewer but better shots",
+"Strengthen the memory by editing the photos after the trip",
+"Put the camera away for a while and enjoy the moment",
+"Make the next vacation longer to make up the shortfall"
+],
+"aciklama": "The chapter's “Speaking of” line: someone devoting a vacation to building memories should perhaps put away the camera and enjoy the moment, even if it is not very memorable."
+},
+{
+"durum": "An obstetrician says, “The longer a labor lasts, the worse it is remembered, so duration does matter.”",
+"soru": "How would Kahneman answer this objection?",
+"secenekler": [
+"Exhaustion at the end makes the memory worse",
+"He is right; childbirth is the exception to duration neglect",
+"Long labors are actually always remembered better",
+"The experience of childbirth is not stored in memory at all"
+],
+"aciklama": "According to the author, duration appears to matter because the quality of the end changes with duration: after 24 hours the mother is far more exhausted than after 6."
+},
+{
+"durum": "Someone feels deep sadness on reading the story of a scientist whose discovery was proved false after her death, even though the scientist never learned of it.",
+"soru": "According to the book, what does this sadness show?",
+"secenekler": [
+"That the scientist's experiencing self suffered",
+"That we care about people's stories, not their feelings",
+"That such news affects only scientific circles",
+"That events after death carry no meaning at all"
+],
+"aciklama": "According to Kahneman, caring for others often takes the form of caring about the quality of their story; even events that change the story of someone who has died affect us."
+},
+{
+"durum": "An investment adviser hears a client say, “These two years were wasted,” because a portfolio that delivered steady returns for two years has pulled back over the last two months.",
+"soru": "What would be the adviser's most helpful reminder to the client?",
+"secenekler": [
+"To look at the overall result and trajectory of the two years",
+"To base the evaluation only on the last two months",
+"To realize the losses immediately before entering a new period",
+"That a bad ending retroactively erases earlier gains"
+],
+"aciklama": "In story mode the ending dominates the evaluation, but the real result of the period is the sum of all its slices of time. A bad ending does not erase what came before."
+}
+],
+"sorular": [
+{
+"soru": "What did Kahneman notice that we care about most in La Traviata?",
+"secenekler": [
+"How old Violetta is when she dies",
+"How long in total the lovers stay together",
+"How long the opera lasts in total",
+"Whether the lover arrives in time for the last moments"
+],
+"aciklama": "Living one year less was not cared about, whereas the possibility of missing the last ten minutes mattered enormously."
+},
+{
+"soru": "According to the book, what is a story essentially about?",
+"secenekler": [
+"The even, uninterrupted passing of time",
+"The total happiness of the characters",
+"Significant events and memorable moments",
+"The realistic duration of events"
+],
+"aciklama": "A story is about significant events and memorable moments, not about time passing; duration neglect is normal in a story."
+},
+{
+"soru": "What form does Kahneman say caring for other people often takes?",
+"secenekler": [
+"An effort to increase their material welfare",
+"Constantly monitoring their momentary feelings",
+"Not interfering with their decisions",
+"Concern for the quality of their stories"
+],
+"aciklama": "Caring is often directed at the quality of stories rather than feelings, as when we wonder whether the estranged mother and daughter were reconciled."
+},
+{
+"soru": "Why do we pity the man who died happy without ever learning that he had been deceived?",
+"secenekler": [
+"Because his experiencing self suffered greatly",
+"Because his estate went to his wife",
+"Because his life was short",
+"Because his life story was spoiled"
+],
+"aciklama": "Although he lived happily, his story was spoiled; even events that change the stories of people who have died affect us."
+},
+{
+"soru": "Who conducted the Jen experiment?",
+"secenekler": [
+"Don Redelmeier and Kahneman",
+"Ed Diener and his students",
+"Daniel Gilbert and Timothy Wilson",
+"Christopher Hsee"
+],
+"aciklama": "The psychologist Ed Diener and his students tested duration neglect and the peak-end rule for an entire life."
+},
+{
+"soru": "In the Jen experiment, how did extending the lifespan from 30 to 60 years affect evaluations?",
+"secenekler": [
+"It doubled desirability",
+"It slightly increased total happiness",
+"It had no effect at all",
+"It lowered the evaluations"
+],
+"aciklama": "In the between-subjects design, doubling the lifespan had no effect on either desirability or total happiness."
+},
+{
+"soru": "What was the result of adding 5 “slightly happy” years to Jen's happy life?",
+"secenekler": [
+"The total happiness rating dropped substantially",
+"All evaluations rose substantially",
+"Only older participants changed their ratings",
+"Desirability was unchanged but happiness increased"
+],
+"aciklama": "This is a less-is-more effect: an average (a prototype) has been substituted for a sum."
+},
+{
+"soru": "What does Kahneman admit about the within-subject Jen experiment?",
+"secenekler": [
+"That he never published the results",
+"That he expected the effect to vanish and was wrong",
+"That the experiment proved statistically insignificant",
+"That the participants misunderstood the question"
+],
+"aciklama": "He believed that reasonable people would not make such a judgment when evaluating both versions in succession; he was wrong, the intuition was overwhelming."
+},
+{
+"soru": "What did Diener's team first attribute the finding to, and what happened next?",
+"secenekler": [
+"To the folly of the young; parents did the same",
+"To a scaling error; the effect vanished when the scale changed",
+"To cultural differences; the effect reversed completely in another country",
+"To chance; the effect shrank sharply when replicated"
+],
+"aciklama": "The students' parents and older friends showed the same pattern."
+},
+{
+"soru": "According to Kahneman, what is the real reason a long labor seems worse?",
+"secenekler": [
+"The mother is far more exhausted at the end",
+"Total pain is directly proportional to duration",
+"The peak pain is higher in a long labor",
+"Long labors are remembered better"
+],
+"aciklama": "Duration appears to matter because the quality of the end changes with duration; what matters is the trajectory and the feeling at the end."
+},
+{
+"soru": "According to Kahneman, what does the tourism industry essentially serve?",
+"secenekler": [
+"Restorative relaxation",
+"Healthy lifestyle habits",
+"The need for cheap accommodation",
+"Collecting stories and memories"
+],
+"aciklama": "Resorts offer relaxation; tourism helps people construct stories and collect memories."
+},
+{
+"soru": "According to the book, how does the tourist taking pictures view the scene?",
+"secenekler": [
+"As a moment to be savored",
+"As a product to be shared with others right away",
+"As a future memory to be designed",
+"As an opportunity that will never come again"
+],
+"aciklama": "The photographer sees the scene as a memory to be remembered in the future, one that has to be designed."
+},
+{
+"soru": "What does the word “memorable,” common in vacation descriptions, reveal?",
+"secenekler": [
+"That the goal of the experience is the memory",
+"That the vacation actually went badly",
+"That the person later looks at the photos a lot",
+"That the vacation lasted a very long time"
+],
+"aciklama": "The word “memorable” explicitly shows that the purpose of the experience is to collect memories."
+},
+{
+"soru": "In Diener's spring-break study, what determined future vacation intentions?",
+"secenekler": [
+"The average of the daily diary ratings",
+"The total length and cost of the vacation",
+"The global evaluation at the end of the vacation",
+"The rating of the best day of the vacation"
+],
+"aciklama": "Intentions were entirely determined by the final global evaluation, even when that score did not accurately reflect the experience in the diaries."
+},
+{
+"soru": "In the thought experiment where vacation memories will be erased, what does it show when some people say “I wouldn't go at all”?",
+"secenekler": [
+"That they think the vacation is expensive",
+"That they feel anxious about new places",
+"That they care only about their remembering self",
+"That they place too much value on their experiencing self"
+],
+"aciklama": "They value their amnesic experiencing self even less than an amnesic stranger."
+},
+{
+"soru": "Why do people say they would not send an amnesic person to climb mountains?",
+"secenekler": [
+"Because mountain climbing is dangerous and expensive",
+"Because the value comes from the expectation of memories",
+"Because they think an amnesic person would get lost",
+"Because mountain climbing can only be done in groups"
+],
+"aciklama": "These experiences are mostly painful in real time; they gain their value from the expectation that the pain and the joy of reaching the goal will be remembered."
+},
+{
+"soru": "In the thought experiment about a surgery that will not be remembered, how do most people react?",
+"secenekler": [
+"Remarkably indifferent to pain that will be forgotten",
+"They flatly refuse the operation",
+"They refuse the drug and insist on remembering the pain",
+"They think the pain will be twice as bad"
+],
+"aciklama": "Kahneman's informal observation is that most people are indifferent to pain that will be forgotten; some feel only as much pity as they would for a stranger."
+},
+{
+"soru": "At the end of the chapter, which self does Kahneman identify with?",
+"secenekler": [
+"The experiencing self",
+"The remembering self",
+"System 1",
+"Both selves equally"
+],
+"aciklama": "He says “I am my remembering self”; the experiencing self, who does his living, feels like a stranger to him."
+},
+{
+"soru": "According to the chapter, which statement about a patient with Alzheimer's is true?",
+"secenekler": [
+"She has neither a narrative nor an experiencing self left",
+"She has no narrative but is still sensitive to gentleness",
+"She keeps her narrative but her experiences are erased",
+"She lives only with long-term memories"
+],
+"aciklama": "She can no longer maintain a narrative of her life, but her experiencing self is still sensitive to beauty and gentleness."
+},
+{
+"soru": "Which concept does the book use for someone who goes to great lengths for a one-night encounter?",
+"secenekler": [
+"The anchoring effect",
+"The focusing illusion",
+"Loss aversion",
+"Total duration neglect"
+],
+"aciklama": "Disproportionate effort for a brief experience shows that duration is being neglected."
+}
+],
+"kartlar": [
+{
+"on": "The lesson of La Traviata",
+"arka": "Living one year less is not cared about; missing the last ten minutes seems enormously important. In a story the ending is decisive."
+},
+{
+"on": "What is a story?",
+"arka": "Not the passing of time, but significant events and memorable moments."
+},
+{
+"on": "What does the remembering self do?",
+"arka": "It composes stories and keeps them for future reference."
+},
+{
+"on": "The estranged mother and daughter",
+"arka": "We wonder whether they reconciled: we care more about the mother's story than about the daughter's feelings."
+},
+{
+"on": "The deceived husband",
+"arka": "We pity him because his story was spoiled, even though he lived happily."
+},
+{
+"on": "A discovery refuted after death",
+"arka": "We feel humiliation on the scientist's behalf, though she did not live to experience it."
+},
+{
+"on": "The Jen experiment",
+"arka": "Ed Diener: a happy life of 30 or 60 years was evaluated the same; doubling the lifespan made no difference."
+},
+{
+"on": "Jen + 5 years",
+"arka": "Adding 5 “slightly happy” years to a happy life lowered the evaluation of total happiness (less is more)."
+},
+{
+"on": "Between-subjects",
+"arka": "Different participants see different versions."
+},
+{
+"on": "Within-subject",
+"arka": "The same participant evaluates all versions in succession; the Jen effect persisted here too."
+},
+{
+"on": "The childbirth and vacation objection",
+"arka": "Duration appears to matter because the quality of the end changes: an exhausted mother, a rested vacationer."
+},
+{
+"on": "Resort vs tourism",
+"arka": "A resort offers relaxation; tourism serves the collecting of stories and memories."
+},
+{
+"on": "The tourist taking pictures",
+"arka": "Instead of savoring the moment, she designs a future memory; we rarely look at the photos."
+},
+{
+"on": "The word “memorable”",
+"arka": "It explicitly shows that the goal of the experience is the memory."
+},
+{
+"on": "Spring-break diaries",
+"arka": "The intention to repeat was determined only by the global rating at the end of the vacation, not by the diaries."
+},
+{
+"on": "The vacation whose memories are erased",
+"arka": "Its value drops greatly; some would not go at all, others would return to an old happy place."
+},
+{
+"on": "Why mountain climbing is not for an amnesic",
+"arka": "It is painful in real time; its value comes from expecting the pain and the triumph to be remembered."
+},
+{
+"on": "The surgery that will not be remembered",
+"arka": "Most people are indifferent to pain that will be forgotten; Kahneman: “I am my remembering self.”"
+},
+{
+"on": "The Alzheimer's example",
+"arka": "The narrative is lost, but the experiencing self remains sensitive to beauty and gentleness."
+},
+{
+"on": "What really matters in intuitive evaluation",
+"arka": "Whether the experience progressively improves or deteriorates, and the feeling at the end."
+}
+],
+"gorsel_sorular": []
+}

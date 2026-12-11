@@ -1,0 +1,552 @@
+{
+ "id": "dk62",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Beklenti Teorisi",
+ "alt": "Referans noktası, azalan duyarlılık ve kayıptan kaçınma",
+ "ozet": "Kahneman ve Tversky'nin sonuçları servet durumları yerine kazanç ve kayıp olarak tanımlayarak Bernoulli'nin temel hatasını nasıl gösterdiğini anlatıyor. Beklenti teorisinin üç ilkesi, S biçimli değer fonksiyonu, kayıptan kaçınma oranı, Rabin teoremi ve teorinin kendi kör noktaları (hayal kırıklığı ve pişmanlık) bu modülde.",
+ "dersler": [
+  {
+   "baslik": "Kuruşlarla servet ölçmek ve Markowitz'in fikri",
+   "metin": "Kahneman, Tversky'nin önerdiği bir kitap bölümünde, saygın araştırmacıların paranın faydasını insanlara birkaç kuruş kazanıp kaybettikleri kumarlar sordurarak ölçtüğünü okudu. Servetin faydası, bir dolardan az değişimlerle ölçülüyordu; Kahneman insanların kumarları servetlerindeki minicik farklarla değerlendirmesinin akla yatkın olup olmadığını sorguladı. Fayda teorisini, ona duyulan saygıyla körleşecek kadar iyi bilmediği için kafası karışmıştı. Ertesi gün bunu belirsiz bir düşünce olarak anlattığında Tversky onu düzeltmedi; tersine, modern psikofiziğin önemini hemen gördü. Ekonomist Harry Markowitz'in (sonradan finans çalışmalarıyla Nobel aldı) faydayı servet durumlarına değil servet değişimlerine bağlayan, çeyrek yüzyıldır ilgi görmemiş bir teorisini hatırladı. İkili, teorilerinin sonuçları servet durumları olarak değil kazanç ve kayıp olarak tanımlaması gerektiğine karar verdi. Kahneman, algı bilgisinin ve karar teorisi konusundaki cehaletin birlikte büyük bir adım attırdığını söylüyor; artık kendi servetlerini on binlerce dolarlık hassasiyetle bile bilemediklerini fark edip eğleniyorlardı.",
+   "noktalar": [
+    "Eski deneyler servetin faydasını kuruşluk değişimlerle ölçüyordu",
+    "Kahneman'ın “cehaleti” onu teoriye körleşmekten korudu",
+    "Markowitz: fayda servet değişimlerine bağlıdır",
+    "Yeni teori: sonuçlar = kazanç ve kayıp",
+    "Teorik ilerleme: eski hatayı artık anlayamamak"
+   ]
+  },
+  {
+   "baslik": "Fayda teorisinde kazanç ve kayıp yalnızca işaretle ayrılır",
+   "metin": "Fayda teorisinde bir kazancın faydası iki servet durumunun faydaları karşılaştırılarak bulunur. Serveti 1 milyon dolar olan birinin fazladan 500 dolar almasının faydası, 1.000.500 doların faydası ile 1 milyonun faydası arasındaki farktır. Büyük tutara sahipken 500 dolar kaybetmenin zararı da yine iki durum arasındaki farktır. Yani bu teoride kazanç ve kaybın faydası yalnızca işaretleriyle (+ ya da −) ayrılabilir. 500 dolar kaybetmenin acısının aynı tutarı kazanmanın hazzından büyük olabileceğini temsil etmenin yolu yoktur; oysa elbette büyüktür. Teorinin yol açtığı körlük yüzünden bu farklar ne beklendi ne de incelendi.",
+   "noktalar": [
+    "Kazancın faydası = iki servet durumunun fayda farkı",
+    "1.000.500 dolar ile 1 milyon dolar örneği",
+    "Kazanç ve kayıp yalnızca işaretle (+/−) ayrılır",
+    "Kaybın daha acı olması teoride temsil edilemez"
+   ]
+  },
+  {
+   "baslik": "“Peki ya kayıplar?” — Problem 1 ve 2",
+   "metin": "Bir gün Tversky gelişigüzel bir öneride bulundu: “Peki ya kayıplar?” Odak kayıplara geçince alışık oldukları riskten kaçınmanın yerini risk arayışı aldı. Problem 1: Kesin 900 dolar mı, %90 ihtimalle 1.000 dolar mı? İnsanların büyük çoğunluğu riskten kaçınır, çünkü 900 dolar kazanmanın öznel değeri 1.000 dolar kazanmanın değerinin %90'ından kesinlikle fazladır. Problem 2: Kesin 900 dolar kaybetmek mi, %90 ihtimalle 1.000 dolar kaybetmek mi? Çoğu kişi kumarı seçer. Açıklama birincinin ayna görüntüsüdür: 900 dolar kaybetmenin (negatif) değeri, 1.000 dolar kaybetmenin değerinin %90'ından çok daha fazladır; kesin kayıp çok itici olduğundan risk alınır. Kahneman, olasılıkların değerlendirilmesinin (%90'a karşı %100) de her iki tercihe katkı yaptığını, bunu ileride göreceğimizi not ediyor.",
+   "noktalar": [
+    "Kesin 900 kazanç vs %90'la 1.000: çoğunluk kesini seçer",
+    "Kesin 900 kayıp vs %90'la 1.000 kayıp: çoğunluk kumarı seçer",
+    "Kazançta riskten kaçınma, kayıpta risk arayışı",
+    "Olasılık değerlendirmesi de iki tercihe katkı yapar"
+   ]
+  },
+  {
+   "baslik": "Bernoulli'yi çürüten problem çifti: Problem 3 ve 4",
+   "metin": "Problem 3: Sahip olduklarınıza ek olarak size 1.000 dolar verildi; şimdi %50 ihtimalle 1.000 dolar kazanmak ile kesin 500 dolar almak arasında seçin. Problem 4: Size 2.000 dolar verildi; şimdi %50 ihtimalle 1.000 dolar kaybetmek ile kesin 500 dolar kaybetmek arasında seçin. Nihai servet açısından iki problem aynıdır: ya kesin olarak 1.500 dolar daha zengin olursunuz ya da eşit ihtimalle 1.000 veya 2.000 dolar daha zengin. Yine de ilk problemde büyük çoğunluk kesin olanı, ikincide büyük çoğunluk kumarı seçti. Bu, Bernoulli teorisinin ana fikrine kesin bir karşı örnekti: yalnızca servetin faydası önemli olsaydı aynı problemin bu iki ifadesi aynı seçimi doğurmalıydı. Referans noktası Problem 3'te mevcut servetten 1.000, Problem 4'te 2.000 dolar yukarıdadır; 1.500 dolar daha zengin olmak birincide kazanç, ikincide kayıptır.",
+   "noktalar": [
+    "Problem 3: 1.000 verildi; %50'yle +1.000 mi, kesin +500 mü?",
+    "Problem 4: 2.000 verildi; %50'yle −1.000 mi, kesin −500 mü?",
+    "Nihai servetler aynı, tercihler zıt",
+    "Fark yaratan: referans noktası",
+    "Anthony ve Betty hikâyesiyle aynı yapı"
+   ]
+  },
+  {
+   "baslik": "Eksik değişken: referans noktası",
+   "metin": "Seçim yapmadan önce “verilen” 1.000 ya da 2.000 dolara ne kadar dikkat ettiniz? Çoğu insan gibi muhtemelen neredeyse hiç; çünkü hediye referans noktasına dahil olur ve referans noktaları genellikle göz ardı edilir. Fayda teorisyenlerinin bilmediği bir şeyi bilirsiniz: net değeriniz birkaç bin dolar fazla ya da eksik olsa risk tutumunuz değişmezdi (aşırı yoksul değilseniz). 100 dolar kazanmayı sevip kaybetmeyi sevmemenizin nedeni bu tutarların serveti değiştirmesi değildir; kazanmayı seversiniz, kaybetmeyi sevmezsiniz ve kaybetmekten hoşlanmama hissiniz kazanmanın hazzından neredeyse kesin olarak daha güçlüdür. Bernoulli'nin teorisi fazla basittir ve hareketli bir parçası eksiktir: referans noktası. Beklenti teorisi bu yüzden daha karmaşıktır; bilimde karmaşıklık bir maliyettir ve mevcut teorinin açıklayamadığı yeni, ilginç tahminlerle haklı çıkarılmalıdır.",
+   "noktalar": [
+    "Hediye referans noktasına dahil olur ve fark edilmez",
+    "Risk tutumu birkaç bin dolarlık servet farkıyla değişmez",
+    "Kazanmayı sever, kaybetmeyi daha çok sevmeyiz",
+    "Eksik hareketli parça: referans noktası",
+    "Karmaşıklık, yeni tahminlerle haklı çıkarılmalıdır"
+   ]
+  },
+  {
+   "baslik": "İlke 1 — Nötr referans noktasına göre değerlendirme",
+   "metin": "Kahneman, ikili o dönemde iki sistem modeliyle çalışmasa da beklenti teorisinin kalbindeki üç bilişsel özelliğin Sistem 1'in işleyiş özellikleri olarak görülmesi gerektiğini söylüyor. Birincisi: değerlendirme, bazen “uyum düzeyi” (adaptation level) denen nötr bir referans noktasına görelidir. Kolay bir gösteri: önünüze üç kâse su koyun; solda buzlu, sağda ılık, ortada oda sıcaklığında su olsun. Ellerinizi yaklaşık bir dakika soğuk ve ılık suda tuttuktan sonra ikisini birden ortadaki kâseye daldırın; aynı sıcaklığı bir elde sıcak, ötekinde soğuk hissedersiniz. Finansal sonuçlarda referans noktası genellikle mevcut durumdur (statüko); ama beklediğiniz sonuç ya da hak ettiğinizi düşündüğünüz sonuç da olabilir, örneğin meslektaşlarınızın aldığı zam ya da prim. Referansın üstü kazanç, altı kayıptır.",
+   "noktalar": [
+    "Üç ilke Sistem 1'in işleyiş özellikleridir",
+    "Uyum düzeyi (adaptation level) = nötr referans",
+    "Üç kâse su deneyi: aynı su bir elde sıcak, ötekinde soğuk",
+    "Referans: statüko, beklenen sonuç ya da hak edilen sonuç",
+    "Referansın üstü kazanç, altı kayıp"
+   ]
+  },
+  {
+   "baslik": "İlke 2 — Azalan duyarlılık (diminishing sensitivity)",
+   "metin": "İkinci ilke, hem duyusal boyutlar hem de servet değişimlerinin değerlendirilmesi için geçerli olan azalan duyarlılıktır. Karanlık bir odada zayıf bir ışığı yakmanın etkisi büyüktür; aynı miktar ışık artışı parlak aydınlatılmış bir odada fark edilmeyebilir. Para için de aynısı geçerlidir: 900 dolar ile 1.000 dolar arasındaki öznel fark, 100 dolar ile 200 dolar arasındaki farktan çok daha küçüktür. Bu ilke hem kazançlar hem de kayıplar tarafında işler. Değer fonksiyonunun S biçimi bu azalan duyarlılığı temsil eder.",
+   "noktalar": [
+    "Karanlık odada küçük ışık büyük etki yapar",
+    "Parlak odada aynı artış fark edilmeyebilir",
+    "900→1.000 farkı, 100→200 farkından küçük hissedilir",
+    "Hem kazançta hem kayıpta geçerli; S biçimini yaratır"
+   ]
+  },
+  {
+   "baslik": "İlke 3 — Kayıptan kaçınma ve değer fonksiyonu",
+   "metin": "Üçüncü ilke kayıptan kaçınmadır (loss aversion): doğrudan karşılaştırıldıklarında ya da birbirine karşı tartıldıklarında kayıplar kazançlardan büyük görünür. Olumlu ve olumsuz beklentiler arasındaki bu asimetrinin evrimsel bir geçmişi vardır; tehditleri fırsatlardan daha acil gören canlıların hayatta kalma ve üreme şansı daha yüksektir. Kahneman, beklenti teorisinin bir bayrağı olsaydı üzerine Şekil 10'un çizileceğini söylüyor. Grafik kazanç ve kayıpların psikolojik değerini gösterir; Bernoulli'de değerin taşıyıcısı servet durumlarıyken burada kazanç ve kayıplardır. Grafiğin nötr referans noktasının sağında ve solunda iki ayrı parçası vardır; S biçimi her iki taraftaki azalan duyarlılığı gösterir. İki kol simetrik değildir: eğim referans noktasında aniden değişir, kayıplara verilen tepki karşılık gelen kazançlara verilenden güçlüdür.",
+   "noktalar": [
+    "Kayıplar kazançlardan büyük görünür",
+    "Evrimsel kökeni: tehdidi fırsattan acil görmek hayatta tutar",
+    "Değerin taşıyıcısı: kazanç ve kayıplar",
+    "S biçimi = iki yönde azalan duyarlılık",
+    "Referans noktasında eğim kırılır: kayıp tarafı daha dik"
+   ]
+  },
+  {
+   "baslik": "Karma kumarlar ve kayıptan kaçınma oranı",
+   "metin": "Hayatta karşılaştığımız pek çok seçenek “karmadır”: hem kayıp riski hem kazanç fırsatı vardır. Girişimi değerlendiren yatırımcılar, dava açmayı düşünen avukatlar, saldırıyı tartan generaller ve aday olup olmamaya karar veren politikacılar böyle seçimlerle karşılaşır. Problem 5: Yazı-tura; tura gelirse 100 dolar kaybedersin, yazı gelirse 150 dolar kazanırsın. Beklenen değer açıkça pozitif olsa da çoğu kişi bu kumarı sevmez; reddetmek Sistem 2'nin işidir ama kritik girdiler Sistem 1'in ürettiği duygusal tepkilerdir. Kendi oranınızı ölçmek için sorun: eşit ihtimalle 100 dolar kaybetmeyi dengelemek için en az ne kadar kazanç gerekir? Birçok kişi için cevap 200 dolar civarıdır; deneylerde kayıptan kaçınma oranı genellikle 1,5 ile 2,5 arasında bulunmuştur. Bu bir ortalamadır; finans piyasalarındaki profesyonel risk alıcılar kayıplara daha toleranslıdır, muhtemelen her dalgalanmaya duygusal tepki vermedikleri için. Bir deneyde katılımcılara “bir tüccar gibi düşünün” dendiğinde kayıptan kaçınmaları azaldı ve kayıplara duygusal tepkileri (fizyolojik uyarılma ölçüsüyle) belirgin şekilde düştü.",
+   "noktalar": [
+    "Karma kumar: hem kayıp hem kazanç olasılığı",
+    "−100 / +150 yazı-turayı çoğu kişi reddeder",
+    "Gerekli kazanç genellikle ~200 dolar (kaybın iki katı)",
+    "Kayıptan kaçınma oranı genellikle 1,5–2,5",
+    "“Tüccar gibi düşün” talimatı kayıptan kaçınmayı azaltır"
+   ]
+  },
+  {
+   "baslik": "Kendi katsayını ölç; çelişki yoktur",
+   "metin": "Kahneman, sosyal kaygıları bir kenara bırakıp yalnızca olası kaybın ve onu dengeleyen kazancın öznel etkisine odaklanarak şu soruları cevaplamanızı istiyor. 10 dolar kaybedebileceğiniz 50–50 bir kumarda sizi ikna eden en küçük kazanç nedir? 10 dolar derseniz riske kayıtsızsınız, daha azı risk arayışı, daha fazlası kayıptan kaçınmadır. Aynı soruyu 500 ve 2.000 dolarlık kayıplar için sorun. Çoğu kişi tutar büyüdükçe katsayının arttığını ama dramatik biçimde artmadığını görür. Olası kayıp yıkıcıysa ya da yaşam tarzınızı tehdit ediyorsa katsayı çok büyür, hatta sonsuz olabilir; kaç milyon kazanabileceğiniz fark etmeksizin kabul etmeyeceğiniz riskler vardır. Kahneman iki iddiasının çelişkili görünebileceğini de not ediyor: karma kumarlarda kayıptan kaçınma aşırı riskten kaçınan seçimlere yol açar; kesin kaybın daha büyük ama olası bir kayıpla karşılaştırıldığı kötü seçimlerde ise azalan duyarlılık risk arayışına yol açar. Çelişki yoktur: karma durumda kayıp, eğimler yüzünden kazancın iki katı büyük görünür; kötü durumda eğrinin bükülmesi risk arayışı yaratır. Bu iki içgörü beklenti teorisinin özüdür.",
+   "noktalar": [
+    "10, 500 ve 2.000 dolarlık kayıplar için dengeleyici kazancı sor",
+    "10'dan fazla istemek = kayıptan kaçınma",
+    "Tutar büyüdükçe katsayı artar ama dramatik değil",
+    "Yıkıcı kayıplarda katsayı sonsuz olabilir",
+    "Karma kumar → kayıptan kaçınma; kötü seçenekler → azalan duyarlılık"
+   ]
+  },
+  {
+   "baslik": "Rabin teoremi ve “eski hipotez” (ex-hypothesis)",
+   "metin": "Şekil 10, servete oranla minicik tutarlarda bile ciddi kayıptan kaçınma olduğu için referans noktasında eğimde ani bir değişim gösterir. Servet durumlarına yönelik tutumların küçük risklere karşı bu aşırı isteksizliği açıklayabileceği düşünülebilir mi? Kahneman'a göre bu bariz kusurun 250 yıldan uzun süre fark edilmemesi teorinin yol açtığı körlüğün çarpıcı bir örneği. 2000'de davranışsal iktisatçı Matthew Rabin, kayıptan kaçınmayı servetin faydasıyla açıklama girişimlerinin saçma ve başarısızlığa mahkûm olduğunu matematiksel olarak kanıtladı. Teoreme göre küçük tutarlı lehte bir kumarı reddeden kişi, matematiksel olarak daha büyük bir kumarda saçma bir riskten kaçınmaya bağlanır. Çoğu insan %50 ihtimalle 100 dolar kaybetme, %50 ihtimalle 200 dolar kazanma kumarını reddeder; fayda teorisine göre bunu reddeden %50 ihtimalle 200 dolar kaybetme, %50 ihtimalle 20.000 dolar kazanma kumarını da reddetmelidir; aklı başında kimse bunu yapmaz. Rabin ve Thaler, ölü papağanı iade etmeye çalışan müşterinin “bu bir eski-papağan” dediği Monty Python skecine gönderme yaparak beklenen faydanın bir “eski hipotez” olduğunu yazdı; pek çok iktisatçı bunu küfür saydı.",
+   "noktalar": [
+    "Küçük tutarlarda bile ciddi kayıptan kaçınma vardır",
+    "Rabin (2000): servetin faydası kayıptan kaçınmayı açıklayamaz",
+    "−100/+200 kumarını reddeden, fayda teorisine göre −200/+20.000'i de reddetmeli",
+    "Monty Python ölü papağan skeci: “eski hipotez”",
+    "Bu kusur 250 yılı aşkın süre fark edilmedi"
+   ]
+  },
+  {
+   "baslik": "Beklenti teorisinin kör noktaları: hayal kırıklığı ve pişmanlık",
+   "metin": "Kahneman denge için teorinin zayıflıklarına da yer veriyor. Beklenti teorisinin giriş düzeyi iktisat kitaplarında yer almamasını makul buluyor: temel kavramlar Ekonların aptalca hata yapmadığı varsayımıyla en kolay anlatılır ve rasyonelliğin başarısızlığı iktisadi tahminlerin çoğunda önemsizdir; yine de bazı bağlamlarda İnsanlar uzun vadeli servet yerine kazanç ve kayıpların anlık duygusal etkisiyle yönlenir. Teorinin bir kusuru, referans noktasının değerini sıfır kabul etmesidir. Üç beklentiyi düşünün: A) milyonda bir ihtimalle 1 milyon dolar; B) %90 ihtimalle 12 dolar, %10 ihtimalle hiçbir şey; C) %90 ihtimalle 1 milyon dolar, %10 ihtimalle hiçbir şey. Hiçbir şey kazanmamak ilk ikisinde önemsizdir ama üçüncüsünde yoğun bir hayal kırıklığıdır; yüksek olasılık geçici bir yeni referans noktası kurar. Teori pişmanlığı da hesaba katmaz: Problem 6'da %90 ihtimalle 1 milyon ile kesin 50 dolar, Problem 7'de %90 ihtimalle 1 milyon ile kesin 150.000 dolar arasında seçersiniz; ikincide kumarı seçip kaybetmek “açgözlü” kararınızdan pişmanlık duymayı da getirir. Pişmanlık ve hayal kırıklığı teorileri daha az etkili oldu, çünkü beklenti teorisinden ayrışan çarpıcı tahminleri azdı. Kahneman'a göre bilim insanları teorileri bir alet çantası gibi kullanır; beklenti teorisi “doğru” olduğu için değil, referans noktası ve kayıptan kaçınma kavramları doğrulanan yeni tahminler ürettiği için kabul gördü.",
+   "noktalar": [
+    "Giriş kitaplarında olmaması makul: temel araçlar önce gelir",
+    "Kusur 1: referans noktasının değeri hep sıfır kabul edilir",
+    "%90 ihtimalle 1 milyonu kaçırmak = büyük hayal kırıklığı",
+    "Kusur 2: pişmanlık (Problem 6–7: kesin 50 dolar vs 150.000 dolar)",
+    "Teori “doğru” olduğu için değil, işe yarar tahminleri için kabul gördü"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir kayıp ile kazancı tartarken kendine “bu teklifi reddetme nedenim rakamlar mı, kaybetme korkusu mu?” diye sor.",
+  "Lehte bir karma fırsatı reddetmeden önce beklenen değeri yaz; kayıptan kaçınma katsayın büyük ihtimalle 2 civarında ve bu seni gereğinden temkinli yapar.",
+  "Küçük tutarlarda her dalgalanmaya duygusal tepki verme; “bir tüccar gibi düşün” talimatı kayıptan kaçınmayı ölçülebilir biçimde azaltıyor.",
+  "Kendi katsayını ölç: 50–50 bir kumarda 10, 500 ve 2.000 dolarlık kaybı dengelemek için ne kadar kazanç istediğini not et.",
+  "Kesin bir kaybı kabullenmek yerine kumara girme isteği duyuyorsan azalan duyarlılığın etkisinde olabileceğini hatırla.",
+  "Aynı seçenek bir yerde “kazanç”, başka yerde “kayıp” gibi sunuluyorsa referans noktasının nereye konduğuna dikkat et; nihai durumu hesapla.",
+  "Referans noktan çoğu zaman statükodur ama beklentilerin ve hak ettiğini düşündüğün şey de referans olabilir (ör. meslektaşının primi).",
+  "Yıkıcı ya da yaşam tarzını tehdit eden risklerde kayıptan kaçınmanın çok yükselmesi doğal; bunları küçük kumarlarla aynı mantıkla değerlendirme.",
+  "Büyük ihtimalle kazanacağın bir şey için kendini hazırlarken hayal kırıklığı riskini de hesaba kat; yüksek olasılık geçici yeni bir referans kurar.",
+  "Cazip bir kesin teklifi reddedip kumarı seçeceksen, kaybedersen duyacağın pişmanlığı da önceden düşün.",
+  "Büyük bir servete sahipken önemsiz kazanç ve kayıplara güçlü duygusal tepki veriyorsan bunun mantıklı olmadığını fark et.",
+  "Bir teoriyi “doğru” olduğu için değil, işe yarar tahminler ürettiği için kullanırız; kendi zihinsel modellerini de bu ölçütle değerlendir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın sana yazı-tura teklif ediyor: tura gelirse ona 100 lira vereceksin, yazı gelirse o sana 150 lira verecek. İçinden reddetmek geliyor.",
+   "soru": "Kahneman'a göre bu isteksizliğin kaynağı nedir?",
+   "secenekler": [
+    "Kumarın beklenen değerinin aslında negatif olması",
+    "Kaybetme korkusunun kazanma umudundan güçlü olması",
+    "Yazı-turanın hileli olabileceğinden şüphelenmek",
+    "Küçük tutarlarda insanların risk aramaya eğilimli olması"
+   ],
+   "aciklama": "Problem 5: beklenen değer pozitif olduğu hâlde çoğu kişi kumarı reddeder, çünkü kaybetme korkusu kazanma umudundan yoğundur. Reddetmek Sistem 2'nin işidir ama girdiler Sistem 1'den gelir."
+  },
+  {
+   "durum": "Bir yatırım komitesinde bir üye, beklenen getirisi oldukça yüksek fırsatları sırf bir miktar kayıp ihtimali var diye sürekli reddediyor.",
+   "soru": "Bölümdeki “Speaking of” cümlelerine göre bu durum nasıl tanımlanır?",
+   "secenekler": [
+    "Rasyonel bir temkinlilik; uzun vadede her zaman en iyi stratejidir",
+    "Azalan duyarlılık nedeniyle oluşan risk arayışı",
+    "Aşırı kayıptan kaçınma; çok lehte fırsatları geri çevirtir",
+    "Referans noktasının değerinin sıfır kabul edilmesi"
+   ],
+   "aciklama": "Kitaptaki cümle: “Aşırı kayıptan kaçınma yüzünden çok lehte fırsatları geri çeviriyor.”"
+  },
+  {
+   "durum": "Bir şirket zor durumda: ya kesin 900 bin dolarlık bir zararı şimdi yazacak ya da %90 ihtimalle 1 milyon dolar zarar, %10 ihtimalle sıfır zarar getiren bir girişime devam edecek. Yönetim kurulu devam etmeye meyilli.",
+   "soru": "Beklenti teorisi bu eğilimi en iyi nasıl açıklar?",
+   "secenekler": [
+    "Kesin kayıp, azalan duyarlılık yüzünden çok itici gelir",
+    "Kayıptan kaçınma, karma kumarları daha da cazip hâle getirir",
+    "Yönetim kurulu beklenen değeri doğru hesaplamıştır",
+    "Referans noktası mevcut servetin altına inmiştir"
+   ],
+   "aciklama": "Problem 2'nin yapısı: 900 kaybetmenin acısı 1.000 kaybetmenin acısının %90'ından fazladır; bu yüzden kesin kayıp yerine kumar seçilir. Bu, kötü seçeneklerdeki risk arayışıdır."
+  },
+  {
+   "durum": "Çok varlıklı bir yönetici, birkaç yüz liralık fiyat farkları ve küçük kayıplar karşısında aşırı sinirlenip günlerce bunlarla uğraşıyor.",
+   "soru": "Kahneman'ın bakışıyla bu tepki hakkında ne söylenebilir?",
+   "secenekler": [
+    "Servetine göre son derece makul; zenginler her kuruşa dikkat eder",
+    "Servet büyüdükçe kayıptan kaçınmanın ortadan kalktığını gösterir",
+    "Rabin teoremine göre tam olarak beklenen davranıştır",
+    "Servetinin büyüklüğü düşünülünce bu duygusal tepki anlamsızdır"
+   ],
+   "aciklama": "Kitaptaki cümle: “Büyük servetine bakılırsa önemsiz kazanç ve kayıplara verdiği duygusal tepki anlamsız.” Bu, tepkilerin servete değil değişime bağlı olduğunu gösterir."
+  },
+  {
+   "durum": "Bir yarışmada %90 ihtimalle 1 milyon lira kazanacağın bir kumar ile kesin 150.000 lira arasında seçim yapıyorsun. Kumarı seçip kaybedersen ne hissedeceğini düşünüyorsun.",
+   "soru": "Bu düşünce beklenti teorisinin hangi kör noktasına işaret eder?",
+   "secenekler": [
+    "Azalan duyarlılığın kayıplarda işlememesi",
+    "Pişmanlığın hesaba katılmaması",
+    "Olasılıkların karar ağırlığına eşit olması",
+    "Kayıptan kaçınma oranının sabit kabul edilmesi"
+   ],
+   "aciklama": "Problem 7: kesin 150.000'i reddedip kaybetmek, “açgözlü” karardan pişmanlık doğurur. Beklenti teorisi ve fayda teorisi seçenekleri birbirinden bağımsız değerlendirdiği için pişmanlığı hesaba katmaz."
+  },
+  {
+   "durum": "Bir arkadaşın kayıplara kazançlardan yaklaşık iki kat fazla ağırlık verdiğini fark ettin ve bunun bir sorun olup olmadığını merak ediyorsun.",
+   "soru": "Kitaba göre bu durum nasıl değerlendirilir?",
+   "secenekler": [
+    "Ciddi bir karar bozukluğudur, mutlaka profesyonel destek gerekir",
+    "Yalnızca finans profesyonellerinde görülen bir durumdur",
+    "Normaldir; kayıptan kaçınma oranı genelde 1,5–2,5 arasıdır",
+    "Bu oran yalnızca yıkıcı kayıplarda ortaya çıkar"
+   ],
+   "aciklama": "Kitaptaki cümle: “Kayıpları kazançların yaklaşık iki katı tartıyor; bu normal.” Deneylerde oran genellikle 1,5 ile 2,5 arasındadır."
+  },
+  {
+   "durum": "İki seçenek sunuluyor. Birincisinde sana önce 1.000 dolar verilip %50 ihtimalle 1.000 dolar daha kazanmak ya da kesin 500 dolar almak soruluyor. İkincisinde önce 2.000 dolar verilip %50 ihtimalle 1.000 dolar kaybetmek ya da kesin 500 dolar kaybetmek soruluyor.",
+   "soru": "Bu iki problem neden Bernoulli'ye karşı kesin bir örnektir?",
+   "secenekler": [
+    "Nihai servetler aynıyken insanlar zıt tercihler yapar",
+    "İkinci problemde kumarın beklenen değeri çok daha yüksektir",
+    "Birinci problemde kumarın kazancı daha büyüktür",
+    "İnsanlar iki problemde de her zaman kumarı seçer"
+   ],
+   "aciklama": "Her iki problemde seçenekler kesin +1.500 dolar ya da eşit ihtimalle +1.000/+2.000 dolardır. Yine de çoğunluk birincide kesin olanı, ikincide kumarı seçer; fark referans noktasındadır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'ı şaşırtan eski deneylerde servetin faydası nasıl ölçülüyordu?",
+   "secenekler": [
+    "Milyonluk servet farklarıyla",
+    "Birkaç kuruşluk kazanç ve kayıplarla",
+    "Uzun vadeli maaş artışlarının etkisiyle",
+    "Ev fiyatlarındaki değişimlerle"
+   ],
+   "aciklama": "Araştırmacılar faydayı bir dolardan az değişimlerle, birkaç kuruşluk kumarlar üzerinden ölçüyordu."
+  },
+  {
+   "soru": "Faydayı servet durumlarına değil servet değişimlerine bağlayan teoriyi kim önermişti?",
+   "secenekler": [
+    "Matthew Rabin",
+    "Gustav Fechner",
+    "Harry Markowitz",
+    "Daniel Bernoulli"
+   ],
+   "aciklama": "Tversky, Markowitz'in çeyrek yüzyıldır ilgi görmemiş bu fikrini hatırladı."
+  },
+  {
+   "soru": "Fayda teorisinde 500 dolar kazanmak ile kaybetmek arasındaki fark nedir?",
+   "secenekler": [
+    "Kayıp her zaman iki kat ağırlık taşır",
+    "Kazanç her zaman daha büyük etki yapar",
+    "Fark kişinin yaşına göre değişir",
+    "Yalnızca işaretleri (+/−) farklıdır"
+   ],
+   "aciklama": "Fayda teorisinde kazanç ve kaybın faydası yalnızca işaretle ayrılır; kaybın daha acı olması temsil edilemez."
+  },
+  {
+   "soru": "“Kesin 900 dolar kaybet” ile “%90 ihtimalle 1.000 dolar kaybet” arasında çoğu kişi ne seçer?",
+   "secenekler": [
+    "Kumarı",
+    "Kesin kaybı",
+    "Rastgele birini",
+    "Hiçbirini seçmez"
+   ],
+   "aciklama": "Problem 2'de çoğu kişi kumarı seçer; kesin kayıp çok itici geldiği için risk alınır."
+  },
+  {
+   "soru": "Problem 1'de kesin 900 doların tercih edilmesinin açıklaması nedir?",
+   "secenekler": [
+    "900 kazanmanın değeri 1.000'inkinin %90'ından fazladır",
+    "İnsanlar %90 olasılığı çoğu zaman %50 gibi algılayıp yanılır",
+    "Kumarın beklenen değeri 900 dolardan düşüktür",
+    "Kazançlarda kayıptan kaçınma oranı ikiye katlanır"
+   ],
+   "aciklama": "900 dolar kazanmanın öznel değeri, 1.000 dolar kazanmanın değerinin %90'ından kesinlikle fazladır; bu riskten kaçınma yaratır."
+  },
+  {
+   "soru": "Problem 3 ve 4'te nihai servet açısından seçenekler nedir?",
+   "secenekler": [
+    "Kesin +500 ya da eşit ihtimalle 0/+1.000 dolar",
+    "Kesin +2.000 ya da eşit ihtimalle +1.000/+3.000 dolar kazanç",
+    "Kesin +1.500 ya da eşit ihtimalle +1.000/+2.000 dolar",
+    "Kesin +1.000 ya da eşit ihtimalle +500/+1.500 dolar"
+   ],
+   "aciklama": "Her iki problemde de ya kesin 1.500 dolar daha zengin olursunuz ya da eşit ihtimalle 1.000 veya 2.000 dolar."
+  },
+  {
+   "soru": "Problem 3 ve 4'te verilen hediyeye insanlar neden pek dikkat etmez?",
+   "secenekler": [
+    "Hediye tutarı çok küçük olduğu için",
+    "Hediye referans noktasına dahil olduğu için",
+    "Hediyenin geri alınacağını düşündükleri için",
+    "Hediyeyi kumarın parçası saydıkları için"
+   ],
+   "aciklama": "Hediye referans noktasına dahil olur ve referans noktaları genellikle göz ardı edilir."
+  },
+  {
+   "soru": "Üç kâse su deneyi hangi ilkeyi gösterir?",
+   "secenekler": [
+    "Kayıptan kaçınma ilkesini",
+    "Azalan duyarlılığın gücünü ve sınırını",
+    "Olasılık etkisinin gücünü",
+    "Referansa göre değerlendirmeyi"
+   ],
+   "aciklama": "Soğuk ve ılık suda tutulan eller aynı orta kâsedeki suyu biri sıcak, öbürü soğuk hisseder: değerlendirme uyum düzeyine görelidir."
+  },
+  {
+   "soru": "Kitaba göre finansal sonuçlarda referans noktası hangisi OLAMAZ?",
+   "secenekler": [
+    "Mevcut durum (statüko)",
+    "Beklenen sonuç",
+    "Hak edildiği düşünülen sonuç",
+    "Mutlak servetin logaritması"
+   ],
+   "aciklama": "Referans noktası statüko, beklenen sonuç ya da hak edilen sonuç (ör. meslektaşların zammı) olabilir; servetin logaritması Bernoulli'nin yaklaşımıdır."
+  },
+  {
+   "soru": "Azalan duyarlılığa göre hangi fark öznel olarak daha büyük hissedilir?",
+   "secenekler": [
+    "900 ile 1.000 dolar arası",
+    "İkisi tam olarak eşit hissedilir",
+    "Kişinin servetine göre rastgele değişir",
+    "100 ile 200 dolar arası"
+   ],
+   "aciklama": "100 ile 200 dolar arasındaki fark, 900 ile 1.000 arasındakinden çok daha büyük hissedilir."
+  },
+  {
+   "soru": "Kayıptan kaçınmanın evrimsel açıklaması nedir?",
+   "secenekler": [
+    "Fırsatları kaçırmayanlar daha uzun ve sağlıklı yaşadı",
+    "Tehdidi acil görenlerin hayatta kalma şansı yüksekti",
+    "Kayıplar beyinde kazançlardan daha geç işlendiği için",
+    "İlk insanlar mülkiyete ve toprağa büyük önem verdiği için"
+   ],
+   "aciklama": "Tehditleri fırsatlardan daha acil gören canlıların hayatta kalma ve üreme şansı daha yüksektir."
+  },
+  {
+   "soru": "Beklenti teorisinde değerin “taşıyıcıları” nedir?",
+   "secenekler": [
+    "Servet durumları",
+    "Kazanç ve kayıplar",
+    "Olasılık ağırlıkları",
+    "Fayda puanları"
+   ],
+   "aciklama": "Bernoulli'de servet durumları, beklenti teorisinde kazanç ve kayıplar değerin taşıyıcısıdır."
+  },
+  {
+   "soru": "Değer fonksiyonunda referans noktasında eğimin aniden değişmesi neyi gösterir?",
+   "secenekler": [
+    "Azalan duyarlılığı",
+    "Olasılık etkisini",
+    "Kayıptan kaçınmayı",
+    "Referans noktasının sıfır olmasını"
+   ],
+   "aciklama": "Eğim kayıp tarafında daha diktir: kayıplara verilen tepki eşdeğer kazançlara verilenden güçlüdür."
+  },
+  {
+   "soru": "Deneylerde kayıptan kaçınma oranı genellikle hangi aralıkta bulunur?",
+   "secenekler": [
+    "1,0 ile 1,2",
+    "5,0 ile 10,0",
+    "3 ile 5",
+    "1,5 ile 2,5"
+   ],
+   "aciklama": "Kayıptan kaçınma oranı genellikle 1,5 ile 2,5 arasındadır; birçok kişi 100 dolarlık kaybı dengelemek için ~200 dolar ister."
+  },
+  {
+   "soru": "Katılımcılara “bir tüccar gibi düşünün” dendiğinde ne oldu?",
+   "secenekler": [
+    "Daha kayıptan kaçınan hâle geldiler",
+    "Kayıptan kaçınma azaldı, duygusal tepki düştü",
+    "Yalnızca kazançlara verdikleri duygusal tepki arttı",
+    "Kararlarında hiçbir değişiklik görülmedi"
+   ],
+   "aciklama": "Kayıptan kaçınma azaldı ve kayıplara duygusal tepkileri (fizyolojik uyarılma) belirgin şekilde düştü."
+  },
+  {
+   "soru": "50–50 bir kumarda 10 dolar kaybını dengelemek için 8 dolar yeterli diyen kişi nasıl tanımlanır?",
+   "secenekler": [
+    "Kayıptan kaçınan",
+    "Riske kayıtsız",
+    "Risk arayan",
+    "Pişmanlıktan kaçınan"
+   ],
+   "aciklama": "10 dolar diyen riske kayıtsızdır, daha azını söyleyen risk arar, daha fazlasını isteyen kayıptan kaçınır."
+  },
+  {
+   "soru": "Karma kumarlarda ve kötü seçeneklerde farklı davranışın kaynakları nedir?",
+   "secenekler": [
+    "Karmada azalan duyarlılık, kötü seçenekte de kayıptan kaçınma",
+    "İkisinde de yalnızca olasılık ağırlıkları",
+    "Karmada kayıptan kaçınma, kötü seçenekte azalan duyarlılık",
+    "İkisinde de yalnızca referans noktasının yeri"
+   ],
+   "aciklama": "Karma kumarlarda kayıptan kaçınma aşırı temkin, kötü seçeneklerde eğrinin bükülmesi (azalan duyarlılık) risk arayışı yaratır. Çelişki yoktur."
+  },
+  {
+   "soru": "Rabin teoremine göre %50 −100 / %50 +200 dolar kumarını reddeden biri fayda teorisine göre neyi de reddetmelidir?",
+   "secenekler": [
+    "%50 −200 / %50 +20.000 dolar kumarını",
+    "%50 −50 / %50 +150 dolarlık daha küçük kumarı",
+    "%90 ihtimalle 1.000 dolar kazanmayı",
+    "Kesin 100 dolarlık bir hediyeyi"
+   ],
+   "aciklama": "Rabin, küçük lehte kumarı reddedenin fayda teorisine göre −200/+20.000 gibi apaçık lehte bir kumarı da reddetmesi gerektiğini gösterdi."
+  },
+  {
+   "soru": "Rabin ve Thaler beklenen faydayı hangi skece gönderme yaparak “eski hipotez” diye nitelendi?",
+   "secenekler": [
+    "Monty Python'ın ölü papağan skeci",
+    "Monty Python'ın aptal yürüyüşler skeci",
+    "Chaplin'in fabrika sahnesi",
+    "Marx Kardeşler'in kamara sahnesi"
+   ],
+   "aciklama": "Ölü papağanı iade etmeye çalışan müşteri “bu bir eski-papağan” der; Rabin ve Thaler beklenen faydaya “eski hipotez” dedi."
+  },
+  {
+   "soru": "Beklenti teorisi neden %90 ihtimalle 1 milyon dolar kazanma şansını kaçırmanın acısını açıklayamaz?",
+   "secenekler": [
+    "Kayıptan kaçınmayı hesaba katmadığı için",
+    "Hiç kazanmamaya hep sıfır değer biçtiği için",
+    "Olasılıkları karar ağırlıklarına dönüştürdüğü için",
+    "Küçük olasılıkları göz ardı ettiği için"
+   ],
+   "aciklama": "Teori referans noktasının değerini sıfır kabul eder; oysa yüksek olasılık geçici yeni bir referans kurar ve hiçbir şey kazanmamak büyük kayıp gibi yaşanır. Teori hayal kırıklığını ele alamaz."
+  },
+  {
+   "soru": "Pişmanlık ve hayal kırıklığı teorileri neden beklenti teorisi kadar etkili olmadı?",
+   "secenekler": [
+    "Ayırt edici tahminleri az olduğu için",
+    "Bu duygular gerçek olmadığı için",
+    "Deneylerle hiç sınanamadıkları için",
+    "Yalnızca psikoloji dergilerinde kaldıkları için"
+   ],
+   "aciklama": "Duygular gerçektir, ama bu teoriler beklenti teorisinden ayrışan çarpıcı tahminler az üretir; beklenti teorisi ise daha basittir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Markowitz'in fikri",
+   "arka": "Fayda servet durumlarına değil servet değişimlerine (kazanç/kayıp) bağlıdır."
+  },
+  {
+   "on": "“Peki ya kayıplar?”",
+   "arka": "Tversky'nin sorusu; kayıplara geçince riskten kaçınmanın yerini risk arayışı alır."
+  },
+  {
+   "on": "Problem 1",
+   "arka": "Kesin 900 dolar vs %90 ihtimalle 1.000 dolar → çoğunluk kesin olanı seçer (riskten kaçınma)."
+  },
+  {
+   "on": "Problem 2",
+   "arka": "Kesin 900 dolar kayıp vs %90 ihtimalle 1.000 dolar kayıp → çoğunluk kumarı seçer (risk arayışı)."
+  },
+  {
+   "on": "Problem 3 ve 4",
+   "arka": "Nihai servetler aynı (+1.500 kesin ya da +1.000/+2.000), ama biri kazanç biri kayıp çerçevesi; tercihler zıt."
+  },
+  {
+   "on": "Referans noktası",
+   "arka": "Kazanç ve kayıpların ona göre değerlendirildiği önceki durum; Bernoulli'nin eksik “hareketli parçası”."
+  },
+  {
+   "on": "Uyum düzeyi (adaptation level)",
+   "arka": "Nötr referans noktasının diğer adı; üç kâse su deneyiyle gösterilir."
+  },
+  {
+   "on": "Azalan duyarlılık",
+   "arka": "Aynı artış küçük düzeyde büyük, büyük düzeyde küçük hissedilir (100→200 > 900→1.000)."
+  },
+  {
+   "on": "Kayıptan kaçınma (loss aversion)",
+   "arka": "Kayıplar, eşdeğer kazançlardan daha büyük görünür; evrimsel kökeni vardır."
+  },
+  {
+   "on": "Değer fonksiyonunun üç özelliği",
+   "arka": "Referans noktası, iki yönde S biçimi (azalan duyarlılık), kayıp tarafında daha dik eğim."
+  },
+  {
+   "on": "Problem 5",
+   "arka": "Tura −100, yazı +150 dolar; beklenen değer pozitif ama çoğu kişi reddeder."
+  },
+  {
+   "on": "Kayıptan kaçınma oranı",
+   "arka": "Genellikle 1,5–2,5; birçok kişi 100 dolarlık kaybı ~200 dolar kazançla dengeler."
+  },
+  {
+   "on": "“Tüccar gibi düşün” deneyi",
+   "arka": "Kayıptan kaçınmayı ve kayıplara fizyolojik duygusal tepkiyi azalttı."
+  },
+  {
+   "on": "Yıkıcı kayıplarda katsayı",
+   "arka": "Çok büyür, hatta sonsuz olabilir; hiçbir ödülle kabul edilmeyecek riskler vardır."
+  },
+  {
+   "on": "Beklenti teorisinin iki özü",
+   "arka": "Karma kumarda kayıptan kaçınma → aşırı temkin; kötü seçeneklerde azalan duyarlılık → risk arayışı."
+  },
+  {
+   "on": "Rabin teoremi (2000)",
+   "arka": "Küçük lehte kumarı reddeden, fayda teorisine göre büyük kumarlarda saçma bir riskten kaçınmaya bağlanır."
+  },
+  {
+   "on": "“Eski hipotez” (ex-hypothesis)",
+   "arka": "Rabin ve Thaler'in Monty Python ölü papağan skecinden esinlenip beklenen faydaya taktığı ad."
+  },
+  {
+   "on": "Hayal kırıklığı kör noktası",
+   "arka": "Teori hiçbir şey kazanmamaya hep sıfır değer verir; %90'la 1 milyonu kaçırmanın acısını açıklayamaz."
+  },
+  {
+   "on": "Pişmanlık kör noktası",
+   "arka": "Seçenekler bağımsız değerlendirilir; reddedilen kesin 150.000 doların pişmanlığı hesaba girmez."
+  },
+  {
+   "on": "Teoriler alet çantasıdır",
+   "arka": "Beklenti teorisi “doğru” olduğu için değil, doğrulanan yeni tahminler ürettiği için kabul gördü."
+  },
+  {
+   "on": "Beklenti teorisi neden giriş kitaplarında yok?",
+   "arka": "Temel iktisat kavramları Ekonlar varsayımıyla en kolay öğretilir; Kahneman bunu makul buluyor."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu grafikte eğrinin sol (negatif) kolunun, referans noktasının hemen yanında sağ koldan çok daha dik olması neyi temsil eder?",
+   "secenekler": [
+    "Azalan duyarlılık ilkesini",
+    "Kayıptan kaçınmayı",
+    "Olasılık etkisini",
+    "Kesinlik etkisini"
+   ],
+   "aciklama": "Eğimin referans noktasında aniden değişmesi ve kayıp tarafının daha dik olması, kayıplara verilen tepkinin eşdeğer kazançlardan güçlü olduğunu yani kayıptan kaçınmayı gösterir."
+  },
+  {
+   "soru": "Eğrinin referans noktasından uzaklaştıkça her iki uçta da düzleşmesi (S biçimi) neyi gösterir?",
+   "secenekler": [
+    "Kayıptan kaçınmayı",
+    "Referans noktasının değerinin sıfır olmasını",
+    "Azalan duyarlılığı",
+    "Pişmanlık duygusunu"
+   ],
+   "aciklama": "S biçimi hem kazançlarda hem kayıplarda azalan duyarlılığı temsil eder: 900 ile 1.000 arasındaki fark 100 ile 200 arasındakinden küçük hissedilir."
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "id": "ci29",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 4 — Sosyal Kanıt: Doğrular Biziz",
+ "baslik": "Benzerlik ve Werther Etkisi: Bize Benzeyenleri Taklit Ederiz",
+ "alt": "Kayıp cüzdanlardan havuzdaki Tommy'ye, haberlerin ardından gelen taklit davranışlara",
+ "ozet": "Sosyal kanıtın ikinci çalışma koşulu benzerliktir: En çok kendimize benzeyen insanların davranışından etkileniriz. Bu modülde kayıp cüzdan deneyini, yaşıt modellerin çocuklar üzerindeki gücünü ve Cialdini'nin oğlunu yüzmeye ikna eden üç yaşındaki Tommy'yi öğreniyorsun. Ardından sosyolog David Phillips'in, geniş yer bulan intihar haberlerinin ardından benzer kişilerde taklit davranışların arttığını gösteren “Werther etkisi” çalışmalarını ve şiddet haberlerinin benzer kurbanlara yayılmasını inceliyoruz.",
+ "dersler": [
+  {
+   "baslik": "İkinci koşul: benzerlik",
+   "metin": "Belirsizliğin yanı sıra sosyal kanıtın önemli bir çalışma koşulu daha vardır: benzerlik. Cialdini'ye göre ilke, en güçlü biçimde tıpkı bize benzeyen insanların davranışını gözlemlediğimizde işler; kendimiz için doğru davranışın ne olduğuna dair en büyük ipucunu onların davranışı verir. Bu yüzden benzer birinin izinden gitmeye, benzemeyen birinin izinden gitmekten daha yatkınızdır. Yazar, televizyonda sokaktaki sıradan insanların tanıklık ettiği reklamların artmasını buna bağlar: Reklamcılar, en büyük pazar olan sıradan izleyiciye bir ürünü satmanın başarılı yollarından birinin, başka “sıradan” insanların onu sevip kullandığını göstermek olduğunu bilir. Gazlı içecek, ağrı kesici ya da deterjan fark etmez; hep “herhangi biri” gibi görünen insanlardan övgü duyarız.",
+   "noktalar": [
+    "Sosyal kanıt en güçlü, benzerlerimizi izlerken",
+    "Benzer birinin izinden gitmeye daha yatkınız",
+    "Sokaktaki sıradan insan reklamları bu yüzden yaygın",
+    "En büyük pazar sıradan izleyici"
+   ]
+  },
+  {
+   "baslik": "Kayıp cüzdan deneyi: yüzde 33'e karşı yüzde 70",
+   "metin": "Columbia Üniversitesi'ndeki psikologlar Manhattan'ın orta kesiminde çeşitli yerlere cüzdanlar bıraktı. Her cüzdanda 2 dolar nakit, 26,30 dolarlık bir çek ve sahibinin adı ile adresi vardı. Ayrıca cüzdanın aslında iki kez kaybolduğunu gösteren bir mektup bulunuyordu: Cüzdanı daha önce bulan bir adam, sahibine geri göndermek istediğini ve yardım etmenin kendisini iyi hissettirdiğini yazmıştı; cüzdan sahibine adreslenmiş bir zarfın içindeydi, yani ilk bulan kişi onu postaya giderken düşürmüş görünüyordu. Araştırmacılar mektubun tek bir özelliğini değiştirdi: Bazı mektuplar sıradan bir Amerikalının yazdığı standart İngilizceyle, diğerleri yeni gelmiş bir yabancı olduğunu belirten birinin bozuk İngilizcesiyle yazılmıştı. İlk bulan kişi farklı biri olarak görüldüğünde cüzdanların yalnızca yüzde 33'ü geri gönderildi; benzer biri olarak görüldüğünde bu oran yüzde 70'e çıktı.",
+   "noktalar": [
+    "Cüzdanda: 2 dolar, 26,30 dolarlık çek, kimlik bilgileri",
+    "Mektup: önceki bulucu iade etmek istemiş",
+    "Değişken: standart İngilizce mi, bozuk İngilizce mi",
+    "Farklı bulucu: %33 iade; benzer bulucu: %70 iade"
+   ]
+  },
+  {
+   "baslik": "Çocuklarda benzerlik: yaşıt liderler ve diş hekimi filmi",
+   "metin": "Bu eğilim yalnızca yetişkinlerde değil çocuklarda da görülür. Sağlık araştırmacıları, okul temelli bir sigara karşıtı programın ancak öğretmen olarak aynı yaştaki akran liderleri kullandığında kalıcı etki bıraktığını buldu. Başka bir çalışmada, bir çocuğun diş hekimine olumlu bir ziyaretini gösteren filmi izleyen çocukların diş kaygısı, esas olarak filmdeki çocukla aynı yaştaysalar azaldı. Cialdini, bu ikinci çalışmayı birkaç yıl önce oğlu Chris'in farklı bir kaygısını gidermeye çalışırken bilmiş olmayı dilediğini söyler.",
+   "noktalar": [
+    "Sigara karşıtı program: kalıcı etki yalnızca yaşıt liderlerle",
+    "Diş hekimi filmi: kaygı en çok aynı yaştakilerde azaldı",
+    "Çocuklar da benzerlerini model alır",
+    "Model seçerken yaş benzerliği önemli"
+   ]
+  },
+  {
+   "baslik": "Chris ve Tommy: “Tommy üç yaşında, ben de üç yaşındayım”",
+   "metin": "Cialdini, arka bahçe havuzlarının bol olduğu ve her yıl birkaç küçük çocuğun boğulduğu Arizona'da yaşadığı için oğlu Chris'e erken yaşta yüzme öğretmeye kararlıydı. Chris sudan korkmuyordu, aksine bayılıyordu; ama şişme simidi olmadan havuza girmeyi reddediyordu. İki ay boyunca ikna, konuşma ve utandırma işe yaramadı; yardım için tuttuğu, eski cankurtaran ve yüzme hocası olan iri yarı bir yüksek lisans öğrencisi de başarısız oldu. Kısa süre sonra yazar Chris'i gittiği yaz kampından erken almaya gittiğinde, onun atlama tahtasından koşup havuzun en derin yerine atladığını gördü; panikle ayakkabılarını çıkarırken Chris yüzeye çıkıp kenara yüzdü. Simitsiz nasıl yüzdüğünü sorunca Chris şöyle açıkladı: Kendisi üç yaşındaydı, Tommy de üç yaşındaydı; Tommy simitsiz yüzebiliyorsa o da yüzebilirdi. Yazar, Chris'in neyi yapabileceğine dair en anlamlı bilgiyi bir metre seksenlik bir öğrenciden değil, küçük Tommy'den alacağını önceden düşünmediği için kendine kızdı; Tommy'nin ailesiyle bir hafta sonu havuz buluşması ayarlasaydı iki ayını kurtarabilirdi.",
+   "noktalar": [
+    "İki ay ikna ve uzman öğretmen: sonuç yok",
+    "Akran Tommy'nin örneği: aynı gün başarı",
+    "Chris'in mantığı: “Tommy benim yaşımda, o yapabiliyorsa ben de yaparım”",
+    "Çocuğu ikna etmek için benzer bir akran modeli bul"
+   ]
+  },
+  {
+   "baslik": "Akıl almaz bir istatistik: intihar haberlerinden sonra kazalar",
+   "metin": "Cialdini'ye göre benzer insanların davranışının etkisini en çarpıcı biçimde gösteren örnek, ilk bakışta anlamsız görünen bir istatistikle başlar: Bir intihar haberi gazetelerin birinci sayfasında yer aldıktan sonra özel uçaklar, şirket jetleri ve yolcu uçakları alarm verici bir hızla düşmeye başlar. Örneğin bazı türden geniş yer bulan intihar haberlerinin hemen ardından ticari havayolu kazalarında ölenlerin sayısının yüzde 1.000 arttığı gösterilmiştir. Daha da endişe verici olanı, artışın uçak ölümleriyle sınırlı kalmaması; trafik kazalarında ölümler de fırlar. Peki buna ne yol açabilir?",
+   "noktalar": [
+    "Birinci sayfa intihar haberlerinden sonra uçak kazaları artıyor",
+    "Bazı durumlarda ticari uçak kazası ölümlerinde %1.000 artış",
+    "Trafik kazası ölümleri de artıyor",
+    "Soru: Bunun nedeni ne?"
+   ]
+  },
+  {
+   "baslik": "“Sosyal koşullar” açıklaması neden yanlış?",
+   "metin": "İlk akla gelen açıklama şudur: Bazı insanları intihara sürükleyen aynı toplumsal koşullar (ekonomik kriz, artan suç, uluslararası gerginlik), başkalarını öfkeli, sabırsız, gergin ya da dalgın hale getirir; bu kişiler araba ve uçak kullanıyor ya da bakımını yapıyorsa kazalar artar. Ama başka bir istatistik bunun doğru olmadığını gösterir: Ölümcül kazalar yalnızca intiharın geniş yer bulduğu bölgelerde çarpıcı biçimde artar. Benzer toplumsal koşullara sahip ama gazetelerinde haberin yer almadığı yerlerde benzer bir artış görülmez. Üstelik haberin yayıldığı bölgelerde, intihara ne kadar geniş yer verildiyse sonraki kazalardaki artış da o kadar büyük olur. Yani kazaları üreten ortak toplumsal olaylar değil, yayımlanan haberin kendisidir.",
+   "noktalar": [
+    "İddia: Aynı toplumsal stres hem intiharı hem kazayı artırır",
+    "Ama artış yalnızca haberin yayıldığı bölgelerde",
+    "Daha geniş yayılım → daha büyük artış",
+    "Nedeni haberin kendisi"
+   ]
+  },
+  {
+   "baslik": "“Yas” açıklaması da yetmiyor: tek ölüm, çok ölüm",
+   "metin": "Bir diğer öneri “yas” açıklamasıydı: Birinci sayfadaki intiharlar çoğu zaman tanınmış ve saygın kişilerle ilgili olduğundan, bu ölümler pek çok insanı şoke edip üzüntüye sokar; dalgın ve dikkatsiz hale gelen insanlar araba ve uçak çevresinde daha az dikkatli olur. Bu açıklama haberin yayılma derecesiyle kazalar arasındaki bağı açıklayabilir: Ne kadar çok kişi haberi duyarsa o kadar çok üzgün ve dikkatsiz insan olur. Ama şaşırtıcı bir gerçeği açıklayamaz: Tek başına ölen intihar kurbanlarına dair haberler yalnızca tek ölümlü kazaları artırırken, intihar artı cinayet içeren haberler yalnızca çok ölümlü kazaları artırır. Basit bir yas, böylesine özgül bir örüntü yaratamaz.",
+   "noktalar": [
+    "Yas açıklaması: üzüntü dikkatsizlik yaratır",
+    "Yayılım–kaza bağını açıklayabilir",
+    "Ama tek ölümlü haber → tek ölümlü kaza",
+    "Çok ölümlü haber → çok ölümlü kaza; yas bunu açıklayamaz"
+   ]
+  },
+  {
+   "baslik": "Werther etkisi: Goethe'den David Phillips'e",
+   "metin": "San Diego'daki California Üniversitesi'nden sosyolog David Phillips, cevabın “Werther etkisi” olduğunu düşünür. İki yüzyılı aşkın bir süre önce Alman edebiyatının büyük ismi Goethe, kahramanı Werther'in intihar ettiği “Genç Werther'in Acıları” adlı romanı yayımladı. Kitap Goethe'ye ani bir şöhret getirdi ama aynı zamanda Avrupa'da bir taklit intihar dalgası başlattı; etkisi o kadar güçlüydü ki bazı ülkelerde roman yasaklandı. Phillips bu etkinin günümüzde de sürdüğünü gösterdi: Birinci sayfada yer alan bir intihar haberinin hemen ardından, haberin geniş yer bulduğu bölgelerde intihar oranı çarpıcı biçimde artıyordu. ABD'nin 1947–1968 yılları arasındaki istatistiklerinde, her birinci sayfa intihar haberinden sonraki iki ay içinde normalden ortalama elli sekiz kişinin daha fazla intihar ettiğini buldu. Artış esas olarak haberin geniş yer bulduğu yerlerde görülüyordu ve yayılım ne kadar genişse artış o kadar büyüktü. Phillips'e göre bazı sıkıntılı insanlar, başka bir sıkıntılı insanın ne yaptığına bakarak nasıl davranacaklarına karar veriyordu.",
+   "noktalar": [
+    "Goethe'nin romanı Avrupa'da taklit intiharlara yol açtı, bazı ülkelerde yasaklandı",
+    "Phillips: ABD 1947–1968 verileri",
+    "Her birinci sayfa haberinden sonra iki ayda ortalama 58 fazla intihar",
+    "Daha geniş yayılım → daha çok taklit",
+    "Sosyal kanıtın en karanlık örneği"
+   ]
+  },
+  {
+   "baslik": "Kaza görünümlü taklit: verilerin hepsini açıklayan fikir",
+   "metin": "Phillips, birinci sayfa intihar haberlerinden sonraki tüm fazla ölümlerin aynı şeyle, yani taklit intiharlarla açıklanabileceğini savunur. Bazı kişiler bunu açıkça yapar ve intihar oranı yükselir. Bazıları ise itibarlarını korumak, ailelerini utançtan ve acıdan korumak ya da bakmakla yükümlü olduklarının sigorta parası alabilmesi gibi nedenlerle intihar etmiş görünmek istemez; kaza sonucu ölmüş gibi görünmeyi tercih eder ve kullandıkları ya da içinde bulundukları bir araç ya da uçağın kazasına gizlice yol açar. Cialdini bu fikri parlak bulur, çünkü verilerin hepsini açıklar: kazaların haberlerden sonra artmasını, en geniş yer bulan haberlerden sonra en çok artmasını, yalnızca haberin yayıldığı bölgelerde artmasını ve tek kurbanlı haberlerin tek kurbanlı kazalara, çok kurbanlı haberlerin çok kurbanlı kazalara yol açmasını. Anahtar taklittir.",
+   "noktalar": [
+    "Fazla ölümlerin hepsi taklit intihar olabilir",
+    "Bir kısmı kaza görünümünde gizlenir",
+    "Gizleme nedenleri: itibar, aile, sigorta",
+    "Fikir tüm veri örüntüsünü açıklar: anahtar taklit"
+   ]
+  },
+  {
+   "baslik": "Phillips'in doğrulanan tahminleri: ölümcüllük ve yaş benzerliği",
+   "metin": "Phillips'in fikrinin ikinci değerli yanı, daha önce bilinmeyen yeni gerçekleri tahmin etmesidir. Kazalar gerçekten taklit intiharsa daha ölümcül olmalıdır. Kayıtlara baktığında, bir ticari yolcu uçağı kazasında ölenlerin ortalama sayısının, kaza birinci sayfa intihar haberinden bir hafta sonra olduğunda bir hafta öncesine göre üç kattan fazla olduğunu buldu. Trafik istatistiklerinde de benzer bir durum vardı: Birinci sayfa intihar haberlerinin ardından gelen ölümcül trafik kazalarının kurbanları normalden dört kat daha hızlı hayatını kaybediyordu. İkinci tahmin benzerlikle ilgiliydi: Sosyal kanıt işin içindeyse, taklit edenler kendilerine benzeyenleri taklit etmeliydi. Phillips tek araçlı ve tek sürücülü kazaları inceleyerek haberdeki kişinin yaşını, hemen ardından bu tür kazalarda ölen sürücülerin yaşıyla karşılaştırdı: Haber genç birinin intiharını anlattığında ölenler genç sürücülerdi; daha yaşlı birinin intiharını anlattığında ise daha yaşlı sürücüler.",
+   "noktalar": [
+    "Yolcu uçağı kazasında ölü sayısı: haberden bir hafta sonra, bir hafta öncesinin 3 katından fazla",
+    "Trafik kazası kurbanları normalden 4 kat hızlı ölüyor",
+    "Tek araçlı kazalarda sürücü yaşı haberdeki kişinin yaşıyla eşleşiyor",
+    "Benzerlik ilkesi en ağır kararlarda bile işliyor"
+   ]
+  },
+  {
+   "baslik": "Cialdini'nin önlemleri ve boks maçları: şiddetin benzer kurbanlara yayılması",
+   "metin": "Cialdini, yaş eşleşmesi bulgusunun kendisini tamamen ikna ettiğini ve aynı zamanda hayrete düşürdüğünü söyler: Sosyal kanıt, yaşam ve ölüm gibi temel bir kararı bile etkileyecek kadar geniş ve güçlüdür; üstelik bu süreçte pek çok masum insan da hayatını kaybeder. Bu istatistiklerden o kadar etkilenmiştir ki birinci sayfa intihar haberlerini takip eder ve ardından gelen dönemde davranışını değiştirir: Araba kullanırken özellikle dikkatli olur, çok uçak yolculuğu gerektiren uzun seyahatlerden kaçınır, uçmak zorundaysa normalden çok daha fazla uçuş sigortası yaptırır. Phillips'in sonraki araştırması da benzer bir taklit örüntüsünün cinayetlerde görüldüğünü gösterir: 1973–1978 arasında akşam ana haber bültenlerinde yer alan ağır siklet boks şampiyonası maçlarından sonra ABD'deki cinayet oranı ölçülebilir biçimde arttı. Siyah bir boksör kaybettiğinde sonraki on günde genç siyah erkek kurbanlara yönelik cinayetler, beyaz bir boksör kaybettiğinde ise genç beyaz erkek kurbanlara yönelik cinayetler arttı. Yazara göre geniş yer bulan saldırganlık, ister kişinin kendisine ister başkasına yönelik olsun, benzer kurbanlara yayılma eğilimindedir.",
+   "noktalar": [
+    "Cialdini: haberlerden sonra daha dikkatli sürüş, daha az uçuş, daha çok sigorta",
+    "Boks maçları (1973–1978) sonrası cinayet oranında artış",
+    "Kaybeden boksörün ırkı, sonraki 10 gündeki kurbanlarla eşleşiyor",
+    "Saldırganlık benzer kurbanlara yayılıyor"
+   ]
+  }
+ ],
+ "puf": [
+  "Birini bir davranışa ikna etmek istiyorsan, ona en çok benzeyen insanların aynı şeyi yaptığını göster; yaş, meslek ve yaşam koşulu benzerliği önemlidir.",
+  "Çocuğunun bir korkusunu yenmesini istiyorsan uzmanlardan çok aynı yaştaki bir akranının örneğini kullan; Chris'i yüzdüren Tommy oldu.",
+  "Reklamlarda “senin gibi biri” görünümündeki tanıklıkların seçilmiş ya da kurgulanmış olabileceğini hatırla.",
+  "Ekibe yeni katılan birine, benzer geçmişten gelip başarılı olan bir meslektaşını tanıştırmak uyumu hızlandırır.",
+  "Bir eğitim ya da bilgilendirme programı tasarlarken mesajı hedef kitleye benzeyen kişilerin vermesini sağla; yaşıt liderler kalıcı etki bırakır.",
+  "Kendini savunmak için: Sana çok benzeyen birinin yaptığı bir şeyi yapma isteği duyduğunda, bunun senin için de doğru olup olmadığını ayrıca düşün.",
+  "Bir kampanyada farklı insanlardan örnek verirken, hedef kitlenin kendini görebileceği yüzleri öne çıkar; benzerlik ikna gücünü artırır.",
+  "Sosyal kanıtın gücü yalnızca alışveriş kararlarında değil, çok ağır kararlarda bile işler; yayılan davranış örneklerinin etkisini hafife alma.",
+  "Kendi hayatındaki modelleri bilinçli seç: Hangi “benzerlerini” izliyorsan, farkında olmadan onların davranışlarına kayabilirsin.",
+  "Sosyal kaygınla çalışırken sana benzeyen birinin cesur bir adım attığını görmek güçlü bir motivasyondur; bu tür örnekleri bilinçli olarak ara.",
+  "Kitaptaki cüzdan deneyi gösteriyor ki iyi bir örneği bile, örneği verenin sana benzemediğini düşünürsen daha az izlersin; ön yargının bu etkisini fark et."
+ ],
+ "senaryolar": [
+  {
+   "durum": "On iki yaşındaki kızın matematikten korkuyor ve “Ben yapamam” diyor. Ona bir profesörün matematiğin güzelliğini anlattığı videolar izletiyorsun ama işe yaramıyor.",
+   "soru": "Bu bölümdeki bulgulara göre en etkili yaklaşım hangisi?",
+   "secenekler": [
+    "Matematikte zorlanıp başaran yaşıtlarını göstermek",
+    "Matematiğin önemini her gün ona uzun uzun anlatmak",
+    "Daha ünlü bir profesörün videosunu bulup izletmek",
+    "Matematik başarısı için ona büyük bir ödül vaat etmek"
+   ],
+   "aciklama": "Diş hekimi filmi ve Chris–Tommy örneğinde olduğu gibi çocuklar en çok kendi yaşındaki akranlarından etkilenir. Benzer bir model, uzmandan daha ikna edicidir."
+  },
+  {
+   "durum": "Bir belediye, gençler arasında sigara içmeyi azaltmak için bir okul programı tasarlıyor. Seçenekler arasında doktorların konferansları, ünlü sporcuların videoları ve öğrencilerin kendi yaşıtlarından seçilen eğitici liderler var.",
+   "soru": "Kitaba göre kalıcı etki için hangisi en uygun?",
+   "secenekler": [
+    "Yaşıt liderlerin yürüttüğü program",
+    "Yalnızca doktorların verdiği konferanslar",
+    "Ünlü sporcuların tek seferlik videoları",
+    "Sigaranın zararlarını anlatan broşürler"
+   ],
+   "aciklama": "Sağlık araştırmacıları, okul temelli sigara karşıtı programın yalnızca aynı yaştaki akran liderleri kullandığında kalıcı etki bıraktığını buldu."
+  },
+  {
+   "durum": "Bir ürün reklamında sokaktan seçilmiş gibi görünen “sıradan” insanlar ürünü övüyor. Kendini bu insanlara benzer hissediyorsun ve ürünü almaya meylediyorsun.",
+   "soru": "Bu bölümün ışığında en akıllıca düşünce hangisi?",
+   "secenekler": [
+    "Bu insanlar bana benziyor, ürün benim için de kesin iyidir",
+    "Sıradan insanların övgüsü uzmanların görüşünden daha güvenilirdir",
+    "Reklamlarda görünen herkes zaten her zaman gerçek kullanıcıdır",
+    "Benzerlik etkisini fark edip ürünü kendi ölçütlerimle tartmak"
+   ],
+   "aciklama": "Reklamcılar sıradan insan tanıklıklarının benzerlik yoluyla ikna ettiğini bilir. Etkiyi fark etmek, kararı kendi ihtiyaçlarına göre vermeni sağlar."
+  },
+  {
+   "durum": "Yeni bir işe başladın ve şirketin gönüllülük programına katılmak konusunda kararsızsın. Bir gün senin gibi yeni başlamış, aynı bölümden bir meslektaşının programa katıldığını görüyorsun ve birden katılma isteği duyuyorsun.",
+   "soru": "Bu isteği en iyi açıklayan ilke hangisi?",
+   "secenekler": [
+    "Kıtlık nedeniyle fırsatı kaçırma korkusu",
+    "Otoriteye duyulan saygı kararını belirliyor",
+    "Benzer birinin davranışı en güçlü sosyal kanıttır",
+    "Daha önce verdiğin bir sözle tutarlı kalma ihtiyacı"
+   ],
+   "aciklama": "Cialdini'ye göre sosyal kanıt en güçlü biçimde bize benzeyenlerin davranışını izlediğimizde işler. Bu durumda etki olumlu bir yöne çalışıyor ama ilkeyi tanımak önemli."
+  },
+  {
+   "durum": "Bir hayır kurumunda çalışıyorsun ve kayıp eşyaları sahiplerine ulaştırma kampanyası yapıyorsun. Afişte bir örnek hikâye kullanmak istiyorsun.",
+   "soru": "Kayıp cüzdan deneyine göre hangi hikâye daha etkili olur?",
+   "secenekler": [
+    "Çok ünlü bir kişinin eşya iade ettiği hikâye",
+    "Hedef kitleye benzeyen birinin hikâyesi",
+    "Bir polis memurunun resmî açıklaması",
+    "Kayıp eşyaların istatistiklerini gösteren bir grafik"
+   ],
+   "aciklama": "Cüzdanı ilk bulan kişi benzer biri olarak görüldüğünde iade oranı yüzde 33'ten yüzde 70'e çıktı. İnsanlar kendilerine benzeyenlerin örneğini daha çok izler."
+  },
+  {
+   "durum": "Sosyal kaygı yaşayan bir arkadaşın bir toplulukta konuşmaya cesaret edemiyor. Ona karizmatik bir konuşmacının videolarını izletmişsin ama “Ben o değilim” diyor.",
+   "soru": "Benzerlik ilkesine göre ona nasıl yardımcı olabilirsin?",
+   "secenekler": [
+    "Daha da karizmatik konuşmacıların videolarını izletmek",
+    "Ona benzeyen, kaygısını aşmış birinin hikâyesini anlatmak",
+    "Ona korkusunun anlamsız olduğunu tekrar tekrar söylemek",
+    "Onu hazırlıksız bir şekilde sahneye çıkmaya zorlamak"
+   ],
+   "aciklama": "İnsanlar kendilerine benzemeyen modelleri değil, benzerlerini izler. Chris'i iki ay boyunca bir uzman değil, aynı yaştaki Tommy ikna etti."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cialdini'ye göre sosyal kanıtın belirsizlik dışındaki önemli çalışma koşulu nedir?",
+   "secenekler": [
+    "Otoriteye saygı",
+    "Karşılıklılık",
+    "Kıtlık algısı",
+    "Benzerlik"
+   ],
+   "aciklama": "Sosyal kanıt en güçlü biçimde bize benzeyen insanların davranışını izlerken işler."
+  },
+  {
+   "soru": "Kayıp cüzdan deneyinde cüzdanların içinde ne vardı?",
+   "secenekler": [
+    "20 dolar ve bir kredi kartı",
+    "2 dolar, bir çek ve kimlik",
+    "Yalnızca bir mektup ve fotoğraf",
+    "100 dolar ve bir otobüs bileti"
+   ],
+   "aciklama": "Her cüzdanda 2 dolar nakit, 26,30 dolarlık bir çek, sahibinin adı ve adresi ile önceki bulucunun mektubu vardı."
+  },
+  {
+   "soru": "Kayıp cüzdan deneyinde araştırmacılar mektubun hangi özelliğini değiştirdi?",
+   "secenekler": [
+    "İlk bulucunun okura benzerliğini",
+    "Mektubun kaç sayfa olduğunu",
+    "Mektubun el yazısı mı daktilo mu olduğunu",
+    "Cüzdan sahibinin adını ve adresini"
+   ],
+   "aciklama": "Bazı mektuplar standart İngilizceyle sıradan bir Amerikalıdan, diğerleri bozuk İngilizceyle yeni gelmiş bir yabancıdan geliyordu."
+  },
+  {
+   "soru": "İlk bulucu benzer biri olarak görüldüğünde cüzdanların yüzde kaçı iade edildi?",
+   "secenekler": [
+    "Yaklaşık yüzde 33",
+    "Yüzde 50",
+    "Yüzde 70",
+    "Yüzde 90"
+   ],
+   "aciklama": "Benzer bulucu: yüzde 70 iade; farklı bulucu: yalnızca yüzde 33."
+  },
+  {
+   "soru": "Okul temelli sigara karşıtı program hangi durumda kalıcı etki bıraktı?",
+   "secenekler": [
+    "Doktorlar ders verdiğinde",
+    "Ebeveynler programa katıldığında",
+    "Yaşıt liderler öğrettiğinde",
+    "Program bir yıl sürdüğünde"
+   ],
+   "aciklama": "Program yalnızca öğretmen olarak aynı yaştaki akran liderleri kullandığında kalıcı etki bıraktı."
+  },
+  {
+   "soru": "Diş hekimi filmi çocukların kaygısını esas olarak hangi durumda azalttı?",
+   "secenekler": [
+    "Filmi birkaç kez izlediklerinde",
+    "Filmi ebeveynleriyle izlediklerinde",
+    "Film çizgi film olduğunda",
+    "Filmdeki çocukla aynı yaştaysalar"
+   ],
+   "aciklama": "Kaygı, esas olarak izleyen çocuklar filmdeki çocukla aynı yaştaysa azaldı."
+  },
+  {
+   "soru": "Chris'in yüzme sorunu neydi?",
+   "secenekler": [
+    "Sudan çok korkuyordu",
+    "Simitsiz suya girmiyordu",
+    "Havuz suyuna alerjisi vardı",
+    "Yüzme hocasını sevmiyordu"
+   ],
+   "aciklama": "Chris suyu seviyordu ama şişme simidi olmadan havuza girmeyi reddediyordu."
+  },
+  {
+   "soru": "Chris simitsiz yüzmeye nasıl karar verdi?",
+   "secenekler": [
+    "Babası ona büyük bir ödül vaat etti",
+    "Yaşıtı Tommy'yi örnek aldı",
+    "Eski cankurtaran öğrenci onu ikna etti",
+    "Kamp hocası onu zorla suya soktu"
+   ],
+   "aciklama": "Chris'in mantığı basitti: Kendisi de Tommy de üç yaşındaydı; Tommy simitsiz yüzebiliyorsa o da yüzebilirdi."
+  },
+  {
+   "soru": "Kitaba göre bazı geniş yer bulan intihar haberlerinden sonra ticari uçak kazası ölümleri ne kadar arttı?",
+   "secenekler": [
+    "Yüzde 10",
+    "Yüzde 100",
+    "Yüzde 1.000",
+    "Yüzde 58"
+   ],
+   "aciklama": "Bazı türden geniş yer bulan intihar haberlerinin hemen ardından ticari havayolu kazalarında ölenlerin sayısı yüzde 1.000 arttı."
+  },
+  {
+   "soru": "“Sosyal koşullar” açıklamasını çürüten bulgu hangisidir?",
+   "secenekler": [
+    "Kazaların yalnızca kışın artması",
+    "Ekonomik krizlerin hiç yaşanmaması",
+    "Kazaların yalnızca genç sürücülerde artması",
+    "Artışın haber bölgesiyle sınırlı olması"
+   ],
+   "aciklama": "Benzer toplumsal koşullara sahip ama haberin yayılmadığı yerlerde artış görülmedi; yayılım arttıkça kazalar da arttı."
+  },
+  {
+   "soru": "“Yas” açıklamasının açıklayamadığı bulgu hangisidir?",
+   "secenekler": [
+    "Tek ölümlü haber → tek ölümlü kaza",
+    "Haber yayıldıkça kazaların artması",
+    "Ünlü kişilerin intiharının çok konuşulması",
+    "İnsanların üzgünken dikkatsiz olması"
+   ],
+   "aciklama": "Tek başına ölen kişiyle ilgili haber yalnızca tek ölümlü kazaları, intihar artı cinayet haberi yalnızca çok ölümlü kazaları artırıyordu; yas bu özgüllüğü açıklayamaz."
+  },
+  {
+   "soru": "“Werther etkisi” adını nereden alır?",
+   "secenekler": [
+    "Goethe'nin intihar konulu romanından",
+    "Bir Alman sosyoloğun soyadından gelir",
+    "Bir uçak kazasının yaşandığı şehirden",
+    "Bir psikoloji deneyinin kod adından"
+   ],
+   "aciklama": "Goethe'nin “Genç Werther'in Acıları” romanı Avrupa'da taklit intiharlara yol açmış ve bazı ülkelerde yasaklanmıştı."
+  },
+  {
+   "soru": "Phillips'in 1947–1968 ABD verilerine göre her birinci sayfa intihar haberinden sonraki iki ayda ortalama kaç kişi daha fazla intihar etti?",
+   "secenekler": [
+    "Beş",
+    "Elli sekiz",
+    "On iki",
+    "Yüz yirmi kişi"
+   ],
+   "aciklama": "Phillips, her birinci sayfa intihar haberinden sonraki iki ay içinde normalden ortalama elli sekiz fazla intihar buldu."
+  },
+  {
+   "soru": "Phillips'e göre bazı kişiler taklit intiharı neden kaza gibi göstermek ister?",
+   "secenekler": [
+    "Ünlü olabilmek için",
+    "İtibar, aile ve sigorta için",
+    "Başkalarına zarar vermek için",
+    "Haberlere hiç çıkmamak için"
+   ],
+   "aciklama": "Kitaba göre itibarlarını korumak, ailelerini utanç ve acıdan korumak ya da bakmakla yükümlü olduklarının sigorta alabilmesi için."
+  },
+  {
+   "soru": "Phillips'e göre birinci sayfa intihar haberinden bir hafta sonraki yolcu uçağı kazalarında ölü sayısı, bir hafta öncesine göre nasıldı?",
+   "secenekler": [
+    "3 kattan fazlaydı",
+    "İki kat azdı",
+    "Yaklaşık aynıydı",
+    "On kat fazlaydı"
+   ],
+   "aciklama": "Ortalama ölü sayısı, haberden bir hafta sonraki kazalarda bir hafta öncesinin üç katından fazlaydı; taklit kazalar daha ölümcüldü."
+  },
+  {
+   "soru": "Phillips'in tek araçlı kaza verilerinde benzerlik nasıl ortaya çıktı?",
+   "secenekler": [
+    "Sürücülerin cinsiyeti haberdekiyle eşleşti",
+    "Kazalar haberdeki kişinin şehrinde yoğunlaştı",
+    "Sürücülerin yaşı haberdeki kişiyle eşleşti",
+    "Sürücülerin mesleği haberdekiyle aynıydı"
+   ],
+   "aciklama": "Genç birinin intiharı haberleşince genç sürücüler, yaşlı birininki haberleşince yaşlı sürücüler tek araçlı kazalarda öldü."
+  },
+  {
+   "soru": "Cialdini birinci sayfa intihar haberlerinden sonra davranışını nasıl değiştirdiğini söyler?",
+   "secenekler": [
+    "Daha dikkatli sürer, az uçar",
+    "Gazete okumayı tamamen bırakır",
+    "Toplu taşımayı tercih eder",
+    "Birkaç gün evden hiç çıkmaz"
+   ],
+   "aciklama": "Araba kullanırken daha dikkatli olur, uzun uçak yolculuklarından kaçınır, uçmak zorundaysa daha fazla uçuş sigortası yaptırır."
+  },
+  {
+   "soru": "Phillips'in boks maçı analizine göre siyah bir boksör kaybettiğinde sonraki on günde ne oldu?",
+   "secenekler": [
+    "Genel cinayet oranı düştü",
+    "Hiçbir değişiklik olmadı",
+    "Genç beyaz erkeklere yönelik cinayetler arttı",
+    "Genç siyah erkek kurbanlar arttı"
+   ],
+   "aciklama": "Siyah bir boksör kaybettiğinde genç siyah erkek kurbanlara, beyaz bir boksör kaybettiğinde genç beyaz erkek kurbanlara yönelik cinayetler arttı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sosyal kanıtın 2. koşulu",
+   "arka": "Benzerlik: En çok bize benzeyenlerin davranışından etkileniriz."
+  },
+  {
+   "on": "Sıradan insan reklamları",
+   "arka": "En büyük pazar olan sıradan izleyiciye, “sıradan” insanların ürünü sevdiğini göstermek."
+  },
+  {
+   "on": "Kayıp cüzdan deneyi — içerik",
+   "arka": "Manhattan: 2 dolar, 26,30 dolarlık çek, kimlik bilgileri ve önceki bulucunun mektubu."
+  },
+  {
+   "on": "Kayıp cüzdan deneyi — sonuç",
+   "arka": "Bulucu farklı (bozuk İngilizce): %33 iade. Bulucu benzer (standart İngilizce): %70 iade."
+  },
+  {
+   "on": "Sigara karşıtı okul programı",
+   "arka": "Kalıcı etki yalnızca aynı yaştaki akran liderlerle."
+  },
+  {
+   "on": "Diş hekimi filmi",
+   "arka": "Kaygı esas olarak filmdeki çocukla aynı yaştaki çocuklarda azaldı."
+  },
+  {
+   "on": "Chris ve Tommy",
+   "arka": "İki ay ikna ve eski cankurtaran hoca başarısız; aynı yaştaki Tommy'nin örneği bir günde yüzdürdü."
+  },
+  {
+   "on": "Chris'in cümlesi",
+   "arka": "“Ben üç yaşındayım, Tommy de üç yaşında. Tommy simitsiz yüzebiliyorsa ben de yüzebilirim.”"
+  },
+  {
+   "on": "İntihar haberleri ve kazalar",
+   "arka": "Bazı geniş yer bulan haberlerden sonra ticari uçak kazası ölümlerinde %1.000 artış; trafik ölümleri de artıyor."
+  },
+  {
+   "on": "“Sosyal koşullar” açıklamasının çöküşü",
+   "arka": "Artış yalnızca haberin yayıldığı bölgelerde ve yayılımla orantılı."
+  },
+  {
+   "on": "“Yas” açıklamasının çöküşü",
+   "arka": "Tek ölümlü haber → tek ölümlü kaza; çok ölümlü haber → çok ölümlü kaza."
+  },
+  {
+   "on": "Werther etkisi",
+   "arka": "Goethe'nin romanından sonra Avrupa'da taklit intiharlar; bugün de birinci sayfa haberlerinden sonra intiharlar artıyor."
+  },
+  {
+   "on": "Phillips — 1947–1968 bulgusu",
+   "arka": "Her birinci sayfa intihar haberinden sonraki iki ayda ortalama 58 fazla intihar."
+  },
+  {
+   "on": "Gizli taklit",
+   "arka": "Bazıları itibar, aile ya da sigorta nedeniyle taklidi kaza görünümünde gizler."
+  },
+  {
+   "on": "Phillips'in ölümcüllük tahmini",
+   "arka": "Haberden bir hafta sonraki uçak kazalarında ölü sayısı bir hafta öncesinin 3 katından fazla; trafik kurbanları 4 kat hızlı ölüyor."
+  },
+  {
+   "on": "Phillips'in benzerlik tahmini",
+   "arka": "Tek araçlı kazalarda ölen sürücülerin yaşı, haberdeki kişinin yaşıyla eşleşiyor."
+  },
+  {
+   "on": "Boks maçları (1973–1978)",
+   "arka": "Haberlere çıkan ağır siklet maçlarından sonra cinayetler arttı; kaybeden boksörün ırkındaki genç erkekler 10 gün içinde daha çok kurban oldu."
+  },
+  {
+   "on": "Cialdini'nin önlemleri",
+   "arka": "Haberlerin ardından daha dikkatli sürüş, daha az uçuş, gerekirse daha çok uçuş sigortası."
+  }
+ ],
+ "gorsel_sorular": []
+}

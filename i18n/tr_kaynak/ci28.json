@@ -1,0 +1,459 @@
+{
+ "id": "ci28",
+ "kitap": "cialdini",
+ "bolum": "Bölüm 4 — Sosyal Kanıt: Doğrular Biziz",
+ "baslik": "Belirsizlik ve Seyirci Etkisi: Kalabalıkta Neden Kimse Yardım Etmez?",
+ "alt": "Çoğulcu cehalet, Genovese vakası ve acil durumda yardım almanın en etkili yolu",
+ "ozet": "Sosyal kanıt en çok, emin olmadığımız belirsiz durumlarda işler. Bu modülde herkesin birbirine bakıp sakin göründüğü “çoğulcu cehalet” halini, Kitty Genovese vakasının yarattığı tartışmayı ve Latané ile Darley'nin seyirci araştırmalarını öğreniyorsun. En önemlisi, Cialdini'nin kitaptaki belki de en hayati tavsiyesi: Acil bir durumda yardım istiyorsan kalabalıktan tek bir kişiyi seç ve ona ne yapacağını açıkça söyle.",
+ "dersler": [
+  {
+   "baslik": "Birinci koşul: belirsizlik",
+   "metin": "Cialdini, her etki silahının bazı koşullarda daha iyi çalıştığını ve kendimizi korumak için bu koşulları bilmemiz gerektiğini söyler. Sosyal kanıt için ilk ipucunu Chicago tarikatı verdi: Üyelerin taraftar arayışını tetikleyen şey sarsılmış güvenleriydi. Genel olarak kendimizden emin olmadığımızda, durum belirsiz ya da muğlak olduğunda, kısacası belirsizlik hâkim olduğunda, başkalarının davranışlarına bakma ve onları doğru kabul etme olasılığımız en yüksektir.",
+   "noktalar": [
+    "Her etki silahının en iyi çalıştığı koşullar vardır",
+    "Sosyal kanıtın ilk koşulu: belirsizlik",
+    "Emin olmadığımızda başkalarına bakarız",
+    "Koşulu bilmek, savunmasız olduğumuz anı tanımaktır"
+   ]
+  },
+  {
+   "baslik": "Çoğulcu cehalet (pluralistic ignorance)",
+   "metin": "Belirsizliği gidermek için başkalarının tepkilerine bakarken önemli bir ayrıntıyı gözden kaçırırız: O insanlar da muhtemelen sosyal kanıta bakıyordur. Özellikle muğlak bir durumda herkesin herkese bakması, “çoğulcu cehalet” adı verilen ilginç bir olguya yol açabilir. Cialdini'ye göre bu olguyu anlamak, ülkesinde hem bir bilmece hem de bir ulusal utanç olarak görülen bir durumu açıklamaya çok yardım eder: Bütün bir seyirci grubunun, yardıma muhtaç bir kurbana yardım etmemesi.",
+   "noktalar": [
+    "Başkaları da bize bakıyor olabilir",
+    "Herkes herkese bakınca kimse bir şey yapmaz",
+    "Çoğulcu cehalet: ortak bir yanlış yorum",
+    "Seyirci hareketsizliğini açıklar"
+   ]
+  },
+  {
+   "baslik": "Catherine Genovese vakası (Mart 1964)",
+   "metin": "Kitaba göre seyirci hareketsizliğinin en çok tartışılan örneği New York'un Queens bölgesinde sıradan bir cinayet davası olarak başladı. Yirmili yaşlarının sonundaki Catherine Genovese, Mart 1964'te işten dönerken kendi sokağında gece geç saatte saldırıya uğrayıp öldürüldü; olay The New York Times'ta yalnızca küçük bir haber oldu. Bir hafta sonra gazetenin şehir editörü A. M. Rosenthal, emniyet müdürüyle öğle yemeğinde başka bir cinayeti sorunca müdür onun Genovese'yi sorduğunu sanıp polis soruşturmasının ortaya çıkardığı şoke edici bir şeyi anlattı. Kitapta aktarılan anlatıma göre saldırgan kadını otuz beş dakika boyunca sokakta üç kez kovalayıp saldırmış, otuz sekiz komşu olayı pencerelerinden izlemiş ama kimse polisi aramamıştı. Rosenthal'ın görevlendirdiği muhabirin birinci sayfa haberi büyük bir tartışma başlattı; Dedektif şefi Frederick M. Lussen'i en çok şaşırtan şey, “iyi insanların” polisi aramamasıydı. Güncel not (kitap dışı, kaynaklı): Bu “38 tanık hiçbir şey yapmadı” anlatımı sonradan sorgulandı. 2007’de American Psychologist’te yayımlanan bir çalışma 38 tanığa dair kanıt bulamadı; polis ve savcılar yaklaşık bir düzine kişinin saldırının bir kısmını duyduğunu ya da gördüğünü, hiçbirinin tamamını görmediğini belirledi. Bazı tanıklar polisi aramaya çalıştı; komşusu Sophia Farrar yanına gidip ambulans gelene kadar onunla kaldı. The New York Times 2016’da 1964 haberine, sonraki haberlerin bu anlatımın önemli unsurlarını sorguladığı notunu ekledi. Latané–Darley’in seyirci etkisi deneyleri ise bu vakadan bağımsız bir araştırma hattıdır.",
+   "noktalar": [
+    "Mart 1964, Queens, New York",
+    "Güncel not: “38 tanık” anlatımı sonradan sorgulandı (NYT 2016 notu)",
+    "Kitaptaki anlatım: 35 dakika, üç saldırı, 38 tanık",
+    "Haber, editör Rosenthal'ın tesadüfi bir sohbetiyle ortaya çıktı",
+    "Tanıkların çoğu nedenini kendileri de bilmiyordu"
+   ]
+  },
+  {
+   "baslik": "“Soğuk Toplum” açıklaması neden yetersiz?",
+   "metin": "Şokun ardından şaşkınlık geldi: Otuz sekiz “iyi insan” nasıl hiçbir şey yapmaz? Tanıklar da şaşkındı; çoğu “Bilmiyorum” dedi, birkaçı korktuğunu ya da işe karışmak istemediğini söyledi. Ama Cialdini'ye göre bu gerekçeler incelemeye dayanmaz: İsimsiz basit bir telefon, tanığın güvenliğini ya da zamanını riske atmadan kadını kurtarabilirdi. Basın tek açıklamaya sarıldı: Tanıklar umursamamıştı, şehir hayatı insanları katılaştırıyordu, “Soğuk Toplum” olmuştuk. Gazetelerde apati haberleri çoğaldı; yorumcular bunu televizyon şiddetine, bastırılmış saldırganlığa ve en çok da büyük şehirlerdeki “kişiliksizleşmeye” bağladı. Olayı ortaya çıkaran Rosenthal bile kitabında, kalabalıkta insanların kendilerini korumak için başkalarını görmezden geldiği büyük şehir apatisine inanıyordu.",
+   "noktalar": [
+    "Tanıklar da nedenini bilmiyordu",
+    "“Korktum”, “karışmak istemedim” açıklamaları ikna edici değil",
+    "Medyanın açıklaması: apati, “Soğuk Toplum”",
+    "Yorumcular: TV şiddeti, bastırılmış saldırganlık, kentsel kişiliksizleşme"
+   ]
+  },
+  {
+   "baslik": "Latané ve Darley: çok tanık olduğu için kimse yardım etmedi",
+   "metin": "New York'taki psikoloji profesörleri Bibb Latané ve John Darley en olası görünmeyen açıklamayı önerdi: Kimse yardım etmedi, çünkü otuz sekiz tanık vardı. Önceki anlatılar “otuz sekiz kişi izlediği halde” hiçbir şey yapılmadığını vurgulamıştı; onlara göre tam da bu kadar çok kişi olduğu için yardım gelmedi. İki neden öne sürdüler. Birincisi basit: Çok sayıda potansiyel yardımcı varken her bireyin kişisel sorumluluğu azalır; “belki başkası yardım eder, belki çoktan etti” diye düşünülür ve sonunda kimse yapmaz. İkincisi sosyal kanıta dayanır: Acil durumlar çoğu zaman açıkça acil görünmez. Sokaktaki adam kalp krizi mi geçiriyor, sarhoş mu? Sesler silah mı, egzoz patlaması mı? Bu belirsizlikte doğal eğilim başkalarına bakmaktır; ama herkes sakin görünmek için hızlı ve gizli bakışlarla bakar, böylece herkes herkesi kayıtsız görür ve olay acil durum olmayan bir şey olarak yorumlanır.",
+   "noktalar": [
+    "Neden 1: Sorumluluğun dağılması (“başkası yapar”)",
+    "Neden 2: Çoğulcu cehalet ve sosyal kanıt",
+    "Acil durum çoğu zaman belirsiz görünür",
+    "Herkes sakin görünmeye çalışınca herkes sakin görünür",
+    "Kalabalıkta güvenlik fikri kurban için yanlış olabilir"
+   ]
+  },
+  {
+   "baslik": "Deneyler: sara nöbeti, duman ve Toronto",
+   "metin": "Darley, Latané ve meslektaşları, tek bir kişinin ya da bir grubun izlediği sahte acil durumlar düzenleyip kurbanın ne sıklıkla yardım aldığını kaydetti. İlk deneyde sara nöbeti geçiriyormuş gibi görünen bir New York'lu üniversite öğrencisi, tek bir seyirci varken yüzde 85, beş seyirci varken yalnızca yüzde 31 oranında yardım aldı. Tek başına izleyenlerin neredeyse hepsi yardım ettiğine göre “kimse umursamıyor” demek zordu. Başka bir New York deneyinde bir kapının altından duman sızdığını gören yalnız kişilerin yüzde 75'i durumu bildirdi; üç kişilik gruplarda bu oran yüzde 38'e düştü. Gruptaki diğer iki kişi dumanı görmezden gelmek üzere eğitilmiş olduğunda ise yalnızca yüzde 10 bildirdi. Toronto'daki benzer bir çalışmada yalnız seyirciler yüzde 90 yardım ederken, kayıtsız duran iki kişinin yanındaki seyircilerde bu oran yüzde 16 oldu.",
+   "noktalar": [
+    "Sara nöbeti: tek seyirci %85, beş seyirci %31",
+    "Duman: yalnız %75, üç kişilik grup %38",
+    "İki kayıtsız “oyuncu” ile: %10",
+    "Toronto: yalnız %90, iki pasif kişiyle %16"
+   ]
+  },
+  {
+   "baslik": "Acil durum netse yardım gelir; yabancılar arasında risk büyür",
+   "metin": "On yılı aşkın araştırmadan sonra sosyal bilimciler bir seyircinin ne zaman yardım edeceğini iyi biliyor. Birincisi, umursamaz bir toplum olduğumuz görüşünün aksine, tanıklar bir acil durum olduğuna ikna olduğunda yardım olasılığı çok yüksektir. Florida'daki dört deneyde bir bakım görevlisinin kaza geçirdiği sahneler düzenlendi: Adamın yaralandığı ve yardıma ihtiyacı olduğu açıkken iki deneyde yüzde 100 yardım aldı; tehlikeli elektrik kablolarına temas gerektiren diğer ikisinde bile yüzde 90. Bu oranlar tanıklar tek başına da olsa grup halinde de olsa aynıydı. Durum, seyirciler olayın acil olduğundan emin olamadığında değişir: O zaman kurbanın yalnız bir seyirciden yardım alma şansı gruptakinden çok daha yüksektir, özellikle grup birbirini tanımayan insanlardan oluşuyorsa. Yabancılar arasında hem soğukkanlı görünmek isteriz hem de birbirimizin tepkilerini tanımadığımız için endişeyi ne gösterir ne de doğru okuruz.",
+   "noktalar": [
+    "Acil durum netse yardım çok yüksek",
+    "Florida: iki deneyde %100, tehlikeli kablolu ikisinde %90",
+    "Belirsizlikte yalnız seyirci gruptan daha çok yardım eder",
+    "Çoğulcu cehalet en çok yabancılar arasında güçlü"
+   ]
+  },
+  {
+   "baslik": "Şehir neden riskli? Üç doğal özellik",
+   "metin": "Cialdini, yardımı azaltan tüm koşulların şehirlerde doğal ve masum biçimde bulunduğunu söyler. Birincisi, kırsal alanlara göre şehirler daha gürültülü, dikkat dağıtıcı ve hızla değişen yerlerdir; karşılaşılan olayın ne olduğundan emin olmak zordur. İkincisi, şehirler doğası gereği kalabalıktır; bu yüzden olası bir acil duruma tanık olurken yanımızda başkalarının bulunma olasılığı yüksektir. Üçüncüsü, şehirde yaşayanlar küçük kasabalardakilere göre çevrelerindeki insanların çok daha küçük bir yüzdesini tanır; yani bir acil duruma çoğu zaman yabancılardan oluşan bir grubun içinde tanık olurlar. Kafa karışıklığı, kalabalık ve düşük tanışıklık: Bu üç özellik, “kentsel kişiliksizleşme” gibi karanlık kavramlara başvurmadan şehirlerdeki seyirci hareketsizliğini açıklar.",
+   "noktalar": [
+    "1) Gürültü ve hız → belirsizlik",
+    "2) Kalabalık → yanında başkaları olur",
+    "3) Düşük tanışıklık → yabancılar grubu",
+    "“Soğuk toplum” varsayımına gerek yok"
+   ]
+  },
+  {
+   "baslik": "Kurban olmaktan çıkmak: sorun kayıtsızlık değil belirsizlik",
+   "metin": "Bu açıklama tehlikeyi ortadan kaldırmaz; dünya nüfusu hızla şehirlere taşınırken (kitaba göre on yıl içinde insanlığın yarısı şehirli olacaktı) bu tehlikeleri azaltma ihtiyacı artacak. İyi haber şu: Seyirci gruplarının yardım etmemesinin nedeni kötü kalpli olmaları değil, emin olmamalarıdır. Bir acil durum olup olmadığından ve harekete geçmenin kendi sorumlulukları olup olmadığından emin değillerdir; emin olduklarında son derece yardımseverdirler. Cialdini bir senaryo kurar: Bir park konserinden çıkarken kolunda uyuşma hissediyorsun, uyuşma eline ve yüzüne yayılıyor, bir ağaca yaslanıyorsun ve konuşmakta zorlanmaya başlıyorsun; felç geçirdiğini fark ediyorsun. Yanından geçenlerin çoğu sana bakmıyor; bakan birkaç kişi de etrafa bakıp kimsenin endişelenmediğini görünce bir şey olmadığına karar veriyor. Böyle bir durumda inlemek ya da bağırmak dikkat çekebilir ama gerçek bir acil durum olduğuna ikna etmeye yetmez. Açıkça “Yardım!” diye seslenmek gerekir ve yanılma ihtimalinden çekinmemek: Bir anlık mahcubiyet ile ölüm ya da ömür boyu felç arasında seçim yapıyorsun.",
+   "noktalar": [
+    "Seyirciler kötü kalpli değil, emin değil",
+    "Emin olduklarında çok yardımseverler",
+    "İnleme ve bağırma yetmez; açıkça “Yardım!” de",
+    "Mahcubiyet, yenilmesi gereken bir düşmandır"
+   ]
+  },
+  {
+   "baslik": "Tek bir kişiyi seç: “Siz, mavi ceketli bey!”",
+   "metin": "Güçlü bir yardım çağrısı bile her belirsizliği gidermez. Her seyircinin aklında hâlâ sorular vardır: Ne tür bir yardım gerekiyor? Bunu ben mi yapmalıyım, yoksa daha yetkin biri mi? Biri çoktan profesyonel yardım çağırdı mı? Onlar düşünürken hayati zaman akar. Cialdini'nin tavsiyesi, kalabalıktan tek bir kişiyi ayırmaktır: Yalnızca o kişiye bak, onunla konuş ve onu işaret et: “Siz, mavi ceketli bey, yardıma ihtiyacım var. Ambulans çağırın.” Bu tek cümleyle o kişi “kurtarıcı” rolüne girer: Bir acil durum olduğunu, yardım etmenin başkasının değil kendi sorumluluğu olduğunu ve tam olarak ne yapacağını anlar. Genel bir yardım çağrısı yapma eğilimine direnmek gerekir; aksi halde kalabalıktaki herkes başkasının yardım etmesi gerektiğini, edeceğini ya da ettiğini varsayabilir. Yazara göre kitaptaki tüm uyum teknikleri içinde hatırlanması en önemli olan bu olabilir.",
+   "noktalar": [
+    "Genel çağrı yerine tek bir kişiye seslen",
+    "Bak, konuş, işaret et",
+    "Ne yapacağını açıkça söyle: “Ambulans çağırın”",
+    "Kişiyi “kurtarıcı” rolüne koy",
+    "Yazara göre kitabın en önemli tekniği olabilir"
+   ]
+  },
+  {
+   "baslik": "Cialdini'nin kazası: araştırmayı hayatta uygulamak",
+   "metin": "Cialdini bir gün ciddi bir trafik kazası geçirdi. Diğer sürücü direksiyonun üzerine baygın yığılmıştı; kendisi de kanlar içinde arabasından sendeleyerek çıktı. Kaza bir kavşağın ortasında, ışıkta bekleyen birkaç arabanın tam önünde olmuştu. Işık yeşile dönünce bekleyen arabalar yavaşça geçmeye başladı; sürücüler bakıyor ama durmuyordu. Yazar “Tam araştırmaların dediği gibi, hepsi geçip gidiyor!” diye düşündü ve ne yapacağını bildi. Görünebilecek şekilde doğrulup bir arabanın sürücüsünü işaret etti: “Polisi arayın.” İkinci ve üçüncü sürücüleri de tek tek işaret ederek “Kenara çekin, yardıma ihtiyacımız var” dedi. Tepkiler anında geldi: Polis ve ambulans çağrıldı, mendillerle yüzündeki kan silindi, başının altına bir ceket kondu, tanık olmaya gönüllü olundu, hatta biri onunla hastaneye gitmeyi teklif etti. Üstelik yardım bulaşıcıydı: Karşı yönden gelen sürücüler arabaların durduğunu görünce durup diğer kazazedeyle ilgilendi. Sosyal kanıt artık onların lehine işliyordu.",
+   "noktalar": [
+    "Sürücüler önce bakıp geçti",
+    "Her sürücüye tek tek işaret edip net görev verdi",
+    "Yardım anında ve özenle geldi",
+    "Yardım bulaşıcıydı: sosyal kanıt lehine döndü",
+    "Püf: topu yardım yönünde yuvarlamaya başlatmak"
+   ]
+  }
+ ],
+ "puf": [
+  "Acil bir durumda yardım istiyorsan genel bir çağrı yerine kalabalıktan tek bir kişiyi seç, ona bak ve işaret et.",
+  "Seçtiğin kişiye tam olarak ne yapması gerektiğini söyle: “Siz, gri montlu bey, ambulans çağırın.”",
+  "Mahcup olma korkusunu bir kenara bırak; acil bir durumda abartmanın bedeli birkaç saniyelik utançtır.",
+  "Belirsiz bir olaya tanık olduğunda etrafındakilerin sakin görünmesini “bir şey yok” diye yorumlama; onlar da sana bakıyor olabilir.",
+  "Kalabalık bir yerde bir şeylerin ters gittiğini düşünüyorsan ilk harekete geçen sen ol; bir kişinin hareketi diğerlerini de harekete geçirir.",
+  "Birinin yere yığıldığını gördüğünde önce yanına gidip “İyi misiniz?” diye sor; belirsizliği gidermek yardımın ilk adımıdır.",
+  "Bir toplantıda bir sorunu herkes fark edip kimse söylemiyorsa, herkesin başkasının söylemesini beklediğini düşün ve sen söyle.",
+  "İş yerinde görev dağıtırken “Biri şunu halletsin” yerine isim ver; sorumluluk dağıldığında iş sahipsiz kalır.",
+  "Grup e-postalarında yardım isterken tek bir kişiye doğrudan hitap etmek, yanıt alma ihtimalini artırır.",
+  "Yabancılar arasındayken endişeni göstermekten çekinme; çoğulcu cehalet en çok yabancıların sakin görünme çabasından beslenir.",
+  "Bir olayın acil olup olmadığından emin değilsen, etrafındaki bir kişiye doğrudan sor: “Sizce de bir sorun var mı?”",
+  "Bir kez yardım zinciri başladığında sosyal kanıt lehine döner; ilk adımı atmak çoğu zaman gerisini getirir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Kalabalık bir metro istasyonunda başın dönmeye başlıyor, göğsünde baskı hissediyorsun ve yere çöküyorsun. İnsanlar yanından geçiyor, birkaçı bakıyor ama kimse durmuyor.",
+   "soru": "Cialdini'nin tavsiyesine göre en etkili hareket hangisi?",
+   "secenekler": [
+    "Herkesin duyacağı şekilde “Biri yardım etsin!” diye bağırmak",
+    "Tek bir kişiyi işaret edip “Siz, ambulans çağırın” demek",
+    "Birinin fark etmesini umarak sessizce beklemek",
+    "Kendi başına kalkıp en yakın çıkışa yürümeye çalışmak"
+   ],
+   "aciklama": "Genel çağrı, herkesin başkasının yardım edeceğini varsaymasına yol açabilir. Tek bir kişiyi seçip net bir görev vermek; acil durumu, sorumluluğu ve yapılacak işi aynı anda netleştirir."
+  },
+  {
+   "durum": "Bir apartmanın koridorunda duman kokusu alıyorsun. Yanında iki komşun var ve ikisi de sakin bir şekilde sohbet etmeye devam ediyor.",
+   "soru": "Duman deneyinin bulgularına göre ne yapmalısın?",
+   "secenekler": [
+    "Sakinliklerini kanıt saymayıp kontrol edip bildirmek",
+    "Onlar sakinse bir sorun yoktur, beklemek gerekir",
+    "Komşuların bir şey yapmasını bekleyip sonra harekete geçmek",
+    "Duman kendiliğinden geçene kadar odadan çıkmak"
+   ],
+   "aciklama": "Kayıtsız iki kişinin yanındaki katılımcıların yalnızca yüzde 10'u dumanı bildirdi. Başkalarının sakinliği bir şey olmadığının kanıtı değildir; onlar da sana bakıyor olabilir."
+  },
+  {
+   "durum": "Ekip toplantısında sunulan bir planda ciddi bir hata fark ediyorsun. Masadaki diğer kişiler de sessiz ve sakin görünüyor; kimse bir şey söylemiyor.",
+   "soru": "Çoğulcu cehalet kavramına göre bu sessizliği nasıl yorumlamalısın?",
+   "secenekler": [
+    "Hatayı yalnızca ben fark ettiğim için yanılıyor olmalıyım",
+    "Sessizlik, planın tamamen doğru olduğunun kanıtıdır",
+    "Herkes birbirine bakıp sakin göründüğü için susuyor olabilir",
+    "Başkası söylemedikçe benim söylemem uygun olmaz"
+   ],
+   "aciklama": "Belirsiz durumlarda herkes herkese bakar ve sakin görünmeye çalışır; sonuçta herkes sorunu önemsiz sanar. Hatayı dile getirmek bu döngüyü kırar."
+  },
+  {
+   "durum": "Bir yol kenarında biri bisikletten düşmüş ve kalkmıyor. Etrafta birkaç kişi var, hepsi uzaktan bakıyor ama yaklaşmıyor.",
+   "soru": "Kitaptaki bulgular ışığında en yararlı ilk adım hangisi?",
+   "secenekler": [
+    "Yanına gidip durumu netleştirmek",
+    "Video çekip sosyal medyada paylaşmak",
+    "Bir başkasının gidip bakmasını beklemek",
+    "Diğerleri bir şey yapmadığına göre ciddi olmadığını varsaymak"
+   ],
+   "aciklama": "Seyirciler kötü kalpli değil, emin değildir. Durumu netleştirip somut görevler vermek, Cialdini'nin kazasında olduğu gibi yardımı başlatır; sonrasında sosyal kanıt yardım yönünde işler."
+  },
+  {
+   "durum": "Bir iş arkadaşın şirket içi gruba “Acil: sunucu çöktü, biri bakabilir mi?” diye mesaj attı. Grupta yirmi kişi var ve bir saat geçmesine rağmen kimse cevap vermedi.",
+   "soru": "Bu bölümdeki bilgilere göre daha etkili bir mesaj nasıl olurdu?",
+   "secenekler": [
+    "Aynı mesajı büyük harflerle tekrar göndermek",
+    "Mesajı daha fazla kişinin olduğu bir gruba atmak",
+    "Herkesin kendiliğinden fark etmesini beklemek",
+    "Belirli bir kişiye adıyla yazıp net görev vermek"
+   ],
+   "aciklama": "Kalabalık bir grupta sorumluluk dağılır; herkes başkasının bakacağını varsayar. Tek bir kişiye adıyla ve net görevle hitap etmek, “Siz, mavi ceketli bey” tekniğinin dijital karşılığıdır."
+  },
+  {
+   "durum": "Bir parkta yürürken bir kadının aniden yüzünün bir tarafının düştüğünü ve konuşmakta zorlandığını fark ediyorsun. Etraftakiler duraksayıp birbirine bakıyor.",
+   "soru": "Sen yardım edecek kişi olarak en doğru davranış hangisi?",
+   "secenekler": [
+    "Başkalarının ne yapacağını görmek için biraz beklemek",
+    "Belirsizliği bitirip bir kişiye “Ambulans çağırın” demek",
+    "Kadına kendisini zorlamamasını söyleyip uzaklaşmak",
+    "Durumun ciddi olup olmadığını kadına uzun uzun sormak"
+   ],
+   "aciklama": "Kitaba göre yardımı geciktiren şey belirsizliktir. Durumu açıkça acil ilan edip birine net bir görev vermek, hayati zamanı kazandırır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Sosyal kanıtın en güçlü işlediği ilk koşul hangisidir?",
+   "secenekler": [
+    "Tam kesinlik",
+    "Belirsizlik",
+    "Yorgunluk",
+    "Yalnız kalmak"
+   ],
+   "aciklama": "Kendimizden emin olmadığımızda ve durum muğlak olduğunda başkalarının davranışlarını doğru kabul etme olasılığımız en yüksektir."
+  },
+  {
+   "soru": "“Çoğulcu cehalet” neyi anlatır?",
+   "secenekler": [
+    "Herkesin herkese bakıp durumu önemsiz sanması",
+    "Kalabalıkların her zaman doğru karar vermesi",
+    "Uzmanların bilgisinin kalabalıklarca yok sayılması",
+    "İnsanların yabancılara güvenmemesi"
+   ],
+   "aciklama": "Belirsiz bir durumda herkes sosyal kanıta bakar; herkes sakin göründüğü için olay acil durum olmayan bir şey olarak yorumlanır."
+  },
+  {
+   "soru": "Genovese vakası hangi yıl ve nerede yaşandı?",
+   "secenekler": [
+    "1964, Queens",
+    "1959, Chicago şehri",
+    "1971, Toronto",
+    "1978, Los Angeles'ta"
+   ],
+   "aciklama": "Catherine Genovese Mart 1964'te New York'un Queens bölgesinde öldürüldü."
+  },
+  {
+   "soru": "Kitapta aktarılan anlatıma göre Genovese'ye yönelik saldırılar ne kadar sürdü?",
+   "secenekler": [
+    "Beş dakika kadar",
+    "Bütün gece boyunca",
+    "İki saat",
+    "35 dakika"
+   ],
+   "aciklama": "Anlatıma göre saldırgan kadını otuz beş dakika içinde üç kez kovalayıp saldırdı."
+  },
+  {
+   "soru": "Genovese vakasının ayrıntıları nasıl ortaya çıktı?",
+   "secenekler": [
+    "Tanıklardan biri gazeteye mektup yazınca",
+    "Yemekte yaşanan bir yanlış anlamayla",
+    "Saldırgan mahkemede itiraf edince",
+    "Bir televizyon belgeseli yayınlanınca"
+   ],
+   "aciklama": "Rosenthal başka bir cinayeti sorunca müdür onun Genovese'yi sorduğunu sanıp tanıkların durumunu anlattı."
+  },
+  {
+   "soru": "Cialdini'ye göre tanıkların “korktuk” ya da “karışmak istemedik” açıklamaları neden yetersizdir?",
+   "secenekler": [
+    "Tanıkların hepsi polis olduğu için",
+    "Saldırı tanıkların evlerinin içinde olduğu için",
+    "İsimsiz bir telefon risksiz olduğu için",
+    "Tanıklar olayı hiç görmediği için"
+   ],
+   "aciklama": "Basit, isimsiz bir telefon tanığın güvenliğini ve zamanını riske atmadan kadını kurtarabilirdi."
+  },
+  {
+   "soru": "Latané ve Darley'nin önerdiği ilk neden hangisidir?",
+   "secenekler": [
+    "Şehir hayatının insanları katılaştırması",
+    "Sorumluluğun kişiler arasında dağılması",
+    "Televizyondaki şiddetin etkisi",
+    "Tanıkların kurbanı tanımaması"
+   ],
+   "aciklama": "Çok sayıda potansiyel yardımcı varken herkes başkasının yardım edeceğini ya da ettiğini düşünür ve kişisel sorumluluk azalır."
+  },
+  {
+   "soru": "Sara nöbeti deneyinde beş seyirci varken kurban yüzde kaç oranında yardım aldı?",
+   "secenekler": [
+    "Yaklaşık yüzde 85",
+    "Yüzde 50",
+    "Yüzde 31",
+    "Yüzde 10"
+   ],
+   "aciklama": "Tek seyirci varken yüzde 85, beş seyirci varken yalnızca yüzde 31 oranında yardım geldi."
+  },
+  {
+   "soru": "Duman deneyinde, gruptaki iki kişi dumanı görmezden gelmek üzere eğitildiğinde bildirme oranı neydi?",
+   "secenekler": [
+    "Yaklaşık yüzde 75",
+    "Yüzde 38",
+    "Yüzde 10",
+    "Yüzde 16"
+   ],
+   "aciklama": "Yalnızken yüzde 75, üç kişilik grupta yüzde 38, iki kayıtsız “oyuncu” varken yalnızca yüzde 10."
+  },
+  {
+   "soru": "Toronto çalışmasında iki pasif kişinin yanındaki seyirciler yüzde kaç oranında yardım etti?",
+   "secenekler": [
+    "Yaklaşık yüzde 90",
+    "Yüzde 38",
+    "Yüzde 16",
+    "Yüzde 31"
+   ],
+   "aciklama": "Yalnız seyirciler yüzde 90 yardım ederken, iki pasif kişinin yanındakiler yalnızca yüzde 16 yardım etti."
+  },
+  {
+   "soru": "Florida'daki bakım görevlisi deneyleri neyi gösterdi?",
+   "secenekler": [
+    "Grupların hiçbir zaman yardım etmediğini",
+    "Acil durum netken yardımın çok yüksek olduğunu",
+    "Yalnız kişilerin daha az yardım ettiğini",
+    "Elektrik tehlikesinin yardımı tamamen engellediğini"
+   ],
+   "aciklama": "Adamın yaralandığı açıkken iki deneyde yüzde 100, tehlikeli kablolu ikisinde yüzde 90 yardım geldi; yalnız ya da grup fark etmedi."
+  },
+  {
+   "soru": "Kitaba göre çoğulcu cehalet en çok hangi grupta güçlüdür?",
+   "secenekler": [
+    "Yabancılar arasında",
+    "Aile bireyleri arasında",
+    "Yakın arkadaşlar arasında",
+    "İş arkadaşları arasında"
+   ],
+   "aciklama": "Yabancılar arasında soğukkanlı görünmek isteriz ve birbirimizin tepkilerini tanımadığımız için endişeyi doğru okuyamayız."
+  },
+  {
+   "soru": "Cialdini'ye göre şehirlerde seyirci hareketsizliğini artıran üç özellik hangisidir?",
+   "secenekler": [
+    "Hava kirliliği, trafik ve gürültü",
+    "Hız, teknoloji ve yoğun medya",
+    "Yoksulluk, yüksek suç ve yalnızlık",
+    "Belirsizlik, kalabalık ve az tanışıklık"
+   ],
+   "aciklama": "Şehirler belirsiz, kalabalık ve insanların birbirini az tanıdığı yerlerdir; bu üç özellik araştırmalarda yardımı azaltan faktörlerle örtüşür."
+  },
+  {
+   "soru": "Cialdini'ye göre seyirci gruplarının yardım etmemesinin temel nedeni nedir?",
+   "secenekler": [
+    "Kötü kalpli olmaları",
+    "Emin olmamaları",
+    "Tembel olmaları",
+    "Korkak olmaları"
+   ],
+   "aciklama": "Seyirciler acil durum olup olmadığından ve sorumluluğun kendilerinde olup olmadığından emin değildir; emin olduklarında çok yardımseverdirler."
+  },
+  {
+   "soru": "Felç senaryosunda Cialdini neden inleme ve bağırmanın yetmeyeceğini söyler?",
+   "secenekler": [
+    "Çünkü insanları korkutup uzaklaştırır",
+    "Çünkü polisi gereksiz yere çağırtır",
+    "Çünkü konser alanında duyulmaz",
+    "Çünkü acil durumu kanıtlamaz"
+   ],
+   "aciklama": "İnlemek ya da bağırmak dikkat çekebilir ama yoldan geçenleri gerçek bir acil durum olduğuna ikna edecek bilgiyi vermez."
+  },
+  {
+   "soru": "Cialdini acil durumda yardım isterken hangi tutumu “ezilmesi gereken bir kötü” olarak görür?",
+   "secenekler": [
+    "Mahcubiyeti",
+    "Aceleci olmayı",
+    "Öfkelenmeyi",
+    "Şüpheciliği"
+   ],
+   "aciklama": "Yanılma ihtimalinden utanmak gereksizdir; bedel bir anlık mahcubiyet ile ölüm ya da ömür boyu felç arasındaki farktır."
+  },
+  {
+   "soru": "“Siz, mavi ceketli bey, ambulans çağırın” cümlesi hangi üç belirsizliği giderir?",
+   "secenekler": [
+    "Saat, yer ve maliyet",
+    "Polis mi, itfaiye mi, doktor mu",
+    "Kurbanın adı, yaşı ve adresi",
+    "Durum, sorumlu kişi, yöntem"
+   ],
+   "aciklama": "Kişi acil durum olduğunu, yardım etmenin kendi sorumluluğu olduğunu ve tam olarak ne yapacağını anlar."
+  },
+  {
+   "soru": "Cialdini'nin kazasında yardımın “bulaşıcı” olması ne anlama geliyordu?",
+   "secenekler": [
+    "Başkalarının da durup yardım etmesi",
+    "Yardım edenlerin de yaralanması",
+    "Polisin herkese ceza kesmesi",
+    "Haberin hızla televizyona yansıması"
+   ],
+   "aciklama": "Karşı yönden gelen sürücüler arabaların durduğunu görünce durup diğer yaralıyla ilgilendi; sosyal kanıt yardım yönünde işledi."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sosyal kanıtın 1. koşulu",
+   "arka": "Belirsizlik: emin olmadığımızda başkalarının davranışını doğru kabul ederiz."
+  },
+  {
+   "on": "Çoğulcu cehalet (pluralistic ignorance)",
+   "arka": "Herkes herkese bakar, herkes sakin görünür; sonuçta herkes “bir şey yok” diye karar verir."
+  },
+  {
+   "on": "Genovese vakası (kitaptaki anlatım)",
+   "arka": "Mart 1964, Queens: 35 dakikada üç saldırı, 38 tanık, saldırı sırasında polisi arayan yok."
+  },
+  {
+   "on": "A. M. Rosenthal",
+   "arka": "Times'ın şehir editörü; emniyet müdürüyle yemekteki yanlış anlaşılmayla “seyirci” boyutunu öğrenip haber yaptırdı."
+  },
+  {
+   "on": "“Soğuk Toplum” açıklaması",
+   "arka": "Medyanın ilk yorumu: şehir hayatı insanları katılaştırdı, apati yaygınlaştı."
+  },
+  {
+   "on": "Latané–Darley: Neden 1",
+   "arka": "Sorumluluğun dağılması: “Belki başkası yardım eder, belki çoktan etti.”"
+  },
+  {
+   "on": "Latané–Darley: Neden 2",
+   "arka": "Çoğulcu cehalet: Belirsiz olayda herkes gizlice başkalarına bakar ve sakinliği kanıt sayar."
+  },
+  {
+   "on": "Sara nöbeti deneyi",
+   "arka": "Tek seyirci: %85 yardım. Beş seyirci: %31."
+  },
+  {
+   "on": "Duman deneyi",
+   "arka": "Yalnız: %75 bildirdi. Üç kişilik grup: %38. İki kayıtsız oyuncu ile: %10."
+  },
+  {
+   "on": "Toronto çalışması",
+   "arka": "Yalnız seyirci: %90 yardım. İki pasif kişinin yanında: %16."
+  },
+  {
+   "on": "Florida bakım görevlisi deneyleri",
+   "arka": "Acil durum netken iki deneyde %100, tehlikeli kablolu ikisinde %90 yardım; yalnız ya da grup fark etmedi."
+  },
+  {
+   "on": "Şehrin üç riskli özelliği",
+   "arka": "Kafa karışıklığı (gürültü, hız), kalabalık, düşük tanışıklık (yabancılar)."
+  },
+  {
+   "on": "Seyirciler neden yardım etmez?",
+   "arka": "Kötü kalpli oldukları için değil, emin olmadıkları için."
+  },
+  {
+   "on": "Acil durumda ilk kural",
+   "arka": "Açıkça “Yardım!” de; mahcubiyeti boş ver."
+  },
+  {
+   "on": "Mavi ceketli bey tekniği",
+   "arka": "Tek kişiyi seç; bak, konuş, işaret et ve net görev ver: “Siz, ambulans çağırın.”"
+  },
+  {
+   "on": "Tek kişiye seslenmenin giderdiği belirsizlikler",
+   "arka": "Acil durum var mı? Sorumlu kim? Ne yapılmalı?"
+  },
+  {
+   "on": "Cialdini'nin kazası",
+   "arka": "Geçip giden sürücüleri tek tek işaret edip görev verdi: “Polisi arayın”, “Kenara çekin”. Yardım anında ve bulaşıcı biçimde geldi."
+  }
+ ],
+ "gorsel_sorular": []
+}

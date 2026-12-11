@@ -1,0 +1,1004 @@
+{
+ "id": "ey24",
+ "kitap": "ekmanyuz",
+ "bolum": "Yüzü Okumayı Uygulamak",
+ "baslik": "Alıştırma Yüzleri: Göz Kırpma Yöntemiyle Görsel Pratik",
+ "alt": "Yeni yüzlerde planları tanımayı otomatik beceriye dönüştür — 50 fotoğraflık alıştırma",
+ "ozet": "Altı duygunun planlarını öğrendikten sonra yazarlar bilgiyi beceriye çevirmek için Patricia ve John dışındaki yeni yüzlerle pratik önerir. Bu modül kitabın göz kırpma yöntemini, hata analizini ve cevap anahtarındaki her resmin açıklamasını anlatır; görsel sorular bölümünde kitaptaki alıştırma fotoğraflarının her biri tek tek sorulur.",
+ "dersler": [
+  {
+   "baslik": "Neden yeni yüzlerle pratik?",
+   "metin": "Buraya kadar bütün planlar yalnızca iki kişinin, Patricia ve John'un fotoğraflarıyla gösterildi. Yeni insanların resimlerine bakınca planların farklı kişilerde küçük ayrıntılarda nasıl değiştiğini görürsünüz. Yazarlara göre her bölümde öğrenilenin bir beceriye, yani her adımı düşünmeden çalışan bir yeteneğe dönüşmesi için bu yeni ve çeşitli yüzlerle pratik şarttır. Basılı kitapta alıştırma resimleri arkadaki sayfalardan kesilip, numaraları arkalarına aktarılarak kartlara yapıştırılır ve deste olarak kullanılır. Bu uygulamada aynı resimler görsel sorular olarak karşına gelir; dikkat et, e-kitap kaynağında 9–12 numaralı resimler yer almıyor, bu yüzden sorular 1–8 ve 13–54 numaralı resimleri kapsar.",
+   "noktalar": [
+    "Planlar kişiden kişiye küçük farklarla görünür",
+    "Amaç: düşünmeden çalışan bir beceri",
+    "Basılı kitapta resimler kesilip kart destesi yapılır",
+    "Kart numaraları cevapları bulmak için kullanılır",
+    "Uygulamada 1–8 ve 13–54 numaralı resimler var"
+   ]
+  },
+  {
+   "baslik": "Göz kırpma yöntemi: adım adım",
+   "metin": "Resimler kesilince deste karıştırılır ve önünüze konur; kararlarınızı yazmak için bir cevap kâğıdı hazırlanır. 1) Destenin üstünden bir resmi görmeden alın; desteyi yana koyup başınızı çevirmeden uzanmak işe yarar. 2) Gözlerinizi kapatıp resmi rahat bir uzaklıkta tutun. 3) Gözlerinizi bir kez, hızlıca açıp kapayın. Yalnızca bir kez! 4) Duyguya karar verin. 5) Gözünüzü açıp resmin numarasını birinci sütuna, göz kırpma kararınızı ikinci sütuna yazın. 6) Resme birkaç saniye bakın; fikriniz değişirse ikinci kararınızı üçüncü sütuna yazın. 7) Cevaba henüz bakmayın; resmi ikinci bir desteye koyup sonrakine geçin ve 1–6. adımları tekrarlayın. Göz kırpma süresi kabaca bir mikro ifadenin süresine denk gelir; bu yüzden yöntem ileride yüzdeki aldatmayı yakalamak için de temel hazırlar.",
+   "noktalar": [
+    "Resmi görmeden al, gözlerini kapat",
+    "Bir kez hızlıca göz kırp ve karar ver",
+    "Numara + göz kırpma kararı + ikinci karar",
+    "Cevaplara tüm deste bitmeden bakma",
+    "Göz kırpma ≈ mikro ifade süresi"
+   ]
+  },
+  {
+   "baslik": "Kontrol, hata analizi ve beklentiler",
+   "metin": "8) Bütün resimler bitince her cevabı bölüm sonundaki bilgilerle kontrol edin. 9) Göz kırpma kararınız doğruysa kendinizi kutlayıp devam edin. 10) Göz kırpma kararı yanlış ama ikinci karar doğruysa resmi birkaç kez göz kırparak yeniden “flaşlayın” ve neyi kaçırdığınızı bulmaya çalışın; deste bitince hatalarınızın belirli bir duyguda mı toplandığına bakın. Bir iki duyguda toplanmışsa o bölümleri yeniden okuyun; bütün duygulara dağılmışsa 12. adıma geçin. 11) İki karar da yanlışsa resmi ayrı bir yığına koyun; sonunda bu yığında hangi duyguların ağır bastığını belirleyin, o resimleri inceleyip ilgili bölümleri tekrar çalışın ve her kaçırdığınız resmi göndermede bulunduğu şekille karşılaştırın. 12) Hepsini kontrol ettikten sonra desteyi karıştırıp yeniden başlayın. Yazarlar ilk turda resimlerin yarısından fazlasını kaçıracağınızı, bunun cesaret kırmaması gerektiğini söyler; desteyi üç ile on kez arasında, her turdan sonra çalışarak geçmeniz gerekebilir. Bir oturumda iki üç turdan fazla yapmayın; resimleri unutmanız için araya zaman koyun. Bu pratiği yapmadan bir sonraki bölümdeki aldatma bilgisini kullanamazsınız.",
+   "noktalar": [
+    "Hatalar tek duyguda toplanıyorsa o bölümü yeniden oku",
+    "Kaçırılan resmi ilgili şekille karşılaştır",
+    "İlk turda yarıdan fazlasını kaçırmak normal",
+    "Desteyi 3–10 kez geç; oturumda en fazla 2–3 tur",
+    "Aldatma bilgisi bu pratik olmadan kullanılamaz"
+   ]
+  },
+  {
+   "baslik": "Şaşkınlık resimleri (1–8): kişisel farklara dikkat",
+   "metin": "İlk sekiz resim şaşkınlığın farklı kişilerdeki görünüşünü öğretir. 2 numarada yatay alın çizgileri çok hafiftir ve ağız yalnızca biraz açıktır. 4 numarada ağız korku öğesinin tam sınırındadır; korku ya da korku-şaşkınlık karışımı demek kötü bir hata sayılmaz, ama göz kapakları ve kaş-alın çok iyi şaşkınlık örnekleridir. 5 ve 6 numarada iris çevresinde beyaz görünmez; 6'da bunun nedeni gözlerin derinde olmasıdır; plan yine kaş-alında ve alt yüzde nettir. 7 numaradaki kişinin kaşları alışılmıştan daha düzdür, bu yüzden korku sanılabilir; ama kaşlar yaklaşmamış, arada dikey çizgi yoktur ve yatay çizgiler kısa değil, bütün alın boyunca uzanır. 8 numara sorgulayan şaşkınlıktır: şaşkınlık kaş-alında ve göz kapaklarındadır, alt yüz katılmaz.",
+   "noktalar": [
+    "Yatay çizgilerin belirginliği kişiden kişiye değişir",
+    "Derin gözlerde sklera görünmeyebilir",
+    "Düz kaşlı kişide şaşkınlık korkuya benzeyebilir",
+    "Ayırt edici: kaşlar yaklaşmaz, dikey çizgi yok, yatay çizgi alın boyunca",
+    "Sorgulayan şaşkınlık: alt yüz katılmaz"
+   ]
+  },
+  {
+   "baslik": "Korku, tiksinti ve küçümseme resimleri (13–22)",
+   "metin": "13 numara korkudur: alt yüz Şekil 18A, kaş-alın Şekil 22A öğeleri taşır; kaşlar yaklaşmış ama korkuda olması gerektiği kadar kalkmamıştır. 14 numarayı anahtar hafif korku olarak verir: dudaklarda gerilmenin başlangıcı, kaşta hafif kalkma ve en güçlü işaret olarak göz kapaklarında gerginlik. 15 ve 19 numarada tiksinti ve küçümseme cevaplarının ikisi de doğrudur; 15'te burun kırışması ve daralmış gözler Şekil 24B'deki, dudaklar Şekil 25C'deki gibidir. 16, 17 ve 18 tiksintidir; 17'de kaş biraz belirsiz olduğu için öfke-tiksinti karışımı da kabul edilir. 20 ve 22 küçümsemedir. 21 numara tiksintidir; öfke dediyseniz bunun nedeni durağan sinyaldir: bu kişinin kaşları alnında doğal olarak alçaktır; nötr yüzü 52 numaradadır. 22'yi öfke ya da öfke-küçümseme sandıysanız aynı açıklama geçerlidir.",
+   "noktalar": [
+    "13: kaşlar yaklaşmış ama yeterince kalkmamış korku",
+    "14: en güçlü korku işareti göz kapaklarındaki gerginlik",
+    "15 ve 19: tiksinti de küçümseme de doğru",
+    "21: alçak kaşlar (durağan sinyal) öfke sandırabilir",
+    "Kişinin nötr yüzünü bilmek yanılgıyı önler"
+   ]
+  },
+  {
+   "baslik": "Öfke resimleri (23–29)",
+   "metin": "23 numara hafif öfkedir (Şekil 36B); ipuçları incedir ve en kolay kişinin nötr yüzüyle (53) karşılaştırınca görülür: kaş biraz alçalmış ve yaklaşmış, dudaklar hafif gergin, en belirgin işaret sert bakış ve gergin alt kapaktır. 24 ve 25 açık ağızlı öfkedir; öfke ağzı kare biçimin birçok varyasyonundan biri olabilir. 26 kapalı ağızlı öfkedir (Şekil 42A). 27'de kaşlar inik ama pek yaklaşmamıştır ve ağız açık öfkenin dişleri sıkılmış varyasyonudur. 28 kitapta gösterilmemiş bir kombinasyondur: kaş-alın, üst kapak ve sabit bakış Şekil 37'deki gibidir, alt kapak gergin değildir, ağız Şekil 57A'ya benzeyen daha hafif bir bastırmadır. 29 numara da öfkedir (36B); kaçırdıysanız muhtemelen korku dediniz, yani öfkenin delici bakışını korkununkinden ayıramadınız. Burada kaşlar inik ama yaklaşmamış, alt kapak gergin ve üst dudak alt dudağa hafifçe bastırılmıştır.",
+   "noktalar": [
+    "23: hafif öfke en iyi nötr yüzle (53) karşılaştırınca görülür",
+    "Öfke ağzının birçok kare varyasyonu var",
+    "27: dişleri sıkılmış açık öfke ağzı",
+    "28: şekillerde olmayan ama yine öfke olan kombinasyon",
+    "29: öfkenin delici bakışı korkuyla karışabilir"
+   ]
+  },
+  {
+   "baslik": "Mutluluk resimleri (30–36)",
+   "metin": "30, 31 ve 36 numara Şekil 50B gibi geniş sırıtmalardır: köşeler geri ve yukarı, nazolabial kıvrımlar derin, yanaklar kalkık. 33 numara kapalı dudaklı gülümsemedir (Şekil 50A). 35 numara Şekil 43B ve 44B'deki gibi dişleri birleşik bir sırıtmadır. 32 numara hafif mutluluktur (Şekil 45A); küçümseme dediyseniz aynı kişinin 20 (küçümseme) ve 49 (mutluluk-küçümseme) numaralı resimleriyle karşılaştırın. 34 numarayı dudak şekli yüzünden şaşkınlık ya da mutluluk-şaşkınlık sanabilirsiniz; alt yüzde şaşkınlık olmadığını görmek için Şekil 46 ile karşılaştırın.",
+   "noktalar": [
+    "Geniş sırıtma: derin kıvrım ve kalkık yanak",
+    "Kapalı gülümseme ve dişleri birleşik sırıtma da mutluluk",
+    "32: hafif mutluluk küçümsemeyle karışabilir",
+    "34: dudak şekli şaşkınlık sandırabilir",
+    "Aynı kişinin farklı ifadelerini karşılaştır"
+   ]
+  },
+  {
+   "baslik": "Üzüntü resimleri (37–44) ve omega deseni",
+   "metin": "37 numarada aşağı bakış, aşağı inik dudak köşeleri ve kaşların iç uçlarında hafif kalkma ve yaklaşma vardır. 38, iç kaş uçlarının yaklaşıp kalkmasının iyi bir örneğidir. 39 hafif üzüntüdür; yanıldıysanız üzülmeyin, doğru bildiyseniz kendinizi kutlayın: ipucu üst kapağa hafif üçgen şekil veren üzüntü kaşının izidir. 40'ta dudak köşeleri aşağı görünür ama nötr yüzü (54) bunun kişinin doğal dudak şekli olduğunu gösterir; üzüntüyü veren yaklaşmış ve hafif kalkmış iç kaş uçları, üçgenleşmiş üst kapak ve aşağı bakıştır. 41 şekillerdekinden daha incedir: elinizle göz ve alnı kapatınca ağız üzgün görünmez; alt yüzü kapatınca ipucunun göz kapakları ve kaş-alında olduğunu görürsünüz: yanakların hafif kalkması alt kapağı hafif yükseltmiş, kaş altındaki deri üçgenleşmiştir. 42'de ağızda çok hafif bir üzüntü izi, 43'te dudaklar aralık olsa da aşağı inik köşeler vardır. 44 bazı kişilerde kaşın değişmediğini ama kasların derinin altında toplandığını gösterir; alında Yunan harfi omegaya benzeyen “omega deseni” kırışıklar oluşur.",
+   "noktalar": [
+    "Aşağı bakış ve iç kaş uçları üzüntünün ipuçları",
+    "Doğal dudak şekli yanıltabilir: nötr yüzü kontrol et",
+    "41: elle yüzün bölümlerini kapatarak ipucunu bul",
+    "Kaş altında üçgenleşme kaş hareketsiz görünse de ele verir",
+    "Omega deseni: bazı kişilerde üzüntü kaşının alın kırışığı"
+   ]
+  },
+  {
+   "baslik": "Karışım resimleri (45–51)",
+   "metin": "45 ve 46 numara mutluluk-şaşkınlık karışımıdır (Şekil 46A). 47 korku-şaşkınlık karışımıdır (Şekil 20E): şaşkınlık kaş-alında, ağız Şekil 15A'daki korku ağzıdır; aynı kişinin 14 numaralı korku yüzünde ise Şekil 15B'deki korku ağzı vardır. 48 de korku-şaşkınlık karışımıdır (Şekil 20F): korku alt yüzde, şaşkınlık kaş ve göz kapaklarındadır; gözlerin çok açılması şaşkınlıkta da olabilir ve korkulu ifadeye kolayca karışır. 49 mutluluk-küçümseme karışımıdır (Şekil 47C): ağız küçümsemedeki gibidir, mutluluk yanağın kalkması ve gözün hafif daralmasıyla kaydedilir. 50 öfke-tiksinti karışımıdır (Şekil 39A); aynı kişinin tiksintisiz öfkesiyle (23) alt yüzleri karşılaştırın. 51 daha önce gösterilmemiş bir üzüntü-korku karışımıdır: üzüntü kaş-alın ve göz kapaklarında (Şekil 60), korku alt yüzdedir (Şekil 15A); üst dudaktaki hafif kalkma bir küçümseme izi verebilir. Şekil 55'teki üzüntü-korku karışımında ise daha yayvan korku ağzı (15B) vardı.",
+   "noktalar": [
+    "45–46: mutluluk-şaşkınlık",
+    "47–48: korku-şaşkınlık (farklı bölge dağılımlarıyla)",
+    "49: ağız küçümser, yanak ve göz güler",
+    "50: öfke-tiksinti; aynı kişinin öfkesiyle (23) karşılaştır",
+    "51: üzüntü kaş-gözde + korku ağızda"
+   ]
+  },
+  {
+   "baslik": "Nötr yüzler (52–54): kişinin taban çizgisi",
+   "metin": "Son üç resim nötr yüzlerdir ve alıştırmanın belki de en öğretici kısmıdır. 52 numaradaki kişinin derin gözleri ve alçak kaşları, hiçbir duygu yokken bile öfkeli görünen bir yüz yaratır; kitap bu resmi ileride yüz yapısından kaynaklanan durağan sinyalin örneği olarak yeniden anar. 53, hafif öfkesi (23) ve öfke-tiksintisi (50) gösterilen adamın nötr yüzüdür; ince öfke işaretleri ancak bu taban yüzle karşılaştırınca belirginleşir. 54, dudak köşeleri doğal olarak aşağı duran kadının nötr yüzüdür; 40 numaradaki üzüntüyü değerlendirirken bu bilgi gerekir. Ders açıktır: bir yüzü yorumlarken kişinin nötr halini bilmek, ince ifadeleri okumanın ve yanılgılardan kaçınmanın anahtarıdır.",
+   "noktalar": [
+    "52: yüz yapısı yüzünden öfkeli görünen nötr yüz",
+    "53: 23 ve 50'nin taban yüzü",
+    "54: doğal olarak aşağı dudak köşeleri",
+    "Nötr hali bilmek ince ifadeleri okumanın anahtarı",
+    "Durağan sinyal ≠ duygu"
+   ]
+  }
+ ],
+ "puf": [
+  "Görsel soruları önce bir saniyeden kısa bir bakışla cevaplamayı dene, sonra uzun bakıp kararını gözden geçir; kitabın iki aşamalı yöntemi budur.",
+  "Yanlış yaptığın soruları not et ve hangi duyguda toplandıklarına bak; toplanıyorsa o duygunun modülünü yeniden çalış.",
+  "İlk turda yarıdan fazlasını kaçırırsan moralini bozma; yazarlar bunu bekler ve 3–10 tur önerir.",
+  "Bir oturumda iki üç turdan fazla yapma; resimleri unutmak için araya gün koy.",
+  "Bir ifadeyi yorumlamadan önce kendine sor: “Bu kişinin nötr yüzü nasıl?” Alçak kaşlar ya da aşağı dudaklar doğuştan olabilir.",
+  "İpucunu bulamadığında elinle yüzün bir bölümünü kapat: önce alt yüzü, sonra göz ve alnı; kitap 41 numarada bunu önerir.",
+  "Öfkeyi korkudan ayırırken bakışa odaklan: öfkenin delici, sert bakışı ile korkunun gergin, açık gözü farklıdır.",
+  "Kaş hareketsiz görünse bile kaş altındaki derinin üçgenleşmesine ve alındaki omega desenine bak; bunlar üzüntüyü ele verebilir.",
+  "Gerçek hayatta pratik için kitap televizyonu sesi kapalı izlemeyi önerir; yüzleri sözsüz okumak bu destenin canlı versiyonudur.",
+  "Düz kaşlı birinde şaşkınlığı korkudan ayırmak için kaşların birbirine yaklaşıp yaklaşmadığına ve yatay çizgilerin alın boyunca uzanıp uzanmadığına bak.",
+  "Aynı kişinin farklı ifadelerini yan yana koy: 20, 32 ve 49 gibi üçlüler ince farkları en iyi öğreten setlerdir.",
+  "Göz kırpma kararın sık sık yanlış ama ikinci kararın doğruysa, sorun bilgi değil hızdır; pratiği artır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Alıştırmanın ilk turunu bitirdin ve resimlerin yarısından fazlasını yanlış bildin.",
+   "soru": "Yazarlara göre ne yapmalısın?",
+   "secenekler": [
+    "Normal; hataları inceleyip desteyi yeniden geçmelisin",
+    "Bu yöntemin sana uygun olmadığını kabul edip hemen bırakmalısın",
+    "Aynı oturumda desteyi on kez üst üste geçmelisin",
+    "Cevapları ezberleyip bir sonraki bölüme geçmelisin"
+   ],
+   "aciklama": "Kitap ilk turda yarıdan fazlasını kaçırmayı normal sayar; desteyi 3–10 kez, her turdan sonra çalışarak ve oturumda en fazla 2–3 tur geçmeyi önerir."
+  },
+  {
+   "durum": "Göz kırpma kararlarının çoğu yanlış, ama birkaç saniye bakınca verdiğin ikinci kararlar genellikle doğru. Hatalar özellikle üzüntü resimlerinde toplanıyor.",
+   "soru": "Kitabın önerisi hangisidir?",
+   "secenekler": [
+    "Üzüntü resimlerini tamamen atlayıp devam etmek",
+    "Üzüntü bölümünü yeniden okuyup o resimleri flaşlamak",
+    "Yalnızca uzun bakışla karar vermeye geçmek",
+    "Diğer duyguları bırakıp yalnızca üzüntüye bakmak"
+   ],
+   "aciklama": "Hatalar bir iki duyguda toplanıyorsa o bölümler yeniden okunur; ikinci kararı doğru olan resimler birkaç kez göz kırpılarak yeniden flaşlanır."
+  },
+  {
+   "durum": "Yeni bir iş arkadaşının yüzü sürekli kızgın görünüyor; kaşları alnında alçak, gözleri derinde. Ama sesi ve sözleri sakin.",
+   "soru": "Alıştırmadaki hangi ders burada işe yarar?",
+   "secenekler": [
+    "Alçak kaşlar her zaman öfkenin kanıtıdır",
+    "Sakin ses öfkeyi gizlediğini kesin olarak gösterir",
+    "Yüz yapısı nötr yüzü öfkeli gösterebilir",
+    "Derin gözler korkunun işaretidir"
+   ],
+   "aciklama": "52 numaralı resimdeki gibi derin gözler ve alçak kaşlar hiçbir duygu yokken bile öfkeli görünen bir nötr yüz yaratabilir."
+  },
+  {
+   "durum": "Bir arkadaşının dudak köşeleri hep biraz aşağıda; bugün de öyle. Ama kaşlarının iç uçları hafif kalkık ve üst göz kapağının iç köşesi üçgenleşmiş.",
+   "soru": "Bu durumda neye dayanarak karar vermelisin?",
+   "secenekler": [
+    "Yalnızca aşağı inik dudak köşelerine",
+    "Hiçbir işarete; bu yüz okunamaz",
+    "Yalnızca sesinin tonuna ve hızına",
+    "Kaş ve göz kapağındaki ipuçlarına"
+   ],
+   "aciklama": "40 ve 54 numaralı resimler gibi: dudak şekli doğal olabilir; üzüntüyü gösteren iç kaş uçları, üçgenleşmiş üst kapak ve aşağı bakıştır."
+  },
+  {
+   "durum": "Birinin yüzünde bir şey var ama ne olduğunu çıkaramıyorsun; ağzı nötr görünüyor.",
+   "soru": "Kitabın 41 numaralı resim için önerdiği yöntem hangisidir?",
+   "secenekler": [
+    "Yüzün bölümlerini sırayla elle kapatmak",
+    "Kişiye doğrudan ne hissettiğini sormak",
+    "Yüze çok uzun süre gözünü ayırmadan bakmak",
+    "Yalnızca ağzın şekline odaklanmak"
+   ],
+   "aciklama": "Kitap göz ve alnı, sonra alt yüzü elle kapatarak ipucunun nerede olduğunu bulmayı önerir; 41'de ipucu göz kapakları ve kaş-alındadır."
+  },
+  {
+   "durum": "Düz kaşlı bir arkadaşın kaşları kalkmış, gözleri açılmış; korkmuş mu şaşırmış mı karar veremiyorsun.",
+   "soru": "Şaşkınlığı korkudan ayırmak için hangisine bakmalısın?",
+   "secenekler": [
+    "Yalnızca gözlerin ne kadar açıldığına",
+    "Kaş yaklaşması ve alın çizgilerine",
+    "Yalnızca ağzın açık olup olmadığına",
+    "Kişinin saçının ve kaşlarının rengine"
+   ],
+   "aciklama": "7 numaralı resimdeki gibi: şaşkınlıkta kaşlar yaklaşmaz, aralarında dikey çizgi olmaz ve yatay çizgiler bütün alın boyunca uzanır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Yazarlara göre yeni yüzlerle pratik yapmanın asıl amacı nedir?",
+   "secenekler": [
+    "Bilgiyi otomatik bir beceriye çevirmek",
+    "Patricia ve John'un ifadelerini tek tek ezberlemek",
+    "Yüz fotoğrafı çekmeyi öğrenmek",
+    "Duygu kelimelerinin sözlüğünü genişletmek"
+   ],
+   "aciklama": "Öğrenilenin her adımı düşünmeden çalışan bir beceriye dönüşmesi için yeni ve çeşitli yüzlerle pratik gerekir."
+  },
+  {
+   "soru": "Göz kırpma yönteminde gözler kaç kez açılıp kapanır?",
+   "secenekler": [
+    "Üç kez",
+    "Bir kez",
+    "Beş kez",
+    "Karar verilene kadar"
+   ],
+   "aciklama": "Kitap vurgular: gözleri bir kez, hızlıca açıp kapayın. Yalnızca bir kez!"
+  },
+  {
+   "soru": "Cevap kâğıdında kaç sütun kullanılır ve ne yazılır?",
+   "secenekler": [
+    "İki: numara ve son karar",
+    "Dört: numara, duygu, yoğunluk, karışım",
+    "Üç: numara, ilk ve ikinci karar",
+    "Bir: yalnızca doğru cevap sayısı"
+   ],
+   "aciklama": "Birinci sütuna numara, ikinciye göz kırpma kararı, üçüncüye birkaç saniyelik bakıştan sonraki ikinci karar yazılır."
+  },
+  {
+   "soru": "Cevaplar ne zaman kontrol edilir?",
+   "secenekler": [
+    "Her resimden hemen sonra",
+    "Yalnızca yanlış olduğundan emin olunca",
+    "Hiç kontrol edilmez",
+    "Bütün deste bitince"
+   ],
+   "aciklama": "Cevaba hemen bakılmaz; resim ikinci desteye konur ve bütün resimler bitince kontrol edilir."
+  },
+  {
+   "soru": "Göz kırpma kararı yanlış ama ikinci karar doğruysa ne yapılır?",
+   "secenekler": [
+    "Resim flaşlanıp kaçırılan şey aranır",
+    "Resim desteden çıkarılır, bir daha bakılmaz",
+    "Doğru sayılır ve hiçbir şey yapılmaz",
+    "Kitabın bütün bölümleri baştan okunur"
+   ],
+   "aciklama": "Resme birkaç kez göz kırparak bakılır ve neyin kaçırıldığı bulunmaya çalışılır; sonra hataların dağılımına bakılır."
+  },
+  {
+   "soru": "Hatalar bütün duygulara eşit dağılmışsa ne önerilir?",
+   "secenekler": [
+    "Tek bir duygunun bölümünü yeniden okumak",
+    "Yanlışları şekillerle karşılaştırıp yeniden geçmek",
+    "Pratiği tamamen bırakıp sonraki bölüme geçmek",
+    "Yalnızca karışım resimlerine odaklanmak"
+   ],
+   "aciklama": "Hatalar yayılmışsa yanlış resimler gönderme yapılan şekillerle karşılaştırılır ve deste karıştırılıp yeniden geçilir."
+  },
+  {
+   "soru": "Yazarlara göre desteyi kaç kez geçmek gerekebilir?",
+   "secenekler": [
+    "Tek bir kez yeterli",
+    "En az elli kez üst üste",
+    "Üç ile on kez arası",
+    "Yalnızca iki kez"
+   ],
+   "aciklama": "Desteyi üç ile on kez arasında, her turdan sonra çalışarak geçmek gerekebilir."
+  },
+  {
+   "soru": "Bir oturumda desteyi en fazla kaç kez geçmek önerilir?",
+   "secenekler": [
+    "Yalnızca bir kez",
+    "On kez",
+    "Hiçbir sınır yok",
+    "İki üç kez"
+   ],
+   "aciklama": "Bir oturumda iki üç turdan fazla yapılmamalı; resimleri unutmak için araya zaman konmalı."
+  },
+  {
+   "soru": "Kitaba göre göz kırparak bakmak hangi ifadenin süresine yakındır?",
+   "secenekler": [
+    "Bir mikro ifadenin",
+    "Tam bir öfke ifadesinin",
+    "Bir gülümsemenin ortalama süresinin",
+    "Bir şaşkınlık karışımının"
+   ],
+   "aciklama": "Aldatma bölümü, alıştırma fotoğraflarına göz kırparak bakmanın kabaca bir mikro ifadenin hızına denk geldiğini söyler."
+  },
+  {
+   "soru": "6 numaralı resimde iris çevresinde beyaz görünmemesinin nedeni nedir?",
+   "secenekler": [
+    "Kişinin korkmuş olması",
+    "Gözlerin derinde olması",
+    "Fotoğrafın bulanık olması",
+    "Kişinin gözlerini kısması"
+   ],
+   "aciklama": "Gözler derinde olduğu için sklera görünmez; şaşkınlık planı kaş-alında ve alt yüzde iyi görülür."
+  },
+  {
+   "soru": "7 numaralı resimde şaşkınlığı korkudan ayıran işaret hangisidir?",
+   "secenekler": [
+    "Kaşların alışılmadık derecede kavisli olması",
+    "Ağzın tamamen kapalı ve gergin olması",
+    "Kaşlar ayrık, yatay çizgiler alın boyunca",
+    "Alt kapağın belirgin biçimde gergin olması"
+   ],
+   "aciklama": "Kaşlar düz olsa da yaklaşmamış, arada dikey çizgi yok ve yatay çizgiler kısa değil, bütün alın boyunca."
+  },
+  {
+   "soru": "21 numaralı tiksinti resmini öfke sanmanın olası nedeni nedir?",
+   "secenekler": [
+    "Kişinin dudaklarını sıkıca bastırması",
+    "Gözlerin aşırı derecede açılmış olması",
+    "Ağzın kare biçiminde açılmış olması",
+    "Doğuştan alçak kaşlar (durağan sinyal)"
+   ],
+   "aciklama": "Bu kişinin kaşları alnında doğal olarak alçaktır; nötr yüzü 52 numarada görülebilir."
+  },
+  {
+   "soru": "23 numaralı hafif öfkede en belirgin işaret hangisidir?",
+   "secenekler": [
+    "Sert bakış, gergin alt kapak",
+    "Açık, kare biçimli bir ağız",
+    "Belirgin bir burun kırışması",
+    "Alında yatay çizgiler"
+   ],
+   "aciklama": "Kaş biraz alçalmış, dudaklar hafif gergin; ama en belirgin işaret sabit bakan gözler ve gergin alt kapaklardır."
+  },
+  {
+   "soru": "29 numaralı resmi kaçıranlar genellikle hangi duyguyla karıştırır?",
+   "secenekler": [
+    "Mutluluk",
+    "Korku",
+    "Üzüntü",
+    "Tiksinti"
+   ],
+   "aciklama": "Öfkenin delici bakışı korkununkinden ayırt edilemezse resim korku sanılır."
+  },
+  {
+   "soru": "40 numaralı üzüntü resminde aşağı görünen dudak köşeleri hakkında ne öğreniyoruz?",
+   "secenekler": [
+    "Üzüntünün en güçlü işaretidir",
+    "Tiksintinin işaretidir",
+    "Kişinin doğal dudak şeklidir",
+    "Bastırılmış öfkeyi gösterir"
+   ],
+   "aciklama": "Kişinin nötr yüzü (54) dudakların doğal olarak bu şekilde olduğunu gösterir; üzüntü kaş ve göz kapağındadır."
+  },
+  {
+   "soru": "44 numaralı resimdeki “omega deseni” nedir?",
+   "secenekler": [
+    "Gülümsemede yanakta oluşan derin bir çukur",
+    "Öfkede kaşlar arasında beliren dikey çizgi",
+    "Şaşkınlıkta alın boyunca uzanan çizgiler",
+    "Üzüntü kaşıyla oluşan bir alın kırışığı"
+   ],
+   "aciklama": "Bazı kişilerde üzüntü kaşı gösterildiğinde alında Yunan harfi omegaya benzeyen bir kırışık deseni oluşur."
+  },
+  {
+   "soru": "49 numaralı mutluluk-küçümseme karışımında mutluluk nereden okunur?",
+   "secenekler": [
+    "Kalkık yanak ve daralan gözden",
+    "Geniş açılmış, dişleri görünen ağızdan",
+    "Yukarı kalkmış kaşlardan",
+    "Burnun kırışmasından"
+   ],
+   "aciklama": "Ağız küçümsemedeki gibidir; mutluluk yanağın kalkması ve gözün hafif daralmasıyla kaydedilir."
+  },
+  {
+   "soru": "47 numaralı korku-şaşkınlık karışımında şaşkınlık öğesi nerededir?",
+   "secenekler": [
+    "Ağızda",
+    "Kaş-alında",
+    "Alt kapakta",
+    "Yanaklarda"
+   ],
+   "aciklama": "47'de şaşkınlık kaş-alında, ağız ise Şekil 15A'daki korku ağzıdır."
+  },
+  {
+   "soru": "51 numaralı resim neden ayrıca önemlidir?",
+   "secenekler": [
+    "Alıştırmadaki tek nötr yüz olduğu için",
+    "Kitaptaki en yoğun öfke örneği olduğu için",
+    "Daha önce gösterilmemiş bir karışım olduğu için",
+    "Mutluluğun en saf örneği olduğu için"
+   ],
+   "aciklama": "51, kaş ve gözde üzüntü (Şekil 60), alt yüzde korku (15A) olan, daha önce gösterilmemiş bir karışım türüdür."
+  },
+  {
+   "soru": "Alıştırmadaki nötr yüzlerin (52–54) temel dersi nedir?",
+   "secenekler": [
+    "Nötr yüzler her zaman biraz mutlu görünür",
+    "Gerçekte nötr yüz diye bir şey yoktur",
+    "Nötr yüzler yalnızca kadınlarda görülür",
+    "Taban yüzü bilmek yorumu doğrulaştırır"
+   ],
+   "aciklama": "52 yapısı yüzünden öfkeli görünür, 53 ve 54 ince ifadelerin karşılaştırma tabanıdır; kişinin nötr halini bilmek yanılgıyı önler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Göz kırpma yöntemi",
+   "arka": "Resmi görmeden al, gözünü kapat, bir kez hızlı kırp, karar ver; sonra birkaç saniye bakıp ikinci kararını yaz."
+  },
+  {
+   "on": "Cevap kâğıdının 3 sütunu",
+   "arka": "Resim numarası / göz kırpma kararı / ikinci karar."
+  },
+  {
+   "on": "Cevaplara ne zaman bakılır?",
+   "arka": "Bütün deste bitince."
+  },
+  {
+   "on": "Hatalar bir duyguda toplanıyorsa",
+   "arka": "O duygunun bölümünü yeniden oku, yanlış resimleri ilgili şekillerle karşılaştır."
+  },
+  {
+   "on": "Tur sayısı",
+   "arka": "Deste 3–10 kez; oturumda en fazla 2–3 tur, araya zaman koy."
+  },
+  {
+   "on": "İlk turda beklenti",
+   "arka": "Yarıdan fazlasını kaçırmak normal; cesaretini kırmasın."
+  },
+  {
+   "on": "Göz kırpma süresi",
+   "arka": "Kabaca bir mikro ifadenin süresi."
+  },
+  {
+   "on": "Derin gözler (resim 6)",
+   "arka": "Şaşkınlıkta bile iris çevresinde beyaz görünmeyebilir."
+  },
+  {
+   "on": "Düz kaşlı şaşkınlık (resim 7)",
+   "arka": "Kaşlar yaklaşmaz, dikey çizgi yok, yatay çizgiler bütün alın boyunca."
+  },
+  {
+   "on": "Sorgulayan şaşkınlık (resim 8)",
+   "arka": "Kaş-alın ve göz kapaklarında şaşkınlık; alt yüz katılmaz."
+  },
+  {
+   "on": "Resim 14",
+   "arka": "Anahtara göre hafif korku; en güçlü işaret göz kapaklarındaki gerginlik."
+  },
+  {
+   "on": "Resim 15 ve 19",
+   "arka": "Tiksinti de küçümseme de doğru cevap."
+  },
+  {
+   "on": "Resim 21 ve 52",
+   "arka": "Alçak kaşlar (durağan sinyal) tiksintiyi ve nötr yüzü öfke gibi gösterebilir."
+  },
+  {
+   "on": "Resim 23 ve 53",
+   "arka": "Hafif öfke ancak nötr yüzle karşılaştırınca belirginleşir."
+  },
+  {
+   "on": "Resim 27",
+   "arka": "Açık öfke ağzının dişleri sıkılmış varyasyonu."
+  },
+  {
+   "on": "Resim 29",
+   "arka": "Öfkenin delici bakışı korkuyla karışabilir; kaş inik ama yaklaşmamış, alt kapak gergin."
+  },
+  {
+   "on": "Resim 32, 20, 49",
+   "arka": "Aynı kişi: hafif mutluluk, küçümseme, mutluluk-küçümseme."
+  },
+  {
+   "on": "Resim 34",
+   "arka": "Dudak şekli şaşkınlık sandırabilir; alt yüzde şaşkınlık yok, mutluluk."
+  },
+  {
+   "on": "Resim 40 ve 54",
+   "arka": "Doğal olarak aşağı dudak köşeleri; üzüntüyü kaş ve göz kapağı verir."
+  },
+  {
+   "on": "Resim 41",
+   "arka": "İnce üzüntü: ağız üzgün değil, ipucu göz kapakları ve kaş altındaki üçgenleşmede."
+  },
+  {
+   "on": "Omega deseni",
+   "arka": "Bazı kişilerde üzüntü kaşıyla oluşan, omega harfine benzeyen alın kırışıkları (resim 44)."
+  },
+  {
+   "on": "Resim 47 ve 48",
+   "arka": "Korku-şaşkınlık: 47'de şaşkınlık kaşta, korku ağızda; 48'de korku alt yüzde, şaşkınlık kaş ve gözde."
+  },
+  {
+   "on": "Resim 51",
+   "arka": "Üzüntü kaş-gözde + korku ağızda; üst dudakta hafif küçümseme izi."
+  },
+  {
+   "on": "Nötr yüzlerin dersi",
+   "arka": "Kişinin taban yüzünü bilmek ince ifadeleri okumanın anahtarıdır."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Korku",
+    "Korku-şaşkınlık karışımı",
+    "Şaşkınlık",
+    "Tiksinti"
+   ],
+   "aciklama": "Resim 1: Şaşkınlık (Şekil 11). Kalkık ve kavisli kaşlar, alın boyunca yatay çizgiler, iri açık gözler ve gevşekçe düşmüş çene."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Korku",
+    "Korku-şaşkınlık karışımı",
+    "Öfke",
+    "Şaşkınlık"
+   ],
+   "aciklama": "Resim 2: Şaşkınlık (Şekil 11). Yatay alın çizgileri 1. ve 3. resme göre çok hafif; ağız yalnızca biraz açık (Şekil 9A gibi)."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Üzüntü",
+    "Korku",
+    "Korku-şaşkınlık karışımı"
+   ],
+   "aciklama": "Resim 3: Şaşkınlık (Şekil 9A). Kalkık kaşlar, belirgin yatay alın çizgileri, açık gözler ve hafif aralanmış ağız."
+  },
+  {
+   "soru": "Cevap anahtarına göre bu yüz hangi ifadedir? (Korku diyen ağır hata yapmış sayılmaz.)",
+   "secenekler": [
+    "Korku",
+    "Şaşkınlık",
+    "Korku-şaşkınlık karışımı",
+    "Öfke-korku karışımı"
+   ],
+   "aciklama": "Resim 4: Şaşkınlık (Şekil 11). Ağız korku öğesinin tam sınırında; ama göz kapakları ve kaş-alın çok iyi şaşkınlık örnekleri. Korku-şaşkınlık karışımı demek kötü bir hata değildir."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke",
+    "Korku",
+    "Şaşkınlık",
+    "Korku-şaşkınlık karışımı"
+   ],
+   "aciklama": "Resim 5: Şaşkınlık (Şekil 11). Ağız hafif aralık (9A); iris üstünde ya da altında beyaz görünmese de plan kaş-alında ve alt yüzde net."
+  },
+  {
+   "soru": "Gözleri derinde olan bu kişide iris çevresinde beyaz görünmüyor. Yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Korku",
+    "Tiksinti",
+    "Korku-şaşkınlık karışımı",
+    "Şaşkınlık"
+   ],
+   "aciklama": "Resim 6: Şaşkınlık (Şekil 11). Gözler derinde olduğu için sklera görünmez; şaşkınlık planı kaş-alında ve alt yüzde iyi görülür."
+  },
+  {
+   "soru": "Kaşları alışılmıştan daha düz olan bu kişi hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Korku",
+    "Korku-şaşkınlık karışımı",
+    "Öfke"
+   ],
+   "aciklama": "Resim 7: Şaşkınlık (Şekil 9). Kaşlar düz olduğu için korku sanılabilir; ama kaşlar birbirine yaklaşmamış, arada dikey çizgi yok ve yatay çizgiler bütün alın boyunca uzanıyor."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Korku",
+    "Sorgulayan şaşkınlık",
+    "Korku-şaşkınlık karışımı",
+    "Üzüntü"
+   ],
+   "aciklama": "Resim 8: Sorgulayan şaşkınlık (Şekil 10A). Şaşkınlık kaş-alında ve göz kapaklarında, alt yüz katılmamış. 3. resimle karşılaştır."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Üzüntü",
+    "Korku",
+    "Öfke-korku karışımı"
+   ],
+   "aciklama": "Resim 13: Korku. Alt yüz Şekil 18A, kaş-alın Şekil 22A öğeleri taşıyor; kaşlar birbirine yaklaşmış ama korkuda olması gerektiği kadar kalkmamış."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Korku-şaşkınlık karışımı",
+    "Öfke",
+    "Korku"
+   ],
+   "aciklama": "Resim 14: Korku (cevap anahtarı “hafif korku, Şekil 18A” der). Dudaklarda gerilme, kaşta hafif kalkma; en güçlü korku işareti göz kapaklarındaki gerginlik."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti-küçümseme karışımı",
+    "Öfke",
+    "Mutluluk-küçümseme karışımı",
+    "Mutluluk-şaşkınlık karışımı"
+   ],
+   "aciklama": "Resim 15: Tiksinti-küçümseme; iki cevap da doğru. Burun kırışması ve gözlerin daralması Şekil 24B'deki gibi, dudaklar Şekil 25C'deki gibi."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Üzüntü",
+    "Tiksinti",
+    "Öfke",
+    "Küçümseme"
+   ],
+   "aciklama": "Resim 16: Tiksinti (Şekil 23B). Üst dudak kalkık, alt dudak yükselip öne çıkmış, çene bölgesi gergin."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke",
+    "Korku",
+    "Tiksinti",
+    "Öfke-tiksinti karışımı"
+   ],
+   "aciklama": "Resim 17: Tiksinti (Şekil 24A). Kaşlar biraz belirsiz olduğu için öfke-tiksinti karışımı da doğru sayılabilir; tiksinti alt yüzde ve alt kapaklarda güçlü."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke-tiksinti karışımı",
+    "Öfke",
+    "Üzüntü",
+    "Tiksinti"
+   ],
+   "aciklama": "Resim 18: Tiksinti (Şekil 24A). Kırışık burun, kalkık üst dudak ve dişler; yanakların kalkmasıyla daralan gözler."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti-küçümseme karışımı",
+    "Mutluluk-küçümseme karışımı",
+    "Mutluluk-şaşkınlık karışımı",
+    "Korku"
+   ],
+   "aciklama": "Resim 19: Tiksinti-küçümseme (Şekil 25C); iki cevap da doğru. Dudak hareketi bu iki duygunun ortak ağzıdır."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Üzüntü",
+    "Küçümseme",
+    "Öfke",
+    "Mutluluk-küçümseme karışımı"
+   ],
+   "aciklama": "Resim 20: Küçümseme (Şekil 25A). Tek taraflı dudak köşesi gerilmesi; 32 ve 49 numaralı resimlerle karşılaştır."
+  },
+  {
+   "soru": "Kaşları alnında doğal olarak alçak duran bu adamın yüzü hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke",
+    "Öfke-tiksinti karışımı",
+    "Tiksinti",
+    "Korku"
+   ],
+   "aciklama": "Resim 21: Tiksinti (Şekil 24B). Öfke dediysen nedeni muhtemelen durağan sinyaldir: kaşları doğuştan alçak. Nötr yüzü 52 numaralı resimdedir."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti",
+    "Mutluluk-küçümseme karışımı",
+    "Öfke",
+    "Küçümseme"
+   ],
+   "aciklama": "Resim 22: Küçümseme (Şekil 25A). Öfke ya da öfke-küçümseme dediysen 21. resmin açıklamasına bak: bu kişinin kaşları doğal olarak alçak."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke",
+    "Korku",
+    "Şaşkınlık",
+    "Öfke-korku karışımı"
+   ],
+   "aciklama": "Resim 23: Hafif öfke (Şekil 36B). İpucu ince; kişinin nötr yüzüyle (53) karşılaştır: kaş biraz alçalmış ve yaklaşmış, dudaklar hafif gergin, en belirgin işaret sert bakış ve gergin alt kapak."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti",
+    "Öfke",
+    "Korku",
+    "Öfke-tiksinti karışımı"
+   ],
+   "aciklama": "Resim 24: Öfke (Şekil 42B). Öfke ağzı kare biçimin birçok varyasyonundan biri olabilir; 25 ve 27 ile Şekil 34'teki ağızlarla karşılaştır."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Korku",
+    "Öfke-korku karışımı",
+    "Öfke",
+    "Tiksinti"
+   ],
+   "aciklama": "Resim 25: Öfke (Şekil 42B). Kare biçimli açık ağız, inik ve yaklaşmış kaş, gergin kapaklar."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti",
+    "Üzüntü",
+    "Üzüntü-öfke karışımı",
+    "Öfke"
+   ],
+   "aciklama": "Resim 26: Öfke (Şekil 42A). Sıkıca bastırılmış dudaklar ve çenede kırışma; inik, yaklaşmış kaş ve sert bakış."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke",
+    "Öfke-korku karışımı",
+    "Korku",
+    "Tiksinti"
+   ],
+   "aciklama": "Resim 27: Öfke. Kaş-alın Şekil 36B (kaşlar inik ama pek yaklaşmamış), göz ve alt yüz Şekil 42B; ağız açık öfkenin dişleri sıkılmış varyasyonu."
+  },
+  {
+   "soru": "Bu kombinasyon kitapta ayrı bir şekil olarak gösterilmemişti. Yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Üzüntü",
+    "Öfke",
+    "Korku",
+    "Üzüntü-öfke karışımı"
+   ],
+   "aciklama": "Resim 28: Öfke. Kaş-alın, üst kapak ve sabit bakış Şekil 37'deki gibi; alt kapak gergin değil; ağız Şekil 57A'ya yakın, daha hafif bir dudak bastırma."
+  },
+  {
+   "soru": "Bu yüz en çok hangi duyguyla karıştırılır ve aslında hangisidir?",
+   "secenekler": [
+    "Aslında korku; öfkeyle karışır",
+    "Aslında şaşkınlık; korkuyla karışır",
+    "Aslında öfke; korkuyla karışır",
+    "Aslında tiksinti; öfkeyle karışır"
+   ],
+   "aciklama": "Resim 29: Öfke (Şekil 36B). Öfkenin delici bakışı korkununkinden ayırt edilmezse korku sanılır; kaşlar inik (yaklaşmamış), alt kapak gergin, üst dudak alt dudağa hafifçe bastırılmış."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Şaşkınlık",
+    "Mutluluk-şaşkınlık karışımı",
+    "Küçümseme",
+    "Mutluluk"
+   ],
+   "aciklama": "Resim 30: Mutluluk (Şekil 50B). Geriye ve yukarı çekilmiş köşeler, derin nazolabial kıvrımlar, kalkık yanaklar ve göz altı kırışıkları."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Mutluluk",
+    "Mutluluk-küçümseme karışımı",
+    "Küçümseme",
+    "Şaşkınlık"
+   ],
+   "aciklama": "Resim 31: Mutluluk (Şekil 50B). Geniş sırıtma, kaz ayakları ve yanakların gözleri daraltacak kadar kalkması."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Küçümseme",
+    "Mutluluk",
+    "Üzüntü",
+    "Mutluluk-küçümseme karışımı"
+   ],
+   "aciklama": "Resim 32: Hafif mutluluk (Şekil 45A). Küçümseme dediysen 20 ve 49 numaralı resimlerle karşılaştır: burada köşeler iki yanda da hafifçe çekilmiş."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Küçümseme",
+    "Mutluluk-küçümseme karışımı",
+    "Mutluluk",
+    "Tiksinti"
+   ],
+   "aciklama": "Resim 33: Mutluluk (Şekil 50A). Kapalı dudaklı gülümseme, nazolabial kıvrımlar ve göz altı çizgileri."
+  },
+  {
+   "soru": "Dudaklarının şekli yüzünden bu yüz başka bir ifadeyle karıştırılabilir. Doğru cevap hangisi?",
+   "secenekler": [
+    "Mutluluk-şaşkınlık karışımı",
+    "Şaşkınlık",
+    "Korku",
+    "Mutluluk"
+   ],
+   "aciklama": "Resim 34: Mutluluk (Şekil 50B). Dudak şekli yüzünden şaşkınlık ya da mutluluk-şaşkınlık sanılabilir; alt yüzde şaşkınlık olmadığını görmek için Şekil 46 ile karşılaştır."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Mutluluk",
+    "Küçümseme",
+    "Mutluluk-şaşkınlık karışımı",
+    "Üzüntü"
+   ],
+   "aciklama": "Resim 35: Mutluluk (Şekil 43B ve 44B). Dişler birleşik sırıtma; köşeler geri ve yukarı, yanaklar kalkık."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Mutluluk-küçümseme karışımı",
+    "Mutluluk",
+    "Şaşkınlık",
+    "Küçümseme"
+   ],
+   "aciklama": "Resim 36: Mutluluk (Şekil 50B). Geniş sırıtma, belirgin nazolabial kıvrımlar ve göz kenarında kırışıklar."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti",
+    "Korku",
+    "Üzüntü",
+    "Üzüntü-korku karışımı"
+   ],
+   "aciklama": "Resim 37: Üzüntü (Şekil 54A). Aşağı bakış, aşağı inmiş dudak köşeleri, kaşların iç uçlarında hafif kalkma ve yaklaşma."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Korku",
+    "Üzüntü-korku karışımı",
+    "Öfke",
+    "Üzüntü"
+   ],
+   "aciklama": "Resim 38: Üzüntü (Şekil 54). Kaşların iç uçlarının yaklaşıp kalkmasının iyi bir örneği."
+  },
+  {
+   "soru": "İpuçları çok ince. Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Üzüntü",
+    "Nötr yüz",
+    "Korku",
+    "Küçümseme"
+   ],
+   "aciklama": "Resim 39: Hafif üzüntü (Şekil 51A ve 52A). Üzüntü kaşının hafif izi üst kapağa hafif bir üçgen şekil veriyor; alt dudakta da belki bir iz var ama kesin değil."
+  },
+  {
+   "soru": "Dudak köşeleri aşağı görünen bu kişinin yüzü hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Tiksinti",
+    "Üzüntü",
+    "Korku",
+    "Küçümseme"
+   ],
+   "aciklama": "Resim 40: Üzüntü (Şekil 52). İç kaş uçları yaklaşmış ve hafif kalkmış, üst kapak üçgenleşmiş, bakış aşağıda. Dudak köşelerinin aşağı görünmesi bu kişinin doğal dudak şeklidir (nötr yüzü: 54)."
+  },
+  {
+   "soru": "Ağzını elinle kapatınca bu yüz hâlâ aynı izlenimi veriyor mu? Yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Öfke",
+    "Korku",
+    "Üzüntü",
+    "Küçümseme"
+   ],
+   "aciklama": "Resim 41: Üzüntü, şekillerdekinden daha ince. Ağız üzgün görünmez; ipucu göz kapakları ve kaş-alında: yanaklar hafif kalkmış, alt kapak hafif yükselmiş, kaş altındaki deri Şekil 51A'daki gibi üçgenleşmiş."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Üzüntü-korku karışımı",
+    "Korku",
+    "Tiksinti",
+    "Üzüntü"
+   ],
+   "aciklama": "Resim 42: Üzüntü (Şekil 54B). Ağızda çok hafif bir üzüntü izi; iç kaş uçları kalkık."
+  },
+  {
+   "soru": "Bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Üzüntü",
+    "Korku",
+    "Üzüntü-korku karışımı",
+    "Öfke"
+   ],
+   "aciklama": "Resim 43: Üzüntü (Şekil 54). Dudaklar hafif aralık olsa da üzüntü aşağı inik köşelerde kayıtlı."
+  },
+  {
+   "soru": "Alnındaki kırışık deseniyle dikkat çeken bu yüz hangi duyguyu gösteriyor?",
+   "secenekler": [
+    "Korku",
+    "Üzüntü",
+    "Şaşkınlık",
+    "Üzüntü-korku karışımı"
+   ],
+   "aciklama": "Resim 44: Üzüntü (Şekil 52). Bazı kişilerde kaş değişmez ama kasların derinin altında toplandığı görülür; kaş altında üçgenleşme ve Yunan harfi omegaya benzeyen “omega deseni” alın kırışıkları."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Korku-şaşkınlık karışımı",
+    "Şaşkınlık",
+    "Mutluluk-şaşkınlık karışımı",
+    "Mutluluk"
+   ],
+   "aciklama": "Resim 45: Mutluluk-şaşkınlık karışımı (Şekil 46A). Şaşkınlıkla düşen ağzın köşeleri gülümsemeye doğru çekilmeye başlamış."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Mutluluk",
+    "Korku-şaşkınlık karışımı",
+    "Mutluluk-küçümseme karışımı",
+    "Mutluluk-şaşkınlık karışımı"
+   ],
+   "aciklama": "Resim 46: Mutluluk-şaşkınlık karışımı (Şekil 46A). Kalkık kaşlar ve açık gözlerle birlikte açık ağızda geriye çekilen köşeler."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Korku-şaşkınlık karışımı",
+    "Şaşkınlık",
+    "Mutluluk-şaşkınlık karışımı",
+    "Korku"
+   ],
+   "aciklama": "Resim 47: Korku-şaşkınlık karışımı (Şekil 20E). Şaşkınlık kaş-alında; ağız Şekil 15A'daki korku ağzı. Aynı kişinin korku yüzüyle (14) karşılaştır."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Mutluluk-şaşkınlık karışımı",
+    "Korku-şaşkınlık karışımı",
+    "Öfke-korku karışımı",
+    "Korku"
+   ],
+   "aciklama": "Resim 48: Korku-şaşkınlık karışımı (Şekil 20F). Korku alt yüzde (15A), şaşkınlık kaş ve göz kapaklarında; çok açılmış gözler korkuya kolayca karışır."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Küçümseme",
+    "Mutluluk",
+    "Mutluluk-küçümseme karışımı",
+    "Tiksinti-küçümseme karışımı"
+   ],
+   "aciklama": "Resim 49: Mutluluk-küçümseme karışımı (Şekil 47C). Ağız küçümsemedeki gibi; mutluluk yanağın kalkması ve gözün hafif daralmasında. Aynı kişinin 32 ve 20 numaralı resimleriyle karşılaştır."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Öfke",
+    "Tiksinti-küçümseme karışımı",
+    "Üzüntü-öfke karışımı",
+    "Öfke-tiksinti karışımı"
+   ],
+   "aciklama": "Resim 50: Öfke-tiksinti karışımı (Şekil 39A). Aynı kişinin tiksintisiz öfkesiyle (23) alt yüzü karşılaştır."
+  },
+  {
+   "soru": "Bu yüzde hangi ifade görülüyor?",
+   "secenekler": [
+    "Üzüntü-korku karışımı",
+    "Korku-şaşkınlık karışımı",
+    "Öfke-korku karışımı",
+    "Mutluluk-şaşkınlık karışımı"
+   ],
+   "aciklama": "Resim 51: Üzüntü-korku karışımı. Üzüntü kaş-alın ve göz kapaklarında (Şekil 60), korku alt yüzde (Şekil 15A); üst dudaktaki hafif kalkma bir küçümseme izi verebilir."
+  },
+  {
+   "soru": "Bu kişi hiçbir duygu yaşamıyor. Yine de yüzü neden öfkeli algılanabilir?",
+   "secenekler": [
+    "Kaşlarını bilerek ve sürekli çattığı için",
+    "Derin gözler ve alçak kaşlar yüzünden",
+    "Dudaklarını sıkıca bastırdığı için",
+    "Alt kapakları gergin olduğu için"
+   ],
+   "aciklama": "Resim 52: Nötr. Yüzün yapısı (derin gözler, alçak kaşlar) öfkeli görünen bir nötr yüz yaratır; kitap bunu durağan sinyal örneği olarak kullanır."
+  },
+  {
+   "soru": "Bu yüz, 23 ve 50 numaralı resimlerdeki adamın hangi ifadesidir?",
+   "secenekler": [
+    "Öfke",
+    "Üzüntü",
+    "Nötr yüz",
+    "Öfke-tiksinti karışımı"
+   ],
+   "aciklama": "Resim 53: Nötr. Hafif öfkesini (23) ve öfke-tiksintisini (50) bu taban yüzle karşılaştırmak ince ipuçlarını görmeyi sağlar."
+  },
+  {
+   "soru": "Dudak köşeleri doğal olarak aşağı duran bu kadının yüzü hangi ifadedir?",
+   "secenekler": [
+    "Üzüntü",
+    "Küçümseme",
+    "Tiksinti",
+    "Nötr yüz"
+   ],
+   "aciklama": "Resim 54: Nötr. Dudak şekli doğuştan aşağı; 40 numaralı üzüntü yüzünü değerlendirirken bu taban yüzü bilmek gerekir."
+  }
+ ]
+}

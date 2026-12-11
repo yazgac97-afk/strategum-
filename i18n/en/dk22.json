@@ -1,0 +1,582 @@
+{
+ "id": "dk22",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Anchors",
+ "alt": "Every number on the table pulls your estimate: the two mechanisms of the anchoring effect, how it is measured, and how to defend against it",
+ "ozet": "Kahneman describes the anchoring effect, from experiments that began with a rigged wheel of fortune to German judges. Anchoring works in two ways: insufficient adjustment by System 2 and a priming effect in System 1. The effect can be measured, it is large, and it affects experts too; it can also be used deliberately in negotiation and public policy.",
+ "dersler": [
+  {
+   "baslik": "The rigged wheel of fortune: the power of a meaningless number (Gandhi and the house price)",
+   "metin": "Kahneman and Amos had a wheel of fortune built that was marked from 0 to 100 but stopped only at 10 or 65. They asked students at the University of Oregon to write down the number the wheel showed and then answer two questions: is the percentage of African nations among UN members larger or smaller than this number, and what is your best guess? The wheel obviously gave no information, but participants could not ignore it: the average estimate of those who saw 10 was 25%, and of those who saw 65, 45%. This is the anchoring effect: people who first consider a particular value for an unknown quantity produce estimates that stay close to that number. According to the author, it is one of the most reliable and robust results of experimental psychology. This experiment was the first demonstration of the absurdity of anchoring and became one of the best-known findings of their Science paper. The effect is everywhere: if you are asked whether Gandhi was more than 114 years old when he died, you will give a much higher estimate than if the question mentions death at 35. The asking price of a house also makes the same house seem more or less valuable, even if you are determined to resist its influence. The rule: any number you are asked to consider as a possible solution to an estimation problem induces an anchoring effect.",
+   "noktalar": [
+    "The wheel stopped only at 10 or 65",
+    "The question: the percentage of African nations in the UN",
+    "Average estimates: 10 → 25%, 65 → 45%",
+    "Anchoring: the estimate stays close to the number considered first",
+    "Gandhi at 114 or 35? A high listing price makes a house seem more valuable",
+    "Every number considered is a potential anchor"
+   ]
+  },
+  {
+   "baslik": "Mechanism 1: anchoring as adjustment (System 2)",
+   "metin": "Amos favored the “adjust-and-anchor” heuristic: you start from a number, assess whether it is too high or too low, and adjust your estimate by mentally “moving” away from the anchor. The adjustment typically ends prematurely, because people stop when they are no longer certain that they should move farther. Years later, evidence for this came from Eldar Shafir and Tom Gilovich, who had worked with Amos early in their careers, together with their students; the author calls them Amos’s “intellectual grandchildren.” Try it yourself: without a ruler, draw a line going up 2½ inches (about 6.35 cm) from the bottom of a page; then on another page start at the top and draw down until the line is 2½ inches from the bottom. Most likely the first line will be shorter, because you stop at the edge of the region of uncertainty on the side where you started.",
+   "noktalar": [
+    "Anchor and adjust: start from the anchor, decide the direction, move away",
+    "Adjustment ends prematurely: you stop where you are no longer sure",
+    "Evidence: Shafir and Gilovich (Amos’s “intellectual grandchildren”)",
+    "The 2½-inch line exercise: you stop at the edge where you started"
+   ]
+  },
+  {
+   "baslik": "Insufficient adjustment: the highway exit, loud music, Everest",
+   "metin": "Robyn Le Boeuf and Shafir found examples of this mechanism in daily life. Driving too fast when you come off the highway onto city streets, especially if you are talking with the person next to you, is insufficient adjustment. A well-intentioned teenager playing very loud music turns it down when a parent asks for a ‘reasonable’ volume, but fails to move far enough from the high anchor and feels that a genuine attempt at compromise is being overlooked. The driver and the teenager both deliberately adjust down, and both fail to adjust enough. When you think about when George Washington became president, or the boiling temperature of water at the top of Mount Everest, an anchor comes first too: after 1776, and below 100°C. You know the correct direction, you find arguments to move away from the anchor, and you stop when you are no longer sure you should go farther — at the near edge of the region of uncertainty.",
+   "noktalar": [
+    "Driving too fast after leaving the highway (more so while talking)",
+    "The teenager turning down the music: cannot come down far enough from a high anchor",
+    "Washington: after 1776; Everest: below 100°C",
+    "People stop at the near edge of the region of uncertainty"
+   ]
+  },
+  {
+   "baslik": "Shaking your head, memorizing digits, being slightly drunk",
+   "metin": "Nick Epley and Tom Gilovich showed that adjustment is a deliberate effort to find reasons to move away from the anchor. People instructed to shake their head from side to side when they heard the anchor, as if rejecting it, moved farther from it; in those who nodded as if agreeing, anchoring was enhanced. They also confirmed that adjustment is an effortful operation: people whose mental resources were depleted — for example, whose memory was loaded with digits or who were slightly drunk — adjusted less, that is, stayed closer to the anchor. The author’s summary: insufficient adjustment is a failure of a weak or lazy System 2. So Amos was right, at least for cases of anchoring that involve deliberate adjustment in a specified direction.",
+   "noktalar": [
+    "Those who shake their head “no” move farther from the anchor",
+    "Those who nod “yes” stick closer to the anchor",
+    "A load of digits or slight drunkenness → less adjustment",
+    "Insufficient adjustment = a weak/lazy System 2"
+   ]
+  },
+  {
+   "baslik": "Mechanism 2: anchoring as a priming effect (System 1)",
+   "metin": "Kahneman held that adjustment is a conscious activity, whereas in most cases of anchoring there is no corresponding subjective experience. After the question “Was Gandhi more or less than 144 years old when he died?” you did not produce your estimate by adjusting down from 144, yet the absurdly high number still affected it. The author’s hunch was that anchoring is a case of suggestion: the question “Do you now feel a slight numbness in your left leg?” always prompts quite a few people to report that their leg feels a little strange. Amos rightly pointed out that since we could not explain suggestion either, appealing to it did not explain much. Today the puzzle is solved: suggestion is a priming effect that selectively evokes compatible evidence. You did not believe for a moment that Gandhi lived 144 years, but your associative machinery generated an impression of a very old person. System 1 understands sentences by trying to make them true and tries to construct a world in which the anchor is the true number; this is a manifestation of the associative coherence described in the first part of the book.",
+   "noktalar": [
+    "In most anchoring there is no experience of conscious adjustment",
+    "Suggestion: making someone feel something merely by bringing it to mind (left-leg numbness)",
+    "Suggestion = a priming effect that selectively evokes compatible evidence",
+    "System 1 builds a world in which the anchor is true",
+    "Both were right: one mechanism in System 2, one in System 1"
+   ]
+  },
+  {
+   "baslik": "Mussweiler and Strack: summer words, winter words, Mercedes and Volkswagen",
+   "metin": "The German psychologists Thomas Mussweiler and Fritz Strack offered the most compelling demonstrations of the role of associative coherence in anchoring. Participants were asked whether the annual mean temperature in Germany was higher or lower than 20°C (68°F) or 5°C (40°F). They were then asked to identify words that were shown briefly. The high anchor made it easier to recognize summer words such as “sun” and “beach,” and the low anchor made winter words such as “frost” and “ski” easier. High and low numbers activate different sets of ideas in memory, and because the estimates draw on these biased samples of ideas, they are biased too. When asked about the average price of German cars, a high anchor primed luxury brands (Mercedes, Audi) and a low anchor primed mass-market brands (Volkswagen). Suggestion and anchoring are explained by the same automatic operation of System 1.",
+   "noktalar": [
+    "Temperature in Germany: 20°C or 5°C?",
+    "High anchor → summer words (sun, beach) are recognized more easily",
+    "Low anchor → winter words (frost, ski)",
+    "Car prices: a high anchor primes Mercedes/Audi, a low anchor Volkswagen",
+    "Numbers selectively activate different ideas in memory"
+   ]
+  },
+  {
+   "baslik": "The anchoring index: the redwood and the real-estate agents",
+   "metin": "Anchoring is one of the few psychological effects that can actually be measured. Visitors to the San Francisco Exploratorium were asked whether the tallest redwood is more or less than 1,200 feet; another group was given a low anchor of 180 feet. The difference between the anchors was 1,020 feet. The mean estimates were 844 and 282 feet, a difference of 562 feet. The anchoring index is the ratio of these two differences: 562/1,020 = 55%. The index would be 100% for people who slavishly adopt the anchor and zero for those who ignore it altogether; 55% is a typical value. It is strong in the real world too: real-estate agents who visited a house on the market and studied a detailed booklet that included an asking price saw a figure that was, for half of them, substantially higher and, for the other half, substantially lower than the listed price. The agents proudly said they had ignored the asking price, but the anchoring effect was 41%. For business school students with no real-estate experience the index was 48%. The only difference was that the students conceded they had been influenced, while the professionals denied it.",
+   "noktalar": [
+    "Redwood: anchors of 1,200 and 180 feet (difference 1,020)",
+    "Estimates of 844 and 282 feet (difference 562) → index 55%",
+    "Index 100% = adopting the anchor as is; 0% = ignoring it completely",
+    "Real-estate agents 41%, business students 48%",
+    "The professionals denied the effect; the students admitted it"
+   ]
+  },
+  {
+   "baslik": "Anchors in money: seabirds, Marseilles, the “buy now” price",
+   "metin": "Exploratorium visitors were told about the environmental damage caused by oil tankers in the Pacific and asked how much they would contribute annually “to save 50,000 offshore Pacific Coast seabirds from small offshore oil spills.” This question requires intensity matching: finding the dollar amount that matches the intensity of one’s feelings. Those given no anchor said $64 on average. Those anchored with “Would you be willing to pay $5…” said $20 on average, and those anchored with a rather extravagant $400 said $143. The difference between the high- and low-anchor groups was $123; the effect was above 30%, meaning that increasing the initial request by $100 brought a $30 increase in average willingness to pay. In the heavily polluted Marseilles region, when people were asked what increase in living costs they would accept to live in a less polluted region, the effect was over 50%. Anchoring is also seen in online trading, where the same item is offered at different “buy now” prices, and in the “estimate” at fine-art auctions, which influences the first bid.",
+   "noktalar": [
+    "No anchor: $64; $5 anchor: $20; $400 anchor: $143",
+    "Difference $123; effect above 30% ($100 → $30)",
+    "Intensity matching: finding the amount that matches a feeling",
+    "The Marseilles pollution study: effect over 50%",
+    "“Buy now” prices and auction estimates are anchors too"
+   ]
+  },
+  {
+   "baslik": "Random anchors work too: judges rolling dice",
+   "metin": "Sometimes clinging to an anchor can seem reasonable: if you know nothing about the trees of California, you might assume the 1,200-foot question was written by someone who knows the truth and treat the number as a hint. But a key finding of anchoring research is that anchors that are obviously random can be just as effective as potentially informative ones. In the wheel-of-fortune UN experiment, the index was 44%. Effects of similar size were seen when the last few digits of a respondent’s Social Security number were used as the anchor (e.g., when estimating the number of physicians in their city). In a more unsettling experiment, German judges with an average of more than fifteen years of experience read a description of a woman caught shoplifting and then rolled a pair of dice loaded to come up either 3 or 9. Those who rolled 9 gave an average of 8 months in prison, and those who rolled 3 gave 5 months; the anchoring effect was 50%. The conclusion is clear: anchors do not have their effects because people believe they are informative.",
+   "noktalar": [
+    "A potentially informative anchor can be a “straw” to clutch at, but it need not be",
+    "Wheel-of-fortune experiment: index 44%",
+    "The last digits of a Social Security number also serve as an anchor",
+    "Judges (15+ years): dice 9 → 8 months, dice 3 → 5 months; effect 50%",
+    "Anchors influence automatically, not because they are thought to be informative"
+   ]
+  },
+  {
+   "baslik": "Uses and abuses of anchors: soup cans and bargaining",
+   "metin": "In Sioux City, Iowa, supermarket shoppers encountered a promotion on Campbell’s soup at about 10% off. On some days the shelf sign said “limit of 12 per person,” on other days “no limit per person.” When the limit was in force, shoppers bought an average of 7 cans, twice as many as when there was no limit. Anchoring is not the only explanation; a limit also implies that the goods are flying off the shelves and that one should stock up. But the mention of 12 as a possible purchase would create anchoring even if the number came from a roulette wheel. The same strategy is seen in house negotiations, when the seller makes the first move by setting the list price; in negotiations where price is the only issue, moving first is an advantage. Kahneman’s advice to his negotiation students: if the other side makes an outrageous proposal, do not come back with an equally outrageous counteroffer; the gap will not close later. Instead, make a scene, storm out or threaten to do so, and make it clear — to yourself as well as to the other side — that you will not continue the negotiation with that number on the table.",
+   "noktalar": [
+    "Arbitrary rationing: “limit of 12” → an average of 7 cans (twice as many)",
+    "A limit also adds an “it’s running out” sense of urgency",
+    "In a single-issue negotiation, moving first is an advantage",
+    "Do not answer an outrageous offer with an outrageous counteroffer",
+    "Make a scene / walk out; make clear you will not continue with that number"
+   ]
+  },
+  {
+   "baslik": "Defending against anchors and the paradox of the damages cap",
+   "metin": "Adam Galinsky and Thomas Mussweiler proposed subtler ways to resist anchors in negotiation: focus your attention and search your memory for arguments against the anchor. The instruction to activate System 2 worked. For example, when the second mover focused on the minimal offer the opponent would accept, or on the costs to the opponent of failing to reach an agreement, anchoring was reduced or eliminated. In general, deliberately “thinking the opposite” can be a good defense, because it negates the biased recruitment of thoughts that produces the effect. A public policy example: businesses that are frequent targets of lawsuits, such as hospitals and chemical companies, want caps on personal injury awards. But imagine capping awards at $1 million: larger awards would disappear, but the anchor would pull up many awards that would otherwise be much smaller. According to the author, such a rule would almost certainly benefit serious offenders and large firms much more than small ones.",
+   "noktalar": [
+    "Search for arguments against the anchor: bring System 2 into play",
+    "Focus on the minimal offer the other side would accept",
+    "Focus on what failing to agree would cost the other side",
+    "“Thinking the opposite” is a good defense",
+    "A $1 million cap may pull small awards upward"
+   ]
+  },
+  {
+   "baslik": "Anchoring and the two systems; “Speaking of Anchors”",
+   "metin": "Anchoring is studied in tasks of judgment and choice that are ultimately completed by System 2. But System 2 works on data retrieved from memory automatically and involuntarily by System 1; it is therefore susceptible to anchors that make some information easier to retrieve, and it has neither control over nor knowledge of this effect. People exposed to absurd anchors (Gandhi at 144) confidently say they were not influenced — and they are wrong. Because of WYSIATI, a story about the heroic rescue of a wounded mountain climber has much the same effect on associative memory whether it is a news report or a film synopsis; a random anchor is an extreme case of this. This was also the main moral of priming research: our thoughts and behavior are influenced by the environment of the moment much more than we know. Many people do not believe these results because they do not match subjective experience; others are upset because they threaten the sense of agency and autonomy: if the content of a screen saver on an irrelevant computer can affect your willingness to help strangers without your being aware of it, how free are you? Anchoring is threatening in a similar way. You are always aware of the anchor, but you cannot know how it guides your thinking, because you cannot imagine how you would have thought if the anchor had been different. The author’s advice: assume that any number on the table has anchored you, and if the stakes are high, mobilize System 2. The chapter’s closing sentences: let’s set aside the revenue expectation of the firm we are buying; plans are best-case scenarios, and thinking about how the plan could go wrong frees us from the anchor; our aim in the negotiation is to get them anchored on this number; the defendant’s lawyers mentioned a ridiculously low amount of damages and got the judge anchored on it.",
+   "noktalar": [
+    "System 2 works with data that System 1 retrieves; it cannot see the effect",
+    "We see the anchor but not how it steers us",
+    "Assume every number on the table has anchored you; if the stakes are high, call on System 2",
+    "“Let’s set aside the target firm’s revenue plan”",
+    "“Plans are best-case scenarios; let’s think about how they could go wrong”"
+   ]
+  }
+ ],
+ "puf": [
+  "Before reading a company’s own revenue projection or business plan, write down your own estimate; then compare.",
+  "Assume that numbers such as an analyst’s price target, an IPO price range or the “previous high” have anchored you, and do an independent valuation.",
+  "If price is the only issue in a negotiation, make the first offer yourself; the first number becomes the anchor on the table.",
+  "If the other side opens with an outrageous number, do not make an outrageous counteroffer; say clearly that you will not continue talking with that number.",
+  "“Think the opposite” against an anchor: deliberately list the reasons why the number could be wrong.",
+  "In a negotiation, focus on the minimal offer the other side would accept and on the costs it would bear if no agreement is reached.",
+  "Treat plans and budgets as best-case scenarios; when forecasting, think separately about how the plan could go wrong.",
+  "Do not make important numerical decisions when you are tired, when your mind is busy with something else, or after a drink; adjustment weakens.",
+  "When you see limits such as “maximum X per person,” decide in advance how many you will buy.",
+  "When judging a discounted price, ask not about the “old price” but about what the product is really worth to you.",
+  "If you are rejecting a number, make that clear inside your own head too; research suggests a “no” stance increases movement away from the anchor.",
+  "For important decisions, answer in writing: “What would I have said if this number had never been mentioned?”",
+  "Being an expert does not protect you: real-estate agents denied the effect but were 41% anchored; view yourself with the same suspicion."
+ ],
+ "senaryolar": [
+  {
+   "durum": "You are considering acquiring a company. The target company has sent a very ambitious revenue plan for the next three years, and your team wants to start the valuation directly from these figures.",
+   "soru": "Which approach best fits the chapter’s advice?",
+   "secenekler": [
+    "Take the plan as the basis and apply just a small discount",
+    "Set the plan’s figures aside and make an independent estimate",
+    "Raise the plan even higher to get ahead of rival bidders",
+    "Average the plan’s figures together with the sector average"
+   ],
+   "aciklama": "The sentence at the end of the chapter: the revenue figure the target firm expects should not influence our thinking; let’s set it aside. Applying a small discount is a textbook case of insufficient adjustment."
+  },
+  {
+   "durum": "At a bazaar, a seller asks $15,000 for a rug that you think is worth about $2,000.",
+   "soru": "According to Kahneman’s advice to his negotiation students, what should you do?",
+   "secenekler": [
+    "Respond with an equally extreme number, for example $500",
+    "Bargain so that he comes down slowly, starting from 15,000",
+    "Say clearly you won’t negotiate at that number, and walk out if needed",
+    "Immediately offer $7,750, the midpoint of the two numbers"
+   ],
+   "aciklama": "Answering an outrageous offer with an outrageous counteroffer creates a gap that cannot be closed. The author recommends making a scene, walking out or threatening to, and making clear that you will not continue with that number on the table. Splitting the difference is also giving in to the anchor."
+  },
+  {
+   "durum": "An investor whose stock, bought months ago at $120, is now at $60 is waiting, saying, “I’ll sell at least once it gets back to 120.”",
+   "soru": "From the chapter’s perspective, what is the problem here?",
+   "secenekler": [
+    "The purchase price is anchoring his judgment of value",
+    "The stock will certainly return to $120, so waiting is right",
+    "The decision to sell depends entirely on the company’s dividend",
+    "A long-term investor should never follow the price at all"
+   ],
+   "aciklama": "Every number on the table is an anchor; the purchase price also pulls the estimate of the company’s current value toward itself. The chapter’s advice is to assume this number has had an effect and rebuild the judgment independently."
+  },
+  {
+   "durum": "A friend wants to buy the apartment he is renting. The landlord opened the conversation by saying, “Homes in this complex never go for less than $900,000.” Your friend will make the second move.",
+   "soru": "Which strategy is closest to Galinsky and Mussweiler’s proposal?",
+   "secenekler": [
+    "Immediately make an offer close to the landlord’s number",
+    "Focus on what failing to sell would cost the landlord",
+    "Pretend not to have heard the number and change the subject",
+    "Ask the neighbors and try to get them to confirm the number"
+   ],
+   "aciklama": "According to the research, when the second mover focuses on the minimal offer the opponent would accept, or on what failing to agree would cost the opponent, anchoring is reduced or eliminated."
+  },
+  {
+   "durum": "While preparing the completion estimate to present to management, the project team takes the initial optimistic plan as the base and says, “Let’s add a little buffer.”",
+   "soru": "Which of the chapter’s “Speaking of” sentences fits this situation?",
+   "secenekler": [
+    "“Let’s put more pressure on the team now so we can beat the plan.”",
+    "“Let’s pay a bonus if the plan is met and a penalty if it isn’t.”",
+    "“Let’s wait for competitors’ moves before announcing the plan.”",
+    "“Plans are best-case scenarios; let’s consider what could go wrong.”"
+   ],
+   "aciklama": "The sentence in the book: Plans are best-case scenarios; let’s avoid anchoring on plans when we forecast actual outcomes; thinking about ways the plan could go wrong is one way to do it."
+  },
+  {
+   "durum": "An e-commerce site shows the same headphones one week as “buy now: $400, now $250,” and the following week simply as “$250.”",
+   "soru": "According to the chapter, what best explains the effect of the first presentation?",
+   "secenekler": [
+    "$400 pulls up the estimate of what the product is worth",
+    "Customers almost always find discounted products low-quality",
+    "The price display affects only inexperienced customers",
+    "Seeing a high number makes the customer give up buying"
+   ],
+   "aciklama": "The book says that different “buy now” prices in online trading create an anchoring effect. The real-estate agent experiment shows that experts are affected too."
+  },
+  {
+   "durum": "You work at a law firm. The opposing lawyers, citing a frivolous precedent at the hearing, mentioned a ridiculously low amount of damages, and the judge’s ruling came out close to that figure.",
+   "soru": "Which statement best explains this event in terms of the chapter?",
+   "secenekler": [
+    "The judge followed it because he found the precedent legally binding",
+    "The low number anchored the judge even if it wasn’t taken seriously",
+    "Since judges are experienced, this effect is a coincidence",
+    "The judge used the number because it was informative"
+   ],
+   "aciklama": "This is exactly the sample sentence at the end of the chapter. The German judges’ dice experiment shows that experience does not protect against random anchors; anchors do not work because they are thought to be informative."
+  },
+  {
+   "durum": "A charity’s donation form lists the options “$100 / $250 / $500 / Other.” You had been planning to give $50.",
+   "soru": "Based on the experiments in the chapter, what would be expected to happen?",
+   "secenekler": [
+    "The options will not affect your decision at all, since your intention was set",
+    "The figures on the form may pull your intended donation upward",
+    "The high figures will completely eliminate your wish to donate",
+    "Such an effect occurs only with donations to environmental causes"
+   ],
+   "aciklama": "In the seabird experiment, a $5 anchor lowered the average to $20 and a $400 anchor raised it to $143. Willingness-to-pay amounts are highly sensitive to anchors."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In the rigged wheel-of-fortune experiment, at which numbers did the wheel stop?",
+   "secenekler": [
+    "5 and 50",
+    "10 and 65",
+    "20 and 80",
+    "15 and 100"
+   ],
+   "aciklama": "The wheel was marked from 0 to 100 but was built to stop only at 10 or 65."
+  },
+  {
+   "soru": "In the wheel-of-fortune experiment, what were the average estimates of the proportion of African nations in the UN for those who saw 10 and 65?",
+   "secenekler": [
+    "15% and 55%",
+    "20% and 50%",
+    "25% and 45%",
+    "30% and 40%"
+   ],
+   "aciklama": "Those who saw 10 estimated 25% on average, and those who saw 65 estimated 45%."
+  },
+  {
+   "soru": "According to the book, what are the two mechanisms of anchoring?",
+   "secenekler": [
+    "Deliberate adjustment in System 1, priming in System 2",
+    "Both in System 2: adjustment and deliberate calculation",
+    "Adjustment in System 2, a priming effect in System 1",
+    "Both in System 1: suggestion and an instant emotional reaction"
+   ],
+   "aciklama": "Deliberate adjustment is the work of System 2; anchoring through priming is the work of System 1. Both Amos and Kahneman turned out to be right."
+  },
+  {
+   "soru": "Why do people stop early in insufficient adjustment?",
+   "secenekler": [
+    "Because they are no longer sure that they should move farther",
+    "Because they know the right answer but hesitate to say it openly",
+    "Because they consciously believe that the anchor is correct",
+    "Because they can never work out the direction of the adjustment"
+   ],
+   "aciklama": "Adjustment ends at the near edge of the region of uncertainty, at the point where one is no longer sure about going farther."
+  },
+  {
+   "soru": "What usually happens in the 2½-inch line exercise?",
+   "secenekler": [
+    "The line drawn from the top down comes out shorter",
+    "The line drawn from the bottom up comes out shorter",
+    "Both lines come out almost exactly 2½ inches",
+    "Both lines come out noticeably too long"
+   ],
+   "aciklama": "When you start from the bottom of the page you stop near the bottom edge of the region of uncertainty, and when you start from the top you stop near the top edge; this is why the first estimate is usually shorter."
+  },
+  {
+   "soru": "In Epley and Gilovich’s experiment, what happened to people who nodded their head when they heard the anchor?",
+   "secenekler": [
+    "They moved much farther away from the anchor",
+    "The anchoring effect disappeared completely",
+    "Their estimates began to scatter randomly",
+    "The anchoring effect became even stronger"
+   ],
+   "aciklama": "In those who nodded as if saying “yes,” anchoring increased; those who shook their head as if saying “no” moved farther from the anchor."
+  },
+  {
+   "soru": "In which situation do people adjust less (stay closer to the anchor)?",
+   "secenekler": [
+    "When their memory is loaded with strings of digits",
+    "When they are genuine experts on the subject",
+    "When they know that the anchor is random",
+    "When a cash reward has been promised"
+   ],
+   "aciklama": "People whose mental resources are depleted (a load of digits, slight drunkenness) adjust less; insufficient adjustment is a failure of a weak or lazy System 2."
+  },
+  {
+   "soru": "In Mussweiler and Strack’s experiment, what did the high temperature anchor (20°C) do?",
+   "secenekler": [
+    "It made winter words easier to recognize",
+    "It affected only the estimate, not the words",
+    "It lowered word recognition speed in general",
+    "It made summer words easier to recognize"
+   ],
+   "aciklama": "The high anchor made summer words such as sun and beach easier to recognize; the low anchor did the same for winter words such as frost and ski."
+  },
+  {
+   "soru": "What concept was Kahneman’s original hunch about anchoring?",
+   "secenekler": [
+    "The loss aversion effect",
+    "Suggestion",
+    "Cognitive dissonance",
+    "The social proof effect"
+   ],
+   "aciklama": "The author sensed that anchoring was a case of suggestion; today we know that suggestion is a priming effect that selectively evokes compatible evidence."
+  },
+  {
+   "soru": "How was the anchoring index calculated in the redwood experiment?",
+   "secenekler": [
+    "562 / 1,020 = 55%",
+    "282 / 180 = 157%",
+    "844 / 1,200 = 70%",
+    "1,020 / 1,380 = 74%"
+   ],
+   "aciklama": "The difference between the estimates (844−282=562) is divided by the difference between the anchors (1,200−180=1,020): 55%."
+  },
+  {
+   "soru": "What would an anchoring index of 100% mean?",
+   "secenekler": [
+    "People manage to ignore the anchor completely",
+    "The high and low anchors produce the same result",
+    "The anchor turns out to equal the correct answer exactly",
+    "People adopt the anchor as their estimate unchanged"
+   ],
+   "aciklama": "100% indicates people who slavishly adopt the anchor; zero indicates those able to ignore it altogether."
+  },
+  {
+   "soru": "In the real-estate agent experiment, what was the only difference between the professionals and the business students?",
+   "secenekler": [
+    "The students admitted the effect, the experts denied it",
+    "The professionals’ index was much lower than the students’",
+    "The professionals never saw the listing price",
+    "The students estimated from the booklet without visiting the house"
+   ],
+   "aciklama": "The indexes were close — 41% (agents) and 48% (students); the difference lay in admitting versus denying."
+  },
+  {
+   "soru": "What was the real-estate agents’ anchoring index?",
+   "secenekler": [
+    "21%",
+    "33%",
+    "41%",
+    "55%"
+   ],
+   "aciklama": "Although the agents said they were not influenced by the listing price, the effect was 41%."
+  },
+  {
+   "soru": "In the seabird donation experiment, what was the average willingness to pay of the group given the $400 anchor?",
+   "secenekler": [
+    "$64",
+    "$100",
+    "$143",
+    "$200"
+   ],
+   "aciklama": "No anchor: $64; with a $5 anchor: $20; with a $400 anchor: $143."
+  },
+  {
+   "soru": "In the seabird experiment the effect is said to be “above 30%.” What does this mean in practice?",
+   "secenekler": [
+    "About 30% of donors wrote down the anchor figure exactly",
+    "Donations fell by 30% on average compared with the no-anchor group",
+    "30% of the anchored groups gave up on donating",
+    "Raising the initial request by $100 raised the average by ~$30"
+   ],
+   "aciklama": "The difference between the high- and low-anchor groups was $123; a $100 increase in the initial request brought an average return of $30."
+  },
+  {
+   "soru": "In the dice experiment with German judges, how many months in prison on average did the judges who rolled a 9 give?",
+   "secenekler": [
+    "8 months",
+    "6 months",
+    "5 months",
+    "9 months"
+   ],
+   "aciklama": "Those who rolled a 9 gave 8 months on average, those who rolled a 3 gave 5 months; the effect was 50%."
+  },
+  {
+   "soru": "Which of the following is one of the key findings of anchoring research?",
+   "secenekler": [
+    "Only anchors that carry information affect the estimate",
+    "Obviously random anchors also have effects of similar strength",
+    "Experts are not affected at all by random anchors",
+    "The effect of an anchor is seen only in the laboratory"
+   ],
+   "aciklama": "The wheel-of-fortune (44%) and Social Security number examples show that anchors do not work because they are thought to be informative."
+  },
+  {
+   "soru": "In the Campbell’s soup promotion in Sioux City, what happened when the sign said “limit of 12 per person”?",
+   "secenekler": [
+    "An average of 7 cans were bought, twice as many as on no-limit days",
+    "Sales fell by half compared with no-limit days",
+    "Most customers bought exactly 12 cans, the limit",
+    "No difference was seen between limited and unlimited days"
+   ],
+   "aciklama": "With the limit in force, an average of 7 cans were bought; that was twice as many as on days with no limit."
+  },
+  {
+   "soru": "What did Galinsky and Mussweiler propose against anchors in negotiation?",
+   "secenekler": [
+    "Accept the other side’s number as is and end the talks quickly",
+    "Always conduct negotiations only in writing",
+    "Appeal only to emotions without discussing any numbers",
+    "Activate System 2 by searching memory for arguments against the anchor"
+   ],
+   "aciklama": "Searching for arguments against the anchor, and focusing on the minimal offer the opponent would accept or on what disagreement would cost them, reduces or eliminates the effect."
+  },
+  {
+   "soru": "According to the author, what is a possible side effect of capping personal injury awards at $1 million?",
+   "secenekler": [
+    "It would sharply increase the awards paid by large firms",
+    "It would pull small awards upward and benefit large firms",
+    "Courts would begin rejecting damages cases wholesale",
+    "Hospitals’ insurance premiums would multiply several times"
+   ],
+   "aciklama": "The cap eliminates large awards but, as an anchor, pulls many small awards upward; it benefits serious offenders and large firms more."
+  },
+  {
+   "soru": "What does the author say as general advice against anchoring?",
+   "secenekler": [
+    "Reject any offer containing a number from the start",
+    "Assume that every number on the table has anchored you",
+    "Decide only after getting an expert’s opinion",
+    "Decide by intuition without looking at the numbers"
+   ],
+   "aciklama": "Assume that every number on the table has had an anchoring effect on you; if the stakes are high, mobilize System 2."
+  },
+  {
+   "soru": "What serves as an anchor at fine-art auctions?",
+   "secenekler": [
+    "The size and material of the work",
+    "The size and location of the auction room",
+    "The artist’s age and fame",
+    "The estimate in the catalog"
+   ],
+   "aciklama": "According to the book, the estimate at art auctions is an anchor that influences the first bid."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Anchoring effect",
+   "arka": "Considering a particular value before estimating an unknown quantity keeps the estimate close to that value."
+  },
+  {
+   "on": "Wheel-of-fortune experiment",
+   "arka": "The wheel stopped at 10 or 65; estimates of African nations in the UN: 25% and 45%. Index 44%."
+  },
+  {
+   "on": "The Gandhi questions",
+   "arka": "Absurdly high anchors such as 114 or 144 pull up the estimate of Gandhi’s age at death; 35 pulls it down."
+  },
+  {
+   "on": "Anchor and adjust",
+   "arka": "Starting from the anchor and mentally moving away; the adjustment ends too early. A System 2 mechanism (Amos’s view)."
+  },
+  {
+   "on": "Anchoring as priming",
+   "arka": "The anchor selectively evokes compatible ideas; System 1 builds a world in which the anchor is true (Kahneman’s view)."
+  },
+  {
+   "on": "The 2½-inch line",
+   "arka": "Drawn from the bottom up it comes out shorter, from the top down longer: people stop at the near edge of the region of uncertainty."
+  },
+  {
+   "on": "Le Boeuf and Shafir’s examples",
+   "arka": "Driving too fast after coming off the highway; the teenager who doesn’t turn loud music down enough."
+  },
+  {
+   "on": "Epley and Gilovich",
+   "arka": "Shaking the head “no” → more adjustment; nodding “yes” → more anchoring. A digit load or drunkenness reduces adjustment."
+  },
+  {
+   "on": "Suggestion",
+   "arka": "Making someone feel something merely by bringing it to mind (“Do you now feel a slight numbness in your left leg?”); in fact a priming effect."
+  },
+  {
+   "on": "Mussweiler and Strack",
+   "arka": "A 20°C anchor made summer words easier, 5°C winter words; for car prices, Mercedes/Audi ↔ Volkswagen."
+  },
+  {
+   "on": "Anchoring index",
+   "arka": "(Difference between estimates) / (difference between anchors). Redwood: 562/1,020 = 55%. 100% = adopting it unchanged, 0% = ignoring it."
+  },
+  {
+   "on": "Redwood experiment figures",
+   "arka": "Anchors of 1,200 and 180 feet; mean estimates of 844 and 282 feet."
+  },
+  {
+   "on": "Real-estate agent experiment",
+   "arka": "Agents were 41% anchored, business students 48%; the professionals denied the effect."
+  },
+  {
+   "on": "Seabird donations",
+   "arka": "No anchor $64, $5 anchor → $20, $400 anchor → $143. Difference $123; effect above 30%."
+  },
+  {
+   "on": "Intensity matching",
+   "arka": "Finding an amount (e.g., a donation) that matches the intensity of a feeling; highly exposed to anchors."
+  },
+  {
+   "on": "The Marseilles study",
+   "arka": "The anchoring effect on the increase in living costs accepted to live in a less polluted area was over 50%."
+  },
+  {
+   "on": "Judges rolling dice",
+   "arka": "German judges with 15+ years of experience; loaded dice 9 → 8 months, 3 → 5 months in prison. Effect 50%."
+  },
+  {
+   "on": "Social Security number",
+   "arka": "When the last digits are used as an anchor (e.g., estimating the number of physicians), the effect is of similar size."
+  },
+  {
+   "on": "Arbitrary rationing",
+   "arka": "Campbell’s soup: “limit of 12” → an average of 7 cans, twice as many as on no-limit days."
+  },
+  {
+   "on": "Moving first in a negotiation",
+   "arka": "If price is the only issue, moving first is an advantage; the first number becomes a powerful anchor."
+  },
+  {
+   "on": "Responding to an outrageous offer",
+   "arka": "Don’t make an outrageous counteroffer; make a scene, walk out or threaten to; make clear you won’t continue with that number."
+  },
+  {
+   "on": "Thinking the opposite",
+   "arka": "Searching for arguments against the anchor; focusing on the minimal offer the opponent would accept or what disagreement would cost them."
+  },
+  {
+   "on": "The damages-cap paradox",
+   "arka": "A $1 million cap removes large awards but pulls small ones up; it benefits large firms."
+  },
+  {
+   "on": "Anchors and freedom",
+   "arka": "We see the anchor but not its effect; we cannot imagine how we would have thought if the anchor had been different."
+  },
+  {
+   "on": "Speaking of: the business plan",
+   "arka": "“The firm we want to acquire sent us their business plan, with the revenue they expect. We shouldn’t let that number influence our thinking. Set it aside.”"
+  },
+  {
+   "on": "Speaking of: plans",
+   "arka": "“Plans are best-case scenarios. Let’s avoid anchoring on plans when we forecast actual outcomes.”"
+  },
+  {
+   "on": "Speaking of: negotiation",
+   "arka": "“Our aim in the negotiation is to get them anchored on this number.”"
+  },
+  {
+   "on": "Speaking of: low damages",
+   "arka": "“The defendant’s lawyers put in a frivolous reference in which they mentioned a ridiculously low amount of damages, and they got the judge anchored on it!”"
+  }
+ ],
+ "gorsel_sorular": []
+}

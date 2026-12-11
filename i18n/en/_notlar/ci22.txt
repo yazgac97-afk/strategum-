@@ -1,0 +1,1 @@
+ci22 senaryolar[2]: TR "Bir ev satıcısı" is ambiguous (house seller vs. door-to-door salesperson); the cooling-off-law context and the book point to a door-to-door salesperson, so EN uses that. Consider clarifying the TR wording.

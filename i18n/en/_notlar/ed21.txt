@@ -1,0 +1,1 @@
+sorular[1]: correct option (index 0) is the only one phrased as "it adds..." matching the stem's grammar (TR: "...seçimini eklemesi"), while distractors are bare noun phrases; the grammatical cue gives the answer away.

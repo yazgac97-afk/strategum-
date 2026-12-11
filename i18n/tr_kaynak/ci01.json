@@ -1,0 +1,495 @@
+{
+ "id": "ci01",
+ "kitap": "cialdini",
+ "bolum": "Giriş ve Bölüm 1 — Etki Silahları",
+ "baslik": "Tık-Vızz: Düşünmeden “Evet” Demenin Doğası",
+ "alt": "Yazarın üç yıllık casusluğu, altı ilke ve otomatik davranışın mantığı",
+ "ozet": "Cialdini kendini hayatı boyunca satıcılara kolay kanan bir “enayi” olarak tanıtıyor ve itaatin (compliance) psikolojisini hem laboratuvarda hem de satış, reklam ve bağış örgütlerine sızarak inceliyor. Bu modül kitabın altı ilkesini, hindi annelerden fotokopi kuyruğuna kadar “tık-vızz” denen otomatik tepkileri ve bu kestirmelerin neden hem gerekli hem de tehlikeli olduğunu anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "Yazarın itirafı: hayat boyu “enayi” (patsy)",
+   "metin": "Cialdini kitaba açık bir itirafla başlıyor: Kendini bildi bileli satıcıların, bağış toplayıcıların ve her türden ikna ustasının kolay hedefi olmuş. Bunların bir kısmı kötü niyetli değil; bazıları iyi niyetli yardım kuruluşlarının temsilcileri. Sonuç yine de aynı: istemediği dergi abonelikleri ve gitmeyeceği bir “temizlik işçileri balosu”nun biletleri. Yazara göre itaat konusuna ilgisinin kaynağı tam da bu. Asıl sorusu şu: Bir insanı başka birine “evet” dedirten etkenler neler ve bunları en etkili kullanan teknikler hangileri? Aynı iyiliği isteyen iki ricadan biri reddedilirken, biraz farklı söylenen öbürü neden kabul görüyor?",
+   "noktalar": [
+    "Yazar kendini kolay kanan biri (patsy) olarak tanıtır",
+    "İkna edenlerin hepsi kötü niyetli değildir",
+    "Temel soru: insanlara “evet” dedirten etkenler neler?",
+    "Aynı rica farklı biçimde sorulunca sonuç değişebilir"
+   ]
+  },
+  {
+   "baslik": "Laboratuvardan sahaya: itaat profesyonelleri",
+   "metin": "Deneysel bir sosyal psikolog olan yazar araştırmaya önce laboratuvarda, çoğunlukla üniversite öğrencileriyle başlıyor. Bir süre sonra bunun yetmediğini görüyor; çünkü deneyler, ilkelerin kampüs dışındaki gerçek hayatta ne kadar önemli olduğunu göstermiyor. Bu yüzden bakışını “itaat profesyonellerine” çeviriyor: satıcılar, bağış toplayıcılar, işe alımcılar, reklamcılar. Yazara göre bu insanlar neyin işe yaradığını çok iyi biliyor, çünkü “en uygun olanın hayatta kalması” kuralı onları eliyor: “Evet” aldıramayan meslekten düşüyor, aldıran kalıyor. Bu ilkeleri hepimiz komşumuza, sevgilimize ve çocuğumuza karşı az çok kullanıyoruz; ama profesyonellerin bilgisi bizim amatör sezgimizden çok daha derin.",
+   "noktalar": [
+    "Laboratuvar deneyleri gerekli ama yeterli değil",
+    "İtaat profesyonelleri: satıcı, bağışçı, işe alımcı, reklamcı",
+    "“Evet” aldıramayan profesyonel elenir, aldıran kalır",
+    "Hepimiz bu ilkeleri hem kullanır hem kurbanı oluruz"
+   ]
+  },
+  {
+   "baslik": "Katılımcı gözlem (participant observation): yazar casus oluyor",
+   "metin": "Cialdini yaklaşık üç yıl boyunca deneylerini, itaat dünyasının içine sistemli bir dalışla birleştiriyor. Bazen uygulayıcılarla, bazen de onların “doğal düşmanları” olan dolandırıcılık masası polisleri ve tüketici kuruluşlarıyla görüşüyor. Tekniklerin kuşaktan kuşağa aktarıldığı satış el kitaplarını inceliyor. En sık kullandığı yöntem ise katılımcı gözlem: Kimliğini ve amacını gizleyip incelediği grubun tam üyesi gibi davranıyor. Ansiklopedi, elektrik süpürgesi, portre fotoğrafçılığı ya da dans dersi satan şirketlerin satış stajyeri ilanlarına başvurup yöntemlerini onlardan öğreniyor. Benzer yollarla reklam, halkla ilişkiler ve bağış toplama ajanslarına da sızıyor.",
+   "noktalar": [
+    "Süre: yaklaşık üç yıl",
+    "Görüşmeler: uygulayıcılar ve onların “doğal düşmanları”",
+    "Satış el kitapları incelendi",
+    "Katılımcı gözlem: kimliğini gizleyip grubun içine girmek",
+    "Satış stajyeri olarak eğitim aldı"
+   ]
+  },
+  {
+   "baslik": "Altı temel ilke ve dışarıda bırakılan çıkar kuralı",
+   "metin": "Üç yıllık gözlemden çıkan en öğretici sonuç şu: Binlerce farklı taktik var ama çoğu altı temel kategoriye giriyor. Her kategoriyi, taktiğe gücünü veren temel bir psikolojik ilke yönetiyor: tutarlılık, karşılıklılık, sosyal kanıt, otorite, sevme (beğeni) ve kıtlık. Kitap her ilkeye bir bölüm ayırıyor; ilkenin toplumdaki işlevini ve bir profesyonelin onu satın alma, bağış, oy ya da onay talebine nasıl yedirdiğini anlatıyor. Yazar “en çoğunu en ucuza almak isteriz” diyen maddi çıkar kuralını bilerek ayrı bir ilke yapmıyor. Bunun nedeni kuralı önemsiz bulması değil; tam tersine, “size iyi bir fiyat veririm” yaklaşımını sık sık gözlemiş. Onu zaten herkesin bildiği, söylemeye gerek olmayan temel bir güdü olarak görüyor.",
+   "noktalar": [
+    "Altı ilke: tutarlılık, karşılıklılık, sosyal kanıt, otorite, sevme, kıtlık",
+    "Binlerce taktik bu altı kategoriye toplanır",
+    "Her ilkeye bir bölüm ayrılmıştır",
+    "Maddi çıkar kuralı önemli ama “apaçık” olduğu için ayrı işlenmez"
+   ]
+  },
+  {
+   "baslik": "Düşünmeden itaat ve Okur Raporları (Reader's Report)",
+   "metin": "Kitap her ilkeyi, insanlarda kendine özgü bir otomatik, düşüncesiz itaat yaratma gücü açısından inceliyor: önce düşünmeden “evet” deme isteği. Yazara göre modern hayatın giderek hızlanan temposu ve bilgi bombardımanı bu tür düşüncesiz itaati gelecekte daha da yaygınlaştıracak; bu yüzden otomatik etkinin nasıl ve neden işlediğini anlamak toplum için giderek önemleşiyor. Gözden geçirilmiş baskıda iki yenilik var: alan ilerlediği için malzeme güncellenmiş ve okurların mektuplarından doğan yeni bir bölüm eklenmiş. Her bölümün sonundaki “Okur Raporları”, kitabı okuyup bir ilkenin kendi üzerinde (ya da kendi lehine) nasıl işlediğini fark eden kişilerin yazdığı gerçek olaylar. Bu raporlar etkinin gündelik hayatta ne kadar kolay ve sık işlediğini gösteriyor.",
+   "noktalar": [
+    "Odak: düşünmeden “evet” deme eğilimi",
+    "Hızlanan hayat ve bilgi yükü bu eğilimi artırır",
+    "Yeni baskıda malzeme güncellendi",
+    "Okur Raporları: ilkeyi kendi hayatında fark edenlerin anlattıkları"
+   ]
+  },
+  {
+   "baslik": "Turkuaz takılar: yanlış okunan bir not",
+   "metin": "Bölüm 1, Arizona'da Kızılderili takıları satan bir dükkân açan bir arkadaşın telefonuyla başlıyor. Turizm sezonunun zirvesi, dükkân kalabalık, turkuaz takılar fiyatına göre kaliteli; ama bir türlü satılmıyor. Arkadaşı takıları daha merkezi bir vitrine taşıyor, satış ekibine “bastırın” diyor; sonuç yok. Bir alım gezisine çıkmadan önceki gece baş satış elemanına aceleyle bir not bırakıyor: “Bu vitrindeki her şey, fiyat × ½”; amacı zararına da olsa bu parçalardan kurtulmak. Döndüğünde her şeyin satıldığını görüyor ama asıl şok başka: Eleman ½ işaretini “2” diye okumuş ve bütün parti iki katı fiyata tükenmiş.",
+   "noktalar": [
+    "Takılar kaliteliydi ama satılmıyordu",
+    "Vitrin değiştirmek ve satışa bastırmak işe yaramadı",
+    "Not “yarı fiyat” diyordu, “iki kat” okundu",
+    "Fiyat ikiye katlanınca hepsi satıldı"
+   ]
+  },
+  {
+   "baslik": "Hindi anne ve doldurulmuş kokarca (polecat)",
+   "metin": "Yazar bu olayı açıklamak için etolojiden, yani hayvanları doğal ortamlarında inceleyen bilimden bir hikâye anlatıyor. Hindi anneler sevgi dolu, dikkatli ve koruyucu annelerdir; ama bu anneliğin neredeyse tamamı tek bir şeyle tetiklenir: civcivlerin “cik-cik” sesi. Koku, dokunuş ya da görünüş çok az rol oynar. Civciv bu sesi çıkarırsa anne onu kollar; çıkarmazsa görmezden gelir, hatta bazen öldürür. Hayvan davranışçısı M. W. Fox'un aktardığı deneyde, ipe bağlanıp anneye doğru çekilen doldurulmuş bir kokarca öfkeli bir saldırıyla karşılanıyor. Aynı kokarcanın içine civciv sesini çalan küçük bir kayıt cihazı konunca anne doğal düşmanını kabul edip kanatlarının altına alıyor; cihaz kapanınca saldırı yeniden başlıyor.",
+   "noktalar": [
+    "Annelik davranışını neredeyse tek başına “cik-cik” sesi tetikler",
+    "Ses yoksa anne kendi civcivini bile reddedebilir",
+    "Doldurulmuş kokarca normalde saldırıya uğrar",
+    "İçinden civciv sesi gelince kanat altına alınır",
+    "Deneyi aktaran: M. W. Fox"
+   ]
+  },
+  {
+   "baslik": "Sabit eylem kalıpları (fixed-action patterns) ve tetikleyici özellik (trigger feature)",
+   "metin": "Etologlar bu tür körü körüne, mekanik davranış kalıplarını pek çok türde gözlemiş ve bunlara sabit eylem kalıpları demiş. Bunlar bütün bir kur ya da çiftleşme ritüeli kadar karmaşık olabilir; ama her seferinde neredeyse aynı biçimde ve aynı sırayla gerçekleşir. Sanki hayvanın içinde kayıtlı bantlar vardır: Durum kur yapmayı gerektirince kur bandı, annelik gerektirince annelik bandı çalar. Yazar bunu “tık” diye açılan ve “vızz” diye akan bir bant olarak özetliyor: tık-vızz (click, whirr). İşin ilginç yanı bandı başlatan şey: Rakip erkeğin bütünü değil, tek bir küçük özelliği, yani tetikleyici özellik. Erkek kızılgerdan, bölgesine konan bir tutam kırmızı göğüs tüyüne saldırırken kırmızı göğsü olmayan kusursuz bir kızılgerdan maketini neredeyse görmezden geliyor; mavigerdan kuşunda tetikleyici, belirli bir mavi tonundaki göğüs tüyleri.",
+   "noktalar": [
+    "Sabit eylem kalıbı: her seferinde aynı sırayla akan davranış dizisi",
+    "Benzetme: içimizde kayıtlı bantlar",
+    "“Tık” bandı başlatır, “vızz” davranışı akıtır",
+    "Tetikleyici özellik: bütünün tek küçük parçası",
+    "Kızılgerdan kırmızı tüye, mavigerdan mavi tona tepki verir"
+   ]
+  },
+  {
+   "baslik": "Bu kalıplar çoğu zaman işe yarar — ve bizde de var",
+   "metin": "Hayvanların bu kadar kolay kandırılmasına gülmeden önce yazar iki şeyi hatırlatıyor. Birincisi, bu otomatik kalıplar çoğu zaman çok iyi çalışır. “Cik-cik” sesini yalnızca sağlıklı, normal civcivler çıkardığı için, tek bu sese tepki veren bir hindi anne neredeyse her zaman doğru davranır. Onun tepkisini gülünç gösteren, ancak bilim insanı gibi bir hilekârdır. İkincisi, bizim de önceden programlanmış bantlarımız var. Bu bantlar genellikle işimize yarar; ama onları başlatan tetikleyiciler, bizi bantları yanlış zamanda çalmaya kandırmak için kullanılabilir. Kitabın geri kalanı bu insan bantlarının nasıl tetiklendiğini anlatıyor.",
+   "noktalar": [
+    "Otomatik kalıplar çoğu durumda doğru sonuç verir",
+    "Yanıltmak için bir “hilekâr” gerekir",
+    "İnsanlarda da önceden programlanmış bantlar vardır",
+    "Tetikleyiciler bizi yanlış zamanda harekete geçirmek için kullanılabilir"
+   ]
+  },
+  {
+   "baslik": "Langer'ın fotokopi deneyi: “çünkü” kelimesinin gücü",
+   "metin": "Harvardlı sosyal psikolog Ellen Langer, birinden iyilik isterken gerekçe vermenin işe yaradığını kütüphanedeki fotokopi kuyruğunda gösteriyor. “Pardon, beş sayfam var. Acelem olduğu için fotokopiyi kullanabilir miyim?” dendiğinde insanların yüzde 94'ü onu öne geçiriyor. Sadece “Pardon, beş sayfam var. Fotokopiyi kullanabilir miyim?” dendiğinde bu oran yüzde 60'a düşüyor. Asıl şaşırtıcı olan üçüncü versiyon: “Fotokopi çekmem gerektiği için kullanabilir miyim?” Burada hiçbir yeni bilgi ya da gerçek gerekçe yok, ama yine de yüzde 93 kabul ediyor. Fark yaratan, gerekçenin içeriği değil “çünkü” kelimesinin kendisi; tıpkı kokarcanın içinden gelen “cik-cik” gibi. Yazar, Langer'ın başka bulgularının insan davranışının her zaman böyle mekanik olmadığını da gösterdiğini not ediyor; şaşırtıcı olan, ne kadar sık mekanik olduğu.",
+   "noktalar": [
+    "Gerekçeli rica (“acelem var”): yüzde 94",
+    "Gerekçesiz rica: yüzde 60",
+    "Boş gerekçe (“fotokopi çekmem gerek”): yüzde 93",
+    "Tetikleyici: “çünkü” kelimesi",
+    "Her davranış mekanik değil ama şaşırtıcı sıklıkta öyle"
+   ]
+  },
+  {
+   "baslik": "“Pahalı = iyi” klişesi ve olasılıklara oynamak",
+   "metin": "Turkuaz takılara dönersek: Müşteriler, turkuaz hakkında pek bir şey bilmeyen varlıklı turistlerdi ve alışverişte bir klişeye yaslanıyorlardı: “pahalı = iyi”. Takılarda fiyattan başka hiçbir şey değişmemişti, ama fiyat kalitenin tetikleyici özelliği hâline gelmişti. Yazar bu turistleri suçlamak yerine daha anlayışlı bir bakış öneriyor: “Ne verirsen onu alırsın” kuralıyla büyümüşler ve bu kural hayatlarında defalarca doğrulanmış. Normalde fiyat değerle birlikte yükseldiği için bu klişe onlara hep iyi hizmet etmiş. Turkuazın değerini gösteren her işareti tek tek öğrenmek yerine, genellikle kaliteyle bağlantılı olan tek bir işarete bahis oynuyorlardı. Bu kez yanlış bir okuma yüzünden kaybettiler; ama hayatlarının tamamı düşünüldüğünde bu kestirme bahis belki de en akılcı yaklaşım.",
+   "noktalar": [
+    "Müşteriler turkuaz konusunda bilgisiz turistlerdi",
+    "Kural: “ne verirsen onu alırsın” → “pahalı = iyi”",
+    "Fiyat, kalitenin tetikleyici özelliği oldu",
+    "Tek işarete bahis oynamak uzun vadede akılcı olabilir",
+    "Kestirme bazen yanılır"
+   ]
+  },
+  {
+   "baslik": "Kestirmeler neden zorunlu: Whitehead ve hatalı kuponlar",
+   "metin": "Yazara göre otomatik, kalıplaşmış davranış çoğu durumda en verimli davranış biçimi, bazen de düpedüz bir zorunluluk. Gezegenin gördüğü en hızlı ve karmaşık uyaran ortamında yaşıyoruz; bir günde karşılaştığımız her kişiyi ve durumu bütün yönleriyle çözümleyecek zamanımız, enerjimiz ve kapasitemiz yok. Bu yüzden birkaç temel özelliğe bakıp sınıflandıran pratik kurallarımıza güveniyoruz. Bu kurallar her zaman doğru çalışmaz ama başka seçeneğimiz de yok; onlarsız, harekete geçme zamanı akıp giderken donakalırdık. Filozof Alfred North Whitehead'in sözüyle uygarlık, düşünmeden yapabildiğimiz işlemlerin sayısını artırarak ilerler. İndirim kuponu bunun örneği: Bir lastik şirketinin baskı hatası yüzünden hiçbir indirim sunmayan kuponları, gerçek indirim sunan kuponlar kadar müşteri getirdi. Kuponlardan hem para hem de düşünme zahmetinden tasarruf etmeyi bekliyoruz. Ne var ki bu kalıplar, nasıl işlediklerini bilen herkese karşı bizi korkunç derecede savunmasız bırakıyor.",
+   "noktalar": [
+    "Karmaşık dünyada kestirmeler zorunludur",
+    "Kestirmeler kusurludur ama alternatif donup kalmaktır",
+    "Whitehead: uygarlık düşünmeden yapılan işlemleri artırarak ilerler",
+    "İndirimsiz hatalı kuponlar, gerçekleri kadar müşteri getirdi",
+    "Otomatik kalıplar bizi bilen kişilere karşı savunmasız bırakır"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir ricaya “evet” demeden önce kendine sor: Beni ikna eden gerçek bir gerekçe mi, yoksa sadece “çünkü” gibi bir tetikleyici mi?",
+  "Birisi “… olduğu için” diye başlayan bir cümleyle bir şey istediğinde, “olduğu için”den sonra gelen kısmın yeni bir bilgi içerip içermediğine bak.",
+  "Kendi ricalarında kısa ve dürüst bir gerekçe ver; insanlar yaptıklarına gerekçe bulmayı sever. Ama sahte gerekçe uydurma.",
+  "Bilmediğin bir üründe fiyatı kalitenin tek işareti sayma; mümkünse ikinci bir bağımsız işarete (garanti, uzman görüşü, malzeme) bak.",
+  "Kestirmelerden utanma; çoğu zaman işe yararlar. Önemli kararlarda ise bir an durup “bantım mı çalıyor?” diye fark etmeyi alışkanlık edin.",
+  "İndirim kuponu, “özel fiyat” ya da “fırsat” etiketi gördüğünde gerçek tasarrufu kendin hesapla; etiket kendi başına indirim değildir.",
+  "Yorgun, aceleci ya da bilgi bombardımanı altındayken büyük karar verme; otomatik tepkiler en çok bu anlarda devreye girer.",
+  "Satıcının mesleki başarısı tesadüf değildir; işe yaramayan taktikler elenmiştir. Karşındaki profesyonelin elinde test edilmiş araçlar olduğunu bil.",
+  "Bir taktiğin seni neden etkilediğini anlamak için kendine “altı ilkeden hangisi burada?” diye sor: tutarlılık, karşılıklılık, sosyal kanıt, otorite, sevme, kıtlık.",
+  "Kendi hayatında bir ilkenin sana işlediği anları not et; Cialdini'nin okur raporları gibi kendi “rapor defterini” tutmak fark etme becerini güçlendirir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir toplantı salonunda projektörün başında sıra var. Sen hazırlıksızsın ve öne geçmek istiyorsun.",
+   "soru": "Langer'ın bulgusunu dürüstçe kullanmanın en iyi yolu hangisi?",
+   "secenekler": [
+    "Hiç açıklama yapmadan sessizce kuyruğun önüne geçmek",
+    "Acil bir neden uydurup herkesin önce sana yol vermesini istemek",
+    "Gerçek nedenini kısaca söyleyip izin isteyerek rica etmek",
+    "Kimseye sormadan cihazı kullanıp sonradan özür dilemek"
+   ],
+   "aciklama": "İnsanlar gerekçeli ricalara daha çok “evet” der. Etik olan, gerçek gerekçeyi söylemek; sahte gerekçe uydurmak tetikleyiciyi istismar etmektir."
+  },
+  {
+   "durum": "Bir sokak satıcısı sana bir halı gösteriyor ve “Bu çok pahalı bir halı, demek ki en iyisi” diyor. Halılar hakkında hiçbir şey bilmiyorsun.",
+   "soru": "Kendini “pahalı = iyi” tuzağından korumak için ne yaparsın?",
+   "secenekler": [
+    "Fiyat yüksek olduğu için kaliteli olduğunu kabul edip hemen satın almak",
+    "Fiyattan bağımsız kalite işaretlerini araştırıp sonra karar vermek",
+    "Satıcıyı kırmamak için pazarlık etmeden hemen ödeme yapmak",
+    "Pahalıysa iyidir diyerek en yüksek fiyatlı olanı seçmek"
+   ],
+   "aciklama": "Kitaptaki turistler fiyatı kalitenin tek işareti saydı. Bilgin azsa fiyattan bağımsız ikinci bir işarete bakmak bu kestirmenin seni yanıltmasını önler."
+  },
+  {
+   "durum": "Elektronik mağazasında bir cihazın üzerinde kocaman bir “İNDİRİM KUPONU GEÇERLİ” etiketi var. Kasa sırası uzun ve acelen var.",
+   "soru": "Hatalı lastik kuponu örneğinden çıkan ders burada nasıl uygulanır?",
+   "secenekler": [
+    "Kuponu görünce indirimin kesin olduğuna güvenip almak",
+    "Etiket büyükse indirim de büyüktür diye düşünmek",
+    "Kalabalık aldığına göre fırsat gerçektir diyerek almak",
+    "Kuponlu ve kuponsuz fiyatı kıyaslayıp farkı görmek"
+   ],
+   "aciklama": "Kitapta hiç indirim sunmayan hatalı kuponlar, gerçek kuponlar kadar müşteri çekti. Kuponun indirim yapacağı varsayımını kontrol etmek gerekir."
+  },
+  {
+   "durum": "Bir iş arkadaşın, yöneticiden bir gün izin isterken nasıl konuşması gerektiğini soruyor.",
+   "soru": "Kitaba göre hangi tavsiye ricanın kabul edilme şansını en çok artırır?",
+   "secenekler": [
+    "Ricasını kısa bir gerçek gerekçeyle birlikte dile getirmesi",
+    "Gerekçe vermeden sadece izin istediğini söylemesi",
+    "Yöneticiye yalnızca e-posta atıp cevabı beklemesi",
+    "Başkalarının da izin aldığını söyleyerek yöneticiye baskı yapması"
+   ],
+   "aciklama": "Langer'ın deneyinde gerekçeli rica (yüzde 94) gerekçesizden (yüzde 60) çok daha etkili oldu. Dürüst bir gerekçe hem etkili hem saygılıdır."
+  },
+  {
+   "durum": "Akşam yorgun argın eve döndün; telefonda bir satış temsilcisi “Sadece bugüne özel” bir paket öneriyor ve hızlı karar vermeni istiyor.",
+   "soru": "Bölüm 1'in otomatik davranış hakkındaki uyarısına göre en akıllıca tepki hangisi?",
+   "secenekler": [
+    "Yorgun olsan da fırsat kaçmasın diye hemen kabul etmek",
+    "Temsilci ısrar ettiği için teklifin iyi olduğuna inanmak",
+    "Kararı dinlenmiş ve bilgili olacağın sakin bir ana ertelemek",
+    "Konuşmayı uzatmamak için ilk sunulan paketi onaylamak"
+   ],
+   "aciklama": "Yazara göre hız ve bilgi yükü düşüncesiz itaati artırır. Önemli kararları otomatik moddan çıkabileceğin bir ana bırakmak en güvenli yoldur."
+  },
+  {
+   "durum": "Bir arkadaşın, sana sürekli bir şeyler satmaya çalışan tanıdıklarına neden hep “evet” dediğini anlamıyor ve kendini aptal hissediyor.",
+   "soru": "Cialdini'nin turistlere bakışından hareketle ona ne söylemek en yerinde olur?",
+   "secenekler": [
+    "“Senin karakterin zayıf, bunu artık kabul etmen gerekiyor.”",
+    "“Kestirmeler genelde işe yarar; tetiklendiğin anı fark et.”",
+    "“Artık hiç kimseye güvenme, herkes seni kandırmaya çalışıyor.”",
+    "“Kimseyle konuşmazsan bu sorun kendiliğinden çözülür.”"
+   ],
+   "aciklama": "Yazar turistleri suçlamak yerine kestirmelerin uzun vadede akılcı olduğunu vurgular. Çözüm, toptan güvensizlik değil, tetiklenme anlarını fark etmektir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cialdini kendini kitabın başında nasıl tanımlıyor?",
+   "secenekler": [
+    "Satıcılara kolay kanan bir “enayi” olarak",
+    "İkna sanatında doğuştan çok usta biri olarak",
+    "Satış ekiplerini yöneten bir müdür olarak",
+    "Reklam ajansı kuran bir girişimci olarak"
+   ],
+   "aciklama": "Yazar hayatı boyunca satıcıların ve bağış toplayıcıların kolay hedefi olduğunu, kendini bir “patsy” saydığını söyler."
+  },
+  {
+   "soru": "Yazar, laboratuvar deneylerinin neden yetmediğini düşündü?",
+   "secenekler": [
+    "Deneyler etik kurul tarafından durdurulduğu için",
+    "Öğrenciler deney sonuçlarını bilerek bozduğu için",
+    "İlkelerin gerçek dünyadaki önemini tam göstermediği için",
+    "Laboratuvar araştırmaları çok pahalıya mal olduğu için"
+   ],
+   "aciklama": "Deneyler gerekliydi ama ilkelerin kampüs dışındaki hayatta ne kadar önemli olduğunu ölçmeye yetmiyordu."
+  },
+  {
+   "soru": "Yazara göre itaat profesyonelleri neyin işe yaradığını neden çok iyi bilir?",
+   "secenekler": [
+    "Hepsi üniversitede psikoloji eğitimi aldığı için",
+    "İşe yaramayanı kullananlar meslekten elendiği için",
+    "Devlet onlara düzenli olarak özel eğitim verdiği için",
+    "Müşterileri onlara her şeyi açıkça anlattığı için"
+   ],
+   "aciklama": "“En uygun olanın hayatta kalması” kuralı işler: “evet” aldıramayan profesyonel düşer, aldıran kalır."
+  },
+  {
+   "soru": "Katılımcı gözlem (participant observation) nedir?",
+   "secenekler": [
+    "Araştırmacının yalnızca anket dağıtıp sonuçları sayması",
+    "Araştırmacının laboratuvarda gönüllüleri izlemesi",
+    "Araştırmacının gruptan yazılı rapor istemesi",
+    "Araştırmacının kimliğini gizleyip grubun üyesi olması"
+   ],
+   "aciklama": "Yazar kimliğini ve amacını gizleyerek satış stajyeri gibi örgütlere sızdı ve yöntemleri içeriden öğrendi."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi kitabın altı temel ilkesinden biri DEĞİLDİR?",
+   "secenekler": [
+    "Kıtlık ilkesi",
+    "Maddi çıkar ilkesi",
+    "Sosyal kanıt ilkesi",
+    "Otorite ilkesi"
+   ],
+   "aciklama": "Altı ilke tutarlılık, karşılıklılık, sosyal kanıt, otorite, sevme ve kıtlıktır. Maddi çıkar kuralı bilerek ayrı ele alınmamıştır."
+  },
+  {
+   "soru": "Yazar maddi çıkar kuralını neden ayrı bir ilke olarak işlemiyor?",
+   "secenekler": [
+    "Profesyonellerin bu kuralı hiç kullanmadığını gördüğü için",
+    "Kararlarda önemsiz bir etken olduğuna inandığı için",
+    "Söylemeye gerek olmayan apaçık bir güdü olduğu için",
+    "Bu konuda yeterli araştırma bulunmadığını düşündüğü için"
+   ],
+   "aciklama": "Yazar kuralın önemli olduğunu ve sık kullanıldığını kabul eder; ama onu “apaçık” bir temel güdü sayar."
+  },
+  {
+   "soru": "Turkuaz takılar neden sonunda tükendi?",
+   "secenekler": [
+    "Fiyatları yanlışlıkla ikiye katlandığı için",
+    "Dükkânda daha merkezi bir vitrine taşındıkları için",
+    "Satış ekibi müşterilere çok bastırdığı için",
+    "Yarı fiyatına indirimde satıldıkları için"
+   ],
+   "aciklama": "Eleman yarı fiyat notunu “2” diye okudu; takılar iki katı fiyata tükendi."
+  },
+  {
+   "soru": "Hindi annelerde annelik davranışını asıl tetikleyen nedir?",
+   "secenekler": [
+    "Civcivin kendine özgü kokusu",
+    "Civcivin “cik-cik” sesi",
+    "Civcivin tüylerinin rengi",
+    "Civcivin sıcak dokunuşu"
+   ],
+   "aciklama": "Koku, dokunuş ve görünüş küçük rol oynar; davranışı neredeyse tamamen “cik-cik” sesi başlatır."
+  },
+  {
+   "soru": "Fox'un aktardığı deneyde doldurulmuş kokarca ne zaman kanat altına alındı?",
+   "secenekler": [
+    "İp ile çok yavaş çekildiğinde",
+    "Üzerine civciv tüyleri yapıştırıldığında",
+    "Hindi annenin yuvasının yanına konduğunda",
+    "İçinden civciv sesi çalındığında"
+   ],
+   "aciklama": "Kayıt cihazı civciv sesini çalınca anne doğal düşmanını kabul etti; cihaz kapanınca yeniden saldırdı."
+  },
+  {
+   "soru": "Sabit eylem kalıplarının temel özelliği hangisidir?",
+   "secenekler": [
+    "Her seferinde farklı bir sırayla ortaya çıkmaları",
+    "Yalnızca memeli hayvanlarda ortaya çıkmaları",
+    "Her seferinde aynı biçimde ve sırayla akmaları",
+    "Hayvanın deneyimiyle sürekli değişmeleri"
+   ],
+   "aciklama": "Kalıbı oluşturan davranışlar neredeyse her seferinde aynı biçimde ve aynı sırayla akar; sanki kayıtlı bir bant gibidir."
+  },
+  {
+   "soru": "Erkek kızılgerdan kuşu deneyinde hangisine saldırdı?",
+   "secenekler": [
+    "Kırmızı göğsü olmayan kusursuz bir kızılgerdan maketine",
+    "Bölgesine konan bir tutam kırmızı göğüs tüyüne",
+    "Mavi göğüslü bir mavigerdan maketine",
+    "Bölgesine yaklaşan dişi bir kızılgerdana"
+   ],
+   "aciklama": "Tetikleyici özellik kırmızı göğüs tüyleriydi; tüysüz kusursuz maket neredeyse görmezden gelindi."
+  },
+  {
+   "soru": "Yazara göre hayvanların otomatik kalıpları hakkında akılda tutulması gereken ilk nokta nedir?",
+   "secenekler": [
+    "Bu kalıpların genellikle hatalı sonuç verdiği",
+    "Bu kalıpların yalnızca böceklerde bulunduğu",
+    "Bu kalıpların öğrenmeyle kolayca silindiği",
+    "Bu kalıpların çoğu durumda gayet iyi iş gördüğü"
+   ],
+   "aciklama": "“Cik-cik” sesini yalnızca sağlıklı civcivler çıkardığı için anne neredeyse her zaman doğru davranır; onu yanıltmak için bir hilekâr gerekir."
+  },
+  {
+   "soru": "Langer'ın deneyinde gerekçesiz rica (“Fotokopiyi kullanabilir miyim?”) yüzde kaç kabul gördü?",
+   "secenekler": [
+    "Yüzde 60",
+    "Yüzde 94",
+    "Yüzde 93",
+    "Yüzde 17"
+   ],
+   "aciklama": "Gerekçesiz rica yüzde 60, gerçek gerekçeli rica yüzde 94, boş gerekçeli rica yüzde 93 kabul gördü."
+  },
+  {
+   "soru": "“Fotokopi çekmem gerektiği için…” ricasının yüzde 93 kabul görmesi neyi gösterir?",
+   "secenekler": [
+    "Acil durumların her zaman öncelik kazandığını",
+    "Kütüphane kullanıcılarının çok yardımsever olduğunu",
+    "Asıl etkinin “çünkü” kelimesinden geldiğini",
+    "Beş sayfanın kısa bir iş olarak görüldüğünü"
+   ],
+   "aciklama": "Üçüncü rica yeni bir bilgi vermiyordu; yine de “çünkü” kelimesi otomatik itaati tetikledi: tık-vızz."
+  },
+  {
+   "soru": "Turistler turkuazın kalitesini anlamak için hangi kestirmeyi kullandı?",
+   "secenekler": [
+    "“Kalabalığın aldığı iyidir”",
+    "“Satıcı övüyorsa iyidir”",
+    "“Az bulunan iyidir”",
+    "“Pahalı olan iyidir”"
+   ],
+   "aciklama": "“Ne verirsen onu alırsın” kuralı zamanla “pahalı = iyi” klişesine dönüşmüştü; fiyat kalitenin tetikleyicisi oldu."
+  },
+  {
+   "soru": "Yazar, turistlerin kestirme bahsini uzun vadede nasıl değerlendiriyor?",
+   "secenekler": [
+    "Her durumda kaçınılması gereken bir hata olarak",
+    "Sadece zenginlerin yapabileceği bir lüks olarak",
+    "Belki de mümkün olan en akılcı yaklaşım olarak",
+    "Satıcıların uydurduğu bir efsane olarak"
+   ],
+   "aciklama": "Bu sefer kaybettiler; ama hayatlarının tamamında bu kestirmeye güvenmek belki de en akılcı yoldur."
+  },
+  {
+   "soru": "Hatalı lastik kuponu örneği neyi gösterir?",
+   "secenekler": [
+    "İndirimsiz kuponların da aynı ilgiyi gördüğünü",
+    "Müşterilerin kuponları dikkatle okuduğunu",
+    "Baskı hatalarının satışları her zaman düşürdüğünü",
+    "Kuponların yalnızca yaşlıları etkilediğini"
+   ],
+   "aciklama": "Hiç indirim sunmayan hatalı kuponlar, gerçek indirim sunanlar kadar tepki aldı; kuponlardan düşünme zahmetini de bizim yerimize üstlenmelerini bekleriz."
+  },
+  {
+   "soru": "Whitehead'in aktarılan sözüne göre uygarlık nasıl ilerler?",
+   "secenekler": [
+    "Her kararı uzun uzun ve tek tek tartarak",
+    "Düşünmeden yapılabilen işlemleri çoğaltarak",
+    "Bilgiyi az sayıda uzmana bırakarak",
+    "Geleneklerden tümüyle kopararak"
+   ],
+   "aciklama": "Whitehead'e göre uygarlık, düşünmeden yapabildiğimiz işlemlerin sayısını artırarak ilerler."
+  },
+  {
+   "soru": "Okur Raporları (Reader's Report) nedir?",
+   "secenekler": [
+    "Yazarın deney sonuçlarını özetleyen tablolar",
+    "Okurların ilkeyi kendi hayatında fark ettiği olaylar",
+    "Satış şirketlerinin gizli eğitim kılavuzlarından alıntılar",
+    "Her bölümün sonundaki çoktan seçmeli testler"
+   ],
+   "aciklama": "Gözden geçirilmiş baskıda eklenen bu kutular, okurların ilkeyi kendi üzerinde fark ettiği gerçek anlardır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Bölüm 1'in epigrafı",
+   "arka": "Einstein: “Her şey olabildiğince basit hâle getirilmeli, ama daha basit değil.”"
+  },
+  {
+   "on": "İtaat (compliance)",
+   "arka": "Bir kişinin başka birinin ricasına ya da talebine “evet” demesi; kitabın inceleme konusu."
+  },
+  {
+   "on": "Patsy (enayi)",
+   "arka": "Yazarın kendini tanımladığı söz: satıcılara ve bağış toplayıcılara kolay kanan biri."
+  },
+  {
+   "on": "İtaat profesyonelleri",
+   "arka": "Geçimini insanlara “evet” dedirterek sağlayanlar: satıcılar, bağış toplayıcılar, işe alımcılar, reklamcılar."
+  },
+  {
+   "on": "Katılımcı gözlem",
+   "arka": "Araştırmacının kimliğini ve amacını gizleyip incelediği grubun tam üyesi gibi davranması."
+  },
+  {
+   "on": "Yazarın saha araştırması ne kadar sürdü?",
+   "arka": "Yaklaşık üç yıl; deneylerle birlikte yürütüldü."
+  },
+  {
+   "on": "Altı ilke",
+   "arka": "Tutarlılık, karşılıklılık, sosyal kanıt, otorite, sevme (beğeni), kıtlık."
+  },
+  {
+   "on": "Maddi çıkar kuralı neden ayrı bölüm değil?",
+   "arka": "Önemli ve sık kullanılıyor ama “söylemeye gerek olmayan” temel bir güdü olarak görülüyor."
+  },
+  {
+   "on": "Turkuaz takı olayı",
+   "arka": "“Fiyat × ½” notu “2” diye okundu; takılar iki katı fiyata tükendi."
+  },
+  {
+   "on": "Etoloji",
+   "arka": "Hayvanları doğal ortamlarında inceleyen bilim dalı."
+  },
+  {
+   "on": "Hindi anneyi harekete geçiren tetikleyici",
+   "arka": "Civcivlerin “cik-cik” sesi; sesi çıkaran doldurulmuş kokarca bile kanat altına alınır."
+  },
+  {
+   "on": "Sabit eylem kalıbı (fixed-action pattern)",
+   "arka": "Her seferinde aynı biçimde ve aynı sırayla akan, kayıtlı bant gibi davranış dizisi."
+  },
+  {
+   "on": "Tetikleyici özellik (trigger feature)",
+   "arka": "Bütünün tek küçük parçası olup otomatik davranış bandını başlatan işaret (ör. kırmızı göğüs tüyü)."
+  },
+  {
+   "on": "Tık-vızz (click, whirr)",
+   "arka": "Tetikleyiciyle bant “tık” diye açılır, davranış dizisi “vızz” diye akar: düşünmeden tepki."
+  },
+  {
+   "on": "Mavigerdan (bluethroat) deneyi",
+   "arka": "Bölge savunmasını belirli bir mavi tondaki göğüs tüyleri tetikler."
+  },
+  {
+   "on": "Langer deneyi: üç rica ve sonuçları",
+   "arka": "Gerçek gerekçe yüzde 94, gerekçesiz yüzde 60, boş gerekçe (“fotokopi çekmem gerek”) yüzde 93."
+  },
+  {
+   "on": "“Pahalı = iyi” klişesi",
+   "arka": "“Ne verirsen onu alırsın” kuralından türeyen, fiyatı kalitenin işareti sayan kestirme."
+  },
+  {
+   "on": "Olasılıklara oynamak",
+   "arka": "Kaliteyi gösteren her işareti öğrenmek yerine genellikle doğru çıkan tek işarete güvenmek."
+  },
+  {
+   "on": "Whitehead'in sözü",
+   "arka": "Uygarlık, düşünmeden yapabildiğimiz işlemlerin sayısını artırarak ilerler."
+  },
+  {
+   "on": "Hatalı lastik kuponları",
+   "arka": "Baskı hatası yüzünden indirim sunmayan kuponlar, gerçek kuponlar kadar müşteri getirdi."
+  },
+  {
+   "on": "Kestirmelerin bedeli",
+   "arka": "Nasıl işlediklerini bilen herkese karşı bizi korkunç derecede savunmasız bırakırlar."
+  }
+ ],
+ "gorsel_sorular": []
+}

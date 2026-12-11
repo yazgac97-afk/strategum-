@@ -1,0 +1,582 @@
+{
+ "id": "dk71",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Rare Events",
+ "alt": "Why we either exaggerate small probabilities or forget them entirely",
+ "ozet": "Kahneman explains when rare events are ignored and when they are overweighted. Vividness, focused attention, the way a risk is described (as a percentage or as “how many out of how many”), and whether we have experienced the event before determine its decision weight. The chapter moves through examples from terrorism and lotteries to basketball bets, and from vaccine risks to the courtroom.",
+ "dersler": [
+  {
+   "baslik": "Buses in Israel and the availability cascade",
+   "metin": "Between December 2001 and September 2004 there were 23 suicide bombings on buses in Israel, causing a total of 236 deaths; during the same period about 1.3 million people rode buses every day. For any single traveler the risk was tiny, but the public avoided buses and, while riding, scanned their neighbors for packages and bulky clothes. Kahneman, driving around in a rented car, was ashamed to notice that he too disliked stopping next to a bus at a red light and drove away more quickly than usual when the light changed. In fact, he was more likely to be hurt in a driving accident than by stopping next to a bus. What drove him was not a survival calculation but the experience of the moment: the bus made him think of bombs, and he wanted to think of something else. According to the author, this is why terrorism is so effective: a vivid image of death, constantly fed by the media and by conversation, becomes associated with a specific situation (the sight of a bus) and starts an availability cascade.",
+   "noktalar": [
+    "23 bombings, 236 deaths, ~1.3 million riders a day: the individual risk was tiny",
+    "The avoidance was not rational; it was an escape from an unpleasant thought",
+    "Emotional arousal is associative, automatic and uncontrolled",
+    "System 2 “knows” the probability is low, but System 1 cannot be turned off"
+   ]
+  },
+  {
+   "baslik": "Possibility, not probability: terrorism and lotteries",
+   "metin": "Emotion is not only disproportionate to probability; it is also insensitive to the exact level of probability. Kahneman asks: if one city is told that two bombers are ready to strike and another is told there is a single bomber, do the residents of the second city feel much safer because their risk is lower by half? The psychology of high-prize lotteries is similar to that of terrorism: the dream of the big prize is shared at work and at home, and buying a ticket is immediately rewarded with pleasant fantasies, just as avoiding a bus immediately brought relief from fear. In both cases the actual probability is inconsequential; only possibility matters. The original formulation of prospect theory said that “highly unlikely events are either ignored or overweighted,” but did not specify when one or the other occurs. The author’s current view is that emotion and vividness explain this excessive response by influencing fluency, availability and judgments of probability.",
+   "noktalar": [
+    "Emotion is insensitive to the level of probability: 1 bomber or 2, almost the same fear",
+    "Lotteries and terrorism, the same mechanism: an immediate reward or relief",
+    "Prospect theory: a rare event is either ignored or overweighted",
+    "Vividness + emotion → fluency → availability → judgment of probability"
+   ]
+  },
+  {
+   "baslik": "Overestimation and overweighting",
+   "metin": "Consider two questions: what is the probability that the next president of the United States will be a third-party candidate, and how much would you pay for a bet that pays $1,000 if that happens? The first is a judgment of probability, the second a decision weight. Kahneman’s oversimplified answer: people overestimate the probabilities of unlikely events and overweight them in their decisions. The two phenomena are different but are fed by the same mechanisms: focused attention, confirmation bias and cognitive ease. A specific description triggers System 1’s associative machinery; the mind selectively retrieves evidence that would make the statement true, and the judgment is determined by the fluency of the plausible scenario that comes to mind (this is not an exercise in fantasy; a realistic scenario is sought). If the target event is very likely, the mind focuses on its alternative: asked “What is the probability that a baby born in your local hospital will be released within three days?”, you think about the problems that could keep the baby from going home. Our mind spontaneously turns to whatever is odd and unusual; once you realize that in the US babies are normally released within two or three days (not every country has the same standard), attention turns to the abnormal alternative. Availability comes into play, and because you are in confirmatory mode, you most likely overestimate the frequency of problems.",
+   "noktalar": [
+    "Overestimation: judging the probability too high; overweighting: giving it too much importance in a decision",
+    "Shared mechanisms: focused attention, confirmation bias, cognitive ease",
+    "If the target event is very likely, the focus shifts to the alternative (the odd one)",
+    "The baby example: the problem scenarios generated inflate the frequency"
+   ]
+  },
+  {
+   "baslik": "Craig Fox’s NBA experiment: 240% probabilities and $287 bets",
+   "metin": "The probability of a rare event is most likely to be overestimated when its alternative is not fully specified. Craig Fox, a student of Amos, asked basketball fans to estimate separately the probability that each of the eight teams in the playoffs would win the championship. A fan thinking about the Chicago Bulls constructs a victory for the Bulls in his mind; “one of the other seven teams” is diffuse and less evocative; when the Lakers’ turn comes, the same selective activation works in favor of the Lakers. The result: the probabilities for the eight teams added up to 240%, when they should have added up to 100%. When asked whether the champion would come from the Eastern or the Western conference, the focal event and its alternative were equally specific, and the total came to 100%. Fox also asked for the cash equivalent of a bet paying $160 for each team: the eight bets added up to $287, so an average participant who took all of them would be guaranteed to lose $127. The fans both overestimated the probabilities and were too eager to bet. Kahneman connects this to the planning fallacy: success is concrete and easy to imagine, whereas failure is diffuse because it can come about in countless ways; entrepreneurs and investors both overestimate their chances and overweight these estimates.",
+   "noktalar": [
+    "If the alternative is diffuse, the focal event is overestimated",
+    "The eight teams’ probabilities added up to 240%; in the East/West question, 100%",
+    "Payoff $160, sum of cash equivalents $287, guaranteed loss $127",
+    "Success is single and concrete, failure diffuse: the source of the planning fallacy"
+   ]
+  },
+  {
+   "baslik": "Vivid outcomes: money, kisses and electric shocks",
+   "metin": "In utility theory, the decision weight equals the probability: a 90% chance has a weight of exactly 90, nine times that of a 10% chance. In prospect theory, changes in probability have less effect on weights; in an experiment mentioned earlier, the decision weight for 90% was 71.2 and for 10% was 18.6. The ratio of the probabilities was 9.0, but the ratio of the weights only 3.83. Both theories predict that the weight depends only on probability, and that it makes no difference whether the outcome is $100, a dozen roses or an electric shock; this prediction turned out to be wrong. According to an article by psychologists at the University of Chicago titled “Money, Kisses, and Electric Shocks,” when the outcome was emotional (meeting and kissing your favorite movie star, a painful but not dangerous shock), the valuation of gambles was much less sensitive to probability. Physiological measures such as heart rate had also shown that the fear of a shock was essentially uncorrelated with the probability of the shock; the mere possibility of a shock triggered a full-blown fear response. The Chicago team explained this by proposing that “affect-laden imagery” overwhelmed the response to probability.",
+   "noktalar": [
+    "Utility theory: decision weight = probability",
+    "Prospect theory: 90% → 71.2; 10% → 18.6 (ratio 3.83)",
+    "With emotional outcomes, sensitivity to probability is much lower",
+    "The fear of a shock is essentially unrelated to its probability"
+   ]
+  },
+  {
+   "baslik": "The Princeton objection: emotion is not the problem; money is the exception",
+   "metin": "Ten years later a team from Princeton challenged this conclusion: the low sensitivity to probability observed for emotional outcomes is normal, and the exception is money gambles, because they have a definite expected value. Comparing “84% chance to win $59” with “84% chance to receive one dozen red roses in a glass vase,” the first question is much easier: without computing, you sense that its value is close to $50 (in fact $49.56), and this rough estimate serves as an anchor; no such anchor exists for the roses. When gambles with a 21% chance were also asked about, the difference between high and low probability was much more pronounced for money than for roses. To show that emotion is not the cause, the team compared what people would pay to avoid gambles with a 21% or 84% chance of spending a weekend painting someone’s three-bedroom apartment, or of cleaning three stalls in a dormitory bathroom after a weekend of use. Although the second is far more emotional, the decision weights did not differ. In one experiment the price of the roses was also given (“Value $59”), yet the evaluations remained insensitive to probability.",
+   "noktalar": [
+    "In a money gamble, the expected value provides an anchor (84% × $59 = $49.56)",
+    "With concrete prizes such as roses there is no anchor; sensitivity to probability is low",
+    "Painting vs. cleaning toilets: the intensity of emotion did not change the weights",
+    "Even adding price information did not restore sensitivity"
+   ]
+  },
+  {
+   "baslik": "The rich-representation hypothesis: the blue cardboard envelope",
+   "metin": "Kahneman’s interpretation: a rich and vivid representation of the outcome, whether or not it is emotional, reduces the role of probability in the evaluation of an uncertain prospect. From this the author derives a prediction in which he has reasonably high confidence: adding irrelevant but vivid details to a monetary outcome also disrupts calculation. Comparing a “21% (or 84%) chance to receive $59 next Monday” with a “21% (or 84%) chance to receive a large blue cardboard envelope containing $59 next Monday morning,” sensitivity to probability is expected to be lower in the second. This is because the blue envelope creates a richer and more fluent image than an abstract sum of money; the image stays in your mind even if you know its probability is low. Cognitive ease also feeds the certainty effect: the possibility that a vivid event will not occur is also represented vividly, and overweighted. When an enhanced possibility effect combines with an enhanced certainty effect, there is little room left for decision weights to change between 21% and 84%.",
+   "noktalar": [
+    "A vivid representation reduces the role of probability, even if not emotional",
+    "The blue envelope: an irrelevant vivid detail disrupts calculation",
+    "The possibility effect and the certainty effect are both enhanced",
+    "Result: the weight changes little between 21% and 84%"
+   ]
+  },
+  {
+   "baslik": "Vivid probabilities: two urns and denominator neglect",
+   "metin": "In a well-known experiment, drawing a red marble wins a prize, and participants choose one of two urns: urn A contains 10 marbles, 1 of them red; urn B contains 100 marbles, 8 of them red. The chance of winning is 10% in A and 8% in B; yet about 30–40% of students choose urn B, the one with more winning marbles rather than the better chance. Seymour Epstein attributes this to the superficial processing of System 1, which he calls the experiential system. Following Paul Slovic, Kahneman calls this bias denominator neglect: when attention is drawn to the winning marbles, the nonwinning ones are not assessed with the same care. The author describes seeing a single red marble on a vague white background in the small urn and eight red marbles in the large one, which gives a more hopeful feeling. The same holds for the certainty effect: with a 90% chance of winning, the losing marbles look more salient when they are 10 out of 100 than when they are 1 out of 10.",
+   "noktalar": [
+    "A: 1/10 (10%), B: 8/100 (8%)",
+    "30–40% of students choose the worse urn (B)",
+    "Denominator neglect: we see the numerator but do not weigh the denominator with the same care",
+    "The vividness of the winning marbles enlarges the possibility effect"
+   ]
+  },
+  {
+   "baslik": "Frequency format: “1 of 100,000 children” versus “0.001%”",
+   "metin": "Denominator neglect explains why different ways of communicating a risk have such different effects. The sentence “a vaccine that protects children from a fatal disease carries a 0.001% risk of permanent disability” makes the risk seem small. When the same risk is stated as “One of 100,000 vaccinated children will be permanently disabled,” the image of a single disabled child appears in the mind, and the 999,999 safely vaccinated children fade into the background. Low-probability events are weighted much more heavily when described as relative frequencies (“how many out of how many”) than in the abstract language of “chances, risk, probability”; System 1 deals much better with individuals than with categories. In one study, “a disease that kills 1,286 people out of every 10,000” was judged more dangerous than “a disease that kills 24.14% of the population,” although the former is only half as large as the latter. “1,286 out of every 10,000” was even judged more dangerous than “24.4 out of 100.” The effect would shrink if a direct comparison were requested, but life is usually a between-subjects experiment: you see only one formulation at a time.",
+   "noktalar": [
+    "0.001% = 1 in 100,000, but the effect is very different",
+    "The frequency format calls up the image of a single victim",
+    "1,286/10,000 (12.86%) was perceived as more dangerous than 24.14%",
+    "Life is a between-subjects experiment: we rarely see the alternative formulation"
+   ]
+  },
+  {
+   "baslik": "Experts, attorneys and advocates: the power of format",
+   "metin": "Experienced forensic psychologists and psychiatrists are not immune to the effect of format either. When asked whether Mr. Jones, a patient with a history of violence, should be discharged, “Patients similar to Mr. Jones are estimated to have a 10% probability of committing an act of violence against others during the first several months after discharge” and “Of every 100 patients similar to Mr. Jones, 10 are estimated to commit an act of violence against others” were the same statistic. Those who saw the frequency format were almost twice as likely to deny the discharge: 41% versus 21%. This power opens the door to manipulation: Slovic cites an article stating that “approximately 1,000 homicides a year are committed nationwide by seriously mentally ill individuals who are not taking their medication.” The same fact could also be stated as “1,000 out of 273,000,000 Americans,” as an annual likelihood of “approximately 0.00036%,” or as “less than one-thirtieth the number who will die of suicide and about one-fourth the number who will die of laryngeal cancer”; the advocates were quite open that they wanted to frighten the public and increase funding for mental health services. A good attorney who wants to cast doubt on DNA evidence will not say “the chance of a false match is 0.1%” but “a false match occurs in 1 of 1,000 capital cases”; the prosecutor, by contrast, prefers the abstract frame full of decimal points.",
+   "noktalar": [
+    "Mr. Jones: denial 41% with the frequency format, 21% with the probability format",
+    "The same 1,000 homicides can be described in four different ways",
+    "The advocates chose the frequency format to create fear",
+    "The attorney says “1 in 1,000,” the prosecutor says “0.1%”"
+   ]
+  },
+  {
+   "baslik": "Choice from description and choice from experience",
+   "metin": "In recent years there has been much research on choice from experience, which follows different rules from the choice from description analyzed by prospect theory. In a typical experiment there are two buttons; each press randomly yields either money or nothing (e.g., “5% to win $12” or “95% chance to win $1”). The expected values are approximately equal, but one is riskier (one might produce $10 on 5% of the trials, the other $1 on 50%). In choice from experience, the participant observes the outcomes over many trials and then picks one button on the critical trial; in choice from description, she reads only the verbal description. In description, rare outcomes are overweighted relative to their probability; in experience, overweighting is never observed and underweighting is common. This represents life situations in which we get variable outcomes from the same source: a restaurant that is usually good but occasionally serves a brilliant or an awful meal, a friend who is usually good company but sometimes turns moody, California, where earthquakes happen rarely.",
+   "noktalar": [
+    "Choice from description: the rare event is overweighted (the possibility effect)",
+    "Choice from experience: no overweighting; underweighting is common",
+    "Examples: the restaurant, the friend, tying down the boiler against earthquakes",
+    "A random sample may not exactly represent the statistical setup"
+   ]
+  },
+  {
+   "baslik": "The disaster never experienced, Adele and Brian, and the overall picture",
+   "metin": "There is agreement on a major cause of the underweighting of rare events: many people never experience the rare event. Most Californians have never experienced a major earthquake, and in 2007 no banker had personally experienced a devastating financial crisis; Ralph Hertwig and Ido Erev note that events such as the bursting of housing bubbles receive less impact than they deserve, citing the public’s tepid response to environmental threats as an example. Underweighting also occurs when the event has been experienced: when choosing, for a difficult question, between Adele, who is consistent and generally helpful, and Brian, who is usually less helpful but sometimes extraordinarily generous, the possibility effect should favor Brian. Yet System 1 compares global impressions of the two people; the impression is biased toward typical and recent instances, and Adele wins. A rare event is weighed separately only if it is extreme enough to come to mind on its own (such as Brian verbally abusing someone who asked for his help); the buttons in the experiment likewise develop “personalities” to which emotional responses become attached over time. Kahneman’s summary: the probability of a rare event is (often, not always) overestimated because of the confirmatory bias of memory; it is overweighted if attention is specifically drawn to it. Salience is increased by the mere mention of an event, by its vividness, and by the format of the probability; obsessive concerns (the bus in Jerusalem), vivid images (the roses), concrete representations (1 of 1,000) and explicit reminders lead to overweighting, and where there is no overweighting there is neglect. There are exceptions too: an erroneous theory can make an event seem impossible, or an inability to imagine how it could happen can convince us it will not; according to the author, our mind is not designed to get rare probabilities quite right.",
+   "noktalar": [
+    "The main cause of underweighting: never having experienced the rare event (Hertwig and Erev)",
+    "Adele/Brian: the decision is made by global impression; typical and recent instances dominate",
+    "Sources of overweighting: obsession, vivid image, concrete representation, explicit reminder",
+    "If there is no overweighting, there is neglect",
+    "Exception: an erroneous theory or a failure of imagination can make an event seem impossible"
+   ]
+  }
+ ],
+ "puf": [
+  "When you fear a risk, ask yourself: is what I fear the probability, or just an image I cannot get out of my head?",
+  "When estimating the probability of a scenario, also write down its alternatives one by one and make sure the probabilities add up to 100%.",
+  "When evaluating a venture or project, do not be carried away by the concreteness of the success story; list the paths to failure as well.",
+  "When a risk is described to you as “1 in X people,” convert it to a percentage; when it is given as a percentage, convert it to “how many out of how many”; put the two side by side.",
+  "When comparing two options, look at the denominator as well as the numerator: 8 winners out of 100, 1 winner out of 10.",
+  "If someone is choosing a format to describe a risk, think about what reaction they want to provoke; the advocates and attorneys in the book do this deliberately.",
+  "In bets whose prize is presented through a vivid image (an envelope, a car, a vacation), calculate the expected value on paper.",
+  "For disasters you have never experienced (a crisis, an earthquake, a bubble), do not treat “it hasn’t happened so far” as evidence; underweighting comes from inexperience.",
+  "When facing a danger that is much discussed in the media, look for the base rate first: how many events, how many people, over what period?",
+  "Remember the book’s “disaster cycle”: first exaggeration and overweighting, then neglect; be on guard against both extremes.",
+  "Know that when you write a risky decision out with explicit probabilities you may overweight the rare outcome, and when you make it from experience you may underweight it.",
+  "If you notice the team dwelling too long on a single scenario, suggest describing the competing scenarios in the same detail."
+ ],
+ "senaryolar": [
+  {
+   "durum": "The team is discussing the launch of your new product. Everyone describes in detail how success will come; the possibility of failure gets a single sentence.",
+   "soru": "According to the book, what is the greatest danger in this discussion?",
+   "secenekler": [
+    "Overestimating the probability of success because failure stays diffuse",
+    "The team behaving too cautiously and timidly because of loss aversion",
+    "Underestimating success because the success scenario remains too abstract",
+    "Overestimating the risk because the failure scenario is too vivid"
+   ],
+   "aciklama": "As in Fox’s experiment, when the focal event (success) is concrete and its alternative (failure) is diffuse, the probability of the focal event is overestimated. Kahneman links this to the planning fallacy and the optimism of entrepreneurs."
+  },
+  {
+   "durum": "You read an investment newsletter: “The risk of capital loss on this structured product is only 0.5%.” The next day another article about the same product says: “One in every 200 investors who buy this product loses their capital.”",
+   "soru": "According to the book, what reaction is to be expected?",
+   "secenekler": [
+    "The percentage format feels scarier, because a decimal looks more precise and technical",
+    "Since both statements describe the same risk, your reaction stays the same on both days",
+    "The second statement makes the risk feel heavier; it makes you imagine a single loser",
+    "The frequency format shrinks the risk, because it highlights the 199 winners in the denominator"
+   ],
+   "aciklama": "Denominator neglect: “1 in 200” calls up the image of a single investor who loses, and the others in the denominator fade into the background. Low probabilities are weighted more heavily in a frequency format."
+  },
+  {
+   "durum": "A friend is choosing between two funds. Fund A has delivered steady, slightly above-average returns for ten years. Fund B is generally a little weaker but has had a few brilliant years. Your friend has been following these funds in his own account for years.",
+   "soru": "According to the Adele–Brian discussion in the book, how is your friend most likely to decide?",
+   "secenekler": [
+    "He overweights the brilliant years and chooses Fund B",
+    "He decides by global impression and leans toward Fund A",
+    "He calculates the probabilities one by one and chooses the expected value",
+    "He adds both funds to his portfolio with equal weight"
+   ],
+   "aciklama": "With information from experience, System 1 forms a global impression; this impression is biased toward typical and recent instances. The rare brilliant years are not overweighted unless they come to mind separately."
+  },
+  {
+   "durum": "At a board meeting, the finance director says the company has never experienced a serious liquidity crisis, so paying for an emergency credit line is unnecessary.",
+   "soru": "According to the book, what is the weak point of this reasoning?",
+   "secenekler": [
+    "He overestimates the probability of a crisis because of a vivid image in his mind",
+    "He frightens the board by describing the crisis risk in a frequency format",
+    "He overweights the annual cost of the credit line in the decision",
+    "Never having experienced a crisis pushes him to underweight it"
+   ],
+   "aciklama": "As Hertwig and Erev emphasize, the main cause of underweighting is never having experienced the rare event; in 2007 no banker had personally experienced a devastating crisis."
+  },
+  {
+   "durum": "You work at a travel agency. A customer wants to cancel a vacation in Japan because of a tsunami image she saw on the news a few weeks ago.",
+   "soru": "Which interpretation best fits the book’s “Speaking of” lines?",
+   "secenekler": [
+    "Tsunamis are rare even in Japan; because the image is vivid, the probability is overestimated",
+    "Because tsunamis happen often in Japan, the customer’s worry is entirely accurate",
+    "The customer underestimates the risk because she has never experienced a tsunami",
+    "Because the image appeared in the news, everyone now ignores the risk entirely"
+   ],
+   "aciklama": "The line from the book: “Tsunamis are very rare even in Japan, but the image is so vivid and compelling that tourists are bound to overestimate their probability.”"
+  },
+  {
+   "durum": "An insurance company’s advertising agency has prepared two texts. One says “This year 1 in every 1,000 homes will burn,” the other “This year the probability of a house fire is 0.1%.” The company wants to increase policy sales.",
+   "soru": "According to the book, which text would better serve the agency’s goal, and why?",
+   "secenekler": [
+    "The “0.1%” text; a decimal gives an expert impression",
+    "Both are the same; since the probability does not change, the decision does not change",
+    "The “1 in 1,000” text; it relies on denominator neglect",
+    "The “0.1%” text; low percentages are overweighted"
+   ],
+   "aciklama": "The book’s “Speaking of” line describes this: those who want people to worry describe the risk as “1 in 1,000”; they are counting on denominator neglect."
+  },
+  {
+   "durum": "You are asked to estimate separately the probability that your own team will win a match, then the probability that the opponent will win, and finally the probability of a draw. The total comes to 130%.",
+   "soru": "According to the book, what best corrects this inconsistency?",
+   "secenekler": [
+    "Estimating only the most likely outcome and not asking about the others at all",
+    "Making the estimates together rather than separately, so that they add up to 100%",
+    "Building a more detailed and more vivid scenario for each outcome",
+    "Sticking with the first estimate and not reducing the next two to fit it"
+   ],
+   "aciklama": "In Fox’s experiment the problem was that each focal event was imagined separately. The book’s advice: do not focus on a single scenario; make the alternatives concrete and make the probabilities add up to 100%."
+  },
+  {
+   "durum": "A doctor describes the same side effect of a drug to two patients. To one he says “there is a 2 percent risk”; to the other, “one in every 50 people who take this drug experiences this side effect.”",
+   "soru": "According to the book, why might the second patient be more likely to refuse the drug?",
+   "secenekler": [
+    "Because the number 50 is larger than 2, so the risk also looks larger",
+    "Because the frequency format shrinks the risk and makes the patient suspicious",
+    "Because the percentage format switches off System 2 entirely",
+    "Because the frequency format makes him imagine someone suffering the side effect"
+   ],
+   "aciklama": "As in the Mr. Jones experiment, the frequency format creates a more vivid representation and produces a higher decision weight for the same probability."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Between December 2001 and September 2004, how many bus bombings were there in Israel, and how many deaths did they cause in total?",
+   "secenekler": [
+    "23 bombings, 236 deaths",
+    "32 bombings, 263 deaths",
+    "23 bombings, 1,300 deaths",
+    "236 bombings, 23,000 deaths"
+   ],
+   "aciklama": "The book gives 23 bombings and a total of 236 deaths; daily bus ridership was about 1.3 million."
+  },
+  {
+   "soru": "What was the real reason Kahneman avoided stopping next to buses?",
+   "secenekler": [
+    "He had studied traffic statistics and found the risk next to a bus to be high",
+    "Stopping next to a bus made him think of bombs, which was unpleasant",
+    "The rental car’s insurance did not cover a possible attack",
+    "The authorities had officially urged drivers to stay away from buses"
+   ],
+   "aciklama": "The author says he acted not on a survival calculation but on the experience of the moment; he wanted to think of something else."
+  },
+  {
+   "soru": "According to the book, what mechanism makes terrorism so effective?",
+   "secenekler": [
+    "The anchoring effect",
+    "The representativeness heuristic",
+    "An availability cascade",
+    "The endowment effect"
+   ],
+   "aciklama": "A vivid image fed by the media and by conversation becomes associated with a specific situation and creates an availability cascade."
+  },
+  {
+   "soru": "What is Kahneman’s two-bombers versus one-bomber example meant to show?",
+   "secenekler": [
+    "That emotion is insensitive to the exact level of probability",
+    "That halving the risk also halves the fear",
+    "That people find a single bomber more dangerous",
+    "That risk perception is evenly distributed across cities"
+   ],
+   "aciklama": "Even if the risk is halved, people do not feel much safer; emotion is insensitive to the level of probability."
+  },
+  {
+   "soru": "According to Kahneman, which three mechanisms play a shared role in overestimation and overweighting?",
+   "secenekler": [
+    "Anchoring, framing and the tendency toward loss aversion",
+    "Base-rate neglect, overconfidence and hindsight bias",
+    "The endowment effect, status quo bias and anticipated regret",
+    "Focused attention, confirmation bias, cognitive ease"
+   ],
+   "aciklama": "The book says the two phenomena are different but are fed by the same mechanisms: focused attention, confirmation bias and cognitive ease."
+  },
+  {
+   "soru": "In the question “Will the baby be released within three days?”, what does the mind focus on?",
+   "secenekler": [
+    "The vivid, warm image of the baby going home",
+    "The problems that could keep the baby from being released in the normal period",
+    "The hospital’s release statistics for past years",
+    "Average release times and rules in other countries"
+   ],
+   "aciklama": "If the target event is very likely, the mind focuses on the odd and unusual alternative; this is why the frequency of problems is overestimated."
+  },
+  {
+   "soru": "In Craig Fox’s experiment, what did the championship probabilities of the eight NBA teams add up to?",
+   "secenekler": [
+    "100%",
+    "160%",
+    "240%",
+    "62.5%"
+   ],
+   "aciklama": "The probabilities requested one by one added up to 240%; in the East/West question, to 100%."
+  },
+  {
+   "soru": "In Fox’s experiment, why did the total come to 100% in the Eastern vs. Western conference question?",
+   "secenekler": [
+    "Fans do not love conferences as much as teams",
+    "The question was asked this time as a bet with a cash prize",
+    "The fans had already estimated the eight teams one by one",
+    "The focal event and its alternative were equally specific"
+   ],
+   "aciklama": "The alternative was not diffuse but as concrete as the focal event; that is why the overestimation disappeared."
+  },
+  {
+   "soru": "In the betting part of Fox’s study, with a payoff of $160, what did the cash equivalents of the eight bets add up to?",
+   "secenekler": [
+    "$287",
+    "$127",
+    "$1,280",
+    "$160"
+   ],
+   "aciklama": "The total was $287; someone who took all of them would be guaranteed to lose $127."
+  },
+  {
+   "soru": "According to the book, why does a plan’s success seem more likely than it is?",
+   "secenekler": [
+    "Because there is always more data available about success",
+    "Success is concrete and easy to imagine, while failure is diffuse",
+    "Because failure scenarios are very vivid in the mind",
+    "Because investors have already priced in the risk of failure"
+   ],
+   "aciklama": "Success is a single, concrete scenario; failure is diffuse because it can come about in countless ways. Entrepreneurs and investors both overestimate and overweight."
+  },
+  {
+   "soru": "In the experiment mentioned in the book, what were the decision weights for probabilities of 90% and 10%?",
+   "secenekler": [
+    "90 and 10",
+    "81.4 and 13.25",
+    "71.2 and 18.6",
+    "64.05 and 21.0"
+   ],
+   "aciklama": "71.2 for 90% and 18.6 for 10%; while the probability ratio is 9, the weight ratio is only 3.83."
+  },
+  {
+   "soru": "What was the main finding of the University of Chicago study (Money, Kisses, and Electric Shocks)?",
+   "secenekler": [
+    "That money gambles are not sensitive to changes in probability at all",
+    "That fear of an electric shock rises in direct proportion to probability",
+    "That valuation is less sensitive to probability when the outcome is emotional",
+    "That a kiss prize is judged more valuable than money under all conditions"
+   ],
+   "aciklama": "When the outcome was emotional, valuation was much less sensitive to probability; physiological measures also showed that fear of a shock was independent of its probability."
+  },
+  {
+   "soru": "According to the Princeton team, why is sensitivity to probability high in money gambles?",
+   "secenekler": [
+    "Because money is an emotionally completely neutral prize",
+    "Because a definite expected value serves as an anchor",
+    "Because most participants had studied economics",
+    "Because the cash prize was larger than the market value of the roses"
+   ],
+   "aciklama": "One senses immediately that an 84% chance of $59 is worth about $50 ($49.56); this rough estimate serves as an anchor."
+  },
+  {
+   "soru": "What was the comparison between painting an apartment and cleaning toilet stalls meant to show?",
+   "secenekler": [
+    "That the intensity of emotion does not determine the decision weight",
+    "That cleaning chores create much more avoidance than painting",
+    "That weekend chores are as sensitive to probability as money gambles",
+    "That disgust always leads to overestimating probability"
+   ],
+   "aciklama": "Although the second outcome was much more emotional, the decision weights did not differ; so the explanation is not the intensity of emotion."
+  },
+  {
+   "soru": "What happened when the price of the roses ($59) was also given?",
+   "secenekler": [
+    "The evaluations became fully sensitive to probability",
+    "Participants chose the money rather than the roses",
+    "The evaluations remained insensitive to probability",
+    "The value of the high-probability gamble fell"
+   ],
+   "aciklama": "Adding price information did not change the result; those thinking about roses did not use the price as an anchor."
+  },
+  {
+   "soru": "What hypothesis does Kahneman put forward with the “blue cardboard envelope” example?",
+   "secenekler": [
+    "That packaging such as an envelope increases the value of the prize",
+    "That the physical form of money reduces loss aversion",
+    "That time details such as Monday morning increase patience",
+    "That irrelevant but vivid details disrupt the calculation of probability"
+   ],
+   "aciklama": "A rich and fluent representation reduces sensitivity to probability, even when it is not emotional; the author is reasonably confident of this prediction."
+  },
+  {
+   "soru": "If 1 of 10 marbles in urn A and 8 of 100 marbles in urn B are red, what share of students choose B?",
+   "secenekler": [
+    "About 5–10%",
+    "About 30–40%",
+    "Roughly 60–70%",
+    "Almost all (90%+)"
+   ],
+   "aciklama": "Although A gives a 10% chance and B 8%, about 30–40% of students choose B, which has more winning marbles."
+  },
+  {
+   "soru": "What does the term “denominator neglect,” which Kahneman takes from Paul Slovic, describe?",
+   "secenekler": [
+    "Looking at the winners without weighing the total with the same care",
+    "A tendency to find large numbers more reliable than small ones",
+    "Making systematic calculation errors when converting probabilities to percentages",
+    "The tendency to weigh the chance of losing more than the chance of winning"
+   ],
+   "aciklama": "Denominator neglect: when attention is drawn to the winning marbles, the nonwinning ones are not assessed with the same care."
+  },
+  {
+   "soru": "What happened in the comparison between “a disease that kills 1,286 people out of every 10,000” and “a disease that kills 24.14% of the population”?",
+   "secenekler": [
+    "The second disease was judged more dangerous because it is twice as deadly",
+    "Participants judged the two diseases roughly equally dangerous",
+    "Participants noticed that the two statements were mathematically equivalent",
+    "The first was judged more dangerous, although it is only half as deadly"
+   ],
+   "aciklama": "1,286/10,000 is about 12.86%, half of 24.14%; yet the frequency format was perceived as more dangerous."
+  },
+  {
+   "soru": "In the Mr. Jones experiment, what was the rate at which experts who saw the frequency format denied the discharge?",
+   "secenekler": [
+    "10%",
+    "21%",
+    "41%",
+    "61.5%"
+   ],
+   "aciklama": "41% with the frequency format, 21% with the probability format; almost twice as high."
+  },
+  {
+   "soru": "According to the book, which statement would an attorney who wants to cast doubt on DNA evidence prefer?",
+   "secenekler": [
+    "“The chance of a false match is only 0.1%.”",
+    "“A false match occurs in 1 of 1,000 capital cases.”",
+    "“The probability of a false match is negligible.”",
+    "“DNA tests are scientifically 99.9% accurate.”"
+   ],
+   "aciklama": "The frequency format calls up the image of the defendant being convicted because of flawed DNA evidence; the prosecutor prefers the abstract frame with decimal points."
+  },
+  {
+   "soru": "What is the typical finding about rare events in choice from experience?",
+   "secenekler": [
+    "Rare events are overweighted even more than in description",
+    "Rare events are weighted exactly by their probabilities, without exception",
+    "No overweighting is seen; they are often underweighted",
+    "Rare events are clearly overweighted only in the domain of gains"
+   ],
+   "aciklama": "In description the possibility effect appears; in experience overweighting is never observed, and underweighting is common."
+  },
+  {
+   "soru": "According to the book, what is one of the main causes of the underweighting of rare events?",
+   "secenekler": [
+    "Most people never having experienced the rare event",
+    "Rare events being discussed constantly and vividly in the media",
+    "People not knowing probabilities accurately as percentages",
+    "Rare events generally carrying no emotional charge"
+   ],
+   "aciklama": "Most Californians had never experienced a major earthquake, and the bankers of 2007 had never personally experienced a devastating crisis."
+  },
+  {
+   "soru": "In the Adele–Brian example, which interpretation does Kahneman find more plausible?",
+   "secenekler": [
+    "The choice is between two gambles, and the possibility effect favors Brian",
+    "The choice is random, because the two people have the same average",
+    "The choice is based on Brian’s most generous day",
+    "The choice is based on global impressions, and Adele is favored"
+   ],
+   "aciklama": "System 1 compares integrated representations of the two people, together with tendencies to approach or avoid; the rare event is not overweighted unless it comes to mind separately."
+  },
+  {
+   "soru": "According to the book’s “Speaking of” line, how does “the familiar disaster cycle” work?",
+   "secenekler": [
+    "First neglect, then panic and overreaction",
+    "First exaggeration and overweighting, then neglect",
+    "First an accurate estimate, then gradual forgetting",
+    "First demand for insurance falls, then it stays flat"
+   ],
+   "aciklama": "“It’s the familiar disaster cycle. Begin by exaggeration and overweighting, then neglect sets in.”"
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Availability cascade",
+   "arka": "A vivid image, constantly fed by the media and by conversation, becomes highly accessible and amplifies fear and the urge to protect oneself; the source of terrorism’s effect."
+  },
+  {
+   "on": "Israeli bus bombing figures",
+   "arka": "December 2001 – September 2004: 23 bombings, 236 deaths; about 1.3 million bus riders a day."
+  },
+  {
+   "on": "Possibility or probability?",
+   "arka": "In terrorism and high-prize lotteries the actual probability becomes inconsequential; only possibility matters."
+  },
+  {
+   "on": "Overestimation vs. overweighting",
+   "arka": "The first is a judgment of probability (finding the probability high), the second a decision weight (giving the event too much importance in a decision)."
+  },
+  {
+   "on": "Fox’s NBA experiment",
+   "arka": "The eight teams’ separate championship probabilities added up to 240%; in the East/West question, 100%. In the bets, $287 in cash equivalents for a $160 prize; a guaranteed loss of $127."
+  },
+  {
+   "on": "If the alternative is diffuse…",
+   "arka": "The probability of the focal event is overestimated. Because success is concrete and failure diffuse, plans look optimistic."
+  },
+  {
+   "on": "Decision weights: 90% and 10%",
+   "arka": "71.2 and 18.6. Probability ratio 9.0; weight ratio 3.83 — insufficient sensitivity to probability."
+  },
+  {
+   "on": "Money, Kisses, and Electric Shocks",
+   "arka": "Chicago psychologists: with emotional outcomes, gamble valuations are much less sensitive to probability. Their explanation: affect-laden imagery."
+  },
+  {
+   "on": "The Princeton objection",
+   "arka": "Low sensitivity to probability is normal; money gambles are the exception, because the expected value provides an anchor (84% × $59 = $49.56)."
+  },
+  {
+   "on": "The blue cardboard envelope hypothesis",
+   "arka": "Adding an irrelevant but vivid detail to a monetary outcome also reduces sensitivity to probability; a rich representation diminishes the role of probability."
+  },
+  {
+   "on": "Denominator neglect",
+   "arka": "Looking at the number of winners without weighing the total with the same care. Preferring the 8/100 urn to the 1/10 urn (30–40% of students)."
+  },
+  {
+   "on": "Seymour Epstein’s term",
+   "arka": "He calls System 1 the “experiential system” and attributes the urn choices to its superficial processing."
+  },
+  {
+   "on": "0.001% or 1 in 100,000?",
+   "arka": "The same risk; but the frequency format calls up the image of a single disabled child, and the risk is weighted more heavily."
+  },
+  {
+   "on": "1,286/10,000 vs. 24.14%",
+   "arka": "The first was judged more dangerous although it is only half as deadly; it was judged more dangerous even than “24.4 out of 100.”"
+  },
+  {
+   "on": "The Mr. Jones experiment",
+   "arka": "Experts denied discharge 41% of the time with the frequency format and 21% with the probability format."
+  },
+  {
+   "on": "The same 1,000 homicides, four descriptions",
+   "arka": "1,000 homicides a year; 1,000 out of 273 million; 0.00036% a year; less than one-thirtieth of suicides and about one-fourth of laryngeal cancer deaths."
+  },
+  {
+   "on": "DNA evidence and format",
+   "arka": "The attorney says “1 false match in 1,000 cases” (a vivid image); the prosecutor says “0.1%” (an abstract decimal)."
+  },
+  {
+   "on": "Choice from description vs. choice from experience",
+   "arka": "In description the rare outcome is overweighted; in experience overweighting is never seen, and underweighting is common."
+  },
+  {
+   "on": "Hertwig and Erev",
+   "arka": "The chances of rare events such as the bursting of housing bubbles receive less impact than they deserve; the tepid response to environmental threats as an example."
+  },
+  {
+   "on": "Adele and Brian",
+   "arka": "With options we know from experience, the decision is made by global impression; typical and recent instances dominate, and rare kindness is not weighed unless it comes to mind separately."
+  },
+  {
+   "on": "Four sources of overweighting",
+   "arka": "Obsessive concerns (the bus), vivid images (the roses), concrete representations (1 of 1,000), explicit reminders (choice from description)."
+  },
+  {
+   "on": "Speaking of: a single scenario",
+   "arka": "“We shouldn’t focus on a single scenario, or we will overestimate its probability. Let’s set up specific alternatives and make the probabilities add up to 100%.”"
+  },
+  {
+   "on": "Speaking of: 1 in 1,000",
+   "arka": "“They want people to be worried by the risk. That’s why they describe it as 1 death per 1,000. They’re counting on denominator neglect.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

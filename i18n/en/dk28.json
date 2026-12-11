@@ -1,0 +1,606 @@
+{
+ "id": "dk28",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Regression to the Mean",
+ "alt": "Praise, punishment and luck: why extreme results return toward the average, and why our mind invents causes for it",
+ "ozet": "When an extreme performance is followed by a more ordinary one, this is usually the work of luck, not of praise or punishment. Kahneman explains regression to the mean through flight instructors, a golf tournament and Galton’s discovery: whenever the correlation between two measures is imperfect, regression is inevitable. Regression has an explanation but no cause — and our mind insists on looking for one.",
+ "dersler": [
+  {
+   "baslik": "The flight instructor’s objection: does praise make things worse and shouting make them better?",
+   "metin": "While teaching flight instructors in the Israeli Air Force about the psychology of effective training, Kahneman was advocating an important principle: rewarding improved performance works better than punishing mistakes, a proposition supported by much research on pigeons, rats, humans and other animals. After his enthusiastic speech, one of the most seasoned instructors in the group spoke up: rewards might be good for birds, but not for flight cadets. He said that when he praised a cadet for cleanly executing a maneuver, the cadet usually did worse on the next try, and when he screamed into the earphones of a cadet who had done badly, the cadet generally did better the next time: “So please don’t tell us that reward works and punishment does not, because the opposite is the case.” For the author, this was a joyous moment of insight in which he saw a statistical principle he had been teaching for years in a new light. The instructor was right — but he was also completely wrong. His observation was correct: praised performances were often followed by disappointment, and punished ones by improvement. But his inference about the efficacy of reward and punishment was completely off the mark. What he had observed was regression to the mean, caused by random fluctuations in the quality of performance. Naturally, he praised only cadets whose performance was far better than average; such a cadet was probably just lucky on that attempt and likely to deteriorate whether praised or not. Similarly, he shouted only when performance was unusually bad, and the cadet was likely to improve regardless of what was done. The instructor had attached a causal interpretation to the inevitable fluctuations of a random process.",
+   "noktalar": [
+    "The principle: rewarding improvement works better than punishing mistakes",
+    "The instructor saw deterioration after praise and improvement after shouting",
+    "The observation was right, the inference wrong",
+    "Only extreme performances were praised or punished",
+    "A causal interpretation was attached to random fluctuation"
+   ]
+  },
+  {
+   "baslik": "A chalk target, two coins, and life’s perverse feedback",
+   "metin": "The objection called for a response, but a lesson in the algebra of prediction would not have been enthusiastically received. Instead, Kahneman marked a target on the floor with chalk. He asked every officer in the room to turn his back to the target and throw two coins at it in immediate succession, without looking. They measured the distances from the target and wrote each contestant’s two results on the blackboard. Then they rewrote the results in order, from the best to the worst performance on the first try. It was clear that most (but not all) of those who had done best the first time deteriorated on their second try, and those who had done poorly generally improved. The author pointed out that the table on the board matched what they had heard about successive attempts at aerobatic maneuvers: poor performance was typically followed by improvement and good performance by deterioration, with no help from praise or punishment. What the author discovered that day was that the flight instructors were trapped in an unfortunate contingency: because they punished cadets when performance was poor, they were mostly “rewarded” by a subsequent improvement, even though the punishment was actually ineffective. And they were not alone in this predicament. Kahneman had stumbled onto a significant fact of the human condition: the feedback to which life exposes us is perverse. Because we tend to be nice to people when they please us and nasty when they do not, we are statistically punished for being nice and rewarded for being nasty.",
+   "noktalar": [
+    "Throwing two coins with your back turned, without looking",
+    "Those best on the first throw mostly got worse",
+    "Those worst on the first throw generally improved",
+    "The same pattern, without praise or punishment",
+    "Life’s feedback is perverse",
+    "We are statistically punished for being nice and rewarded for being nasty"
+   ]
+  },
+  {
+   "baslik": "Talent and luck: the golf tournament",
+   "metin": "When John Brockman, editor of the online magazine Edge, asked scientists for their “favorite equation,” Kahneman offered these: success = talent + luck; great success = a little more talent + a lot of luck. This unsurprising idea has surprising consequences when applied to the first two days of a high-level golf tournament. For simplicity, assume that the average score on both days was par 72. Focus on a player who did very well on the first day, finishing with 66. The first inference: this player is more talented than the average participant. The formula suggests a second, equally justified inference: he enjoyed better-than-average luck that day. By the same token, you have reason to think that a player who scored 5 over par (77) is both rather weak and had a bad day. These inferences are not certain; the player who scored 77 may actually be very talented and have had an exceptionally dreadful day. But the following inferences are plausible and will be right more often than wrong: an above-average score on day 1 = above-average talent + lucky on day 1; a below-average score = below-average talent + unlucky on day 1.",
+   "noktalar": [
+    "Success = talent + luck",
+    "Great success = a little more talent + a lot of luck",
+    "Average par 72; 66 on day 1 → talented AND lucky",
+    "77 (5 over par) → weak AND a bad day",
+    "The inferences are not certain, but mostly right"
+   ]
+  },
+  {
+   "baslik": "Predicting day 2: regression to the mean",
+   "metin": "You know a golfer’s score on day 1 and are asked to predict his score on day 2. You expect him to keep the same level of talent, so your best guesses are “above average” for the first player and “below average” for the second. Luck is a different matter: since you cannot predict anyone’s luck on any day, your best guess is that it will be average. So, in the absence of other information, your best prediction for day 2 should not be a repeat of day 1. The most you can say is this: the golfer who did well on day 1 is likely to be successful on day 2 as well, but less so, because the unusual luck he probably enjoyed on day 1 is unlikely to hold. The golfer who did poorly on day 1 will probably be below average on day 2 but will improve, because his streak of bad luck is unlikely to continue. We also expect the difference between the two golfers to shrink on day 2. This is why the pattern is called regression to the mean: the best prediction for day 2 is more moderate, closer to the average than the evidence on which it is based (the day 1 score). The more extreme the original score, the more regression we expect, because an extremely good score suggests a very lucky day. The regressive prediction is reasonable, but its accuracy is not guaranteed: a few of those who scored 66 on day 1 will do even better on day 2 if their luck improves; most will do worse.",
+   "noktalar": [
+    "Talent is retained; luck is predicted to be average",
+    "The good player is good again but less so; the poor player improves",
+    "The gap between the two players narrows",
+    "The more extreme the score, the more regression",
+    "The regressive prediction is reasonable but not guaranteed"
+   ]
+  },
+  {
+   "baslik": "Against the time arrow, the Sports Illustrated jinx, and ski jumping",
+   "metin": "Now go against the time arrow: rank the players by their day 2 performance and look at their day 1 performance. You will find precisely the same pattern of regression to the mean: those who did best on day 2 were probably lucky that day, and the best guess is that they had been less lucky and done less well on day 1. The fact that you observe regression even when predicting an earlier event from a later one should convince you that regression does not have a causal explanation. Regression effects are everywhere, and so are misguided causal stories to explain them. A well-known example is the “Sports Illustrated jinx,” the claim that an athlete whose picture appears on the magazine’s cover is doomed to perform poorly the following season. Overconfidence and the pressure of meeting high expectations are often offered as explanations. There is a simpler account: an athlete who makes the cover must have performed exceptionally well in the preceding season, probably with a nudge from luck — and luck is fickle. While writing an article on intuitive prediction with Amos, Kahneman watched the men’s ski jump at the Winter Olympics; each athlete makes two jumps, and the results are combined. He was startled by the sportscaster’s comments before the second jumps: “Norway had a great first jump; he will be tense, hoping to protect his lead and will probably do worse” or “Sweden had a bad first jump and now he knows he has nothing to lose and will be relaxed, which should help him do better.” The commentator had detected regression to the mean and invented a causal story for which there was no evidence. The story could even be true — perhaps if their pulse were measured, athletes would turn out to be more relaxed after a bad first jump; and perhaps not. The point to remember: the change from the first to the second jump does not need a causal explanation; it is a mathematically inevitable consequence of the role luck played in the first jump.",
+   "noktalar": [
+    "Regression appears against the time arrow too → there is no cause",
+    "The Sports Illustrated jinx: the season before the cover was lucky",
+    "The ski-jump commentator invented a causal story for regression",
+    "The change is mathematically inevitable; no explanation is needed"
+   ]
+  },
+  {
+   "baslik": "Galton’s discovery: “Regression towards Mediocrity in Hereditary Stature”",
+   "metin": "Regression is so strange to the human mind that it was first identified and understood two hundred years after the theory of gravitation and differential calculus, and it took one of the best minds of nineteenth-century Britain, with great difficulty, to make sense of it. Regression to the mean was discovered and named late in the nineteenth century by Sir Francis Galton, a half cousin of Charles Darwin and a renowned polymath. In his 1886 article “Regression towards Mediocrity in Hereditary Stature,” Galton compared the size of successive generations of seeds and the height of children with that of their parents. He writes that he made his seed studies the basis of a lecture at the Royal Institution on February 9th, 1877: the offspring did not tend to resemble their parent seeds in size but were always more mediocre — smaller than the parents if the parents were large, larger if the parents were very small. The mean filial regression was directly proportional to the parental deviation from the mean. Galton expected his learned audience at the Royal Institution, the oldest independent research society in the world, to be as surprised as he had been. According to the author, what is truly noteworthy is that Galton was surprised by a statistical regularity as common as the air we breathe. Regression effects are everywhere, but we do not recognize them; they hide in plain sight. It took Galton several years to move from his discovery in seeds to the broader notion that regression inevitably occurs when the correlation between two measures is less than perfect, and he needed the help of the most brilliant statisticians of his time.",
+   "noktalar": [
+    "Regression was understood ~200 years after gravitation and differential calculus",
+    "Sir Francis Galton: Darwin’s half cousin, a polymath",
+    "The 1886 article; the February 9th, 1877 Royal Institution lecture (seeds)",
+    "Filial regression proportional to the parent’s deviation",
+    "General rule: if the correlation is imperfect, regression is inevitable"
+   ]
+  },
+  {
+   "baslik": "Different scales: weight and piano, Tom and Barbara",
+   "metin": "One of the hurdles Galton had to overcome was measuring regression between variables measured on different scales, such as weight and piano playing. This is done by using the population as a standard of reference. Imagine that the weight and piano playing of 100 children in all grades of an elementary school have been measured and ranked from high to low on each. If Jane ranks third in piano playing and twenty-seventh in weight, it is appropriate to say that she is a better pianist than she is tall. Simplifying assumptions: at any age, piano success depends only on weekly hours of practice, and weight only on ice cream consumption; ice cream consumption and hours of practice are unrelated. Using ranks (or the standard scores statisticians prefer), we can write: weight = age + ice cream consumption; piano playing = age + weekly hours of practice. You can see that there will be regression to the mean when predicting piano from weight or vice versa. If all you know about Tom is that he ranks twelfth in weight (well above average), you can infer statistically that he is probably older than average and also eats more ice cream than other children. If all you know about Barbara is that she is eighty-fifth in piano (far below the group average), you can infer that she is likely to be young and to practice less than most other children.",
+   "noktalar": [
+    "Different scales are compared through population ranks",
+    "Jane: 3rd in piano, 27th in weight → a better pianist than she is tall",
+    "Weight = age + ice cream; piano = age + practice",
+    "Because the shared factor (age) is only partial, there is regression",
+    "Tom is 12th in weight → probably older and eats more ice cream; Barbara is 85th in piano → probably young and practices less"
+   ]
+  },
+  {
+   "baslik": "The correlation coefficient and examples",
+   "metin": "The correlation coefficient, which varies between 0 and 1, is a measure of the relative weight of the factors two measures share. For example, we share half our genes with each parent, and for traits in which environmental factors have relatively little influence, such as height, the correlation between parent and child is not far from .50. The author’s examples: the correlation between the size of objects measured precisely in English or metric units is 1; any factor that influences one measure also influences the other, and 100% of determinants are shared. The correlation between self-reported height and weight among adult American males is .41; if women and children were included it would be much higher, because gender and age influence both height and weight, boosting the weight of shared factors. The correlation between SAT scores and college GPA is about .60; but the correlation between aptitude tests and success in graduate school is much lower, largely because measured aptitude varies little in this selected group — if everyone has similar aptitude, differences in this measure are unlikely to play a large role in success. The correlation between income and education level in the United States is about .40. The correlation between family income and the last four digits of their phone number is 0.",
+   "noktalar": [
+    "Correlation: the relative weight of shared factors (0–1)",
+    "Parent–child height ≈ .50; English/metric measurement = 1",
+    "Height–weight among adult American males = .41",
+    "SAT–college GPA ≈ .60; aptitude–success much lower in a selected group",
+    "Income–education ≈ .40; income–phone number = 0"
+   ]
+  },
+  {
+   "baslik": "Intelligent women and their husbands: the interesting and the trivial are the same thing",
+   "metin": "It took Galton years to figure out that correlation and regression are not two concepts but different perspectives on the same concept. The general rule is straightforward but has surprising consequences: whenever the correlation between two scores is imperfect, there will be regression to the mean. Take a proposition most people find interesting: “Highly intelligent women tend to marry men who are less intelligent than they are.” Ask for an explanation at a party, and your friends will readily oblige. Even people with some exposure to statistics spontaneously interpret the statement causally: perhaps highly intelligent women want to avoid the competition of equally intelligent men, or perhaps they are forced to compromise in their choice of spouse because intelligent men do not want to compete with intelligent women. More far-fetched explanations come up at a good party. Now consider this statement: “The correlation between the intelligence scores of spouses is less than perfect.” This is obviously true and not interesting at all; who would expect the correlation to be perfect? There is nothing to explain. But the statement you found interesting and the one you found trivial are algebraically equivalent. If the correlation between spouses’ intelligence is less than perfect (and if men and women do not differ in intelligence on average), it is a mathematical inevitability that highly intelligent women will be married to husbands who are on average less intelligent than they are (and vice versa, of course). The observed regression cannot be more interesting or more explainable than the imperfect correlation.",
+   "noktalar": [
+    "Correlation and regression are two faces of the same concept",
+    "“Intelligent women marry less intelligent men” = interesting, read causally",
+    "“The correlation of spouses’ intelligence is imperfect” = trivial",
+    "The two are algebraically equivalent",
+    "Regression needs no more explanation than the imperfect correlation"
+   ]
+  },
+  {
+   "baslik": "An explanation but no cause: why is it so hard?",
+   "metin": "The statistician David Freedman used to say that if the topic of regression comes up in a criminal or civil trial, the side that must explain regression to the jury will lose the case. Why is it so hard? The main reason is a recurring theme of the book: our mind is strongly biased toward causal explanations and does not deal well with “mere statistics.” When our attention is drawn to an event, associative memory looks for its cause — more precisely, activation automatically spreads to any cause already stored in memory. When regression is detected, causal explanations are evoked, but they are wrong, because the truth is that regression to the mean has an explanation but does not have a cause. The event that attracts attention in the golf tournament is the frequent deterioration of the golfers who were successful on day 1; the best explanation is that they were unusually lucky that day, but this explanation lacks the causal force our minds prefer. Indeed, we pay people quite well to provide interesting explanations of regression effects: a business commentator who correctly announces that “the business did better this year because it had done poorly last year” is likely to have a short tenure on the air. Our difficulties with regression originate with both System 1 and System 2: without special instruction, and often even after some statistics, the relationship between correlation and regression remains obscure; System 2 finds it hard to understand and learn, partly because of System 1’s insistent demand for causal interpretations.",
+   "noktalar": [
+    "Freedman: the side that must explain regression to the jury loses",
+    "The mind looks for causes and struggles with “mere statistics”",
+    "Regression has an explanation but no cause",
+    "A commentator who says “last year was bad, so this year is good” won’t last on air",
+    "Both System 1 (demand for causes) and System 2 (difficulty understanding) struggle"
+   ]
+  },
+  {
+   "baslik": "The energy drink, the control group, and the store sales forecast",
+   "metin": "“Depressed children treated with an energy drink improve significantly over a three-month period.” The author says he made up this headline, but the fact it reports is true: if you gave a group of depressed children an energy drink for some time, you would see a clinically significant improvement. Depressed children who stand on their heads for a while or hug a cat for twenty minutes a day would also improve. Most readers of such headlines automatically infer that the drink or the cat caused the improvement, but this conclusion is completely unjustified. Depressed children are an extreme group, more depressed than most other children, and extreme groups regress to the mean over time. Because the correlation between depression scores on successive tests is imperfect, they will get somewhat better even if they hug no cats and drink no Red Bull. To conclude that an energy drink, or any treatment, is effective, you must compare patients who receive it with a “control group” that receives no treatment (or, better, a placebo); the control group is expected to improve through regression alone, and the aim of the experiment is to find out whether the treated patients improve more than regression can explain. Incorrect causal interpretations of regression are not limited to readers of the popular press; the statistician Howard Wainer has drawn up a long list of eminent researchers who made the same mistake — confusing mere correlation with causation. One of the author’s favorite examples is adapted from Max Bazerman’s “Judgment in Managerial Decision Making”: you are the sales forecaster for a chain of four stores of similar size and merchandise; their sales differ because of location, competition and random factors. The 2011 results: store 1, $11 million; store 2, $23 million; store 3, $18 million; store 4, $29 million; total $61 million. You are instructed to accept the economists’ forecast that sales will increase overall by 10%, so the 2012 total should be $67.1 million. Adding 10% to each store is the obvious but wrong solution. Your forecasts should be regressive: add more than 10% to the low-performing branches and less (or even subtract) for the others. If you ask other people, you are likely to meet puzzlement — “why bother me with such an obvious question?” As Galton painfully discovered, the concept of regression is far from obvious.",
+   "noktalar": [
+    "Depressed children are an extreme group → they improve somewhat even without treatment",
+    "To prove an effect, a control group (preferably placebo) is essential",
+    "Howard Wainer: eminent researchers also confuse correlation with causation",
+    "Bazerman: $11, 23, 18, 29 million; total 61 → $67.1 million",
+    "A regressive forecast: more than 10% for weak branches, less for strong ones"
+   ]
+  },
+  {
+   "baslik": "“Speaking of Regression to Mediocrity”",
+   "metin": "The chapter ends with three sample sentences. The first: “She says experience has taught her that criticism is more effective than praise. What she doesn’t understand is that it’s all due to regression to the mean.” The second: “Perhaps his second interview was less impressive than the first because he was afraid of disappointing us, but more likely it was his first that was unusually good.” The third: “Our screening procedure is good but not perfect, so we should anticipate regression. We shouldn’t be surprised that the very best candidates often fail to meet our expectations.” All three point to the same trap in working life: attributing the more ordinary observation that follows an extreme one to a cause.",
+   "noktalar": [
+    "The belief “criticism works better than praise” is born of regression",
+    "If the second interview is weaker, the first was probably unusually good",
+    "Imperfect screening → expect regression among the best candidates",
+    "Don’t invent causes for the ordinariness that follows an extreme observation"
+   ]
+  }
+ ],
+ "puf": [
+  "When you praise an employee after an excellent piece of work and the next one is more ordinary, this is most likely regression, not harm done by the praise; don’t stop praising.",
+  "When you think harsh criticism “worked” after a poor performance, remember that improvement might have come even without the criticism.",
+  "Don’t expect the same return after a fund’s or a stock’s exceptional year; extreme results may have been inflated by luck.",
+  "If the worst-performing asset or strategy recovers in the next period, think of regression before looking for a reason.",
+  "When evaluating the effect of an intervention (a new manager, a new method, a new drug), always look for a comparison group that received no intervention.",
+  "Don’t attribute the recovery that follows measures taken in a crisis (at the lowest point) entirely to those measures; a rebound from an extreme also happens on its own.",
+  "In budget and sales forecasts, don’t add the same percentage to every unit; forecast a larger increase for weak units and a smaller one for strong units.",
+  "Be prepared for a candidate who shines in the interview to turn out more ordinary on the job; if the screening process is imperfect, regression is inevitable.",
+  "When you hear stories like the “cover jinx” or “second album syndrome,” first consider that the exceptional first period may have been helped by luck.",
+  "Before accepting the explanation “they got worse because of the pressure” for an athlete, manager or team, ask whether it is just regression.",
+  "The lower the correlation between two measures, the closer to the average you should move when predicting one from the other.",
+  "If you feel “punished” for being kind to people, remember life’s perverse feedback and keep being kind."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A sales manager says: “Last month I praised my team that broke the record, and this month their performance dropped. The team that fell far short of target last month I scolded, and this month they recovered. So praise doesn’t work, scolding does.”",
+   "soru": "According to the chapter, what is the problem with this inference?",
+   "secenekler": [
+    "Scolding really is a more effective method than praise",
+    "Performance dropped because praise made the team complacent",
+    "The manager’s observation is completely wrong; there is no such pattern",
+    "Extreme performances are inflated by luck and then return to the mean"
+   ],
+   "aciklama": "The flight instructor example: the observation is right, the inference wrong. Because only extreme performances are praised or scolded, the return that follows is regression to the mean, not the effect of praise or scolding."
+  },
+  {
+   "durum": "An investment magazine puts its “Fund Manager of the Year” on the cover. Readers notice that those on the cover usually deliver mediocre returns the following year and call it the “cover jinx.”",
+   "soru": "According to Kahneman’s Sports Illustrated example, what is the simplest explanation?",
+   "secenekler": [
+    "The cover makes managers overconfident and spoils them",
+    "The year needed to make the cover was probably helped by luck",
+    "The magazine deliberately picks people who will fail the next year",
+    "After the cover, managers stop working and enjoy the fame"
+   ],
+   "aciklama": "Making the cover requires an exceptional previous period; this probably came with a nudge from luck, and luck is fickle. There is no need for causal stories such as overconfidence."
+  },
+  {
+   "durum": "In a four-store chain, sales last year were $10, 20, 30 and 40 million. Economists forecast a 10% increase in total sales. The planning team adds exactly 10% to each store.",
+   "soru": "According to the example adapted from Bazerman, how is a better forecast made?",
+   "secenekler": [
+    "Adding exactly 10% to each store is the most correct and consistent way",
+    "Add more than 10% to the best store and less to the weakest",
+    "Add more than 10% to the weak stores and less to the strong ones",
+    "Add the same amount (not percentage) to all stores"
+   ],
+   "aciklama": "Because sales depend partly on random factors, forecasts should be regressive: more than 10% should be added to low-performing branches and less (or even a decrease) to the others; the total should still rise by 10%."
+  },
+  {
+   "durum": "A company applies a new coaching program to its 20 worst-performing branches. Six months later most of them have improved markedly; management wants to roll the program out to the whole company.",
+   "soru": "According to the chapter, what should be examined before deciding?",
+   "secenekler": [
+    "Whether similar weak branches without the program also improved",
+    "How much the program costs per branch",
+    "How high the satisfaction scores the coaches received from branches were",
+    "The personal opinions of the managers of the improved branches"
+   ],
+   "aciklama": "The worst branches are an extreme group and will improve toward the mean even if nothing is done. As in the depressed children example, proving an effect requires a control group that received no intervention."
+  },
+  {
+   "durum": "A candidate’s first interview was superb; the second was good but ordinary. A manager says, “He was probably afraid of disappointing us and got tense.”",
+   "soru": "According to the sentence at the end of the chapter, what is the more likely explanation?",
+   "secenekler": [
+    "That the candidate actually lacks talent",
+    "That the first interview went unusually well",
+    "That the interviewers treated the candidate unfairly the second time",
+    "That the candidate did not prepare at all for the second interview"
+   ],
+   "aciklama": "“Perhaps his second interview was less impressive than the first because he was afraid of disappointing us, but more likely it was his first that was unusually good.”"
+  },
+  {
+   "durum": "A sports commentator says: “This striker scored three goals in the first half; in the second half he’ll be under pressure and will probably be ineffective. The opposing striker did nothing in the first half; he has nothing to lose and will relax.”",
+   "soru": "Which example in the chapter contains the same mistake as this commentary?",
+   "secenekler": [
+    "The ski-jump commentator’s remarks",
+    "The measurements in Galton’s seed experiment",
+    "Bazerman’s store sales forecast",
+    "The examples of correlation coefficients"
+   ],
+   "aciklama": "The ski-jump commentator also detected regression and invented a causal story (tension, relaxation) with no evidence. The change from the first half to the second is the mathematical consequence of luck playing a role in the first half."
+  },
+  {
+   "durum": "On a business channel, a commentator says, “The company had a good year this year because it had a very bad year last year,” and viewers find this unsatisfying.",
+   "soru": "According to the author, what does this reaction show?",
+   "secenekler": [
+    "That the commentator’s explanation is statistically completely wrong",
+    "That viewers know the statistics of regression very well",
+    "That regression lacks the causal force the mind wants",
+    "That there is no such thing as regression in economics"
+   ],
+   "aciklama": "Regression has an explanation but no cause; our mind wants causal force. According to the author, a commentator who says this correctly will have a short tenure on the air."
+  },
+  {
+   "durum": "An HR manager complains that “star” candidates who pass a very rigorous screening process often fall short of expectations on the job, and wants to change the screening process completely.",
+   "soru": "According to the closing sentence of the chapter, which is the most reasonable interpretation?",
+   "secenekler": [
+    "The screening process does not work at all and should be scrapped immediately",
+    "Star candidates deliberately work less once hired",
+    "The candidates who fall short were inadequate people from the start",
+    "If the process is good but imperfect, regression is expected among the best"
+   ],
+   "aciklama": "“Our screening procedure is good but not perfect, so we should anticipate regression. We shouldn’t be surprised that the very best candidates often fail to meet our expectations.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What was the flight instructor’s objection?",
+   "secenekler": [
+    "That neither reward nor punishment had any effect on pilots",
+    "That the pigeon and rat experiments had been completely misinterpreted",
+    "That flight cadets were motivated only by cash rewards",
+    "That he saw deterioration after praise and improvement after scolding"
+   ],
+   "aciklama": "The instructor said that cadets he praised usually got worse on the next attempt, and those he shouted at improved; from this he concluded that punishment was more effective."
+  },
+  {
+   "soru": "What did Kahneman say about the instructor?",
+   "secenekler": [
+    "He was completely right in both his observation and his inference",
+    "He was right in his observation and completely wrong in his inference",
+    "He was wrong in his observation and right in his inference",
+    "He was wrong in both his observation and his inference"
+   ],
+   "aciklama": "The observation was correct, but what he saw was regression to the mean; attaching a causal interpretation to reward and punishment was wrong."
+  },
+  {
+   "soru": "What did Kahneman do to demonstrate regression to the instructors?",
+   "secenekler": [
+    "He had the officers throw two coins at a target with their backs turned",
+    "He gave a long algebra lesson on the blackboard",
+    "He statistically analyzed the pilots’ flight records",
+    "He set up a small experiment with pigeons"
+   ],
+   "aciklama": "With their backs to a chalk target, they threw two coins in succession without looking; those best on the first throw mostly got worse, and the worst improved."
+  },
+  {
+   "soru": "According to the author, why is the feedback life gives us “perverse”?",
+   "secenekler": [
+    "Because people never truly deserve the praise they receive",
+    "Because feedback always comes too late and incomplete",
+    "Because we are statistically “punished” for being nice",
+    "Because people cannot tolerate criticism under any circumstances"
+   ],
+   "aciklama": "Because we are nice to those who please us and nasty to those who don’t, regression means we are punished for being nice and rewarded for being nasty."
+  },
+  {
+   "soru": "What were the “favorite equations” Kahneman offered to Edge magazine?",
+   "secenekler": [
+    "Success = work + discipline; great success = much more work + discipline",
+    "Success = experience + connections; great success = a little experience + many connections",
+    "Success = intelligence × motivation; great success = a little more intelligence × a lot of motivation",
+    "Success = talent + luck; great success = a little more talent + a lot of luck"
+   ],
+   "aciklama": "Success = talent + luck; great success = a little more talent + a lot of luck."
+  },
+  {
+   "soru": "In the golf example, with an average score of 72, which two inferences about the player who scored 66 on day 1 are reasonable?",
+   "secenekler": [
+    "He is talented and was lucky that day",
+    "He lacks talent but was lucky that day",
+    "He is talented and was unlucky that day",
+    "He was just lucky; his talent is average"
+   ],
+   "aciklama": "Since talent and luck together determine success, an above-average score means above-average talent + luck that day."
+  },
+  {
+   "soru": "When predicting the day 2 score, what is the best guess about luck?",
+   "secenekler": [
+    "That luck will be average",
+    "That day 1’s luck will continue unchanged",
+    "That it will be the opposite of day 1",
+    "That luck will be entirely bad"
+   ],
+   "aciklama": "Since we cannot predict luck on any day, the best guess is average luck; that is why the prediction regresses toward the mean."
+  },
+  {
+   "soru": "Which score calls for expecting the most regression on day 2?",
+   "secenekler": [
+    "The score closest to the average",
+    "A score slightly above average",
+    "The most extreme (exceptionally good or bad) score",
+    "The amount of regression is independent of the score"
+   ],
+   "aciklama": "The more extreme the original score, the more regression is expected, because a very good score suggests a very lucky day."
+  },
+  {
+   "soru": "What do you see when you rank players by their day 2 score and look at day 1, and what does it show?",
+   "secenekler": [
+    "No regression; because regression works only forward in time",
+    "A random distribution; so golf is entirely luck",
+    "Reverse regression; so there is pressure on day 2",
+    "The same regression; so regression has no causal explanation"
+   ],
+   "aciklama": "The same regression is seen when predicting an earlier event from a later one; this shows that regression is not causal."
+  },
+  {
+   "soru": "What is Kahneman’s simpler explanation of the “Sports Illustrated jinx”?",
+   "secenekler": [
+    "The cover athlete becomes overconfident with fame and slackens",
+    "The season before the cover was probably helped by luck",
+    "The magazine boosts rivals’ motivation",
+    "Cover photo shoots reduce training time"
+   ],
+   "aciklama": "Making the cover requires an exceptional season; this probably came with a nudge from luck, and luck is fickle."
+  },
+  {
+   "soru": "What was the ski-jump commentator’s mistake?",
+   "secenekler": [
+    "Detecting regression and inventing a causal story without evidence",
+    "Scoring the jumps incorrectly",
+    "Confusing the Norwegian and Swedish athletes",
+    "Failing to predict the result of the second jump correctly"
+   ],
+   "aciklama": "Comments like “he will be tense and do worse” or “he will relax and do better” are causal stories without evidence, invented for regression."
+  },
+  {
+   "soru": "Who discovered and named regression to the mean?",
+   "secenekler": [
+    "Charles Robert Darwin",
+    "Sir Francis Galton",
+    "The Reverend Thomas Bayes",
+    "Howard Wainer and his team"
+   ],
+   "aciklama": "Sir Francis Galton, Darwin’s half cousin, discovered and named it late in the nineteenth century."
+  },
+  {
+   "soru": "In which year was Galton’s famous article published?",
+   "secenekler": [
+    "1859",
+    "1877",
+    "1886",
+    "1901"
+   ],
+   "aciklama": "“Regression towards Mediocrity in Hereditary Stature” was published in 1886; he had presented the seed study at the Royal Institution on February 9th, 1877."
+  },
+  {
+   "soru": "What was the finding of Galton’s seed study?",
+   "secenekler": [
+    "The offspring resembled their parents exactly",
+    "Seed size was found not to be passed on at all from generation to generation",
+    "The offspring of large seeds grew even larger",
+    "The offspring were always more mediocre than their parents"
+   ],
+   "aciklama": "If the parents were large, the offspring were smaller; if the parents were very small, the offspring were larger; regression was proportional to the parent’s deviation from the mean."
+  },
+  {
+   "soru": "In the weight and piano example, which is the shared factor?",
+   "secenekler": [
+    "Ice cream consumption",
+    "Weekly hours of practice",
+    "Age",
+    "Height"
+   ],
+   "aciklama": "Weight = age + ice cream; piano = age + practice. Age is shared; because the overlap is partial, there is regression when predicting one from the other."
+  },
+  {
+   "soru": "According to the book, what is the correlation between self-reported height and weight among adult American males?",
+   "secenekler": [
+    ".20",
+    ".41",
+    ".60",
+    ".80"
+   ],
+   "aciklama": "The correlation is .41; it would be much higher if women and children were included."
+  },
+  {
+   "soru": "What is the approximate correlation between SAT scores and college GPA?",
+   "secenekler": [
+    ".30",
+    ".40",
+    ".60",
+    ".90"
+   ],
+   "aciklama": "About .60; between aptitude tests and success in graduate school it is much lower."
+  },
+  {
+   "soru": "Why is the correlation between aptitude tests and success in graduate school much lower?",
+   "secenekler": [
+    "Because graduate courses are easier",
+    "Because aptitude tests are hardly ever given at the graduate level",
+    "Because measured aptitude varies little in this selected group",
+    "Because graduate students work less"
+   ],
+   "aciklama": "If everyone has similar aptitude, differences in this measure are unlikely to play a large role in success."
+  },
+  {
+   "soru": "What is the correlation between family income and the last four digits of their phone number?",
+   "secenekler": [
+    "0",
+    ".10",
+    ".40",
+    "1"
+   ],
+   "aciklama": "There are no shared factors; the correlation is 0."
+  },
+  {
+   "soru": "The proposition “Highly intelligent women marry less intelligent men” is algebraically equivalent to which?",
+   "secenekler": [
+    "“The correlation between spouses’ intelligence is less than perfect.”",
+    "“Intelligent men avoid intelligent women.”",
+    "“Women are on average more intelligent than men.”",
+    "“Intelligent women are less interested in marriage and starting a family.”"
+   ],
+   "aciklama": "If the correlation of spouses’ intelligence is imperfect (and the means are equal), it is a mathematical inevitability that highly intelligent women are on average married to less intelligent husbands."
+  },
+  {
+   "soru": "According to David Freedman, what happens if the topic of regression comes up in a trial?",
+   "secenekler": [
+    "The jury easily understands it with a short explanation",
+    "The case collapses entirely because of the statistical debate",
+    "The judge has to refer the case to statistical experts",
+    "The side that must explain regression loses"
+   ],
+   "aciklama": "Freedman used to say that the side that must explain regression to the jury will lose the case; our mind wants causes."
+  },
+  {
+   "soru": "According to the author, which is true about regression to the mean?",
+   "secenekler": [
+    "It has both an explanation and a cause",
+    "It has an explanation but no cause",
+    "It has a cause but no explanation",
+    "It has neither an explanation nor a cause"
+   ],
+   "aciklama": "Regression has an explanation (luck in the extreme result) but no causal cause."
+  },
+  {
+   "soru": "Why does the improvement of depressed children given an energy drink not prove the drink’s effect?",
+   "secenekler": [
+    "Because energy drinks are harmful for children",
+    "Because depression cannot be measured reliably",
+    "Because most of the children actually never drank it",
+    "Because extreme groups regress to the mean even without treatment"
+   ],
+   "aciklama": "Depressed children are an extreme group; because the correlation between successive measurements is imperfect, they improve somewhat on their own. An effect requires a control group."
+  },
+  {
+   "soru": "In the store example adapted from Bazerman, what were the 2011 total sales and the 2012 target?",
+   "secenekler": [
+    "$61 million → $67.1 million",
+    "$67.1 million → $73.8 million",
+    "$51 million → $56.1 million",
+    "$61 million → $71 million"
+   ],
+   "aciklama": "The stores had $11, 23, 18 and 29 million; total $61 million. With a 10% increase, the 2012 total is $67.1 million."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Regression to the mean",
+   "arka": "A measurement that follows an extreme one tends to be closer to the average; seen wherever luck plays a role."
+  },
+  {
+   "on": "The flight instructor",
+   "arka": "He saw deterioration after praise and improvement after shouting; the observation was right, the causal inference wrong."
+  },
+  {
+   "on": "The two-coin experiment",
+   "arka": "Two throws at a target with backs turned: those best on the first throw mostly got worse, the worst improved."
+  },
+  {
+   "on": "Perverse feedback",
+   "arka": "We are statistically punished for being nice and rewarded for being nasty."
+  },
+  {
+   "on": "The favorite equations",
+   "arka": "Success = talent + luck. Great success = a little more talent + a lot of luck."
+  },
+  {
+   "on": "Golf: 66 on day 1",
+   "arka": "66 with an average of 72: above-average talent + lucky that day. 77: weak + a bad day."
+  },
+  {
+   "on": "Predicting day 2",
+   "arka": "Talent is retained, luck will be average: the good player is good again but less so; the poor player improves; the gap narrows."
+  },
+  {
+   "on": "Extremity and regression",
+   "arka": "The more extreme the score, the more regression is expected."
+  },
+  {
+   "on": "Against the time arrow",
+   "arka": "Regression also appears when predicting day 1 from day 2 → regression has no causal explanation."
+  },
+  {
+   "on": "The Sports Illustrated jinx",
+   "arka": "The decline of the cover athlete: the previous season was probably lucky; luck is fickle."
+  },
+  {
+   "on": "The ski-jump commentator",
+   "arka": "Stories of “he’ll be tense / he’ll relax” are causes without evidence, invented for regression."
+  },
+  {
+   "on": "Galton",
+   "arka": "Darwin’s half cousin; 1886, “Regression towards Mediocrity in Hereditary Stature”; seed lecture on February 9th, 1877, at the Royal Institution."
+  },
+  {
+   "on": "Galton’s seeds",
+   "arka": "The offspring of large parents were smaller, those of small parents larger; regression proportional to the deviation."
+  },
+  {
+   "on": "The general rule",
+   "arka": "Whenever the correlation between two measures is imperfect, there will be regression to the mean."
+  },
+  {
+   "on": "Weight and piano",
+   "arka": "Weight = age + ice cream; piano = age + practice. Jane is 3rd in piano, 27th in weight; Tom 12th in weight; Barbara 85th in piano."
+  },
+  {
+   "on": "The correlation coefficient",
+   "arka": "The relative weight of shared factors (0–1). Parent–child height ≈ .50."
+  },
+  {
+   "on": "Examples of correlation",
+   "arka": "English/metric measurement 1; U.S. men’s height–weight .41; SAT–GPA ≈ .60; income–education ≈ .40; income–phone number 0."
+  },
+  {
+   "on": "Low correlation in a selected group",
+   "arka": "Because aptitude varies little among graduate students, the aptitude test–success correlation is much lower."
+  },
+  {
+   "on": "Intelligent women and their husbands",
+   "arka": "“They marry less intelligent men” = “The correlation of spouses’ intelligence is imperfect.” Algebraically equivalent."
+  },
+  {
+   "on": "David Freedman",
+   "arka": "In a trial, the side that must explain regression to the jury loses."
+  },
+  {
+   "on": "Explanation vs cause",
+   "arka": "Regression has an explanation (luck) but no cause; the mind, however, wants causal force."
+  },
+  {
+   "on": "The business commentator",
+   "arka": "One who says “this year was good because last year was bad” tells the truth but won’t last long on air."
+  },
+  {
+   "on": "The energy drink headline",
+   "arka": "Depressed children are an extreme group; they improve somewhat without the drink, headstands or cat hugging."
+  },
+  {
+   "on": "The control group",
+   "arka": "A treatment’s effect requires comparison with an untreated (preferably placebo) group; the control group also improves through regression."
+  },
+  {
+   "on": "Howard Wainer’s list",
+   "arka": "A long list of eminent researchers who confused correlation with causation."
+  },
+  {
+   "on": "The Bazerman store example",
+   "arka": "$11, 23, 18, 29 million (total 61) → $67.1 million. Add more than 10% to the weak stores, less to the strong."
+  },
+  {
+   "on": "Speaking of: criticism",
+   "arka": "“She says experience has taught her that criticism is more effective than praise. What she doesn’t understand is that it’s all due to regression to the mean.”"
+  },
+  {
+   "on": "Speaking of: the interview",
+   "arka": "“Perhaps his second interview was less impressive than the first because he was afraid of disappointing us, but more likely it was his first that was unusually good.”"
+  },
+  {
+   "on": "Speaking of: screening",
+   "arka": "“Our screening procedure is good but not perfect, so we should anticipate regression. We shouldn’t be surprised that the very best candidates often fail to meet our expectations.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

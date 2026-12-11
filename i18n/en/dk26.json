@@ -1,0 +1,619 @@
+{
+ "id": "dk26",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Linda: Less Is More",
+ "alt": "The conjunction fallacy, the confusion of plausibility with probability, and the “less is more” pattern",
+ "ozet": "The Linda problem shows that representativeness can defeat even a simple rule of logic: “feminist bank teller” is judged more probable than “bank teller.” Kahneman explains the conjunction fallacy, why detailed scenarios are persuasive but less probable, Hsee’s dinnerware experiment, and why asking “how many?” reduces the error. The chapter closes with the scientific controversy the Linda problem provoked.",
+ "dersler": [
+  {
+   "baslik": "Linda’s description and the eight scenarios",
+   "metin": "Kahneman and Amos’s best-known and most controversial experiment involved a fictitious lady called Linda. Linda is thirty-one years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in antinuclear demonstrations. Audiences who heard this description in the 1980s always laughed, because they knew immediately that Linda had attended Berkeley, famous at the time for its radical, politically engaged students. In one experiment, participants were given eight possible scenarios for Linda: elementary school teacher; works in a bookstore and takes yoga classes; active in the feminist movement; psychiatric social worker; member of the League of Women Voters; bank teller; insurance salesperson; bank teller and active in the feminist movement. The author admits that the problem shows its age: the League of Women Voters is no longer as prominent, and the idea of a feminist “movement” sounds quaint given the change in the status of women. Still, the almost perfect consensus of judgments is easy to guess even today: Linda is a very good fit for an active feminist, a fairly good fit for someone who works in a bookstore and takes yoga classes, and a very poor fit for a bank teller or an insurance salesperson.",
+   "noktalar": [
+    "Linda: 31, single, outspoken, bright, philosophy major, social justice and antinuclear",
+    "In the 1980s audiences thought of Berkeley and laughed",
+    "Eight scenarios; the critical ones: “bank teller” and “feminist bank teller”",
+    "A very good fit for a feminist, a very poor fit for a bank teller"
+   ]
+  },
+  {
+   "baslik": "The Venn diagram: adding detail can only lower probability",
+   "metin": "The critical question is: does Linda look more like a bank teller, or like a bank teller who is active in the feminist movement? Everyone agrees that she fits the idea of a “feminist bank teller” better than the stereotype of bank tellers; the stereotypical bank teller is not a feminist activist, and adding that detail makes for a more coherent story. The twist comes in the judgment of probability, because there is a logical relation between the two scenarios. Think in terms of Venn diagrams: the set of feminist bank tellers is wholly included in the set of bank tellers; every feminist bank teller is a bank teller. Therefore the probability that Linda is a feminist bank teller must be lower than the probability that she is a bank teller. When you specify a possible event in greater detail, you can only lower its probability. The problem thus sets up a conflict between the intuition of representativeness and the logic of probability.",
+   "noktalar": [
+    "Feminist bank teller makes a more coherent story than the bank-teller stereotype",
+    "The set of feminist bank tellers is a subset of the set of bank tellers",
+    "P(feminist bank teller) ≤ P(bank teller)",
+    "Adding detail can only lower probability",
+    "A conflict between representativeness and logic"
+   ]
+  },
+  {
+   "baslik": "The gray metal desk: representativeness defeated logic",
+   "metin": "The first experiment was between-subjects: each participant saw a list of seven outcomes that included only one of the critical items. Some ranked by resemblance, others by likelihood; as with Tom W, the two rankings were identical, and “feminist bank teller” ranked above “bank teller” in both. Then they moved to a within-subject design: they used the list with “bank teller” in sixth position and “feminist bank teller” last. They were so sure participants would notice the relation between the two outcomes and rank them consistently with logic that they did not think a special experiment was worthwhile. An assistant running another experiment in the lab had participants fill out the new Linda questionnaire while signing out, just before they got paid. About ten questionnaires had accumulated in a tray on the assistant’s desk when Kahneman glanced at them and found that all of them had ranked “feminist bank teller” as more probable. He was so surprised that he still has a “flashbulb memory” of the gray color of the metal desk and of where everyone was. He immediately called Amos in great excitement: they had pitted logic against representativeness, and representativeness had won!",
+   "noktalar": [
+    "Between-subjects: similarity ranking = probability ranking",
+    "Within-subject: bank teller 6th, feminist bank teller 8th",
+    "A special experiment was thought unnecessary; the questionnaire was filled in at sign-out",
+    "All ~10 questionnaires judged “feminist bank teller” more probable",
+    "The gray metal desk: a flashbulb memory"
+   ]
+  },
+  {
+   "baslik": "89%, 85% and “So what?”",
+   "metin": "In the language of this book, they had observed a failure of System 2: since both outcomes were in the same ranking, participants had a fair opportunity to detect the relevance of the logical rule, but they did not take it. When they extended the experiment, they found that 89% of the undergraduates in their sample violated the logic of probability. Confident that statistically sophisticated respondents would do better, they gave the questionnaire to doctoral students in the decision-science program of the Stanford Graduate School of Business, all of whom had taken several advanced courses in probability, statistics and decision theory. They were surprised again: 85% of them also ranked “feminist bank teller” as more likely. In what they later described as “increasingly desperate” attempts, they asked large groups only the stark two-option question: which is more probable, “Linda is a bank teller” or “Linda is a bank teller and is active in the feminist movement”? About 85% to 90% of undergraduates at several major universities chose the second, contrary to logic. The sinners seemed to have no shame: when Kahneman asked his large undergraduate class in some indignation, “Do you realize that you have violated an elementary logical rule?” someone in the back row shouted, “So what?”, and a graduate student who made the same error said, “I thought you just asked for my opinion.”",
+   "noktalar": [
+    "89% of undergraduates violated logic",
+    "So did 85% of Stanford decision-science doctoral students",
+    "In the stark two-option version, 85–90% were wrong",
+    "“So what?” and “I thought you just asked for my opinion”",
+    "The opportunity was there, but System 2 did not use it"
+   ]
+  },
+  {
+   "baslik": "The conjunction fallacy and Gould’s homunculus",
+   "metin": "The word “fallacy” is used, in general, when people fail to apply a logical rule that is obviously relevant. Kahneman and Amos introduced the idea of the conjunction fallacy: judging a conjunction of two events (here, bank teller and feminist) to be more probable than one of the events (bank teller) in a direct comparison. As in the Müller-Lyer illusion, the fallacy remains attractive even when you recognize it for what it is. The naturalist Stephen Jay Gould described his own struggle with the Linda problem: he knew the correct answer, of course, yet he wrote that “a little homunculus in my head continues to jump up and down, shouting at me—‘but she can’t just be a bank teller; read the description.’” The little homunculus is, of course, Gould’s System 1 speaking to him in insistent tones; the two-system terminology did not yet exist when he wrote.",
+   "noktalar": [
+    "Fallacy: failing to apply an obviously relevant logical rule",
+    "The conjunction fallacy: judging A and B more probable than A alone",
+    "Like Müller-Lyer: still attractive even when recognized",
+    "Gould’s homunculus = the insistent voice of System 1"
+   ]
+  },
+  {
+   "baslik": "64% versus 15%: explicit comparison wakes up System 2",
+   "metin": "There was only one study in which the correct answer to the short version of Linda was the majority response: 64% of a group of social science graduate students at Stanford and Berkeley correctly judged “feminist bank teller” to be less probable than “bank teller.” In the original eight-outcome version, only 15% of a similar group had made that choice. The difference is instructive: in the long version the two critical outcomes were separated by an intervening item (insurance salesperson), and readers judged each outcome independently without comparing them. The short version required an explicit comparison; this mobilized System 2 and allowed most of the statistically sophisticated students to avoid the fallacy. Unfortunately, the reasoning of the substantial minority of this knowledgeable group who chose incorrectly (36%) was not explored. The probability judgments in both the Tom W and Linda problems corresponded precisely to judgments of representativeness (similarity to stereotypes). Representativeness belongs to a cluster of closely related basic assessments that are likely to be generated together. The most representative outcomes combine with the personality description to produce the most coherent stories; the most coherent stories are not necessarily the most probable, but they are plausible, and the notions of coherence, plausibility and probability are easily confused by the unwary.",
+   "noktalar": [
+    "Short version: 64% of Stanford/Berkeley social science graduate students correct",
+    "Eight-outcome version: only 15% correct in a similar group",
+    "The intervening item (insurance salesperson) prevented comparison",
+    "Explicit comparison mobilizes System 2",
+    "Coherence, plausibility and probability are easily confused"
+   ]
+  },
+  {
+   "baslik": "The scenario trap: detail persuades but lowers the chance of coming true",
+   "metin": "The uncritical substitution of plausibility for probability has pernicious effects when scenarios are used as tools of forecasting. Two scenarios were given to different groups, who were asked to evaluate their probability: “A massive flood somewhere in North America next year, in which more than 1,000 people drown” and “An earthquake in California sometime next year, causing a flood in which more than 1,000 people drown.” The California earthquake scenario is more plausible, but its probability is certainly smaller. As expected, the richer, more detailed scenario was judged more probable, contrary to logic. This is a trap for forecasters and their clients: adding detail to scenarios makes them more persuasive, but less likely to come true. On the other hand, the questions “Mark has hair / Mark has blond hair” or “Jane is a teacher / Jane is a teacher and walks to work” have the same logical structure as Linda but cause no fallacy, because the more detailed outcome is only more detailed — it is not more plausible or a better story. In the absence of a competing intuition, logic prevails.",
+   "noktalar": [
+    "A North American flood vs a flood caused by a California earthquake (1,000+ drowned)",
+    "The detailed scenario was judged more probable (contrary to logic)",
+    "Detail: more persuasive, less probable",
+    "Mark’s hair / blond hair; Jane the teacher / the teacher who walks: no fallacy",
+    "Without a competing intuition, logic prevails"
+   ]
+  },
+  {
+   "baslik": "Hsee’s dinnerware sets: less is more",
+   "metin": "Christopher Hsee of the University of Chicago asked people to price dinnerware sets offered in a store’s clearance sale, where dinnerware regularly runs between $30 and $60. Set A had 40 pieces: 8 dinner plates, 8 soup/salad bowls, 8 dessert plates (all in good condition), 8 cups (2 of them broken) and 8 saucers (7 of them broken). Set B had 24 pieces: 8 dinner plates, 8 bowls and 8 dessert plates, all in good condition. One group saw the two sets side by side (joint evaluation; within-subject); the other two groups saw only one (single evaluation; between-subjects). Since Set A contains all of Set B’s pieces plus seven more intact ones, it must be worth more; indeed, in joint evaluation participants were willing to pay a little more for A: $32 versus $30. In single evaluation the result reversed: B was priced much higher than A, $33 versus $23. The reason: sets are represented by norms and prototypes; the average value of the dishes in A is much lower, because no one wants to pay for broken dishes. If the average dominates the evaluation, it is not surprising that B is valued more. Hsee called this pattern “less is more”: removing 16 items from A (7 of them intact) improves its value.",
+   "noktalar": [
+    "A: 40 pieces (2 cups and 7 saucers broken); B: 24 intact pieces",
+    "Joint evaluation: A $32, B $30 (logical)",
+    "Single evaluation: B $33, A $23 (less is more)",
+    "System 1 represents a set by its average/prototype",
+    "Removing 16 pieces (7 intact) from A increases its value"
+   ]
+  },
+  {
+   "baslik": "Baseball cards, sum-like variables, and the structure shared with Linda",
+   "metin": "The experimental economist John List replicated Hsee’s finding in a real market for baseball cards. He auctioned sets of ten high-value cards and identical sets to which three cards of modest value had been added. As in the dinnerware experiment, the larger sets were valued more in joint evaluation but less in single evaluation. From the perspective of economic theory this is troubling: the economic value of a dinnerware set or a card collection is a sum-like variable; adding a positively valued item can only increase the value. The Linda problem and the dinnerware problem have exactly the same structure; probability, like economic value, is a sum-like variable: P(Linda is a teller) = P(Linda is a feminist teller) + P(Linda is a non-feminist teller). This is why single evaluations of the Linda problem also produce a less-is-more pattern: System 1 averages instead of adding, so when the non-feminist bank tellers are removed from the set, subjective probability increases. But the sum-like nature of the variable is less obvious for probability than for money. As a result, joint evaluation eliminates the error in Hsee’s experiment but not in the Linda experiment.",
+   "noktalar": [
+    "John List: 10 valuable cards vs +3 modest cards; the same reversal",
+    "Value is a sum-like variable; so is probability",
+    "P(teller) = P(feminist teller) + P(non-feminist teller)",
+    "System 1 averages instead of adding",
+    "Joint evaluation removes the error for dinnerware, not for Linda"
+   ]
+  },
+  {
+   "baslik": "Borg and Wimbledon; the green-and-red die",
+   "metin": "Linda was not the only conjunction error that survived joint evaluation. In one study, participants were asked to rank four possible outcomes of the next Wimbledon tournament from most to least probable; when the study was conducted, Björn Borg was the dominant tennis player of the day. The options: A) Borg will win the match. B) Borg will lose the first set. C) Borg will lose the first set but win the match. D) Borg will win the first set but lose the match. The critical items are B and C; B is the more inclusive event, and its probability must be higher than that of an event it includes. Contrary to logic, but not to representativeness or plausibility, 72% assigned B a lower probability than C. To head off the objection that the fallacy comes from misinterpreting the word “probability,” they constructed a problem in which the events were not described in words and the term probability did not appear at all: a regular six-sided die with four green faces and two red faces would be rolled 20 times. Participants would choose one of three sequences of greens (G) and reds (R) and (hypothetically) win $25 if it showed up: RGRRR, GRGRRR, GRRRRR. Because the die has twice as many green as red faces, the first sequence is quite unrepresentative (like Linda being a bank teller). The second contains six tosses and fits the die better with two G’s; but it was built by adding a G to the beginning of the first, so it can only be less likely (the nonverbal equivalent of the feminist bank teller). Almost two-thirds of respondents preferred to bet on the second sequence. When presented with arguments for the two choices, however, a large majority found the correct argument (favoring the first sequence) more convincing.",
+   "noktalar": [
+    "Borg: B (loses the first set) includes C (loses the first set but wins)",
+    "72% gave B a lower probability than C",
+    "The die: 4 green and 2 red faces; 20 rolls; a $25 prize",
+    "GRGRRR = RGRRR with a G added at the start; less probable",
+    "~2/3 chose the second sequence; shown the arguments, the majority found the right one"
+   ]
+  },
+  {
+   "baslik": "A breakthrough: “how many of the 100?” instead of “what percentage?”",
+   "metin": "The next problem was a breakthrough, because they finally found a condition in which the conjunction fallacy was much reduced. Two groups saw slightly different versions of the same problem: a health survey was conducted in a sample of adult males in British Columbia, of all ages and occupations. The version on the left asked what percentage of the men surveyed had had one or more heart attacks, and what percentage were both over 55 years old and had had one or more heart attacks. The version on the right asked the same thing as how many of the 100 participants…? The error rate was 65% in the group that saw the version on the left and only 25% in the group that saw the version on the right. A likely explanation: the reference to 100 individuals brings a spatial representation to mind. Imagine a crowd in a room being told, “Those whose names begin with the letters A to L are told to gather in the front left corner,” and then being sorted further; the relation of inclusion is now obvious, and those whose names begin with C are a subset of the crowd in the front left corner. In the health question, the heart attack victims gather in a corner of the room, and some of them are under 55. Not everyone will share this vivid imagery, but many later experiments showed that this format, known as the frequency representation, makes it easy to see that one group is wholly included in the other. A question phrased as “how many?” makes you think of individuals; the same question phrased as “what percentage?” does not.",
+   "noktalar": [
+    "The health survey: adult males in British Columbia",
+    "“What percentage?” version: 65% errors",
+    "“How many of the 100 participants?” version: 25% errors",
+    "The frequency representation makes inclusion visible (the corner-of-the-room image)",
+    "“How many?” makes you think of individuals"
+   ]
+  },
+  {
+   "baslik": "A lazy System 2, the norms of controversy, and “Speaking of Less Is More”",
+   "metin": "One conclusion from these studies is that System 2 is not impressively alert. Participants “knew” the logic of Venn diagrams but did not apply it reliably even when all the relevant information was in front of them. The absurdity was easily noticed in the dinnerware study and in the “how many?” format, but thousands of people failed to notice it in the original Linda problem; the conjunction seemed plausible, and that sufficed for System 2’s endorsement. According to the author, if their next vacation had depended on it, if they had been given unlimited time and told not to answer until they were sure, most participants would have avoided the fallacy; but that was not the case, and they answered quickly, as if they had just been “asked for their opinion.” The dinnerware and Linda problems have the same structure but yield different results: with dinnerware, intuition governs in the between-subjects condition and logic in joint evaluation; with Linda, intuition often beats logic even in joint evaluation. Kahneman and Amos thought these blatant violations of logic would persuade the doubters; they were wrong. The Linda problem became a magnet for critics; some argued it was reasonable to understand the word “probability” as “plausibility,” and it was claimed that if one illusion could be weakened, others could be as well. The evidence from between-subjects experiments was not refuted — it was simply not addressed. The net effect: their work became more visible to the general public, and their credibility among scholars in the field suffered a small dent. The author cites the courtroom: lawyers raise doubts about the strongest arguments to demolish a case and focus on the weakest part of testimony to discredit a witness; focusing on weaknesses is also normal in politics. He does not think it appropriate in scientific debate, but has come to accept it as a fact of life. When he asked Ralph Hertwig, a persistent critic of the Linda problem, why they had focused only on the conjunction fallacy, Hertwig smiled and said, “It was more interesting.” The chapter’s closing sentences: they constructed a very complicated scenario and called it highly probable, but it is only a plausible story; they added a cheap gift to the expensive product and made the whole deal less attractive — less is more; in most situations a direct comparison makes people more careful and more logical, but not always.",
+   "noktalar": [
+    "System 2 is not very alert; plausibility suffices for its endorsement",
+    "With dinnerware, joint evaluation brings logic; with Linda, it often does not",
+    "Linda became a magnet for critics; the between-subjects evidence was not addressed",
+    "Hertwig: “It was more interesting”",
+    "“A complicated scenario is not probable, only plausible”",
+    "“Adding a cheap gift to an expensive product weakened the offer”"
+   ]
+  }
+ ],
+ "puf": [
+  "Whenever you see a new “and” step in an investment thesis (this will happen AND that will happen AND this other thing will happen), remember that the overall probability falls; multiply the probabilities of the steps.",
+  "Look at a very detailed, coherent scenario presented by a consultant or analyst by asking “is it probable?” rather than “is it persuasive?”",
+  "Think of probabilities as “how many out of 100 people/cases?” instead of percentages; inclusion relations become easier to see.",
+  "When selling a bundle, adding a low-quality “gift” to a good product can lower the value of the whole offer in single evaluation.",
+  "On a product or résumé that will be presented on its own, remove the weak items; they lower the average impression (less is more).",
+  "Comparing options side by side usually leads to more logical decisions; for important decisions, evaluate alternatives together rather than one at a time.",
+  "But know that there are cases where side-by-side comparison is not enough either; a plausible story can still beat logic.",
+  "Recognize the voice in your head saying “but it fits the story so well” as Gould’s homunculus, and check the set logic.",
+  "The more detailed the narrative about a company — “first this happens, then that, and finally the stock doubles” — the more cautious you should be.",
+  "For an important probability decision, slow down and ask yourself “is this a subset?”; System 2 is lazy, so call on it deliberately.",
+  "If the other side in a debate attacks only your weakest example, remember that this does not refute all the evidence.",
+  "In scenario planning, also evaluate the less detailed, broader categories separately; the broader event is always more probable."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A strategy consultant presents, in a very persuasive pitch, the scenario “Next year interest rates will fall, housing demand will then explode, and construction stocks will double,” and calls it “highly probable.”",
+   "soru": "From the chapter’s perspective, which is the most accurate assessment?",
+   "secenekler": [
+    "As detail increases, the scenario becomes more probable and reliable",
+    "Each link lowers the probability; the scenario is plausible, not probable",
+    "If the pitch is persuasive, the probability is certainly high too",
+    "The order of the steps does not affect probability at all; all are equal"
+   ],
+   "aciklama": "Adding detail makes a scenario more persuasive but less probable. The sentence at the end of the chapter: They constructed a very complicated scenario and insisted on calling it highly probable. It is not — it is only a plausible story."
+  },
+  {
+   "durum": "An e-commerce company sells a $200 high-quality coffee machine with a cheap plastic mug set added as a promotion. Sales drop unexpectedly.",
+   "soru": "Which concept from the chapter explains this result?",
+   "secenekler": [
+    "Less is more: the cheap add-on lowers the average impression",
+    "Anchoring: the mug set anchors the perceived price downward",
+    "Availability: the mug set comes to mind easily",
+    "Regression to the mean: sales were going to fall anyway"
+   ],
+   "aciklama": "The sentence at the end of the chapter: They added a cheap gift to the expensive product, and made the whole deal less attractive. In single evaluation, System 1 averages instead of adding."
+  },
+  {
+   "durum": "A friend says that, of the options “They will win the match” and “They will be behind at halftime but win the match,” the second is more probable for the favorite team, because “that’s this team’s character.”",
+   "soru": "This reasoning has the same structure as which example in the chapter?",
+   "secenekler": [
+    "Borg losing the first set but winning the match",
+    "Hsee’s dinnerware sets in single evaluation",
+    "The California earthquake and flood scenario",
+    "Gandhi’s age at death and anchoring"
+   ],
+   "aciklama": "In the Wimbledon example, 72% gave the event “loses the first set” a lower probability than “loses the first set but wins the match.” Far from including the first event, the second is a subset of it; it cannot be more probable."
+  },
+  {
+   "durum": "An insurance company is testing two brochures with customers: one says “8% of policyholders report at least one claim per year,” the other says “8 out of every 100 policyholders report at least one claim per year.”",
+   "soru": "According to the findings in the chapter, which format makes inclusion relations easier to understand?",
+   "secenekler": [
+    "The percentage format, because it looks more scientific",
+    "The two are fully equivalent; there is no difference in perception",
+    "The frequency format; “8 out of 100” makes you think of individuals",
+    "The percentage format, because it is both shorter and more memorable"
+   ],
+   "aciklama": "In the health survey experiment, the error rate was 65% in the “what percentage?” version and 25% in the “how many of the 100 participants?” version. The frequency representation makes individuals and subgroups visible."
+  },
+  {
+   "durum": "A recruiter reads a description of a candidate: “Detail-oriented, good with numbers, organized.” She then judges the chance that the candidate is “an accountant” to be lower than the chance that he is “an accountant who volunteers at a chess club on weekends.”",
+   "soru": "What is the recruiter’s mistake?",
+   "secenekler": [
+    "Giving too much weight to the base rate",
+    "Resisting anchoring too much",
+    "Committing the conjunction fallacy",
+    "Exaggerating the sample size"
+   ],
+   "aciklama": "Judging the conjunction of two features more probable than a single feature is the conjunction fallacy; every “accountant and chess volunteer” is already an accountant."
+  },
+  {
+   "durum": "A friend updating his résumé wants to add three short, unrelated high-school jobs beneath his two prestigious work experiences: “The more, the better.”",
+   "soru": "According to Hsee’s finding, what may happen when the résumé is evaluated on its own?",
+   "secenekler": [
+    "It will certainly look stronger because total experience increases",
+    "The weak items may lower the average impression and reduce its value",
+    "The reader will look only at the best item and skip the others",
+    "The extra items will have no effect; the result will be the same in any case"
+   ],
+   "aciklama": "In single evaluation, System 1 represents sets by their average and prototype; weak pieces, like broken dishes, lower the value of the whole (less is more)."
+  },
+  {
+   "durum": "At an investment committee, the performance of two fund managers is presented side by side in the same table rather than in separate meetings.",
+   "soru": "According to the chapter, which statement about this arrangement is most accurate?",
+   "secenekler": [
+    "Seeing them side by side always and definitely guarantees a logical decision",
+    "Seeing them side by side has no effect on decision quality",
+    "A direct comparison usually helps, but not always",
+    "Presenting them separately always leads to more logical decisions"
+   ],
+   "aciklama": "The sentence at the end of the chapter: In most situations, a direct comparison makes people more careful and more logical. But not always; sometimes intuition beats logic even when the correct answer stares you in the face."
+  },
+  {
+   "durum": "After working through the Linda problem, a friend learns the correct answer but admits, “Still, a voice inside me says ‘she can’t just be a bank teller.’”",
+   "soru": "According to the chapter, what does this show?",
+   "secenekler": [
+    "That your friend does not understand the rules of logic",
+    "That intuition is more reliable in problems of this kind",
+    "That the Linda problem was actually set up incorrectly",
+    "That the fallacy keeps its appeal even when it is recognized"
+   ],
+   "aciklama": "Like the Müller-Lyer illusion, the conjunction fallacy remains attractive even after it is recognized. Gould’s “homunculus” describes this; that voice is System 1."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the definition in the book, what is the conjunction fallacy?",
+   "secenekler": [
+    "Judging A and B more probable than A alone in a direct comparison",
+    "Constantly confusing an event with another event very similar to it",
+    "Generalizing about a large population from a small sample",
+    "Setting the probability of an event according to the first number heard"
+   ],
+   "aciklama": "The conjunction fallacy is judging a conjunction of two events to be more probable than one of the events in a direct comparison."
+  },
+  {
+   "soru": "Why did audiences who heard Linda’s description in the 1980s laugh?",
+   "secenekler": [
+    "Because they found the idea of Linda being a bank teller funny",
+    "Because the description was very long and detailed",
+    "Because they immediately inferred that Linda had attended Berkeley",
+    "Because Kahneman told the description as a joke"
+   ],
+   "aciklama": "Berkeley was famous at the time for its radical, politically engaged students; audiences immediately knew that Linda had attended it."
+  },
+  {
+   "soru": "In which positions were “bank teller” and “feminist bank teller” on the Linda list?",
+   "secenekler": [
+    "In the first two positions",
+    "In the middle, 4th and 5th",
+    "3rd and 5th",
+    "6th and last (8th)"
+   ],
+   "aciklama": "In the within-subject version, “bank teller” was in sixth position and “feminist bank teller” was the last item."
+  },
+  {
+   "soru": "In the extended experiment, what percentage of undergraduates violated the logic of probability?",
+   "secenekler": [
+    "64%",
+    "72%",
+    "85%",
+    "89%"
+   ],
+   "aciklama": "89% of undergraduates violated it; among the Stanford decision-science doctoral students the figure was 85%."
+  },
+  {
+   "soru": "What was the result among the decision-science doctoral students at the Stanford Graduate School of Business?",
+   "secenekler": [
+    "85% ranked “feminist bank teller” as more probable",
+    "Almost all gave the correct answer, consistent with logic",
+    "Half answered correctly and half incorrectly",
+    "They found the question meaningless and did not answer"
+   ],
+   "aciklama": "Although they had taken advanced courses in probability and statistics, 85% fell into the fallacy."
+  },
+  {
+   "soru": "What was the reply from the back row to Kahneman’s question, “Do you realize that you have violated an elementary logical rule?”",
+   "secenekler": [
+    "“We misunderstood the question.”",
+    "“The description was misleading.”",
+    "“It was a trick.”",
+    "“So what?”"
+   ],
+   "aciklama": "Someone in the back row shouted, “So what?”; a graduate student said, “I thought you just asked for my opinion.”"
+  },
+  {
+   "soru": "In the book’s terms, what does Stephen Jay Gould’s “homunculus” represent?",
+   "secenekler": [
+    "System 2’s careful control",
+    "System 1’s insistent intuition",
+    "Repressed memories in the unconscious",
+    "The effect of statistical training"
+   ],
+   "aciklama": "The homunculus that shouts “but she can’t just be a bank teller; read the description” is Gould’s System 1."
+  },
+  {
+   "soru": "In the only study in which the correct answer to the short (two-option) version was the majority response, what was the figure?",
+   "secenekler": [
+    "15%",
+    "36%",
+    "64%",
+    "85%"
+   ],
+   "aciklama": "64% of social science graduate students at Stanford and Berkeley answered correctly; in the eight-outcome version, the figure in a similar group was 15%."
+  },
+  {
+   "soru": "What was the reason for the low proportion of correct answers in the long (eight-option) version?",
+   "secenekler": [
+    "Outcomes were judged separately because of the intervening item",
+    "Participants were given less time",
+    "The description was written to be longer and more detailed",
+    "Participants in this group knew much less statistics"
+   ],
+   "aciklama": "The intervening item “insurance salesperson” separated the two critical outcomes; readers judged them independently without comparing them. The short version mobilized System 2 through explicit comparison."
+  },
+  {
+   "soru": "What happened with the scenarios “a massive flood in North America” and “a flood caused by a California earthquake”?",
+   "secenekler": [
+    "The North American flood was correctly judged more probable",
+    "The two scenarios were judged almost exactly equally probable",
+    "The more detailed California scenario was judged more probable",
+    "Participants judged both scenarios impossible"
+   ],
+   "aciklama": "The richer, more detailed scenario received a higher probability, contrary to logic; detail persuades but lowers probability."
+  },
+  {
+   "soru": "Why does the question “Mark has hair / Mark has blond hair” not produce a fallacy?",
+   "secenekler": [
+    "Because its logical structure is completely different from Linda’s",
+    "Because participants find blond hair rare",
+    "Because the detailed option is not a more plausible story",
+    "Because the question was put only to experts"
+   ],
+   "aciklama": "The logical structure is the same; but the detailed option is only more detailed — not more coherent or a better story. In the absence of a competing intuition, logic prevails."
+  },
+  {
+   "soru": "In Hsee’s experiment, how were the sets priced in single evaluation?",
+   "secenekler": [
+    "A $32, B $30",
+    "Both around $30",
+    "A $40, B $24",
+    "B $33, A $23"
+   ],
+   "aciklama": "In single evaluation, B (24 intact pieces) was priced at $33 and A (40 pieces, some broken) at $23; in joint evaluation, A was $32 and B $30."
+  },
+  {
+   "soru": "How many saucers were broken in dinnerware Set A?",
+   "secenekler": [
+    "2 of them",
+    "5 of them",
+    "7 of them",
+    "All 8"
+   ],
+   "aciklama": "In Set A, 2 of the 8 cups and 7 of the 8 saucers were broken."
+  },
+  {
+   "soru": "What is the reason for Hsee’s “less is more” pattern?",
+   "secenekler": [
+    "System 1 represents sets by their average and prototype",
+    "Participants miscounted the number of pieces",
+    "The repair cost of the broken pieces was being calculated",
+    "Participants distrusted the store’s clearance sale"
+   ],
+   "aciklama": "Sets are represented by norms and prototypes; broken pieces lower the average value. When the average dominates, the smaller set seems more valuable."
+  },
+  {
+   "soru": "In John List’s baseball card auction, how were the larger sets valued in single evaluation?",
+   "secenekler": [
+    "More valuable than the smaller sets",
+    "Less valuable than the smaller sets",
+    "Exactly equal to the smaller sets",
+    "They received no bids"
+   ],
+   "aciklama": "As in the dinnerware experiment: the larger sets were valued more in joint evaluation but less in single evaluation."
+  },
+  {
+   "soru": "According to the book, what common property do probability and economic value share?",
+   "secenekler": [
+    "Both are average-like variables",
+    "Both are measured only by intuition",
+    "Both are sum-like variables",
+    "Neither is affected by anchoring"
+   ],
+   "aciklama": "P(teller) = P(feminist teller) + P(non-feminist teller). System 1, however, averages instead of adding."
+  },
+  {
+   "soru": "In which experiment did joint evaluation eliminate the error?",
+   "secenekler": [
+    "The Linda (bank teller) experiment",
+    "The green-and-red die experiment",
+    "The Borg (Wimbledon) experiment",
+    "Hsee’s dinnerware experiment"
+   ],
+   "aciklama": "The sum-like nature of the variable is more obvious with money; that is why joint evaluation removes the error for dinnerware but not for Linda."
+  },
+  {
+   "soru": "In the Borg study, what percentage of participants gave “loses the first set” a lower probability than “loses the first set but wins the match”?",
+   "secenekler": [
+    "25%",
+    "64%",
+    "72%",
+    "89%"
+   ],
+   "aciklama": "72%, contrary to logic, gave the more inclusive B a lower probability than C."
+  },
+  {
+   "soru": "What were the properties of the die in the die experiment?",
+   "secenekler": [
+    "4 green and 2 red faces; 20 rolls",
+    "3 green and 3 red faces; 10 rolls",
+    "2 green and 4 red faces; 20 rolls",
+    "5 green and 1 red face; 100 rolls"
+   ],
+   "aciklama": "A regular die with four green faces and two red faces was to be rolled 20 times; there was a (hypothetical) $25 prize for choosing the right sequence."
+  },
+  {
+   "soru": "In the die experiment, which sequence did almost two-thirds of participants prefer to bet on?",
+   "secenekler": [
+    "RGRRR",
+    "GRGRRR",
+    "GRRRRR",
+    "None of them"
+   ],
+   "aciklama": "GRGRRR was preferred because it fits the die better (two G’s); yet it is less probable, since it was built by adding a G to the beginning of RGRRR."
+  },
+  {
+   "soru": "In the health survey problem, what were the error rates for the “what percentage?” and “how many of the 100 participants?” versions?",
+   "secenekler": [
+    "85% and 64%",
+    "25% and 65%",
+    "50% in both",
+    "65% and 25%"
+   ],
+   "aciklama": "The error rate was 65% in the version asking for a percentage and 25% in the version asking for a frequency."
+  },
+  {
+   "soru": "How did Ralph Hertwig explain why critics focused only on the conjunction fallacy?",
+   "secenekler": [
+    "“It was more interesting.”",
+    "“It was the one with the weakest evidence.”",
+    "“We didn’t know about the other findings.”",
+    "“It was your suggestion.”"
+   ],
+   "aciklama": "Hertwig smiled and said, “It was more interesting,” adding that the Linda problem had attracted so much attention that they had no reason to complain."
+  },
+  {
+   "soru": "According to the author, what was the net effect of the Linda controversy?",
+   "secenekler": [
+    "Their credibility in academia rose greatly and permanently",
+    "Public visibility rose, while academic credibility fell slightly",
+    "The heuristics approach was completely abandoned and forgotten in the field",
+    "The between-subjects experiments were conclusively refuted"
+   ],
+   "aciklama": "Their work became more visible to the general public, while their credibility among scholars in the field suffered a small dent."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Linda’s description",
+   "arka": "31 years old, single, outspoken, very bright; majored in philosophy; concerned with discrimination and social justice, took part in antinuclear demonstrations."
+  },
+  {
+   "on": "Venn logic",
+   "arka": "Feminist bank tellers ⊂ bank tellers. P(feminist bank teller) ≤ P(bank teller). Detail can only lower probability."
+  },
+  {
+   "on": "Conjunction fallacy",
+   "arka": "Judging the conjunction of two events more probable than a single event in a direct comparison."
+  },
+  {
+   "on": "The gray metal desk",
+   "arka": "All ~10 questionnaires filled in at sign-out judged “feminist bank teller” more probable: “representativeness had won!”"
+  },
+  {
+   "on": "89% and 85%",
+   "arka": "89% of undergraduates and 85% of Stanford decision-science doctoral students violated logic."
+  },
+  {
+   "on": "The stark two-option version",
+   "arka": "At several major universities, ~85–90% of undergraduates still chose wrongly."
+  },
+  {
+   "on": "“So what?”",
+   "arka": "The reply from the back row to Kahneman’s indignant question; another student: “I thought you just asked for my opinion.”"
+  },
+  {
+   "on": "Gould’s homunculus",
+   "arka": "“But she can’t just be a bank teller; read the description.” The voice of System 1, still attractive even when recognized."
+  },
+  {
+   "on": "64% vs 15%",
+   "arka": "In the short version, 64% of Stanford/Berkeley social science graduate students were correct; in the eight-item version, 15%."
+  },
+  {
+   "on": "Why is the short version better?",
+   "arka": "Explicit comparison mobilizes System 2; in the long version, the intervening item (insurance salesperson) prevents comparison."
+  },
+  {
+   "on": "Coherence ≠ probability",
+   "arka": "The most coherent stories are plausible but not the most probable; the unwary confuse the notions."
+  },
+  {
+   "on": "The flood scenarios",
+   "arka": "A flood caused by a California earthquake was judged more probable than a flood somewhere in North America; detail persuades but lowers probability."
+  },
+  {
+   "on": "Mark and Jane",
+   "arka": "“Has hair / has blond hair,” “teacher / teacher who walks to work”: same structure but no fallacy; without a competing intuition, logic prevails."
+  },
+  {
+   "on": "Hsee’s dinnerware",
+   "arka": "Joint: A $32, B $30. Single: B $33, A $23. Removing 16 pieces (7 intact) from A increases its value."
+  },
+  {
+   "on": "Joint vs single evaluation",
+   "arka": "Joint (within-subject): options side by side. Single (between-subjects): each person sees one option."
+  },
+  {
+   "on": "John List",
+   "arka": "10 valuable cards vs +3 modest cards: in joint evaluation the larger set is worth more, in single evaluation less."
+  },
+  {
+   "on": "Sum-like variable",
+   "arka": "Value and probability add up; System 1 averages instead. P(teller) = P(feminist teller) + P(non-feminist teller)."
+  },
+  {
+   "on": "The Borg example",
+   "arka": "72% gave “loses the first set” a lower probability than “loses the first set but wins the match.”"
+  },
+  {
+   "on": "The green-and-red die",
+   "arka": "4 green and 2 red faces; 20 rolls. RGRRR, GRGRRR, GRRRRR. ~2/3 chose GRGRRR; when shown the arguments, the majority sided with RGRRR."
+  },
+  {
+   "on": "Frequency representation",
+   "arka": "Asking “how many of 100 people?” makes you think of individuals and makes inclusion visible. Errors 65% → 25%."
+  },
+  {
+   "on": "The corner-of-the-room image",
+   "arka": "Those whose names begin with A–L gather in the front left corner; those beginning with C are a subset of them. Inclusion becomes concrete."
+  },
+  {
+   "on": "A lazy System 2",
+   "arka": "If their vacation had depended on the answer, most would have avoided the fallacy; but they answered as if just “asked for their opinion.”"
+  },
+  {
+   "on": "The norms of controversy",
+   "arka": "Lawyers attack the strongest argument to demolish a case and the weakest part to discredit a witness; the political style is common in social science too."
+  },
+  {
+   "on": "Hertwig",
+   "arka": "A persistent critic of the Linda problem: “It was more interesting.”"
+  },
+  {
+   "on": "Speaking of: a complicated scenario",
+   "arka": "“They constructed a very complicated scenario and insisted on calling it highly probable. It is not—it is only a plausible story.”"
+  },
+  {
+   "on": "Speaking of: a cheap gift",
+   "arka": "“They added a cheap gift to the expensive product, and made the whole deal less attractive. Less is more in this case.”"
+  },
+  {
+   "on": "Speaking of: direct comparison",
+   "arka": "“In most situations, a direct comparison makes people more careful and more logical. But not always.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "In the book’s experiment, which of these two versions produced the conjunction fallacy far less often?",
+   "secenekler": [
+    "The version on the left",
+    "The version on the right",
+    "Both equally",
+    "Neither produced any errors"
+   ],
+   "aciklama": "In the version on the right (“how many of the 100 participants?”) the error rate was 25%, and in the version on the left (“what percentage?”) it was 65%. The frequency representation makes inclusion visible."
+  },
+  {
+   "soru": "According to the book, what was the conjunction error rate in the group that saw this version?",
+   "secenekler": [
+    "25%",
+    "45%",
+    "65%",
+    "89%"
+   ],
+   "aciklama": "In the version on the left, which asks for a percentage, the error rate was 65%; in the version asking the same question as “how many of the 100 participants?”, it was 25%."
+  },
+  {
+   "soru": "According to Kahneman, why does this question format reduce the error?",
+   "secenekler": [
+    "Because it makes the question suitable only for people who know math",
+    "Because it makes the topic of heart attacks less emotional and frightening",
+    "Because it gives participants more time to think",
+    "Because it brings individuals and subgroups to mind"
+   ],
+   "aciklama": "The question “how many?” makes you think of individuals and evokes a spatial representation; it becomes clearly visible that heart attack victims over 55 are a subset of heart attack victims."
+  }
+ ]
+}

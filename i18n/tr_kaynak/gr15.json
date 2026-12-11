@@ -1,0 +1,612 @@
+{
+ "id": "gr15",
+ "kitap": "greene",
+ "bolum": "Kısım 1 — Baştan Çıkarıcı Karakter",
+ "baslik": "Karizmatik II — Karizmatik tipler, sembol ve tehlikeler",
+ "alt": "Peygamberden Olimposlu oyuncuya sekiz tarihsel tip ve karizmanın kırılganlığı",
+ "ozet": "Greene karizmatikleri sekiz tarihsel tipe ayırır: mucizevi peygamber (Jeanne d'Arc), otantik hayvan (Rasputin), şeytani sahne sanatçısı (Elvis), kurtarıcı (Lenin), guru (Krishnamurti), dram azizi (Evita), özgürleştirici (Malcolm X) ve Olimposlu oyuncu (de Gaulle). Modül her tipin hikâyesini ve kitabın çıkardığı dersi, Lamba sembolünü ve Robespierre'in düşüşüyle anlatılan tehlikeleri işler. Kehaneti, belirsiz sözleri, sahnelenmiş iyiliği ve nefreti araç olarak kullanma gibi öneriler, kitlesel manipülasyonu tanıman için eleştirel çerçevede aktarılır.",
+ "dersler": [
+  {
+   "baslik": "Tip 1 — Mucizevi peygamber: Jeanne d'Arc",
+   "metin": "1425'te Domrémy köyünden köylü bir kız olan Jeanne d'Arc ilk vizyonunu gördü: Aziz Mikail, Tanrı'nın onu Fransa'yı İngiliz işgalcilerden kurtarmak ve tacı meşru varis Dauphin'e (sonraki VII. Charles) geri vermek için seçtiğini söylüyordu. 1429'da köyünü terk etti; amacı uzaktaki Chinon'da sürgündeki sarayına sığınmış, tembel ve korkak bir genç olan Charles'la buluşmaktı. O dönemde dinsel vizyonları olan genç kızlar çoktu, ama asker Jean de Metz vizyonlarının ayrıntısından etkilendi: Orléans'ı kurtaracağını, kralı Reims'te taç giydireceğini, nerede yaralanacağını bile söylüyordu ve inançla parlıyordu. Savaşan çetelerle dolu 350 millik yolda hiç korku göstermedi. Charles onu sınamak için kendini saraylıların arasına gizleyip başka birini prens gibi giydirdi; Jeanne doğruca Charles'a yürüdü, reverans yaptı ve onun en gizli düşüncelerini yansıtıyormuş gibi konuştu. Birkaç gün sonra bu kararsız prens ona İngilizlere karşı bir ordu komuta etme izni verdi. Vita Sackville-West'in de yazdığı gibi, asker değildi, savaşı bilmiyordu, ama Tanrı'nın sözcüsü olduğuna inanıyor ve başkalarını da inandırıyordu.",
+   "noktalar": [
+    "1425 ilk vizyon; 1429 Chinon yolculuğu",
+    "Vizyonlarının ayrıntısı Jean de Metz'i ikna etti",
+    "350 millik tehlikeli yolda korkusuzluk",
+    "Kılık değiştirmiş Charles'ı kalabalıkta buldu",
+    "Asker değildi ama Tanrı'nın sözcüsü olduğuna inandırdı"
+   ]
+  },
+  {
+   "baslik": "Jeanne'dan ders: ayrıntı, odak ve kehanetin tuzağı",
+   "metin": "Greene mucizeleri bir kenara bırakıp Jeanne'ın sıradan dışı niteliklerini sayar. Vizyonları yoğundu ve onları öyle ayrıntılı anlatıyordu ki gerçek olmaları gerekiyormuş gibi geliyordu; kitaba göre ayrıntı en akıl almaz iddialara bile gerçeklik havası verir. Büyük bir düzensizlik döneminde son derece odaklıydı, otoriteyle konuşuyor ve insanların istediği şeyi öngörüyordu: İngilizler yenilecek, refah geri dönecekti. Bir köylünün sağduyusuna da sahipti; yolda Charles'ın tarifini duymuş ve sarayda oyunu sezip şımarık yüzünü kalabalıkta seçmiş olabilirdi. Ertesi yıl vizyonları ve özgüveni onu terk etti, hatalar yaptı ve İngilizlerin eline düştü; Greene “gerçekten insandı” der. Ardından modern bir ders çıkarır: geleceği büyük ayrıntılarla ve otoriteyle anlatırsan öne çıkarsın, kehanetin insanların duymak istediği şeyse büyüne kapılır ve sonraki olayları onun kanıtı sayarlar; inançları da kehaneti kendini gerçekleştiren bir kehanete dönüştürür. Norman Cohn'un alıntısı aynı mekanizmanın karanlık yüzünü gösterir: Orta Çağ'da toplumun kenarındaki yönünü kaybetmiş insanlar, ilahi görev iddia eden liderleri izleyip kendilerini seçkin hissediyordu. Korunmak için ayrıntılı ve kendinden emin bir vaadi, sırf ayrıntılı olduğu için doğru saymamak gerekir.",
+   "noktalar": [
+    "Ayrıntı en akıl almaz iddiaya gerçeklik havası verir",
+    "Düzensizlik içinde odak ve otorite",
+    "İnsanların duymak istediğini öngörmek",
+    "Kendini gerçekleştiren kehanet etkisi",
+    "Uyarı: ayrıntılı vaat doğru demek değildir (Cohn)"
+   ]
+  },
+  {
+   "baslik": "Tip 2 — Otantik hayvan: Rasputin",
+   "metin": "1905'te St. Petersburg'daki Kontes Ignatiev'in salonu, şifacı ve belki de aziz olarak tanınan kırk yaşındaki Sibiryalı keşiş Grigori Rasputin'i bekliyordu. Geldiğinde çoğu kişi hayal kırıklığına uğradı: çirkin, yağlı saçlı ve sakardı. Ama Rasputin konukların ellerini iri ellerinin arasına alıp gözlerinin derinine baktı; önce yargılayan bakışı birden şefkate ve neşeye dönüştü, bu zıtlık derin bir etki yarattı. Sesi sakin ve derindi, dili kabaydı ama fikirleri basit ve manevi gelen gerçekler taşıyordu; sonra birden öfkelenip “ruhlarınızı okuyorum, fazla şımartılmışsınız, daha sade olmalısınız” diye gürledi ve yeniden nazikleşti. Ardından bir halk şarkısı başlatıp kendine özgü ketlenmemiş bir dans etti, en çekici kadınların etrafında dönüp onlara cinsel imalı sözler fısıldadı. Kitap, sonraki aylarda dairesine gelen kadınlarla manevi konular konuşup birden en kaba cinsel tekliflere geçtiğini ve bunu “günah işlemeden nasıl tövbe edersin?” gibi bir dogmayla meşrulaştırdığını da anlatır. Bu bir manevi otoritenin cinsel istismar için kullanılmasıdır; Fülöp-Miller'ın aktardığı sahnede genç bir kız tam teslim olacakken oraya Tanrı'yı sormak için geldiğini hatırlar, reddedebilen bir kadın da “Bir azizin günahkâr aşka ne ihtiyacı var?” diye sorar. Rasputin, oğullarını iyileştirdiği izlenimiyle Çar Nikolay ve Çariçe Aleksandra üzerinde de tam etki kurdu ve birkaç yıl içinde Rusya'nın en güçlü adamı oldu.",
+   "noktalar": [
+    "İlk izlenim kötü, sonra bakış ve dokunuşla büyü",
+    "Yargılayan bakıştan şefkate ani geçiş",
+    "Öfke patlaması, sonra yeniden nezaket; ketlenmemiş dans",
+    "Manevi otoritenin cinsel istismar için kullanılması",
+    "Reddeden kadının sorusu: “Bir azizin günahkâr aşka ne ihtiyacı var?”"
+   ]
+  },
+  {
+   "baslik": "Rasputin'den ders: otantiklik ve karanlık yanın cazibesi",
+   "metin": "Greene, insanların toplumda taktıkları maskelerden daha karmaşık olduğunu söyler: çok soylu ve nazik görünen biri muhtemelen karanlık bir yanını gizliyordur, incelik bir pozsa gerçek er geç ortaya çıkar ve ikiyüzlülük hayal kırıklığı yaratır. Buna karşılık çelişkilerini gizleme zahmetine girmeyen, daha rahatça insan görünen kişilere çekiliriz. Kitaba göre Rasputin'in karizmasının kaynağı buydu: kendisi olmaktan çekinmeyen, öz bilinçten ve ikiyüzlülükten arınmış biriydi; kötülüğü ve azizliği o kadar uç noktadaydı ki hayattan büyük görünüyordu. Bu aura söze dökülmeden, doğrudan gözlerinden ve ellerinin dokunuşundan yayılıyordu. Greene çoğumuzun şeytanla azizin, soyluyla bayağının bir karışımı olduğunu ve hayatımızı karanlık yanı bastırmaya harcadığımızı söyler; öz bilinçten ve karmaşık doğamıza duyduğumuz rahatsızlıktan kurtularak daha küçük ölçekte karizma yaratabiliriz. Hayvanların bizi çekmesinin nedeni de budur: güzel ve acımasızdırlar, kendinden şüphe duymazlar. Kitabın “özür dileme, yarıda bırakma, ne kadar dizginsiz görünürsen o kadar çekersin” önerisi ise Rasputin'in yarattığı zararla birlikte okunmalıdır: kendin olmak değerlidir, ama “otantiklik” başkalarına zarar vermenin bahanesi değildir.",
+   "noktalar": [
+    "Maske ne kadar kusursuzsa ikiyüzlülük şüphesi o kadar büyük",
+    "Çelişkilerini gizlemeyen kişi daha insani görünür",
+    "Rasputin: öz bilinçsiz, uç noktada otantik",
+    "Öz bilinçten kurtulmak küçük ölçekte karizma yaratır",
+    "Otantiklik zarar vermenin bahanesi değildir"
+   ]
+  },
+  {
+   "baslik": "Tip 3 — Şeytani sahne sanatçısı: Elvis Presley",
+   "metin": "Elvis çocukken kendi halinde, tuhaf bulunan bir çocuktu; lisede kabarık saçları, favorileri ve pembe-siyah kıyafetleriyle dikkat çekiyordu ama onunla konuşmaya çalışanlar karşılarında ya çok sıradan ya da umutsuzca utangaç biri buluyordu. Mezuniyet balosunda dans etmeyen tek erkekti; Ellis Auditorium'da program bitince sahnede hayali bir seyirciye konser veriyormuş gibi yaparken bulunur, uyarılınca kibarca ayrılırdı. 1954'te stüdyo sahibi Sam Phillips onu profesyonel müzisyenlerle kayda çağırdı; saatlerce hiçbir şey tutmadı, Elvis gergin ve tutuktu. Gecenin sonunda yorgunluktan kafası hafiflemişken birden kendini bırakıp çocuk gibi zıplamaya başladı, diğerleri de katıldı ve Phillips bir şey yakaladığını anladı. Bir ay sonraki ilk konserinde konuşurken kekeliyordu ama şarkıya başlayınca kalabalık coştu; menajer “sol bacağını her salladığında çığlık atıyorlar, ne yapıyorsan durma” dedi. Elvis sahneye çıkmanın sinirlerinin hiç yatışmadığını, bunun “belki seks gibi bir enerji” olduğunu söylüyordu; bir yıl içinde Amerika'nın en popüler müzisyeni oldu ve konserleri kitlesel histeriye dönüştü. Hal Kanter'in 1956 Shreveport konserini anlatışı da bunu gösterir: dokuz bin kişiden yükselen bir “hayranlık dalgası”.",
+   "noktalar": [
+    "Utangaç, kendi dünyasında, hayali seyirciye konser veren genç",
+    "1954 kaydı: gerginlik, sonra kendini bırakma anı",
+    "“Sol bacağını salladığında çığlık atıyorlar”",
+    "Sahne sinirleri hiç yatışmayan bir enerji",
+    "Konserler kitlesel histeri (Shreveport, 1956)"
+   ]
+  },
+  {
+   "baslik": "Elvis'ten ders: bastırılanı serbest bırakmak",
+   "metin": "Greene, Elvis'in derinden bastırdığı karanlık bir yanı ve gizli bir hayatı olduğunu söyler; bazıları bunu doğumda ölen ikiz kardeşine bağlar. Genç bir adam olarak bu yanı yalnızken yaşadığı fantezilere hapsetmişti, sıradışı kıyafetleri de belki bunun bir belirtisiydi. Sahnede bu “şeytanları” serbest bırakabiliyordu ve bunlar tehlikeli bir cinsel güç olarak ortaya çıkıyordu: seğiren, androjen, ketlenmemiş bir adamın garip fantezileri kamu önünde canlandırması. Kitaba göre Elvis'e karizma veren şey gösterişli tarzı değil, iç çalkantısının elektrik çarpar gibi dışa vurulmasıydı. Greene her kalabalığın kendine özgü bir enerjisi olduğunu, yüzeyin hemen altında toplumsal olarak kabul görmediği için bastırılan bir arzu bulunduğunu söyler; bu arzuyu uyandırabilen kişiyi kalabalık karizmatik görür. Anahtar kendi bilinçdışına erişmektir; senin ketlenmemişliğin başkalarını da açılmaya davet eder ve onların heyecanı seni daha da canlandırarak bir zincirleme tepki başlatır. Ortaya çıkan fanteziler cinsel olmak zorunda değildir, herhangi bir toplumsal tabu yeter ve bu enerji kayıtlarda, sanat eserlerinde, kitaplarda da hissedilebilir.",
+   "noktalar": [
+    "Bastırılmış karanlık yan sahnede serbest kaldı",
+    "Karizma gösterişten değil iç çalkantının dışa vurumundan",
+    "Kalabalıkta bastırılmış bir arzu enerjisi vardır (kitaba göre)",
+    "Ketlenmemişlik zincirleme tepki başlatır",
+    "Herhangi bir toplumsal tabu bu enerjiyi taşıyabilir"
+   ]
+  },
+  {
+   "baslik": "Tip 4 — Kurtarıcı (The Savior): Lenin",
+   "metin": "Mart 1917'de Çar Nikolay tahttan indirildiğinde Rusya yıkım içindeydi: savaş felaketti, kıtlık yayılıyordu, ülke bölünmüştü. On iki yıl Avrupa'da sürgünde kalmış kırk yedi yaşındaki Lenin, savaşın derhal bitirilmesi ve sosyalist devrim çağrısıyla döndü; ilk haftalarda kısa boylu, sıradan görünüşlü, küçük bir partinin lideri olarak gülünç görünüyordu. Ama her yerde aynı basit mesajı tekrarladı: savaşı bitir, proletarya yönetimini kur, özel mülkiyeti kaldır, serveti yeniden dağıt. Asla soğukkanlılığını kaybetmedi, tartışmalarda rakiplerinin her noktasını sakince çürüttü; bir isyan sırasında arabasının basamağına atlayıp kalabalığın içinden yolu kendisi gösterdi, fikirlerinin gerçeklikle ilgisi olmadığı söylendiğinde “gerçekliğin vay haline!” diye karşılık verdi. Örgütleme becerisi ve güçlü hitabetiyle Bolşevik partisinin üyeliği hızla arttı; sokakta bir sandalyenin üstünde ideolojiyi köylü atasözleriyle karıştıran konuşmaları işçileri büyüledi. 1924'te öldüğünde halk mezarına tapındı, onun hakkında halk hikâyeleri anlattı ve binlerce kız çocuğuna Lenin'in tersten yazılışı olan “Ninel” adı verildi. Potresov'a göre Lenin, demir iradesini ve davaya fanatik inancını kendine duyduğu inançla birleştiren tek kişiydi; Stalin ise 1905'te onu ilk gördüğünde dev bir adam beklerken sıradan görünüşlü birini görüp hayal kırıklığına uğradığını yazmıştı.",
+   "noktalar": [
+    "1917 kaosu: savaş, kıtlık, bölünmüşlük",
+    "Tek ve basit mesajın sürekli tekrarı",
+    "Soğukkanlılık, cesaret ve “gerçekliğin vay haline!”",
+    "Örgütleme becerisi ve halkın diliyle konuşmak",
+    "Ölümünden sonra kült: “Ninel” isimleri"
+   ]
+  },
+  {
+   "baslik": "Lenin'den ders: kurtarıcı sendromu",
+   "metin": "Greene karizma hakkındaki yanlış kanıların onun gizemini artırdığını söyler: karizmanın heyecan verici bir dış görünüş ya da renkli bir kişilikle pek ilgisi yoktur, bunlar kısa süreli ilgi uyandırır. Özellikle zor zamanlarda insanlar eğlence değil güvenlik, daha iyi bir hayat ve toplumsal bütünlük ister. Kitaba göre net bir vizyonu, tek odaklı bir kararlılığı ve pratik becerileri olan sade görünüşlü biri, buna bir başarı da eşlik ettiğinde son derece karizmatik olabilir; başarının aurayı büyütme gücünü hafife almamak gerekir. Bire bir ya da devrim öncesi bir Zürih kafesinde Lenin'in karizması yok denecek kadar azdı, çoğu kişi sert tavrını sinir bozucu buluyordu; onu karizmatik yapan şey ülkeyi kurtarabilecek adam olarak görülmesiydi. Greene'e göre karizma, seni kendilerinde olmayana sahip sanan insanların gözündeki bir yanılsamadır ve zor zamanlarda sakinlik, kararlılık, net pratiklik ve baştan çıkarıcı derecede basit bir mesajla güçlendirilebilir. Buna “kurtarıcı sendromu” der: insanlar onları kaostan kurtarabileceğini hayal ettiklerinde, kurtarıcısının kollarında eriyen biri gibi sana âşık olurlar. De Gaulle'ün alıntısı da buraya bağlanır: gizem olmadan prestij olmaz, liderin başkalarının tam çözemediği bir “şey”i olmalıdır. Kriz anında basit bir kurtuluş vaadi sunan liderlere bu mekanizmayı bilerek bakmak, duygusal çekimi gerçek çözümlerden ayırmana yardım eder.",
+   "noktalar": [
+    "Karizma görünüş ya da renkli kişilikle ilgili değil",
+    "Zor zamanda insanlar güvenlik ve bütünlük ister",
+    "Sade biri + net vizyon + başarı = karizma",
+    "Karizma, gözlerdeki bir yanılsamadır (kitaba göre)",
+    "Kurtarıcı sendromu: kurtaracağını düşündükleri kişiye âşık olurlar"
+   ]
+  },
+  {
+   "baslik": "Tip 5 — Guru: Krishnamurti ve guru etkisi",
+   "metin": "Teosofi Cemiyeti'nin inancına göre Dünya Öğretmeni Lord Maitreya'nın ruhu yaklaşık iki bin yılda bir bir insanın bedenine girer; 1909'da Charles Leadbeater Hindistan'da bir sahilde on dört yaşındaki Jiddu Krishnamurti'yi görüp bu bedenin o olduğuna karar verdi. Öğretmenlerinin aptallık yüzünden dövdüğü bu cılız çocuk evlat edinildi, eğitildi ve yakışıklı bir gence dönüştü; 1911'de kurulan Doğu Yıldızı Tarikatı'nın başına getirildi. 1922'de “Tanrı sarhoşuyum” diyecek kadar yoğun deneyimler yaşadı, ama asıl vardığı gerçek farklıydı: hakikat içeriden gelir, hiçbir tanrı, guru ya da dogma onu sağlayamaz; kendisi de sıradan bir insandı. 1929'da tarikatı dağıtıp cemiyetten ayrıldı; teosofistler onu terk etti ama takipçileri daha da arttı. Robinson Jeffers odaya girdiğinde bir aydınlığın yayıldığını, Aldous Huxley onu dinlemenin Buda'yı dinlemek gibi olduğunu söyledi, John Barrymore ona filmde Buda rolünü teklif etti; Hindistan'da insanlar ona dokunmak için arabanın penceresine uzanıyordu. Bu hayranlıktan tiksindikçe daha da mesafeli oldu, kendinden üçüncü şahıs olarak bahsetti; ama sevgi azalmadı, ömür boyu bekâr olmasına rağmen kadınlar ona âşık oldu. Greene'e göre Krishnamurti'nin istemeden keşfettiği yasa şudur: insanlar gücünün yıllarca süren emekten değil kişiliğinden geldiğine inanmak ve ona yakın olarak bu güçten pay almak ister.",
+   "noktalar": [
+    "1909: Leadbeater onu “Dünya Öğretmeni” sandı",
+    "1929: tarikatı dağıttı, guru olmadığını söyledi",
+    "Huxley, Jeffers, Barrymore: hayranlık büyüdü",
+    "Mesafe arttıkça sevgi de arttı",
+    "İnsanlar emeği değil doğuştan gücü görmek ister"
+   ]
+  },
+  {
+   "baslik": "Guru etkisi ve Tip 6 — Dram azizi: Evita",
+   "metin": "Greene guru etkisinin şaşırtıcı derecede kolay yaratıldığını söyler: hedeflenen aura çoğu Karizmatiğin ateşli aurası değil, aydınlanmanın akkor ışığıdır; hiçbir şeye ve kimseye ihtiyacın yokmuş, doymuş ve huzurluymuşsun gibi görünürsün. Bunu söylemek yerine acelesiz tavrınla, nazik gülümsemenle sezdirirsin; kitap ayrıca sözlerini belirsiz tutmayı, insanların istediğini hayal etmesine izin vermeyi ve mesafeli kalmayı önerir. Bu öneriler tanınmalıdır: belirsiz, herkesin kendi anlamını yüklediği sözler ve mesafeli huzur, kült liderlerinin sık kullandığı bir kalıptır. Dram azizi tipinde ise Eva Duarte 1930'ların sonunda radyo dizilerinde dinleyicileri ağlatan sesiyle tanındı, 1943'te Albay Juan Perón'la ilişkisi, 1945'te evlilikleri ve 1946'da Perón'un seçilmesiyle masal tamamlandı. First lady olunca kilo verdi, sade giyindi, saçını sıkıca topladı; “Sevgi Köprüsü” olarak alçak, yavaş sesle konuşup parmaklarıyla havayı delerek “ruhumu halkımın ruhunun yanına koyuyorum” diyordu. Bürosunun önünde kuyruklar oluşuyor, yardım eylemleri film ekiplerince kaydediliyordu; yoksul hastanelerde cüzzamlıları ve frengilileri yanağından öpüyor, dudaklarını alkolle silmeye çalışan asistanın şişesini duvara çarpıyordu. 1952'de kanserden öldüğünde ülke derin bir yasa büründü; Fraser ve Navarro, gazete satıcılarının onun azizliği için başvurduğunu, haber saatinin ölüm saati olan 20.25'e alındığını ve Ay'da onun yüzünü görenlerin haberlerinin çıktığını anlatır.",
+   "noktalar": [
+    "Guru etkisi: huzur ve ihtiyaçsızlık izlenimi, acelesiz tavır",
+    "Uyarı: belirsiz sözler + mesafeli huzur kült liderlerinin kalıbıdır",
+    "Evita: radyo sesi, Perón'la masal gibi yükseliş",
+    "First lady olunca sade ve ciddi bir “aziz” imajı",
+    "Kayda alınan yardımlar; ölümünden sonra azizlik kültü"
+   ]
+  },
+  {
+   "baslik": "Evita'dan ders ve Tip 7 — Özgürleştirici (The deliverer): Malcolm X",
+   "metin": "Greene çoğumuzun yarı uyurgezer bir halde yaşadığını, yalnızca çocuklukta ve âşıkken duygularımızın daha açık ve canlı olduğunu söyler; insanlara ortak bir hüzün, sevinç ya da umut yaşatan bir halk figürü de benzer etki yaratır, çünkü duygulara seslenmek akla seslenmekten çok daha güçlüdür. Evita'nın karizması yalnızca iyiliğinden değil, iyiliğini dramatize edebilmesinden geliyordu; kitap dram ve dini “duygunun iki büyük kaynağı” olarak kullanmayı önerir. Bunu fark etmek önemlidir: kameralar önünde sahnelenen yardım, gerçek yardımdan çok imaj üretimi olabilir. Özgürleştirici tipinde, 1954'te Harlem'e gelen Malcolm X babası beyazlarca linç edilmiş, ıslahevinde büyümüş, hapis yatmış ve kendini eğitmiş bir adamdı. Kiliselerin önünde “o beyazın tanrısını, ben siyahın tanrısını temsil ediyorum” diyor, insanlara Central Park'ın öbür yanındaki Wall Street'e bakmalarını söylüyordu. 1957'de dövülen bir Müslüman için karakolun önünde toplanan öfkeli kalabalığı, ancak dövülen kişiye tedavi ve polislere ceza sözü aldıktan sonra dağıttı ve bir gecede kahraman oldu. Kitaba göre özgürleştiricinin gücü yıllarca biriken baskının karanlık duygularını dile getirmesinden, acısının örnek olmasından ve kişisel kurtuluşun canlı örneği olmasından gelir. Greene ayrıca nefretin en güçlü duygu olduğunu ve “asla fazla ileri gitmekten korkma” dediğini yazar; bu, nefreti bir kitle aracı olarak kullanmanın tehlikesini gösterir. Kitabın dengeleyici gözlemi ise şudur: Malcolm X öfkesini hapiste hitabet öğrenerek kanalize etmişti ve en karizmatik görüntü, duygusuna teslim olan değil, onunla mücadele eden insandır.",
+   "noktalar": [
+    "Duygulara seslenmek akla seslenmekten güçlüdür (kitaba göre)",
+    "Evita: iyiliği dramatize etmek; sahnelenen yardıma dikkat",
+    "Malcolm X: kişisel kurtuluşun canlı örneği",
+    "1957 karakol olayı: koşul koyup kalabalığı dağıttı",
+    "Uyarı: nefreti kitle aracı yapmak tehlikelidir; duygu kanalize edilmeli"
+   ]
+  },
+  {
+   "baslik": "Tip 8 — Olimposlu oyuncu: de Gaulle; Lamba sembolü ve tehlikeler",
+   "metin": "24 Ocak 1960'ta Cezayir'de sağcı Fransız askerler de Gaulle'ün kendi kaderini tayin önerisine karşı ayaklandı; günlerce süren tuhaf bir sessizlikten sonra 29 Ocak'ta televizyona herkesin tanıdığı eski İkinci Dünya Savaşı üniformasıyla çıktı, kurtuluşu hatırlatıp 1940'taki çağrısını tekrarladı ve isyan çöktü. Nisan 1961'de generaller darbe ilan edince yine üniformayla çıktı, onları Güney Amerika cuntasına benzetip alay etti ve sonunda sesi titreyerek “Fransızlar, bana yardım edin!” diye seslendi; askerler ona destek gösterisi yaptı, generaller teslim oldu ve 1962'de Cezayir bağımsız oldu. 1940'ta BBC'deki radyo konuşmaları da yüzünü bilmeyen Fransızlardan sessiz bir inananlar ordusu toplamıştı; Greene onu modern medyanın ilk büyük ustası sayar. Dersi: televizyon bire bir hitap eder ve karizma kamera önünde birkaç dakika kolayca taklit edilebilir; sakinlik ve kontrol yay, dramatik etkileri idareli kullan, sesin daha az yüksek oldukça yüzün daha çok şey anlatır, sürprizlerle sakinliği böl ve kısa tut. Taklit edilemeyecek tek şey özgüvendir. Karizmatik'in sembolü Lamba'dır: teldeki görünmez akım akkor bir ışığa dönüşür, biz yalnızca parıltıyı görürüz ve karanlıkta yolu o aydınlatır. Tehlikelere gelince, Mayıs 1794'te Yüce Varlık Şenliği'nde tapılan Robespierre 26 Temmuz'da düşmanlarının adını vermediği uzun bir konuşma yaptı, Bourdon'un itirazıyla başlayan dalga onu iki gün içinde giyotine götürdü. Greene'e göre karizma uyandırdığı duygular kadar değişkendir: “erotik yorgunluk” sevgiyi nefrete çevirir ve insanlar güvende hissettikçe kurtarıcıdan bıkar; çare karizmayı kontrol edip macera bitince ateşi söndürmeden kısmak, pratik ve temkinli olmaktır (Mao'nun yenilgilerden sonra esnekleşmesi gibi). Kitap Machiavelli'nin “silahlı peygamber” fikrini, yani düşmanlara acımasız bir güçle desteklenen karizmayı da anar; bu yolun bedeli acımasızlıktır ve Greene bile Karizmatiğin en acı düşmanları yarattığını kabul eder. Son uyarısı da şudur: bir Karizmatiğin ardılı olmaktan kaçın; kaçınamıyorsan onun yolunu sürdürme, Truman'ın Roosevelt'ten sonra yaptığı gibi pratik, güvenilir ve açık sözlü olarak karşıtlıktan kendi karizmanı yarat. Weber'in alıntısı bunu özetler: karizmatik otorite doğası gereği istikrarsızdır.",
+   "noktalar": [
+    "De Gaulle: üniforma, sakin ton, “Bana yardım edin!” anı",
+    "TV dersi: sakinlik, idareli dram, kısa ve öz; özgüven taklit edilemez",
+    "Sembol: Lamba — görünmez akım, görünen parıltı",
+    "Robespierre: tapınılan liderden iki günde giyotine; erotik yorgunluk",
+    "Çare: karizmayı kontrol et ve kıs; Karizmatiğin ardılı olmaktan kaçın (Truman)"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir hedefini anlatırken somut ayrıntılar ver; ayrıntı inandırıcılık katar. Ama başkasının ayrıntılı vaadini sırf ayrıntılı diye doğru sayma.",
+  "Bir lider kriz anında “yalnızca ben kurtarabilirim” diyorsa duygusal çekimi fark et ve vaadin somut planını sor.",
+  "Kendi çelişkilerini saklamak için kusursuz bir maske takma; daha rahat ve insani görünmek güven verir.",
+  "Sahnede ya da bir sunumda öz bilinci bırakmak için önce hazırlığını yap, sonra kendini anın enerjisine bırak; Elvis'in en iyi anı yorgunken kendini bıraktığı andı.",
+  "Kalabalık önünde konuşurken mesajını tek, basit bir cümleye indir ve tekrarla; karmaşa içindeki insanlar netliğe çekilir.",
+  "Sakin ve acelesiz bir tavır huzur izlenimi verir; ama birinin belirsiz, herkesin istediği anlamı yüklediği sözleri derin bilgelik sanma.",
+  "Sosyal medyada ya da kamera önünde iyilik yapan birine bakarken iyiliğin kendisini mi yoksa gösterisini mi gördüğünü ayırt et.",
+  "Öfkeni bastırma ama ona teslim de olma; duygunu kontrol ederek ifade etmek, onu dışa kusmaktan çok daha etkilidir.",
+  "Kamera karşısında sesini yükseltmek yerine sakin konuş; yüz ifaden daha çok şey anlatır, dramatik vurguları idareli kullan.",
+  "Bir projede ya da ilişkide coşkulu başlangıçtan sonra tempoyu biraz düşür ve güvenilirliğe geç; sürekli yüksek yoğunluk insanları yorar.",
+  "Karizmatik birinin yerine geçersen onu taklit etme; farklı, pratik ve açık sözlü olarak kendi tarzını kur.",
+  "Bir kişiye ya da harekete “doğuştan büyülü bir güç” atfettiğini fark edersen dur: arkasındaki emeği, kanıtı ve sonuçları sor."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir kişisel gelişim seminerinde konuşmacı, geleceğe dair çok ayrıntılı vizyonlar anlatıyor ve “bana katılanlar seçilmiş azınlıktır” diyor; katılımcılar kendini özel hissediyor.",
+   "soru": "Bu modüle göre en sağlıklı tepki hangisi?",
+   "secenekler": [
+    "Ayrıntılı olduğu için vizyonun doğru olduğunu kabul etmek",
+    "Seçilmiş hissetmenin tadını çıkarıp her şeye katılmak",
+    "“Seçilmişlik” dilini fark edip kanıt sormak",
+    "Seminerin ortasında yüksek sesle konuşmacıyı suçlamak"
+   ],
+   "aciklama": "Kitap ayrıntının en akıl almaz iddiaya bile gerçeklik havası verdiğini söyler; Cohn alıntısı da seçilmişlik duygusunun yönünü kaybetmiş insanları nasıl bağladığını gösterir."
+  },
+  {
+   "durum": "Manevi bir topluluğun lideri, özel bir görüşmede sohbeti birden cinselliğe getiriyor ve bunun “ruhsal arınmanın parçası” olduğunu söylüyor.",
+   "soru": "Doğru davranış hangisi?",
+   "secenekler": [
+    "Liderin manevi otoritesine güvenip teklifi kabul etmek",
+    "Bunu otorite istismarı sayıp ortamdan ayrılmak",
+    "Kimseye anlatmadan topluluğa devam etmek",
+    "Onu memnun etmek için konuyu nazikçe sürdürmek"
+   ],
+   "aciklama": "Rasputin örneği, manevi otoritenin cinsel istismar için kullanılmasını gösterir. Reddeden kadının sorusu gibi: “Bir azizin günahkâr aşka ne ihtiyacı var?” Ayrılmak ve gerekiyorsa destek almak doğru adımdır."
+  },
+  {
+   "durum": "Bir sahne performansından önce çok gerginsin; provada her şey mekanik, sen de tutuk kalıyorsun.",
+   "soru": "Elvis örneğinden alınabilecek sağlıklı ders hangisi?",
+   "secenekler": [
+    "Gerginlik geçene kadar sahneye çıkmamak",
+    "Gösterişli kostümlerle tutukluğu örtmeye çalışmak",
+    "Hazırlığa güvenip anın enerjisine kendini bırakmak",
+    "Seyirciyle hiç göz teması kurmadan bitirmek"
+   ],
+   "aciklama": "Elvis'in sihri, gergin ve tutukken bir anda kendini bıraktığı anda ortaya çıktı. Kitaba göre karizma gösterişten değil iç enerjinin dışa vurulmasından gelir."
+  },
+  {
+   "durum": "Şirketin zor bir dönemde. Bir yönetici toplantıda karmaşık sunumlar yerine tek bir net plan anlatıyor, sakin kalıyor ve ilk adımları hemen başlatıyor.",
+   "soru": "Kitaptaki hangi tipe ve derse en çok uyuyor?",
+   "secenekler": [
+    "Kurtarıcı: zorlukta netlik ve pratiklik",
+    "Guru: belirsiz sözlerle huzur yaymak",
+    "Dram azizi: iyiliği kameralar önünde sahnelemek",
+    "Otantik hayvan: karanlık yanını serbest bırakmak"
+   ],
+   "aciklama": "Lenin örneğindeki gibi, zor zamanda sakinlik, net bir mesaj ve pratik beceri, gösterişli bir kişilikten daha karizmatiktir."
+  },
+  {
+   "durum": "Bir arkadaşın, sosyal medyada sürekli yardım videoları paylaşan bir fenomene hayran. Videolarda yardım edilen insanlar hep ağlıyor, müzik çok dramatik.",
+   "soru": "Bu modüle göre en dengeli değerlendirme hangisi?",
+   "secenekler": [
+    "Dramatik video her zaman sahte yardım demektir",
+    "Yardımın kendisini ve gösterisini ayırmak",
+    "Duygulandırdığı sürece gerisi önemli değildir",
+    "Yardım videolarını izlemek tamamen zararlıdır"
+   ],
+   "aciklama": "Kitap Evita'nın gücünün iyiliğini dramatize etmesinden geldiğini söyler. Dramatizasyon yardımın sahte olduğunu kanıtlamaz, ama gösterinin etkisini gerçeklikten ayırmak gerekir."
+  },
+  {
+   "durum": "Bir toplumsal hareketin sözcüsüsün ve kalabalık çok öfkeli. Biri sana “nefreti körükle, ne kadar ileri gidersen o kadar güçlenirsin” diyor.",
+   "soru": "Bu modüle göre en sorumlu yaklaşım hangisi?",
+   "secenekler": [
+    "Öfkeyi dile getirip yapıcı biçimde kanalize etmek",
+    "Öneriye uyup nefreti olabildiğince ve hızla körüklemek",
+    "Öfkeyi tamamen yok sayıp konuyu değiştirmek",
+    "Kalabalığı terk edip hiçbir şey söylememek"
+   ],
+   "aciklama": "Kitap nefretin güçlü olduğunu ve “fazla ileri gitmekten korkma” der, ama aynı bölümde en karizmatik görüntünün duygusuyla mücadele eden insan olduğunu ve Malcolm X'in öfkesini kanalize ettiğini de söyler. Nefreti körüklemek tehlikelidir."
+  },
+  {
+   "durum": "Bir ekibin coşkulu ve karizmatik eski liderinin yerine geçtin. Herkes onu özlüyor ve senden onun gibi davranmanı bekliyor.",
+   "soru": "Kitabın son uyarısına göre en akıllıca yol hangisi?",
+   "secenekler": [
+    "Onun konuşma tarzını ve jestlerini birebir taklit etmek",
+    "Onun başlattığı her şeyi aynen sürdürmeye çalışmak",
+    "Eski lideri eleştirip kendini öne çıkarmak",
+    "Pratik, güvenilir ve açık sözlü olup yeni bir yön çizmek"
+   ],
+   "aciklama": "Greene, bir Karizmatiğin ardılının onun yolunu sürdürmemesi, Truman gibi pratik ve açık sözlü olarak karşıtlıktan kendi karizmasını yaratması gerektiğini söyler."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Jean de Metz'i Jeanne d'Arc'a ikna eden şey neydi?",
+   "secenekler": [
+    "Soylu bir aileden gelmesi",
+    "Askerî eğitim almış olması",
+    "Ona verdiği para ve vaatler",
+    "Vizyonlarının ayrıntısı"
+   ],
+   "aciklama": "Orléans'ı kurtaracağını, kralı Reims'te taç giydireceğini, nerede yaralanacağını bile anlatan ayrıntılar onu etkiledi."
+  },
+  {
+   "soru": "Charles Jeanne'ı sınamak için ne yaptı?",
+   "secenekler": [
+    "Ona zor bir bilmece sordu",
+    "Onu bir hafta bekletti",
+    "Kendini saraylıların arasına gizledi",
+    "Onu bir orduyla karşılaştırdı"
+   ],
+   "aciklama": "Charles kılık değiştirip başka birini prens gibi giydirdi; Jeanne doğruca gerçek Charles'a yürüdü."
+  },
+  {
+   "soru": "Greene'e göre ayrıntının etkisi nedir?",
+   "secenekler": [
+    "İddiaları sıkıcı ve inanılmaz yapar",
+    "Akıl almaz iddiaya gerçeklik havası verir",
+    "Yalnızca bilimsel ve teknik konularda işe yarar",
+    "Dinleyiciyi hep şüpheye düşürür"
+   ],
+   "aciklama": "Kitaba göre ayrıntılar en akıl almaz ifadelere bile gerçeklik duygusu katar; modül bunun bir tuzak olabileceğini vurgular."
+  },
+  {
+   "soru": "Kendini gerçekleştiren kehanet etkisi kitapta nasıl açıklanır?",
+   "secenekler": [
+    "Kehanet yalnızca olumsuzsa gerçekleşir",
+    "Kehanetler her zaman tesadüfen gerçekleşir",
+    "Liderler kehanetlerini gizlice kendileri gerçekleştirir",
+    "İnanç, vizyonu gerçekleştiren eylemlere dönüşür"
+   ],
+   "aciklama": "İnsanların sana duyduğu inanç, vizyonlarını gerçekleştirmeye yardım eden eylemlere dönüşür."
+  },
+  {
+   "soru": "Rasputin'in salonda yarattığı ilk etkinin kaynağı neydi?",
+   "secenekler": [
+    "Zarif kıyafetleri ve kibar, ölçülü dili",
+    "Yargılayan bakıştan şefkate geçişi",
+    "Uzun ve teolojik konuşmaları",
+    "Getirdiği hediyeler ve iltifatlar"
+   ],
+   "aciklama": "Ellerini tutup gözlerine bakarken yargılayan bakışının birden şefkate dönüşmesi derin bir zıtlık etkisi yarattı."
+  },
+  {
+   "soru": "Modül, Rasputin'in kadınlarla ilişkilerini nasıl değerlendirir?",
+   "secenekler": [
+    "Manevi otoritenin istismar için kullanılması",
+    "Dönemin olağan bir manevi uygulaması",
+    "Otantikliğin taklit edilecek bir örneği",
+    "Kadınların özgür seçimi; hiçbir sorunu olmayan durum"
+   ],
+   "aciklama": "Spiritüel dogmayla meşrulaştırılan cinsel teklifler, otoritenin istismarıdır."
+  },
+  {
+   "soru": "Greene'e göre Rasputin'in karizmasının asıl kaynağı nedir?",
+   "secenekler": [
+    "Çar ailesiyle akrabalığı",
+    "Dinsel eğitimi ve bilgisi",
+    "Gizlemediği otantikliği",
+    "Zenginliği ve geniş serveti"
+   ],
+   "aciklama": "Öz bilinçten ve ikiyüzlülükten arınmış, kötülüğü ve azizliği uç noktada olan biri hayattan büyük görünüyordu."
+  },
+  {
+   "soru": "Kitaba göre hayvanlar bizi neden çeker?",
+   "secenekler": [
+    "Bize her zaman ihtiyaç duydukları için",
+    "Kendinden şüphe duymadıkları için",
+    "Bizi taklit ettikleri için",
+    "Hep sakin oldukları için"
+   ],
+   "aciklama": "Hayvanlar güzel ve acımasızdır, kendinden şüphe duymaz; bu nitelik insanlarda iki kat büyüleyicidir."
+  },
+  {
+   "soru": "Elvis'in 1954 kayıt seansında işe yarayan an hangisiydi?",
+   "secenekler": [
+    "Müzisyenlerin yönlendirdiği an",
+    "Yorgunken kendini bırakıp zıpladığı an",
+    "Notalara sıkı sıkıya uyduğu an",
+    "Stüdyoyu boşaltıp yalnız kaldığı an"
+   ],
+   "aciklama": "Saatlerce tutuk kalan Elvis, gecenin sonunda yorgunlukla kendini bırakınca Phillips bir şey yakaladığını anladı."
+  },
+  {
+   "soru": "Kitaba göre Elvis'e karizma veren şey nedir?",
+   "secenekler": [
+    "Gösterişli kıyafetleri ve saçları",
+    "Menajerinin pazarlama stratejileri",
+    "İç çalkantısının dışa vurulması",
+    "Kusursuz ses tekniği"
+   ],
+   "aciklama": "Greene, karizmanın gösterişli tarzdan değil bastırılmış iç çalkantının elektrik çarpar gibi ifade edilmesinden geldiğini söyler."
+  },
+  {
+   "soru": "Lenin'in fikirleri gerçeklikle ilgisiz bulunduğunda verdiği cevap neydi?",
+   "secenekler": [
+    "“Gerçekliğin vay haline!”",
+    "“Gerçeklik zamanla değişecek.”",
+    "“Ben gerçeği bilirim.”",
+    "“Halk karar verecek.”"
+   ],
+   "aciklama": "Bu cevap, sarsılmaz özgüvenini ve kararlılığını gösterir."
+  },
+  {
+   "soru": "“Ninel” ismi neyi gösterir?",
+   "secenekler": [
+    "Lenin'in kızının adını",
+    "Bir Bolşevik sloganını",
+    "Lenin kültünün dinsel boyutunu",
+    "Lenin'in doğduğu küçük köyün adını"
+   ],
+   "aciklama": "Binlerce kız çocuğuna Lenin'in tersten yazılışı verildi; Lenin kültü dinsel bir boyuta ulaştı."
+  },
+  {
+   "soru": "Greene'e göre “kurtarıcı sendromu” nedir?",
+   "secenekler": [
+    "Liderin kurtarmaya çalışıp tükenmesi",
+    "Kurtarıcının ardılını kıskanması",
+    "Halkın liderini sürekli eleştirmesi",
+    "Kurtaracağına inanılan kişiye âşık olmak"
+   ],
+   "aciklama": "İnsanlar onları kaostan kurtarabileceğini hayal ettikleri kişiye, kurtarıcısının kollarında eriyen biri gibi âşık olur."
+  },
+  {
+   "soru": "Krishnamurti 1929'da ne yaptı?",
+   "secenekler": [
+    "Kendini Dünya Öğretmeni ilan etti",
+    "Hindistan'a dönüp inzivaya çekildi",
+    "Doğu Yıldızı Tarikatı'nı dağıttı",
+    "Bir film için Buda rolünü kabul etti"
+   ],
+   "aciklama": "Guru ya da tanrı olmadığını söyleyip tarikatı dağıttı; takipçileri buna rağmen arttı."
+  },
+  {
+   "soru": "Krishnamurti'nin istemeden keşfettiği “yasa” nedir?",
+   "secenekler": [
+    "Gücü emekte değil kişilikte görmek isterler",
+    "Mesafe her zaman sevgiyi öldürür",
+    "Takipçiler en çok sert ve otoriter liderleri sever",
+    "Guru olmak için kitap yazmak gerekir"
+   ],
+   "aciklama": "İnsanlar onun kitaplarını okumak yerine yalnızca yakınında olup aurasını emmek istiyordu."
+  },
+  {
+   "soru": "Modül, guru etkisindeki hangi öneriyi uyarıyla aktarır?",
+   "secenekler": [
+    "Acelesiz tavrı",
+    "Nazik gülümsemeyi",
+    "Sözleri belirsiz tutmayı",
+    "İç huzuru geliştirmeyi"
+   ],
+   "aciklama": "Herkesin istediği anlamı yüklediği belirsiz sözler ve mesafeli huzur, kült liderlerinin sık kullandığı bir kalıptır."
+  },
+  {
+   "soru": "Greene'e göre Evita'nın karizmasının kaynağı nedir?",
+   "secenekler": [
+    "Yalnızca çok iyi kalpli olması",
+    "İyiliğini dramatize etmesi",
+    "Zengin bir aileden gelmesi",
+    "Perón'un politik gücü"
+   ],
+   "aciklama": "Kitaba göre karizmatik olan iyiliğin kendisi değil, onu dram ve dinsel motiflerle sahneleyebilmesiydi."
+  },
+  {
+   "soru": "Kitap duygunun “iki büyük kaynağı” olarak neleri sayar?",
+   "secenekler": [
+    "Müzik ve dans",
+    "Aşk ve savaş",
+    "Dram ve din",
+    "Para ve şöhret"
+   ],
+   "aciklama": "Dram hayatın sıradan kısımlarını atıp acıma ve dehşete odaklanır; din yaşam ve ölümle ilgilenir."
+  },
+  {
+   "soru": "1957'deki karakol olayında Malcolm X kalabalığı hangi koşulla dağıttı?",
+   "secenekler": [
+    "Kendisine para ödenmesi",
+    "Tedavi ve polislere ceza sözü",
+    "Camisinin genişletilmesi",
+    "Hapisteki arkadaşlarının salıverilmesi"
+   ],
+   "aciklama": "Dövülen Müslümana tıbbi bakım ve polislerin cezalandırılması şartını koydu; bir gecede kahraman oldu."
+  },
+  {
+   "soru": "Kitabın özgürleştirici tipte vardığı dengeleyici gözlem nedir?",
+   "secenekler": [
+    "En karizmatiği duygusuna tamamen teslim olandır",
+    "Öfke her zaman gizlenmelidir",
+    "En karizmatiği duygusuyla mücadele edendir",
+    "Duygu göstermek zayıflıktır"
+   ],
+   "aciklama": "Malcolm X öfkesini hapiste hitabet öğrenerek kanalize etmişti; kitaba göre duyguyla mücadele eden görüntü en karizmatiktir."
+  },
+  {
+   "soru": "De Gaulle 1961'deki konuşmasının sonunda ne dedi?",
+   "secenekler": [
+    "“Fransızlar, bana yardım edin!”",
+    "“Cezayir sonsuza dek Fransız kalacak!”",
+    "“Generalleri affediyorum.”",
+    "“İstifa ediyorum.”"
+   ],
+   "aciklama": "Sesi yükselip titreyerek yaptığı bu çağrı, askerleri onun yanına çekti ve generaller teslim oldu."
+  },
+  {
+   "soru": "Kitaba göre televizyonda karizma için en iyi yöntem nedir?",
+   "secenekler": [
+    "Sürekli yüksek sesle ve tutkuyla konuşmak",
+    "Sakin kalıp dramatik etkileri idareli kullanmak",
+    "Uzun ve ayrıntılı konuşmalar yapmak",
+    "Kameraya hiç bakmamak"
+   ],
+   "aciklama": "De Gaulle'ün buz gibi sakinliği, ara sıra yükselen sesini iki kat etkili kılıyordu."
+  },
+  {
+   "soru": "Karizmatik'in sembolü nedir?",
+   "secenekler": [
+    "Gölge",
+    "Ayna",
+    "Kum saati",
+    "Lamba"
+   ],
+   "aciklama": "Lamba: teldeki görünmez akım akkor ışığa dönüşür; yalnızca parıltıyı görürüz ve karanlıkta yolu o aydınlatır."
+  },
+  {
+   "soru": "Robespierre'in düşüşünü başlatan neydi?",
+   "secenekler": [
+    "Bir askerî yenilgi",
+    "İsim vermediği uzun bir konuşma",
+    "Yüce Varlık Şenliği'nin aniden iptali",
+    "Bir yolsuzluk skandalı"
+   ],
+   "aciklama": "Komplolardan söz edip isim vermemesi zayıflık işareti olarak görüldü; Bourdon'un itirazıyla başlayan dalga onu giyotine götürdü."
+  },
+  {
+   "soru": "Kitapta “erotik yorgunluk” ne anlama gelir?",
+   "secenekler": [
+    "Cinsel enerjinin artması",
+    "Liderin aşırı çalışmaktan tükenmesi",
+    "Kalabalığın uykusuzluktan yorulması",
+    "Sevgi sonrası bıkkınlık ve hınç"
+   ],
+   "aciklama": "Psikologların kavramı: aşktan sonra gelen yorgunluk ve hınç; gerçeklik sızar, sevgi nefrete döner."
+  },
+  {
+   "soru": "Greene, bir Karizmatiğin ardılına ne önerir?",
+   "secenekler": [
+    "Onun başlattığı yolu aynen ve sadakatle sürdürmesini",
+    "Onu birebir taklit etmesini",
+    "Pratik, açık sözlü olup yeni yön çizmesini",
+    "Onu herkesin önünde eleştirmesini"
+   ],
+   "aciklama": "Truman, Roosevelt'ten sonra pratik, güvenilir ve açık sözlü olarak karşıtlıktan kendi karizmasını yarattı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sekiz karizmatik tip",
+   "arka": "Mucizevi peygamber, otantik hayvan, şeytani sahne sanatçısı, kurtarıcı, guru, dram azizi, özgürleştirici, Olimposlu oyuncu."
+  },
+  {
+   "on": "Mucizevi peygamber — Jeanne d'Arc",
+   "arka": "Ayrıntılı vizyonlar, korkusuzluk, otorite ve insanların istediği kehanetler; kılık değiştirmiş Charles'ı buldu."
+  },
+  {
+   "on": "Ayrıntının gücü",
+   "arka": "Kitaba göre ayrıntı en akıl almaz iddiaya bile gerçeklik havası verir. Uyarı: ayrıntılı vaat doğru demek değildir."
+  },
+  {
+   "on": "Kendini gerçekleştiren kehanet",
+   "arka": "İnsanların liderine inancı, onun vizyonunu gerçekleştiren eylemlere dönüşür."
+  },
+  {
+   "on": "Norman Cohn alıntısı",
+   "arka": "Orta Çağ'da kenara itilmiş, yönünü kaybetmiş insanlar ilahi görev iddia eden liderleri izleyip kendilerini seçkin hissediyordu."
+  },
+  {
+   "on": "Otantik hayvan — Rasputin",
+   "arka": "Bakış ve dokunuşla büyü, ani duygu geçişleri, ketlenmemişlik; manevi otoriteyi cinsel istismar için kullandı."
+  },
+  {
+   "on": "Rasputin'den ders",
+   "arka": "Çelişkilerini gizlemeyen, öz bilinçten kurtulmuş kişi daha insani görünür. Ama otantiklik zarar vermenin bahanesi değildir."
+  },
+  {
+   "on": "Şeytani sahne sanatçısı — Elvis",
+   "arka": "Utangaç genç; sahnede bastırılmış iç çalkantısını serbest bıraktı. Karizma gösterişten değil bu dışa vurumdan geldi."
+  },
+  {
+   "on": "Kalabalık enerjisi (kitaba göre)",
+   "arka": "Her kalabalığın yüzeyinin altında bastırılmış bir arzu vardır; onu uyandıran karizmatik görünür. Herhangi bir tabu yeter."
+  },
+  {
+   "on": "Kurtarıcı — Lenin",
+   "arka": "Kaos içinde tek basit mesaj, soğukkanlılık, örgütleme ve cesaret. Bire bir karizması azdı."
+  },
+  {
+   "on": "Kurtarıcı sendromu",
+   "arka": "İnsanlar onları kaostan kurtarabileceğine inandıkları kişiye âşık olur; karizma gözlerdeki bir yanılsamadır."
+  },
+  {
+   "on": "De Gaulle: prestij ve gizem",
+   "arka": "Gizem olmadan prestij olmaz; liderin başkalarının tam çözemediği bir “şey”i olmalıdır."
+  },
+  {
+   "on": "Guru — Krishnamurti",
+   "arka": "Guru olmayı reddetti, tarikatı dağıttı; mesafesi arttıkça sevgi de arttı."
+  },
+  {
+   "on": "Guru etkisi",
+   "arka": "İhtiyaçsız, doymuş, huzurlu görünmek; acelesiz tavır. Uyarı: belirsiz sözler + mesafe kült liderlerinin kalıbıdır."
+  },
+  {
+   "on": "Dram azizi — Evita",
+   "arka": "Radyo sesi, sade “aziz” imajı, kaydedilen yardımlar; karizmayı iyiliği dramatize ederek kazandı."
+  },
+  {
+   "on": "Duygunun iki büyük kaynağı",
+   "arka": "Dram (acıma ve dehşete odaklanır) ve din (yaşam ve ölümle ilgilenir)."
+  },
+  {
+   "on": "Özgürleştirici — Malcolm X",
+   "arka": "Baskının karanlık duygularını dile getirdi; kişisel kurtuluşun canlı örneğiydi; öfkesini hitabetle kanalize etti."
+  },
+  {
+   "on": "Nefret uyarısı",
+   "arka": "Kitap nefreti en güçlü duygu sayar; modül uyarır: nefreti kitle aracı yapmak tehlikelidir. En karizmatiği duygusuyla mücadele edendir."
+  },
+  {
+   "on": "Olimposlu oyuncu — de Gaulle",
+   "arka": "Üniforma, sakin ton, idareli dram, “Bana yardım edin!” anı; modern medyanın ilk büyük ustası."
+  },
+  {
+   "on": "Televizyon dersi",
+   "arka": "Sakin kal, dramatik etkileri idareli kullan, kısa ve öz ol, sürprizlerle sakinliği böl. Özgüven taklit edilemez."
+  },
+  {
+   "on": "Sembol: Lamba",
+   "arka": "Görünmez akım akkor ışığa dönüşür; yalnızca parıltıyı görürüz, karanlıkta yolu o aydınlatır."
+  },
+  {
+   "on": "Robespierre'in düşüşü",
+   "arka": "Mayıs 1794'te tapınılan lider, Temmuz'da isim vermediği bir konuşmadan iki gün sonra giyotinde."
+  },
+  {
+   "on": "Erotik yorgunluk",
+   "arka": "Sevginin ardından gelen bıkkınlık ve hınç; güvende hisseden halk kurtarıcısından bıkar."
+  },
+  {
+   "on": "Karizmanın tehlikesine çare",
+   "arka": "Karizmayı kontrol et, macera bitince ateşi kıs, pratik ve temkinli ol (Mao). Silahlı peygamber yolu acımasızlık bedeli taşır."
+  },
+  {
+   "on": "Karizmatiğin ardılı",
+   "arka": "Bu konumdan kaçın; kaçınamıyorsan onu taklit etme, Truman gibi pratik ve açık sözlü ol."
+  },
+  {
+   "on": "Weber: karizmanın istikrarsızlığı",
+   "arka": "Karizmatik otorite doğası gereği istikrarsızdır; sahibi “Tanrı tarafından terk edilmiş” görünebilir ve umut yeni bir karizmatik arar."
+  },
+  {
+   "on": "Napolyon: “İnsanları elektriklendirme armağanım var.”",
+   "arka": "Bölümdeki alıntı; karizmanın kişiden kalabalığa geçen bir akım gibi algılanmasını gösterir."
+  },
+  {
+   "on": "Malcolm X: “Samimiyetim benim referansımdır.”",
+   "arka": "Eğitimli ya da uzman olmadığını, ama samimi olduğunu söyler; özgürleştirici tipin inandırıcılığının kaynağı."
+  }
+ ],
+ "gorsel_sorular": []
+}

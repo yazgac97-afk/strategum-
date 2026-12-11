@@ -1,0 +1,549 @@
+{
+ "id": "dk05",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "The Associative Machine",
+ "alt": "Bananas–vomit, associative activation, priming, the Florida effect, money and the Lady Macbeth effect, the honesty box",
+ "ozet": "The essence of System 1 is associative memory, in which one idea triggers many others. In this module you learn about associative coherence, thinking with the body, priming effects, the ideomotor effect, voting and money primes, the Lady Macbeth effect and the honesty box experiment. Kahneman argues very assertively that these results apply to us too; this should be read as the author's view.",
+ "dersler": [
+  {
+   "baslik": "Bananas – Vomit: everything that happens in a second or two",
+   "metin": "The chapter opens with just two words: Bananas, Vomit. In the second or two after reading them, quite a lot went on inside you. Unpleasant pictures and memories surfaced, a faint look of disgust crossed your face, and perhaps you nudged the book slightly away without realizing it. Your pulse quickened, the hairs on your arms lifted a little and your sweat glands became active. Put simply, you reacted to a disgusting word with a toned-down version of how you would react to the real thing, and none of it was voluntary or under your control. With no grounds for doing so, your mind took it for granted that one word came before the other and caused it: it drafted a little story in which the bananas made someone ill. The result is a passing distaste for bananas (it will fade, don't worry). Your memory has shifted in other ways as well: you are now primed to pick up and react to ideas linked to “vomit” (illness, bad smell, nausea) and to words linked to “bananas” (yellow, fruit, maybe apples and berries). Since vomiting usually goes with things like a hangover or an upset stomach, you are also ready for words tied to those other causes of the same unhappy result. Finally, System 1 registered that the two words rarely appear side by side; you had probably never seen the pairing before, and it gave you a slight jolt of surprise.",
+   "noktalar": [
+    "You responded to the word with a weakened version of your reaction to the real event",
+    "The mind automatically built a causal story between the words",
+    "A temporary aversion to bananas was created",
+    "You became primed to recognize related concepts (nausea, yellow, fruit)",
+    "You noticed the unusual pairing and felt a mild surprise"
+   ]
+  },
+  {
+   "baslik": "Associative activation, coherence and thinking with the body",
+   "metin": "All of these reactions unfolded rapidly, automatically and without effort; you neither chose them nor could you have halted them. This was System 1 at work. What followed from seeing the words happened through what is called associative activation: each idea that is called up sets off many others, producing a widening cascade of activity in the brain. The key property of this whole web of events is that it hangs together: every element is linked to the rest and lends them support. The word calls up memories, the memories call up feelings, and the feelings bring on facial expressions and other responses, such as a general tensing and an urge to pull away; the expression and the pulling away in turn deepen the feelings they go with, and those feelings strengthen ideas that fit them. A pattern of mental, emotional and bodily responses like this, varied yet unified and self-reinforcing, is called associatively coherent. Within about a second, System 1 extracted as much meaning as it could from an unexpected event, two words strangely placed together: it tied them into a causal story, judged the possible threat (mild to moderate), set up expectations for what might come next by preparing you for events that had become more likely, and placed the current event in context by judging how surprising it was. What is strange is that System 1 handled two words placed next to each other as if they were a piece of reality: your body responded with a weakened copy of its response to the real thing, and the emotional reaction and the physical drawing back were part of how the event was interpreted. As cognitive scientists have stressed in recent years, cognition is embodied: you think with your body as well as with your brain.",
+   "noktalar": [
+    "Associative activation: evoked ideas trigger other ideas",
+    "Cognitive, emotional and physical responses reinforce one another",
+    "Associative coherence: a diverse but integrated pattern of responses",
+    "System 1 builds context about the past and the future",
+    "Cognition is embodied: we also think with our bodies"
+   ]
+  },
+  {
+   "baslik": "The association of ideas: from Hume to associative memory",
+   "metin": "The mechanism that causes these mental events has long been known: the association of ideas. We know from experience that ideas follow each other in our conscious mind in a fairly orderly way. British philosophers of the seventeenth and eighteenth centuries searched for the rules that explain these sequences. In An Enquiry Concerning Human Understanding, published in 1748, the Scottish philosopher David Hume reduced the principles of association to three: resemblance, contiguity in time and place, and causality. Our concept of association has changed radically since Hume, but his three principles are still a good starting point. Kahneman uses “idea” in a broad sense: it can be concrete or abstract, and it can be expressed as a verb, a noun, an adjective or a clenched fist. Psychologists think of ideas as nodes in a vast network called associative memory, in which each idea is linked to many others. There are different types of links: causes are linked to their effects (virus → cold), things to their properties (lime → green), and things to the categories to which they belong (banana → fruit). One way in which we have advanced beyond Hume is that we no longer think of the mind as going through a sequence of conscious ideas one at a time: many things happen at once; an idea that has been activated activates many ideas, which in turn activate others. And only a few of the activated ideas register in consciousness; most associative thinking is silent. The notion that we have limited access to the workings of our minds is difficult to accept, because it is alien to our experience; but it is true: you know far less about yourself than you think you do.",
+   "noktalar": [
+    "Hume's three principles of association: resemblance, contiguity in time and place, causality",
+    "Ideas are nodes in a network of associative memory",
+    "Types of links: cause→effect, thing→property, thing→category",
+    "Many ideas are activated at once; most never reach consciousness",
+    "You know far less about yourself than you think"
+   ]
+  },
+  {
+   "baslik": "The marvels of priming",
+   "metin": "As often happens in science, the first major step forward in understanding how association works came with a better way of measuring it. Until a few decades ago, the only way to study associations was to ask people something like “Which word comes to mind first when you hear DAY?” and count how often answers such as “night,” “sunny” or “long” came up. In the 1980s psychologists found that being exposed to one word produces immediate, measurable changes in how easily many related words come to mind. If you have just seen or heard the word EAT, you are for a while more likely to fill in the fragment SO_P as SOUP rather than SOAP; if you have just seen WASH, it goes the other way. This is known as a priming effect: the idea EAT primes SOUP, and WASH primes SOAP. Priming shows up in many ways: if the idea of eating is active in your mind (consciously or not), you will identify the word SOUP faster than usual when it is whispered or printed in a blurred font. And it is not only soup that gets primed but a whole family of food-related ideas: fork, hungry, fat, diet, cookie. If you ate your last meal at a restaurant table that wobbled, “wobbly” will be primed as well. Primed ideas can in turn prime further ideas, though more faintly. Like ripples spreading across a pond, activation moves outward through a small region of the huge network of ideas; charting those ripples is today one of the most exciting areas of psychological research.",
+   "noktalar": [
+    "The old method: asking “What is the first word that comes to mind?”",
+    "Those who saw EAT complete SO_P as SOUP; those who saw WASH, as SOAP",
+    "A primed concept is recognized faster when whispered or blurry",
+    "Priming spreads to a family of concepts (fork, hungry, diet...)",
+    "Activation spreads and weakens like ripples on a pond"
+   ]
+  },
+  {
+   "baslik": "The Florida effect and the ideomotor effect",
+   "metin": "Another big step in understanding memory was the finding that priming goes beyond concepts and words. According to the book, you have to accept the strange idea that your actions and feelings can be primed by events you are not even aware of. In an experiment that soon became a classic, the psychologist John Bargh and his colleagues gave New York University students, most of them between 18 and 22, sets of five words from which to build four-word sentences. For one group, half of the jumbled sets contained words linked to old age: Florida, forgetful, bald, gray, wrinkle. After finishing, the students were sent to another experiment in an office at the far end of the corridor, and that brief walk was the real point of the study. Without the students noticing, the researchers timed how long it took them to get from one end of the corridor to the other. Just as Bargh had expected, the students who had worked with old-age words walked down the corridor noticeably more slowly. The “Florida effect” is priming in two steps: first the words prime thoughts of old age, although the word “old” never appears; then those thoughts prime a behavior linked to old age, namely walking slowly. None of this is conscious: when asked afterward, not one student said they had noticed a shared theme in the words, and all of them insisted that the words could not have affected anything they did. This influence of an idea on an action is called the ideomotor effect. Kahneman points out that reading this passage has primed you as well: if you got up now to fetch a glass of water, you would rise a little more slowly than usual, unless you happen to dislike old people, in which case, according to research, you might get up a little faster.",
+   "noktalar": [
+    "Bargh: building sentences with words about old age (Florida, forgetful, bald, gray, wrinkle)",
+    "These students walked more slowly down the hall",
+    "Two stages: the words prime the idea of old age, and the idea primes slow walking",
+    "The participants were unaware of any influence",
+    "Ideomotor effect: an idea influencing an action"
+   ]
+  },
+  {
+   "baslik": "The link in reverse: walking slowly primes old age",
+   "metin": "The ideomotor link also works in reverse. A study conducted at a German university was the mirror image of Bargh's experiment in New York. Students were asked to walk around a room for 5 minutes at a rate of 30 steps per minute, about one-third of their normal pace. After this brief experience, the participants were much quicker to recognize words related to old age, such as forgetful, old and lonely. Reciprocal priming effects tend to produce a coherent reaction: if you were primed to think of old age, you would tend to act old, and acting old would reinforce the thought of old age.",
+   "noktalar": [
+    "30 steps per minute (about a third of normal pace), for 5 minutes",
+    "Afterward, words about old age were recognized faster",
+    "Priming works both ways: idea ↔ behavior",
+    "Reciprocal links produce a coherent reaction"
+   ]
+  },
+  {
+   "baslik": "The pencil, the frown and the nod: the body primes emotion",
+   "metin": "Reciprocal links are common in the associative network: being amused makes you smile, and smiling makes you feel amused. Kahneman suggests a test: hold a pencil between your teeth for a few seconds with the eraser pointing to your right and the point to your left; then purse your lips around the eraser end so that the point aims straight in front of you. Without being aware of it, your face was forced into a smile in one case and into a frown in the other. College students were asked to rate the humor of cartoons from Gary Larson's The Far Side while holding a pencil in their mouths. Those who were unknowingly “smiling” found the cartoons funnier than those who were “frowning.” In another experiment, people whose faces were shaped into a frown (by squeezing their eyebrows together) reported a stronger emotional response to upsetting pictures, such as starving children, people arguing and maimed accident victims. Simple, common gestures can also unconsciously influence our thoughts and feelings. In one demonstration, participants were asked to listen to messages through new headphones; they were told that the purpose was to test the quality of the audio equipment and were asked to move their heads repeatedly to check for distortions. Half of them nodded their heads up and down, the others shook them side to side. The messages they heard were radio editorials. Those who nodded (a “yes” gesture) tended to accept the message they heard, and those who shook their heads tended to reject it. Again there was no awareness, just a habitual connection between an attitude of rejection or acceptance and its common physical expression. This is why the advice to “act calm and kind regardless of how you feel” is very good advice: according to the book, you are likely to be rewarded by actually feeling calm and kind.",
+   "noktalar": [
+    "Smiling amuses, being amused makes you smile: a reciprocal link",
+    "Those “smiling” around a pencil found Far Side cartoons funnier",
+    "Those frowning reacted more strongly to upsetting pictures",
+    "Nodding “yes” inclines toward accepting a message, shaking “no” toward rejecting it",
+    "The advice to “act calm and kind” can make you actually feel calm and kind"
+   ]
+  },
+  {
+   "baslik": "Primes that guide us: a ballot box in a school",
+   "metin": "Studies of priming have produced discoveries that threaten our self-image as conscious and autonomous authors of our judgments and choices. Most of us think of voting as a deliberate act that reflects our values and our assessments of policies and is not influenced by irrelevant factors. Our vote should not be affected by the location of the polling station; but it is. A study of voting patterns in Arizona in 2000 showed that support for propositions to increase the funding of schools was significantly greater when the polling station was in a school than when it was in a nearby location. A separate experiment showed that exposing people to images of classrooms and school lockers also increased their tendency to support a school initiative. According to the book, the effect of the images was even larger than the difference between parents and other voters. Kahneman says that the study of priming has come a long way from the initial demonstrations that reminding people of old age makes them walk more slowly, and that its effects can reach into every corner of our lives.",
+   "noktalar": [
+    "Arizona 2000: support for school funding was higher when the ballot box was in a school",
+    "Images of classrooms and lockers increased support for a school initiative",
+    "The effect of the images was larger than the parent/other voter difference (according to the book)",
+    "Our image of making conscious, autonomous decisions is shaken"
+   ]
+  },
+  {
+   "baslik": "Money priming: individualism (Kathleen Vohs)",
+   "metin": "Reminders of money produce some troubling effects. In one experiment, participants were shown a list of five words and asked to construct a four-word phrase with a money theme (“high a salary desk paying” → “a high-paying salary”). Other primes were much more subtle: an irrelevant money-related object in the background, such as a stack of Monopoly money on a table or a computer with a screen saver showing dollar bills floating in water. People primed with money became more independent: they persevered almost twice as long in trying to solve a very difficult problem before asking the experimenter for help. They also became more selfish: they were much less willing to spend time helping another student who pretended to be confused about the experimental task. When the experimenter clumsily dropped a bunch of pencils on the floor, those with money unconsciously on their minds picked up fewer pencils. In another experiment in the series, participants were told that they would shortly have a get-acquainted conversation with another person and were asked to set up two chairs while the experimenter left to fetch that person. Those primed with money placed the chairs much farther apart: 118 centimeters compared with 80. Students primed with money also showed a greater preference for being alone. The general theme of the findings is that the idea of money primes individualism: a reluctance to be involved with others, to depend on others or to accept demands from others. The psychologist who did this research, Kathleen Vohs, has been admirably restrained in discussing the implications. Kahneman goes further: living in a culture that surrounds us with reminders of money may shape our behavior and our attitudes in ways that we do not know about and of which we may not be proud. Some cultures provide frequent reminders of respect, others constantly remind their members of God, and some societies prime obedience with large images of the Dear Leader; the author asks whether the ubiquitous portraits of the national leader in dictatorships not only convey the feeling that “Big Brother is watching” but also lead to an actual reduction in spontaneous thought and independent action.",
+   "noktalar": [
+    "Money priming: more independent (persisting ~2 times longer on a hard problem)",
+    "More selfish: less willing to help, picking up fewer pencils",
+    "Chair distance 118 cm vs. 80 cm; a preference for being alone",
+    "The idea of money primes individualism",
+    "A culture's constant reminders (portraits of the leader) can shape behavior"
+   ]
+  },
+  {
+   "baslik": "Mortality, the Lady Macbeth effect and the organ of the lie",
+   "metin": "According to the book, priming studies show that reminding people of their mortality increases the appeal of authoritarian ideas, which may become reassuring in the context of the terror of death. Other experiments have confirmed Freudian insights about the role of symbols and metaphors in unconscious associations. Consider the ambiguous word fragments W_ _ H and S_ _ P: people who were recently asked to think of an action of which they are ashamed are more likely to complete these fragments as WASH and SOAP rather than WISH and SOUP. Furthermore, merely thinking about stabbing a coworker in the back leaves people more inclined to buy soap, disinfectant or detergent than batteries, juice or candy bars. Feeling that one's soul is stained appears to trigger a desire to cleanse one's body; this impulse has been dubbed the “Lady Macbeth effect.” The cleansing is highly specific to the body parts involved in the sin. In one experiment, participants were induced to “lie” to an imaginary person, either on the phone or by email. In a subsequent test of the desirability of various products, those who had lied on the phone preferred mouthwash over soap, and those who had lied by email preferred soap to mouthwash.",
+   "noktalar": [
+    "Reminders of mortality make authoritarian ideas appealing (according to the book)",
+    "Shame → completing the fragments W_ _ H and S_ _ P as WASH and SOAP",
+    "Thinking of stabbing a colleague in the back → interest in soap and disinfectant",
+    "Lady Macbeth effect: a stained soul triggers a desire to cleanse the body",
+    "Lying by phone → mouthwash; lying by email → soap"
+   ]
+  },
+  {
+   "baslik": "“Disbelief is not an option”? The author's assertive stance",
+   "metin": "Kahneman says that when he describes priming studies, his audience often reacts with disbelief. This is not surprising: System 2 believes that it is in charge and that it knows the reasons for its choices. Questions naturally arise: how is it possible for such trivial manipulations of the context to have such large effects? Are we at the mercy of whatever primes the environment provides? The author's answer: of course not. In his view, the effects of priming are robust but not necessarily large. Among a hundred voters, only a few whose initial preferences were uncertain will vote differently on a school issue because the ballot box is in a school rather than a church; but a few percent could tip an election. Then comes one of the most assertive sentences in the book: according to the author, disbelief is not an option; the results are neither made up nor statistical flukes, and you have no choice but to accept that the main conclusions of these studies are true and that they apply to you too. If you had been exposed to a screen saver of floating dollar bills, you too would likely have picked up fewer pencils while helping a clumsy stranger. Kahneman explains why we do not believe these results: they do not correspond to anything in our subjective experience. Our subjective experience consists largely of the story that System 2 tells itself about what is going on; priming phenomena arise in System 1, and we have no conscious access to them. This lesson is the book's own account: reading the author's firm, debate-closing tone in this chapter as “according to the book” is in keeping with the critical thinking the book itself recommends.",
+   "noktalar": [
+    "Because System 2 believes it is in control, priming is hard to believe",
+    "According to the author, the effects are robust but not necessarily large",
+    "Even an effect of a few percent can tip an election",
+    "Kahneman: “disbelief is not an option” (the author's assertive stance)",
+    "Priming happens in System 1; we have no conscious access to it"
+   ]
+  },
+  {
+   "baslik": "The honesty box: eyes or flowers?",
+   "metin": "Kahneman closes the chapter with an experiment carried out in an office kitchen at a British university. For years, members of the office had paid for the tea or coffee they took during the day by dropping money into an “honesty box”; a list of suggested prices was posted. One day a banner was displayed just above the price list, with no warning or explanation. For ten weeks a new image was shown each week: either flowers or eyes that appeared to be looking directly at the observer. No one commented on the new decorations, but the contributions to the honesty box changed significantly. In the first week of the experiment, two wide-open eyes stared at the coffee and tea drinkers, and the average contribution was 70 pence per liter of milk. In the second week the poster showed flowers, and contributions dropped to about 15 pence. The trend continued: on average, the users of the kitchen contributed almost three times as much in “eye weeks” as in “flower weeks.” Evidently, a purely symbolic reminder of being watched prodded people into better behavior; and, as expected, the effect occurred without any awareness. The psychologist Timothy Wilson wrote a book titled Strangers to Ourselves. According to Kahneman, you have now been introduced to that stranger in you: System 1 provides the impressions that often turn into your beliefs and the impulses that often become your choices and actions. It offers a tacit interpretation of what happens, links the present with the recent past and with expectations about the near future, and contains the model of the world that instantly evaluates events as normal or surprising; it is the source of rapid and often precise intuitions, and it does most of this without your conscious awareness. It is also the origin of many of the systematic errors in our intuitions.",
+   "noktalar": [
+    "The honesty box: 10 weeks, alternating posters of eyes and flowers",
+    "Week 1 (eyes): 70 pence per liter of milk; week 2 (flowers): ~15 pence",
+    "In eye weeks the average contribution was almost 3 times higher",
+    "A symbolic reminder of being watched changed behavior without awareness",
+    "System 1: the stranger within us (Timothy Wilson)"
+   ]
+  },
+  {
+   "baslik": "Current note: priming research and the replication crisis (outside the book, sourced)",
+   "metin": "The social priming findings in this chapter were debated intensely after the book was written. In February 2017, Schimmack, Heene and Kesavan examined the 12 articles cited in the book's priming chapter for statistical power and reported that 11 of the 12 had a replicability index (R-Index) below 50. In his reply, Kahneman acknowledged that in this chapter he had placed too much faith in underpowered studies and that the evidence was significantly weaker than he had believed when writing the book; he described this as simply an error. He nevertheless said he would like to see the studies he cited replicated with large samples. The practical lesson: read the striking priming effects in this chapter (such as the Florida effect, money priming and the Lady Macbeth effect) as contested claims, not firm findings. The general idea about the associative workings of System 1, however, is also supported by other evidence in other chapters of the book.",
+   "noktalar": [
+    "2017: 11 of the 12 articles in the priming chapter received a low replicability index",
+    "Kahneman: he had placed too much faith in underpowered studies",
+    "Striking social priming effects = contested, not definitive",
+    "Source: Retraction Watch, February 20, 2017"
+   ]
+  }
+ ],
+ "puf": [
+  "Create environments that remind you and your team of good behavior: small cues like the eyes on the honesty box can change behavior (according to the book).",
+  "Before going into a difficult conversation, deliberately act calm and kind; according to the book, the body primes emotion too.",
+  "When you are feeling low, try smiling for a moment; according to the pencil experiment, facial expression can influence emotion.",
+  "In a product or investment pitch, background symbols (money, luxury, urgency) can influence your decision without your noticing; review important decisions again in a neutral setting.",
+  "If you notice that a team has been primed to “find mistakes,” take into account that what they find will be shaped by that priming.",
+  "A text read before a meeting, a video shown, or the objects on the table can steer the direction of the discussion; set the agenda deliberately.",
+  "When you think “I made this choice entirely according to my own values,” remember that the environment may have had subtle effects too.",
+  "The world makes less sense than you think: do not forget that part of the coherent story you build comes from the way your mind works.",
+  "Know that small gestures such as nodding can nudge the other person toward agreement; notice that your own gestures may influence you in important decisions as well.",
+  "The book describes priming effects in very definite language; when applying these findings to your own decisions, keep the “according to the book” caution."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Contributions to the money box for snacks in a company's shared kitchen are very low. Management is looking for a solution without blaming anyone.",
+   "soru": "Based on the book's honesty box experiment, which intervention could be tried?",
+   "secenekler": [
+    "Hanging a pretty photograph of flowers next to the box",
+    "Hanging a picture of a pair of eyes looking at the viewer above the box",
+    "Removing the price list entirely and leaving the decision to employees",
+    "Moving the box to a more secluded corner where no one can see it"
+   ],
+   "aciklama": "In the experiment, contributions in the eye weeks were almost three times higher than in the flower weeks. A symbolic reminder of being watched changed behavior without awareness."
+  },
+  {
+   "durum": "A friend of yours is going into an important meeting after a bad day and says, “I'll act the way I feel; I can't put on an act.”",
+   "soru": "Based on the chapter's idea of reciprocal links, what could you suggest to him?",
+   "secenekler": [
+    "To show his feelings as they are, because suppressing them is harmful",
+    "To cancel the meeting and postpone it to a day when he feels good",
+    "To try acting calm and kind; this can affect the feeling too",
+    "To listen to the other side while shaking his head throughout the meeting"
+   ],
+   "aciklama": "According to the book, ideomotor links run both ways: smiling makes you feel amused, and the advice to “act calm and kind” is likely to make you actually feel calm and kind."
+  },
+  {
+   "durum": "Before starting a review, an audit team is told, “There is definitely wrongdoing at this company; find it.” The team then finds many problems in its report.",
+   "soru": "Which of the example sentences at the end of the chapter best sums up this situation?",
+   "secenekler": [
+    "“They were primed to find flaws, and this is exactly what they found.”",
+    "“The sight of all these people in uniforms does not prime creativity.”",
+    "“I made myself smile and I’m actually feeling better!”",
+    "“The world makes much less sense than you think.”"
+   ],
+   "aciklama": "The sentence from the book: “They were primed to find flaws, and this is exactly what they found.” People primed with an expectation more easily see things that fit it."
+  },
+  {
+   "durum": "A municipality plans to put the ballot boxes for a referendum on increasing the school budget in school buildings. An opponent says, “Where the ballot box is won't affect voters.”",
+   "soru": "Based on the Arizona study described in the book, what can be said about this claim?",
+   "secenekler": [
+    "It is true; voting is an entirely deliberate, values-based act",
+    "Only parents' votes are affected; other voters are not",
+    "The location matters, but the effect can never change the outcome of an election",
+    "Support for school funding was higher when the ballot box was in a school"
+   ],
+   "aciklama": "In the Arizona 2000 data, support for school funding propositions was significantly higher when the polling station was in a school. Kahneman says the effect is small, but that a few percent could tip an election."
+  },
+  {
+   "durum": "In an office, the walls are covered with money, stock market screens and bonus leaderboards. The manager complains that employees do not help one another and everyone wants to work alone.",
+   "soru": "Based on Kathleen Vohs's research, what question could be asked about this environment?",
+   "secenekler": [
+    "Could the reminders of money be increasing individualism?",
+    "Do images of money make people more cooperative and helpful?",
+    "Are the screens impairing employees' eyesight and making communication harder?",
+    "Do bonus leaderboards make employees more dependent and help-seeking?"
+   ],
+   "aciklama": "According to the book, people primed with money become more independent and more selfish, are less willing to help and prefer to be alone: the idea of money primes individualism."
+  },
+  {
+   "durum": "A friend tells you that after spreading unfair gossip about a colleague at work, she went home, took a long shower and felt “cleansed.”",
+   "soru": "Which effect does the book associate with this situation?",
+   "secenekler": [
+    "The Florida effect",
+    "The Lady Macbeth effect",
+    "The mere exposure effect",
+    "The halo effect"
+   ],
+   "aciklama": "Feeling that one's soul is stained triggers a desire to cleanse the body; this is called the Lady Macbeth effect. Even thinking about stabbing a coworker in the back increases interest in soap and disinfectant."
+  },
+  {
+   "durum": "After an experiment, a participant is told that his walking speed was influenced by the words he read. He objects: “Nonsense, I walked the way I decided to.”",
+   "soru": "How does Kahneman explain this objection?",
+   "secenekler": [
+    "The participant is right; priming only affects word recognition",
+    "Priming happens in System 1; System 2's story does not include it",
+    "The participant is lying because he understood the purpose of the experiment",
+    "The effect only appears in people who dislike the elderly"
+   ],
+   "aciklama": "Subjective experience is largely the story System 2 tells itself; priming arises in System 1, and we have no conscious access to it. Bargh's participants also insisted that they had noticed no influence."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What does the mind spontaneously do when you read the words “bananas” and “vomit”?",
+   "secenekler": [
+    "It evaluates the two words independently, one at a time",
+    "It builds a causal story between the words",
+    "It deliberately classifies the words by their meaning alone",
+    "It reads past the words without any bodily reaction"
+   ],
+   "aciklama": "The mind automatically assumes a temporal sequence and a causal connection: it sketches a scenario in which the bananas caused the sickness."
+  },
+  {
+   "soru": "What does the phrase “cognition is embodied” mean?",
+   "secenekler": [
+    "We think with our bodies, not only with our brains",
+    "The body and the mind work completely independently of each other",
+    "Thought consists only of muscle movements",
+    "Bodily reactions never influence thought"
+   ],
+   "aciklama": "Your body reacts to words with a mild copy of its reaction to the real event; the emotional and physical response is part of the interpretation."
+  },
+  {
+   "soru": "What are David Hume's principles of association?",
+   "secenekler": [
+    "Emotion, memory and selective attention",
+    "Frequency, recency and sensory vividness",
+    "Resemblance, contiguity and causality",
+    "Perception, thought and deliberate action"
+   ],
+   "aciklama": "In 1748 Hume reduced the principles of association to three: resemblance, contiguity in time and place, and causality."
+  },
+  {
+   "soru": "In associative memory, the link “banana → fruit” is an example of which type of link?",
+   "secenekler": [
+    "A cause linked to its effect",
+    "A thing linked to its property",
+    "Things linked by following one another in time",
+    "A thing linked to its category"
+   ],
+   "aciklama": "The book's examples: virus → cold (cause–effect), lime → green (property), banana → fruit (category)."
+  },
+  {
+   "soru": "How is someone who has recently seen the word EAT inclined to complete the fragment SO_P?",
+   "secenekler": [
+    "SOAP",
+    "SOUP",
+    "SHOP",
+    "STOP"
+   ],
+   "aciklama": "EAT primes SOUP; WASH primes SOAP. This is called a priming effect."
+  },
+  {
+   "soru": "In Bargh's “Florida effect” experiment, what did the students who built sentences with words about old age do?",
+   "secenekler": [
+    "They walked down the corridor faster",
+    "They immediately noticed the common theme of the words",
+    "They walked down the corridor more slowly",
+    "They refused to do the next task"
+   ],
+   "aciklama": "Those who built sentences with words on the theme of old age (Florida, forgetful, bald, gray, wrinkle) walked down the corridor significantly more slowly, and none of them noticed the effect."
+  },
+  {
+   "soru": "What is the influence of an idea on an action called?",
+   "secenekler": [
+    "The mere exposure effect",
+    "The halo effect",
+    "The framing effect",
+    "The ideomotor effect"
+   ],
+   "aciklama": "In the Florida effect, the idea of old age influenced the behavior of walking slowly; this phenomenon is called the ideomotor effect."
+  },
+  {
+   "soru": "What did the participants do in the “reverse direction” experiment at the German university?",
+   "secenekler": [
+    "They built sentences with words about old age and walked quickly",
+    "They walked for 5 minutes at 30 steps per minute",
+    "They watched photographs of elderly people for a long time",
+    "They solved multiplication problems in their heads while walking"
+   ],
+   "aciklama": "Those who walked for 5 minutes at about a third of their normal pace (30 steps per minute) then recognized words related to old age much faster."
+  },
+  {
+   "soru": "How did the students who were unknowingly “smiling” with a pencil in their mouths rate the Far Side cartoons?",
+   "secenekler": [
+    "Funnier",
+    "Less funny",
+    "The same as those frowning",
+    "Harder to understand"
+   ],
+   "aciklama": "Those whose faces were forced into a smile found the cartoons funnier than those frowning: the body primes emotion."
+  },
+  {
+   "soru": "In the headphones experiment, how did participants who nodded their heads up and down respond to the radio editorials?",
+   "secenekler": [
+    "They tended to reject the messages",
+    "They tended to accept the messages",
+    "They remembered the messages better, but their attitudes did not change",
+    "They complained about the sound quality"
+   ],
+   "aciklama": "Those who nodded (a yes gesture) tended to accept the message, and those who shook their heads tended to reject it; there was no awareness."
+  },
+  {
+   "soru": "According to the Arizona 2000 study, when was support for school funding higher?",
+   "secenekler": [
+    "When the polling station was in a church",
+    "When voters had children",
+    "When votes were cast by mail",
+    "When the polling station was in a school"
+   ],
+   "aciklama": "When the polling station was in a school, support for school funding propositions was significantly higher than when it was in a nearby location."
+  },
+  {
+   "soru": "How far apart did participants primed with money place the chairs?",
+   "secenekler": [
+    "80 cm vs. 50 cm",
+    "118 cm vs. 80 cm",
+    "150 cm vs. 118 cm",
+    "There was no difference"
+   ],
+   "aciklama": "Those primed with money placed the chairs 118 cm apart, the others 80 cm; they also showed a greater preference for being alone."
+  },
+  {
+   "soru": "What is the general theme of Kathleen Vohs's findings?",
+   "secenekler": [
+    "The idea of money primes generosity and sharing",
+    "The idea of money increases creativity and flexibility",
+    "The idea of money primes individualism",
+    "The idea of money only affects spending decisions"
+   ],
+   "aciklama": "Reminders of money create a reluctance to be involved with others, to depend on them or to accept their demands, in other words, individualism."
+  },
+  {
+   "soru": "How are people who think of an action they are ashamed of inclined to complete the fragments W_ _ H and S_ _ P?",
+   "secenekler": [
+    "WISH and SOUP",
+    "WISH and SOAP",
+    "WASH and SOUP",
+    "WASH and SOAP"
+   ],
+   "aciklama": "Shame primes the idea of cleansing: WASH and SOAP. The related impulse is called the Lady Macbeth effect."
+  },
+  {
+   "soru": "Which product did the participants who “lied” on the phone prefer?",
+   "secenekler": [
+    "Mouthwash",
+    "Soap",
+    "Dishwashing detergent",
+    "Batteries"
+   ],
+   "aciklama": "Cleansing is specific to the body part involved in the sin: a lie by phone → the mouth → mouthwash; a lie by email → the hand → soap."
+  },
+  {
+   "soru": "According to Kahneman, which statement about the size of priming effects is correct?",
+   "secenekler": [
+    "The effects are both very robust and very large",
+    "They are robust but not necessarily large",
+    "The effects are large but cannot be replicated at all",
+    "The effects only appear in the laboratory"
+   ],
+   "aciklama": "According to the author, the effects are robust but not necessarily large: out of a hundred voters, only a few undecided ones change their vote; still, a few percent could tip an election."
+  },
+  {
+   "soru": "How does Kahneman explain why we find it hard to believe that priming results apply to us?",
+   "secenekler": [
+    "Because the participants in the experiments were only college students",
+    "Because they do not correspond to anything in our subjective experience",
+    "Because the results are nothing but statistical flukes",
+    "Because priming only affects System 2"
+   ],
+   "aciklama": "Subjective experience is the story System 2 tells itself; priming happens in System 1, and we have no conscious access to it."
+  },
+  {
+   "soru": "In the honesty box experiment, what was the average contribution per liter of milk in the first week (eyes)?",
+   "secenekler": [
+    "15 pence",
+    "35 pence",
+    "50 pence",
+    "70 pence"
+   ],
+   "aciklama": "In the first week, with the eyes, it was 70 pence; in the second week, with flowers, it dropped to about 15 pence."
+  },
+  {
+   "soru": "What does the title of Timothy Wilson's book, and Kahneman's reference to it, convey?",
+   "secenekler": [
+    "Strangers to Ourselves: we rarely see the stranger within us",
+    "The Invisible Gorilla: the limits of attention and perception",
+    "The Black Swan: the impact of unexpected events",
+    "Flow: effortless concentration"
+   ],
+   "aciklama": "Referring to Wilson's Strangers to Ourselves, Kahneman says that the stranger who can guide much of our behavior, yet whom we rarely notice, is System 1."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Bananas – Vomit",
+   "arka": "Two words create an automatic disgust reaction, a causal story, readiness for related concepts and a mild surprise."
+  },
+  {
+   "on": "Associative activation",
+   "arka": "Evoked ideas triggering many other ideas; a spreading cascade of activity in the brain."
+  },
+  {
+   "on": "Associative coherence",
+   "arka": "A diverse but integrated pattern in which cognitive, emotional and physical responses reinforce one another."
+  },
+  {
+   "on": "Embodied cognition",
+   "arka": "We think with our bodies as well as our brains; the bodily reaction is part of the interpretation."
+  },
+  {
+   "on": "Hume's three principles",
+   "arka": "Resemblance, contiguity in time and place, causality (1748)."
+  },
+  {
+   "on": "Types of associative links",
+   "arka": "Cause→effect (virus→cold), thing→property (lime→green), thing→category (banana→fruit)."
+  },
+  {
+   "on": "Priming effect",
+   "arka": "Exposure to a word changing how easily related words come to mind (EAT→SOUP, WASH→SOAP)."
+  },
+  {
+   "on": "The Florida effect",
+   "arka": "Students who built sentences with words about old age walked down the corridor more slowly and did not notice the effect (Bargh)."
+  },
+  {
+   "on": "The ideomotor effect",
+   "arka": "An idea influencing an action; it works in reverse too (walking slowly primes words about old age)."
+  },
+  {
+   "on": "The pencil experiment",
+   "arka": "Those unknowingly smiling around a pencil found Far Side cartoons funnier than those frowning."
+  },
+  {
+   "on": "The head-nodding experiment",
+   "arka": "Those who nodded yes tended to accept the radio editorials; those who shook their heads no tended to reject them."
+  },
+  {
+   "on": "“Act calm and kind”",
+   "arka": "Very good advice according to the book: behavior primes emotion, and you may actually feel calm and kind."
+  },
+  {
+   "on": "Arizona 2000",
+   "arka": "Support for school funding was higher when the ballot box was in a school; pictures of classrooms also increased support."
+  },
+  {
+   "on": "Money priming (Vohs)",
+   "arka": "More independent, more selfish, unwilling to help, preferring solitude; chairs placed 118 cm vs. 80 cm apart."
+  },
+  {
+   "on": "The Lady Macbeth effect",
+   "arka": "The feeling of a stained soul triggers a desire to cleanse the body (shame → WASH, SOAP; backstabbing → soap, disinfectant)."
+  },
+  {
+   "on": "The organ of the lie",
+   "arka": "Those who lied on the phone preferred mouthwash; those who lied by email preferred soap."
+  },
+  {
+   "on": "The honesty box",
+   "arka": "In weeks with the eyes poster, contributions were almost three times higher than in weeks with flowers (70 pence in week one, ~15 pence in week two)."
+  },
+  {
+   "on": "Strangers to ourselves",
+   "arka": "Timothy Wilson's book; according to Kahneman, that stranger is System 1, which guides much of our behavior."
+  },
+  {
+   "on": "Saying: “The sight of all these people in uniforms does not prime creativity.”",
+   "arka": "Symbols in the environment can prime behavior and thought."
+  },
+  {
+   "on": "Saying: “The world makes much less sense than you think. The coherence comes mostly from the way your mind works.”",
+   "arka": "Associative coherence makes the world look more meaningful than it is."
+  },
+  {
+   "on": "Saying: “They were primed to find flaws, and this is exactly what they found.”",
+   "arka": "A primed expectation affects what gets seen."
+  },
+  {
+   "on": "Saying: “His System 1 constructed a story, and his System 2 believed it. It happens to all of us.”",
+   "arka": "Impressions become beliefs with System 2's endorsement."
+  },
+  {
+   "on": "Saying: “I made myself smile and I’m actually feeling better!”",
+   "arka": "The reciprocal link between facial expression and emotion."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "What pattern in contributions to the honesty box can be seen in this chart?",
+   "secenekler": [
+    "Contributions are consistently higher in flower weeks",
+    "Contributions are higher in eye weeks than in flower weeks",
+    "Contributions rise steadily from week to week",
+    "No meaningful relationship appears between the type of poster and contributions"
+   ],
+   "aciklama": "In the eye weeks (black dots), contributions are consistently higher than in the flower weeks (white dots); on average almost three times higher. A symbolic reminder of being watched changed behavior."
+  },
+  {
+   "soru": "According to the chart, what is the approximate difference between the first week (eyes) and the second week (flowers)?",
+   "secenekler": [
+    "A drop from £0.70 to about £0.15",
+    "A rise from £0.15 to about £0.70",
+    "Almost no difference between the two weeks",
+    "A slight drop from £0.40 to about £0.35"
+   ],
+   "aciklama": "According to the book, an average of 70 pence per liter of milk was paid in the first week; in the second week, with the flower poster, contributions fell to about 15 pence."
+  }
+ ]
+}

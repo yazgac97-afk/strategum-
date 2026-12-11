@@ -1,0 +1,578 @@
+{
+ "id": "dk46",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "Expert Intuition: When Can We Trust It?",
+ "alt": "Intuition is recognition — but only in a regular environment and with good feedback",
+ "ozet": "Chapter 22 describes Kahneman’s “adversarial collaboration” with Gary Klein, a defender of intuition. It teaches that intuition is recognition, how skill is acquired, and the two conditions required before trusting an expert’s intuition: a regular environment, and an opportunity to learn its regularities through prolonged practice and rapid feedback.",
+ "dersler": [
+  {
+   "baslik": "Adversarial collaboration: Kahneman and Klein",
+   "metin": "Kahneman regards the critique–reply–rejoinder exchanges in academic journals as a waste of time, describing them as exercises in “sarcasm for beginners and advanced sarcasm.” Replies to a sharp critique rarely concede anything. As an alternative, he has tried several “adversarial collaborations”: researchers who disagree on a scientific question agree to write a joint paper on their differences, and sometimes to do research together; in tense cases, a referee moderates the process. His most satisfying collaboration was with Gary Klein, the intellectual leader of the school of Naturalistic Decision Making (NDM). NDM researchers reject the heuristics-and-biases approach’s focus on biases, criticizing it as a model overly concerned with failures and driven by artificial experiments rather than by the study of real people doing things that matter. They are also deeply skeptical of replacing human judgment with rigid algorithms; Paul Meehl is not among their heroes. This hardly seemed like the basis for a beautiful friendship, but Kahneman had never believed that intuition is always misguided. He admired Klein’s studies of firefighters’ expertise in the 1970s and his book Sources of Power. He invited Klein to map the boundary that separates the marvels of intuition from its flaws. The concrete question was: When can you trust an experienced professional who claims to have an intuition? It was clear that Klein would lean toward trust and Kahneman toward skepticism. Over seven or eight years they had many discussions, resolved many disagreements, almost broke up more than once, became friends, and finally published a joint article whose title tells the story: “Conditions for Intuitive Expertise: A Failure to Disagree.” They found no issue on which they really disagreed; but they could not quite be said to agree either.",
+   "noktalar": [
+    "Adversarial collaboration: a joint paper about a disagreement",
+    "Gary Klein: the Naturalistic Decision Making (NDM) school",
+    "NDM dislikes the focus on biases and algorithms",
+    "The question: When can you trust an expert who claims an intuition?",
+    "7–8 years, countless drafts and discussions",
+    "The article: “A Failure to Disagree”"
+   ]
+  },
+  {
+   "baslik": "Marvels and flaws: the kouros and Harding",
+   "metin": "Malcolm Gladwell’s bestseller Blink appeared while Kahneman and Klein were working on the project. The book opens with the story of art experts looking at an object presented as a magnificent kouros, a sculpture of a striding boy. Several of the experts felt in their gut that the statue was a fake but could not articulate what bothered them; they knew without knowing how they knew, which is the very definition of intuition. Many readers remember this as a triumph of intuition, and the story seems to imply that a systematic search for the cue that guided the experts would have failed. Kahneman and Klein reject this conclusion: such a search was needed, and if done properly it would probably have succeeded. Gladwell himself does not argue for a magical view of intuition; in a later chapter he describes a massive failure of intuition. Americans elected President Harding, whose only qualification was that he looked the part perfectly: tall, square-jawed, the very image of a strong and decisive leader. Voters chose someone who looked strong and decisive without any other reason to believe he was. This intuitive prediction arose from substituting one question for another, and it was held with confidence.",
+   "noktalar": [
+    "The kouros: the experts sensed the fake without knowing how they knew",
+    "Kahneman and Klein: the cue could have been found by systematic search",
+    "Harding: elected because he looked “like a leader”",
+    "The Harding intuition arose from substitution and was held with confidence"
+   ]
+  },
+  {
+   "baslik": "The recognition-primed decision (RPD) model",
+   "metin": "Klein’s view of intuition was shaped by his early studies of fireground commanders. He watched them fight fires and then asked what they had been thinking when they made decisions. The initial hypothesis was that commanders restricted their analysis to just two options; this turned out to be wrong. Commanders usually generated only a single option, and that was all they needed. Drawing on a repertoire of patterns built up over more than a decade of real and imagined experience, they recognized a plausible option and considered it first. They evaluated this option by mentally simulating it to see whether it would work in the situation they were facing. If it seemed appropriate, they implemented it; if it had shortcomings, they modified it; if they could not easily modify it, they moved to the next plausible option and repeated the process. Klein turned this into the recognition-primed decision model, which also applies to chess. The process involves both systems: in the first phase, associative memory automatically brings up a tentative plan (System 1); in the second phase, the plan is deliberately simulated in the mind to check whether it will work (System 2).",
+   "noktalar": [
+    "Commanders do not compare options; they generate a single one",
+    "The option comes from recognition within a repertoire of patterns (System 1)",
+    "It is tested by mental simulation (System 2)",
+    "If it fits, implement; if flawed, modify; if not, move to the next",
+    "RPD also applies to chess"
+   ]
+  },
+  {
+   "baslik": "Herbert Simon: intuition is nothing more than recognition",
+   "metin": "The model of intuition as pattern recognition develops the ideas of Herbert Simon, perhaps the only scientist recognized as a hero and founding figure by all the competing clans of decision research. In Simon’s definition, the situation provides a cue; this cue gives the expert access to information stored in memory, and the information provides the answer. Intuition is neither more nor less than that: it is recognition. This powerful statement reduces the apparent magic of intuition to the everyday experience of memory. We marvel at the firefighter who leaves a burning house with a sudden urge to escape just before it collapses, because he knew of the danger “without knowing how he knew.” But we also do not know how we instantly know that the person we see when we walk into a room is our friend Peter. The moral of Simon’s remark is that the mystery of knowing without knowing is not peculiar to intuition; it is the norm of mental life.",
+   "noktalar": [
+    "Cue → information in memory → answer",
+    "Intuition = recognition; nothing less, nothing more",
+    "The magic of intuition is the everyday working of memory",
+    "Recognizing a friend is also “knowing without knowing”"
+   ]
+  },
+  {
+   "baslik": "Rapid emotional learning: fear and hope",
+   "metin": "Some intuitions are acquired very quickly. We have inherited from our ancestors a strong readiness to learn when to be afraid; often a single experience is enough to establish long-lasting aversion and fear. For many of us, one dubious meal still makes us a little reluctant to return to a restaurant. For Kahneman, such a place is a ramp at San Francisco airport where, years ago, a driver in a fit of road rage followed him off the highway, rolled down his window and hurled obscenities at him; he recalls that voice every time he gets there. His memory of this is conscious and fully explains the feeling. But often we can feel uneasy in a particular place, or when someone uses a particular turn of phrase, without any conscious memory of the triggering event; if something bad then happens, we later label that unease an “intuition.” This kind of emotional learning is close to Pavlov’s conditioning experiments, in which dogs learned the sound of a bell as a signal of food; what the dogs learned is a “learned hope,” and learned fears are acquired even more easily. Fear can also be learned through words rather than experience: a young platoon commander with no combat experience tenses up in a narrowing ravine because he was taught to recognize such terrain as suitable for an ambush.",
+   "noktalar": [
+    "Fear can be learned from a single experience",
+    "We later count an unease whose trigger we do not remember as an “intuition”",
+    "Pavlov: learned hope; fear is learned even more easily",
+    "Fear can also be learned by being told (the ambush ravine example)"
+   ]
+  },
+  {
+   "baslik": "Expertise comes slowly: chess and the reading analogy",
+   "metin": "Emotional learning can be quick, but what we call “expertise” usually takes a long time to develop. In complex tasks such as top-level chess, professional basketball or firefighting, expertise is not a single skill but a large collection of many small skills. A chess master grasps a complex position at a glance, but it takes years to reach that level. Studies of chess masters show that at least 10,000 hours of dedicated practice are needed for the highest levels of performance; that is about 6 years of playing chess 5 hours a day. In those hours, the player becomes familiar with thousands of configurations of pieces that threaten or defend each other. Kahneman compares this to learning to read: a first-grader works hard to recognize individual letters and assemble them into syllables and words, whereas a good adult reader perceives entire clauses and can quickly “recognize” and correctly pronounce even a word he has never seen. A good reader seeing Lewis Carroll’s nonsense poem “Jabberwocky” for the first time can still read it with the right rhythm and intonation. In chess, recurring patterns of pieces play the role of letters, and a position plays the role of a long word or a sentence; because the “alphabet” of chess has many more letters, learning it is harder and slower.",
+   "noktalar": [
+    "Expertise = a large collection of small skills",
+    "Chess: at least 10,000 hours (~6 years at 5 hours a day)",
+    "The master “reads” the position at a glance",
+    "The reading analogy: letter → word → sentence",
+    "“Jabberwocky”: a good reader recognizes even a new word"
+   ]
+  },
+  {
+   "baslik": "Different experts, different attitudes, and misleading confidence",
+   "metin": "Klein and Kahneman quickly agreed on the nature of intuitive skill and how it is acquired; the real question remained: when can a confident professional who claims an intuition be trusted? Part of their disagreement came from thinking about different experts. Klein had spent much time with professionals who have real expertise, such as fireground commanders and clinical nurses; Kahneman had thought about clinicians, stock pickers and political scientists making unsupportable long-term forecasts. Klein’s default attitude was trust and respect; Kahneman’s was skepticism. Klein held that real experts know the limits of their knowledge; Kahneman argued that there are many pseudo-experts who have no idea that they do not know what they are doing. Confidence arises from two impressions: cognitive ease and coherence. But ease and coherence do not guarantee that a confidently held belief is true; the associative machine is set to suppress doubt, and a mind that follows WYSIATI reaches high confidence very easily by ignoring what it does not know. In the end they agreed on an important principle: the confidence people have in their intuitions is not a reliable guide to the validity of those intuitions. In other words, do not trust anyone, including yourself, to tell you how much you should trust their judgment.",
+   "noktalar": [
+    "Klein: real experts (firefighters, nurses) → trust",
+    "Kahneman: pseudo-experts (stock pickers, pundits) → skepticism",
+    "Confidence = ease + coherence; no guarantee of truth",
+    "The shared principle: confidence in intuition is not a guide to its validity",
+    "Do not ask anyone, not even yourself, how much to trust them"
+   ]
+  },
+  {
+   "baslik": "The two conditions for skill: a regular environment and an opportunity to learn",
+   "metin": "If subjective confidence cannot be trusted, how do we evaluate the probable validity of an intuition? The answer comes from the two basic conditions for acquiring a skill: an environment that is sufficiently regular to be predictable, and an opportunity to learn these regularities through prolonged practice. When both conditions are met, intuitions are likely to be skilled. Chess is an extreme example of a regular environment; bridge and poker also offer robust statistical regularities that support skill. Physicians, nurses, athletes and firefighters likewise face situations that are complex but fundamentally orderly. The accurate intuitions Klein describes come from highly valid cues that the expert’s System 1 has learned to use, even if System 2 has not learned to name them. By contrast, stock pickers and political scientists who make long-term forecasts operate in a zero-validity environment; their failures reflect the basic unpredictability of the events they try to forecast. Kahneman’s rule: if the environment has no stable regularities, intuition cannot be trusted.",
+   "noktalar": [
+    "Condition 1: a predictable, regular environment",
+    "Condition 2: an opportunity to learn the regularities through long practice",
+    "Chess, bridge, poker; physicians, nurses, athletes, firefighters",
+    "Stock pickers and long-term political forecasting: zero validity",
+    "Rule: without stable regularities, do not trust intuition"
+   ]
+  },
+  {
+   "baslik": "Wicked environments, and luck or lies",
+   "metin": "Some environments are worse than irregular. Robin Hogarth describes “wicked” environments, in which professionals are likely to learn the wrong lessons from experience. In an example he borrows from Lewis Thomas, a physician in the early twentieth century often had intuitions about which patients were about to develop typhoid. Unfortunately, he tested his hunch by palpating the patients’ tongues, and he did not wash his hands between patients. As patient after patient fell ill, the physician developed a sense of clinical infallibility; his predictions were accurate, but not because he was using professional intuition. Meehl’s clinicians were not inept; they performed poorly because they were given tasks that had no simple solution. The best algorithms were more accurate than humans but never very accurate, and no “smoking gun” case was ever found in which clinicians completely missed a highly valid cue; because if a strong cue exists, people with a reasonable opportunity will find it. Algorithms outperform humans in noisy environments for two reasons: they are more likely to detect weakly valid cues, and much more likely to maintain a modest level of accuracy by using such cues consistently. It is wrong to blame anyone for failing to forecast accurately in an unpredictable world; but it seems fair to blame professionals for believing they can succeed at an impossible task. When valid cues are absent, intuitive “hits” come either from luck or from lies.",
+   "noktalar": [
+    "Wicked environment: experience teaches the wrong lesson (Hogarth)",
+    "The typhoid doctor: the accuracy came not from intuition but from unwashed hands",
+    "The algorithm is better in noise: it detects weak cues and uses them consistently",
+    "If a strong cue exists, humans find it",
+    "Without valid cues, a hit = luck or a lie"
+   ]
+  },
+  {
+   "baslik": "Feedback and practice; the limits of expertise",
+   "metin": "Some regularities are easier to discover than others. Think of how you learned when and how hard to brake when taking a bend in a car: bends differ, and the variety you experience while learning prepares you to brake at the right moment and with the right force on every bend. The conditions are ideal, because each bend gives you immediate, unambiguous feedback: the small reward of a comfortable turn or the small punishment of braking too much or too little. The situations faced by harbor pilots who maneuver large ships are also regular, but acquiring the skill from experience is much harder because of the long delay between action and noticeable outcome. Expertise is not a single skill but a collection of skills; the same professional can be highly expert at some tasks and a novice at others. Psychotherapists see a patient’s immediate reaction to what they say and learn to find the words and tone that will calm anger; but they cannot learn which general treatment approach suits which patient, because feedback from long-term outcomes is sparse, delayed or usually nonexistent. Anesthesiologists get good feedback; radiologists get little information about the accuracy of their diagnoses. So if an anesthesiologist says, “I have a feeling something is wrong,” everyone in the operating room should be prepared for an emergency. Experts may not know the limits of their expertise: a therapist who senses her patient’s next sentence may think she can also know how he will be doing next year; a financial expert can be skilled in many aspects of his work yet unskilled at picking stocks; an expert on the Middle East can know many things and still not know the future. Unrecognized limits explain why experts are often overconfident.",
+   "noktalar": [
+    "Learning to brake: immediate, clear feedback = ideal",
+    "The harbor pilot: regularity exists, but feedback is delayed",
+    "The therapist learns the immediate reaction, not the long-term outcome",
+    "The anesthesiologist gets good feedback, the radiologist does not",
+    "Short-term intuition ≠ long-term prediction; the limits are invisible"
+   ]
+  },
+  {
+   "baslik": "Assessing validity: look at the provenance",
+   "metin": "At the end of their journey, Klein and Kahneman agreed on a common answer: in most cases it is possible to distinguish intuitions that are likely to be valid from those that are likely to be bogus. As in deciding whether a work of art is a fake, you usually do better by focusing on its provenance than on the object itself. If the environment is sufficiently regular and the judge has had a chance to learn its regularities, the associative machinery recognizes situations and generates quick and accurate predictions; under these conditions you can trust someone’s intuition. But associative memory also generates subjectively compelling intuitions that are false: anyone who has watched the chess progress of a talented youngster knows that some mistakes on the road to excellence are made with great confidence. In less regular, low-validity environments, the heuristics of judgment come into play: System 1 produces quick answers to difficult questions by substitution and creates coherence where there is none. For example, you may think you are evaluating a company’s business prospects when you are actually evaluating your impression of the energy and competence of its executives. Because judgments that answer the wrong question can also be made with high confidence, subjective confidence is not a good indicator of accuracy. Kahneman’s honest note: the outline of the solution was clear from the start, and their agreement took years; but as with every project that ends well, once the result is understood it looks as if it had always been obvious. Their emotional differences, however, hardly changed: Klein still winces when he hears the word “bias,” and Kahneman still enjoys stories of arrogant experts who claim intuitive powers in zero-validity situations getting what they deserve.",
+   "noktalar": [
+    "Assess not the intuition but its provenance: environment + learning history",
+    "If both conditions hold, the intuition can be trusted",
+    "Even in a regular environment, confident mistakes happen while learning",
+    "In low validity, substitution: a confident answer to the wrong question",
+    "Subjective confidence is not an indicator of accuracy"
+   ]
+  },
+  {
+   "baslik": "Expert intuition in everyday language (Speaking of Expert Intuition)",
+   "metin": "The chapter ends with questions we can use when examining an expert’s intuition. How much expertise does she have in this particular task, and how much practice has she had? Does he really believe that the world of start-ups is regular enough to justify an intuition that goes against the base rates? She is very sure of her decision, but subjective confidence is a poor index of the accuracy of a judgment. Did he really have an opportunity to learn; how quick and how clear was the feedback he received on his judgments?",
+   "noktalar": [
+    "“How much expertise does she have in this particular task? How much practice has she had?”",
+    "“Does he really believe that the environment of start-ups is sufficiently regular to justify an intuition that goes against the base rates?”",
+    "“She is very confident in her decision, but subjective confidence is a poor index of the accuracy of a judgment.”",
+    "“Did he really have an opportunity to learn? How quick and how clear was the feedback he received on his judgments?”"
+   ]
+  }
+ ],
+ "puf": [
+  "When listening to an expert’s intuition, ask three questions: Is the environment regular? Has the expert practiced enough to learn its regularities? Did they receive quick and clear feedback?",
+  "Look not at how sure the expert is, but at where the intuition comes from (its provenance).",
+  "Before trusting your own intuition, ask yourself the same questions; the feeling of confidence alone is not evidence.",
+  "If you really are an expert in a field, clearly separate the tasks your expertise covers from those it does not.",
+  "Reading short-term reactions well does not mean you can also predict the long-term outcome.",
+  "In any field where you want to build skill, look for ways to make feedback faster and clearer.",
+  "In “wicked” environments where feedback can mislead, question whether your accuracy really comes from your own skill.",
+  "When forming a judgment about a company or a project, check whether you are actually answering an easier question, such as how energetic its managers are.",
+  "If an experienced practitioner in a regular environment (e.g., an anesthesiologist) says “something is wrong,” take it seriously.",
+  "Instead of arguing with someone you disagree with, try defining a shared question and looking for the answer together (adversarial collaboration).",
+  "If you feel an unease about a place or a person that you cannot explain, know that it may come from an old emotional learning; think before saying afterward that “my intuition was right.”"
+ ],
+ "senaryolar": [
+  {
+   "durum": "A friend tells you about a player who has competed in chess tournaments for fifteen years and finds a move weak “by instinct”; the same person is also sure that a new start-up will be successful in five years.",
+   "soru": "According to Kahneman and Klein’s criteria, which is correct?",
+   "secenekler": [
+    "Both intuitions can be trusted to the same degree",
+    "Trust the chess intuition; the start-up environment is irregular and slow",
+    "The start-up intuition is more reliable, because it rests on life experience",
+    "No intuition should be trusted under any circumstances"
+   ],
+   "aciklama": "Chess is a regular environment, and the player has learned its regularities through long practice. The long-term success of start-ups, by contrast, is a low-validity environment; the limits of expertise are invisible."
+  },
+  {
+   "durum": "During an operation, an experienced anesthesiologist says, “I have a feeling something is going wrong,” even though no clear problem shows on the monitors.",
+   "soru": "According to the book, how should the team act?",
+   "secenekler": [
+    "Ignore the warning because there are no data",
+    "Verify the warning by consulting a radiologist",
+    "Prepare for an emergency",
+    "End the operation immediately"
+   ],
+   "aciklama": "Because anesthesiologists see the effects of their actions quickly, they get good feedback and develop reliable intuitions; according to the book, after such a warning everyone should be prepared for an emergency."
+  },
+  {
+   "durum": "An investment adviser is genuinely very good at reading company reports and at client relations. So he thinks he can also sense which stocks will rise next year.",
+   "soru": "What is the error in this thinking?",
+   "secenekler": [
+    "The adviser reading the reports incorrectly",
+    "Client relations being unimportant",
+    "Believing that expertise is a single skill",
+    "The adviser not being experienced enough"
+   ],
+   "aciklama": "Expertise is a collection of skills; a financial expert can be skilled in many areas yet unskilled at picking stocks. Unrecognized limits explain overconfidence."
+  },
+  {
+   "durum": "A new sales manager says that most of the people she hired turned out well, which proves the accuracy of her intuition. But new hires at the company receive intensive mentoring, and almost everyone succeeds.",
+   "soru": "This situation most resembles which concept?",
+   "secenekler": [
+    "A regular environment that validates intuition",
+    "Learning with quick and clear feedback",
+    "The recognition-primed decision model",
+    "A “wicked” environment that teaches the wrong lessons"
+   ],
+   "aciklama": "As in the typhoid doctor example, the accuracy comes not from intuition but from another cause; in Hogarth’s “wicked” environments, professionals learn the wrong lessons from experience."
+  },
+  {
+   "durum": "At the scene of a fire, a fire commander does not compare options one by one; he quickly simulates the first plan that comes to mind and carries it out.",
+   "soru": "According to Klein’s model, how does this process work?",
+   "secenekler": [
+    "System 1 recognizes the plan, System 2 tests it mentally",
+    "System 2 compares all the options and chooses the best",
+    "The commander picks a plan at random and trusts his luck",
+    "System 1 decides on its own, with no testing"
+   ],
+   "aciklama": "In a recognition-primed decision, associative memory (System 1) brings up a tentative plan; the plan is tested by deliberate mental simulation (System 2) and modified if necessary."
+  },
+  {
+   "durum": "Your co-founder knows that the failure rates in the industry are high, but says, “My intuition tells me this business will work.”",
+   "soru": "According to the example sentence at the end of the chapter, which question should you ask him?",
+   "secenekler": [
+    "“When and where did you first feel this intuition?”",
+    "“Is the start-up environment really that regular?”",
+    "“What might our competitors think about this?”",
+    "“Who else on the team supports this intuition?”"
+   ],
+   "aciklama": "The sentence at the end of the chapter: Does he really believe that the environment of start-ups is sufficiently regular to justify an intuition that goes against the base rates?"
+  },
+  {
+   "durum": "A psychotherapist notices that in sessions she often senses in advance what her patient will say, and believes she can also predict how the patient will be doing in a year.",
+   "soru": "According to the book, why is this inference not justified?",
+   "secenekler": [
+    "Because therapists’ short-term intuitions are also unreliable",
+    "Because short-term and long-term prediction are different tasks",
+    "Because patients always give their therapists false information",
+    "Because long-term prediction requires more sessions"
+   ],
+   "aciklama": "The therapist has had the opportunity to learn short-term prediction, but feedback from long-term outcomes is sparse, delayed or nonexistent; these are different tasks."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What is the name of the method Kahneman proposes for scientific disagreements?",
+   "secenekler": [
+    "Adversarial collaboration",
+    "Open peer review",
+    "A round of mutual critique",
+    "Independent replication"
+   ],
+   "aciklama": "Researchers who disagree write a joint paper on their differences, and sometimes do research together; if necessary, a referee moderates the process."
+  },
+  {
+   "soru": "What is the title of Kahneman and Klein’s joint article?",
+   "secenekler": [
+    "“Expert Judgment and Its Limits: A Joint Critique”",
+    "“Intuition and Its Discontents: A Reply”",
+    "“Conditions for Intuitive Expertise: A Failure to Disagree”",
+    "“Heuristics on the Fireground: A Debate”"
+   ],
+   "aciklama": "The title tells the story: they found no issue on which they really disagreed, but they did not quite agree either."
+  },
+  {
+   "soru": "What do Kahneman and Klein think about the kouros story?",
+   "secenekler": [
+    "It is proof that intuition is magical",
+    "It shows that experts know nothing",
+    "It shows that the statue was actually genuine",
+    "The cue could probably have been found by systematic search"
+   ],
+   "aciklama": "The story seems to imply that the cue could not have been found; Kahneman and Klein reject this: a proper search would probably have succeeded."
+  },
+  {
+   "soru": "Which mechanism does the Harding example illustrate?",
+   "secenekler": [
+    "Replacing a question with an easier one",
+    "Intuitive skill acquired through long practice",
+    "The failure of algorithms in elections",
+    "Overuse of base rates"
+   ],
+   "aciklama": "Instead of the question “Will he be a good president?”, voters answered “Does he look strong and decisive?”"
+  },
+  {
+   "soru": "What was the initial hypothesis of Klein’s study of fire commanders, and what was the result?",
+   "secenekler": [
+    "The hypothesis was one option; the result was many options",
+    "The hypothesis was two options; commanders usually generated a single one",
+    "The hypothesis was random choice; the result was systematic analysis",
+    "The hypothesis was no options; the result was two options"
+   ],
+   "aciklama": "It was thought they limited their analysis to two options; in fact they usually generated a single option and tested it."
+  },
+  {
+   "soru": "What is the role of System 2 in the recognition-primed decision model?",
+   "secenekler": [
+    "Automatically bringing a plan up from memory",
+    "Suppressing the expert’s emotions",
+    "Testing the plan by mentally simulating it",
+    "Listing all possible options"
+   ],
+   "aciklama": "In the first phase System 1 brings up the plan; in the second phase System 2 deliberately tests it by mental simulation."
+  },
+  {
+   "soru": "According to Herbert Simon, what is intuition?",
+   "secenekler": [
+    "An unconscious form of reasoning",
+    "Emotions governing rational thought",
+    "An inexplicable sixth sense",
+    "Nothing more and nothing less than recognition"
+   ],
+   "aciklama": "The situation provides a cue, the cue gives access to information in memory, and the information provides the answer: intuition is recognition."
+  },
+  {
+   "soru": "What does Kahneman’s “our friend Peter” example show?",
+   "secenekler": [
+    "That knowing without knowing is the norm of mental life",
+    "That recognizing faces requires years of practice",
+    "That recognizing friends is prone to error",
+    "That intuition is found only in experts"
+   ],
+   "aciklama": "We also do not know how we instantly recognize Peter when we walk into a room; the mystery of knowing without knowing is not peculiar to intuition."
+  },
+  {
+   "soru": "According to Kahneman, which kind of learning can happen very quickly?",
+   "secenekler": [
+    "Top-level chess mastery",
+    "Emotional learning, especially fear",
+    "Harbor piloting of large ships",
+    "Surgical expertise in complex operations"
+   ],
+   "aciklama": "A single experience can be enough to establish long-lasting aversion and fear; learned fears are acquired even more easily than learned hope."
+  },
+  {
+   "soru": "What does the book call what Pavlov’s dogs learned?",
+   "secenekler": [
+    "Learned fear",
+    "Learned helplessness",
+    "Learned hope",
+    "Learned avoidance"
+   ],
+   "aciklama": "The dogs learned the sound of the bell as a signal that food was coming: learned hope. According to Kahneman, fears are learned even more easily."
+  },
+  {
+   "soru": "What does the young platoon commander with no combat experience tensing up in a narrowing ravine show?",
+   "secenekler": [
+    "That fear is learned only through experience",
+    "That military training does not work",
+    "That intuition is never reliable",
+    "That fear can also be learned through words"
+   ],
+   "aciklama": "He tenses up because he was taught to recognize the terrain as suitable for an ambush; very little repetition is needed for such learning."
+  },
+  {
+   "soru": "According to studies of chess masters, how much dedicated practice is needed to reach the highest level?",
+   "secenekler": [
+    "At least 10,000 hours",
+    "About 1,000 hours",
+    "At least 50,000 hours",
+    "About 3,000 hours"
+   ],
+   "aciklama": "At least 10,000 hours; about 6 years of playing 5 hours a day."
+  },
+  {
+   "soru": "What does Kahneman compare chess mastery to?",
+   "secenekler": [
+    "Learning to ride a bicycle",
+    "Learning to read",
+    "Playing a musical instrument",
+    "Memorizing foreign-language vocabulary"
+   ],
+   "aciklama": "Recurring patterns of pieces are letters, positions are words and sentences; like a skilled reader, a master reads a position at a glance."
+  },
+  {
+   "soru": "What was one reason for Kahneman and Klein’s initial disagreement?",
+   "secenekler": [
+    "Their working in different countries",
+    "Their using different statistical methods",
+    "Their thinking about different kinds of experts",
+    "Their publishing in different journals"
+   ],
+   "aciklama": "Klein had worked with real experts such as firefighters and nurses, while Kahneman had dealt with clinicians, stock pickers and political scientists."
+  },
+  {
+   "soru": "What important principle did Kahneman and Klein agree on?",
+   "secenekler": [
+    "Experts always know their limits",
+    "Intuitions are always better than algorithms",
+    "Length of experience guarantees the validity of intuition",
+    "Confidence in an intuition does not show its validity"
+   ],
+   "aciklama": "Do not trust anyone, including yourself, to tell you how much you should trust their judgment."
+  },
+  {
+   "soru": "What are the two basic conditions for acquiring a skill?",
+   "secenekler": [
+    "A regular environment and learning its regularities through long practice",
+    "High intelligence and a good university education",
+    "Strong motivation and a good teacher",
+    "Many years of experience and high self-confidence"
+   ],
+   "aciklama": "The environment must be regular enough to be predictable, and its regularities must be learnable through long practice."
+  },
+  {
+   "soru": "According to the book, which group works in a zero-validity environment?",
+   "secenekler": [
+    "Fire commanders at the scene of a fire",
+    "Political scientists making long-term forecasts",
+    "Clinical nurses in intensive care",
+    "Bridge players competing in tournaments"
+   ],
+   "aciklama": "Stock pickers and political scientists who make long-term forecasts work in a zero-validity environment."
+  },
+  {
+   "soru": "What does Hogarth’s concept of a “wicked” environment describe?",
+   "secenekler": [
+    "Environments where competition is very fierce",
+    "Environments where feedback arrives immediately",
+    "Environments where experience teaches the wrong lessons",
+    "Random environments with no regularities at all"
+   ],
+   "aciklama": "In the typhoid doctor example, the accuracy came not from intuition but from his unwashed hands spreading the disease."
+  },
+  {
+   "soru": "According to the book, why do algorithms outperform humans in noisy environments?",
+   "secenekler": [
+    "Because they use more data and are faster",
+    "Because humans systematically miss strong cues",
+    "Because experts deliberately make wrong predictions",
+    "Because they detect weak cues and use them consistently"
+   ],
+   "aciklama": "Two reasons: they detect weakly valid cues and maintain modest accuracy by using those cues consistently. Humans find strong cues anyway."
+  },
+  {
+   "soru": "According to the book, when valid cues are absent, where do intuitive “hits” come from?",
+   "secenekler": [
+    "From luck or from lies",
+    "From unconscious expertise",
+    "From many years of experience",
+    "From hidden statistical learning"
+   ],
+   "aciklama": "In an unpredictable situation, claims of correct intuition are at best self-delusion."
+  },
+  {
+   "soru": "Why is learning to brake when taking a bend an ideal example of learning?",
+   "secenekler": [
+    "Because all bends are alike",
+    "Because the feedback is immediate and clear",
+    "Because it is taught at driving schools",
+    "Because the consequences of a mistake are severe"
+   ],
+   "aciklama": "The small reward of a comfortable turn or the small punishment of wrong braking comes immediately; the variety of bends also teaches the right braking for each one."
+  },
+  {
+   "soru": "Why is it hard for harbor pilots to acquire skill through experience?",
+   "secenekler": [
+    "Because the environment is irregular",
+    "Because they cannot practice enough",
+    "Because there is a long delay between action and outcome",
+    "Because every ship is different"
+   ],
+   "aciklama": "The situations are regular; but the long delay between their actions and the noticeable outcomes makes learning difficult."
+  },
+  {
+   "soru": "According to the book, which medical specialist receives better feedback?",
+   "secenekler": [
+    "The radiologist",
+    "The pathologist",
+    "The psychiatrist",
+    "The anesthesiologist"
+   ],
+   "aciklama": "The effects of anesthesiologists’ actions show up quickly; radiologists receive little information about the accuracy of their diagnoses."
+  },
+  {
+   "soru": "According to Kahneman, what is the best way to evaluate the validity of an intuition?",
+   "secenekler": [
+    "Looking at the regularity of the environment and the expert’s learning history",
+    "Looking at how sure the expert is",
+    "Looking at how detailed the intuition is",
+    "Looking at whether other experts agree"
+   ],
+   "aciklama": "As with a work of art, look not at the object but at its provenance: is the environment regular enough, and did the expert have a chance to learn its regularities?"
+  },
+  {
+   "soru": "In the substitution example in the book, what is the person who thinks he is evaluating a company’s business prospects actually evaluating?",
+   "secenekler": [
+    "The company’s profitability in past years",
+    "His impression of the executives",
+    "The industry’s growth rate",
+    "The competitors’ market share"
+   ],
+   "aciklama": "In a low-validity environment, System 1 replaces the hard question with an easier one; an answer to the wrong question can also be given with high confidence."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Adversarial collaboration",
+   "arka": "Researchers who disagree writing a joint paper on their differences, with a referee if necessary."
+  },
+  {
+   "on": "Naturalistic Decision Making (NDM)",
+   "arka": "Gary Klein’s school: studies experts in real settings, dislikes the focus on biases and rigid algorithms."
+  },
+  {
+   "on": "The Kahneman–Klein article",
+   "arka": "“Conditions for Intuitive Expertise: A Failure to Disagree” — the product of seven or eight years of debate."
+  },
+  {
+   "on": "The kouros statue",
+   "arka": "The experts sensed the fake without knowing how they knew; according to Kahneman and Klein, the cue could have been found by systematic search."
+  },
+  {
+   "on": "The Harding example",
+   "arka": "Elected because he looked like a leader: “Does he look strong?” was answered instead of “Will he be a good president?” (substitution)."
+  },
+  {
+   "on": "Recognition-primed decision (RPD)",
+   "arka": "System 1 brings up a single plan from a repertoire of patterns; System 2 simulates it mentally and tests it."
+  },
+  {
+   "on": "Herbert Simon’s definition of intuition",
+   "arka": "The situation provides a cue, the cue gives access to information in memory, the information provides the answer: intuition is recognition."
+  },
+  {
+   "on": "Knowing without knowing",
+   "arka": "Not peculiar to intuition but the norm of mental life (like instantly recognizing Peter)."
+  },
+  {
+   "on": "Rapid emotional learning",
+   "arka": "Fear can be learned from a single experience, or even from words; learned fear comes more easily than learned hope."
+  },
+  {
+   "on": "The after-the-fact “intuition” label",
+   "arka": "An unease whose source we do not remember gets called an “intuition” if something bad happens afterward."
+  },
+  {
+   "on": "Chess expertise",
+   "arka": "At least 10,000 hours (~6 years at 5 hours a day); recognizing thousands of configurations of pieces."
+  },
+  {
+   "on": "The reading analogy",
+   "arka": "Letters → words → sentences; patterns of pieces are letters, a position is a sentence; the master reads it at a glance."
+  },
+  {
+   "on": "The shared principle",
+   "arka": "The confidence people have in their intuitions is not a reliable guide to the validity of those intuitions."
+  },
+  {
+   "on": "The two conditions for skill",
+   "arka": "1) A predictable, regular environment. 2) An opportunity to learn its regularities through long practice."
+  },
+  {
+   "on": "Zero-validity environment",
+   "arka": "Long-term stock and political forecasts; the failure comes from the basic unpredictability of the events."
+  },
+  {
+   "on": "Wicked environment",
+   "arka": "Hogarth: an environment where experience teaches the wrong lesson (the typhoid doctor who felt tongues and did not wash his hands)."
+  },
+  {
+   "on": "The algorithm’s two advantages in noise",
+   "arka": "It detects weakly valid cues and uses them consistently."
+  },
+  {
+   "on": "A hit without valid cues",
+   "arka": "It is either luck or a lie; intuition is not magic."
+  },
+  {
+   "on": "The quality of feedback",
+   "arka": "Braking (immediate, clear) → skill comes easily; harbor pilot (delayed) → skill comes hard."
+  },
+  {
+   "on": "Anesthesiologist vs. radiologist",
+   "arka": "The anesthesiologist gets quick feedback and his intuition is reliable; the radiologist gets little information on diagnostic accuracy."
+  },
+  {
+   "on": "The limits of expertise",
+   "arka": "The therapist is expert in short-term reactions but not in long-term outcomes; unrecognized limits explain overconfidence."
+  },
+  {
+   "on": "Evaluating an intuition",
+   "arka": "Look not at the object but at its provenance: is the environment regular, did the expert have a chance to learn?"
+  },
+  {
+   "on": "Why doesn’t confidence indicate accuracy?",
+   "arka": "Judgments that answer the wrong question (substitution) can also be made with high confidence."
+  }
+ ],
+ "gorsel_sorular": []
+}

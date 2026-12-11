@@ -1,0 +1,526 @@
+{
+ "id": "dk04",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Tembel Denetçi",
+ "alt": "Akış, ego tükenmesi, şartlı tahliye hakimleri, sopa ve top, Bilişsel Yansıtma Testi ve rasyonellik",
+ "ozet": "Öz denetim ve bilinçli düşünme aynı sınırlı çaba bütçesini kullanır. Bu modülde akış hâlini, meşgul ve tükenmiş Sistem 2'nin dürtülere nasıl teslim olduğunu, sopa-top bilmecesi gibi testlerde Sistem 2'nin sezgileri ne kadar gevşek denetlediğini, Mischel'in kurabiye deneyini ve Stanovich'in zekâ ile rasyonellik ayrımını öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Berkeley yürüyüşü: düşünme ve öz denetim aynı bütçeden",
+   "metin": "Kahneman her yıl birkaç ay geçirdiği Berkeley'de, San Francisco Körfezi'ne bakan tepelerde günlük dört millik yürüyüşler yapıyor. Mil başına yaklaşık 17 dakikalık bir hızın kendisi için gezinti gibi geldiğini öğrenmiş: Fiziksel çaba harcıyor ama zorlanma, çatışma ya da kendini zorlama ihtiyacı yok; bu hızda düşünüp çalışabiliyor, hatta hafif fiziksel uyarılmanın zihinsel uyanıklığa taştığından şüpheleniyor. Sistem 2'nin de doğal bir hızı vardır: Rastgele düşüncelere ve çevreyi izlemeye bir miktar enerji harcarsın ama zorlanma azdır. Araba kullanırken küçük kararlar vermek, gazete okumak, eşinle ya da meslektaşınla rutin nezaket sohbetleri; hepsi gezinti gibidir. Yürümek ve düşünmek normalde birlikte kolaydır ama uçlarda Sistem 2'nin sınırlı kaynakları için yarışırlar. Rahatça yürüdüğün bir arkadaşından hemen kafadan 23 × 78'i hesaplamasını iste: Neredeyse kesin olarak olduğu yerde durur. Kahneman yoğun bir argümanı zaman baskısı altında kurması gerekiyorsa hareketsiz kalmayı, ayakta durmaktansa oturmayı tercih ediyor. Ama her yavaş düşünme bu yoğunlukta değil: Hayatının en iyi düşüncelerini Amos'la ağır ağır yürürken yaptığını söylüyor. Gezinti hızını aşınca deneyim tamamen değişir: Hızlandıkça dikkat giderek yürümenin kendisine ve hızı bilinçli olarak korumaya kayar; düşünce zincirini sonuca götürme yeteneği bozulur. Tepelerde sürdürebildiği en yüksek hızda (mil başına yaklaşık 14 dakika) başka bir şey düşünmeye çalışmıyor bile: Fiziksel çabaya ek olarak yavaşlama dürtüsüne direnmek için zihinsel bir öz denetim çabası gerekiyor. Öz denetim ve bilinçli düşünce aynı sınırlı çaba bütçesinden besleniyor gibi görünüyor.",
+   "noktalar": [
+    "Mil başına ~17 dk: gezinti; düşünmek mümkün",
+    "Sistem 2'nin de rahat bir doğal hızı vardır",
+    "Yürürken 23 × 78 sorulan arkadaş olduğu yerde durur",
+    "En yüksek hızda (~14 dk/mil) başka bir şey düşünülemez",
+    "Öz denetim ve bilinçli düşünce aynı sınırlı bütçeyi kullanır"
+   ]
+  },
+  {
+   "baslik": "Tutarlı düşünce zinciri disiplin ister; akış (flow) ise istemez",
+   "metin": "Çoğumuz için tutarlı bir düşünce zincirini sürdürmek ve ara sıra çabalı düşünmeye girişmek de öz denetim gerektirir. Kahneman sık görev değiştirmenin ve hızlandırılmış zihinsel işin özünde keyifli olmadığından, insanların mümkün olduğunca bunlardan kaçındığından şüpheleniyor; en az çaba yasasının bir yasa haline gelmesi böyledir. Zaman baskısı olmasa bile tutarlı düşünmek disiplin ister: Bir saatlik yazı sırasında kaç kez e-postaya baktığını ya da buzdolabını kurcaladığını sayan bir gözlemci, onda kaçma dürtüsü olduğunu ve işe devam etmenin kolayca toplayabileceğinden fazla öz denetim istediğini düşünürdü. Neyse ki bilişsel iş her zaman itici değildir; insanlar bazen irade harcamadan uzun süre büyük çaba gösterir. Psikolog Mihaly Csikszentmihalyi bu zahmetsiz dikkat hâlini herkesten çok inceledi ve ona akış (flow) adını verdi. Akış yaşayanlar onu zaman, kendileri ve sorunları duygusunu kaybettikleri kadar derin, zahmetsiz bir konsantrasyon olarak tanımlar; Csikszentmihalyi buna “optimal deneyim” der. Resim yapmaktan motosiklet yarışına kadar pek çok etkinlik akış yaratabilir; bazı şanslı yazarlar için kitap yazmak bile. Akış, iki çaba biçimini net biçimde ayırır: göreve konsantrasyon ve dikkatin bilinçli kontrolü. Saatte 150 milde motosiklet sürmek ya da rekabetçi bir satranç oyunu kesinlikle çok çabalıdır. Ama akış hâlinde bu sürükleyici etkinliklere odaklanmayı sürdürmek öz denetim gerektirmez; böylece kaynaklar eldeki göreve yönlendirilebilir.",
+   "noktalar": [
+    "Tutarlı düşünce zincirini sürdürmek öz denetim ister",
+    "E-posta ve buzdolabı kaçışları: işe devam etmek irade ister",
+    "Akış (flow): zaman ve benlik duygusunun kaybolduğu zahmetsiz konsantrasyon",
+    "Csikszentmihalyi akışı “optimal deneyim” olarak adlandırır",
+    "Akış, göreve konsantrasyon ile dikkatin bilinçli kontrolünü ayırır"
+   ]
+  },
+  {
+   "baslik": "Meşgul Sistem 2: çikolatalı kek ve bencil seçimler",
+   "metin": "Öz denetimin ve bilişsel çabanın ikisinin de zihinsel iş olduğu artık iyi yerleşmiş bir önermedir. Çeşitli çalışmalar, aynı anda zorlu bir bilişsel görev ve bir ayartmayla karşılaşan insanların ayartmaya daha kolay teslim olduğunu gösteriyor. Yedi rakamlık bir listeyi bir iki dakika akılda tutman istendiğini düşün; öncelik rakamları hatırlamak. Dikkatin rakamlardayken sana iki tatlı arasında seçim sunuluyor: günahkâr bir çikolatalı kek ve erdemli bir meyve salatası. Kanıtlar, zihnin rakamlarla doluyken çikolatalı keki seçme olasılığının daha yüksek olduğunu gösteriyor. Sistem 2 meşgulken Sistem 1'in davranış üzerindeki etkisi artar ve Sistem 1'in tatlıya düşkünlüğü vardır. Bilişsel olarak meşgul insanlar ayrıca daha bencil seçimler yapar, cinsiyetçi dil kullanmaya daha yatkındır ve sosyal durumlarda daha yüzeysel yargılarda bulunur. Bilişsel yük öz denetimi zayıflatan tek neden değildir: Birkaç kadeh içki de aynı etkiyi yapar, uykusuz bir gece de. Sabah insanlarının öz denetimi gece bozulur, gece insanlarında tersi geçerlidir. Bir görevde ne kadar iyi gittiğine dair aşırı kaygı da kısa süreli belleği anlamsız endişeli düşüncelerle doldurarak performansı bozabilir. Sonuç açık: Öz denetim dikkat ve çaba gerektirir; düşünce ve davranışları kontrol etmek Sistem 2'nin görevlerinden biridir.",
+   "noktalar": [
+    "Bilişsel yük + ayartma = teslim olma olasılığı artar",
+    "Zihin rakamlarla doluyken çikolatalı kek seçilir",
+    "Meşgul insanlar daha bencil, daha yüzeysel yargılar",
+    "Alkol, uykusuzluk, ters saat (sabahçı için gece) de öz denetimi zayıflatır",
+    "Performans kaygısı belleği anlamsız endişelerle doldurur"
+   ]
+  },
+  {
+   "baslik": "Ego tükenmesi (ego depletion): Baumeister'ın deneyleri",
+   "metin": "Psikolog Roy Baumeister ve meslektaşlarının şaşırtıcı deneyleri, kitaba göre bilişsel, duygusal ya da fiziksel her tür gönüllü çabanın en azından kısmen ortak bir zihinsel enerji havuzundan beslendiğini gösterdi. Bu deneyler eşzamanlı değil, art arda yapılan görevleri içerir. Grubun tekrar tekrar bulduğu şey şu: İrade ya da öz denetim çabası yorucudur; kendini bir şeye zorlamak zorunda kaldıysan, sonraki zorlukta öz denetim göstermeye daha az istekli ya da daha az muktedir olursun. Bu olguya ego tükenmesi (ego depletion) denir. Tipik bir gösterimde, duygusal yüklü bir filme duygusal tepkilerini bastırmaları istenen katılımcılar, daha sonra fiziksel dayanıklılık testinde, yani artan rahatsızlığa rağmen bir dinamometreyi ne kadar sıkı tutabileceklerini ölçen testte kötü performans gösterir; tükenmiş insanlar bırakma dürtüsüne daha çabuk yenik düşer. Başka bir deneyde katılımcılar önce çikolata ve zengin kurabiyelere direnirken turp ve kereviz gibi erdemli yiyecekler yiyerek tüketilir; sonra zor bir bilişsel görevde normalden erken pes ederler. Öz denetimi tüketen durumların listesi uzun ve çeşitlidir; hepsi çatışma ve doğal bir eğilimi bastırma ihtiyacı içerir: beyaz ayıları düşünmemeye çalışmak, etkileyici bir filme duygusal tepkiyi bastırmak, çatışma içeren bir dizi seçim yapmak, başkalarını etkilemeye çalışmak, partnerin kötü davranışına nazikçe karşılık vermek, (önyargılı kişiler için) farklı ırktan biriyle etkileşmek. Tükenmenin belirtileri de çeşitlidir: diyetten sapmak, dürtüsel alışverişte aşırı harcamak, kışkırtmaya saldırgan tepki vermek, el sıkma görevinde daha kısa süre dayanmak, bilişsel görevlerde ve mantıksal kararlarda kötü performans.",
+   "noktalar": [
+    "Ego tükenmesi: öz denetim çabası sonraki öz denetimi zayıflatır",
+    "Duygu bastırma → dinamometrede erken bırakma",
+    "Turp-kereviz yiyip çikolataya direnmek → zor görevde erken pes etme",
+    "Tüketenler: beyaz ayıyı düşünmemek, etkilemeye çalışmak, partnerin kötü davranışına nazik olmak...",
+    "Belirtiler: diyetten sapma, dürtüsel harcama, saldırganlık, kötü mantıksal karar"
+   ]
+  },
+  {
+   "baslik": "Ego tükenmesi bir motivasyon kaybıdır; bilişsel meşguliyet değildir",
+   "metin": "Kitaba göre kanıtlar ikna edicidir: Sistem 2'den yüksek talep eden etkinlikler öz denetim gerektirir ve öz denetim uygulamak tüketici ve tatsızdır. Ancak bilişsel yükten farklı olarak ego tükenmesi en azından kısmen bir motivasyon kaybıdır. Bir görevde öz denetim gösterdikten sonra başka bir görevde çaba harcamak içinden gelmez; ama gerçekten zorunda kalsan yapabilirsin. Nitekim birkaç deneyde insanlar güçlü bir teşvik verildiğinde ego tükenmesinin etkilerine direnebildi. Buna karşılık bir görevi yaparken altı rakamı kısa süreli bellekte tutman gerekiyorsa çabayı artırmak bir seçenek değildir. Yani ego tükenmesi, bilişsel meşguliyetle aynı zihinsel durum değildir.",
+   "noktalar": [
+    "Öz denetim tüketici ve tatsızdır",
+    "Ego tükenmesi kısmen motivasyon kaybıdır",
+    "Güçlü teşvik tükenmenin etkilerini aşmayı sağlayabilir",
+    "Bilişsel yükte (altı rakamı tutmak) çabayı artırmak mümkün değildir"
+   ]
+  },
+  {
+   "baslik": "Zihinsel enerji ve glikoz: limonata deneyi",
+   "metin": "Baumeister'ın grubunun kitaba göre en şaşırtıcı keşfi, zihinsel enerji fikrinin bir metafordan fazlası olduğudur. Sinir sistemi vücudun çoğu bölümünden daha fazla glikoz tüketir ve çabalı zihinsel faaliyet glikoz açısından özellikle pahalı görünür. Zor bir akıl yürütmeyle ya da öz denetim gerektiren bir görevle aktif olarak meşgulken kan şekerin düşer; bu, sprint sırasında kaslarındaki glikozu tüketen bir koşucuya benzer. Bu fikrin cesur sonucu, ego tükenmesinin etkilerinin glikoz alınarak geri çevrilebileceğidir; Baumeister ve arkadaşları bu hipotezi birkaç deneyde doğruladılar. Bir çalışmada gönüllüler, görüşme yapılan bir kadının sessiz filmini izleyip beden dilini yorumladılar. Bu sırada ekranda yavaşça kelimeler geçiyordu; kelimeleri görmezden gelmeleri, dikkatleri kayarsa kadına yeniden odaklanmaları söylenmişti. Bu öz denetim eyleminin ego tükenmesine yol açtığı biliniyordu. İkinci göreve geçmeden önce herkes limonata içti: Yarısınınki glikozla, diğerlerininki Splenda (yapay tatlandırıcı) ile tatlandırılmıştı. Sonra herkese, doğru cevabı bulmak için sezgisel bir tepkiyi aşmayı gerektiren bir görev verildi. Splenda içenler beklenen tükenme etkisini gösterdi; glikoz içenler ise tükenmedi. Kahneman, çabalı görevlerin göz bebeği ve nabız artışıyla görülen anlık uyarılmaya da yol açıp açmadığını netleştirmenin zaman ve araştırma gerektireceğini ekliyor.",
+   "noktalar": [
+    "Kitaba göre zihinsel enerji metafordan fazlası: sinir sistemi çok glikoz tüketir",
+    "Zor düşünme ve öz denetim kan şekerini düşürür (sprint benzetmesi)",
+    "Limonata deneyi: glikoz içenler tükenmedi, Splenda içenler tükendi",
+    "Tükenmiş kişilerde sezgisel hatalar daha sıktır"
+   ]
+  },
+  {
+   "baslik": "İsrailli şartlı tahliye hakimleri",
+   "metin": "Proceedings of the National Academy of Sciences'ta yayımlanan bir çalışma, yargıda tükenme etkilerinin rahatsız edici bir gösterimini sundu. Farkında olmayan katılımcılar İsrail'de sekiz şartlı tahliye hakimiydi. Hakimler bütün günlerini tahliye başvurularını inceleyerek geçiriyor; dosyalar rastgele sırayla geliyor ve her birine ortalama 6 dakika ayırıyorlar. Varsayılan karar retti: Başvuruların yalnızca yüzde 35'i onaylanıyordu. Her kararın saati kaydedildi; hakimlerin günlük üç yemek molası (sabah arası, öğle yemeği, öğleden sonra arası) da kaydedildi. Araştırmacılar onaylanan başvuru oranını son yemek molasından bu yana geçen süreye göre grafiğe döktü. Oran her yemekten sonra fırlıyor, başvuruların yaklaşık yüzde 65'i kabul ediliyordu. Hakimlerin bir sonraki “beslenmesine” kadar geçen yaklaşık iki saatte onay oranı istikrarlı biçimde düşüyor, yemekten hemen önce neredeyse sıfıra iniyordu. Yazarlar pek çok alternatif açıklamayı dikkatle kontrol etti. Verilerin en iyi açıklaması kötü bir haberdi: Yorgun ve aç hakimler başvuruları reddetmek gibi daha kolay olan varsayılan konuma geri dönme eğilimindeydi. Kahneman'a göre yorgunluk da açlık da muhtemelen rol oynuyor.",
+   "noktalar": [
+    "8 hakim, dosya başına ortalama 6 dakika, genel onay oranı %35",
+    "Yemekten hemen sonra onay oranı ~%65",
+    "Bir sonraki moladan hemen önce onay oranı neredeyse sıfır",
+    "Yorgun ve aç hakimler kolay varsayılana (ret) döner"
+   ]
+  },
+  {
+   "baslik": "Tembel Sistem 2: sopa ve top bilmecesi (bat-and-ball)",
+   "metin": "Sistem 2'nin ana işlevlerinden biri, Sistem 1'in “önerdiği” düşünce ve eylemleri izlemek ve denetlemektir: bazılarının doğrudan davranışa dönüşmesine izin verir, bazılarını bastırır ya da değiştirir. Bilmece şu: Bir sopa ve bir top birlikte 1,10 dolar. Sopa toptan bir dolar daha pahalı. Top kaç para? Aklına bir sayı geldi: 10 sent. Bu kolay bilmecenin ayırt edici özelliği sezgisel, çekici ve yanlış bir cevap uyandırmasıdır. Hesap yaparsan görürsün: Top 10 sentse sopa 1,10 dolar olur ve toplam 1,20 dolar eder, 1,10 değil. Doğru cevap 5 senttir (sopa 1,05 dolar). Doğru sayıyı bulanların da aklına önce sezgisel cevap gelmiş, ama ona direnmeyi başarmışlardır. Shane Frederick bu bilmeceyi şu soruyu incelemek için kullandı: Sistem 2, Sistem 1'in önerilerini ne kadar yakından denetler? 10 sent diyen kişi hakkında önemli bir şey biliriz: Cevabın doğru olup olmadığını aktif olarak kontrol etmemiş, Sistem 2'si küçük bir çabayla reddedebileceği sezgisel cevabı onaylamıştır. Bu kişiler bariz bir sosyal ipucunu da kaçırmıştır: Neden biri ankete bu kadar bariz cevaplı bir bilmece koysun? Kontrol etmenin maliyeti çok düşüktür, birkaç saniyelik zihinsel iş; 10 sent diyenler en az çaba yasasının ateşli takipçileri gibidir. Binlerce üniversite öğrencisi bu bilmeceyi cevapladı ve sonuçlar şaşırtıcı: Harvard, MIT ve Princeton öğrencilerinin yüzde 50'den fazlası sezgisel, yanlış cevabı verdi; daha az seçici üniversitelerde kontrol etmeme oranı yüzde 80'i aştı. Bu, kitapta sık tekrar edecek bir gözlemin ilk örneği: Pek çok insan aşırı özgüvenlidir ve sezgilerine fazla güvenir.",
+   "noktalar": [
+    "Sopa + top = 1,10 $; sopa toptan 1 $ pahalı → top 5 sent",
+    "Sezgisel cevap 10 sent: çekici ama yanlış (toplam 1,20 $ olur)",
+    "10 sent diyenin Sistem 2'si kontrol etmemiştir",
+    "Harvard, MIT, Princeton'da %50'den fazlası yanlış; daha az seçici okullarda %80'in üzeri",
+    "İnsanlar sezgilerine fazla güvenir ve bilişsel çabadan kaçınır"
+   ]
+  },
+  {
+   "baslik": "Gül kıyası: sonuç önce gelir, argümanlar sonra",
+   "metin": "Kahneman şimdi iki öncül ve bir sonuçtan oluşan bir argüman veriyor; olabildiğince hızlı, sonucun öncüllerden çıkıp çıkmadığına karar vermen isteniyor: Bütün güller çiçektir. Bazı çiçekler çabuk solar. Öyleyse bazı güller çabuk solar. Üniversite öğrencilerinin büyük çoğunluğu bu kıyası geçerli bulur. Oysa argüman hatalıdır, çünkü çabuk solan çiçekler arasında hiç gül olmaması mümkündür. Tıpkı sopa ve topta olduğu gibi akla hemen makul bir cevap gelir. Onu geçersiz kılmak sıkı çalışma gerektirir; ısrarcı “doğru, doğru!” düşüncesi mantığı kontrol etmeyi zorlaştırır ve çoğu insan sorunu düşünme zahmetine girmez. Bunun gündelik akıl yürütme için cesaret kırıcı bir sonucu vardır: İnsanlar bir sonucun doğru olduğuna inandıklarında, onu destekliyor gibi görünen argümanlara da, bu argümanlar çürük olsa bile, inanmaya çok yatkındır. Sistem 1 işin içindeyse önce sonuç gelir, argümanlar onu izler.",
+   "noktalar": [
+    "Bütün güller çiçektir; bazı çiçekler çabuk solar → bazı güller çabuk solar? Geçersiz",
+    "Çabuk solan çiçekler arasında hiç gül olmayabilir",
+    "Çoğu öğrenci kıyası geçerli bulur",
+    "İnandığımız sonucu destekleyen çürük argümanlara da inanırız",
+    "Sistem 1 devredeyse sonuç önce, argümanlar sonra gelir"
+   ]
+  },
+  {
+   "baslik": "Michigan'da kaç cinayet? Bilgi her zaman akla gelmez",
+   "metin": "Yine Shane Frederick'in tasarladığı soru: Michigan eyaletinde bir yılda kaç cinayet işlenir? Buradaki “hile”, cevaplayanın yüksek suç oranlı bir şehir olan Detroit'in Michigan'da olduğunu hatırlayıp hatırlamayacağıdır. ABD'deki üniversite öğrencileri bu bilgiye sahiptir ve Detroit'i Michigan'ın en büyük şehri olarak doğru tanımlar. Ama bilgi ya hep ya hiç değildir; bildiğimiz şeyler ihtiyaç duyduğumuzda her zaman akla gelmez. Detroit'i hatırlayanlar eyaletteki cinayet sayısı için daha yüksek tahminler verir, ama Frederick'in katılımcılarının çoğu eyalet sorulduğunda şehri düşünmedi. Hatta Michigan hakkında soru sorulanların ortalama tahmini, Detroit'teki cinayetler sorulan benzer bir grubun tahmininden düşüktü. Detroit'i düşünememenin suçu hem Sistem 1'e hem Sistem 2'ye yüklenebilir. Şehrin akla gelmesi kısmen belleğin otomatik işlevine bağlıdır ve insanlar bu açıdan farklıdır: Eyalet sakinleri, coğrafya meraklıları ve daha zeki kişiler genelde daha zengin temsillere sahiptir. Zekâ yalnızca akıl yürütme yeteneği değil, bellekte ilgili malzemeyi bulma ve gerektiğinde dikkati kullanma yeteneğidir. Bellek işlevi Sistem 1'in bir özelliğidir; ama herkesin yavaşlayıp ilgili olabilecek bütün bilgiler için belleğini aktif olarak tarama seçeneği vardır. Bilinçli kontrol ve aramanın kapsamı Sistem 2'nin, kişiden kişiye değişen bir özelliğidir. Sopa ve top, gül kıyası ve Michigan/Detroit sorusunun ortak noktası, başarısızlığın en azından kısmen yetersiz motivasyon, yani yeterince çabalamamak olmasıdır. Kahneman'a göre “tembel” bu gençlerin öz izlemesi için sert ama haksız olmayan bir yargıdır. Entelektüel tembellik günahından kaçınanlara “katılımcı” (engaged) denebilir: daha uyanık, entelektüel olarak daha aktif, yüzeysel cevaplarla yetinmeye daha az istekli, sezgilerine daha şüpheci. Stanovich onlara daha rasyonel derdi.",
+   "noktalar": [
+    "Detroit'i hatırlayanlar Michigan için daha yüksek tahmin verir",
+    "Çoğu kişi eyalet sorulunca şehri düşünmez",
+    "Zekâ = akıl yürütme + bellekte ilgili bilgiyi bulma + dikkati kullanma",
+    "Bilinçli kontrol ve arama Sistem 2'nin, kişiden kişiye değişen özelliğidir",
+    "Başarısızlık büyük ölçüde yetersiz motivasyon: tembel vs katılımcı (engaged)"
+   ]
+  },
+  {
+   "baslik": "Öz denetim ve zekâ: Mischel'in kurabiye deneyi ve dikkat eğitimi",
+   "metin": "Psikoloji tarihinin en ünlü deneylerinden birinde Walter Mischel ve öğrencileri dört yaşındaki çocuklara zalimce bir ikilem sundu: istedikleri an alabilecekleri küçük bir ödül (bir Oreo) ya da zor koşullarda 15 dakika beklemeleri gereken daha büyük bir ödül (iki kurabiye). Çocuk odada yalnız kalıyor, masada iki nesne duruyor: tek bir kurabiye ve deneyciyi çağırıp o tek kurabiyeyi almak için istediği an çalabileceği bir zil. Odada oyuncak, kitap, resim ya da dikkat dağıtabilecek başka hiçbir şey yoktu; deneyci 15 dakika geçene ya da çocuk zili çalana, ödülleri yiyene, ayağa kalkana veya sıkıntı belirtisi gösterene kadar geri dönmüyordu. Çocuklar tek yönlü aynadan izlendi; bekleme sürecindeki davranışlarını gösteren film seyircileri hep kahkahaya boğar. Çocukların yaklaşık yarısı, çoğunlukla dikkatlerini cazip ödülden uzak tutarak 15 dakika beklemeyi başardı. On on beş yıl sonra ayartmaya direnenlerle direnemeyenler arasında büyük bir fark açılmıştı: Direnenler bilişsel görevlerde daha yüksek yürütücü denetim, özellikle dikkati etkili biçimde yeniden yönlendirme yeteneği gösteriyordu; genç yetişkinken uyuşturucu kullanma olasılıkları daha düşüktü ve zekâ testlerinde belirgin şekilde daha yüksek puan aldılar. Oregon Üniversitesi'nden bir ekip, dikkat kontrolünü geliştirerek zekâyı artırmayı denedi. Dört-altı yaş arası çocuklar beşer 40 dakikalık seansta dikkat ve kontrol gerektiren bilgisayar oyunları oynadı; birinde joystick ile bir çizgi film kedisini çamurlu alandan kaçırıp çimenli alana götürüyorlardı ve çimenlik giderek küçülürken çamur genişliyordu. Dikkat eğitimi yalnızca yürütücü denetimi geliştirmekle kalmadı; sözel olmayan zekâ testlerindeki puanlar da arttı ve iyileşme birkaç ay sürdü. Aynı grubun diğer araştırmaları dikkat kontrolünde rol alan belirli genleri belirledi, ebeveynlik tekniklerinin de bu yeteneği etkilediğini ve çocukların dikkat kontrolü ile duygularını kontrol etme yetenekleri arasında yakın bir bağ olduğunu gösterdi.",
+   "noktalar": [
+    "Mischel: şimdi bir Oreo ya da 15 dakika bekleyince iki kurabiye",
+    "Çocukların yaklaşık yarısı, dikkatini ödülden uzak tutarak bekleyebildi",
+    "Yıllar sonra bekleyenler: daha iyi yürütücü denetim, daha az uyuşturucu, daha yüksek zekâ puanı",
+    "Oregon: 5 × 40 dakikalık dikkat oyunları sözel olmayan zekâ puanlarını artırdı",
+    "Dikkat kontrolü genlerden, ebeveynlikten etkilenir; duygu kontrolüyle yakından bağlı"
+   ]
+  },
+  {
+   "baslik": "Bilişsel Yansıtma Testi ve Stanovich: zekâ ile rasyonellik",
+   "metin": "Shane Frederick, sopa-top bilmecesi ve aynı şekilde çekici ama yanlış bir sezgisel cevap uyandıran iki sorudan oluşan Bilişsel Yansıtma Testi'ni (Cognitive Reflection Test, CRT) geliştirdi. Bu testte çok düşük puan alan, yani Sistem 2'nin denetim işlevi zayıf olan öğrencilerin özelliklerini inceledi. Bu kişiler soruları akla gelen ilk fikirle cevaplamaya yatkın ve sezgilerini kontrol etmek için çaba harcamaya isteksizdi. Bilmecelerde sezgilerini eleştirmeden izleyenler Sistem 1'in diğer önerilerini de kabul etmeye yatkındır: dürtüsel, sabırsız ve anında tatmine heveslidirler. Örneğin sezgisel cevap verenlerin yüzde 63'ü gelecek ay 3.800 dolar yerine bu ay 3.400 dolar almayı tercih ettiğini söylüyor; üç bilmeceyi de doğru çözenlerde bu kısa görüşlü tercih yalnızca yüzde 37. Sipariş ettikleri bir kitabın ertesi gün teslimi için ne kadar ödeyecekleri sorulduğunda düşük puanlılar yüksek puanlıların iki katını ödemeye razı. Frederick'in bulgularına göre psikodramamızın karakterlerinin farklı “kişilikleri” var: Sistem 1 dürtüsel ve sezgiseldir; Sistem 2 akıl yürütebilir ve temkinlidir, ama en azından bazı insanlarda tembeldir. Bazı insanlar Sistem 2'lerine, bazıları Sistem 1'lerine daha yakındır; bu basit test tembel düşünmenin daha iyi öngörücülerinden biri olarak öne çıktı. Sistem 1 ve Sistem 2 terimlerini ilk ortaya atan Keith Stanovich ve Richard West (artık Tip 1 ve Tip 2 süreçler demeyi tercih ediyorlar) on yıllardır şu soruyu soruyor: Bazı insanları yargı önyargılarına diğerlerinden daha yatkın yapan nedir? Stanovich “Rasyonellik ve Yansıtıcı Zihin” (Rationality and the Reflective Mind) kitabında Sistem 2'yi iki ayrı “zihne” ayırır: Algoritmik zihin yavaş düşünme ve zorlu hesaplamayla ilgilenir; zekâ testlerinde parlayanlar burada güçlüdür. Ama Stanovich'e göre yüksek zekâ önyargılara karşı bağışıklık sağlamaz; burada rasyonellik adını verdiği başka bir yetenek devreye girer. Onun rasyonel kişi kavramı, Kahneman'ın “katılımcı” dediği şeye benzer; yüzeysel ya da tembel düşünme yansıtıcı zihnin bir kusurudur. Stanovich'in ekibi sopa-top gibi soruların bilişsel hatalara yatkınlığı IQ testlerinden biraz daha iyi gösterdiğini buldu.",
+   "noktalar": [
+    "CRT: sopa-top + çekici ama yanlış cevaplı iki soru daha",
+    "Düşük puanlılar dürtüsel, sabırsız, anında tatmine düşkün",
+    "%63'e karşı %37: gelecek ay 3.800 $ yerine bu ay 3.400 $",
+    "Düşük puanlılar hızlı teslimat için iki kat ödemeye razı",
+    "Stanovich: algoritmik zihin (zekâ) ≠ yansıtıcı zihin (rasyonellik)",
+    "Sopa-top tipi sorular hatalara yatkınlığı IQ'dan biraz daha iyi öngörür"
+   ]
+  },
+  {
+   "baslik": "Güncel not: ego tükenmesi tekrarlanabildi mi? (kitap dışı, kaynaklı)",
+   "metin": "Bu bölümde anlatılan ego tükenmesi (ego depletion) fikri de sonradan sınandı. 2016'da Hagger ve arkadaşlarının yürüttüğü, önceden kayıtlı çok laboratuvarlı bir tekrarlama çalışmasında 24 laboratuvarda toplam 2.141 katılımcı yer aldı ve özgün bulgu yeniden üretilemedi; yazarlar bunun etki hakkında “ciddi şüpheler” doğurduğunu yazdı. Özgün araştırmacılar ise tükenme görevlerinin çalışmadan çalışmaya değiştiğini, tek bir tekrarlamadan geniş sonuç çıkarılmaması gerektiğini savundu. Glikoz/limonata açıklaması da tartışmalı kabul ediliyor. Pratik ders: “irade bir kas gibi tükenir” fikrini kesin bir yasa gibi değil, kanıtı karışık bir hipotez olarak düşün.",
+   "noktalar": [
+    "2016: 24 laboratuvar, 2.141 katılımcı — özgün ego tükenmesi etkisi üretilemedi",
+    "Özgün yazarlar: görevler farklı, geniş sonuç çıkarmayın",
+    "Ego tükenmesi = kanıtı karışık hipotez",
+    "Kaynak: ScienceDaily, 29 Temmuz 2016"
+   ]
+  }
+ ],
+ "puf": [
+  "Zor bir sorunu çözmen gerekiyorsa tempolu yürüyüşte değil, otururken ya da çok yavaş yürürken düşün; öz denetim ve düşünme aynı bütçeyi kullanır.",
+  "Diyet, bütçe ya da sağlık kararlarını zihnin başka bir işle doluyken verme; meşgul Sistem 2 tatlıya ve dürtüye yenik düşer.",
+  "Uzun bir toplantı gününün sonunda kritik kararı ertelemeyi düşün; tükenmiş zihin standart prosedüre ve varsayılan seçeneğe kayar.",
+  "Önemli değerlendirmeleri (mülakat, kredi onayı, not verme) gün içine yay ve aralarında mola ver; hakimler örneği varsayılana dönüşü gösterir.",
+  "Bir cevap çok hızlı ve “bariz” geldiyse bir saniye dur ve kontrol et: sopa-top bilmecesinde kontrolün maliyeti birkaç saniyedir.",
+  "Bir sonuca zaten inanıyorsan, onu destekleyen argümanları özellikle sıkı denetle; çürük argümanları kabul etmeye yatkınsın.",
+  "Bir tahmin yaparken yavaşla ve ilgili olabilecek bilgileri bilinçli olarak tara (Michigan sorusunda Detroit'i hatırlamak gibi).",
+  "Akış hâline girebileceğin işler için kesintisiz zaman blokları ayır; akışta odaklanmak irade harcamaz.",
+  "Çocuklarda (ve kendinde) öz denetimi güçlendirmek için dikkati ayartmadan uzaklaştırma stratejisini kullan; Mischel'in deneyinde bekleyenler bunu yapıyordu.",
+  "Hemen küçük ödül mü, sonra büyük ödül mü sorusunda ilk dürtünü fark et; CRT'de düşük puanlılar 3.400'ü 3.800'e tercih ediyordu.",
+  "Zekâyı rasyonellikle karıştırma: Çok zeki biri de sezgisel hatalara açık olabilir; önemli olan kontrol etme alışkanlığıdır.",
+  "Performans kaygısı çalışan belleği meşgul eder; sınav veya sunum öncesi kaygıyı azaltacak rutinler geliştir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir kredi komitesi sabah 9'dan akşam 6'ya kadar arasız dosya inceliyor. Öğleden sonra geç saatlerde neredeyse bütün başvuruların reddedildiği fark ediliyor.",
+   "soru": "Kitaptaki şartlı tahliye hakimleri çalışmasına göre en olası açıklama hangisi?",
+   "secenekler": [
+    "Geç saatlerde gelen başvuruların kalitesi sistematik olarak düşüktür",
+    "Yorgun ve aç karar vericiler kolay varsayılan seçeneğe (ret) döner",
+    "Komite üyeleri gün boyunca daha deneyimli hale gelip seçicileşir",
+    "Sabah onaylanan dosyalar kotayı doldurduğu için sonra ret verilir"
+   ],
+   "aciklama": "Hakimler çalışmasında dosyalar rastgele sıradaydı; onay oranı yemekten sonra ~%65'e çıkıp bir sonraki moladan önce neredeyse sıfıra iniyordu. En iyi açıklama yorgunluk ve açlıkla kolay varsayılana dönüştür."
+  },
+  {
+   "durum": "Bir arkadaşın yoğun bir proje teslimi sırasında, her zamanki salatası yerine iki dilim pasta yiyor ve internetten planlamadığı pahalı bir alışveriş yapıyor.",
+   "soru": "Bölüme göre bu davranışın en iyi açıklaması hangisi?",
+   "secenekler": [
+    "Arkadaşının karakteri aslında hep dürtüseldi",
+    "Proje Sistem 1'i meşgul ettiği için Sistem 2 serbest kaldı",
+    "Meşgul ve tükenmiş Sistem 2 dürtüleri daha az denetler",
+    "Pasta ve alışveriş zihinsel yükü azalttığı için akılcı seçimlerdir"
+   ],
+   "aciklama": "Bilişsel yük altındaki insanlar ayartmaya daha kolay teslim olur; ego tükenmesinin belirtileri arasında diyetten sapmak ve dürtüsel alışverişte aşırı harcamak da vardır."
+  },
+  {
+   "durum": "Bir yatırım toplantısında birisi şöyle diyor: “Bütün teknoloji şirketleri yenilikçidir. Bazı yenilikçi şirketler çok hızlı büyür. Öyleyse bazı teknoloji şirketleri çok hızlı büyür.” Herkes başını sallıyor.",
+   "soru": "Gül kıyası dersine göre bu argüman hakkında ne söylenebilir?",
+   "secenekler": [
+    "Mantıksal olarak geçerlidir çünkü öncüller doğrudur",
+    "Sonuç makul göründüğü için geçersizlik gözden kaçıyor",
+    "Yalnızca ikinci öncül yanlış olduğu için geçersizdir",
+    "Sonuç büyük olasılıkla doğru olduğundan argüman da geçerlidir"
+   ],
+   "aciklama": "Gül kıyasıyla aynı yapı: Hızlı büyüyen yenilikçi şirketler arasında hiç teknoloji şirketi olmaması mümkündür. Sonuç makul göründüğünde insanlar çürük argümanları da kabul eder; Sistem 1 devredeyse önce sonuç gelir."
+  },
+  {
+   "durum": "Bir ekip üyesi hızlı bir tahmin istendiğinde “Türkiye'de yılda kaç trafik kazası olur?” sorusuna, İstanbul'un trafiğini hiç düşünmeden çok düşük bir rakam veriyor.",
+   "soru": "Michigan/Detroit sorusu bu durumla ilgili ne öğretir?",
+   "secenekler": [
+    "Bildiğimiz bilgiler ihtiyaç anında her zaman akla gelmez",
+    "İnsanlar büyük şehirlerin suç oranlarını hep abartır",
+    "Hızlı tahminler her zaman yavaş ve dikkatli tahminlerden isabetlidir",
+    "İstatistik bilgisi olmayan biri tahmin yapmamalıdır"
+   ],
+   "aciklama": "Öğrenciler Detroit'in Michigan'da olduğunu biliyordu ama eyalet sorulunca şehri düşünmediler. Yavaşlayıp ilgili bilgileri bilinçli olarak taramak Sistem 2'nin işidir."
+  },
+  {
+   "durum": "Bir yazılımcı saatlerce zor bir algoritma üzerinde çalışıyor, zamanın nasıl geçtiğini fark etmiyor ve sonunda yorgun değil, keyifli hissediyor.",
+   "soru": "Bu hâl hangi kavramla tanımlanır?",
+   "secenekler": [
+    "Ego tükenmesi",
+    "Bilişsel meşguliyet",
+    "Akış (flow)",
+    "En az çaba yasası"
+   ],
+   "aciklama": "Csikszentmihalyi'nin akış dediği hâlde konsantrasyon zahmetsizdir; zaman ve benlik duygusu kaybolur ve odaklanmayı sürdürmek öz denetim gerektirmez."
+  },
+  {
+   "durum": "Bir yönetici, çok zeki bir analistin sık sık sezgisel ve kontrolsüz hatalar yapmasına şaşırıyor: “Bu kadar zeki biri bu hatayı nasıl yapar?”",
+   "soru": "Stanovich'in görüşüne göre en iyi açıklama hangisi?",
+   "secenekler": [
+    "Analistin zekâsı aslında herkesin sandığı kadar yüksek değildir",
+    "Yüksek zekâ önyargılara karşı tam bir bağışıklık sağlar",
+    "Hatalar yalnızca bilgi eksikliğinden kaynaklanmaktadır",
+    "Zekâ ve rasyonellik ayrıdır; zeki de kontrol etmeyebilir"
+   ],
+   "aciklama": "Stanovich'e göre algoritmik zihin (zekâ) ile yansıtıcı zihin (rasyonellik) ayrıdır; yüksek zekâ önyargılara karşı bağışıklık sağlamaz. Yüzeysel düşünme yansıtıcı zihnin bir kusurudur."
+  },
+  {
+   "durum": "Bir satış ekibine prim olarak “şimdi 3.400 lira ya da gelecek ay 3.800 lira” seçeneği sunuluyor. Bazı çalışanlar düşünmeden hemen 3.400'ü seçiyor.",
+   "soru": "Frederick'in CRT bulgularına göre bu tercih neyle ilişkilidir?",
+   "secenekler": [
+    "Yüksek CRT puanı ve güçlü bir analitik düşünme alışkanlığı",
+    "Sezgilere eleştirmeden uyma ve sabırsızlık",
+    "Ekonomik olarak her zaman en akılcı seçim",
+    "Ego tükenmesine karşı güçlü bir direnç"
+   ],
+   "aciklama": "Sezgisel cevap verenlerin %63'ü bu ay 3.400 doları gelecek ay 3.800 dolara tercih ediyordu; üç bilmeceyi çözenlerde oran %37'ydi. Düşük CRT puanı dürtüsellik ve sabırsızlıkla ilişkiliydi."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman Berkeley'de hangi hızda yürürken rahatça düşünebildiğini söyler?",
+   "secenekler": [
+    "Mil başına yaklaşık 10 dakika",
+    "Mil başına yaklaşık 14 dakika",
+    "Mil başına yaklaşık 17 dakika",
+    "Mil başına yaklaşık 25 dakika"
+   ],
+   "aciklama": "Mil başına ~17 dakika onun için gezintidir; ~14 dakikada ise başka bir şey düşünmeye çalışmaz bile."
+  },
+  {
+   "soru": "Rahat yürüyen bir arkadaşından aniden 23 × 78'i hesaplamasını istersen ne olur?",
+   "secenekler": [
+    "Hızlanarak yürümeye devam eder",
+    "Muhtemelen olduğu yerde durur",
+    "Cevabı yürürken anında verir",
+    "Yürüme ritmi hiç değişmez"
+   ],
+   "aciklama": "Uçlarda yürümek ve düşünmek Sistem 2'nin sınırlı kaynakları için yarışır; arkadaş neredeyse kesin olarak durur."
+  },
+  {
+   "soru": "Csikszentmihalyi'nin “akış” kavramı hangi iki çaba biçimini birbirinden ayırır?",
+   "secenekler": [
+    "Fiziksel çabayla duygusal ve sosyal çaba arasındaki fark",
+    "Göreve konsantrasyon ile dikkatin bilinçli kontrolü",
+    "Kısa süreli bellek ile uzun süreli bellek",
+    "Sistem 1'in otomatik hızı ile Sistem 2'nin bilinçli hızı"
+   ],
+   "aciklama": "Akışta görev çok çabalı olabilir ama odaklanmayı sürdürmek öz denetim gerektirmez; böylece kaynaklar göreve yönelir."
+  },
+  {
+   "soru": "Yedi rakamı akılda tutarken tatlı seçenler hakkında kitap ne söyler?",
+   "secenekler": [
+    "Meyve salatasını seçme olasılıkları artar",
+    "Seçim yapmayı tamamen reddederler",
+    "Çikolatalı keki seçme olasılıkları artar",
+    "Seçimleri bilişsel yükten etkilenmez"
+   ],
+   "aciklama": "Sistem 2 meşgulken Sistem 1'in davranış üzerindeki etkisi artar ve Sistem 1 tatlıya düşkündür."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi kitapta öz denetimi zayıflatan etkenler arasında sayılmaz?",
+   "secenekler": [
+    "Birkaç kadeh içki",
+    "Uykusuz geçirilen bir gece",
+    "Aşırı performans kaygısı",
+    "Güçlü bir maddi teşvik"
+   ],
+   "aciklama": "Güçlü teşvik tersine, ego tükenmesinin etkilerine direnmeyi sağlayabilir. Alkol, uykusuzluk ve aşırı kaygı öz denetimi zayıflatır."
+  },
+  {
+   "soru": "Ego tükenmesi (ego depletion) nedir?",
+   "secenekler": [
+    "Bir öz denetim çabasının sonrakini zayıflatması",
+    "Kişinin özgüveninin yıllar içinde, uzun vadede azalması",
+    "Çalışan belleğin kapasitesinin aşılması",
+    "Duygusal bir filmden sonra yaşanan üzüntü"
+   ],
+   "aciklama": "Kendini bir şeye zorlamak zorunda kaldıysan, sonraki zorlukta öz denetim göstermeye daha az istekli ya da muktedir olursun."
+  },
+  {
+   "soru": "Turp ve kereviz yiyip çikolataya direnen katılımcılar daha sonra ne yaptı?",
+   "secenekler": [
+    "Zor bilişsel görevde normalden erken pes etti",
+    "Zor görevde normalden daha uzun dayandı",
+    "Bir sonraki yemekte daha az yedi",
+    "El sıkma testinde daha güçlü performans gösterdi"
+   ],
+   "aciklama": "Ayartmaya direnmek tüketiciydi; bu kişiler sonraki zor bilişsel görevden daha erken vazgeçti."
+  },
+  {
+   "soru": "Kitaba göre aşağıdakilerden hangisi öz denetimi tüketen durumlar listesinde yer alır?",
+   "secenekler": [
+    "Sevdiğin bir müziği sakin bir odada dinlemek",
+    "Partnerin kötü davranışına nazik davranmak",
+    "Her gün yürüdüğün rutin bir yolda yürümek",
+    "Alışık olduğun, tanıdık bir yemeği yemek"
+   ],
+   "aciklama": "Listede beyaz ayıları düşünmemek, başkalarını etkilemeye çalışmak, çatışmalı seçimler ve partnerin kötü davranışına nazik olmak gibi doğal eğilimi bastırma gerektiren durumlar var."
+  },
+  {
+   "soru": "Ego tükenmesi bilişsel meşguliyetten nasıl ayrılır?",
+   "secenekler": [
+    "Kısmen motivasyon kaybıdır; güçlü teşvikle aşılabilir",
+    "Ego tükenmesi yalnızca fiziksel yorgunluktan kaynaklanır",
+    "Bilişsel meşguliyet teşvikle tamamen ortadan kalkar",
+    "İkisi aynı zihinsel durumun farklı adlarıdır"
+   ],
+   "aciklama": "Tükenmiş kişi gerçekten zorunda kalırsa çaba gösterebilir; ama altı rakamı tutarken çabayı artırmak bir seçenek değildir."
+  },
+  {
+   "soru": "Limonata deneyinde hangi grup tükenme etkisi göstermedi?",
+   "secenekler": [
+    "Splenda içenler",
+    "Hiç limonata içmeyenler",
+    "Glikozlu limonata içenler",
+    "Ekrandaki kelimeleri okuyanlar"
+   ],
+   "aciklama": "Kitaba göre glikoz içenler tükenmedi; Splenda içenler beklenen tükenme etkisini gösterdi."
+  },
+  {
+   "soru": "İsrailli şartlı tahliye hakimleri çalışmasında yemekten hemen sonra onay oranı yaklaşık ne kadardı?",
+   "secenekler": [
+    "%35",
+    "%50",
+    "%65",
+    "%85"
+   ],
+   "aciklama": "Genel onay oranı %35'ti; yemekten hemen sonra ~%65'e çıkıp bir sonraki moladan önce neredeyse sıfıra iniyordu."
+  },
+  {
+   "soru": "Sopa ve top birlikte 1,10 dolar, sopa toptan 1 dolar pahalıysa top kaç para?",
+   "secenekler": [
+    "10 sent",
+    "1 dolar",
+    "5 sent",
+    "55 sent"
+   ],
+   "aciklama": "Top 5 sent, sopa 1,05 dolar: toplam 1,10. Top 10 sent olsaydı sopa 1,10 olur ve toplam 1,20 ederdi."
+  },
+  {
+   "soru": "Harvard, MIT ve Princeton öğrencilerinin ne kadarı sopa-top bilmecesinde yanlış cevap verdi?",
+   "secenekler": [
+    "%10'dan az",
+    "Yaklaşık %25",
+    "%50'den fazla",
+    "Neredeyse %100'ü"
+   ],
+   "aciklama": "Seçkin üniversitelerde %50'den fazlası sezgisel yanlış cevabı verdi; daha az seçici üniversitelerde oran %80'i aştı."
+  },
+  {
+   "soru": "“Bütün güller çiçektir. Bazı çiçekler çabuk solar. Öyleyse bazı güller çabuk solar.” Bu kıyas neden geçersizdir?",
+   "secenekler": [
+    "Güllerin çiçek olduğu yönündeki ilk öncül yanlış olduğu için",
+    "Çabuk solan çiçekler arasında hiç gül olmayabileceği için",
+    "Güllerin çabuk solmadığı bilindiği için",
+    "Sonuç öncüllerden daha genel olduğu için"
+   ],
+   "aciklama": "Öncüller doğru olsa bile sonuç onlardan zorunlu olarak çıkmaz; çabuk solan çiçekler arasında hiç gül olmaması mümkündür."
+  },
+  {
+   "soru": "Michigan cinayet sorusunun “hilesi” nedir?",
+   "secenekler": [
+    "Michigan'ın aslında nüfusu çok küçük bir eyalet olması",
+    "Cinayet istatistiklerinin gizli tutulması",
+    "Sorunun bir yıl yerine bir ayı sorması",
+    "Detroit'in Michigan'da olduğunun akla gelip gelmemesi"
+   ],
+   "aciklama": "Öğrenciler Detroit'i biliyor ama eyalet sorulunca çoğu şehri düşünmüyor; Michigan için tahminler Detroit için verilenlerden bile düşük çıkıyor."
+  },
+  {
+   "soru": "Kitaba göre zekâ yalnızca akıl yürütme yeteneği değil, aynı zamanda nedir?",
+   "secenekler": [
+    "İlgili bilgiyi bellekte bulma ve dikkati yönetme",
+    "Duygularını gerektiğinde tamamen bastırabilme",
+    "Baskı altında çok hızlı karar verebilme",
+    "Çok sayıda bilgiyi kısa sürede ezberleyebilme"
+   ],
+   "aciklama": "Kahneman'a göre zekâ, bellekte ilgili bilgiyi bulma ve gerektiğinde dikkati yöneltme yeteneğidir de."
+  },
+  {
+   "soru": "Mischel'in deneyinde 15 dakika beklemeyi başaran çocuklar bunu çoğunlukla nasıl başardı?",
+   "secenekler": [
+    "Kurabiyeye sürekli bakıp ona odaklanarak",
+    "Deneyciyle sürekli konuşarak",
+    "Dikkatlerini ödülden uzak tutarak",
+    "Zili odanın bir köşesine saklayarak"
+   ],
+   "aciklama": "Çocukların yaklaşık yarısı, çoğunlukla dikkatlerini cazip ödülden uzak tutarak 15 dakika bekledi."
+  },
+  {
+   "soru": "Oregon Üniversitesi'nin dikkat eğitimi çalışmasının sonucu neydi?",
+   "secenekler": [
+    "Ölçülebilir hiçbir kalıcı etki bulunmadı",
+    "Yalnızca o bilgisayar oyunlarındaki beceri gelişti",
+    "Sözel zekâ puanları belirgin biçimde düştü",
+    "Yürütücü denetim ve sözel olmayan zekâ arttı"
+   ],
+   "aciklama": "Beş 40 dakikalık seans yürütücü denetimi geliştirdi; sözel olmayan zekâ testlerindeki puanlar da arttı ve iyileşme birkaç ay sürdü."
+  },
+  {
+   "soru": "Stanovich'e göre yüzeysel ya da “tembel” düşünme neyin kusurudur?",
+   "secenekler": [
+    "Algoritmik zihnin",
+    "Yansıtıcı zihnin",
+    "Sistem 1'in",
+    "Kısa süreli belleğin"
+   ],
+   "aciklama": "Stanovich Sistem 2'yi algoritmik zihin ve yansıtıcı zihin olarak ayırır; tembel düşünme yansıtıcı zihnin, yani rasyonelliğin kusurudur."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "17 dk/mil ve 14 dk/mil",
+   "arka": "Kahneman'ın gezinti hızında düşünebildiği, en yüksek hızda ise yalnızca yürümeye odaklanabildiği tempolar."
+  },
+  {
+   "on": "Akış (flow)",
+   "arka": "Csikszentmihalyi: zaman ve benlik duygusunun kaybolduğu zahmetsiz konsantrasyon; odaklanma öz denetim gerektirmez."
+  },
+  {
+   "on": "Meşgul Sistem 2 ve çikolatalı kek",
+   "arka": "Zihin rakamlarla doluyken insanlar meyve salatası yerine çikolatalı keki seçmeye daha yatkındır."
+  },
+  {
+   "on": "Öz denetimi zayıflatanlar",
+   "arka": "Bilişsel yük, birkaç kadeh içki, uykusuz gece, ters saat (sabahçı için gece), aşırı performans kaygısı."
+  },
+  {
+   "on": "Ego tükenmesi (Baumeister)",
+   "arka": "Bir öz denetim çabası, sonraki öz denetimi zayıflatır; kitaba göre ortak bir zihinsel enerji havuzu."
+  },
+  {
+   "on": "Tükenmeye yol açan durumlar",
+   "arka": "Beyaz ayıyı düşünmemek, duygusal tepkiyi bastırmak, çatışmalı seçimler, etkilemeye çalışmak, partnere nazik kalmak, (önyargılı biri için) farklı ırktan biriyle etkileşmek."
+  },
+  {
+   "on": "Tükenmenin belirtileri",
+   "arka": "Diyetten sapma, dürtüsel aşırı harcama, kışkırtmaya saldırganlık, el sıkma testinde erken bırakma, kötü mantıksal karar."
+  },
+  {
+   "on": "Tükenme ≠ bilişsel meşguliyet",
+   "arka": "Tükenme kısmen motivasyon kaybıdır, güçlü teşvikle aşılabilir; rakam tutarken çabayı artırmak mümkün değildir."
+  },
+  {
+   "on": "Limonata deneyi",
+   "arka": "Tükenmiş katılımcılardan glikozlu limonata içenler tükenme etkisi göstermedi, Splenda içenler gösterdi (kitaba göre)."
+  },
+  {
+   "on": "Şartlı tahliye hakimleri",
+   "arka": "8 hakim, ortalama 6 dk, genel onay %35; yemekten sonra ~%65, moladan önce neredeyse sıfır."
+  },
+  {
+   "on": "Sopa ve top",
+   "arka": "Toplam 1,10 $, sopa toptan 1 $ pahalı: top 5 sent. Sezgisel cevap 10 sent yanlıştır."
+  },
+  {
+   "on": "Gül kıyası",
+   "arka": "Güller çiçektir, bazı çiçekler çabuk solar → bazı güller çabuk solar sonucu geçersizdir; ama çoğu öğrenci geçerli bulur."
+  },
+  {
+   "on": "Sonuç önce gelir",
+   "arka": "Bir sonuca inanınca onu destekleyen çürük argümanlara da inanırız; Sistem 1 devredeyse argümanlar sonucu izler."
+  },
+  {
+   "on": "Michigan / Detroit",
+   "arka": "Eyalet sorulunca çoğu kişi Detroit'i hatırlamaz; Michigan için tahminler Detroit için verilenlerden bile düşük çıkar."
+  },
+  {
+   "on": "Katılımcı (engaged) zihin",
+   "arka": "Entelektüel tembellikten kaçınanlar: daha uyanık, yüzeysel cevaplarla yetinmeyen, sezgilerine şüpheci; Stanovich'e göre daha rasyonel."
+  },
+  {
+   "on": "Mischel'in kurabiye deneyi",
+   "arka": "Dört yaşındakiler: şimdi bir Oreo ya da 15 dk bekleyip iki kurabiye. Bekleyenler yıllar sonra daha iyi yürütücü denetim ve daha yüksek zekâ puanı gösterdi."
+  },
+  {
+   "on": "Bilişsel Yansıtma Testi (CRT)",
+   "arka": "Shane Frederick: sopa-top ve iki benzer soru; tembel düşünmenin iyi öngörücülerinden."
+  },
+  {
+   "on": "Algoritmik zihin ve yansıtıcı zihin",
+   "arka": "Stanovich: zekâ (algoritmik) önyargıya karşı bağışıklık sağlamaz; rasyonellik (yansıtıcı) ayrı bir yetenektir."
+  },
+  {
+   "on": "Söz: “Saatlerce göreve odaklı kalmak için mücadele etmesi gerekmedi. Akış hâlindeydi.”",
+   "arka": "Akışta yoğun çaba irade harcamadan sürdürülür."
+  },
+  {
+   "on": "Söz: “Uzun bir toplantı gününden sonra egosu tükenmişti. Sorunu düşünmek yerine standart prosedürlere döndü.”",
+   "arka": "Ego tükenmesi kolay varsayılanlara dönüşü artırır."
+  },
+  {
+   "on": "Söz: “Söylediğinin mantıklı olup olmadığını kontrol etme zahmetine girmedi. Sistem 2'si genelde tembel mi, yoksa bugün mü çok yorgundu?”",
+   "arka": "Kontrol eksikliği ya kişilik (tembel Sistem 2) ya da anlık tükenmeden kaynaklanabilir."
+  },
+  {
+   "on": "Söz: “Ne yazık ki aklına gelen ilk şeyi söyleme eğiliminde. Muhtemelen tatmini ertelemekte de zorlanıyordur. Zayıf Sistem 2.”",
+   "arka": "CRT bulgusu: sezgilere kontrolsüz uyanlar dürtüsel ve sabırsızdır."
+  }
+ ],
+ "gorsel_sorular": []
+}

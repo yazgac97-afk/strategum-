@@ -1,0 +1,485 @@
+{
+ "id": "dk43",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "What Supports the Illusions, and the Pundits",
+ "alt": "Hedgehogs, foxes and an unpredictable world",
+ "ozet": "The second half of Chapter 20 explains why the illusions of skill and validity are so stubborn, and how pundits’ easy explanations of the past make the future seem knowable. This module covers Philip Tetlock’s study of 284 experts and more than 80,000 predictions, the distinction between hedgehogs and foxes, and the chapter’s two main lessons.",
+ "dersler": [
+  {
+   "baslik": "Cognitive illusions are more stubborn than visual ones",
+   "metin": "Learning about the Müller-Lyer illusion does not change how we see the lines, but it does change our behavior: when asked about the length of lines with fins attached, we report what we know rather than the illusion we see. Kahneman explains that in his army experience this was not the case: they intellectually accepted the low validity of the leadership tests, but this affected neither their feelings nor their subsequent actions. The reaction at the financial firm was even more extreme; the message he and Thaler delivered was instantly put away in a dark corner of the executives’ and portfolio managers’ memory where it would cause no damage. So why do investors, both amateur and professional, stubbornly believe they can beat the market, despite what they could learn from an unbiased evaluation of their personal experience and contrary to an economic theory that most of them accept? The answer brings back many themes from earlier chapters.",
+   "noktalar": [
+    "Knowing about a visual illusion changes behavior",
+    "With cognitive illusions, knowledge often does not carry over into behavior",
+    "Army: the low validity was accepted, but nothing changed",
+    "Financial firm: the message was put away in a dark corner of memory"
+   ]
+  },
+  {
+   "baslik": "Real skill, wrong question: the stock picker’s ignorance",
+   "metin": "The most potent psychological cause of the illusion is that stock pickers really do exercise high-level skills. They consult economic data and forecasts, examine income statements and balance sheets, and evaluate the quality of top management and the competition. This is serious work that requires extensive training, and those who do it have the immediate, and valid, experience of using these skills. Unfortunately, skill in evaluating the business prospects of a firm is not sufficient for successful stock trading. Here the key question is whether the information about the firm is already incorporated in the price of its stock. Investors apparently lack the skill to answer this question, yet they appear to be unaware of their ignorance. As with the soldiers, subjective confidence is a feeling, not a judgment; cognitive ease and associative coherence place it in System 1.",
+   "noktalar": [
+    "Analysts really do use difficult skills",
+    "Evaluating the company ≠ profiting from the stock",
+    "The key question: is the information already in the price?",
+    "They are unaware of their ignorance",
+    "Subjective confidence is a feeling born in System 1"
+   ]
+  },
+  {
+   "baslik": "The power of a professional culture",
+   "metin": "The final factor supporting the illusions of validity and skill is a powerful professional culture. People can maintain an unshakable faith in any proposition, however absurd, when they are sustained by a community of like-minded believers. Given the professional culture of the financial community, it is not surprising that many people in that world believe themselves to be among the chosen few who can do what they believe others cannot.",
+   "noktalar": [
+    "A community of like-minded believers makes faith unshakable",
+    "Even absurd propositions survive with a community behind them",
+    "In finance, everyone can believe they are among “the chosen few”"
+   ]
+  },
+  {
+   "baslik": "The ease of explaining the past and the “march of history”",
+   "metin": "The idea that the future is unpredictable is undermined every day by the ease with which the past is explained. As Taleb also pointed out, our tendency to construct and believe coherent narratives of the past makes it difficult for us to accept the limits of our forecasting ability. Everything makes sense in hindsight, and financial pundits exploit this every evening by offering convincing explanations of the day’s events. The often-used image of the “march of history” likewise implies order and direction: marches, unlike strolls or walks, are not random. Yet the idea that large historical events are determined by luck, however profoundly shocking, is demonstrably true. In Kahneman’s example, shortly before the moment of conception, the embryo that would become Hitler had a fifty-fifty chance of being female. Compounding these three events for Hitler, Stalin and Mao, the probability of a twentieth century without any of the three great villains is one-eighth. This turns the idea that long-term developments are predictable into a joke.",
+   "noktalar": [
+    "The ease of explaining the past makes the future seem knowable",
+    "Financial pundits exploit this every evening",
+    "The “march of history” implies a false order",
+    "Hitler, Stalin, Mao: the probability that none of them existed is 1/8",
+    "The role of luck in big events is shocking but real"
+   ]
+  },
+  {
+   "baslik": "Tetlock’s twenty-year study",
+   "metin": "Philip Tetlock, a psychologist at the University of Pennsylvania, described a twenty-year study in his 2005 book Expert Political Judgment: How Good Is It? How Can We Know? He interviewed 284 people who made their living “commenting or offering advice on political and economic trends.” He asked them to assess the probabilities of events in the fairly near future, both in areas of the world in which they specialized and in regions about which they had less knowledge: Would Gorbachev be ousted in a coup? Would the United States go to war in the Persian Gulf? Which country would become the next big emerging market? In each case they rated the probabilities of three outcomes: the persistence of the status quo, more of something (such as political freedom or economic growth), or less of that thing. In all, more than 80,000 predictions were gathered. Tetlock also asked them how they reached their conclusions, how they reacted when proved wrong, and how they evaluated evidence that did not support their positions.",
+   "noktalar": [
+    "284 professional commentators",
+    "More than 80,000 predictions",
+    "Three options: stays the same / more / less",
+    "Predictions both within and outside their specialty",
+    "Their reactions when proved wrong were also studied"
+   ]
+  },
+  {
+   "baslik": "Worse than dart-throwing monkeys: the results",
+   "metin": "The results were devastating. The experts performed worse than they would have if they had simply assigned equal probabilities to each of the three potential outcomes. In other words, people who spend their time, and earn their living, studying a particular topic produced poorer predictions than dart-throwing monkeys who would have distributed their choices evenly over the options. Even in the region they knew best, experts were not significantly better than nonspecialists. Those who knew more forecast very slightly better than those who knew less; but those with the most knowledge were often less reliable. The reason is that the person who acquires more knowledge develops an enhanced illusion of her skill and becomes unrealistically overconfident. According to Tetlock, we reach the point of diminishing marginal predictive returns for knowledge disconcertingly quickly; authors in elite journals are no better than journalists or attentive readers of The New York Times. In addition, the more famous the forecaster, the more flamboyant the forecasts; experts in demand were more overconfident than their colleagues who eked out existences far from the limelight.",
+   "noktalar": [
+    "The experts did worse than assigning equal probabilities",
+    "Even in their own region, they were not markedly better than nonspecialists",
+    "Those who know the most are often less reliable",
+    "The predictive contribution of knowledge runs out quickly",
+    "Famous expert = more flamboyant and overconfident predictions"
+   ]
+  },
+  {
+   "baslik": "Refusing to admit error: the experts’ excuses",
+   "metin": "Tetlock also found that experts resisted admitting that they had been wrong. When they were compelled to admit error, they had a large collection of excuses: they had been wrong only in their timing, an unforeseeable event had intervened, or they had been wrong but for the right reasons. As Kahneman puts it, experts are just human in the end: they are dazzled by their own brilliance and hate to be wrong. According to Tetlock, experts are led astray not by what they believe, but by how they think.",
+   "noktalar": [
+    "Excuse 1: “I was only wrong about the timing”",
+    "Excuse 2: “An unforeseeable event intervened”",
+    "Excuse 3: “I was wrong, but for the right reasons”",
+    "The problem is not the beliefs but the way of thinking"
+   ]
+  },
+  {
+   "baslik": "The Hedgehog and the Fox",
+   "metin": "Tetlock uses the terminology from Isaiah Berlin’s essay on Tolstoy, “The Hedgehog and the Fox.” Hedgehogs “know one big thing”: they have a theory about the world, account for particular events within a coherent framework, bristle with impatience toward those who don’t see things their way, and are confident in their forecasts. They are also especially reluctant to admit error; for them, a failed prediction is almost always “off only on timing” or “very nearly right.” Because they are opinionated and clear, they are exactly what television producers are looking for; two hedgehogs facing off make a good show. Foxes, by contrast, are complex thinkers. They do not believe that one big thing drives the march of history; for example, they are unlikely to accept the view that Reagan single-handedly ended the Cold War by standing tall against the Soviets. They recognize that reality emerges from the interactions of many different agents and forces, including blind luck. In Tetlock’s study the foxes scored best, but their performance was still very poor; they are also less likely than hedgehogs to be invited to take part in television debates.",
+   "noktalar": [
+    "Hedgehog: one big theory, confident forecasts, does not admit error",
+    "Fox: many factors, the role of luck, complex thinking",
+    "Television loves hedgehogs",
+    "The foxes did best, but were still poor",
+    "From Isaiah Berlin’s essay on Tolstoy"
+   ]
+  },
+  {
+   "baslik": "Not the expert’s fault, the world is difficult: the chapter’s two lessons",
+   "metin": "According to Kahneman, the main point of the chapter is not that people who attempt to predict the future make many errors; that goes without saying. The first lesson is that errors of prediction are inevitable because the world is unpredictable. The second lesson is that high subjective confidence is not to be trusted as an indicator of accuracy; low confidence could be more informative. Short-term trends can be forecast, and behavior and achievements can be predicted with fair accuracy from previous behaviors and achievements. But we should not expect performance in officer training and in combat to be predictable from behavior on an obstacle field, because behavior both on the test and in the real world is determined by many factors specific to the particular situation. Remove one highly assertive member from a group of eight candidates and everyone else’s personalities will appear to change; let a sniper’s bullet move by a few centimeters and an officer’s performance will be transformed. Kahneman does not deny the validity of all tests: a test that predicts an important outcome with a validity of .20 or .30 should be used, but you should not expect more. You should expect little or nothing from stock pickers who hope to be more accurate than the market, and not much from pundits making long-term forecasts, although they may have valuable insights into the near future. The line that separates the possibly predictable future from the unpredictable distant future is yet to be drawn.",
+   "noktalar": [
+    "Lesson 1: The world is unpredictable; errors are inevitable",
+    "Lesson 2: High confidence is not an indicator of accuracy",
+    "Short-term trends and past behavior allow prediction",
+    "A test with .20–.30 validity should be used, but expect no more",
+    "The line between the near and the distant future is unclear"
+   ]
+  },
+  {
+   "baslik": "Illusory skill in everyday language (Speaking of Illusory Skill)",
+   "metin": "The chapter ends with example sentences for using the concepts in everyday conversation. How can someone who knows that, according to the record, the course of an illness is mostly unpredictable be so confident in this particular case? That sounds like an illusion of validity. Someone with a coherent story that explains everything she knows is made to feel good by that coherence. Asking why someone believes he is smarter than the market is questioning an illusion of skill. A person with a theory that explains everything is a hedgehog, and that theory gives her the illusion that she understands the world. And perhaps most important: the question is not whether the experts are well trained, but whether their world is predictable.",
+   "noktalar": [
+    "“He knows that the record indicates that the development of this illness is mostly unpredictable. How can he be so confident in this case? Sounds like an illusion of validity.”",
+    "“She has a coherent story that explains all she knows, and the coherence makes her feel good.”",
+    "“What makes him believe that he is smarter than the market? Is this an illusion of skill?”",
+    "“She is a hedgehog. She has a theory that explains everything, and it gives her the illusion that she understands the world.”",
+    "“The question is not whether these experts are well trained. It is whether their world is predictable.”"
+   ]
+  }
+ ],
+ "puf": [
+  "Before asking how well trained an expert is, ask whether the thing being predicted is predictable at all.",
+  "Do not treat the evening news explanations of “why the market fell today” as evidence of forecasting skill.",
+  "With every investment idea, ask: “Is this information already reflected in the price?”",
+  "In a team or a circle where everyone believes the same thing, question the evidence for that shared belief separately.",
+  "Listen less to the pundit on television who speaks most confidently and colorfully, and more to the one who speaks in probabilities and with caveats.",
+  "When your own predictions fail, notice whether you take refuge in the excuse “the timing was wrong” or “it was nearly right.”",
+  "When listening to someone who explains everything with one big theory (a hedgehog), think about the factors and the luck left out of the account.",
+  "If your confidence grows as you learn more about a subject, check whether your accuracy is growing at the same rate.",
+  "Trust predictions based on short-term trends and past behavior more than long-term prophecies.",
+  "Use a tool with .20–.30 validity, but do not expect miracles from it; it is a small but real advantage.",
+  "You can take a warning someone gives with low confidence more seriously than a promise made with high confidence."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Two pundits are debating on a television program. One explains every development in the world with a single economic theory, and when last year’s prediction failed, he says, “I was only off on the timing.”",
+   "soru": "In Tetlock’s classification, which type is this pundit?",
+   "secenekler": [
+    "A fox: the type who takes many factors and luck into account together",
+    "A hedgehog: tied to one theory, does not admit error",
+    "A cautious expert: the type who speaks with low confidence",
+    "An independent analyst: the type who relies only on data"
+   ],
+   "aciklama": "Hedgehogs “know one big thing,” are confident in their forecasts, and explain a failed prediction as “off only on timing”; television loves them too."
+  },
+  {
+   "durum": "A financial analyst spent months examining a company’s balance sheet and management; the difficulty and quality of his work make him very confident about the stock.",
+   "soru": "According to Kahneman, what is the main reason the analyst’s confidence is misleading?",
+   "secenekler": [
+    "The analysis really being difficult, laborious work",
+    "The company’s balance sheet having been prepared incorrectly",
+    "The analyst not having enough training",
+    "Not being able to know whether the information is already in the price"
+   ],
+   "aciklama": "The skill of evaluating the company is real but not sufficient; the key question is whether the information is already reflected in the price, and analysts are unaware of their ignorance on this point."
+  },
+  {
+   "durum": "A friend tells you that as he reads more and more books on political developments and his knowledge grows, he is much more confident in his predictions.",
+   "soru": "According to Tetlock’s finding, what is to be expected in this case?",
+   "secenekler": [
+    "As his knowledge grows, his accuracy grows at the same rate",
+    "His confidence grows, but his accuracy hardly improves",
+    "He makes mistakes only outside his area of expertise",
+    "As his knowledge grows, he begins to doubt himself"
+   ],
+   "aciklama": "The predictive returns of knowledge diminish quickly; the person who knows more develops an enhanced illusion of skill and becomes unrealistically overconfident."
+  },
+  {
+   "durum": "The company’s HR department has found that candidates’ personality test results predict job performance with a validity of around .25. A manager says, “If it isn’t perfect, let’s not use it at all.”",
+   "soru": "Which response fits Kahneman’s view best?",
+   "secenekler": [
+    "The test should be dropped and only interviews relied on",
+    "The test should be developed until its validity reaches .80",
+    "The test should be used, but no more than that should be expected of it",
+    "The test results should be made the sole decision criterion"
+   ],
+   "aciklama": "According to Kahneman, a test that predicts an important outcome with a validity of .20 or .30 should be used, but you should not expect more of it."
+  },
+  {
+   "durum": "An investment adviser describes with great certainty which country will be the rising star over the next ten years.",
+   "soru": "According to the chapter’s second lesson, how should you evaluate this certainty?",
+   "secenekler": [
+    "High confidence should not be seen as an indicator of accuracy",
+    "The adviser’s certainty is the best indicator of his accuracy",
+    "Long-term predictions are more reliable than short-term ones",
+    "An expert who speaks with certainty is generally well trained"
+   ],
+   "aciklama": "The second lesson: high subjective confidence is not to be trusted as an indicator of accuracy; moreover, not much should be expected from pundits’ long-term forecasts."
+  },
+  {
+   "durum": "Everyone on your team believes that the sales strategy they have applied for years is superior to the competitors’. There are no data supporting this, but because everyone says the same thing, no one questions it.",
+   "soru": "Which factor best explains this situation?",
+   "secenekler": [
+    "The team concealing the relevant data",
+    "The strategy really being superior to the competitors’ strategy",
+    "The team not having had any training in statistics",
+    "A community of like-minded people supporting the belief"
+   ],
+   "aciklama": "According to Kahneman, people can maintain an unshakable faith in a proposition, however absurd, when they are sustained by a community of like-minded believers."
+  },
+  {
+   "durum": "A pundit says of one of his failed predictions, “An unforeseeable event intervened; otherwise I was right.”",
+   "soru": "According to Tetlock’s findings, what is this reaction an example of?",
+   "secenekler": [
+    "A typical excuse experts use to avoid admitting error",
+    "The only honest explanation possible in a truly unpredictable world",
+    "Proof that the prediction was actually correct",
+    "A sign that the expert is speaking outside his own field"
+   ],
+   "aciklama": "The excuses of Tetlock’s experts: being wrong only about the timing, an unforeseeable event intervening, and being wrong for the right reasons."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, what does learning about the Müller-Lyer illusion change?",
+   "secenekler": [
+    "The way we see the lines with our eyes",
+    "Our behavior and the answer we give",
+    "It changes nothing",
+    "Only our visual acuity"
+   ],
+   "aciklama": "We still see the lines as different, but when asked, we report what we know rather than the illusion; with cognitive illusions, often not even this happens."
+  },
+  {
+   "soru": "According to Kahneman, what is the most potent psychological cause of the illusion of stock-picking skill?",
+   "secenekler": [
+    "Investors never having received any training",
+    "The market being entirely random",
+    "Their using real and difficult skills",
+    "Investors never seeing their losses"
+   ],
+   "aciklama": "Analyzing economic data, balance sheets, management and competition are real skills; the experience of using them feeds the illusion of skill."
+  },
+  {
+   "soru": "According to Kahneman, what is the key question in successful stock trading?",
+   "secenekler": [
+    "Whether the company will make a profit next year",
+    "How talented the management is",
+    "What the industry’s growth rate is",
+    "Whether the information is already in the price"
+   ],
+   "aciklama": "Evaluating the company well is not enough; the real question is whether this information is already in the stock price."
+  },
+  {
+   "soru": "In which system does Kahneman place subjective confidence?",
+   "secenekler": [
+    "System 1",
+    "System 2",
+    "Equally in both systems",
+    "In neither"
+   ],
+   "aciklama": "Our understanding of cognitive ease and associative coherence places subjective confidence firmly in System 1."
+  },
+  {
+   "soru": "Which of the following is named as the “final” factor supporting the illusion of skill?",
+   "secenekler": [
+    "Weak market regulation",
+    "A powerful professional culture",
+    "The media’s lack of interest in finance",
+    "Low trading costs"
+   ],
+   "aciklama": "The support of a community of like-minded believers can sustain unshakable faith in even the most absurd propositions."
+  },
+  {
+   "soru": "Why does Kahneman find the image of the “march of history” misleading?",
+   "secenekler": [
+    "Because it implies that history always goes backward",
+    "Because historians do not use the term",
+    "Because it implies order and direction and hides luck",
+    "Because it highlights only wars and revolutions"
+   ],
+   "aciklama": "A march, unlike a stroll, is not random; the image hides the fact that large events are determined by luck."
+  },
+  {
+   "soru": "According to Kahneman’s example, what is the probability of a twentieth century without any of Hitler, Stalin and Mao?",
+   "secenekler": [
+    "About fifty-fifty",
+    "One-quarter",
+    "One-tenth",
+    "One-eighth"
+   ],
+   "aciklama": "For each of them, the embryo had a fifty-fifty chance of being female before conception; combining the three events gives 1/8."
+  },
+  {
+   "soru": "How many people did Tetlock interview in his study?",
+   "secenekler": [
+    "284",
+    "1,200",
+    "80",
+    "28"
+   ],
+   "aciklama": "284 people who made their living commenting or offering advice on political and economic trends."
+  },
+  {
+   "soru": "How many predictions did Tetlock gather in total?",
+   "secenekler": [
+    "About 8,000",
+    "More than 80,000",
+    "About 2,840",
+    "More than half a million"
+   ],
+   "aciklama": "Tetlock gathered more than 80,000 predictions."
+  },
+  {
+   "soru": "In Tetlock’s study, how many alternative outcomes were given for each case?",
+   "secenekler": [
+    "Two: happens / does not happen",
+    "Five: from very bad to very good",
+    "Three: stays the same / more / less",
+    "Four: four different country scenarios"
+   ],
+   "aciklama": "The persistence of the status quo, more of something, or less of it."
+  },
+  {
+   "soru": "How did Tetlock’s experts perform compared with the strategy of assigning equal probabilities to the three outcomes?",
+   "secenekler": [
+    "Slightly better",
+    "Much better",
+    "Exactly the same",
+    "Worse"
+   ],
+   "aciklama": "The experts predicted worse than even “dart-throwing monkeys” that distribute equal probabilities."
+  },
+  {
+   "soru": "According to Tetlock, why are the experts with the most knowledge often less reliable?",
+   "secenekler": [
+    "Because their illusion of skill grows",
+    "Because they deliberately misuse their knowledge",
+    "Because they prefer to work with less data",
+    "Because they have others make their predictions for them"
+   ],
+   "aciklama": "The person who acquires more knowledge develops a growing illusion about her skill and becomes unrealistically overconfident."
+  },
+  {
+   "soru": "According to Tetlock, what is the relationship between fame and prediction?",
+   "secenekler": [
+    "Famous experts make more cautious predictions",
+    "The predictions of famous experts are more flamboyant and assertive",
+    "Fame markedly increases predictive accuracy",
+    "There is no relationship between fame and prediction"
+   ],
+   "aciklama": "Experts in demand were more overconfident than their colleagues far from the limelight."
+  },
+  {
+   "soru": "Which of the following is not one of the excuses of Tetlock’s experts?",
+   "secenekler": [
+    "I was only wrong about the timing",
+    "An unforeseeable event intervened",
+    "The data I had were incomplete",
+    "I was wrong, but for the right reasons"
+   ],
+   "aciklama": "The excuses listed in the book: timing, an unforeseeable event, and being wrong for the right reasons."
+  },
+  {
+   "soru": "According to Tetlock, what leads experts astray?",
+   "secenekler": [
+    "What they believe",
+    "How little they know",
+    "Which institution they work for",
+    "How they think"
+   ],
+   "aciklama": "According to Tetlock, experts are led astray not by their beliefs but by how they think."
+  },
+  {
+   "soru": "Whose essay does the distinction between the hedgehog and the fox originally come from?",
+   "secenekler": [
+    "Isaiah Berlin",
+    "Leo Tolstoy",
+    "Nassim Taleb",
+    "Philip Tetlock himself"
+   ],
+   "aciklama": "Tetlock uses the terminology from Isaiah Berlin’s essay on Tolstoy, “The Hedgehog and the Fox.”"
+  },
+  {
+   "soru": "Which group scored best in Tetlock’s study?",
+   "secenekler": [
+    "The hedgehogs",
+    "The foxes",
+    "Television pundits",
+    "Academic experts"
+   ],
+   "aciklama": "The foxes scored best; but their performance was still very poor."
+  },
+  {
+   "soru": "According to Kahneman, what is the chapter’s first lesson?",
+   "secenekler": [
+    "Experts are always wrong",
+    "Long-term predictions improve with training",
+    "The world is unpredictable, so errors are inevitable",
+    "Tests cannot predict anything"
+   ],
+   "aciklama": "The first lesson is the inevitability of errors; the second is that high subjective confidence is not an indicator of accuracy."
+  },
+  {
+   "soru": "What does Kahneman accept can be predicted with fair accuracy?",
+   "secenekler": [
+    "Long-term political developments",
+    "A stock’s price next year",
+    "Combat performance from behavior on an obstacle field",
+    "Later behaviors from previous behaviors"
+   ],
+   "aciklama": "Short-term trends, and later behaviors and achievements from previous behaviors and achievements, can be predicted with fair accuracy."
+  },
+  {
+   "soru": "What does the example of “a sniper’s bullet moving by a few centimeters” illustrate?",
+   "secenekler": [
+    "That behavior depends on factors specific to the situation",
+    "That the soldiers were not sufficiently trained in shooting",
+    "That war is entirely predictable",
+    "That leadership is innate"
+   ],
+   "aciklama": "Behavior both on the test and in the real world depends on many situation-specific and unpredictable factors."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Visual vs. cognitive illusion",
+   "arka": "Knowing about a visual illusion changes behavior; with a cognitive illusion, knowledge often changes neither feelings nor behavior."
+  },
+  {
+   "on": "The stock picker’s blind spot",
+   "arka": "He evaluates the company well but cannot tell whether the information is already in the price — and is unaware of this."
+  },
+  {
+   "on": "Where subjective confidence lives",
+   "arka": "System 1: a feeling born of cognitive ease and associative coherence."
+  },
+  {
+   "on": "Professional culture",
+   "arka": "A community of like-minded believers can give unshakable faith even to an absurd proposition."
+  },
+  {
+   "on": "The ease of explaining the past",
+   "arka": "Everything makes sense in hindsight; this feeds the intuition that the future is predictable too."
+  },
+  {
+   "on": "The “march of history”",
+   "arka": "A misleading image implying order and direction; a march is not random, but history is shaped by luck."
+  },
+  {
+   "on": "The Hitler–Stalin–Mao calculation",
+   "arka": "For each, the chance of being female was 1/2; the probability of a century without any of the three is 1/8."
+  },
+  {
+   "on": "Tetlock’s study",
+   "arka": "284 commentators, 20 years, more than 80,000 predictions; Expert Political Judgment (2005)."
+  },
+  {
+   "on": "Tetlock’s devastating finding",
+   "arka": "The experts predicted worse than assigning equal probabilities to the three outcomes (dart-throwing monkeys)."
+  },
+  {
+   "on": "Knowledge and prediction",
+   "arka": "The predictive contribution of knowledge runs out quickly; those who know the most are often less reliable because of overconfidence."
+  },
+  {
+   "on": "Fame and prediction",
+   "arka": "Famous experts make more flamboyant and more overconfident predictions."
+  },
+  {
+   "on": "The experts’ three excuses",
+   "arka": "I was wrong about the timing; an unforeseeable event intervened; I was wrong, but for the right reasons."
+  },
+  {
+   "on": "The hedgehog",
+   "arka": "Knows one big thing; explains everything with one theory, is confident, does not admit error; television loves him."
+  },
+  {
+   "on": "The fox",
+   "arka": "A complex thinker; knows that reality emerges from many forces and blind luck. The best score, but still poor."
+  },
+  {
+   "on": "The chapter’s two lessons",
+   "arka": "1) The world is unpredictable, so errors are inevitable. 2) High confidence is not an indicator of accuracy; low confidence may be more informative."
+  },
+  {
+   "on": "A test with .20–.30 validity",
+   "arka": "If it predicts an important outcome, it should be used; but no more than that should be expected."
+  },
+  {
+   "on": "Why doesn’t the obstacle field predict combat?",
+   "arka": "Behavior depends on many situation-specific factors; removing one member or a bullet a few centimeters off changes everything."
+  },
+  {
+   "on": "The right question about experts",
+   "arka": "Not whether they are well trained, but whether their world is predictable."
+  }
+ ],
+ "gorsel_sorular": []
+}

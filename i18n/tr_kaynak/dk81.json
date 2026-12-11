@@ -1,0 +1,553 @@
+{
+ "id": "dk81",
+ "kitap": "kahneman",
+ "bolum": "Kısım 5 — İki Benlik",
+ "baslik": "Bölüm 35 — İki Benlik",
+ "alt": "Yaşayan benlik ile hatırlayan benlik aynı şeyi istemiyor",
+ "ozet": "Kahneman, “fayda” kelimesinin iki anlamını ayırıyor: yaşanan haz ve acı (deneyimlenen fayda) ile seçimlerde ortaya çıkan istenirlik (karar faydası). Kolonoskopi ve soğuk el deneyleri, hafızanın süreyi yok sayıp en kötü anla son ana baktığını gösteriyor. Sonuç: kararlarımızı hatırlayan benlik verir ve bu kararlar her zaman yaşadığımız deneyimi en iyi hale getirmez.",
+ "dersler": [
+  {
+   "baslik": "Faydanın iki anlamı: deneyimlenen fayda ve karar faydası",
+   "metin": "Jeremy Bentham, insanı iki egemen efendiye, acıya ve hazza bağlı görür; “fayda” derken yaşanan bu haz ve acıyı kasteder. Kahneman bu anlama deneyimlenen fayda (experienced utility) diyor. Son yüz yılda iktisatçılar aynı kelimeyi başka bir anlamda, “istenebilirlik” (wantability) olarak kullandı; yazar buna karar faydası (decision utility) adını veriyor. Beklenen fayda teorisi tamamen karar faydasının rasyonellik kurallarıyla ilgilidir, hazla ilgili hiçbir şey söylemez. İki kavram ancak insanlar keyif alacakları şeyi istiyor ve seçtikleri şeyden keyif alıyorsa örtüşür. Rasyonel ajan varsayımı bu örtüşmeyi sessizce kabul eder: ajanın bugünkü ve gelecekteki zevklerini bildiği, bunları en çoklayan kararlar verdiği düşünülür.",
+   "noktalar": [
+    "Deneyimlenen fayda: Bentham'ın haz ve acısı",
+    "Karar faydası: iktisatçının “istenebilirlik” anlamı",
+    "Beklenen fayda teorisi hazdan söz etmez",
+    "Rasyonel ajan modeli iki faydanın örtüştüğünü varsayar"
+   ]
+  },
+  {
+   "baslik": "Enjeksiyon bulmacası: 20'den 18'e mi, 6'dan 4'e mi?",
+   "metin": "Prospect theory üzerinde çalışırken Kahneman şu soruyu kurdu: Biri her gün aynı şiddette acı veren bir iğne oluyor, alışma yok. Planlanan iğne sayısını 20'den 18'e indirmek ile 6'dan 4'e indirmek aynı değerde mi? Herkes ikinci indirime daha fazla para öder; çünkü üçte birlik azalma, onda birlik azalmadan daha etkileyici görünür. Ama acı her gün aynıysa, iki iğneden kurtulmanın değeri önceki iğne sayısına göre değişmemeli; bu fark saçmadır. Bulmaca iki fikir getirdi: deneyimlenen fayda bazen iğneleri saymak kadar basit ölçülebilir ve bazı durumlarda bir kararı değerlendirmenin ölçütü deneyimlenen faydadır. Karar teorisinde bir kararın yanlış sayılmasının tek yolu başka tercihlerle tutarsız olmasıdır; burada ise karar deneyime göre yanlıştır. Kahneman ve Tversky konuyu o zaman izlememişti; yazar yıllar sonra geri döndü.",
+   "noktalar": [
+    "Aynı acıdan iki iğne azaltmak her durumda eşit değerli olmalı",
+    "İnsanlar 6→4 indirimine 20→18'den çok fazla öder",
+    "Aynı deneyim kazancına farklı fiyat ödemek hatadır",
+    "Fark, azalan duyarlılıktan kaynaklanır"
+   ]
+  },
+  {
+   "baslik": "Hedonimetre ve “eğrinin altındaki alan”",
+   "metin": "Bir tıbbi işlemde ne kadar acı çekildiği ya da plajdaki 20 dakikadan ne kadar keyif alındığı nasıl ölçülür? 19. yüzyılda İngiliz iktisatçı Francis Edgeworth, meteoroloji cihazlarına benzeyen hayali bir “hedonimetre” önerdi: kişinin her an yaşadığı haz ya da acı düzeyini kaydeden bir alet. Deneyimlenen fayda, sıcaklık gibi zaman içinde dalgalanır ve grafiğe dökülür. Toplam haz ya da acı, eğrinin altında kalan alandır. Bu görüşte zaman kritik rol oynar: Helen plajda 20 yerine 40 dakika aynı yoğunlukta keyif alırsa toplam fayda iki katına çıkar; iğne sayısını iki katına çıkarmak da tedaviyi iki kat kötü yapar.",
+   "noktalar": [
+    "Edgeworth'ün hayali aleti: hedonimetre",
+    "Toplam deneyim = eğrinin altındaki alan",
+    "Süre iki katı → toplam haz/acı iki katı",
+    "Anlık raporların toplamına “hedonimetre toplamı” denir"
+   ]
+  },
+  {
+   "baslik": "Kolonoskopi çalışması: Hasta A ve Hasta B",
+   "metin": "Kahneman ile Toronto Üniversitesi'nden hekim-araştırmacı Don Redelmeier'in tasarladığı çalışma 1990'ların başında yürütüldü; o yıllarda kolonoskopide anestezik ve unutturucu ilaçlar henüz yaygın değildi. Hastalar her 60 saniyede bir o anki acılarını 0 (hiç acı yok) ile 10 (dayanılmaz) arasında bildirdi. Toplam 154 hasta katıldı; en kısa işlem 4, en uzun işlem 69 dakika sürdü. Örnek grafikte A'nın işlemi 8, B'ninki 24 dakika sürüyor. Hangi hasta daha çok acı çekti sorusu kolaydır: B her acı düzeyinde en az A kadar zaman geçirdi ve eğrisinin altındaki alan çok daha büyük. Belirleyici etken, B'nin işleminin çok daha uzun sürmesidir.",
+   "noktalar": [
+    "Redelmeier ve Kahneman, 1990'ların başı, 154 hasta",
+    "Her 60 saniyede 0-10 arası acı puanı",
+    "Hasta A: 8 dakika, Hasta B: 24 dakika",
+    "Hedonimetre toplamına göre B açıkça daha kötü durumda"
+   ]
+  },
+  {
+   "baslik": "Doruk-son kuralı (peak-end rule) ve süre ihmali (duration neglect)",
+   "metin": "İşlem bitince hastalardan yaşadıkları “toplam acıyı” puanlamaları istendi; soru, anlık acıların toplamını düşündürmek için böyle ifade edilmişti. Hastalar bunu yapmadı. İstatistik iki bulgu verdi. Doruk-son kuralı: geriye dönük genel puan, en kötü andaki acı ile son andaki acının ortalamasıyla iyi tahmin edildi. Süre ihmali: işlemin süresinin toplam acı puanına hiçbir etkisi yoktu. Grafikte iki hastanın en kötü anı da 8; ama son puan A için 7, B için 1. Doruk-son ortalaması A için 7,5, B için 4,5 olur. Nitekim A işlemi çok daha kötü hatırladı; şanssızlığı, işlemin kötü bir anda bitmesiydi.",
+   "noktalar": [
+    "Genel hatıra ≈ (en kötü an + son an) / 2",
+    "Süre, geriye dönük puanı hiç etkilemedi",
+    "Hasta A: (8+7)/2 = 7,5",
+    "Hasta B: (8+1)/2 = 4,5 — daha iyi hatıra"
+   ]
+  },
+  {
+   "baslik": "Hekim neyi hedeflemeli? İki ölçüm, iki amaç",
+   "metin": "Elimizde birbirinden sistematik olarak farklı iki ölçüm var: anlık raporlardan hesaplanan hedonimetre toplamı ve kişinin geriye dönük değerlendirmesi. İlki süreye göre ağırlıklıdır (duration-weighted): 9 şiddetinde iki dakika acı, bir dakikanın iki katı kötüdür. İkincisi ise süreye duyarsızdır ve doruk ile son anı fazla tartar. Hedef acının hatırasını azaltmaksa, doruk acıyı düşürmek işlemi kısaltmaktan daha önemli olabilir; sonu hafif bitecek şekilde acıyı yavaş yavaş azaltmak ani rahatlamadan iyi olabilir. Hedef gerçekten yaşanan acıyı azaltmaksa, doruğu yükseltse ve kötü bir hatıra bıraksa bile işlemi hızla bitirmek uygun olabilir. Kahneman'ın izlenimine göre çoğunluk hatırayı azaltmayı seçiyor.",
+   "noktalar": [
+    "Hedonimetre toplamı süreye göre ağırlıklıdır",
+    "Geriye dönük değerlendirme süreye duyarsızdır",
+    "Hatırayı iyileştirmek için: doruğu düşür, yumuşak bitir",
+    "Yaşanan acıyı azaltmak için: işlemi kısa tut"
+   ]
+  },
+  {
+   "baslik": "Deneyimleyen benlik ve hatırlayan benlik",
+   "metin": "Yazar bu ikilemi iki benlik arasındaki çıkar çatışması olarak görüyor; bunlar Sistem 1 ve Sistem 2 ile aynı şey değil. Deneyimleyen benlik (experiencing self) “Şu an acıyor mu?” sorusunu, hatırlayan benlik (remembering self) “Genel olarak nasıldı?” sorusunu yanıtlar. Yaşamdan elimizde kalan tek şey anılar olduğu için hayatımızı düşünürken benimseyebildiğimiz tek bakış açısı hatırlayan benliğinkidir. Bir dinleyici, uzun bir senfoniyi büyülenerek dinlediğini, ama sonuna doğru çizik plağın korkunç bir ses çıkardığını ve bunun “bütün deneyimi mahvettiğini” anlatmış. Oysa mahvolan deneyim değil, deneyimin hatırasıdır; 40 dakikalık müzik zevki çoktan yaşanmıştı ve geri alınamaz.",
+   "noktalar": [
+    "Deneyimleyen benlik: “Şu an acıyor mu?”",
+    "Hatırlayan benlik: “Genel olarak nasıldı?”",
+    "İki benlik, Sistem 1/Sistem 2 ayrımına karşılık gelmez",
+    "Çizik senfoni: mahvolan deneyim değil, hatıradır"
+   ]
+  },
+  {
+   "baslik": "Hatırlayan benliğin tiranlığı",
+   "metin": "Deneyimi onun hatırasıyla karıştırmak güçlü bir bilişsel yanılsamadır; geçmiş bir deneyimin “mahvolabileceğine” inanmamızı sağlayan şey bu ikamedir. Deneyimleyen benliğin sesi yoktur. Hatırlayan benlik bazen yanılır ama skoru o tutar, yaşamdan ne öğrendiğimizi o yönetir ve kararları da o verir. Geçmişten öğrendiğimiz şey, gelecekteki deneyimlerimizi değil gelecekteki anılarımızın kalitesini en çoklamaktır. Kahneman buna hatırlayan benliğin tiranlığı (tyranny of the remembering self) diyor.",
+   "noktalar": [
+    "Deneyimle hatırayı karıştırmak bir ikamedir",
+    "Deneyimleyen benliğin sesi yoktur",
+    "Skoru tutan ve karar veren hatırlayan benliktir",
+    "Anıları en çoklarız, deneyimi değil"
+   ]
+  },
+  {
+   "baslik": "Soğuk el deneyi (cold-pressor)",
+   "metin": "Katılımcılar elini bileğe kadar acı veren soğuk suya sokuyor, serbest eliyle klavyedeki oklarla anlık acısını sürekli kaydediyordu. Kısa denemede el 60 saniye boyunca 14 °C suda kaldı, sonra deneyci eli çıkarmasını söyleyip sıcak havlu verdi. Uzun denemede ilk 60 saniye aynıydı; ardından deneyci hiçbir şey demeden musluğu açtı ve 30 saniye boyunca su yaklaşık 1 derece ısındı, acı hafifçe azaldı. İki deneme farklı ellerle, yedi dakika arayla yapıldı; sıra ve el dengelendi. Yedi dakika sonra katılımcılara üçüncü denemede ikisinden birinin aynen tekrarlanacağı söylendi ve hangisini seçecekleri soruldu. Son aşamada acısının azaldığını bildirenlerin tam %80'i uzun denemeyi seçti; yani 30 saniyelik gereksiz acıya gönüllü oldu.",
+   "noktalar": [
+    "Kısa: 60 sn, 14 °C",
+    "Uzun: aynı 60 sn + 1 derece ısınan 30 sn",
+    "Katılımcılar hangisinin uzun olduğunu biliyordu",
+    "Acının azaldığını hissedenlerin %80'i uzunu tekrarlamayı seçti"
+   ]
+  },
+  {
+   "baslik": "Mazoşizm değil hata: hafıza seçimi yönetir",
+   "metin": "Uzun denemeyi seçenler mazoşist değildi; yalnızca hata yaptılar. Onlara “90 saniyelik dalışı mı yoksa onun yalnızca ilk kısmını mı istersiniz?” diye sorulsaydı kesinlikle kısayı seçerlerdi. Deneyciler bu kelimeleri kullanmadı ve katılımcılar doğal olanı yaptı: daha az itici hatırası olan epizodu tekrarlamayı seçti. Hangisinin daha uzun olduğunu biliyorlardı ama bu bilgiyi kullanmadılar. Seçim basit bir sezgisel kurala göre yapıldı: en çok sevdiğini ya da en az sevmediğini seç. Hafıza kuralları ne kadar sevmediklerini belirledi, o da seçimi belirledi. Deney, enjeksiyon bulmacası gibi, karar faydası ile deneyimlenen fayda arasındaki uçurumu ortaya koydu.",
+   "noktalar": [
+    "Bilgi vardı ama kullanılmadı",
+    "Kural: en az sevmediğini seç",
+    "Hafıza → hoşnutsuzluk derecesi → seçim",
+    "Karar faydası ≠ deneyimlenen fayda"
+   ]
+  },
+  {
+   "baslik": "Daha azı daha çoktur: Sistem 1 kümeleri ortalamayla temsil eder",
+   "metin": "Soğuk el tercihleri, kitapta daha önce görülen daha azı daha çoktur (less-is-more) etkisinin bir örneği. Christopher Hsee'nin çalışmasında 24 parçalık bir yemek takımına bazıları kırık tabaklar eklemek takımın toplam değerini düşürmüştü. Linda örneğinde de aktivist kadının “feminist banka veznedarı” olması, “banka veznedarı” olmasından daha olası bulunmuştu. Üç durumu da Sistem 1'in aynı özelliği açıklar: kümeleri toplamla değil, ortalamalar, normlar ve prototiplerle temsil eder. Her soğuk el epizodu bir anlar kümesidir ve hatırlayan benlik onu tipik bir an olarak saklar. Tarafsız bir gözlemci için önemli olan, acıyı zamanla bütünleyen eğri altındaki alandır, yani bir toplamdır; hatıra ise doruk ve sondan güçlü biçimde etkilenen temsilî bir andır.",
+   "noktalar": [
+    "Hsee: kırık tabak eklemek takımın değerini düşürür",
+    "Linda: ayrıntı eklemek olasılığı “artırır”",
+    "Sistem 1 = ortalama ve prototip, toplam değil",
+    "Hatıra temsilî bir andır; deneyim bir toplamdır"
+   ]
+  },
+  {
+   "baslik": "Evrimsel kökler ve biyoloji-rasyonellik çatışması",
+   "metin": "Evrim bazı durumlarda hafızanın toplamları saklamasını sağlamıştır: bir sincap için biriktirdiği toplam yiyecek miktarını “bilmek” önemlidir, ortalama fındık boyu bunun yerini tutmaz. Ama haz ya da acının zaman içindeki toplamı biyolojik olarak daha az önemli olabilir. Farelerde ışığın elektrik şokunu haber verdiği deneyde korkunun şiddetini şokun süresi değil yalnızca yoğunluğu belirledi. Beyinlerinin haz merkezini kolla uyarabilen fareler açlıktan ölecek kadar uyarım aldı; burada da belirli bir noktaya kadar sürenin değil yoğunluğun önemi vardı. İnsanda da kısa acı ve uzun haz isteriz, ama Sistem 1'in bir işlevi olan hafızamız doruğu ve sonu temsil edecek şekilde evrilmiştir. Kahneman'a göre bu, rasyonel ajan modelinin temel taşına, insanların tutarlı tercihleri olduğu ve bunları en çoklamayı bildiği fikrine derin bir meydan okumadır: çeyrek saat önceki kişisel deneyime dayansa bile tercihlerimize tam güvenemeyiz.",
+   "noktalar": [
+    "Sincap toplam yiyeceği bilmeli: bazen hafıza toplam saklar",
+    "Fareler hem hazda hem acıda süreyi ihmal eder",
+    "Kısa acı, uzun haz isteriz; hafıza ise süreyi unutur",
+    "Tutarsızlık zihnimizin tasarımına gömülüdür"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir deneyimi değerlendirirken kendine iki ayrı soru sor: “Şu an nasıl?” ve “Genel olarak nasıl hatırlayacağım?” Cevaplar farklıysa hangisine göre karar verdiğini bil.",
+  "Bir sunumu, toplantıyı ya da müşteri görüşmesini planlarken sonu güçlü bitir; kitaba göre hatırayı en çok doruk ve son belirler.",
+  "Kaçınılmaz bir acı işlem varsa (zor bir haber, sert bir pazarlık) en sert anı yumuşatmaya ve kapanışı hafif yapmaya çalış.",
+  "Kendi deneyiminin hatırasına bakarak “bir daha asla” demeden önce, süreyi ve ortadaki iyi anları da hesaba kattığından emin ol.",
+  "Kötü biten bir ilişkiyi ya da projeyi değerlendirirken çizik senfoni örneğini hatırla: kötü son, yaşanmış iyi zamanları geri almaz.",
+  "Seçenekleri karşılaştırırken açık soruyu sor: “Bu, öteki seçeneğin aynısı artı fazladan biraz acı mı?” Soğuk el deneyindeki hata tam olarak bu soruyu sormamaktı.",
+  "Aynı kazanç için farklı bedel ödemeye razı olduğunu fark edersen dur; enjeksiyon bulmacasındaki gibi azalan duyarlılık seni yanıltıyor olabilir.",
+  "Bir yatırım dönemini değerlendirirken yalnızca en sert düşüş günüyle dönem sonu fiyatına bakma; tüm yolu (eğrinin altındaki alanı) düşün.",
+  "Başkası için karar verirken (bir çalışan, aile üyesi) tarafsız gözlemci gibi davran: onun deneyimleyen benliğinin çıkarı da masada olsun.",
+  "Tatil, eğitim ya da etkinlik tasarlarken programı yükselen bir tempoyla ve iyi bir anla bitirmek, hatırlanan memnuniyeti artırır.",
+  "Kendi tercihlerine, yeni yaşanmış bir deneyime dayansalar bile körü körüne güvenme; kitaba göre hafıza çeyrek saat içinde bile yanıltabilir.",
+  "“Ortalama izlenim” ile “toplam etki” arasındaki farkı ara: kalitesiz bir parçayı eklemek tüm paketin algısını düşürebilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir diş hekimi, uzun bir dolgu işleminin son birkaç dakikasında hastanın acısını azaltmak için tempoyu düşürüp işi yumuşak bitirmeyi düşünüyor; bu, işlemi birkaç dakika uzatacak.",
+   "soru": "Kitabın bulgularına göre bu değişiklik büyük olasılıkla neyi etkiler?",
+   "secenekler": [
+    "Hastanın toplam acısını kesin olarak azaltır",
+    "Hastanın acı hatırasını süre uzadığı için kötüleştirir",
+    "Ne hatırayı ne deneyimi değiştirir, etkisi olmaz",
+    "Hastanın işlemi daha az kötü hatırlamasını sağlar"
+   ],
+   "aciklama": "Doruk-son kuralına göre hafif bir son, hatırayı iyileştirir; süre ihmali yüzünden fazladan dakikalar hatırada pek yer tutmaz. Ama yaşanan toplam acı (eğri altındaki alan) aslında biraz artabilir."
+  },
+  {
+   "durum": "Arkadaşın, beş yıllık evliliğinin son altı ayı çok kötü geçtiği için “O evlilikte tek bir güzel gün bile yoktu” diyor.",
+   "soru": "Kahneman'ın kavramlarıyla en isabetli yorum hangisi?",
+   "secenekler": [
+    "Deneyimleyen benliği haklı, iyi günler gerçekten yoktu",
+    "Haklı, çünkü kötü son önceki bütün deneyimi geriye dönük siler",
+    "Hatırlayan benliği konuşuyor; kötü son iyi yılları silmez",
+    "Süreye fazla ağırlık veriyor, kısa dönemi unutuyor"
+   ],
+   "aciklama": "Kitaptaki “Speaking of” örneğinde olduğu gibi boşanma, sonu cızırtılı bir senfoniye benzer: kötü bitmesi her şeyin kötü olduğu anlamına gelmez. Yaşanmış iyi deneyim geri alınamaz."
+  },
+  {
+   "durum": "Bir yöneticiye iki eğitim programı sunuluyor. A: 3 gün yoğun, son gün çok yorucu. B: aynı 3 gün, ama ardından hafif ve keyifli yarım bir gün eklenmiş. Katılımcı anketlerinde B daha iyi puan alıyor.",
+   "soru": "Bu anket sonucu hangi olguyla en iyi açıklanır?",
+   "secenekler": [
+    "Kayıptan kaçınma ve statüko eğilimi",
+    "Çapa etkisi ve yetersiz ayarlama",
+    "Süre ihmali ve doruk-son kuralı",
+    "Temsil edicilik ve önsel olasılık ihmali"
+   ],
+   "aciklama": "Soğuk el deneyinin bir benzeri: daha uzun ama daha iyi biten epizod daha olumlu hatırlanır. Ek yarım gün süreyi uzatsa da hatıra son ana göre şekillenir."
+  },
+  {
+   "durum": "Bir yatırımcı, iki fonu yıllık deneyimine göre karşılaştırıyor. Birinci fon yıl boyunca istikrarlı kazandırmış ama aralık ayında sert düştü. İkinci fon yıl boyunca dalgalı ve zararlıydı, aralıkta toparlandı. Yatırımcı ikinci fonu “daha iyi bir deneyim” olarak hatırlıyor.",
+   "soru": "Kitaba göre bu yatırımcının hatası nedir?",
+   "secenekler": [
+    "Hatırasını son dönemin ve doruğun belirlemesine izin vermiş",
+    "Getiriyi değil riski ölçtüğü için yanlış fonu seçmiş",
+    "Fonları yalnızca ortalama getiriyle değerlendirmiş",
+    "Yıl boyunca her ayı ayrı ayrı gereğinden fazla dikkatle izlemiş"
+   ],
+   "aciklama": "Hatırlayan benlik dönem boyunca yaşananı toplamaz; doruk ve son belirleyicidir. Daha doğru değerlendirme tüm dönemi (eğri altındaki alanı) hesaba katar."
+  },
+  {
+   "durum": "Bir hastane, acı veren bir işlem için iki protokol arasında seçim yapacak: birincisi hızlı ama sonu sert, ikincisi biraz daha uzun ama acıyı kademeli azaltıyor.",
+   "soru": "Kitaba göre doğru seçim neye bağlıdır?",
+   "secenekler": [
+    "Hastanın hatırasını mı, yaşadığı acıyı mı azaltmak istediğine",
+    "Her durumda en kısa işlem en iyi seçimdir",
+    "Yalnızca işlemin ortalama acı düzeyine bakılmalıdır",
+    "Doruk acıyı yükselten işlem her koşulda mutlaka tercih edilmelidir"
+   ],
+   "aciklama": "Kahneman iki hedefi ayırıyor: hatırayı azaltmak (doruğu düşür, yumuşak bitir) ya da yaşanan acıyı azaltmak (hızlı bitir). Hangi benliğe öncelik verildiği seçimi belirler."
+  },
+  {
+   "durum": "Bir arkadaşın, iki saatlik harika bir konserin son beş dakikasında ses sistemi bozulduğu için “Gece berbattı, param çöpe gitti” diyor.",
+   "soru": "Bu tepkiyi kitabın diliyle en iyi hangisi tarif eder?",
+   "secenekler": [
+    "Deneyimleyen benlik kötü sona fazla ağırlık veriyor",
+    "Hatırlayan benlik deneyimi hatırasıyla karıştırıyor",
+    "Süreye fazla ağırlık verilmiş, son göz ardı edilmiş",
+    "Kayıptan kaçınma yüzünden yaşanan kazanç küçük görünmüş"
+   ],
+   "aciklama": "Çizik senfoni örneğinin aynısı: kötü son deneyimi değil hatırayı bozdu. Deneyimin neredeyse tamamı iyiydi ve bu geri alınamaz."
+  },
+  {
+   "durum": "Bir şirket, müşteri şikâyet sürecini iyileştirmek istiyor. Ekipten biri “Bekleme süresini yarıya indirelim” diyor, öteki “Görüşmeyi her zaman çözüm ve teşekkürle kapatalım” öneriyor.",
+   "soru": "Hedef müşterinin süreci daha olumlu HATIRLAMASI ise kitaba göre hangisi daha güçlü bir kaldıraçtır?",
+   "secenekler": [
+    "Bekleme süresini kısaltmak, çünkü süre hatırayı belirler",
+    "Görüşmenin sonunu ve en kötü anını iyileştirmek",
+    "Hiçbiri, çünkü hatıra rastgele oluşur",
+    "İkisi tam olarak eşit etki yapar"
+   ],
+   "aciklama": "Süre ihmali yüzünden kısalan bekleme hatırada sınırlı etki yapar; doruk-son kuralı sonun ve en kötü anın belirleyici olduğunu söyler. Yine de yaşanan deneyim için süre önemlidir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman, Bentham'ın “fayda” anlayışına ne ad veriyor?",
+   "secenekler": [
+    "Karar faydası",
+    "Deneyimlenen fayda",
+    "Beklenen fayda teorisi",
+    "Marjinal fayda"
+   ],
+   "aciklama": "Bentham'ın haz ve acı olarak faydasına yazar deneyimlenen fayda (experienced utility) diyor."
+  },
+  {
+   "soru": "İktisatçıların son yüz yılda kullandığı “fayda” anlamı hangisidir?",
+   "secenekler": [
+    "Anlık haz, yani hedonik deneyimin kendisi",
+    "İstenebilirlik, yani karar faydası",
+    "Toplam refah, yani sosyal fayda",
+    "Hatıra kalitesi, yani anı faydası"
+   ],
+   "aciklama": "İktisatçılar ve karar teorisyenleri için fayda “istenebilirlik”tir (wantability); yazar buna karar faydası diyor."
+  },
+  {
+   "soru": "Enjeksiyon bulmacasında insanlar hangi indirime daha fazla para öder?",
+   "secenekler": [
+    "6'dan 4'e inen indirime",
+    "20'den 18'e inen indirime",
+    "İkisine eşit miktarda",
+    "Hiçbirine para ödemezler"
+   ],
+   "aciklama": "Üçte birlik azalma (6→4), onda birlik azalmadan (20→18) daha etkileyici gelir; oysa acı aynıysa değerleri eşit olmalı."
+  },
+  {
+   "soru": "Kahneman'a göre enjeksiyon bulmacasındaki tutarsızlığın kaynağı nedir?",
+   "secenekler": [
+    "Doruk-son kuralı",
+    "Süre ihmali",
+    "Çapa etkisi ve ayarlama",
+    "Azalan duyarlılık"
+   ],
+   "aciklama": "Yazar, bulmacadaki karar-deneyim uyumsuzluğunun azalan duyarlılıktan, soğuk el deneyindekinin ise süre ihmali ve doruk-son kuralından kaynaklandığını söylüyor."
+  },
+  {
+   "soru": "“Hedonimetre” fikrini kim ortaya attı?",
+   "secenekler": [
+    "Jeremy Bentham",
+    "Don Redelmeier",
+    "Daniel Bernoulli (1738)",
+    "Francis Edgeworth"
+   ],
+   "aciklama": "19. yüzyılda İngiliz iktisatçı Francis Edgeworth, her anki haz ya da acıyı ölçen hayali bir alet önerdi."
+  },
+  {
+   "soru": "Kolonoskopi çalışmasında hastalar acılarını ne sıklıkla bildirdi?",
+   "secenekler": [
+    "Her 30 saniyede bir",
+    "Her 5 dakikada bir",
+    "Her 60 saniyede bir",
+    "Yalnızca işlem sonunda"
+   ],
+   "aciklama": "Hastalardan her 60 saniyede bir o anki acılarını 0-10 ölçeğinde bildirmeleri istendi."
+  },
+  {
+   "soru": "Kolonoskopi çalışmasına kaç hasta katıldı?",
+   "secenekler": [
+    "69",
+    "154",
+    "240",
+    "80"
+   ],
+   "aciklama": "Toplam 154 hasta katıldı; işlemler 4 ile 69 dakika arasında sürdü."
+  },
+  {
+   "soru": "Doruk-son kuralına göre geriye dönük genel değerlendirmeyi en iyi ne tahmin eder?",
+   "secenekler": [
+    "Tüm anların toplam acısı",
+    "İlk an ile son anın ortalaması",
+    "İşlemin toplam süresi ve en yüksek acı düzeyi",
+    "En kötü an ile son anın ortalaması"
+   ],
+   "aciklama": "Genel puan, en kötü andaki acı ile son andaki acının ortalamasıyla iyi tahmin edildi."
+  },
+  {
+   "soru": "Hasta A'nın doruk-son ortalaması neden 7,5'tir?",
+   "secenekler": [
+    "En kötü anı 7, son puanı 8 olduğu için",
+    "İşlemi tam 8 dakika boyunca sürdüğü için",
+    "En kötü anı 8, son puanı 7 olduğu için",
+    "Tüm ölçümlerin ortalaması 7,5 olduğu için"
+   ],
+   "aciklama": "A'nın en kötü puanı 8, son puanı 7'dir: (8+7)/2 = 7,5. B'de son puan 1 olduğu için ortalama 4,5'tir."
+  },
+  {
+   "soru": "Kahneman'a göre hedonimetre toplamları neden “süreye göre ağırlıklı” sayılır?",
+   "secenekler": [
+    "Doruk ve son anlara daha fazla ağırlık verdiği için",
+    "Hastanın kendi geriye dönük puanına dayandığı için",
+    "Her ana eşit ağırlık verip alanı hesapladığı için",
+    "Yalnızca uzun işlemlerde hesaplanabildiği için"
+   ],
+   "aciklama": "Eğri altındaki alan tüm anlara eşit ağırlık verir; 9 şiddetinde iki dakika acı, bir dakikanın iki katı kötüdür."
+  },
+  {
+   "soru": "Hedef hastanın acı HATIRASINI azaltmaksa kitap ne öneriyor?",
+   "secenekler": [
+    "İşlemi olabildiğince hızlı bitirmeyi",
+    "Doruğu düşürüp acıyı kademeli azaltmayı",
+    "Acıyı işlemin sonuna doğru yoğunlaştırmayı",
+    "İşlem süresini hastaya hiç söylememeyi"
+   ],
+   "aciklama": "Hatırayı azaltmak için doruk yoğunluğu düşürmek ve sonu hafif bitirmek süreyi kısaltmaktan daha önemli olabilir."
+  },
+  {
+   "soru": "Hatırlayan benlik hangi soruyu yanıtlar?",
+   "secenekler": [
+    "“Genel olarak nasıldı?”",
+    "“Şu an acıyor mu?”",
+    "“Bundan sonra ne olacak?”",
+    "“Başkaları ne düşünür?”"
+   ],
+   "aciklama": "Deneyimleyen benlik “Şu an acıyor mu?”, hatırlayan benlik “Genel olarak nasıldı?” sorusunu yanıtlar."
+  },
+  {
+   "soru": "Çizik plaktaki senfoni örneğinde gerçekte ne “mahvoldu”?",
+   "secenekler": [
+    "Deneyimin hatırası",
+    "Dinleme deneyiminin tamamı",
+    "Yalnızca son 40 dakika",
+    "Senfoninin müzikal değeri"
+   ],
+   "aciklama": "Deneyim neredeyse tamamen iyiydi ve çoktan yaşanmıştı; bozulan yalnızca hatırasıdır."
+  },
+  {
+   "soru": "Kahneman “hatırlayan benliğin tiranlığı” ile neyi kastediyor?",
+   "secenekler": [
+    "Kararları anıların vermesini",
+    "Hatıraların zamanla tamamen silinip gitmesini",
+    "Deneyimleyen benliğin bütün kararları dikte etmesini",
+    "Geçmişi hatırlamanın her zaman acı vermesini"
+   ],
+   "aciklama": "Skoru tutan, öğrenmeyi yöneten ve karar veren hatırlayan benliktir; geçmişten gelecekteki anıların kalitesini en çoklamayı öğreniriz."
+  },
+  {
+   "soru": "Soğuk el deneyinde su sıcaklığı kaç dereceydi?",
+   "secenekler": [
+    "4 °C",
+    "14 °C",
+    "10 °C",
+    "20 °C"
+   ],
+   "aciklama": "Su 14 °C idi: acı verecek kadar soğuk ama dayanılmaz değil."
+  },
+  {
+   "soru": "Uzun denemenin son 30 saniyesinde ne oldu?",
+   "secenekler": [
+    "Su biraz daha soğutuldu",
+    "Deneyci eli çıkarmasını söyledi",
+    "Katılımcıya sıcak havlu verildi",
+    "Su yaklaşık 1 derece ısındı"
+   ],
+   "aciklama": "Deneyci sessizce musluğu açtı, su yaklaşık 1 derece ısındı ve acı hafifçe azaldı."
+  },
+  {
+   "soru": "Acısının azaldığını bildirenlerin yüzde kaçı uzun denemeyi tekrarlamayı seçti?",
+   "secenekler": [
+    "%50",
+    "%65",
+    "%95",
+    "%80"
+   ],
+   "aciklama": "Tam %80'i uzun denemeyi seçti ve 30 saniyelik gereksiz acıya razı oldu."
+  },
+  {
+   "soru": "Uzun denemeyi seçenler hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Hangisinin daha uzun olduğunu hiç bilmiyorlardı",
+    "Testlerde mazoşist eğilimleri olduğu ortaya çıktı",
+    "Uzunluğu biliyor ama bunu kullanmıyorlardı",
+    "Kısa denemeyi sonradan hiç hatırlamıyorlardı"
+   ],
+   "aciklama": "Deneyciler sormuştu: katılımcılar hangisinin uzun olduğunu biliyordu, ama hatıraya göre seçtiler."
+  },
+  {
+   "soru": "Kitaba göre Sistem 1 bir kümeyi (ör. bir epizodun anlarını) nasıl temsil eder?",
+   "secenekler": [
+    "Tüm öğelerin toplamıyla",
+    "Ortalama ve prototiplerle",
+    "En uzun süren öğesiyle",
+    "Kümedeki ilk öğeyle"
+   ],
+   "aciklama": "Sistem 1 kümeleri toplamla değil ortalamalar, normlar ve prototiplerle temsil eder; Hsee tabakları, Linda ve soğuk el bu yüzden benzer."
+  },
+  {
+   "soru": "Farelerle yapılan şok deneyinde korkunun şiddetini ne belirledi?",
+   "secenekler": [
+    "Şokun yoğunluğu",
+    "Şokun süresi",
+    "Işığın yanma süresi",
+    "Deneme sayısı"
+   ],
+   "aciklama": "Şokun süresinin korkuya etkisi çok az ya da hiç yoktu; önemli olan yalnızca yoğunluktu."
+  },
+  {
+   "soru": "Kahneman neden sincap örneğini veriyor?",
+   "secenekler": [
+    "Evrimin bazen hafızaya toplam saklattığını göstermek için",
+    "Hayvanların süreyi asla ihmal etmediğini göstermek için",
+    "Sincapların ortalama fındık boyunu bildiğini göstermek için",
+    "Sincapların doruk-son kuralına uyduğunu göstermek için"
+   ],
+   "aciklama": "Sincap için biriktirdiği toplam yiyeceği bilmek önemlidir; ortalama fındık boyu bunun yerini tutmaz. Ama haz-acı toplamı biyolojik olarak daha az önemli olabilir."
+  },
+  {
+   "soru": "Kahneman'a göre soğuk el bulgusu rasyonel ajan modelinin hangi temel taşına meydan okur?",
+   "secenekler": [
+    "Piyasaların tüm bilgiyi her zaman etkin biçimde fiyatladığı fikrine",
+    "İnsanların kayıpları kazançlardan daha ağır tarttığı fikrine",
+    "Tutarlı tercihlerimiz olduğu ve bunları en çoklayabildiğimiz fikrine",
+    "İnsanların olasılıkları sezgiyle doğru hesapladığı fikrine"
+   ],
+   "aciklama": "Tercihler, yakın tarihli kişisel deneyime dayansa bile çıkarlarımızı tam yansıtmayabilir; tutarsızlık zihnin tasarımına gömülüdür."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Deneyimlenen fayda (experienced utility)",
+   "arka": "Bentham'ın anlamıyla yaşanan haz ve acı."
+  },
+  {
+   "on": "Karar faydası (decision utility)",
+   "arka": "İktisatçının “istenebilirlik” anlamı; seçimlerde ortaya çıkan değer."
+  },
+  {
+   "on": "Enjeksiyon bulmacası",
+   "arka": "Aynı acıdaki iğneleri 6→4 azaltmaya 20→18'den çok para öderiz; oysa ikisi eşit değerli olmalı."
+  },
+  {
+   "on": "Hedonimetre",
+   "arka": "Edgeworth'ün her anki haz/acıyı ölçen hayali aleti."
+  },
+  {
+   "on": "Hedonimetre toplamı",
+   "arka": "Anlık acı raporlarından hesaplanan eğri altındaki alan; süreye göre ağırlıklı."
+  },
+  {
+   "on": "Doruk-son kuralı (peak-end rule)",
+   "arka": "Geriye dönük değerlendirme ≈ en kötü an ile son anın ortalaması."
+  },
+  {
+   "on": "Süre ihmali (duration neglect)",
+   "arka": "Epizodun süresinin geriye dönük değerlendirmeye neredeyse hiç etkisi olmaması."
+  },
+  {
+   "on": "Kolonoskopi: Hasta A ve B",
+   "arka": "A: 8 dk, sonu 7 → hatıra 7,5. B: 24 dk, sonu 1 → hatıra 4,5. B daha çok acı çekti ama daha iyi hatırladı."
+  },
+  {
+   "on": "Kolonoskopi çalışmasının künyesi",
+   "arka": "Redelmeier ve Kahneman, Toronto, 1990'ların başı, 154 hasta, 4-69 dakika."
+  },
+  {
+   "on": "Deneyimleyen benlik",
+   "arka": "“Şu an acıyor mu?” sorusunu yanıtlayan, yaşamı yaşayan benlik; sesi yoktur."
+  },
+  {
+   "on": "Hatırlayan benlik",
+   "arka": "“Genel olarak nasıldı?” sorusunu yanıtlayan, skoru tutan ve karar veren benlik."
+  },
+  {
+   "on": "Çizik senfoni",
+   "arka": "Kötü son deneyimi değil hatırasını mahveder; 40 dakikalık zevk geri alınamaz."
+  },
+  {
+   "on": "Hatırlayan benliğin tiranlığı",
+   "arka": "Geçmişten deneyimi değil gelecekteki anıların kalitesini en çoklamayı öğreniriz."
+  },
+  {
+   "on": "Soğuk el deneyi (cold-pressor)",
+   "arka": "Kısa: 60 sn 14 °C. Uzun: aynı + 30 sn hafif ısınan su. %80 uzunu tekrarlamayı seçti."
+  },
+  {
+   "on": "Soğuk el seçim kuralı",
+   "arka": "“En çok sevdiğini ya da en az sevmediğini seç”; sevme derecesini hafıza belirler."
+  },
+  {
+   "on": "Daha azı daha çoktur (less-is-more)",
+   "arka": "Ortalama düşerse toplam artsa bile değer düşer: Hsee tabakları, Linda, soğuk el."
+  },
+  {
+   "on": "Sistem 1 ve kümeler",
+   "arka": "Kümeleri toplamla değil ortalama, norm ve prototiplerle temsil eder."
+  },
+  {
+   "on": "Farelerde süre ihmali",
+   "arka": "Şok korkusunu ve haz uyarımı isteğini süre değil yoğunluk belirler."
+  },
+  {
+   "on": "İki benlik ≠ iki sistem",
+   "arka": "Deneyimleyen/hatırlayan benlik ayrımı Sistem 1/Sistem 2 ayrımına karşılık gelmez."
+  },
+  {
+   "on": "Hekimin ikilemi",
+   "arka": "Hatıra için: doruğu düşür, yumuşak bitir. Yaşanan acı için: hızlı bitir."
+  },
+  {
+   "on": "Biyoloji ve rasyonellik",
+   "arka": "Kısa acı, uzun haz isteriz; ama hafıza doruğu ve sonu saklar, süreyi unutur."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Grafikte iki hastanın işlem boyunca bildirdiği acı görülüyor. Doruk-son kuralına göre hangisi işlemi DAHA KÖTÜ hatırlar?",
+   "secenekler": [
+    "Hasta B, çünkü işlemi üç kat uzun sürdü",
+    "Hasta A, çünkü işlemi yüksek bir acıda bitti",
+    "İkisi eşit hatırlar, çünkü doruklar aynı",
+    "Hasta B, çünkü işlem boyunca daha fazla acı zirvesi yaşadı"
+   ],
+   "aciklama": "Doruklar aynı (8), ama A'nın son puanı 7, B'ninki 1. Doruk-son ortalaması A için 7,5, B için 4,5; süre hatırayı etkilemez."
+  },
+  {
+   "soru": "Aynı grafiğe hedonimetre toplamı (eğri altındaki alan) açısından bakarsak hangisi doğrudur?",
+   "secenekler": [
+    "Hasta B daha çok acı çekmiştir",
+    "Hasta A daha çok acı çekmiştir",
+    "İki hasta eşit acı çekmiştir",
+    "Toplam acı grafikten hesaplanamaz"
+   ],
+   "aciklama": "B her acı düzeyinde en az A kadar zaman geçirdi; işlemi 24 dakika sürdüğü için eğri altındaki alan çok daha büyük."
+  }
+ ]
+}

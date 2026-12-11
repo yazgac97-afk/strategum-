@@ -1,0 +1,619 @@
+{
+ "id": "dk26",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Linda: Az Olan Çoktur",
+ "alt": "Birleşim yanılgısı, akla yatkınlık ile olasılığın karışması ve “az çoktur” örüntüsü",
+ "ozet": "Linda problemi, temsililiğin basit bir mantık kuralını bile yenebildiğini gösterir: “feminist banka veznedarı” “banka veznedarı”ndan daha olası sanılır. Kahneman birleşim yanılgısını, ayrıntılı senaryoların ikna edici ama daha az olası olmasını, Hsee’nin tabak takımı deneyini ve “kaç kişi?” diye sormanın hatayı neden azalttığını anlatıyor. Bölüm, Linda probleminin yol açtığı bilimsel tartışmayla kapanıyor.",
+ "dersler": [
+  {
+   "baslik": "Linda’nın betimlemesi ve sekiz senaryo",
+   "metin": "Kahneman ve Amos’un en bilinen ve en tartışmalı deneyi Linda adlı hayali bir kadınla ilgiliydi. Linda otuz bir yaşında, bekâr, açık sözlü ve çok zeki. Felsefe okumuş. Öğrenciyken ayrımcılık ve sosyal adalet konularıyla derinden ilgilenmiş, nükleer karşıtı gösterilere de katılmış. 1980’lerde bu betimlemeyi duyan izleyiciler hep gülerdi, çünkü Linda’nın o dönem radikal, politik öğrencileriyle ünlü Berkeley’de okuduğunu hemen anlarlardı. Bir deneyde katılımcılara Linda için sekiz olası senaryo verildi: ilkokul öğretmeni; kitapçıda çalışıyor ve yoga yapıyor; feminist harekette aktif; psikiyatrik sosyal hizmet uzmanı; Kadın Seçmenler Birliği üyesi; banka veznedarı; sigorta satıcısı; banka veznedarı ve feminist harekette aktif. Yazar problemin yaşını gösterdiğini kabul ediyor: Kadın Seçmenler Birliği eskisi kadar öne çıkmıyor, feminist “hareket” ifadesi de kadınların statüsündeki değişim yüzünden tuhaf kaçıyor. Yine de yargılarda neredeyse tam bir uzlaşma bugün de tahmin edilebilir: Linda aktif bir feministe çok iyi, kitapçıda çalışıp yoga yapan birine oldukça iyi, banka veznedarına ya da sigorta satıcısına ise çok kötü uyar.",
+   "noktalar": [
+    "Linda: 31, bekâr, açık sözlü, zeki, felsefe mezunu, sosyal adalet ve nükleer karşıtı",
+    "1980’lerde izleyiciler Berkeley’i düşünüp gülerdi",
+    "Sekiz senaryo; kritik olanlar: “banka veznedarı” ve “feminist banka veznedarı”",
+    "Feministe çok iyi, veznedara çok kötü uyuyor"
+   ]
+  },
+  {
+   "baslik": "Venn diyagramı: ayrıntı eklemek olasılığı ancak düşürür",
+   "metin": "Kritik soru şudur: Linda banka veznedarına mı, yoksa feminist harekette aktif bir banka veznedarına mı daha çok benziyor? Herkes onun “feminist veznedar” fikrine, veznedar stereotipinden daha iyi uyduğunu kabul eder; stereotipik veznedar feminist aktivist değildir ve bu ayrıntıyı eklemek daha tutarlı bir hikâye yaratır. Asıl püf, olasılık yargısında gelir, çünkü iki senaryo arasında mantıksal bir ilişki vardır. Venn diyagramlarıyla düşünün: feminist banka veznedarları kümesi tamamen banka veznedarları kümesinin içindedir; her feminist banka veznedarı bir banka veznedarıdır. Bu yüzden Linda’nın feminist veznedar olma olasılığı, veznedar olma olasılığından düşük olmak zorundadır. Olası bir olayı daha ayrıntılı tanımladığınızda olasılığını ancak düşürebilirsiniz. Problem böylece temsililik sezgisi ile olasılık mantığı arasında bir çatışma kurar.",
+   "noktalar": [
+    "Feminist veznedar, veznedar stereotipinden daha tutarlı bir hikâye",
+    "Feminist veznedarlar kümesi, veznedarlar kümesinin alt kümesidir",
+    "P(feminist veznedar) ≤ P(veznedar)",
+    "Ayrıntı eklemek olasılığı ancak düşürür",
+    "Temsililik ile mantık çatışması"
+   ]
+  },
+  {
+   "baslik": "Gri metal masa: temsililik mantığı yendi",
+   "metin": "İlk deney gruplar arası (between-subjects) tasarımdı: her katılımcı kritik maddelerden sadece birini içeren yedi sonuçluk bir liste gördü. Bazıları benzerliğe, bazıları olasılığa göre sıraladı; Tom W’de olduğu gibi iki sıralama aynıydı ve “feminist veznedar” ikisinde de “veznedar”dan yukarıdaydı. Sonra denek içi (within-subject) tasarıma geçtiler: “banka veznedarı” altıncı, “feminist banka veznedarı” son sırada olan listeyi kullandılar. Katılımcıların iki sonuç arasındaki ilişkiyi fark edip mantığa uygun sıralayacağından o kadar emindiler ki özel bir deney yapmaya bile gerek görmediler. Laboratuvarda başka bir deney yürüten asistan, katılımcılara ödeme almadan hemen önce, çıkış yaparken yeni Linda anketini doldurttu. Asistanın masasındaki tepside on kadar anket birikmişti ki Kahneman göz attı ve hepsinin “feminist veznedar”ı daha olası sıraladığını gördü. O kadar şaşırdı ki gri metal masanın rengine ve herkesin nerede durduğuna dair bir “flaş bellek” anısı hâlâ duruyor. Hemen Amos’u arayıp heyecanla haber verdi: mantığı temsililikle karşı karşıya getirmişlerdi ve temsililik kazanmıştı!",
+   "noktalar": [
+    "Gruplar arası: benzerlik sıralaması = olasılık sıralaması",
+    "Denek içi: veznedar 6., feminist veznedar 8. sırada",
+    "Özel deney gereksiz sanıldı; anket çıkışta dolduruldu",
+    "~10 anketin hepsi “feminist veznedar”ı daha olası buldu",
+    "Gri metal masa: flaş bellek anısı"
+   ]
+  },
+  {
+   "baslik": "%89, %85 ve “Ne olmuş yani?”",
+   "metin": "Bu kitabın diliyle bir Sistem 2 başarısızlığı gözlemlemişlerdi: iki sonuç aynı sıralamada olduğu için katılımcıların mantık kuralının ilgisini fark etme fırsatı vardı, ama bu fırsatı kullanmadılar. Deneyi genişlettiklerinde örneklemdeki lisans öğrencilerinin %89’unun olasılık mantığını ihlal ettiğini buldular. İstatistik bilgisi yüksek katılımcıların daha iyi yapacağından emin olarak anketi Stanford İşletme Yüksek Okulu karar bilimi doktora öğrencilerine uyguladılar; hepsi ileri düzey olasılık, istatistik ve karar teorisi dersleri almıştı. Yine şaşırdılar: bunların %85’i de “feminist veznedar”ı daha olası sıraladı. Sonradan “giderek çaresizleşen” diye tanımladıkları girişimlerle büyük gruplara sadece iki seçenekli yalın soruyu sordular: “Linda bir banka veznedarıdır” mı, “Linda bir banka veznedarıdır ve feminist harekette aktiftir” mi daha olası? Birkaç büyük üniversitede lisans öğrencilerinin yaklaşık %85-90’ı mantığa aykırı biçimde ikincisini seçti. Günahkârların utancı yok gibiydi: Kahneman büyük lisans sınıfına biraz öfkeyle “Temel bir mantık kuralını çiğnediğinizin farkında mısınız?” diye sorduğunda arka sıradan biri “Ne olmuş yani?” diye bağırdı; aynı hatayı yapan bir lisansüstü öğrenci de “Sadece fikrimi sorduğunuzu sandım” dedi.",
+   "noktalar": [
+    "Lisans öğrencilerinin %89’u mantığı ihlal etti",
+    "Stanford karar bilimi doktora öğrencilerinin %85’i de",
+    "İki seçenekli yalın sürümde %85-90 yanlış",
+    "“Ne olmuş yani?” ve “Sadece fikrimi sorduğunuzu sandım”",
+    "Fırsat vardı ama Sistem 2 kullanmadı"
+   ]
+  },
+  {
+   "baslik": "Birleşim yanılgısı (conjunction fallacy) ve Gould’un homunkulusu",
+   "metin": "“Yanılgı” (fallacy) kelimesi genel olarak insanların açıkça ilgili bir mantık kuralını uygulamadığı durumlar için kullanılır. Kahneman ve Amos birleşim yanılgısı kavramını tanıttı: doğrudan bir karşılaştırmada iki olayın birleşimini (burada veznedar ve feminist) olaylardan birinden (veznedar) daha olası yargılamak. Müller-Lyer illüzyonunda olduğu gibi yanılgı, ne olduğunu fark ettiğinizde bile çekiciliğini korur. Doğa bilimci Stephen Jay Gould, Linda problemiyle kendi mücadelesini anlatmıştır: doğru cevabı elbette biliyordu, ama yazdığına göre “kafamdaki küçük bir homunkulus zıplayıp bana bağırmaya devam ediyor: ‘Ama o sadece veznedar olamaz; betimlemeyi oku.’” Bu küçük homunkulus, elbette Gould’un ısrarla konuşan Sistem 1’idir; Gould bunu yazdığında iki sistem terminolojisi henüz yoktu.",
+   "noktalar": [
+    "Yanılgı: açıkça ilgili mantık kuralını uygulamamak",
+    "Birleşim yanılgısı: A ve B’yi tek başına A’dan olası bulmak",
+    "Müller-Lyer gibi: bilinse de çekiciliğini korur",
+    "Gould’un homunkulusu = Sistem 1’in ısrarlı sesi"
+   ]
+  },
+  {
+   "baslik": "%64’e karşı %15: açık karşılaştırma Sistem 2’yi uyandırır",
+   "metin": "Linda’nın kısa sürümünde doğru cevabın çoğunluk olduğu tek bir çalışma vardı: Stanford ve Berkeley’deki sosyal bilimler lisansüstü öğrencilerinin %64’ü “feminist veznedar”ı “veznedar”dan daha az olası doğru biçimde değerlendirdi. Sekiz sonuçlu orijinal sürümde benzer bir grubun yalnızca %15’i bu seçimi yapmıştı. Fark öğreticidir: uzun sürümde iki kritik sonucu araya giren bir madde (sigorta satıcısı) ayırıyordu ve okuyucular her sonucu karşılaştırmadan bağımsız değerlendirdi. Kısa sürüm ise açık bir karşılaştırma gerektiriyordu; bu Sistem 2’yi harekete geçirdi ve istatistik bilgisi yüksek öğrencilerin çoğunun yanılgıdan kaçınmasını sağladı. Ne yazık ki bu bilgili grubun yanlış seçen azımsanmayacak kısmının (%36) akıl yürütmesi incelenmedi. Tom W ve Linda problemlerindeki olasılık yargıları tam olarak temsililik (stereotipe benzerlik) yargılarına karşılık geliyordu. Temsililik, birlikte üretilmesi muhtemel yakın ilişkili temel değerlendirmeler kümesine aittir. En temsili sonuçlar kişilik betimlemesiyle birleşerek en tutarlı hikâyeleri üretir; en tutarlı hikâyeler en olası olanlar değildir ama akla yatkındır ve tutarlılık, akla yatkınlık ve olasılık kavramları dikkatsizler tarafından kolayca karıştırılır.",
+   "noktalar": [
+    "Kısa sürüm: Stanford/Berkeley sosyal bilim lisansüstü %64 doğru",
+    "Sekiz sonuçlu sürüm: benzer grupta sadece %15 doğru",
+    "Araya giren madde (sigorta satıcısı) karşılaştırmayı engelledi",
+    "Açık karşılaştırma Sistem 2’yi harekete geçirir",
+    "Tutarlılık, akla yatkınlık ve olasılık kolayca karıştırılır"
+   ]
+  },
+  {
+   "baslik": "Senaryo tuzağı: ayrıntı ikna eder ama gerçekleşme ihtimalini düşürür",
+   "metin": "Akla yatkınlığın eleştirisiz biçimde olasılık yerine konması, senaryolar tahmin aracı olarak kullanıldığında zararlı sonuçlar doğurur. İki senaryo farklı gruplara verildi ve olasılıklarını değerlendirmeleri istendi: “Gelecek yıl Kuzey Amerika’nın bir yerinde 1.000’den fazla kişinin boğulduğu büyük bir sel” ve “Gelecek yıl bir ara Kaliforniya’da, 1.000’den fazla kişinin boğulduğu bir sele yol açan deprem.” Kaliforniya depremi senaryosu daha akla yatkındır ama olasılığı kesinlikle daha düşüktür. Beklendiği gibi daha zengin, daha ayrıntılı senaryo mantığa aykırı biçimde daha olası bulundu. Bu, tahminciler ve müşterileri için bir tuzaktır: senaryolara ayrıntı eklemek onları daha ikna edici ama gerçekleşme açısından daha az olası yapar. Öte yandan “Mark’ın saçı var / Mark’ın sarı saçı var” ya da “Jane öğretmen / Jane öğretmen ve işe yürüyerek gidiyor” sorularının mantıksal yapısı Linda ile aynıdır ama yanılgı doğurmaz; çünkü ayrıntılı seçenek sadece daha ayrıntılıdır, daha akla yatkın ya da daha iyi bir hikâye değildir. Rakip bir sezgi yoksa mantık kazanır.",
+   "noktalar": [
+    "Kuzey Amerika seli vs Kaliforniya depremi kaynaklı sel (1.000+ boğulan)",
+    "Ayrıntılı senaryo daha olası bulundu (mantığa aykırı)",
+    "Ayrıntı: daha ikna edici, daha az olası",
+    "Mark’ın saçı / sarı saçı; Jane öğretmen / yürüyen öğretmen: yanılgı yok",
+    "Rakip sezgi yoksa mantık kazanır"
+   ]
+  },
+  {
+   "baslik": "Hsee’nin tabak takımları: az olan çoktur (less is more)",
+   "metin": "Chicago Üniversitesi’nden Christopher Hsee, katılımcılardan normalde 30-60 dolar arasında satılan tabak takımlarına bir mağazanın tasfiye satışında fiyat biçmelerini istedi. A takımı 40 parçaydı: 8 yemek tabağı, 8 çorba/salata kâsesi, 8 tatlı tabağı (hepsi sağlam), 8 fincan (2’si kırık) ve 8 fincan tabağı (7’si kırık). B takımı 24 parçaydı: 8 yemek tabağı, 8 kâse, 8 tatlı tabağı, hepsi sağlam. Bir grup iki takımı yan yana gördü (birlikte değerlendirme, joint evaluation; denek içi); diğer iki grup sadece birini gördü (tekil değerlendirme, single evaluation; gruplar arası). A takımı B’nin bütün parçalarını ve yedi sağlam parça daha içerdiği için daha değerli olmalıdır; nitekim birlikte değerlendirmede katılımcılar A’ya biraz daha fazla ödemeye razıydı: 32 dolara karşı 30 dolar. Tekil değerlendirmede sonuç tersine döndü: B, A’dan çok daha yüksek fiyatlandı: 33 dolara karşı 23 dolar. Sebebi şu: takımlar normlar ve prototiplerle temsil edilir; A’daki parçaların ortalama değeri çok daha düşüktür, çünkü kimse kırık tabağa para vermek istemez. Ortalama değerlendirmeye hâkim olursa B’nin daha değerli bulunması şaşırtıcı değildir. Hsee bu örüntüye “az olan çoktur” dedi: A’dan 16 parça (7’si sağlam) çıkarmak değerini artırır.",
+   "noktalar": [
+    "A: 40 parça (fincanların 2’si, fincan tabaklarının 7’si kırık); B: 24 sağlam parça",
+    "Birlikte değerlendirme: A 32$, B 30$ (mantıklı)",
+    "Tekil değerlendirme: B 33$, A 23$ (az olan çoktur)",
+    "Sistem 1 takımı ortalama/prototip ile temsil eder",
+    "A’dan 16 parça (7’si sağlam) çıkarmak değeri artırır"
+   ]
+  },
+  {
+   "baslik": "Beyzbol kartları, toplamsal değişkenler ve Linda ile ortak yapı",
+   "metin": "Hsee’nin bulgusunu deneysel ekonomist John List gerçek bir beyzbol kartı piyasasında tekrarladı. On yüksek değerli karttan oluşan setleri ve bunlara üç mütevazı değerli kart eklenmiş özdeş setleri açık artırmaya çıkardı. Tabak deneyindeki gibi büyük setler birlikte değerlendirmede daha değerli, tekil değerlendirmede daha değersiz bulundu. Ekonomi teorisi açısından bu rahatsız edicidir: bir tabak takımının ya da kart koleksiyonunun ekonomik değeri toplam benzeri (sum-like) bir değişkendir; sete pozitif değerli bir parça eklemek değeri ancak artırabilir. Linda problemi ile tabak problemi tamamen aynı yapıdadır; olasılık da ekonomik değer gibi toplam benzeri bir değişkendir: P(Linda veznedar) = P(Linda feminist veznedar) + P(Linda feminist olmayan veznedar). Tekil değerlendirmelerde Linda probleminin de “az olan çoktur” örüntüsü üretmesinin sebebi budur: Sistem 1 toplamak yerine ortalama alır; feminist olmayan veznedarlar kümeden çıkarılınca öznel olasılık artar. Ama değişkenin toplam benzeri doğası olasılıkta paraya göre daha az belirgindir. Bu yüzden birlikte değerlendirme hatayı Hsee’nin deneyinde ortadan kaldırır, Linda deneyinde kaldırmaz.",
+   "noktalar": [
+    "John List: 10 değerli kart vs +3 mütevazı kart; aynı tersine dönüş",
+    "Değer toplam benzeri bir değişkendir; olasılık da öyle",
+    "P(veznedar) = P(feminist veznedar) + P(feminist olmayan veznedar)",
+    "Sistem 1 toplamak yerine ortalama alır",
+    "Birlikte değerlendirme tabakta hatayı giderir, Linda’da gidermez"
+   ]
+  },
+  {
+   "baslik": "Borg ve Wimbledon; yeşil-kırmızı zar",
+   "metin": "Birlikte değerlendirmeye rağmen ayakta kalan tek birleşim hatası Linda değildi. Bir çalışmada katılımcılardan bir sonraki Wimbledon turnuvası için dört olası sonucu en olasıdan en az olasıya sıralamaları istendi; çalışma yapıldığında dönemin hâkim tenisçisi Björn Borg’du. Seçenekler: A) Borg maçı kazanacak. B) Borg ilk seti kaybedecek. C) Borg ilk seti kaybedip maçı kazanacak. D) Borg ilk seti kazanıp maçı kaybedecek. Kritik maddeler B ve C’dir; B daha kapsayıcı olaydır ve olasılığı, kapsadığı bir olayınkinden yüksek olmalıdır. Mantığa aykırı ama temsililiğe ve akla yatkınlığa uygun biçimde katılımcıların %72’si B’ye C’den düşük olasılık verdi. Yanılgının “olasılık” kelimesinin yanlış anlaşılmasından kaynaklandığı itirazına karşı, olayların kelimelerle anlatılmadığı ve “olasılık” teriminin hiç geçmediği bir problem kurdular: dört yüzü yeşil, iki yüzü kırmızı olan normal bir zar 20 kez atılacak. Katılımcılar üç yeşil (Y) / kırmızı (K) dizisinden birini seçecek, seçtikleri dizi çıkarsa (varsayımsal olarak) 25 dolar kazanacaklardı: KYKKK, YKYKKK, YKKKKK. Zarda yeşil yüz kırmızının iki katı olduğu için ilk dizi pek temsili değildir (Linda’nın veznedar olması gibi). İkinci dizi altı atış içerir ve iki Y ile zara daha iyi uyar; ama ilk dizinin başına bir Y eklenerek kurulmuştur, bu yüzden ancak daha az olası olabilir (feminist veznedarın sözsüz karşılığı). Katılımcıların neredeyse üçte ikisi ikinci diziye oynamayı tercih etti. Ancak iki seçeneğin gerekçeleri sunulduğunda büyük çoğunluk doğru gerekçeyi (ilk diziyi destekleyeni) daha ikna edici buldu.",
+   "noktalar": [
+    "Borg: B (ilk seti kaybeder) C’yi (ilk seti kaybedip kazanır) kapsar",
+    "%72, B’ye C’den düşük olasılık verdi",
+    "Zar: 4 yeşil, 2 kırmızı yüz; 20 atış; 25$ ödül",
+    "YKYKKK = KYKKK’nın başına Y eklenmiş hâli; daha az olası",
+    "~2/3 ikinci diziyi seçti; gerekçeler görülünce çoğunluk doğruyu buldu"
+   ]
+  },
+  {
+   "baslik": "Atılım: “Yüzde kaç?” yerine “100 kişiden kaçı?”",
+   "metin": "Sonraki problem bir atılımdı, çünkü sonunda birleşim yanılgısının çok azaldığı bir koşul buldular. İki grup aynı problemin biraz farklı iki sürümünü gördü: Britanya Kolumbiyası’nda her yaştan ve meslekten yetişkin erkeklerden oluşan bir örneklemde sağlık araştırması yapıldı. Soldaki sürüm “Araştırmaya katılan erkeklerin yüzde kaçı bir ya da daha fazla kalp krizi geçirmiştir?” ve “yüzde kaçı hem 55 yaşın üzerindedir hem de kalp krizi geçirmiştir?” diye sordu. Sağdaki sürüm aynı şeyi “100 katılımcının kaçı…?” diye sordu. Hata oranı soldaki sürümü görenlerde %65, sağdakini görenlerde sadece %25’ti. Olası açıklama: 100 kişiye atıf zihinde mekânsal bir temsil canlandırır. Bir odadaki kalabalığa “Adı A’dan L’ye kadar harflerle başlayanlar ön sol köşeye toplansın” dendiğini, sonra daha da gruplara ayrıldıklarını düşünün; kapsama ilişkisi artık açıktır, adı C ile başlayanlar ön sol köşedeki kalabalığın alt kümesidir. Sağlık sorusunda kalp krizi geçirenler odanın bir köşesine toplanır ve bazıları 55 yaşından gençtir. Herkes bu canlı imgeyi paylaşmayabilir, ama sonraki pek çok deney “sıklık temsili” (frequency representation) denen bu biçimin bir grubun diğerinin tamamen içinde olduğunu görmeyi kolaylaştırdığını gösterdi. “Kaç kişi?” diye sorulan soru bireyleri düşündürür, “yüzde kaç?” diye sorulan aynı soru düşündürmez.",
+   "noktalar": [
+    "Sağlık araştırması: Britanya Kolumbiyası’ndaki yetişkin erkekler",
+    "“Yüzde kaç?” sürümü: %65 hata",
+    "“100 katılımcının kaçı?” sürümü: %25 hata",
+    "Sıklık temsili kapsama ilişkisini görünür kılar (oda köşesi imgesi)",
+    "“Kaç kişi?” bireyleri düşündürür"
+   ]
+  },
+  {
+   "baslik": "Tembel Sistem 2, tartışmanın normları ve “Az çoktur üzerine konuşurken”",
+   "metin": "Bu çalışmalardan çıkan bir sonuç, Sistem 2’nin pek de uyanık olmadığıdır. Katılımcılar Venn diyagramlarının mantığını “biliyordu” ama bütün bilgi önlerindeyken bile güvenilir biçimde uygulamadılar. Tabak deneyinde ve “kaç kişi?” biçiminde saçmalık kolayca fark edildi, ama orijinal Linda probleminde binlerce kişi fark etmedi; birleşim akla yatkın göründü ve Sistem 2’nin onayı için bu yetti. Yazara göre bir sonraki tatilleri buna bağlı olsaydı, sınırsız süre verilseydi ve emin olana kadar cevap vermemeleri söylenseydi çoğu katılımcı yanılgıdan kaçınırdı; ama öyle değildi, kısa sürede “sadece fikirleri soruluyormuş” gibi cevapladılar. Tabak ve Linda aynı yapıda ama farklı sonuç verir: tabakta gruplar arası koşulda sezgi, birlikte değerlendirmede mantık hâkimdir; Linda’da sezgi çoğu zaman birlikte değerlendirmede bile mantığı yener. Kahneman ve Amos bu bariz mantık ihlallerinin şüphecileri ikna edeceğini sandılar; yanıldılar. Linda problemi eleştirmenler için bir mıknatıs oldu; bazıları “olasılık” kelimesinin “akla yatkınlık” gibi anlaşılmasının makul olduğunu öne sürdü ve tek bir yanılsama zayıflatılabiliyorsa diğerlerinin de zayıflatılabileceği iddia edildi. Gruplar arası deneylerden gelen kanıtlar çürütülmedi, sadece ele alınmadı. Sonuç: çalışmalarının halk arasında görünürlüğü arttı, alandaki akademisyenler gözünde güvenilirliklerinde ise küçük bir çentik oluştu. Yazar mahkemeleri örnek veriyor: avukatlar bir davayı yıkmak için en güçlü argümanlara şüphe düşürür, bir tanığı itibarsızlaştırmak için ifadenin en zayıf kısmına odaklanır; siyasette de zayıf noktaya odaklanmak normaldir. Bilimsel tartışmada uygun bulmasa da bunu hayatın bir gerçeği olarak kabul etmiş. Israrlı Linda eleştirmeni Ralph Hertwig’e neden sadece birleşim yanılgısına odaklandıklarını sorduğunda Hertwig gülümseyip “Daha ilginçti” demiş. Bölüm sonu cümleleri: çok karmaşık bir senaryo kurup ona “yüksek olasılıklı” dediler, oysa sadece akla yatkın bir hikâye; pahalı ürüne ucuz bir hediye ekleyip bütün teklifi daha az çekici yaptılar, az olan çoktur; doğrudan karşılaştırma çoğu durumda insanları daha dikkatli ve mantıklı yapar, ama her zaman değil.",
+   "noktalar": [
+    "Sistem 2 pek uyanık değil; akla yatkınlık onayı için yeter",
+    "Tabakta birlikte değerlendirme mantığı getirir; Linda’da çoğu zaman getirmez",
+    "Linda eleştirmenler için mıknatıs oldu; gruplar arası kanıtlar ele alınmadı",
+    "Hertwig: “Daha ilginçti”",
+    "“Karmaşık senaryo olası değil, sadece akla yatkın”",
+    "“Pahalı ürüne ucuz hediye eklemek teklifi zayıflattı”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir yatırım tezinde her yeni “ve” adımını gördüğünde (şu olacak VE şu olacak VE şu olacak) toplam olasılığın düştüğünü hatırla; adımların olasılıklarını çarp.",
+  "Danışmanın ya da analistin sunduğu çok ayrıntılı, tutarlı senaryoya “ikna edici mi?” değil “olası mı?” sorusuyla bak.",
+  "Olasılıkları yüzde yerine “100 kişiden/vakadan kaçı?” diye düşün; kapsama ilişkilerini görmek kolaylaşır.",
+  "Bir paketi satarken iyi ürüne düşük kaliteli bir “hediye” eklemek, tekil değerlendirmede bütün teklifin değerini düşürebilir.",
+  "Tek başına sunulacak bir ürün veya özgeçmişte zayıf maddeleri çıkar; ortalama izlenimi düşürürler (az olan çoktur).",
+  "Seçenekleri yan yana karşılaştırmak genellikle daha mantıklı karar verdirir; önemli kararlarda alternatifleri tek tek değil birlikte değerlendir.",
+  "Ama yan yana karşılaştırmanın da yetmediği durumlar olduğunu bil; akla yatkın hikâye mantığı yine yenebilir.",
+  "Kafandaki “ama hikâyeye çok uyuyor” sesini Gould’un homunkulusu olarak tanı ve küme mantığını kontrol et.",
+  "Bir şirket hakkında “önce şu olur, sonra bu olur, sonunda hisse ikiye katlanır” anlatısı ne kadar ayrıntılıysa o kadar temkinli ol.",
+  "Önemli bir olasılık kararında yavaşla ve kendine “bu bir alt küme mi?” diye sor; Sistem 2 tembeldir, onu bilinçli çağır.",
+  "Bir tartışmada karşı taraf sadece en zayıf örneğine saldırıyorsa, bunun bütün kanıtı çürütmediğini hatırla.",
+  "Senaryo planlamasında daha az ayrıntılı, daha geniş kategorileri de ayrıca değerlendir; geniş olay her zaman daha olasıdır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir strateji danışmanı “Gelecek yıl faizler düşecek, bunun üzerine konut talebi patlayacak ve inşaat hisseleri iki katına çıkacak” senaryosunu çok ikna edici bir sunumla anlatıyor ve buna “yüksek olasılıklı” diyor.",
+   "soru": "Bölümün bakış açısına göre en doğru değerlendirme hangisi?",
+   "secenekler": [
+    "Ayrıntı arttıkça senaryo daha olası ve güvenilir hâle gelir",
+    "Her halka olasılığı düşürür; senaryo akla yatkın ama olası değil",
+    "Sunum ikna ediciyse olasılık da kesinlikle yüksektir",
+    "Senaryodaki adımların sırası olasılığı hiç etkilemez, hepsi eşittir"
+   ],
+   "aciklama": "Ayrıntı eklemek senaryoyu daha ikna edici ama daha az olası yapar. Bölüm sonundaki cümle: Çok karmaşık bir senaryo kurup ona yüksek olasılıklı dediler; değil, sadece akla yatkın bir hikâye."
+  },
+  {
+   "durum": "Bir e-ticaret şirketi 2.000 TL’lik kaliteli bir kahve makinesine, kampanya olarak ucuz plastik bir kupa seti ekleyerek satıyor. Satışlar beklenmedik biçimde düşüyor.",
+   "soru": "Bölümdeki hangi kavram bu sonucu açıklar?",
+   "secenekler": [
+    "Az olan çoktur: ucuz ek, ortalama izlenimi düşürür",
+    "Çapalama: kupa seti, ürünün fiyat algısını aşağı çapalar",
+    "Kullanılabilirlik: kupa seti akla kolay gelir",
+    "Ortalamaya gerileme: satışlar zaten düşecekti"
+   ],
+   "aciklama": "Bölüm sonundaki cümle: Pahalı ürüne ucuz bir hediye ekleyip bütün teklifi daha az çekici yaptılar. Tekil değerlendirmede Sistem 1 toplamak yerine ortalama alır."
+  },
+  {
+   "durum": "Bir arkadaşın, futbolda favori takım hakkında “Maçı kazanır” ile “İlk yarıyı geride kapatıp maçı kazanır” seçeneklerinden ikincisinin daha olası olduğunu söylüyor, çünkü “bu takımın karakteri bu.”",
+   "soru": "Bu düşünce bölümdeki hangi örnekle aynı yapıdadır?",
+   "secenekler": [
+    "Borg’un ilk seti kaybedip maçı kazanması",
+    "Hsee’nin tekil değerlendirmedeki tabak takımları",
+    "Kaliforniya depremi ve sel senaryosu",
+    "Gandhi’nin ölüm yaşı ve çapalama"
+   ],
+   "aciklama": "Wimbledon örneğinde %72, “ilk seti kaybeder” olayına “ilk seti kaybedip maçı kazanır” olayından daha düşük olasılık verdi. İkinci olay birinciyi kapsamak bir yana, onun alt kümesidir; daha olası olamaz."
+  },
+  {
+   "durum": "Bir sigorta şirketi müşterilere iki farklı broşür test ediyor: biri “poliçe sahiplerinin %8’i yılda en az bir hasar bildirir” diyor, diğeri “her 100 poliçe sahibinden 8’i yılda en az bir hasar bildirir.”",
+   "soru": "Bölümdeki bulgulara göre hangi biçim kapsama ilişkilerini anlamayı kolaylaştırır?",
+   "secenekler": [
+    "Yüzde biçimi, çünkü daha bilimsel görünür",
+    "İkisi tamamen eşdeğerdir, algı farkı yoktur",
+    "Sıklık biçimi; “100 kişiden 8’i” bireyleri düşündürür",
+    "Yüzde biçimi, çünkü hem daha kısa hem de daha akılda kalıcıdır"
+   ],
+   "aciklama": "Sağlık araştırması deneyinde “yüzde kaç?” sürümünde hata %65, “100 katılımcıdan kaçı?” sürümünde %25’ti. Sıklık temsili bireyleri ve alt grupları görünür kılar."
+  },
+  {
+   "durum": "Bir işe alım uzmanı adaya dair betimlemeyi okuyor: “Detaycı, sayılarla arası iyi, düzenli.” Sonra adayın “muhasebeci” olma ihtimalini “muhasebeci ve hafta sonları satranç kulübünde gönüllü” olma ihtimalinden düşük buluyor.",
+   "soru": "Uzmanın hatası nedir?",
+   "secenekler": [
+    "Taban oranını fazla önemsemek",
+    "Çapalamaya karşı fazla direnmek",
+    "Birleşim yanılgısı yapmak",
+    "Örneklem büyüklüğünü abartmak"
+   ],
+   "aciklama": "İki özelliğin birleşimini tek bir özellikten daha olası bulmak birleşim yanılgısıdır; her “muhasebeci ve satranç gönüllüsü” zaten muhasebecidir."
+  },
+  {
+   "durum": "Özgeçmişini güncelleyen bir arkadaşın, iki prestijli iş deneyiminin altına lisede yaptığı kısa süreli, ilgisiz üç işi de eklemek istiyor: “Ne kadar çok o kadar iyi.”",
+   "soru": "Hsee’nin bulgusuna göre özgeçmiş tek başına değerlendirildiğinde ne olabilir?",
+   "secenekler": [
+    "Toplam deneyim arttığı için kesinlikle daha güçlü görünür",
+    "Zayıf maddeler ortalama izlenimi düşürüp değeri azaltabilir",
+    "Okuyan kişi sadece en iyi maddeye bakıp diğerlerini atlar",
+    "Ek maddelerin hiçbir etkisi olmaz, sonuç her durumda aynı kalır"
+   ],
+   "aciklama": "Tekil değerlendirmede Sistem 1 setleri ortalama ve prototiple temsil eder; kırık tabaklar gibi zayıf parçalar bütünün değerini düşürür (az olan çoktur)."
+  },
+  {
+   "durum": "Bir yatırım komitesinde iki fon yöneticisinin performansı ayrı toplantılarda değil, aynı tabloda yan yana sunuluyor.",
+   "soru": "Bölüme göre bu düzenleme hakkında en doğru ifade hangisi?",
+   "secenekler": [
+    "Yan yana görmek mantıklı kararı her zaman ve kesinlikle garanti eder",
+    "Yan yana görmenin karar kalitesine hiçbir etkisi yoktur",
+    "Doğrudan karşılaştırma genellikle yardımcı olur ama her zaman değil",
+    "Ayrı ayrı sunmak her zaman daha mantıklı kararlar verdirir"
+   ],
+   "aciklama": "Bölüm sonu cümlesi: Çoğu durumda doğrudan karşılaştırma insanları daha dikkatli ve mantıklı yapar, ama her zaman değil; bazen doğru cevap gözünüzün önündeyken bile sezgi mantığı yener."
+  },
+  {
+   "durum": "Bir arkadaşın Linda problemini çözdükten sonra doğru cevabı öğreniyor ama “Yine de içimden bir ses ‘sadece veznedar olamaz’ diyor” diye itiraf ediyor.",
+   "soru": "Bölüme göre bu durum neyi gösterir?",
+   "secenekler": [
+    "Arkadaşının mantık kurallarını anlamadığını",
+    "Sezginin bu tür problemlerde daha güvenilir olduğunu",
+    "Linda probleminin gerçekte yanlış kurulduğunu",
+    "Yanılgının, bilinse bile çekiciliğini koruduğunu"
+   ],
+   "aciklama": "Müller-Lyer illüzyonu gibi birleşim yanılgısı da fark edildiğinde bile çekiciliğini korur. Gould’un “homunkulusu” bunu anlatır; o ses Sistem 1’dir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaptaki tanıma göre birleşim yanılgısı nedir?",
+   "secenekler": [
+    "Doğrudan karşılaştırmada A ve B’yi tek başına A’dan olası bulmak",
+    "Bir olayı kendisine çok benzeyen başka bir olayla sürekli karıştırmak",
+    "Küçük örneklemden büyük bir kitle hakkında genelleme yapmak",
+    "Bir olayın olasılığını ilk duyulan sayıya göre belirlemek"
+   ],
+   "aciklama": "Birleşim yanılgısı, doğrudan bir karşılaştırmada iki olayın birleşimini olaylardan birinden daha olası yargılamaktır."
+  },
+  {
+   "soru": "1980’lerde Linda betimlemesini duyan izleyiciler neden gülerdi?",
+   "secenekler": [
+    "Linda’nın banka veznedarı olmasını komik buldukları için",
+    "Betimleme çok uzun ve ayrıntılı olduğu için",
+    "Linda’nın Berkeley’de okuduğunu hemen çıkardıkları için",
+    "Kahneman betimlemeyi espriyle anlattığı için"
+   ],
+   "aciklama": "Berkeley o dönem radikal, politik öğrencileriyle ünlüydü; izleyiciler Linda’nın orada okuduğunu hemen anlıyordu."
+  },
+  {
+   "soru": "Linda listesinde “banka veznedarı” ve “feminist banka veznedarı” hangi sıralardaydı?",
+   "secenekler": [
+    "İlk iki sırada",
+    "Ortada, 4. ve 5. sırada",
+    "3. ve 5. sırada",
+    "6. ve son (8.) sırada"
+   ],
+   "aciklama": "Denek içi sürümde “banka veznedarı” altıncı, “feminist banka veznedarı” son maddeydi."
+  },
+  {
+   "soru": "Genişletilmiş deneyde lisans öğrencilerinin yüzde kaçı olasılık mantığını ihlal etti?",
+   "secenekler": [
+    "%64",
+    "%72",
+    "%85",
+    "%89"
+   ],
+   "aciklama": "Lisans öğrencilerinin %89’u ihlal etti; Stanford karar bilimi doktora öğrencilerinde oran %85’ti."
+  },
+  {
+   "soru": "Stanford İşletme Yüksek Okulu karar bilimi doktora öğrencilerinde sonuç ne oldu?",
+   "secenekler": [
+    "%85’i “feminist veznedar”ı daha olası sıraladı",
+    "Neredeyse tamamı mantığa uygun doğru cevap verdi",
+    "Yarısı doğru, yarısı yanlış cevap verdi",
+    "Soruyu anlamsız bulup cevaplamadılar"
+   ],
+   "aciklama": "İleri düzey olasılık ve istatistik dersleri almış olmalarına rağmen %85’i yanılgıya düştü."
+  },
+  {
+   "soru": "Kahneman’ın “Temel bir mantık kuralını çiğnediğinizin farkında mısınız?” sorusuna arka sıradan gelen cevap neydi?",
+   "secenekler": [
+    "“Soruyu yanlış anladık.”",
+    "“Betimleme yanıltıcıydı.”",
+    "“Bu bir hileydi.”",
+    "“Ne olmuş yani?”"
+   ],
+   "aciklama": "Arka sıradan biri “Ne olmuş yani?” diye bağırdı; bir lisansüstü öğrenci ise “Sadece fikrimi sorduğunuzu sandım” dedi."
+  },
+  {
+   "soru": "Stephen Jay Gould’un “homunkulusu” kitabın diliyle neyi temsil eder?",
+   "secenekler": [
+    "Sistem 2’nin dikkatli denetimini",
+    "Sistem 1’in ısrarlı sezgisini",
+    "Bilinçaltındaki bastırılmış anıları",
+    "İstatistik eğitiminin etkisini"
+   ],
+   "aciklama": "“Ama o sadece veznedar olamaz; betimlemeyi oku” diye bağıran homunkulus Gould’un Sistem 1’idir."
+  },
+  {
+   "soru": "Kısa (iki seçenekli) sürümde doğru cevabın çoğunluk olduğu tek çalışmada oran neydi?",
+   "secenekler": [
+    "%15",
+    "%36",
+    "%64",
+    "%85"
+   ],
+   "aciklama": "Stanford ve Berkeley’deki sosyal bilimler lisansüstü öğrencilerinin %64’ü doğru cevap verdi; sekiz sonuçlu sürümde benzer grupta oran %15’ti."
+  },
+  {
+   "soru": "Uzun (sekiz seçenekli) sürümde doğru oranın düşük olmasının sebebi neydi?",
+   "secenekler": [
+    "Araya giren madde yüzünden sonuçların ayrı ayrı yargılanması",
+    "Katılımcılara daha az süre verilmesi",
+    "Betimlemenin daha uzun ve ayrıntılı yazılması",
+    "Bu gruptaki katılımcıların istatistik bilgisinin çok daha az olması"
+   ],
+   "aciklama": "Araya giren “sigorta satıcısı” maddesi iki kritik sonucu ayırdı; okuyucular karşılaştırmadan bağımsız değerlendirdi. Kısa sürüm açık karşılaştırmayla Sistem 2’yi harekete geçirdi."
+  },
+  {
+   "soru": "“Kuzey Amerika’da büyük sel” ve “Kaliforniya depreminin yol açtığı sel” senaryolarında ne oldu?",
+   "secenekler": [
+    "Kuzey Amerika seli doğru biçimde daha olası bulundu",
+    "İki senaryo neredeyse tamamen eşit olasılıkta değerlendirildi",
+    "Daha ayrıntılı Kaliforniya senaryosu daha olası bulundu",
+    "Katılımcılar iki senaryoyu da imkânsız buldu"
+   ],
+   "aciklama": "Daha zengin, ayrıntılı senaryo mantığa aykırı biçimde daha yüksek olasılık aldı; ayrıntı ikna eder ama olasılığı düşürür."
+  },
+  {
+   "soru": "“Mark’ın saçı var / Mark’ın sarı saçı var” sorusu neden yanılgı doğurmaz?",
+   "secenekler": [
+    "Çünkü mantıksal yapısı Linda probleminin yapısından tamamen farklıdır",
+    "Çünkü katılımcılar sarı saçı nadir bulur",
+    "Çünkü ayrıntılı seçenek daha akla yatkın bir hikâye değildir",
+    "Çünkü soru yalnızca uzmanlara sorulmuştur"
+   ],
+   "aciklama": "Mantıksal yapı aynıdır; ama ayrıntılı seçenek sadece daha ayrıntılıdır, daha tutarlı ya da daha iyi bir hikâye değildir. Rakip sezgi yoksa mantık kazanır."
+  },
+  {
+   "soru": "Hsee’nin deneyinde tekil değerlendirmede takımlar kaça fiyatlandı?",
+   "secenekler": [
+    "A 32$, B 30$",
+    "İkisi de 30$ civarı",
+    "A 40$, B 24$",
+    "B 33$, A 23$"
+   ],
+   "aciklama": "Tekil değerlendirmede B (24 sağlam parça) 33$, A (40 parça, bazıları kırık) 23$ fiyatlandı; birlikte değerlendirmede A 32$, B 30$’dı."
+  },
+  {
+   "soru": "Tabak takımı A’da kaç fincan tabağı kırıktı?",
+   "secenekler": [
+    "2 tanesi",
+    "5 tanesi",
+    "7 tanesi",
+    "8’inin hepsi"
+   ],
+   "aciklama": "A takımında 8 fincanın 2’si, 8 fincan tabağının 7’si kırıktı."
+  },
+  {
+   "soru": "Hsee’nin “az olan çoktur” örüntüsünün sebebi nedir?",
+   "secenekler": [
+    "Sistem 1’in takımları ortalama ve prototiple temsil etmesi",
+    "Katılımcıların parça sayısını yanlış saymaları",
+    "Kırık parçaların tamir masrafının hesaplanması",
+    "Katılımcıların mağazanın tasfiye satışına güvensizlik duyması"
+   ],
+   "aciklama": "Takımlar normlar ve prototiplerle temsil edilir; kırık parçalar ortalama değeri düşürür. Ortalama hâkim olunca küçük set daha değerli görünür."
+  },
+  {
+   "soru": "John List’in beyzbol kartı açık artırmasında büyük setler tekil değerlendirmede nasıl değerlendirildi?",
+   "secenekler": [
+    "Küçük setlerden daha değerli",
+    "Küçük setlerden daha değersiz",
+    "Küçük setlerle tam olarak eşit",
+    "Hiç teklif almadı"
+   ],
+   "aciklama": "Tabak deneyindeki gibi: birlikte değerlendirmede büyük setler daha değerli, tekil değerlendirmede daha değersiz bulundu."
+  },
+  {
+   "soru": "Kitaba göre olasılık ve ekonomik değer hangi ortak özelliğe sahiptir?",
+   "secenekler": [
+    "İkisi de ortalama benzeri değişkendir",
+    "İkisi de yalnızca sezgiyle ölçülür",
+    "İkisi de toplam benzeri değişkendir",
+    "İkisi de çapalamadan etkilenmez"
+   ],
+   "aciklama": "P(veznedar) = P(feminist veznedar) + P(feminist olmayan veznedar). Sistem 1 ise toplamak yerine ortalama alır."
+  },
+  {
+   "soru": "Birlikte değerlendirme hangi deneyde hatayı ortadan kaldırdı?",
+   "secenekler": [
+    "Linda (veznedar) deneyinde",
+    "Yeşil-kırmızı zar deneyinde",
+    "Borg (Wimbledon) deneyinde",
+    "Hsee’nin tabak deneyinde"
+   ],
+   "aciklama": "Değişkenin toplam benzeri doğası parada daha belirgindir; bu yüzden birlikte değerlendirme tabakta hatayı giderir, Linda’da gidermez."
+  },
+  {
+   "soru": "Borg çalışmasında katılımcıların yüzde kaçı “ilk seti kaybeder” olayına “ilk seti kaybedip maçı kazanır” olayından düşük olasılık verdi?",
+   "secenekler": [
+    "%25",
+    "%64",
+    "%72",
+    "%89"
+   ],
+   "aciklama": "%72 mantığa aykırı biçimde daha kapsayıcı olan B’ye C’den düşük olasılık verdi."
+  },
+  {
+   "soru": "Zar deneyinde zarın özellikleri neydi?",
+   "secenekler": [
+    "4 yeşil, 2 kırmızı yüz; 20 atış",
+    "3 yeşil, 3 kırmızı yüz; 10 atış",
+    "2 yeşil, 4 kırmızı yüz; 20 atış",
+    "5 yeşil, 1 kırmızı yüz; 100 atış"
+   ],
+   "aciklama": "Dört yüzü yeşil, iki yüzü kırmızı normal bir zar 20 kez atılacaktı; doğru diziyi seçene 25$ (varsayımsal) ödül vardı."
+  },
+  {
+   "soru": "Zar deneyinde katılımcıların neredeyse üçte ikisi hangi diziye oynamayı tercih etti?",
+   "secenekler": [
+    "KYKKK",
+    "YKYKKK",
+    "YKKKKK",
+    "Hiçbirine"
+   ],
+   "aciklama": "YKYKKK zara daha iyi uyduğu için (iki Y) tercih edildi; oysa KYKKK’nın başına Y eklenerek kurulduğu için daha az olasıdır."
+  },
+  {
+   "soru": "Sağlık araştırması probleminde “yüzde kaç?” ve “100 katılımcının kaçı?” sürümlerinde hata oranları neydi?",
+   "secenekler": [
+    "%85 ve %64",
+    "%25 ve %65",
+    "İkisinde de %50",
+    "%65 ve %25"
+   ],
+   "aciklama": "Yüzde soran sürümde hata %65, sıklık soran sürümde %25’ti."
+  },
+  {
+   "soru": "Ralph Hertwig, eleştirmenlerin neden sadece birleşim yanılgısına odaklandığını nasıl açıkladı?",
+   "secenekler": [
+    "“Daha ilginçti.”",
+    "“Kanıtı en zayıf olan oydu.”",
+    "“Diğer bulguları bilmiyorduk.”",
+    "“Sizin önerinizdi.”"
+   ],
+   "aciklama": "Hertwig gülümseyip “Daha ilginçti” dedi ve Linda probleminin o kadar ilgi çektiğini, şikâyete hakları olmadığını ekledi."
+  },
+  {
+   "soru": "Yazara göre Linda tartışmasının net etkisi ne oldu?",
+   "secenekler": [
+    "Akademideki güvenilirlikleri büyük ölçüde ve kalıcı olarak arttı",
+    "Halkta görünürlük arttı, akademide güven biraz azaldı",
+    "Heuristik yaklaşım alanda tamamen terk edilip unutuldu",
+    "Gruplar arası deneyler kesin olarak çürütüldü"
+   ],
+   "aciklama": "Çalışmalarının halk arasında görünürlüğü arttı; alandaki akademisyenler gözünde ise güvenilirliklerinde küçük bir çentik oluştu."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Linda’nın betimlemesi",
+   "arka": "31 yaşında, bekâr, açık sözlü, çok zeki; felsefe okumuş; ayrımcılık ve sosyal adaletle ilgilenmiş, nükleer karşıtı gösterilere katılmış."
+  },
+  {
+   "on": "Venn mantığı",
+   "arka": "Feminist veznedarlar ⊂ veznedarlar. P(feminist veznedar) ≤ P(veznedar). Ayrıntı olasılığı ancak düşürür."
+  },
+  {
+   "on": "Birleşim yanılgısı (conjunction fallacy)",
+   "arka": "Doğrudan karşılaştırmada iki olayın birleşimini tek bir olaydan daha olası bulmak."
+  },
+  {
+   "on": "Gri metal masa",
+   "arka": "Çıkışta doldurulan ~10 anketin hepsi “feminist veznedar”ı daha olası buldu: “Temsililik mantığı yendi!”"
+  },
+  {
+   "on": "%89 ve %85",
+   "arka": "Lisans öğrencilerinin %89’u, Stanford karar bilimi doktora öğrencilerinin %85’i mantığı ihlal etti."
+  },
+  {
+   "on": "Yalın iki seçenekli sürüm",
+   "arka": "Birkaç büyük üniversitede lisans öğrencilerinin ~%85-90’ı yine yanlış seçti."
+  },
+  {
+   "on": "“Ne olmuş yani?”",
+   "arka": "Kahneman’ın sitemine arka sıradan gelen cevap; bir başkası: “Sadece fikrimi sorduğunuzu sandım.”"
+  },
+  {
+   "on": "Gould’un homunkulusu",
+   "arka": "“Ama o sadece veznedar olamaz; betimlemeyi oku!” Bilinse de çekiciliğini koruyan Sistem 1 sesi."
+  },
+  {
+   "on": "%64 vs %15",
+   "arka": "Kısa sürümde Stanford/Berkeley sosyal bilim lisansüstü öğrencilerinin %64’ü doğru; sekiz maddeli sürümde %15."
+  },
+  {
+   "on": "Neden kısa sürüm daha iyi?",
+   "arka": "Açık karşılaştırma Sistem 2’yi harekete geçirir; uzun sürümde araya giren madde (sigorta satıcısı) karşılaştırmayı engeller."
+  },
+  {
+   "on": "Tutarlılık ≠ olasılık",
+   "arka": "En tutarlı hikâyeler akla yatkındır ama en olası değildir; dikkatsizler kavramları karıştırır."
+  },
+  {
+   "on": "Sel senaryoları",
+   "arka": "Kaliforniya depremi kaynaklı sel, Kuzey Amerika’da selden daha olası bulundu; ayrıntı ikna eder ama olasılığı düşürür."
+  },
+  {
+   "on": "Mark ve Jane",
+   "arka": "“Saçı var / sarı saçı var”, “öğretmen / yürüyen öğretmen”: aynı yapı ama yanılgı yok; rakip sezgi yoksa mantık kazanır."
+  },
+  {
+   "on": "Hsee’nin tabakları",
+   "arka": "Birlikte: A 32$, B 30$. Tekil: B 33$, A 23$. A’dan 16 parça (7’si sağlam) çıkarmak değeri artırır."
+  },
+  {
+   "on": "Birlikte vs tekil değerlendirme",
+   "arka": "Joint (denek içi): seçenekler yan yana. Single (gruplar arası): her kişi tek seçenek görür."
+  },
+  {
+   "on": "John List",
+   "arka": "10 değerli kart vs +3 mütevazı kart: birlikte değerlendirmede büyük set daha değerli, tekilde daha değersiz."
+  },
+  {
+   "on": "Toplam benzeri değişken",
+   "arka": "Değer ve olasılık toplanır; Sistem 1 ise ortalama alır. P(veznedar) = P(feminist v.) + P(feminist olmayan v.)."
+  },
+  {
+   "on": "Borg örneği",
+   "arka": "%72, “ilk seti kaybeder”e “ilk seti kaybedip kazanır”dan düşük olasılık verdi."
+  },
+  {
+   "on": "Yeşil-kırmızı zar",
+   "arka": "4 yeşil, 2 kırmızı yüz; 20 atış. KYKKK, YKYKKK, YKKKKK. ~2/3 YKYKKK’yı seçti; gerekçe görülünce çoğunluk KYKKK’yı haklı buldu."
+  },
+  {
+   "on": "Sıklık temsili (frequency representation)",
+   "arka": "“100 kişiden kaçı?” diye sormak bireyleri düşündürür, kapsama ilişkisini görünür kılar. Hata %65 → %25."
+  },
+  {
+   "on": "Oda köşesi imgesi",
+   "arka": "A-L harfleriyle başlayanlar ön sol köşeye; C ile başlayanlar onların alt kümesi. Kapsama somutlaşır."
+  },
+  {
+   "on": "Tembel Sistem 2",
+   "arka": "Tatil cevaba bağlı olsaydı çoğu yanılgıdan kaçınırdı; ama “sadece fikirleri soruluyormuş” gibi cevapladılar."
+  },
+  {
+   "on": "Tartışmanın normları",
+   "arka": "Avukatlar davayı yıkmak için en güçlü argümana, tanığı çürütmek için en zayıf kısma saldırır; sosyal bilimde de siyasi tarz yaygın."
+  },
+  {
+   "on": "Hertwig",
+   "arka": "Israrlı Linda eleştirmeni: “Daha ilginçti.”"
+  },
+  {
+   "on": "Konuşurken: karmaşık senaryo",
+   "arka": "“Çok karmaşık bir senaryo kurup ona yüksek olasılıklı dediler. Değil; sadece akla yatkın bir hikâye.”"
+  },
+  {
+   "on": "Konuşurken: ucuz hediye",
+   "arka": "“Pahalı ürüne ucuz bir hediye eklediler ve teklifi daha az çekici yaptılar. Burada az olan çoktur.”"
+  },
+  {
+   "on": "Konuşurken: doğrudan karşılaştırma",
+   "arka": "“Çoğu durumda doğrudan karşılaştırma insanları daha dikkatli ve mantıklı yapar. Ama her zaman değil.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Kitaptaki deneyde bu iki sürümden hangisi birleşim yanılgısını çok daha az üretti?",
+   "secenekler": [
+    "Soldaki sürüm",
+    "Sağdaki sürüm",
+    "İkisi eşit oranda",
+    "İkisinde de hiç hata olmadı"
+   ],
+   "aciklama": "Sağdaki “100 katılımcının kaçı?” sürümünde hata %25, soldaki “yüzde kaçı?” sürümünde %65’ti. Sıklık temsili kapsama ilişkisini görünür kılar."
+  },
+  {
+   "soru": "Bu sürümü gören grupta birleşim hatası oranı kitapta kaç olarak verilir?",
+   "secenekler": [
+    "%25",
+    "%45",
+    "%65",
+    "%89"
+   ],
+   "aciklama": "Yüzde soran soldaki sürümde hata oranı %65’ti; aynı soruyu “100 katılımcıdan kaçı?” diye soran sürümde %25."
+  },
+  {
+   "soru": "Kahneman’a göre bu soru biçimi hatayı neden azaltır?",
+   "secenekler": [
+    "Soruyu matematik bilenlere özel yaptığı için",
+    "Kalp krizi konusunu daha az duygusal ve korkutucu yaptığı için",
+    "Katılımcılara daha uzun düşünme süresi verdiği için",
+    "Bireyleri ve alt grupları zihinde canlandırdığı için"
+   ],
+   "aciklama": "“Kaç kişi?” sorusu bireyleri düşündürür ve mekânsal bir temsil canlandırır; 55 yaş üstü kalp krizi geçirenlerin, kalp krizi geçirenlerin alt kümesi olduğu açıkça görülür."
+  }
+ ]
+}

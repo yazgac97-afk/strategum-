@@ -1,0 +1,135 @@
+{
+ "tam": {
+  "Bu modülün İngilizce sürümü henüz hazır değil; Türkçe gösteriliyor.": "The English version of this module is not ready yet; showing Turkish.",
+  "Türkçe derslerden üretilmiş çeviri (yayımlanmış bir çeviri değildir); alıntılar kitabın İngilizce aslından alınmıştır.": "Generated translation of the Turkish lessons (not a published translation); quotations are taken from the book's English original.",
+  "Okuma testi": "Observation test",
+  "En üst seviye": "Top level",
+  "Orta": "Medium",
+  "Çok zor": "Very hard",
+  "Kolay": "Easy",
+  "Zor": "Hard",
+  "Büyütmek için dokun": "Tap to enlarge",
+  "Odak": "Focus",
+  "⛶ Odak": "⛶ Focus",
+  "Odak modu": "Focus mode",
+  "Kitapları seç": "Select books",
+  "Plan için kitaplar": "Books for the plan",
+  "Önce bir kitap seç.": "Select a book first.",
+  "Her düğme farklı olmalı.": "Each button must be different.",
+  "Seçim kaydedildi": "Selection saved",
+  "En az bir öğe seç.": "Select at least one item.",
+  "Testi atla ve bu modülü aç": "Skip the test and open this module",
+  "Sıralı modu kapat": "Turn off sequential mode",
+  "Önceki modülün testine git": "Go to the previous module's test",
+  "Bu modül kilitli.": "This module is locked.",
+  "Sıralı mod kapatıldı; tüm modüller açık.": "Sequential mode turned off; all modules are open.",
+  "Testten çıkılsın mı?": "Leave the test?",
+  "Testten çık": "Leave test",
+  "Teste dön": "Back to the test",
+  "Bu oturumdaki cevaplar kaydedildi; çıkarsan test burada biter ve sonuç gösterilmez.": "Answers in this session are saved; if you leave, the test ends here without a results screen.",
+  "İlerleme yüklensin mi?": "Load this progress file?",
+  "Yükle": "Load",
+  "Tüm ilerleme silinsin mi?": "Delete all progress?",
+  "Sıfırla": "Reset",
+  "XP, seri, test geçmişi, kart takvimi ve alıntılar silinir. Günlük yedekler klasörde kalır.": "XP, streak, test history, card schedule and quotations will be deleted. Daily backups stay in the folder.",
+  "Odak modu: Esc ile çık": "Focus mode: press Esc to exit",
+  "Odak modundan çık · Esc": "Exit focus mode · Esc",
+  "Sayfa bağlamı gönderilmiyor": "Page context is not being sent",
+  "Bağlam:": "Context:",
+  "Bağlamı kaldır": "Remove context",
+  "Bağlamı ekle": "Add context",
+  "Yüzen pencere": "Floating window",
+  "Sağa sabitle": "Dock to the right",
+  "Tam ekran": "Full screen",
+  "Görünüm": "Appearance",
+  "Asistan": "Assistant",
+  "Kütüphane çalışma alanı": "Library workspace",
+  "sayfa": "page",
+  "Ustalık sınavı": "Mastery examination",
+  "Özel test": "Custom test",
+  "Tüm kitaplar": "All books",
+  "ders": "lessons",
+  "devam": "continue",
+  "ilerleme": "progress",
+  "kart": "cards",
+  "kolay": "easy",
+  "orta": "medium",
+  "zor": "hard",
+  "çok zor": "very hard",
+  "senaryo": "scenarios",
+  "soru": "questions",
+  "kapat": "close",
+  "seç": "select",
+  "aç": "open",
+  "📖 Orijinal metni oku": "📖 Read the original text",
+  "Orijinal metni oku": "Read the original text",
+  "Kitapta:": "In the book:",
+  "önerilen": "recommended",
+  "Erken bitirildi": "Ended early",
+  "Süre doldu": "Time is up",
+  "Canların bitti": "Out of lives",
+  "Cevap": "Answer"
+ },
+ "desen": [
+  [
+   "^(\\d+) XP sonra (.+?) · Seri: (\\d+) gün$",
+   "$1 XP to $2 · Streak: $3 days"
+  ],
+  [
+   "^En üst seviye · Seri: (\\d+) gün$",
+   "Top level · Streak: $1 days"
+  ],
+  [
+   "^(.+?) · (\\d+)/(\\d+) ders okundu\\. Seçili profildeki sıradaki modül\\.$",
+   "$1 · $2/$3 lessons read. The next module in the selected profile."
+  ],
+  [
+   "^Sıralı mod açık: önceki modülün \\($",
+   "Sequential mode is on: the previous module ("
+  ],
+  [
+   "^(\\d+) / (\\d+) seçili$",
+   "$1 / $2 selected"
+  ],
+  [
+   "^Dosyadaki ilerleme mevcut ilerlemenin yerine geçecek \\((\\d+) XP, (\\d+) cevaplanmış soru\\)\\. Günlük yedekler klasörde kalır\\.$",
+   "The file's progress will replace your current progress ($1 XP, $2 answered questions). Daily backups stay in the folder."
+  ],
+  [
+   "^İngilizce içerik şu an (\\d+) modülde var; diğerlerinde Türkçe gösterilir ve TR etiketi çıkar\\. Orijinal kitap metni her zaman kitabın kendi dilindedir\\. İlerleme dil değişince bölünmez\\.$",
+   "English content is currently available in $1 modules; others are shown in Turkish with a TR label. The original book text is always in the book's own language. Progress is not split when you change language."
+  ],
+  [
+   "^İngilizce içerik şu an (\\d+) / (\\d+) modülde hazır\\. Olmayan modüllerde Türkçe gösterilir\\. Dil değişince ilerleme bölünmez: aynı soru her iki dilde aynı geçmişe yazılır\\.$",
+   "English content is ready in $1 / $2 modules. Modules without it are shown in Turkish. Progress is not split by language: the same question writes to the same history in both languages."
+  ],
+  [
+   "^~(\\d+) dk$",
+   "~$1 min"
+  ],
+  [
+   "^(\\d+) dk$",
+   "$1 min"
+  ],
+  [
+   "^· Kaynak dili: (.+)$",
+   "· Source language: $1"
+  ],
+  [
+   "^%(\\d+)$",
+   "$1%"
+  ],
+  [
+   "^(.+?) · (Erken bitirildi|Süre doldu|Canların bitti)$",
+   "$1 · $2"
+  ],
+  [
+   "^📖 Ek kaynak (\\d+)$",
+   "📖 Additional source $1"
+  ],
+  [
+   "^(.+) — sayfa (\\d+)$",
+   "$1 — page $2"
+  ]
+ ]
+}

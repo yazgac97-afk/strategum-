@@ -1,0 +1,599 @@
+{
+ "id": "bd02",
+ "kitap": "beden",
+ "bolum": "Beden Dilinin Temelleri",
+ "baslik": "Doğru Okumanın Üç Kuralı",
+ "alt": "Bölüm 1'in ikinci yarısı: kökenler, kümeler, uyum, bağlam ve yalanın izleri",
+ "ozet": "Jestlerin bir kısmı doğuştan, bir kısmı öğrenilmiştir; baş sallama, sırıtma ve omuz silkme gibi temel sinyaller neredeyse her yerde aynıdır. Modülün kalbinde kitabın üç altın kuralı var: jestleri kümeler hâlinde, söz-beden uyumuna bakarak ve bağlam içinde okumak. Ardından yanlış okumaya yol açan durumlar, yaşla incelen yalan jestleri, beden dilinin neden uzun süre taklit edilemeyeceği ve iyi bir okuyucu olmanın yolu anlatılıyor.",
+ "dersler": [
+  {
+   "baslik": "Doğuştan mı, genetik mi, öğrenilmiş mi?",
+   "metin": "Kollarını göğsünde kavuştur, sonra hemen ters yönde dene: biri rahat, diğeri tamamen yanlış hissettirir. Kitaba göre bu, değiştirilemeyen genetik bir jest olabilir; on kişiden yedisi sol kolunu sağın üstüne koyar. Araştırmacılar jestlerin kaynağını anlamak için görme engellileri (görsel yoldan öğrenemeyecekleri için), farklı kültürleri ve en yakın akrabalarımız olan maymunları incelemiş; sonuç, jestlerin her kategoriye dağıldığıdır. Bebeklerin doğar doğmaz emebilmesi doğuştan bir davranıştır; Alman bilim insanı Eibl-Eibesfeldt doğuştan hem işitme hem görme engelli çocukların da öğrenmeden gülümsediğini buldu. Ekman, Friesen ve Sorenson birbirinden çok farklı beş kültürde temel yüz ifadelerinin aynı olduğunu göstererek Darwin'in doğuştan ifadeler fikrini destekledi. Bazı konular ise hâlâ tartışmalı: erkeklerin çoğu ceketi sağ koldan, kadınların çoğu sol koldan giyer; kalabalıkta erkek bir kadının yanından geçerken bedenini ona doğru, kadın ise göğsünü korumak için bedenini ondan öteye çevirir. Bunun doğuştan mı yoksa diğer kadınları izleyerek mi öğrenildiği bilinmiyor.",
+   "noktalar": [
+    "10 kişiden 7'si sol kolu sağın üstüne kavuşturur",
+    "Kaynaklar: görme engelliler, kültürler arası gözlem, primatlar",
+    "Sağır-kör doğan çocuklar da gülümser: doğuştan",
+    "Ekman ve ekibi: 5 kültürde aynı temel yüz ifadeleri",
+    "Kültürel farklar çok ama temel sinyaller her yerde aynı"
+   ]
+  },
+  {
+   "baslik": "Temel kökenler: baş sallama, baş çevirme ve sırıtma",
+   "metin": "Mutluyken gülümser, üzgün ya da öfkeliyken kaşlarımızı çatarız; bu temel sinyaller dünyanın her yerinde aynıdır. Başı aşağı yukarı sallamak neredeyse evrensel olarak “evet” demektir; bir tür baş eğme olduğu ve doğuştan görme engelli insanlarda da görüldüğü için büyük ihtimalle doğuştandır. Başı iki yana sallamak da evrenseldir ama bebeklikte öğrenilir: doyan bebek başını sağa sola çevirerek memeyi reddeder, biraz büyüyen çocuk da kaşığı aynı hareketle iter. Bazı jestlerin kökeni hayvan geçmişimize uzanır; gülümseme çoğu etçil hayvan için bir tehdit iken primatlarda tehditsiz jestlerle birlikte boyun eğme anlamı taşır. Diş göstermek ve burun deliklerini genişletmek saldırıdan türemiştir; sırıtma (sneer) hayvanlarda “gerekirse dişlerimi kullanırım” uyarısıdır. Burun kanatlarının açılması savaş ya da kaç için daha fazla oksijen almayı sağlar. İnsanlarda sırıtma öfke, sinirlilik, fiziksel ya da duygusal tehdit hissi veya bir şeylerin yolunda gitmediği duygusuyla ortaya çıkar.",
+   "noktalar": [
+    "Baş sallama (evet): doğuştan, görme engellilerde de var",
+    "Baş çevirme (hayır): emzirme döneminde öğrenilir",
+    "Gülümseme primatlarda boyun eğme sinyali",
+    "Sırıtma: “dişlerimi kullanabilirim” uyarısının kalıntısı",
+    "Burun kanadı açılması: savaş ya da kaç hazırlığı"
+   ]
+  },
+  {
+   "baslik": "Evrensel bir jest: omuz silkme",
+   "metin": "Omuz silkme (Shoulder Shrug), kişinin bilmediğini ya da söyleneni anlamadığını göstermek için kullanılan evrensel bir jesttir. Kitaba göre üç parçadan oluşan bileşik bir harekettir. Birincisi açık avuçlar: ellerde hiçbir şey saklanmadığını gösterir. İkincisi kalkık omuzlar: boğazı saldırıya karşı korur. Üçüncüsü kalkık kaşlar: evrensel, boyun eğici bir selamlama işaretidir. Yazarlar yine de uyarır: tıpkı sözlü dil gibi bazı beden dili sinyalleri kültürden kültüre değişir, bir kültürde net anlamı olan jest başka bir kültürde anlamsız ya da bambaşka olabilir (bu konu 5. bölümde işleniyor).",
+   "noktalar": [
+    "Omuz silkme = bilmiyorum / anlamıyorum",
+    "Açık avuçlar: saklanan bir şey yok",
+    "Kalkık omuzlar: boğazı korur",
+    "Kalkık kaşlar: boyun eğici selamlama",
+    "Bütün olarak boyun eğme sinyalidir"
+   ]
+  },
+  {
+   "baslik": "Kural 1: Jestleri kümeler hâlinde oku (clusters)",
+   "metin": "Acemi bir okuyucunun en büyük hatası tek bir jesti diğerlerinden ve koşullardan bağımsız yorumlamaktır. Başını kaşımak terleme, belirsizlik, kepek, pire, unutkanlık ya da yalan anlamına gelebilir. Kitap beden dilini konuşma diline benzetir: her jest bir kelimedir ve tek bir kelimenin çok anlamı olabilir; anlamı ancak cümle içinde netleşir. Jestler “küme” denen cümlelerle gelir ve bir kümenin doğru okunabilmesi için en az üç “kelime” gerekir. Sürekli saç kıvırmak gibi tekrarlayan jestler tek başına genellikle kaygı ya da belirsizliğe işaret eder; çocukken annemiz bizi saçımızı okşayarak teselli ettiği için kendimizi böyle sakinleştiririz. Kitabın örneği Eleştirel Değerlendirme (Critical Evaluation) kümesidir: işaret parmağı yanakta yukarı doğru, başka bir parmak ağzı kapatıyor, başparmak çeneyi destekliyor; buna sıkıca çaprazlanmış bacaklar, gövdeyi kesen kol ve aşağı inmiş baş eşlik ediyor. Bu “cümle” aşağı yukarı “Söylediğini beğenmiyorum” ya da “Olumsuz düşüncelerimi tutuyorum” demektir.",
+   "noktalar": [
+    "Tek jest = tek kelime; anlam cümlede çıkar",
+    "Bir küme için en az üç jest gerekir",
+    "Baş kaşıma tek başına hiçbir şey kanıtlamaz",
+    "Saç kıvırma/okşama: genellikle kaygı ve belirsizlik",
+    "Eleştirel değerlendirme: parmak yanakta + ağız kapalı + başparmak çenede"
+   ]
+  },
+  {
+   "baslik": "Kural 2: Uyuma bak (congruence)",
+   "metin": "Kitaba göre araştırmalar sözsüz sinyallerin sözlü kanaldan yaklaşık beş kat daha fazla etki taşıdığını, ikisi çeliştiğinde insanların (özellikle kadınların) sözsüz mesaja güvenip sözü göz ardı ettiğini gösteriyor. Eleştirel değerlendirme kümesindeki dinleyici sana katılmadığını söylerse sözü ile bedeni uyumludur; katıldığını söylerse büyük ihtimalle yalan söylüyordur. Kürsüde gençlerin fikirlerine ne kadar açık olduğunu anlatırken kollarını sıkıca kavuşturmuş ve çenesini indirmiş bir siyasetçiye ya da sıcak ve şefkatli olduğunu söylerken kürsüye kısa karate darbeleri indiren birine inanır mıydın? Sigmund Freud, evliliğinden mutlu olduğunu anlatan bir hastasının bu sırada bilinçsizce alyansını parmağından çıkarıp taktığını fark etmiş, sonra evlilik sorunları ortaya çıktığında şaşırmamıştı. Kümeleri gözlemlemek ve söz ile bedenin uyumuna bakmak, tutumları doğru okumanın iki anahtarıdır.",
+   "noktalar": [
+    "Sözsüz sinyal ≈ sözlü kanalın 5 katı etki",
+    "Çelişkide insanlar (özellikle kadınlar) bedene inanır",
+    "Uyumsuz söz + beden = olası yalan",
+    "Freud: mutluluk anlatırken alyansı çıkarıp takan hasta",
+    "Anahtar ikili: küme + uyum"
+   ]
+  },
+  {
+   "baslik": "Kural 3: Bağlam içinde oku (context)",
+   "metin": "Her jest gerçekleştiği bağlam içinde değerlendirilmelidir. Soğuk bir kış gününde otobüs durağında kolları ve bacakları sıkıca çaprazlanmış, çenesi aşağıda oturan biri büyük ihtimalle savunmada değil, üşüyordur. Aynı kişi aynı duruşu, masanın karşısında ona bir fikir, ürün ya da hizmet satmaya çalışırken yaparsa bu, teklifini olumsuz karşıladığı ya da reddettiği şeklinde doğru okunabilir. Yazarlar kitap boyunca jestleri hep bağlam içinde ele alacaklarını ve mümkün olduğunca kümeleri inceleyeceklerini söyler. Kısacası aynı hareket iki farklı ortamda iki farklı cümle kurabilir.",
+   "noktalar": [
+    "Aynı jest, farklı ortamda farklı anlam",
+    "Soğuk havada kavuşturulmuş kollar = üşüme",
+    "Satış masasında aynı duruş = olumsuzluk/ret",
+    "Önce ortamı, ısıyı, koşulları kontrol et"
+   ]
+  },
+  {
+   "baslik": "Yanlış okumaya yol açan durumlar",
+   "metin": "Gevşek ya da yumuşak tokalaşan biri, özellikle erkekse, zayıf karakterli olmakla suçlanabilir; oysa elinde artrit olan biri ağrıdan kaçınmak için hafif sıkar. Ressamlar, müzisyenler, cerrahlar gibi ellerini hassas işlerde kullanan kişiler de genellikle tokalaşmak istemez, mecbur kalınca ellerini korumak için “ölü balık” (dead fish) gibi gevşek bir tokalaşma yapabilir. Dar ya da üstüne oturmayan kıyafetler bazı jestleri engelleyebilir: kitaba göre çok kilolu kişiler bacak bacak üstüne atamaz. Kısa etek giyen kadınlar korunmak için bacaklarını sıkıca çaprazlayarak oturur; bu da onları daha az ulaşılabilir gösterir ve gece kulübünde dansa daha az davet edilmelerine yol açar. Bunlar azınlık için geçerli olsa da kişinin fiziksel kısıtlarının ya da engellerinin hareketlerini nasıl etkilediğini hesaba katmak gerekir.",
+   "noktalar": [
+    "Artrit: hafif tokalaşma zayıflık değildir",
+    "Elleriyle çalışanlar ellerini korumak için gevşek sıkabilir",
+    "Kıyafet bazı jestleri imkânsız kılabilir",
+    "Kısa etek → sıkı çapraz bacak → daha az ulaşılabilir görünüm",
+    "Yorumdan önce fiziksel kısıtları sor"
+   ]
+  },
+  {
+   "baslik": "Çocuklar neden daha kolay okunur? Ağzı kapatmadan burna dokunmaya",
+   "metin": "Kitaba göre yaşlılar gençlerden daha zor okunur çünkü yüzlerindeki kas tonusu azalmıştır. Jestlerin hızı ve belirginliği de yaşa bağlıdır. Beş yaşındaki bir çocuk yalan söylediğinde hemen bir ya da iki eliyle ağzını kapatır. Bu Ağzı Kapatma (Mouth-Covering) jesti ömür boyu sürer, sadece hızı değişir: genç yalan söylerken eli aynı şekilde ağza gelir ama ağzı kapatmak yerine parmaklar dudakların çevresinde hafifçe gezinir. Yetişkinlikte jest daha da hızlanır: beyin eli yalan sözleri engellemek için ağza gönderir, ama son anda el yüzden çekilir ve ortaya Burna Dokunma (Nose-Touch) jesti çıkar. Kitap bunu Bill Clinton'ın Monica Lewinsky sorularına jüri önünde verdiği cevaplar sırasındaki görüntüsüyle örnekler. Sonuç: insanlar yaşlandıkça jestler incelir ve gizlenir; elli yaşındakini okumak beş yaşındakini okumaktan zordur.",
+   "noktalar": [
+    "Yaşlıların yüz kas tonusu düşük, okumak zor",
+    "5 yaş: elle ağzı kapatma",
+    "Genç: parmaklar dudak çevresinde hafifçe gezinir",
+    "Yetişkin: el son anda kayar, burna dokunma olur",
+    "Yaş ilerledikçe jest hızlanır ve incelir"
+   ]
+  },
+  {
+   "baslik": "Beden dili taklit edilebilir mi? Yalancı iş adayı vakası",
+   "metin": "Kitabın genel cevabı “hayır”dır, çünkü ana jestler, bedenin mikro sinyalleri ve sözler arasında uyumsuzluk ortaya çıkar. Yalan söylerken avuçlarını açıp gülümseyen birinin göz bebekleri küçülebilir, bir kaşı kalkabilir ya da dudak köşesi seğirebilir; bu mikro jestler açık avuç ve samimi gülümsemeyle çelişir ve dinleyen (özellikle kadınlar) söylenene inanmaz. Yazarlara göre beden dili erkeklere karşı daha kolay taklit edilir çünkü erkekler genelde iyi okuyucu değildir. Bir iş görüşmesinde aday eski patronunu övüp dururken kadın görüşmeci yalan söylediğini sezmiş; yavaş çekim videoda adayın her patron dediğinde yüzünün sol tarafında saniyelik bir sırıtma belirdiği görülmüş. Eski patron arandığında adayın iş yerinde uyuşturucu sattığı için kovulduğu ortaya çıkmış. Göz bebeği büyümesi, terleme ve kızarma bilinçli olarak taklit edilemez, ama avuç göstermek kolayca öğrenilir. Güzellik yarışmacıları ya da Kennedy ve Hitler gibi “karizmatik” siyasetçiler beden dilini bir süre başarıyla taklit edebilir; ama yazarlara göre taklit ancak kısa süre sürer ve sonunda beden bilinçten bağımsız çelişkili sinyaller verir.",
+   "noktalar": [
+    "Taklit, mikro sinyallerle çelişir ve sırıtır",
+    "Mikro sinyaller: göz bebeği küçülmesi, kaş kalkması, dudak seğirmesi",
+    "Taklit edilemeyenler: göz bebeği büyümesi, terleme, kızarma",
+    "Aday vakası: patron denince yüzün solunda saniyelik sırıtma",
+    "Taklit yalnızca kısa süre dayanır",
+    "Hedef: olumlu beden dilini öğrenip olumsuzu ayıklamak"
+   ]
+  },
+  {
+   "baslik": "İyi bir okuyucu nasıl olunur?",
+   "metin": "Yazarlar her gün en az on beş dakikayı başkalarının beden dilini incelemeye ve kendi jestlerinin bilinçli farkındalığını kazanmaya ayırmayı önerir. İnsanların buluştuğu her yer iyi bir gözlem alanıdır; özellikle havalimanları, insanlar heyecan, öfke, üzüntü, mutluluk ve sabırsızlığı açıkça bedenleriyle gösterdiği için mükemmel bir laboratuvardır. Sosyal etkinlikler, iş toplantıları ve partiler de çok verimlidir. Televizyon da iyi bir okul: sesi kısıp önce yalnızca görüntüden ne olduğunu anlamaya çalış, birkaç dakikada bir sesi açıp tahminini kontrol et; zamanla bütün bir programı sessiz izleyip anlayabilirsin. Kitaba göre modern insan atalarından daha kötü okuyucudur çünkü dikkatini kelimeler dağıtır. Beden dili öğrenmek başkalarının nasıl baskı kurmaya ve yönlendirmeye çalıştığını görmeni sağlar, aynı şeyin sana da yapıldığını fark ettirir ve en önemlisi başkalarının duygularına karşı daha duyarlı olmayı öğretir. Yazarlar bu yeni gözlemciye “Beden Dili Gözlemcisi” (Body Language Watcher) der: tıpkı kuş gözlemcisi gibi insanları izleyerek sonunda kendini ve ilişkilerini geliştirir.",
+   "noktalar": [
+    "Günde en az 15 dakika gözlem",
+    "En iyi laboratuvar: havalimanı",
+    "TV'yi sessiz izle, arada sesi açıp kontrol et",
+    "Kelimeler okuma becerimizi köreltiyor",
+    "Amaç: başkalarının duygularına duyarlılık"
+   ]
+  }
+ ],
+ "puf": [
+  "Tek bir jestten hüküm çıkarma; en az üç sinyal aynı yönü gösteriyorsa yorum yap.",
+  "Kollar kavuşturulmuşsa önce ortama bak: hava soğuk mu, sandalyenin kolçağı yok mu?",
+  "Birinin sözü ile bedeni çelişiyorsa, sözüne değil bedenine göre bir sonraki adımını planla.",
+  "Biri “katılıyorum” derken eli yanağında, parmağı ağzında ve bacakları çaprazsa, itirazını duymak için açık uçlu bir soru sor.",
+  "Gevşek tokalaşan birini hemen zayıf sanma; artrit ya da elleriyle çalışan bir meslek olabilir.",
+  "Konuşurken birinin parmakları sık sık ağzına ya da burnuna gidiyorsa bunu tek başına yalan sayma; kümeye ve bağlama bak.",
+  "Kendi tekrarlayan jestlerini keşfet (saç kıvırma gibi); bunlar kaygını ele verebilir.",
+  "Avuç göstermek kolay taklit edilir; terleme, kızarma ve göz bebeği gibi taklit edilemeyen sinyallere de dikkat et.",
+  "Havalimanında ya da kafede her gün on beş dakika insanları sessizce izle ve gördüğün kümeleri not al.",
+  "Televizyonda bir sohbet programını sessiz izle, birkaç dakikada bir sesi açıp tahminini kontrol et.",
+  "Kalabalıkta biriyle omuz omuza geçerken bedenini nasıl döndürdüğüne dikkat et; karşı tarafın rahat alanına saygı göster.",
+  "Beden dilini taklit etmek yerine olumsuz sinyallerini ayıkla ve olumlu sinyalleri alışkanlık hâline getir; taklit uzun sürmez."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir toplantıda fikrini anlatırken karşındaki yönetici işaret parmağını yanağına dayamış, bir parmağı ağzının üstünde, bacakları sıkıca çapraz ve başı hafif önde. Sonunda “Mantıklı, katılıyorum” diyor.",
+   "soru": "Kitabın kurallarına göre en akıllıca tepki nedir?",
+   "secenekler": [
+    "Onay aldığını varsayıp hemen bir sonraki konuya geçmek",
+    "Sözleri ile bedeni çeliştiği için çekincesini sormak",
+    "Bedenini önemsemeyip sözüne güvenmek gerektiğini düşünmek",
+    "Olumlu bir söz söylediği için sunumu daha da uzatmak"
+   ],
+   "aciklama": "Bu bir Eleştirel Değerlendirme kümesi; söz ile beden uyumsuz. Kitaba göre uyumsuzlukta söz büyük ihtimalle doğruyu yansıtmaz, bu yüzden çekinceyi açığa çıkarmak gerekir."
+  },
+  {
+   "durum": "Kasım ayında açık havada bir otobüs durağında bekleyen biri kollarını ve bacaklarını sıkıca kavuşturmuş, çenesini atkısına gömmüş.",
+   "soru": "Bu duruşun en olası anlamı nedir?",
+   "secenekler": [
+    "Çevresindekilere karşı düşmanca bir tavır içinde olduğu",
+    "Biriyle tartıştığı ve savunmaya geçtiği",
+    "Büyük ihtimalle sadece üşüdüğü",
+    "Yalan söylemeye hazırlandığı"
+   ],
+   "aciklama": "Kural 3: bağlam. Soğuk bir günde bu küme savunmayı değil üşümeyi gösterir. Aynı duruş satış masasında ise ret anlamına gelebilir."
+  },
+  {
+   "durum": "Yeni tanıştığın biri tokalaşırken elini çok gevşek veriyor. Sonra sohbette ressam olduğunu ve el bileğinde artrit bulunduğunu söylüyor.",
+   "soru": "Kitaba göre bu tokalaşmayı nasıl değerlendirmelisin?",
+   "secenekler": [
+    "Ellerini korumaya çalışıyor olabileceğini düşünerek",
+    "Zayıf karakterin kesin bir işareti olarak görerek",
+    "Seni küçümsediğini gösteren bir mesaj olarak görerek",
+    "Teslimiyetçi bir kişilik testi gibi kabul ederek"
+   ],
+   "aciklama": "Kitaba göre artrit ya da elleriyle hassas iş yapan meslekler gevşek tokalaşmaya yol açabilir. Asıl ipucunu tokalaşmadan sonra gelen jest kümeleri verir."
+  },
+  {
+   "durum": "On yedi yaşındaki yeğenin ödevini bitirdiğini söylerken parmakları dudaklarının çevresinde hafifçe dolaşıyor.",
+   "soru": "Kitaba göre bu hareket neyin yaşa göre değişmiş hâlidir?",
+   "secenekler": [
+    "Saç kıvırma gibi bir sakinleşme jestinin",
+    "Çocukluktaki ağzı kapatma jestinin",
+    "Eleştirel değerlendirme kümesinin",
+    "Omuz silkmenin gençlerdeki biçiminin"
+   ],
+   "aciklama": "Ağzı kapatma beş yaşında açıkça, gençlikte parmakların dudak çevresinde gezinmesi biçiminde, yetişkinlikte ise burna dokunma olarak görülür. Yine de tek jestten yalan hükmü çıkarmamak gerekir."
+  },
+  {
+   "durum": "Bir iş görüşmesinde aday eski yöneticisini sürekli övüyor. Videoyu yavaşlatınca, “yöneticim” dediği her an yüzünün bir tarafında çok kısa bir sırıtma beliriyor.",
+   "soru": "Kitaptaki vakaya göre bu bulgu ne anlatır?",
+   "secenekler": [
+    "Adayın sadece heyecanlı olduğunu ve bunun önemsiz olduğunu",
+    "Övgünün tamamen içten olduğunu ve ona güvenilebileceğini",
+    "Adayın yorgun olduğunu ve görüşmenin ertelenmesi gerektiğini",
+    "Sözlerinin aksine olumsuz duygular taşıyor olabileceğini"
+   ],
+   "aciklama": "Kitaptaki adayda da aynı saniyelik sırıtma vardı; araştırılınca kovulduğu ortaya çıktı. Mikro jestler taklit edilen beden dilini ele verir."
+  },
+  {
+   "durum": "Beden dili okumayı geliştirmek istiyorsun ama vaktin kısıtlı.",
+   "soru": "Kitabın önerdiği alıştırma hangisi?",
+   "secenekler": [
+    "Haftada bir kez uzun bir beden dili videosu izlemek",
+    "Yalnızca kendi fotoğraflarını analiz etmek",
+    "Her gün 15 dakika insanları ve kendini gözlemlemek",
+    "Tanıştığın herkese jestlerinin anlamını sormak"
+   ],
+   "aciklama": "Yazarlar günde en az 15 dakikayı başkalarının beden dilini incelemeye ve kendi jestlerinin farkına varmaya ayırmayı önerir; havalimanları ve sessiz TV iyi okul."
+  },
+  {
+   "durum": "Bir arkadaşın sevgilisiyle her şeyin harika olduğunu anlatırken parmağındaki yüzüğü durmadan çıkarıp takıyor.",
+   "soru": "Kitaptaki Freud örneğine göre bu neyi düşündürür?",
+   "secenekler": [
+    "Yüzüğün parmağına büyük geldiğini, başka bir anlamı olmadığını",
+    "Söylediğiyle hissettiği arasında bir uyumsuzluk olabileceğini",
+    "Sevgilisine çok bağlı olduğunu gösteren olumlu bir jest olduğunu",
+    "Sadece sıkıldığını ve konuyu değiştirmek istediğini"
+   ],
+   "aciklama": "Freud, evliliğinden memnun olduğunu söyleyip alyansını çıkarıp takan hastasının sorunlar yaşadığını fark etmişti. Yine de bu bir ipucudur, kesin kanıt değil; kümeye ve bağlama bakılır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre insanların kaçta kaçı kollarını kavuştururken sol kolu sağın üstüne koyar?",
+   "secenekler": [
+    "On kişiden yalnızca üçü",
+    "On kişiden yedisi",
+    "On kişiden beşi",
+    "On kişiden dokuzu"
+   ],
+   "aciklama": "On kişiden yedisi sol kolu sağın üstüne koyar; yazarlara göre bu genetik bir jest olabilir."
+  },
+  {
+   "soru": "Eibl-Eibesfeldt'in sağır ve kör doğan çocuklarla ilgili bulgusu neydi?",
+   "secenekler": [
+    "Hiç gülümsemedikleri",
+    "Gülümsemeyi geç öğrendikleri",
+    "Öğrenmeden gülümsedikleri",
+    "Sadece dokununca güldükleri"
+   ],
+   "aciklama": "Bu çocuklar öğrenmeden ve taklit etmeden gülümsüyordu; bu, gülümsemenin doğuştan olduğunu gösterir."
+  },
+  {
+   "soru": "Ekman, Friesen ve Sorenson kaç farklı kültürde aynı temel yüz ifadelerini buldu?",
+   "secenekler": [
+    "Beş",
+    "İki",
+    "On iki",
+    "Yirmi"
+   ],
+   "aciklama": "Beş farklı kültürü incelediler ve hepsinde duygular için aynı temel yüz ifadelerini buldular."
+  },
+  {
+   "soru": "Kitaba göre başı iki yana sallayarak “hayır” deme jesti nereden gelir?",
+   "secenekler": [
+    "Yetişkinleri taklit etmekten",
+    "Primatların tehdit hareketinden",
+    "Okulda öğrenilen kurallardan",
+    "Bebeğin memeyi reddetmesinden"
+   ],
+   "aciklama": "Doyan bebek başını iki yana çevirerek memeyi, çocuk da kaşığı reddeder; jest böyle öğrenilir."
+  },
+  {
+   "soru": "Baş sallayarak “evet” demenin doğuştan olduğu düşüncesini destekleyen kanıt hangisidir?",
+   "secenekler": [
+    "Bebeklerin emzirmede kullanması",
+    "Doğuştan görme engellilerde de görülmesi",
+    "Sadece Batı'da kullanılması",
+    "Primatlarda tehdit anlamı taşıması"
+   ],
+   "aciklama": "Baş sallama bir tür baş eğmedir ve doğuştan görme engelli kişilerde de görüldüğü için büyük ihtimalle doğuştandır."
+  },
+  {
+   "soru": "Kitaba göre primatlarda gülümseme tehditsiz jestlerle birlikte ne anlama gelir?",
+   "secenekler": [
+    "Saldırı hazırlığı",
+    "Bölge savunması",
+    "Boyun eğme",
+    "Yiyecek paylaşımı"
+   ],
+   "aciklama": "Çoğu etçil hayvan için tehdit olan diş gösterme, primatlarda tehditsiz jestlerle birlikte boyun eğme sinyalidir."
+  },
+  {
+   "soru": "Burun deliklerinin genişlemesinin kitapta belirtilen işlevi nedir?",
+   "secenekler": [
+    "Savaş ya da kaç için oksijen almak",
+    "Kokuyla uygun bir partner seçmek",
+    "Yüzü olduğundan daha büyük göstermek",
+    "Ağlamayı ve gözyaşını bastırmak"
+   ],
+   "aciklama": "Burun kanatları açılınca bedene daha çok hava girer; primatlarda ayrıca destek çağrısı anlamı taşır."
+  },
+  {
+   "soru": "Omuz silkmenin üç parçasından hangisi “boğazı korumaya” yarar?",
+   "secenekler": [
+    "Açılmış avuçlar",
+    "Yükselmiş kaşlar",
+    "Öne eğilmiş baş",
+    "Kalkık omuzlar"
+   ],
+   "aciklama": "Açık avuçlar saklanan bir şey olmadığını, kalkık omuzlar boğazı korumayı, kalkık kaşlar boyun eğici selamı gösterir."
+  },
+  {
+   "soru": "Kitaba göre bir jest kümesinin doğru okunabilmesi için en az kaç jest gerekir?",
+   "secenekler": [
+    "İki",
+    "Üç",
+    "Beş",
+    "Yedi"
+   ],
+   "aciklama": "Tıpkı bir cümle gibi, bir kümenin her “kelimesini” doğru tanımlamak için en az üç jest gerekir."
+  },
+  {
+   "soru": "Kitabın “dressing” kelimesi örneğiyle anlatmak istediği nedir?",
+   "secenekler": [
+    "İngilizcenin beden dilinden çok daha zengin olduğu",
+    "Giyim tarzının jestleri doğrudan etkilediği",
+    "Tek bir jestin de birçok anlama gelebileceği",
+    "Kelimelerin jestlerden her zaman önce geldiği"
+   ],
+   "aciklama": "“Dressing” en az on anlam taşır; tek bir jest de tek kelime gibi çok anlamlıdır ve ancak küme içinde netleşir."
+  },
+  {
+   "soru": "Eleştirel Değerlendirme kümesinin ana sinyali hangisidir?",
+   "secenekler": [
+    "El yüzde, işaret parmağı yanakta",
+    "Kolların iki yana geniş açılması",
+    "Avuçların karşıya doğru yukarı bakması",
+    "Başın onaylar gibi sürekli sallanması"
+   ],
+   "aciklama": "Ana sinyal el-yüz jestidir: işaret parmağı yanakta yukarı doğru, bir parmak ağızda, başparmak çenede."
+  },
+  {
+   "soru": "Kitaba göre sözsüz sinyaller sözlü kanala göre kabaca kaç kat etki taşır?",
+   "secenekler": [
+    "İki kat",
+    "On kat",
+    "Yarısı kadar",
+    "Beş kat"
+   ],
+   "aciklama": "Araştırmalara göre sözsüz sinyallerin etkisi sözlü kanalın yaklaşık beş katıdır."
+  },
+  {
+   "soru": "Freud'un hastasının alyansla oynaması hangi kuralın örneğidir?",
+   "secenekler": [
+    "Bağlam kuralı",
+    "Uyum kuralı",
+    "Taklit kuralı",
+    "Yaş kuralı"
+   ],
+   "aciklama": "Hasta evliliğinden mutlu olduğunu söylerken jesti tersini anlatıyordu: söz ile beden arasında uyumsuzluk."
+  },
+  {
+   "soru": "Kitaba göre yaşlıları okumak neden daha zordur?",
+   "secenekler": [
+    "Daha az jest yaptıkları için",
+    "Daha iyi yalan söyledikleri için",
+    "Yüzlerinde kas tonusu azaldığı için",
+    "Daha yavaş konuştukları için"
+   ],
+   "aciklama": "Yaşlıların yüz kas tonusu daha düşüktür; ayrıca jestler yaşla incelir ve hızlanır."
+  },
+  {
+   "soru": "Yetişkinlerde ağzı kapatma jestinin dönüştüğü hâl hangisidir?",
+   "secenekler": [
+    "Burna dokunma",
+    "Kulak çekme",
+    "Saç düzeltme",
+    "Gözleri ovuşturma"
+   ],
+   "aciklama": "El ağza giderken son anda çekilir ve burna dokunma ortaya çıkar; bu, çocukluktaki ağzı kapatmanın yetişkin sürümüdür."
+  },
+  {
+   "soru": "Kitaba göre aşağıdakilerden hangisi bilinçli olarak taklit edilemez?",
+   "secenekler": [
+    "Avuçları açıkça göstermek",
+    "Kocaman bir gülümseme",
+    "Başı sallayarak onaylamak",
+    "Göz bebeği büyümesi"
+   ],
+   "aciklama": "Göz bebeği büyümesi, terleme ve kızarma taklit edilemez; avuç göstermek ise kolayca öğrenilir."
+  },
+  {
+   "soru": "Yalancı iş adayının yalanını ele veren mikro jest neydi?",
+   "secenekler": [
+    "Eski patronundan söz ederken burnuna dokunması",
+    "Patronunu anarken yüzünün solunda beliren sırıtma",
+    "Cevap verirken gözlerini sürekli kaçırması",
+    "Patron sorusunda kollarını kavuşturması"
+   ],
+   "aciklama": "Her “patron” dediğinde yüzünün sol tarafında saniyelik bir sırıtma beliriyordu; yavaş çekim videoda görüldü."
+  },
+  {
+   "soru": "Yazarlara göre beden dili neden erkeklere karşı daha kolay taklit edilir?",
+   "secenekler": [
+    "Erkekler daha az göz teması kurdukları için",
+    "Erkekler daha çok jest yaptığı için",
+    "Erkekler genelde iyi okuyucu olmadığı için",
+    "Erkekler sözlere hiç inanmadığı için"
+   ],
+   "aciklama": "Kitaba göre erkekler genel olarak beden dilini iyi okuyamaz; bu yüzden taklit onlarda daha kolay tutar."
+  },
+  {
+   "soru": "Kitap, beden dilini gözlemlemek için en iyi yer olarak özellikle neresini önerir?",
+   "secenekler": [
+    "Okul kantinlerini",
+    "Havalimanlarını",
+    "Spor salonlarını",
+    "Metro duraklarını"
+   ],
+   "aciklama": "Havalimanlarında insanlar heyecan, öfke, üzüntü ve sabırsızlığı açıkça gösterdiği için bütün jest yelpazesi görülebilir."
+  },
+  {
+   "soru": "Kitaba göre modern insan neden atalarından daha kötü beden dili okuyucusudur?",
+   "secenekler": [
+    "Yüz yüze daha az görüştüğü için",
+    "Kelimeler dikkatini dağıttığı için",
+    "Görme duyusu zayıfladığı için",
+    "Duygularını bastırdığı için"
+   ],
+   "aciklama": "Yazarlara göre artık kelimelere odaklandığımız için beden sinyallerini daha az fark ediyoruz."
+  },
+  {
+   "soru": "Kısa etek giyen bir kadının bacaklarını sıkıca çaprazlaması kitaba göre hangi istenmeyen sonucu doğurabilir?",
+   "secenekler": [
+    "Daha baskın ve sert görünmesine",
+    "Daha az ulaşılabilir görünmesine",
+    "Daha yorgun ve bitkin görünmesine",
+    "Olduğundan genç görünmesine"
+   ],
+   "aciklama": "Koruma amaçlı sıkı çapraz bacak, kişiyi daha az yaklaşılabilir gösterir; bu yüzden fiziksel ve kıyafet kısıtları hesaba katılmalıdır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kural 1",
+   "arka": "Jestleri kümeler (clusters) hâlinde oku; tek jest tek kelime gibidir."
+  },
+  {
+   "on": "Kural 2",
+   "arka": "Uyuma (congruence) bak: söz ile beden aynı şeyi mi söylüyor?"
+  },
+  {
+   "on": "Kural 3",
+   "arka": "Bağlam (context) içinde oku: aynı jest farklı ortamda farklı anlama gelir."
+  },
+  {
+   "on": "Küme için minimum jest sayısı",
+   "arka": "En az üç."
+  },
+  {
+   "on": "Eleştirel Değerlendirme kümesi",
+   "arka": "İşaret parmağı yanakta, bir parmak ağızda, başparmak çenede; çapraz bacak, gövdeyi kesen kol, aşağı baş."
+  },
+  {
+   "on": "Sözsüz sinyalin gücü",
+   "arka": "Sözlü kanalın yaklaşık beş katı etki."
+  },
+  {
+   "on": "Freud ve alyans",
+   "arka": "Mutlu evliliğini anlatırken alyansını çıkarıp takan hasta: söz-beden uyumsuzluğu."
+  },
+  {
+   "on": "Kol kavuşturma yönü",
+   "arka": "10 kişiden 7'si sol kolu sağın üstüne koyar; muhtemelen genetik."
+  },
+  {
+   "on": "Baş sallama (evet)",
+   "arka": "Bir tür baş eğme; görme engellilerde de var, muhtemelen doğuştan."
+  },
+  {
+   "on": "Baş çevirme (hayır)",
+   "arka": "Bebeğin memeyi ya da kaşığı reddetmesinden öğrenilir."
+  },
+  {
+   "on": "Sırıtma (sneer)",
+   "arka": "Hayvanlarda “dişimi kullanabilirim” uyarısı; insanda öfke, tehdit hissi ya da bir şeylerin ters gittiği duygusu."
+  },
+  {
+   "on": "Omuz silkmenin 3 parçası",
+   "arka": "Açık avuçlar (saklanan yok) + kalkık omuzlar (boğazı korur) + kalkık kaşlar (boyun eğici selam)."
+  },
+  {
+   "on": "Ağzı kapatma jestinin yaşa göre hâlleri",
+   "arka": "5 yaş: elle ağzı kapatma · genç: parmaklar dudak çevresinde · yetişkin: burna dokunma."
+  },
+  {
+   "on": "Neden yaşlılar zor okunur?",
+   "arka": "Yüz kas tonusu azaldığı ve jestler yaşla inceldiği için."
+  },
+  {
+   "on": "Taklit edilemeyen sinyaller",
+   "arka": "Göz bebeği büyümesi, terleme, kızarma."
+  },
+  {
+   "on": "Taklidi ele veren mikro jestler",
+   "arka": "Göz bebeği küçülmesi, tek kaş kalkması, dudak köşesinin seğirmesi."
+  },
+  {
+   "on": "Yalancı iş adayı",
+   "arka": "Patronunu överken yüzünün solunda saniyelik sırıtma; uyuşturucu sattığı için kovulmuştu."
+  },
+  {
+   "on": "Gevşek tokalaşmanın masum nedenleri",
+   "arka": "Artrit; ressam, müzisyen, cerrah gibi ellerini koruyan meslekler."
+  },
+  {
+   "on": "Günlük alıştırma",
+   "arka": "En az 15 dakika başkalarını ve kendi jestlerini gözlemle; havalimanı ve sessiz TV ideal."
+  },
+  {
+   "on": "Beden Dili Gözlemcisi (Body Language Watcher)",
+   "arka": "İnsanları kuş gözlemcisi gibi izleyip hem onları hem kendini daha iyi anlamaya çalışan kişi."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Kitaba göre insanda bu yüz ifadesi hangi duygularla ortaya çıkar?",
+   "secenekler": [
+    "Neşe, rahatlama ve derin bir keyifle",
+    "Öfke, sinirlilik ya da tehdit hissiyle",
+    "Şaşkınlık, merak ve ilgiyle",
+    "Utanç ve mahcubiyet duygusuyla"
+   ],
+   "aciklama": "Sırıtma (sneer) hayvanlarda dişle saldırı uyarısıdır; insanda öfke, sinirlilik, tehdit hissi ya da bir şeylerin ters gittiği duygusuyla görülür."
+  },
+  {
+   "soru": "Bu evrensel jest genellikle ne anlatır?",
+   "secenekler": [
+    "“Sana meydan okuyorum”",
+    "“Seni kucaklamak istiyorum”",
+    "“Bilmiyorum, anlamıyorum”",
+    "“Hadi yola çıkalım”"
+   ],
+   "aciklama": "Omuz silkme bilmediğini ya da anlamadığını gösterir; açık avuç, kalkık omuz ve kalkık kaştan oluşan boyun eğici bir jesttir."
+  },
+  {
+   "soru": "Çizimdeki jestte kalkık omuzların kitaba göre evrimsel işlevi nedir?",
+   "secenekler": [
+    "Boğazı saldırıya karşı korumak",
+    "Daha iri ve güçlü görünmek",
+    "Karşıdakini selamlamak",
+    "Ellerin boş olduğunu kanıtlamak"
+   ],
+   "aciklama": "Kalkık omuzlar boğazı korur; ellerin boş olduğunu açık avuçlar, selamlamayı ise kalkık kaşlar gösterir."
+  },
+  {
+   "soru": "Bu dinleyicinin jest kümesi büyük ihtimalle hangi iç sesi yansıtıyor?",
+   "secenekler": [
+    "“Çok heyecanlıyım, devam et”",
+    "“Kararımı verdim, satın alıyorum”",
+    "“Sıkıldım, uykum geldi”",
+    "“Söylediğini beğenmiyorum”"
+   ],
+   "aciklama": "Yanakta yukarı işaret parmağı, ağızda parmak, çenede başparmak, sıkı çapraz bacak ve aşağı baş: Eleştirel Değerlendirme kümesi."
+  },
+  {
+   "soru": "Kitaba göre bu el-yüz jesti hangi kümenin ana sinyalidir?",
+   "secenekler": [
+    "Eleştirel değerlendirme",
+    "Can sıkıntısı",
+    "Utangaçlık ve flört isteği",
+    "Yalan ve aldatma"
+   ],
+   "aciklama": "Kitap bu fotoğrafı, ikna olmadığında Eleştirel Değerlendirme kümesini kullanan Hillary Clinton örneği olarak verir."
+  },
+  {
+   "soru": "Bağlam kuralına göre bu kişinin duruşu en olası olarak neyi gösterir?",
+   "secenekler": [
+    "Karşısındakine düşmanlık beslediğini",
+    "Bir teklifi reddettiğini",
+    "Büyük ihtimalle üşüdüğünü",
+    "Bir yalanı sakladığını"
+   ],
+   "aciklama": "Karlı, soğuk bir ortamda kavuşturulmuş kol ve bacaklar savunmayı değil üşümeyi gösterir: kural 3, bağlam."
+  },
+  {
+   "soru": "Kitaba göre bu çocuk büyük ihtimalle ne yapıyor?",
+   "secenekler": [
+    "Korkudan çığlığını bastırıyor",
+    "Az önce yalan söyledi",
+    "Bir sırrı merakla dinliyor",
+    "Hıçkırığını durduruyor"
+   ],
+   "aciklama": "Beş yaşındaki çocuk yalan söylediğinde hemen bir ya da iki eliyle ağzını kapatır; bu jest ömür boyu sürer, sadece incelir."
+  },
+  {
+   "soru": "Çizimdeki genç kızın jesti kitaba göre hangi jestin gençlikteki biçimidir?",
+   "secenekler": [
+    "Burna dokunmanın",
+    "Omuzları silkmenin",
+    "Saçını kıvırmanın",
+    "Ağzı kapatmanın"
+   ],
+   "aciklama": "Gençler yalan söylerken eli ağza götürür ama kapatmak yerine parmaklarla dudak çevresini hafifçe ovar."
+  },
+  {
+   "soru": "Kitaba göre bu tür bir burun teması hangi jestin yetişkin sürümüdür?",
+   "secenekler": [
+    "Ağzı kapatma jestinin",
+    "Çeneyi okşama jestinin",
+    "Eleştirel değerlendirmenin",
+    "Avuç gösterme jestinin"
+   ],
+   "aciklama": "Yetişkinde el ağza gitmek üzereyken son anda çekilir ve burna dokunma olur; kitap bunu Clinton'ın jüri önündeki ifadesiyle örnekler."
+  }
+ ]
+}

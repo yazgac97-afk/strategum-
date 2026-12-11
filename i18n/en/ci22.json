@@ -1,0 +1,498 @@
+{
+"id": "ci22",
+"kitap": "cialdini",
+"bolum": "Chapter 3 — Commitment and Consistency: Hobgoblins of the Mind",
+"baslik": "Start Small and Build: The Foot in the Door and the Magic of Writing",
+"alt": "From Korean POW camps to the sales desk: how small steps change self-image",
+"ozet": "The “lenient policy” used in the Chinese prisoner-of-war camps of the Korean War shows how small, seemingly trivial commitments can be built up step by step. In this module you will learn the foot-in-the-door technique, Freedman and Fraser's startling findings, and why written commitments are so powerful. We will talk both about recognizing these techniques and protecting yourself, and about using them for honest purposes.",
+"dersler": [
+{
+"baslik": "The Chinese prison camps' “lenient policy”",
+"metin": "American soldiers who ended up in camps run by the Chinese Communists during the Korean War met treatment very different from that of the North Koreans, who favored savagery. The Chinese specifically avoided the appearance of brutality and called their approach the “lenient policy”; according to the book, it was in reality a concerted and sophisticated psychological assault. Intensive questioning of returning prisoners after the war showed that some successes of the program were unsettling. Unlike American POWs in World War II, the prisoners readily informed on one another, and escape plans were quickly uncovered. As Dr. Edgar Schein, one of the principal investigators, wrote: “When an escape did occur, the Chinese usually recovered the man easily by offering a bag of rice to anyone turning him in.” According to the book, nearly all prisoners in the Chinese camps collaborated with the enemy in one form or another.",
+"noktalar": [
+"North Korea: harshness and punishment; China: the “lenient policy”",
+"The goal: collaboration without brute force",
+"Prisoners informed on one another",
+"The price of turning in an escapee: a bag of rice"
+]
+},
+{
+"baslik": "Start small and build",
+"metin": "How do you get collaboration from soldiers trained to give nothing but name, rank and serial number? The Chinese answer was elementary: start small and build. Prisoners were first asked to agree with statements so mild as to seem inconsequential, such as “The United States is not perfect” or “In a Communist country, unemployment is not a problem.” Then they would be asked to say what those flaws were, then to write them in a list and sign it, then to read the list in a discussion group: “After all, it's what you really believe, isn't it?” Later they would be asked to write an essay on the subject, and the essay would be used, with their name, in radio broadcasts. Suddenly the man would find himself a “collaborator.” Knowing that he had written it without any strong threat, he would often change his self-image to fit that label and move toward even more collaboration.",
+"noktalar": [
+"Trivial statement → explanation → signed list → reading to the group → essay → radio",
+"Each step is tied to the one before",
+"The label: “collaborator”",
+"An action taken without coercion changes the self-image"
+]
+},
+{
+"baslik": "The small order in sales: the goal is commitment, not profit",
+"metin": "Cialdini notes that the same approach is used constantly in business. For the salesperson, the strategy is to obtain a large sale by starting with a small one. The purpose of that small transaction is not profit but commitment; larger purchases are expected to flow naturally from it. An article in American Salesman magazine says so openly: a small order paves the way for full-line distribution. Even if the profit hardly compensates for the effort of the call, the person who has signed the order is no longer a “prospect” but a “customer.”",
+"noktalar": [
+"Start with a small sale to get a large one",
+"The goal of the first sale is commitment, not profit",
+"The person who signs becomes a “customer,” not a “prospect”",
+"A change of label changes behavior"
+]
+},
+{
+"baslik": "The foot-in-the-door technique: Freedman and Fraser's DRIVE CAREFULLY sign",
+"metin": "The tactic of starting with a small request to gain compliance with a larger one is called the foot-in-the-door technique. Psychologists Jonathan Freedman and Scott Fraser published their striking data in the mid-1960s. A researcher posing as a volunteer worker went door to door in California asking homeowners to allow a huge, poorly lettered DRIVE CAREFULLY sign, one that would almost completely obscure the house, to be installed on their front lawns. Eighty-three percent of the other residents in the area refused the request. But 76 percent of one particular group offered their lawns. About two weeks earlier, this group had agreed to another volunteer's request to display a little three-inch-square card reading BE A SAFE DRIVER in their windows. A trivial request had opened the door to a much bigger one.",
+"noktalar": [
+"Foot in the door: small request → large request",
+"Normal refusal rate: 83%",
+"Agreement among those who accepted the small card: 76%",
+"The interval between the two: about two weeks"
+]
+},
+{
+"baslik": "Different topic, same effect: the “keeping California beautiful” petition",
+"metin": "Freedman and Fraser didn't stop there. Another group of homeowners was first asked to sign a petition in favor of “keeping California beautiful”; since almost no one is against such an issue, nearly everyone signed. About two weeks later a new “volunteer worker” went to the same homes and asked for the huge DRIVE CAREFULLY sign. Approximately half of these people consented, even though their earlier small commitment was not to driver safety but to an entirely different topic, state beauty. After considering and discarding other explanations, the researchers concluded: signing the petition had changed the view these people had of themselves. They now saw themselves as public-spirited citizens who acted on their civic principles.",
+"noktalar": [
+"The first request was on another topic: state beauty",
+"Even so, about half accepted the huge sign",
+"What really changed: the person's view of himself",
+"The new self-image: “someone who cooperates with good causes”"
+]
+},
+{
+"baslik": "When self-image changes: why Cialdini doesn't sign petitions",
+"metin": "According to Freedman and Fraser, a person who agrees to a request may become, in his own eyes, “the kind of person who does this sort of thing, who agrees to requests made by strangers, who takes action on things he believes in, who cooperates with good causes.” That is why one must be very careful about agreeing to trivial requests: a small yes can open the door not only to similar, larger requests but also to other large favors that are only remotely connected. This general effect is what scares Cialdini most; he is now rarely willing to sign a petition, even for a position he supports. None of the homeowners could have guessed that the petition carrier was really interested in the sign. Foot-in-the-door experts are all excited about the same thing: using small commitments to turn citizens into “public servants,” prospects into “customers,” prisoners into “collaborators.”",
+"noktalar": [
+"A small “yes” can change a person's identity",
+"The effect can spread to unrelated requests",
+"Cialdini rarely signs even petitions he supports",
+"Once self-image changes, it becomes open to exploitation"
+]
+},
+{
+"baslik": "The real Chinese goal: changing attitudes (Dr. Henry Segal)",
+"metin": "Not every commitment changes self-image; certain conditions are required, and to understand them we must look again at the Korean camps. The main intent of the Chinese was not simply to extract information but to change the prisoners' views of themselves, their country, the war and communism. Dr. Henry Segal, head of the neuropsychiatric team that examined returning prisoners, reported that war-related beliefs had shifted substantially. The majority of the men believed the Chinese story that the United States had used germ warfare; many felt their own side had started the war. Some, though they disliked the Chinese Communists, praised them for “the fine job they have done in China.” Measured in terms of defection, disloyalty, changed attitudes and poor morale, Segal concluded that “their efforts were highly successful.”",
+"noktalar": [
+"The goal was not information but changing hearts and minds",
+"Most prisoners had come to believe the germ-warfare story",
+"Political attitudes shifted too",
+"Segal: the effort was “highly successful”"
+]
+},
+{
+"baslik": "The magic act: our behavior tells us who we are",
+"metin": "We judge what a person truly feels less from his words than from his deeds. What the Chinese discovered was that the person himself uses the same evidence: our behavior is a primary source of information about our beliefs, values and attitudes. So they arranged the camps so that prisoners would consistently act in the desired ways. Writing was one confirming action they urged incessantly: listening quietly or agreeing verbally was never enough; the men were always pushed to write it down. As Schein describes it, if a prisoner refused to write the desired answer voluntarily, he was asked to copy it from the notebooks, which must have seemed a harmless concession. According to Cialdini, once we have seen how far seemingly trivial commitments can lead, we should not trust such “harmless” concessions.",
+"noktalar": [
+"Others judge us by our actions, and so do we",
+"Behavior → self-perception",
+"Verbal agreement is not enough; it must be written",
+"Those who would not write voluntarily were made to copy"
+]
+},
+{
+"baslik": "Two advantages of a written statement and the Jones–Harris Castro experiment",
+"metin": "The first advantage of a written statement is that it provides physical evidence that the act occurred: a person cannot forget or deny to himself what is there in his own handwriting. The second advantage is that it can be shown to others, so it can both persuade its readers and persuade them that the author genuinely believes it. Psychologists Edward Jones and James Harris showed people an essay favorable to Fidel Castro and asked them to guess the author's true feelings. One group was told the author had chosen that side; the other was told he had been required to write it. Even those who knew the author had been assigned the position guessed that he liked Castro. According to the book, unless there is strong evidence to the contrary, observers automatically assume that someone who makes a statement of belief means it.",
+"noktalar": [
+"Advantage 1: undeniable physical evidence",
+"Advantage 2: it can be shown to others",
+"Jones–Harris: belief was attributed even when the essay was known to be required",
+"For the observer, statement = true attitude (click, whirr)"
+]
+},
+{
+"baslik": "Self-image squeezed from both sides: the New Haven housewives",
+"metin": "For a prisoner who wrote a pro-Chinese or anti-American statement, the effect was double-barreled: it was a lasting personal reminder, and it persuaded those around him that it reflected his real beliefs. Cialdini says that what those around us think is true of us largely determines what we ourselves think is true. In one study, after being told they were considered charitable people, housewives in New Haven, Connecticut, gave much more money to a canvasser from the Multiple Sclerosis Association. So after an active commitment, self-image is squeezed from both sides: from the inside, by pressure to bring the image into line with the action; from the outside, by a tendency to adjust the image to the way others perceive us. Because others see us as believing what we wrote, we are pulled toward what we wrote even when we had little choice.",
+"noktalar": [
+"Inner pressure: fitting the image to the action",
+"Outer pressure: fitting the image to others' perception",
+"Housewives told “you're charitable” gave more",
+"How others see us shapes how we see ourselves"
+]
+},
+{
+"baslik": "Letters and essay contests: getting it written without coercion",
+"metin": "In Korea, subtle methods were used to get prisoners to write what was wanted without coercion. Prisoners eager to let their families know they were alive knew the mail was censored and that only some letters were let out. To get their letters through, some began adding peace appeals, claims of kind treatment and statements sympathetic to communism. The Chinese were happy to go along: their worldwide propaganda benefited, and many prisoners went on record without a finger of force being raised. Political essay contests were also held regularly in camp; the prizes were small but scarce things such as a few cigarettes or a bit of fruit. The prize was occasionally given to essays that generally supported the United States but bowed once or twice to the Chinese view. So prisoners kept participating because they saw they could win by writing in favor of their country, but without realizing it they shaded their essays a little toward communism.",
+"noktalar": [
+"Propaganda lines were added so letters would get through",
+"Essay prizes were small but scarce",
+"The prize sometimes went to “moderate” essays",
+"Unnoticed small concessions became commitments to be built on"
+]
+},
+{
+"baslik": "The magic of writing in business: Amway, cooling-off laws and testimonial contests",
+"metin": "Amway asks its sales staff to set individual goals and write them down; its training text says there is “something magical about writing things down.” Some door-to-door sales companies also use writing against cooling-off laws, which give customers the right to cancel within a few days for a full refund. Because people in high-pressure sales often buy after being duped or intimidated, cancellations soared once the laws were passed. The simple solution: the customer, not the salesperson, fills out the sales agreement; according to the training program of a prominent encyclopedia company, this proved “a very important psychological aid in preventing customers from backing out of their contracts.” The “Why I like it in 25, 50 or 100 words” contests of companies such as Procter & Gamble and General Foods serve the same purpose. Often no purchase is required; what matters is getting as many people as possible to go on record in writing praising the product, just like the essay contests in Korea.",
+"noktalar": [
+"Amway: set a goal and write it down",
+"Against cooling-off rights: the customer fills out the contract",
+"“Why I like” contests = praise on record",
+"People live up to what they have written down"
+]
+}
+],
+"puf": [
+"When a seemingly trivial first request comes your way, pause briefly and ask, “What will this yes say about me?”",
+"Before signing a petition, survey or campaign, ask whether that signature is laying the groundwork for other things that may be asked of you later.",
+"If a salesperson says “It's just a trial order, no risk,” remember that the real purpose of the first order may be to put you into a “customer” identity.",
+"If someone asks you for something in writing (a form, a review, a statement), know that what you write will bind you and others far more than a spoken remark.",
+"It is no accident when a salesperson asks you to fill out the contract yourself; it is harder to back out of something written in your own hand.",
+"If a positive label someone gives you (“You're such a generous person”) is immediately followed by a request, evaluate the label separately from the request.",
+"Use the power of writing for your own goals: write your goal on paper and add a date; what Amway calls the “magic” of writing works for you too.",
+"If you want support from your team, first ask for a small, genuine contribution; a larger request that follows will be accepted more easily, but do this only for honest purposes.",
+"When requests grow step by step with the line “You already said this, didn't you?”, evaluate each step separately; having accepted the previous one does not require you to accept the new one.",
+"Before sending a “why I love this brand” entry to a contest, be aware that it is a statement that binds you to that brand.",
+"Even when you read a statement that was written under compulsion, you tend to assume the author believes it; consciously take the context (was it required?) into account.",
+"If you notice that small concessions in a relationship or at work are adding up and changing your identity, stop and ask, “Did I take these steps of my own free will?”"
+],
+"senaryolar": [
+{
+"durum": "A software company offers you a very small order, saying, “Just a one-month trial, the minimum package, we don't even make a profit on it.” After the first order, the sales rep calls you every month proposing bigger packages.",
+"soru": "According to the sales logic Cialdini describes, what is the real function of the small first order?",
+"secenekler": [
+"For the company to make a high profit on the first order",
+"A test to prove the product's quality to you",
+"Turning you from a “prospect” into a “customer”",
+"Showing how low the prices are compared with the market"
+],
+"aciklama": "According to the American Salesman article, the purpose of the small first order is not profit but commitment; the person who signs is now a customer, and larger purchases are expected to flow naturally from that."
+},
+{
+"durum": "Someone on the street asks you to sign a short petition for an environmental campaign you support. Two weeks later someone from the same association calls and asks you to volunteer on weekends and hang a large banner in front of your house.",
+"soru": "According to Freedman and Fraser's findings, what should you watch out for here?",
+"secenekler": [
+"That the first signature eases the big request via your self-image",
+"That the association waiting two weeks is pure coincidence and unimportant",
+"That signing a petition does not affect any later behavior",
+"That the banner request is evaluated independently of the first signature"
+],
+"aciklama": "About half of those who signed the petition accepted the huge sign even though the topic was entirely different. A signature makes people see themselves as “someone who cooperates with good causes”; the big request is built on that image."
+},
+{
+"durum": "A door-to-door salesperson hands you the sales contract and says, “You fill in the form, it's more official that way.” You know that in your country you have a right to cancel within a few days.",
+"soru": "According to the information in the book, what is the likely purpose behind this request?",
+"secenekler": [
+"The salesperson simply dislikes writing",
+"Preventing possible spelling mistakes in the contract",
+"Shifting all legal responsibility to the customer",
+"Making it harder to back out of what you wrote yourself"
+],
+"aciklama": "Some companies have customers fill out the contract to counter cooling-off laws; an encyclopedia company's training program describes this as an important psychological aid in preventing customers from backing out."
+},
+{
+"durum": "You've joined a new gym and are struggling to go regularly. You are looking for a way to motivate yourself.",
+"soru": "Based on what this chapter describes, which method works best in your favor?",
+"secenekler": [
+"Keeping the goal in mind and telling no one",
+"Writing the goal down concretely on paper",
+"Rethinking and changing the goal every day",
+"Leaving the goal vague and going with the flow"
+],
+"aciklama": "As in the Amway example, writing a goal down strengthens commitment; a written statement is undeniable evidence and pushes a person to live consistently with what they wrote."
+},
+{
+"durum": "A customer representative on the phone asks, “You're a conscious, responsible consumer when it comes to these things, aren't you?” After you say “Yes,” they offer an expensive protection package.",
+"soru": "In light of the New Haven housewives study, what is happening here?",
+"secenekler": [
+"The representative is asking a personal question just to get to know you",
+"The positive label makes your decision completely independent",
+"You are expected to act consistently with the label given to you",
+"This question has no measurable effect on the sale"
+],
+"aciklama": "Housewives told they were seen as “charitable” gave more. A label someone gives us squeezes our self-image from the outside; evaluating the label and the request separately protects you."
+},
+{
+"durum": "A colleague invites you to “just give some input” on a small draft. Then they ask for your name to appear in the presentation, and then for you to defend the project before management. At every step they say, “You already supported this idea.”",
+"soru": "What is the healthiest approach to protect yourself?",
+"secenekler": [
+"Evaluating each new request separately from the previous one",
+"Accepting every request to the end because you gave input",
+"Abruptly cutting off all communication with your colleague",
+"Complaining to your manager and blocking the project entirely"
+],
+"aciklama": "In the prison camps, too, the question “After all, it's what you really believe, isn't it?” produced bigger and bigger commitments step by step. Knowing that a small contribution creates no duty to accept every later request protects you."
+},
+{
+"durum": "On a news site you read that an official praised a particular policy during a “mandatory press statement.” As you read, you think, “So he really thinks that.”",
+"soru": "According to the Jones and Harris experiment, what can be said about this thought?",
+"secenekler": [
+"Mandatory statements always reflect the true attitude best",
+"Observers attribute no belief to the author once they know it was required",
+"Such statements have no effect at all on observers",
+"Even knowing it was required, we take the statement as a true attitude"
+],
+"aciklama": "Even those who knew the Castro essay was written under assignment guessed that the author liked Castro. Consciously taking the context into account corrects this automatic inference."
+}
+],
+"sorular": [
+{
+"soru": "What was the name of the approach used in the Chinese prison camps?",
+"secenekler": [
+"The strict discipline policy",
+"The lenient policy",
+"The open-door policy",
+"The reeducation program"
+],
+"aciklama": "Avoiding the appearance of brutality, the Chinese called it the “lenient policy”; according to the book, it was really a sophisticated psychological assault."
+},
+{
+"soru": "According to Dr. Edgar Schein, how did the Chinese usually recover an escaped prisoner?",
+"secenekler": [
+"By searching the camp with dogs",
+"By frightening other prisoners with collective punishment",
+"By offering a bag of rice to anyone turning him in",
+"By having the prisoner's family write letters"
+],
+"aciklama": "According to Schein, offering a bag of rice to anyone who turned the escapee in was usually enough to get him back."
+},
+{
+"soru": "What were the first statements the Chinese asked prisoners to make like?",
+"secenekler": [
+"So mild as to seem inconsequential",
+"Long, openly anti-American declarations",
+"Detailed reports containing military secrets",
+"Signed documents informing on their friends"
+],
+"aciklama": "They began with seemingly trivial statements such as “The United States is not perfect” and then moved step by step to bigger requests."
+},
+{
+"soru": "According to the American Salesman article, what is the purpose of a small order?",
+"secenekler": [
+"Covering the cost of the sales call",
+"Finding out competitors' prices",
+"Collecting feedback about the product",
+"Turning the prospect into a customer"
+],
+"aciklama": "Even if the profit hardly compensates for the effort of the call, the person who signs the order is now a customer; the way to full-line distribution has been paved."
+},
+{
+"soru": "In the Freedman and Fraser experiment, what was the refusal rate for the huge sign among residents who had not received a small request beforehand?",
+"secenekler": [
+"76 percent",
+"83 percent",
+"About 50 percent",
+"17 percent"
+],
+"aciklama": "Eighty-three percent of the other residents in the area refused the request; 76 percent of the group that had accepted the small card offered their lawns."
+},
+{
+"soru": "In the Freedman and Fraser experiment, what percentage of the homeowners who had accepted the small BE A SAFE DRIVER card agreed to the huge sign?",
+"secenekler": [
+"17 percent",
+"About 50 percent",
+"76 percent",
+"83 percent"
+],
+"aciklama": "Seventy-six percent of those who had accepted the small card two weeks earlier allowed the huge sign that would almost hide their house."
+},
+{
+"soru": "Why was the response to the huge sign among those who signed the “keeping California beautiful” petition the most surprising?",
+"secenekler": [
+"Because none of them accepted",
+"Because the first signature was on a different topic",
+"Because the sign was a smaller size",
+"Because they had been offered money"
+],
+"aciklama": "The first commitment was to state beauty, not driver safety; even so, about half accepted the huge sign."
+},
+{
+"soru": "How did Freedman and Fraser ultimately explain the petition effect?",
+"secenekler": [
+"By a change in the person's view of himself",
+"By the volunteer's attractive appearance",
+"By people forgetting how to say no",
+"By the sign being aesthetically pleasing"
+],
+"aciklama": "Signing the petition made people see themselves as public-spirited citizens; they accepted the sign to be consistent with that new image."
+},
+{
+"soru": "What scares Cialdini most about small commitments?",
+"secenekler": [
+"That they only produce yeses to requests on the same topic",
+"That they lead to serious financial losses over time",
+"That they also open the door to remotely related large requests",
+"That we appear inconsistent in others' eyes"
+],
+"aciklama": "The author fears the general effect by which small commitments alter self-image and lay the groundwork for many remotely related large requests; that is why he is rarely willing to sign a petition."
+},
+{
+"soru": "According to Dr. Henry Segal's report, what did most returning prisoners believe?",
+"secenekler": [
+"That North Korea started the war",
+"That communism would work in America",
+"That China treated prisoners badly",
+"That the United States had used germ warfare"
+],
+"aciklama": "According to Segal, most prisoners believed the Chinese story that the United States had used germ warfare; many felt their own side had started the war."
+},
+{
+"soru": "According to Cialdini, what do people look to most to decide who they are?",
+"secenekler": [
+"The words they say to others",
+"Their own behavior",
+"Their childhood memories",
+"Their dreams and intentions"
+],
+"aciklama": "Just as observers judge a person by his actions, the person judges himself by his behavior; behavior is a primary source of information about beliefs and values."
+},
+{
+"soru": "What did the Chinese do if a prisoner refused to write the desired answer voluntarily?",
+"secenekler": [
+"Locked him in solitary confinement for days",
+"Banned his letters completely",
+"Had him copy the answer from the notebooks",
+"Offered him a bigger reward"
+],
+"aciklama": "As Schein reports, the prisoner was asked to write out the question and the pro-Communist answer, and if he would not do so voluntarily, to copy it from the notebooks."
+},
+{
+"soru": "Which is the first advantage of a written statement?",
+"secenekler": [
+"It is undeniable evidence of the act",
+"The author can easily change his mind later",
+"It takes less effort than a verbal statement",
+"It has no effect whatsoever on the reader"
+],
+"aciklama": "A person cannot forget or deny to himself what he wrote in his own handwriting; this pushes him to bring his beliefs and self-image into line with what was written."
+},
+{
+"soru": "In the Jones and Harris experiment, what did participants who knew the author had been required to write in favor of Castro conclude?",
+"secenekler": [
+"That the author hated Castro",
+"That the author was neutral",
+"That the author's opinion could not be known",
+"That the author liked Castro"
+],
+"aciklama": "Even those who knew it was required guessed that the author liked Castro; unless there is strong evidence to the contrary, a statement is taken to be a true attitude."
+},
+{
+"soru": "After being told what did the New Haven housewives give more money?",
+"secenekler": [
+"That their neighbors had given a lot",
+"That they were seen as charitable",
+"That the donation was tax-deductible",
+"That the campaign would end soon"
+],
+"aciklama": "The women who learned they were considered charitable gave much more money to the Multiple Sclerosis Association's canvasser."
+},
+{
+"soru": "According to the book, from which two directions is self-image pressured after an active commitment?",
+"secenekler": [
+"From emotion and from abstract logic",
+"From the past and from an imagined future",
+"From the action and from others' perception",
+"From authority and from close peers"
+],
+"aciklama": "From the inside there is pressure to bring the image into line with the action; from the outside there is a tendency to adjust the image to how others perceive us."
+},
+{
+"soru": "Why did the Chinese sometimes give the prize in camp essay contests to essays that favored the United States?",
+"secenekler": [
+"So that prisoners would keep participating voluntarily",
+"Because the judges did not know English well",
+"Because there was a rule to distribute prizes equally",
+"Because they had completely abandoned their propaganda aim"
+],
+"aciklama": "Seeing they could win even by writing in favor of their own country, prisoners kept participating; but without realizing it, they shaded their essays a little toward communism."
+},
+{
+"soru": "What simple method did some door-to-door sales companies use against cooling-off laws?",
+"secenekler": [
+"Hiding the refund period from the customer",
+"Having the customer fill out the contract",
+"Selling the product at a steep discount",
+"Calling the customer every day to check in"
+],
+"aciklama": "Having the customer, rather than the salesperson, fill out the contract drastically reduced cancellations."
+},
+{
+"soru": "According to Cialdini, what is the real benefit to companies of “Why I like” testimonial contests?",
+"secenekler": [
+"Earning direct revenue from product sales",
+"Making the winners the face of their ads",
+"Gathering new product ideas",
+"Getting large numbers of people to praise the product in writing"
+],
+"aciklama": "As with the essay contests in Korea, the aim is to get as many people as possible to go on record in writing as liking the product and to believe what they wrote."
+}
+],
+"kartlar": [
+{
+"on": "The lenient policy",
+"arka": "The psychological approach in the Chinese camps of the Korean War that relied on commitment and consistency pressures instead of brute force."
+},
+{
+"on": "The basic Chinese formula",
+"arka": "Start small and build."
+},
+{
+"on": "The chain of steps in the prison camp",
+"arka": "Trivial statement → explaining the flaws → signed list → reading it in a group → essay → radio broadcast → “collaborator” identity."
+},
+{
+"on": "The price of an escaped prisoner (Schein)",
+"arka": "A bag of rice: offered to whoever turned him in; the escapee was usually recovered easily."
+},
+{
+"on": "The purpose of a small order in sales",
+"arka": "Commitment, not profit: the person who signs becomes a “customer,” not a “prospect.”"
+},
+{
+"on": "The foot-in-the-door technique",
+"arka": "Starting with a small request in order to gain compliance with a related, larger request later."
+},
+{
+"on": "Freedman–Fraser: the DRIVE CAREFULLY numbers",
+"arka": "83% of other residents refused; 76% of those who had accepted the small card two weeks earlier agreed."
+},
+{
+"on": "Freedman–Fraser: the petition group",
+"arka": "About half of those who signed the “keeping California beautiful” petition accepted the huge sign despite the different topic."
+},
+{
+"on": "Explaining the petition effect",
+"arka": "The signature made people see themselves as public-spirited citizens who cooperate with good causes."
+},
+{
+"on": "Cialdini and petitions",
+"arka": "He rarely signs petitions, even for positions he supports, because they could change his self-image in ways he does not want."
+},
+{
+"on": "Dr. Henry Segal's finding",
+"arka": "Most returning prisoners believed the United States had used germ warfare; the Chinese effort was “highly successful.”"
+},
+{
+"on": "The self-perception principle",
+"arka": "Our behavior is a primary source of information about who we are; we judge ourselves by our actions."
+},
+{
+"on": "Two advantages of a written statement",
+"arka": "1) Undeniable physical evidence. 2) It can be shown to others and persuades them that the author believes it."
+},
+{
+"on": "The Jones–Harris Castro experiment",
+"arka": "Even those who knew the author had been required to write it guessed that he liked Castro."
+},
+{
+"on": "The New Haven housewives",
+"arka": "When told they were considered charitable, they gave more to the Multiple Sclerosis Association."
+},
+{
+"on": "The two pressures that squeeze self-image",
+"arka": "From the inside: fitting the image to the action. From the outside: fitting the image to others' perception."
+},
+{
+"on": "The camp essay contests",
+"arka": "Small but scarce prizes; moderate essays were sometimes rewarded → prisoners unknowingly shaded their writing toward communism."
+},
+{
+"on": "Amway's advice",
+"arka": "Set a goal and write it down; when you reach it, set another and write that down too."
+},
+{
+"on": "The tactic against cooling-off laws",
+"arka": "Having the customer fill out the contract; backing out of what you wrote yourself becomes harder."
+},
+{
+"on": "“Why I like” contests",
+"arka": "Often no purchase required; the aim is for people to praise the product in writing and believe what they wrote."
+}
+],
+"gorsel_sorular": []
+}

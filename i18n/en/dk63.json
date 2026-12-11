@@ -1,0 +1,598 @@
+{
+ "id": "dk63",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "The Endowment Effect",
+ "alt": "Why does what we own suddenly become more valuable?",
+ "ozet": "Starting from the reference point missing from indifference curves, this module covers the tendency to preserve the status quo and the endowment effect. Its main topics are Professor R’s wines, the mugs experiment, the difference between Sellers, Choosers and Buyers, experienced traders, and decision making under poverty.",
+ "dersler": [
+  {
+   "baslik": "Indifference curves",
+   "metin": "Figure 11, familiar from introductory economics classes, shows an individual’s “indifference map” for two goods: annual income on the vertical axis and annual vacation days on the horizontal axis. Each point on the map is a particular combination of income and leisure. Each indifference curve connects combinations that are equally desirable (that have the same utility). If people were willing to “sell” vacation days at the same price regardless of how much income and leisure they had, the curves would turn into parallel straight lines. The convex shape of the curves indicates diminishing marginal utility: the more leisure you have, the less you care for an extra day of it; and as your income grows, an extra dollar is worth less, and the amount you are willing to give up for a day of leisure increases. All points on the same curve are equally attractive; if A and B are on the same curve, you need no incentive to move between them.",
+   "noktalar": [
+    "Axes: income (dollars/year) and leisure (days/year)",
+    "Indifference curve = combinations that give the same utility",
+    "Convex shape = diminishing marginal utility",
+    "On the same curve, no incentive is needed to move between A and B (in theory)"
+   ]
+  },
+  {
+   "baslik": "What is missing from the map: the reference point",
+   "metin": "This figure has appeared in every economics textbook written in the last hundred years, and millions of students have stared at it; few have noticed what is missing. What is missing is the individual’s current income and leisure. If you are a salaried employee, your employment terms specify a salary and a number of vacation days; this is a point on the map, and it is your reference point, your status quo. Because the figure does not show it, it invites you to believe the reference point does not matter; according to Kahneman, this is Bernoulli’s error all over again. The representation implicitly assumes that your utility depends only on your present situation, that the past is irrelevant, and that you evaluate a possible job independently of the terms of your current one. Kahneman says these assumptions are completely unrealistic in this case and in many others. We so often encounter situations in which the reference point clearly matters that this omission from the map is a surprising case of blindness. In labor negotiations, both sides know that the reference point is the existing contract; the negotiation proceeds through mutual demands for concessions relative to that point. The role of loss aversion in bargaining is also well understood: making concessions hurts. If you have changed jobs or cities (or even just considered it), you will remember that you coded the features of the new place as pluses and minuses relative to where you were; most likely the disadvantages loomed larger than the advantages. It is hard to accept changes for the worse. For example, the minimal wage that unemployed workers would accept for a new job averages 90% of their previous wage, and it drops by less than 10% over a year.",
+   "noktalar": [
+    "What is missing: the current salary and vacation days (the reference point)",
+    "The figure tacitly assumes the past is irrelevant; Bernoulli’s error repeated",
+    "In labor negotiations the reference = the existing contract; concessions hurt",
+    "When changing jobs or cities, pluses and minuses are coded relative to the current place",
+    "Disadvantages loom larger than advantages",
+    "The minimal wage the unemployed accept: ~90% of the previous wage; it drops by less than 10% in a year"
+   ]
+  },
+  {
+   "baslik": "Hedonic twins: Albert and Ben",
+   "metin": "Albert and Ben are “hedonic twins” with identical tastes; both hold starting jobs with little income and little leisure, at point 1 in Figure 11. The firm offers them two improved positions: A, with a $10,000 raise, and B, with an extra day of paid vacation each month (12 days a year). Since both are indifferent, they toss a coin; Albert gets the raise and Ben the extra leisure. Some time later, the company tells them they may switch jobs if they wish. According to standard theory, preferences are stable over time and the twins need little incentive to switch. Prospect theory, by contrast, says both will definitely prefer to stay where they are; the preference for the status quo is a consequence of loss aversion. For Albert, the choice is now between “Stay at A: no gain and no loss” and “Move to B: 12 extra days of vacation and a $10,000 salary cut”; a $10,000 salary cut is very bad news, and a gain of leisure of the same size does not compensate for it. Ben, likewise, does not want to trade his now-precious leisure for extra income.",
+   "noktalar": [
+    "Start: point 1; options A (+$10,000) and B (+12 vacation days)",
+    "Coin toss: Albert took A, Ben took B",
+    "Standard theory: no incentive is needed to switch",
+    "Prospect theory: both stay where they are",
+    "For Albert, B = 12 vacation days + a $10,000 cut"
+   ]
+  },
+  {
+   "baslik": "Status quo bias: tastes are not fixed",
+   "metin": "The twins’ example shows two things the standard indifference curve model does not predict. First, tastes are not fixed; they vary with the reference point. Second, the disadvantages of a change loom larger than its advantages, which creates a bias that favors the status quo. Loss aversion does not mean you will never want to change your situation; the benefits of an opportunity can exceed even overweighted losses. It says only that choices are strongly biased in favor of the reference situation (and generally favor small rather than large changes). Conventional indifference maps and Bernoulli’s representation of states of wealth share the same mistaken assumption: that the utility of a state depends only on that state and is not affected by your history. Correcting this mistake has been one of the achievements of behavioral economics.",
+   "noktalar": [
+    "Tastes vary with the reference point",
+    "The disadvantages of change loom larger than its advantages",
+    "Loss aversion does not mean “never change”",
+    "Choices favor small changes",
+    "The shared error: utility is thought to be independent of history"
+   ]
+  },
+  {
+   "baslik": "Professor R’s wines and the concert ticket",
+   "metin": "The start of behavioral economics can be dated precisely: in the early 1970s, Richard Thaler, then a graduate student in the very conservative economics department of the University of Rochester, began having “heretical” thoughts. He collected behaviors the rational model could not explain, and took special pleasure in irrationalities among his professors. Professor R (later revealed to be Richard Rosett, who became dean of the University of Chicago’s business school) was a wine lover who believed in standard theory. He was reluctant to sell a bottle from his collection even at the high price of $100 (in 1975 dollars!), but at auctions he would never pay more than $35 for a bottle of that quality; between $35 and $100 he would neither buy nor sell. According to theory, the bottle should have had a single value for him: if it was worth $50, he should sell at any price above 50 and buy at any price up to 50. Thaler called this the endowment effect. A similar example: you bought a ticket for $200 to a sold-out concert by a popular band, and you would have been willing to pay up to $500; you see online that $3,000 is being offered. Most people do not sell: their lowest selling price is above $3,000, their maximum buying price $500.",
+   "noktalar": [
+    "Thaler collected behaviors the rational model could not explain at Rochester",
+    "Professor R = Richard Rosett",
+    "At least $100 to sell, at most $35 to buy",
+    "According to theory, the buying and selling prices should have been the same",
+    "Ticket: buying limit $500, selling limit above $3,000"
+   ]
+  },
+  {
+   "baslik": "Thaler meets prospect theory",
+   "metin": "Chance intervened: at a conference Thaler met a former student of Kahneman and Tversky and obtained an early draft of prospect theory. He quickly realized that the loss-averse value function could explain the endowment effect and other puzzles in his collection. The solution was to abandon the idea that Professor R had a single utility for the state of owning a particular bottle. The willingness to buy or sell the bottle depends on the reference point: if he owns the bottle, he considers the pain of giving it up; if he does not, he considers the pleasure of getting it. Because of loss aversion, these values are not equal; giving up a nice wine is more painful than getting an equally good bottle is pleasurable. The first application of prospect theory to an economic puzzle was a significant milestone in the development of behavioral economics. Thaler later spent a year at Stanford with Kahneman and Tversky; seven years later, with one of the Russell Sage Foundation’s first grants, he spent another year with Kahneman in Vancouver, where, together with the local economist Jack Knetsch, they shared an interest in the endowment effect, the rules of economic fairness, and spicy Chinese food.",
+   "noktalar": [
+    "Thaler read an early draft of prospect theory by chance",
+    "When owning: the pain of giving up; when not owning: the pleasure of getting",
+    "Loss aversion makes the two values unequal",
+    "The first application to an economic puzzle = a milestone in behavioral economics",
+    "The Vancouver year: Thaler, Kahneman, Jack Knetsch"
+   ]
+  },
+  {
+   "baslik": "For use or for exchange?",
+   "metin": "The starting point of the research was that the endowment effect is not universal. If someone asks you to change a $5 bill for five singles, you hand them over without any sense of loss. There is not much loss aversion when you shop for shoes either: for the merchant, the shoes have always been a cumbersome proxy for the money he hopes to collect from a customer, and you were effectively holding the money as a proxy for the shoes you intended to buy. In routine commercial exchanges there is no loss aversion on either side. The distinctive feature is this: the merchant’s shoes and your shoe budget are held “for exchange.” Goods such as wine and Super Bowl tickets, by contrast, are held “for use,” to be consumed or enjoyed. Your leisure time and the standard of living your income supports are not held for sale or exchange either.",
+   "noktalar": [
+    "The endowment effect is not universal",
+    "$5 → five $1 bills: no sense of loss",
+    "In routine trade there is no loss aversion on either side",
+    "Held for exchange: the merchant’s goods, the shopping budget",
+    "Held for use: wine, a Super Bowl ticket, leisure time"
+   ]
+  },
+  {
+   "baslik": "The tokens and mugs experiment",
+   "metin": "Knetsch, Thaler and Kahneman designed an experiment to show the difference between goods held for use and for exchange; they borrowed part of the method from Vernon Smith, the founder of experimental economics (with whom Kahneman would share the Nobel Prize years later). In Smith’s method, a limited number of tokens are distributed in a “market”; at the end of the experiment, whoever holds a token redeems it for cash, and the redemption value differs from person to person. Everyone sees the offers to buy and sell publicly; the results are as regular as a physics demonstration: those for whom the token has little value sell it at a profit to those who value it more. Theory correctly predicts both the final price and the number of tokens that change hands; if half the participants were randomly given tokens, half of the tokens change hands. The token rounds replicated Smith’s finding perfectly. Then a market was set up for a coffee mug decorated with the university insignia, worth about $6 at the time (about double that today); the mugs were distributed randomly to half the participants. The average selling price came out at about double the average buying price, and the estimated number of trades was less than half of what standard theory predicted. The magic of the market did not work for a good the owners expected to use.",
+   "noktalar": [
+    "Method from Vernon Smith: tokens with different redemption values",
+    "For tokens, the number of trades matched the theory exactly",
+    "Mug: ~$6 at the time, given randomly to half the participants",
+    "Selling price ~2 times the buying price",
+    "The number of trades was less than half the prediction"
+   ]
+  },
+  {
+   "baslik": "Sellers, Choosers and Buyers",
+   "metin": "In Kahneman’s favorite variant, a third group was added to Sellers and Buyers: Choosers. Buyers had to buy the mug with their own money; Choosers could receive either a mug or a sum of money, and they indicated the amount they considered equivalent to the mug. The results: Sellers $7.12, Choosers $3.12, Buyers $2.87. The gap between Sellers and Choosers is remarkable because they actually face the same choice: both go home with either a mug or money. The only difference is the emotion of the moment; the Sellers’ high price reflects a reluctance to give up an object they already own. This reluctance can be seen even in babies, who show great agitation when a toy is taken away; loss aversion is built into the automatic evaluations of System 1. The values of Buyers and Choosers are close to each other; this shows that Buyers do not experience spending money on the mug as a loss.",
+   "noktalar": [
+    "Sellers: $7.12",
+    "Choosers: $3.12",
+    "Buyers: $2.87",
+    "Seller and Chooser face the same choice; the difference is the emotion of the moment",
+    "Buyer ≈ Chooser: spending money is not experienced as a loss"
+   ]
+  },
+  {
+   "baslik": "Brain images, the 2:1 ratio and the pen and chocolate",
+   "metin": "Brain imaging confirms the difference: selling goods one would normally use activates brain regions associated with disgust and pain. Buying also activates these regions, but only when the price is perceived as too high; buying at especially low prices is a pleasurable event. The value Sellers set on the mug is a bit more than twice that of Choosers and Buyers; this ratio is very close to the loss aversion coefficient in risky choice. A ratio of about 2:1 has appeared in many domains, including households’ response to price changes: customers increase their purchases of eggs, orange juice or fish when prices drop and reduce them when prices rise, but the effect of price increases (losses relative to the reference price) is about twice as large as the effect of decreases. In a simpler experiment by Jack Knetsch, two classes filled out a questionnaire and were given a gift that remained in front of them: in one session an expensive pen, in the other a bar of Swiss chocolate. At the end of the class, everyone was allowed to trade their gift for the other; only about 10% of the participants traded.",
+   "noktalar": [
+    "Selling a good for use: disgust and pain regions are active",
+    "Buying: these regions are active only if the price is too high",
+    "Seller/Buyer ratio ≈ 2:1 ≈ the loss aversion coefficient",
+    "The effect of a price increase is ~2 times that of a decrease (eggs, orange juice, fish)",
+    "Pen and chocolate: only ~10% traded"
+   ]
+  },
+  {
+   "baslik": "Thinking like a trader: condos and baseball cards",
+   "metin": "Observations from real markets also show the power of these concepts. A study of the Boston condo market during a downturn compared owners of similar units who had bought at different prices. For a rational agent, the buying price is irrelevant history; but owners with a high reference point, facing larger losses, set a higher price on their dwelling, spent longer trying to sell, and eventually received more money. It is also well known that reference points are labile, and that the endowment effect can be eliminated by changing the reference point. No endowment effect is expected from owners who view their goods as carriers of value for future exchanges. The experimental economist John List found at baseball card conventions that novice traders were reluctant to part with their cards, and that this reluctance disappeared with experience. At one convention, List gave a random mug or a chocolate bar of equal value in return for a short survey, and offered a trade as people were leaving: only 18% of inexperienced traders traded, compared with 48% of experienced traders. Knetsch also found that participants showed an endowment effect only after they had physically held the good for a while. Kahneman notes with humor that economists of the standard persuasion might therefore say Knetsch had spent too much time with psychologists; the different methodological concerns of experimental economists and psychologists are still evident in the debate about the endowment effect. According to Kahneman, veteran traders have learned to ask the correct question: “How much do I want to have that mug, compared with other things I could have instead?” This is the question Econs ask, and with it there is no endowment effect.",
+   "noktalar": [
+    "Boston condos: high buying price → high asking price, longer time to sell, more money",
+    "Reference points are labile; the effect can be eliminated",
+    "List: 18% of the inexperienced and 48% of the experienced traded",
+    "Knetsch: the effect required holding the good physically for a while",
+    "The right question: how much do I want this, compared with other things I could have instead?"
+   ]
+  },
+  {
+   "baslik": "Decision making under poverty and cultural differences",
+   "metin": "Recent studies of “decision making under poverty” suggest that the poor are another group in which the endowment effect is not expected. In prospect theory, being poor is living below one’s reference point. There are goods the poor need and cannot afford, so they are always “in the losses”; small amounts of money they receive are perceived not as a gain but as a reduced loss, and they remain on the steep limb of the value function. The poor also think like traders, but the dynamics are different: unlike traders, they are not indifferent to the difference between gaining and giving up; their problem is that all their choices are between losses. Money spent on one good is the loss of another good that could have been bought instead; for the poor, costs are losses. Kahneman adds that we all know people for whom spending is painful even though they are objectively well off. There may also be cultural differences in attitudes toward money, and especially toward spending on minor luxuries such as a decorated mug; in samples of American students, buying and selling prices diverge substantially, while among English students the difference is much smaller. According to Kahneman, much remains to be learned about the endowment effect.",
+   "noktalar": [
+    "Being poor = living below one’s reference point",
+    "A small amount of money is perceived not as a gain but as a reduced loss",
+    "For the poor, costs are losses",
+    "Some people who are well off still find spending painful",
+    "In the mugs study the gap is large in the US and small in the UK"
+   ]
+  }
+ ],
+ "puf": [
+  "If the price you ask when selling something is far above what you would pay to buy the same thing, recognize that the endowment effect is at work.",
+  "When deciding whether to keep something you own, ask the experienced trader’s question: “How much do I want this, compared with the things I could have instead?”",
+  "If you are holding on to a house or a stock because “I won’t sell below what I paid,” remember that the purchase price is irrelevant history; loss aversion is at work.",
+  "When evaluating a job offer, accept from the outset that you are using your current job as the reference and that the disadvantages will loom larger than the advantages; consciously balance the list.",
+  "In a negotiation, remember that the other side will feel a concession it makes as its own loss, far more painfully; offer something meaningful in return.",
+  "When raising prices, take into account that demand may fall about twice as sharply as it would rise after a discount of the same size.",
+  "Know that putting a product in someone’s hands with a trial period (physical possession) can create a sense of ownership in them; stay alert to such offers yourself.",
+  "Routine trades (changing money, selling from stock) involve no sense of loss; for “use” goods you are emotionally attached to, your sense of price inflates.",
+  "When you meet resistance to change, assume everyone is using the status quo as the reference; moving in small steps is accepted more easily than a big change.",
+  "If spending always pains you, recognize that this may come from coding every expense as a loss.",
+  "When allocating offices, desks or roles, know that swaps become harder once the decision is announced; collect preferences before the announcement.",
+  "When making an offer to someone living on a tight budget, keep in mind that every expense is the loss of another need."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A colleague said she didn’t care which of two offices she would get. A day after the allocation was announced, you offered to swap offices with her; she flatly refused.",
+   "soru": "Which concept best explains this behavior?",
+   "secenekler": [
+    "Diminishing sensitivity",
+    "The endowment effect",
+    "The possibility effect",
+    "Theory-induced blindness"
+   ],
+   "aciklama": "The line from the book: “She didn’t care which of the two offices she would get, but a day after the announcement was made, she was no longer willing to trade. Endowment effect!”"
+  },
+  {
+   "durum": "A friend flatly refuses to sell his house for less than he paid for it; because the market has fallen, the house has been unsold for months.",
+   "soru": "From Kahneman’s perspective, which statement about this attitude is correct?",
+   "secenekler": [
+    "For a rational agent, the purchase price is the most important information for the decision",
+    "Your friend behaves this way only because he looks at the market value",
+    "This attitude is equally common among buyers and lowers the price",
+    "Loss aversion is at work; the purchase price has become the reference point"
+   ],
+   "aciklama": "The line from the book: “He just hates the idea of selling his house for less money than he paid for it. Loss aversion is at work.” The Boston study also shows that owners with a high reference point ask for higher prices."
+  },
+  {
+   "durum": "A company raised the prices of its products; demand fell far more sharply than it had risen after a discount of the same size last year.",
+   "soru": "According to the chapter, why is this asymmetry expected?",
+   "secenekler": [
+    "A price increase is perceived as a loss relative to the reference price",
+    "Customers never notice price increases",
+    "Discounts always have a stronger effect than price increases",
+    "Demand is completely independent of price"
+   ],
+   "aciklama": "In household data, the effect of price increases (losses relative to the reference price) is about twice that of decreases. “When they raised their prices, demand dried up.”"
+  },
+  {
+   "durum": "Two parties have been renegotiating a contract for months; both find it hard to make concessions even when they would get something in return.",
+   "soru": "According to the book, why is the negotiation stuck?",
+   "secenekler": [
+    "The parties’ lack of information and communication problems between them",
+    "Because losses loom large, making concessions hurts",
+    "Extreme risk seeking by one of the parties",
+    "Contracts not serving as a reference point"
+   ],
+   "aciklama": "The line from the book: “These negotiations are going nowhere because both sides find it difficult to make concessions, even when they can get something in return. Losses loom larger than gains.”"
+  },
+  {
+   "durum": "A wealthy acquaintance of yours gets uneasy at even the smallest expense; he feels as if every dollar he spends were lost.",
+   "soru": "How is this attitude framed in the chapter?",
+   "secenekler": [
+    "It is how an experienced trader thinks",
+    "It is the inevitable result of decision making under poverty",
+    "It is the attitude of a miser who sees every expense as a loss",
+    "It is the natural result of goods held for exchange"
+   ],
+   "aciklama": "The line from the book: “He is a miser, and treats any dollar he spends as a loss.” Kahneman says we all know people who find spending painful although they are objectively well off."
+  },
+  {
+   "durum": "You bought a ticket to a sold-out concert for $200; in fact you would have been willing to pay up to $500. Now someone offers you $3,000 for your ticket, and you don’t want to sell.",
+   "soru": "Why is this situation a puzzle for standard economic theory?",
+   "secenekler": [
+    "Because the ticket price has not been adjusted for inflation",
+    "Because concert tickets are goods held for exchange",
+    "According to theory, your buying and selling limits should be the same",
+    "According to theory, you should have sold the ticket for $200"
+   ],
+   "aciklama": "In standard theory a good has a single value; if your maximum buying price is 500 and your minimum selling price is above 3,000, this is an endowment effect."
+  },
+  {
+   "durum": "At a convention, volunteers were randomly given a mug or a chocolate bar in return for a survey; as they left, they were offered a chance to trade. One group consisted of experienced card traders, the other of novices.",
+   "soru": "According to John List’s findings, what happens?",
+   "secenekler": [
+    "Both groups trade at a rate of about 10%",
+    "18% of the inexperienced and 48% of the experienced trade",
+    "The experienced show a stronger endowment effect",
+    "48% of the inexperienced trade, but only 18% of the experienced"
+   ],
+   "aciklama": "List found that only 18% of inexperienced traders traded their gift, compared with 48% of experienced ones; in an environment where trading was the norm, the experienced showed no endowment effect."
+  },
+  {
+   "durum": "An employee says the company has offered him the chance to switch to a position with 12 extra vacation days a year instead of a $10,000 raise. At first he had seen the two options as equal and had chosen the raise.",
+   "soru": "According to prospect theory, what is he now expected to do?",
+   "secenekler": [
+    "Choose again by tossing a coin",
+    "Switch to the vacation position immediately",
+    "Stay where he is",
+    "Ask for both the raise and the vacation"
+   ],
+   "aciklama": "The Albert example: once he moves to A, his reference point changes; moving to B becomes “12 extra days of vacation and a $10,000 salary cut,” and the pain of the cut outweighs the gain in vacation."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What are the axes of the indifference map in Figure 11?",
+   "secenekler": [
+    "Wealth and happiness",
+    "Income and vacation days",
+    "Price and quantity demanded",
+    "Probability and decision weights"
+   ],
+   "aciklama": "The map shows combinations of annual income (dollars/year) and annual leisure (days/year)."
+  },
+  {
+   "soru": "What does the convex shape of indifference curves show?",
+   "secenekler": [
+    "The tendency toward loss aversion",
+    "The possibility effect",
+    "Diminishing marginal utility",
+    "Status quo bias"
+   ],
+   "aciklama": "The more leisure there is, the less an extra day is worth; the same holds for income."
+  },
+  {
+   "soru": "According to Kahneman, what is missing from the indifference map?",
+   "secenekler": [
+    "The person’s current income and vacation situation",
+    "Differences in the person’s tastes",
+    "The price ratio between income and vacation",
+    "The mathematical formula of the curves"
+   ],
+   "aciklama": "What is missing is the reference point, that is, the status quo: the current salary and vacation days."
+  },
+  {
+   "soru": "On average, what is the minimal wage unemployed workers accept for a new job?",
+   "secenekler": [
+    "50% of the previous wage",
+    "70% of the previous wage",
+    "110% of the previous wage",
+    "90% of the previous wage"
+   ],
+   "aciklama": "It averages 90% of the previous wage and drops by less than 10% over a year."
+  },
+  {
+   "soru": "In the Albert and Ben example, what did position B offer?",
+   "secenekler": [
+    "12 extra days of paid vacation a year",
+    "A $10,000 raise per year",
+    "Working from home one day a week",
+    "A $5,000 raise and 6 vacation days a year"
+   ],
+   "aciklama": "A offered a $10,000 raise, B an extra day of paid vacation each month (12 days a year)."
+  },
+  {
+   "soru": "When Albert, in position A, considers moving to B, how does the structure of the choice change?",
+   "secenekler": [
+    "Moving means a vacation gain and a $10,000 cut",
+    "Moving to B means only and exclusively a gain of 12 vacation days",
+    "Staying at A means a $10,000 loss",
+    "Both options are seen as pure gains"
+   ],
+   "aciklama": "With A as the reference point, moving to B involves both a gain (vacation) and a loss (salary cut); the loss weighs more."
+  },
+  {
+   "soru": "Which two things does the twins’ example show that the standard model does not predict?",
+   "secenekler": [
+    "Tastes are fixed and change is always a gain",
+    "Prices are variable and the market always balances itself",
+    "Tastes vary with the reference; disadvantages weigh more",
+    "People always prefer vacation to income"
+   ],
+   "aciklama": "Tastes vary with the reference point, and the disadvantages of a change loom larger than its advantages; this creates status quo bias."
+  },
+  {
+   "soru": "What does loss aversion say about the status quo?",
+   "secenekler": [
+    "That people will never change their situation",
+    "That choices are strongly biased in favor of the reference situation",
+    "That large changes are accepted far more easily than small ones",
+    "That advantages always outweigh disadvantages"
+   ],
+   "aciklama": "Loss aversion does not mean “never change”; it says choices are biased toward the reference situation and toward small changes."
+  },
+  {
+   "soru": "What pricing behavior did Professor R show for his wine?",
+   "secenekler": [
+    "He sold for $35 and bought at auction for $100",
+    "He both bought and sold at any price",
+    "He sold only at auction, for $100",
+    "At least $100 to sell, at most $35 to buy"
+   ],
+   "aciklama": "Professor R would not sell a bottle even for $100 and would not pay more than $35 at auction; in between he neither bought nor sold."
+  },
+  {
+   "soru": "Who is “Professor R” in reality?",
+   "secenekler": [
+    "Richard Thaler",
+    "Richard Rosett",
+    "Jack Knetsch",
+    "Harry Markowitz"
+   ],
+   "aciklama": "Professor R is Richard Rosett, who later became dean of the University of Chicago’s business school."
+  },
+  {
+   "soru": "Where did Thaler find the explanation of the endowment effect?",
+   "secenekler": [
+    "In Vernon Smith’s market experiments",
+    "In Bernoulli’s utility function",
+    "In the value function of prospect theory",
+    "In the convex shape of indifference curves"
+   ],
+   "aciklama": "When Thaler read the early draft of prospect theory, he realized that the loss-averse value function explained the endowment effect."
+  },
+  {
+   "soru": "According to the book, in which situation is the endowment effect NOT expected?",
+   "secenekler": [
+    "When selling a ticket to a sold-out concert online",
+    "When selling wine from your collection",
+    "When changing a $5 bill for five $1 bills",
+    "When selling a mug you use"
+   ],
+   "aciklama": "There is no sense of loss with money held for exchange and routine commercial goods; changing $5 is an example."
+  },
+  {
+   "soru": "In Vernon Smith’s token market, if half of the participants were randomly given tokens, what does the theory predict?",
+   "secenekler": [
+    "A quarter of the tokens change hands",
+    "No tokens change hands",
+    "All the tokens change hands",
+    "Half of the tokens change hands"
+   ],
+   "aciklama": "The theory predicts that if tokens are randomly assigned to half, half of them will change hands; the token rounds confirmed this."
+  },
+  {
+   "soru": "In the mugs experiment, what was the average price stated by Sellers?",
+   "secenekler": [
+    "$2.87",
+    "$3.12",
+    "$7.12",
+    "$12.00"
+   ],
+   "aciklama": "Sellers stated $7.12, Choosers $3.12, Buyers $2.87."
+  },
+  {
+   "soru": "Why is the gap between Sellers and Choosers striking?",
+   "secenekler": [
+    "Choosers had to buy the mug with their own money",
+    "Sellers knew the mug’s true value",
+    "Choosers joined the experiment later",
+    "In fact both face the same choice"
+   ],
+   "aciklama": "Both go home with either a mug or money; the long-term outcome is the same, and the only difference is the emotion of the moment."
+  },
+  {
+   "soru": "What does it show that Buyers and Choosers stated similar values?",
+   "secenekler": [
+    "That Buyers do not experience spending money as a loss",
+    "That Buyers like mugs more",
+    "That Choosers placed no value at all on the mug",
+    "That both groups showed an equally strong endowment effect"
+   ],
+   "aciklama": "Buyers pay and Choosers do not; yet their values are close, which shows that spending money is not felt as a loss."
+  },
+  {
+   "soru": "According to brain imaging, when does buying activate the disgust and pain regions?",
+   "secenekler": [
+    "With every purchase",
+    "When the price is perceived as too high",
+    "Only when buying at a discount",
+    "Only with cash payments"
+   ],
+   "aciklama": "Buying activates these regions only when the price is perceived as exceeding the exchange value; buying at very low prices is a pleasurable event."
+  },
+  {
+   "soru": "In household data, how does the effect of price increases compare with that of decreases?",
+   "secenekler": [
+    "About half as large",
+    "Exactly equal",
+    "About twice as large",
+    "About ten times as large"
+   ],
+   "aciklama": "For products such as eggs, orange juice and fish, the effect of price increases is about twice that of decreases."
+  },
+  {
+   "soru": "In Knetsch’s pen and chocolate experiment, what share of participants traded their gift?",
+   "secenekler": [
+    "About 10%",
+    "About 50%",
+    "About 18%",
+    "About 48%"
+   ],
+   "aciklama": "Only about 10% traded; those who got the pen stayed with the pen, and those who got the chocolate stayed with the chocolate."
+  },
+  {
+   "soru": "In the Boston housing study, what did owners who had bought at a high price do?",
+   "secenekler": [
+    "They sold their homes faster and below market price",
+    "They asked a high price, waited long, and eventually got more",
+    "They gave up selling entirely and rented the house out long term",
+    "They based their price on market value and asked the same as other owners"
+   ],
+   "aciklama": "Owners with a high reference point set a higher price, spent longer trying to sell, and eventually received more money."
+  },
+  {
+   "soru": "According to Knetsch, what was needed for the endowment effect to appear?",
+   "secenekler": [
+    "The good being an expensive and rare product",
+    "Participants not knowing economics",
+    "Holding the good for a while",
+    "The trade taking place in front of the group"
+   ],
+   "aciklama": "Participants showed an endowment effect only when they had physically held the good for a while before the possibility of trading was mentioned."
+  },
+  {
+   "soru": "According to prospect theory, why do the poor not show the endowment effect?",
+   "secenekler": [
+    "They are always in the losses; for them, costs are losses",
+    "They are completely indifferent to the difference between gaining and giving up",
+    "They trade as much as experienced traders",
+    "They are located on the flat part of the value function"
+   ],
+   "aciklama": "The poor live below their reference point, on the steep limb of the value function; all their choices are between losses. Unlike traders, they are not indifferent to the difference between gaining and giving up."
+  },
+  {
+   "soru": "How did the results of the mugs experiment differ between the US and the UK?",
+   "secenekler": [
+    "Among English students the gap was much larger and more pronounced",
+    "Among English students the gap was much smaller",
+    "The results in the two countries were identical",
+    "No experiment was conducted in the UK"
+   ],
+   "aciklama": "Among American students buying and selling prices diverged substantially, while among English students the difference was much smaller."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Indifference curve",
+   "arka": "A curve connecting combinations of two goods that are equally desirable (that give the same utility)."
+  },
+  {
+   "on": "What is missing from the indifference map",
+   "arka": "The person’s current situation, that is, the reference point (the status quo)."
+  },
+  {
+   "on": "The minimal acceptable wage of the unemployed",
+   "arka": "On average 90% of the previous wage; it drops by less than 10% in a year."
+  },
+  {
+   "on": "Hedonic twins",
+   "arka": "Albert (a $10,000 raise) and Ben (12 extra vacation days); neither wants to switch: status quo bias."
+  },
+  {
+   "on": "Status quo bias",
+   "arka": "The tendency to favor the current situation because the disadvantages of a change loom larger than its advantages."
+  },
+  {
+   "on": "Are tastes fixed?",
+   "arka": "No; they vary with the reference point."
+  },
+  {
+   "on": "Endowment effect",
+   "arka": "Owning a good increases its value; the selling price far exceeds the buying price (Thaler)."
+  },
+  {
+   "on": "Professor R",
+   "arka": "Richard Rosett; the economist who would not sell his wine even for $100 and would not pay more than $35."
+  },
+  {
+   "on": "The concert ticket example",
+   "arka": "A ticket bought for $200; buying limit 500, selling limit above $3,000."
+  },
+  {
+   "on": "Prospect theory’s explanation of the endowment effect",
+   "arka": "When owning, one considers the pain of giving up; when not owning, the pleasure of getting; loss aversion makes them unequal."
+  },
+  {
+   "on": "Goods held for exchange",
+   "arka": "The merchant’s product, the shopping budget, money; there is no loss aversion here."
+  },
+  {
+   "on": "Goods held for use",
+   "arka": "Wine, a Super Bowl ticket, leisure time, standard of living; this is where the endowment effect appears."
+  },
+  {
+   "on": "Vernon Smith’s token market",
+   "arka": "A market with tokens of different redemption values; theory correctly predicts the price and the number of trades."
+  },
+  {
+   "on": "Result of the mugs experiment",
+   "arka": "Selling price ~2 times the buying price; the number of trades less than half the prediction."
+  },
+  {
+   "on": "Seller / Chooser / Buyer",
+   "arka": "$7.12 / $3.12 / $2.87."
+  },
+  {
+   "on": "The baby and the toy",
+   "arka": "Reluctance to give up something one owns is seen even in babies; loss aversion is built into System 1."
+  },
+  {
+   "on": "Selling and buying in the brain",
+   "arka": "Selling a good for use activates disgust/pain regions; buying does so only if the price is too high."
+  },
+  {
+   "on": "The 2:1 ratio",
+   "arka": "The Seller/Buyer price ratio and the ratio of responses to price increases/decreases; close to the loss aversion coefficient."
+  },
+  {
+   "on": "The pen and chocolate experiment (Knetsch)",
+   "arka": "Only ~10% of those given the chance to trade their gift did so."
+  },
+  {
+   "on": "The Boston housing study",
+   "arka": "Those who bought at high prices asked more, waited longer, and eventually got more."
+  },
+  {
+   "on": "John List’s finding",
+   "arka": "18% of inexperienced traders and 48% of experienced traders traded their gift."
+  },
+  {
+   "on": "The experienced trader’s question",
+   "arka": "“How much do I want to have that mug, compared with other things I could have instead?”"
+  },
+  {
+   "on": "Poverty and the value function",
+   "arka": "The poor are always below the reference, on the steep limb; a small amount of money is a reduced loss, and costs are losses."
+  },
+  {
+   "on": "“Speaking of” — a price increase",
+   "arka": "“When they raised their prices, demand dried up.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Albert and Ben started at point 1, and one settled at A, the other at B. If they are given the chance to switch after a while, what does prospect theory predict?",
+   "secenekler": [
+    "Both switch, because A and B are on the same curve",
+    "Both prefer to stay where they are",
+    "Only the one at B wants to switch",
+    "Both want to return to point 1"
+   ],
+   "aciklama": "Even though A and B are on the same indifference curve, each takes their own position as the reference; because switching involves a loss, loss aversion keeps both in place."
+  },
+  {
+   "soru": "According to Kahneman, what is the most important piece of information missing from the general form of this kind of graph (as it appears in economics textbooks)?",
+   "secenekler": [
+    "The exact mathematical equation of the curves",
+    "The market price between income and vacation",
+    "The person’s current salary and vacation days",
+    "A comparison of different people’s curves"
+   ],
+   "aciklama": "What is missing is the person’s current situation, that is, the reference point. Because the graph does not show it, it gives the impression that the reference point does not matter."
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "id": "ey03",
+ "kitap": "ekmanyuz",
+ "bolum": "Foundations — getting ready to read the face",
+ "baslik": "Research on facial expressions",
+ "alt": "Which emotions can be read, are the judgments accurate, are expressions universal, and how was the Facial Atlas validated?",
+ "ozet": "This chapter sets out the book’s scientific basis: the six basic emotions, the accuracy experiments, the universality studies stretching from Japan to New Guinea, and the four validity experiments on the Facial Atlas on which the photographs are based. It also states honestly how firm the research on facial leakage and the accounts of emotional experience are.",
+ "dersler": [
+  {
+   "baslik": "Which emotions does the face show?",
+   "metin": "The researchers first asked: does the face tell us only whether someone feels pleasant or unpleasant, or does it also tell us which emotion is being experienced? How many specific emotions can be read: six, eight, twelve? The typical method is to show photographs of faces to observers and ask what emotion they see in each one; observers may choose from a predetermined list or reply with whatever word comes to mind. The investigator looks at which faces the observers agree about: for example, 80 percent of observers might describe one face as “afraid,” while for another face, called “disinterest” by some, different people might name different emotions. Every investigator in the last thirty years who studied this question found the same six emotions: happiness, sadness, surprise, fear, anger and disgust. Other emotions such as shame and excitement are probably shown on the face too, but they have not yet been as firmly established. Because the book shows thirty-three different blends of these six emotions in addition to the six themselves, it covers a large portion of the face’s emotional repertoire.",
+   "noktalar": [
+    "Method: show photographs and find the emotion observers agree on",
+    "Six emotions: happiness, sadness, surprise, fear, anger, disgust",
+    "Every investigator in the last 30 years found these six",
+    "Shame and excitement: probable but not yet firmly established",
+    "The book shows 33 different blends"
+   ]
+  },
+  {
+   "baslik": "Are judgments of emotion from the face accurate?",
+   "metin": "Knowing which emotions are read is not enough; we also need to know whether the emotion read is correct. Perhaps everyone sees the same thing but everyone is wrong; in other words, these may be mere stereotypes. To test this, the investigator must know what the people he photographed were actually feeling; if the observers’ judgments match that knowledge, accuracy is established. Most accuracy studies were inconclusive because the investigator’s knowledge of the people’s emotions was faulty. But when the authors analyzed the experiments of the last fifty years, they found consistent and conclusive evidence that accurate judgment is possible. Examples from their own laboratory: Photographs of psychiatric patients taken at admission to a hospital and at discharge were shown; untrained observers correctly identified which was which. Other observers, who did not know they were seeing patients, also judged the admission faces as more unpleasant than the discharge faces. The faces of psychiatric trainees in a stress interview were judged more negatively during the stressful part. From footage of college students taken while they watched a very unpleasant surgery film and a pleasant travelogue, observers correctly judged which film they were watching. These were spontaneous expressions. Many studies have also shown that when a person deliberately tries to show an emotion, observers can accurately judge which emotion is intended.",
+   "noktalar": [
+    "The question: are the judgments correct, or a shared stereotype?",
+    "Testing requires knowing the person’s actual emotion",
+    "Psychiatric patients: admission/discharge faces were correctly distinguished",
+    "The stress interview and surgery film/travelogue experiments also showed accuracy",
+    "Deliberately shown (posed) expressions can also be read accurately"
+   ]
+  },
+  {
+   "baslik": "The universality debate and the Japan–U.S. experiment",
+   "metin": "Are facial expressions the same for everyone, or are they a language whose meaning must be learned anew in each culture? A little more than a hundred years ago, Charles Darwin wrote that facial expressions of emotion are universal, not learned differently in each culture, biologically determined, and the product of evolution. After Darwin, many writers emphatically disagreed. Recent research has settled the question: the facial appearance of at least the emotions covered in the book is universal, but when these expressions are shown varies by culture. In an experiment in the authors’ laboratory, stress-inducing films were shown to American and Japanese college students. Each person watched part of the film alone and part of it while talking about the experience with a research assistant from his own culture. Facial muscle movements measured from the videotapes showed that when alone, the Japanese and the Americans had virtually identical expressions (Figure 1). In the presence of another person, that is, when display rules came into play, there was little correspondence between the expressions: the Japanese masked their unpleasant feelings more than the Americans did. This experiment showed what is universal and what is culture-specific: the universal feature is the distinctive appearance of the face for each primary emotion; what differs is what people have been taught about managing and controlling their expressions.",
+   "noktalar": [
+    "Darwin: expressions are universal and biological (a product of evolution)",
+    "Conclusion: the appearance is universal, when it is shown depends on culture",
+    "Alone, Japanese and American students’ expressions were virtually identical",
+    "With someone present, the Japanese masked negative emotion more",
+    "The cultural difference = display rules"
+   ]
+  },
+  {
+   "baslik": "The five-country study and Izard’s eight cultures",
+   "metin": "In another experiment, the authors showed photographs of different emotion expressions to observers in the United States, Japan, Chile, Argentina and Brazil, and asked them to choose one of the six primary emotion words for each photograph. If expressions were a language that varies by culture, a face Americans call “anger” might be called “disgust” or “fear” by Brazilians, or might mean nothing to them. Just the opposite was found: the same expressions were judged as the same emotion in all these countries, regardless of language and culture (Figure 2). For the examples in Figure 2 the agreement rates are: for the fear face, U.S. 85%, Brazil 67%, Chile 68%, Argentina 54%, Japan 66%; for the disgust face, 92%, 97%, 92%, 92%, 90%; for the happiness face, 97%, 95%, 95%, 98%, 100%; for the anger face, 67%, 90%, 94%, 90%, 90%. At the same time Carroll Izard independently carried out essentially the same experiment in eight different cultures and found the same evidence of universality. But one loophole remained: all the people studied had shared visual contact through the mass media (movies, television, picture magazines). Expressions might really differ, but people might have learned each other’s from the media, or even imitated the same actors. The only way to settle this was to study visually isolated people with no contact with the media.",
+   "noktalar": [
+    "5 countries: U.S., Japan, Chile, Argentina, Brazil — same face, same emotion",
+    "Agreement on the happiness face 95–100%; lowest on the fear face (54–85%)",
+    "Izard: the same result independently in 8 cultures",
+    "The loophole: everyone might have seen the same films and shows",
+    "The solution: communities isolated from the media"
+   ]
+  },
+  {
+   "baslik": "New Guinea: experiments with visually isolated people",
+   "metin": "The authors found people who met these criteria in the Southeast Highlands of New Guinea. These people were not accustomed to psychological tests, and because their language was not known the work had to be done through translators, so the method was changed. Whereas in other countries a single photograph and a list of words had been given, here the person was shown three photographs at once, a translator read an emotion story such as “A person’s mother died,” and the person was asked to point to the face that fit the story. The New Guineans chose the same face for the same emotion as people in the other cultures; the one exception was that they failed to distinguish the fear and surprise faces. In a related experiment, other New Guineans were told an emotion story, asked to show that emotion on their own faces, and videotaped (Figure 3). The analysis showed that the same expressions were produced for the same emotions as in other cultures; again, fear and surprise were confused. The instructions in Figure 3: “Your friend has come and you are happy,” “Your child has died,” “You are angry and about to fight,” “You see a dead pig that has been lying there a long time.” Karl and Eleanor Heider, who were skeptical of the evidence, conducted the same experiments with even more isolated people in West Irian, in the western part of the island, and they too found evidence of universality. Taken together, the studies of the authors, of Izard and of the Heiders, and the findings of the ethologist Eibl-Eibesfeldt, who used very different methods, showed that Darwin was right.",
+   "noktalar": [
+    "Southeast Highlands of New Guinea: people with no media contact",
+    "Method: 3 photographs + an emotion story, point to the matching face",
+    "Result: the same choices; the one exception was distinguishing fear from surprise",
+    "The posed expressions were the same too (Figure 3: happy, child died, angry, dead pig)",
+    "The Heiders (West Irian) and Eibl-Eibesfeldt also confirmed universality"
+   ]
+  },
+  {
+   "baslik": "Where do cultures differ in expression?",
+   "metin": "Although the facial appearance of the basic emotions is common to all peoples, expressions vary across cultures in at least two respects. First, what elicits an emotion usually differs: in different cultures people become disgusted or afraid in response to different things. Second, the conventions people follow to control or manage the appearance of their faces in given social situations differ. The authors’ example: in both cultures the death of a loved one brings sadness; but one culture may prescribe that the chief mourners mask their facial expression with a mildly happy countenance.",
+   "noktalar": [
+    "What is shared: the facial appearance of each emotion",
+    "Difference 1: what elicits the emotion",
+    "Difference 2: conventions for managing the face (display rules)",
+    "Example: in some cultures mourners mask sadness with a mildly happy face"
+   ]
+  },
+  {
+   "baslik": "How was the Facial Atlas built?",
+   "metin": "As evidence of universality came in, the authors began to investigate what these universal expressions look like, aiming to build a Facial Atlas that would depict each of them photographically. This Atlas is the basis for the photographs in the book. The first step was to study what others had written: some had described which muscles contract, others only the appearance of the surface of the face; but none had systematically considered all the muscles and all the surface changes for the six emotions. By putting together the writings of Darwin, of Duchenne (the French anatomist Darwin quoted extensively), of the American anatomist Huber and of the American psychologist Plutchik, who studied emotion, they constructed a table listing all the facial muscles and the six emotions. They filled in the gaps together with Silvan Tomkins, using information from their cross-cultural studies and their shared impressions. Then models were asked to move particular muscles from the table and were photographed. The three areas of the face capable of independent movement were photographed separately: the brow/forehead; the eyes/lids and root of the nose; and the lower face (cheeks, mouth, most of the nose, and chin). The Atlas consists of photographs of these three areas, each keyed to one of the six emotions. For each emotion there is more than one photograph for at least one area; for surprise, for example, there is one brow/forehead, one eyes/lids photograph, but four different lower-face photographs.",
+   "noktalar": [
+    "Sources: Darwin, Duchenne, Huber, Plutchik + Tomkins for the gaps",
+    "A muscle × emotion table was built",
+    "Three independent areas: brow/forehead — eyes/lids/root of nose — lower face",
+    "Lower face: cheeks, mouth, most of the nose, chin",
+    "Surprise: 1 brow, 1 eyes, 4 lower-face photographs"
+   ]
+  },
+  {
+   "baslik": "Is the Atlas correct? Experiential validity",
+   "metin": "The accuracy of the Atlas was tested in four experiments. Two investigated experiential validity, that is, whether Atlas measurements correspond to the person’s subjective emotional experience; the other two investigated social validity, that is, whether the Atlas can predict what observers will think. The two are related but not the same, because we do not always look the way we feel. The first experiment used videotapes of students in Japan and the U.S. taken while they watched pleasant and unpleasant films alone. For the travelogue, the students said it was interesting and pleasant and made them feel moderate happiness; for the surgical film, they reported unpleasant, disgusted, pained, fearful, sad and surprised feelings. All the facial movements on the tapes were isolated, their duration measured and classified according to the Atlas; the measurement was done in slow motion, by three separate technicians for the three facial areas, and each minute of footage took about five hours. The result was clear-cut: Atlas measurements clearly distinguished the two conditions and were equally successful with the Japanese and the Americans. The limitation: this experiment showed only that it distinguishes pleasant from unpleasant, not that each of the six emotions is correctly identified. The second experiment partly remedied this: physiological research suggested markedly different patterns of heart rate acceleration and deceleration in surprise and disgust. When the heart rate changes coinciding with moments the Atlas labeled surprise or disgust were examined, the predicted difference was found.",
+   "noktalar": [
+    "Experiential validity: does the measurement match what the person feels?",
+    "Social validity: does the measurement predict observers’ judgments?",
+    "Experiment 1: travelogue vs surgery film; 1 minute = ~5 hours of measurement; the two conditions were distinguished",
+    "Limitation: only the pleasant/unpleasant distinction",
+    "Experiment 2: different heart rate patterns in surprise and disgust were confirmed"
+   ]
+  },
+  {
+   "baslik": "The social validity experiments and Hjortsjö",
+   "metin": "Evidence for surprise and disgust logically supports validity for the other four emotions (anger, happiness, sadness, fear) as well, because the Atlas was built by the same method for all of them; still, evidence was needed. In the third experiment, facial photographs taken by many different investigators were collected and observers were asked which emotion they saw. Only the photographs the observers agreed on were kept; the three areas were measured by three separate technicians. The Atlas predicted the emotion the observers saw with great success. The fourth experiment was similar, but this time it used photographs of dental and nursing students who had been asked to show the six emotions with their faces; the Atlas succeeded in predicting, for each photograph, the emotion the student had been trying to show. Meanwhile, unknown to the authors, the Swedish anatomist Carl-Herman Hjortsjö was working on the same question with a very different method: he photographed his own face as he contracted each facial muscle, decided by his own judgment which emotion each photograph showed, and wrote his own atlas. When they met, they found that the two atlases overlapped almost completely. According to the authors, no single experiment is enough on its own; but the four together, along with Hjortsjö’s independent discovery, provide evidence that is much more than tentative. The photographs in the book are only the part of the Atlas that is best supported and most important for practical skill; it is unlikely that anything shown is in error, but likely that they tell only part of the story.",
+   "noktalar": [
+    "Experiment 3: other investigators’ photographs — the Atlas predicted observers’ judgments",
+    "Experiment 4: posed expressions of dental and nursing students — the intended emotion was predicted",
+    "Hjortsjö: a Swedish anatomist who photographed his own face; the atlases were almost identical",
+    "No single experiment is enough; together they are strong evidence",
+    "What is shown: the best-supported part; probably incomplete but not wrong"
+   ]
+  },
+  {
+   "baslik": "Does the face “leak”? Research on leakage",
+   "metin": "If someone does not look the way he feels and is trying to mislead us, can we catch his real feeling from his face? In short, does the face leak? The authors began with films of interviews with psychiatric patients; from subsequent events it was known that in some interviews the patients had misled the interviewer about their feelings. These films became the basis for a theory of nonverbal leakage: ways to tell, from the face or body movements, the feelings a person is trying to conceal. The theory is being tested with interviews in which people who have watched very unpleasant stress films deliberately conceal their negative emotions from an interviewer: the subjects try to convince the interviewer that the film was actually pleasant and that they enjoyed it. The study is not yet finished; many hypotheses still await testing. The findings so far are consistent with the hypotheses and with the patient interviews. That is why the authors ask that the information in Chapter 11, “Facial Deceit,” be regarded as tentative: it is their best judgment, based on their theory and on many hours of inspecting the faces of people who were lying.",
+   "noktalar": [
+    "The question: can a concealed emotion be caught from the face?",
+    "The starting point: interview films in which patients misled the interviewer",
+    "The theory of nonverbal leakage",
+    "The test: subjects describing a stress film as “pleasant”",
+    "The information in Chapter 11 should be regarded as tentative"
+   ]
+  },
+  {
+   "baslik": "How are emotions experienced? The basis for the book’s experience sections",
+   "metin": "The authors had not studied this question directly; they planned to rely on the scientific literature but were disappointed. Despite many studies and theories of emotion, little attention had been paid to fundamental questions: What events call forth each emotion? How does the intensity of each emotion vary? How do the bodily sensations of each emotion differ? What are people likely to do when they are angry, disgusted or afraid? The writings of Darwin and of Tomkins helped most. Much of what was written was extrapolated from the authors’ own experiences and their many years of thinking about these six emotions. The sections on “The Experience of…” in the following chapters contain most of what has been scientifically established and much that has not been established but should be familiar to everyone; friends and colleagues checked these sections and found that they fit their own lives. The suggested way for the reader to use them: compare what is described with your own experience and that of your friends. For example, if something said about anger fits neither you nor your friends, the authors may be wrong; if it does not fit you but makes sense to your friends, you have discovered that your way of experiencing that emotion (or your friends’) is special.",
+   "noktalar": [
+    "Missing from the literature: elicitors, intensity, bodily sensations, behaviors",
+    "The most useful sources: Darwin and Tomkins",
+    "The experience sections are partly established, partly familiar observations",
+    "Fits neither you nor your friends → the authors may be wrong",
+    "Doesn’t fit you but fits your friends → your experience is special"
+   ]
+  },
+  {
+   "baslik": "Recommended sources (References)",
+   "metin": "At the end of the chapter the authors list the most important works on facial expression. Darwin’s The Expression of the Emotions in Man and Animals (1872) is the seminal book, examining expressions in animals, children, blind people and different cultures. One chapter of Eibl-Eibesfeldt’s Ethology, the Biology of Behavior (1970) presents his conclusion that expressions are universal in visually isolated cultures. Darwin and Facial Expression (1973), edited by Ekman, reviews a century of research and concludes that many of Darwin’s ideas have been supported. Ekman and Friesen’s Facial Action Coding System (1978) is the complete atlas, with photographs and film strips, for learning to measure facial behavior, and is meant for the serious researcher. Ekman, Friesen and Ellsworth’s Emotion in the Human Face (1972) integrates fifty-five years of quantitative research around seven major questions. Hjortsjö’s Man’s Face and Mimic Language (1970) shows the muscles and the movements associated with emotions in drawings. Huber’s Evolution of Facial Musculature and Facial Expression (1931) describes the evolution of the facial muscles. Izard’s The Face of Emotion (1971) and Plutchik’s The Emotions (1962) review theories of emotion but pay little attention to facial appearance. Tomkins’s Affect, Imagery, Consciousness (1962–63) is a complex and fascinating theory emphasizing the role of emotion and the face in human behavior.",
+   "noktalar": [
+    "Darwin 1872: the seminal work",
+    "FACS 1978 (Ekman & Friesen): an atlas for measuring facial movement",
+    "Emotion in the Human Face 1972: 55 years of research, 7 questions",
+    "Hjortsjö 1970, Huber 1931: the anatomical perspective",
+    "Izard 1971, Plutchik 1962, Tomkins 1962–63: theories of emotion"
+   ]
+  }
+ ],
+ "puf": [
+  "When assessing a facial expression, you can look for the same basic patterns regardless of the person’s culture; what differs is when they are permitted to show that expression.",
+  "If someone from another culture does not show emotion in a crowd, do not read it as “not feeling”; display rules may require masking in front of others.",
+  "Notice how a person’s face changes when they are alone with you versus in a crowd; the Japan–U.S. experiment shows exactly this difference.",
+  "The same thing can make you and someone else feel different emotions; according to the book, elicitors vary from culture to culture and person to person.",
+  "If you confuse fear and surprise, you are not alone; even the New Guineans had trouble telling these two faces apart. Study the difference specifically in the following modules.",
+  "Look at the face by dividing it into three areas: brow/forehead, eyes/eyelids, lower face. The Atlas also measures the face in these three independent areas.",
+  "When reading the book’s “The Experience of…” sections, compare each point with your own life; the points that don’t fit reveal your personal emotional style.",
+  "Do not use the information on facial leakage as hard rules; the authors say plainly that this part is still tentative.",
+  "What a person feels and how they look are not always the same; the distinction between experiential and social validity is a reminder of this.",
+  "Observers agree almost completely on the happiness face but diverge more on the fear face; be more careful when reading fear."
+ ],
+ "senaryolar": [
+  {
+   "durum": "You are in a meeting with a Japanese business partner. When bad news is delivered, his face hardly changes; he smiles slightly.",
+   "soru": "Based on the research in the book, which interpretation is most reasonable?",
+   "secenekler": [
+    "Because of display rules, he may be masking his negative emotion in front of others",
+    "Japanese facial expressions are biologically completely different from Americans’",
+    "Since facial expressions are a language that varies by culture, nothing can be understood from his face",
+    "The news genuinely made him happy and he is showing it openly"
+   ],
+   "aciklama": "In the Japan–U.S. experiment, expressions were virtually identical when people were alone; with someone else present, the Japanese masked negative emotions more."
+  },
+  {
+   "durum": "A friend says, “Facial expressions are entirely cultural; everyone learns them from movies.”",
+   "soru": "According to the book, which study provides the strongest answer to this claim?",
+   "secenekler": [
+    "The accurate prediction of expressions posed by dental students",
+    "New Guinean communities with no media contact recognizing and producing the same expressions",
+    "Observers in five different countries largely giving the same emotion name to the same photographs",
+    "The distinction between admission and discharge photographs of psychiatric patients"
+   ],
+   "aciklama": "The five-country study could not close the media-influence loophole; the visually isolated New Guineans closed it."
+  },
+  {
+   "durum": "At a face-reading course the instructor says, “Reading emotion from the face is just a shared social prejudice; it doesn’t reflect reality.”",
+   "soru": "How do the accuracy studies in the book answer this claim?",
+   "secenekler": [
+    "Observers failed to agree with one another in every experiment, so the claim is right",
+    "Only deliberately posed expressions could be read accurately, not spontaneous ones",
+    "In experiments where the people’s actual state was known, the observers’ judgments were accurate",
+    "Accuracy was never studied; only agreement rates were examined"
+   ],
+   "aciklama": "In the admission/discharge photographs, the stress interview and the film experiments, observers correctly judged the people’s actual state."
+  },
+  {
+   "durum": "Your partner is disgusted by a friend’s cooking; you love the same dish. You argue: “It’s rude to make a face like that.”",
+   "soru": "Based on the book’s findings about culture and emotion, what should be kept in mind?",
+   "secenekler": [
+    "The expression on your partner’s face is most likely surprise, not disgust",
+    "People who are not disgusted by the same things have completely different facial expressions",
+    "Since the disgust face is culturally learned, your partner can easily change it",
+    "Although what elicits an emotion varies from person to person, the disgust face is universal"
+   ],
+   "aciklama": "According to the book, what elicits an emotion varies, but the facial appearance of the emotion is shared."
+  },
+  {
+   "durum": "You are reading the book’s section on the experience of anger; what it describes doesn’t fit you at all, but your close friends say, “That’s exactly it.”",
+   "soru": "How do the authors suggest you interpret this?",
+   "secenekler": [
+    "As discovering that your way of experiencing anger is your own",
+    "As clear proof that the authors are completely wrong about the experience of anger",
+    "As meaning that your friends never actually experience anger",
+    "As a sign that anger cannot be studied scientifically"
+   ],
+   "aciklama": "If it doesn’t fit you but fits your friends, your experience of that emotion is special; if it fits neither you nor them, the authors may be wrong."
+  },
+  {
+   "durum": "A friend reads Chapter 11 and says, “Now I’ll catch everyone’s lies from their faces with certainty.”",
+   "soru": "Based on the book’s own assessment, what would be right to tell him?",
+   "secenekler": [
+    "The authors showed that the face never leaks emotion under any condition",
+    "The authors say they have conclusively proven all the hypotheses of the leakage theory by experiment",
+    "The authors found that only body movements leak",
+    "The authors say the leakage information is still tentative and should not be taken as certain"
+   ],
+   "aciklama": "The authors state plainly that the leakage studies are not finished and that Chapter 11 should be regarded as tentative."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Which six emotions were found by everyone who studied the emotion words associated with facial expressions in the last thirty years?",
+   "secenekler": [
+    "Happiness, shame, fear, anger, excitement, disgust",
+    "Happiness, sadness, interest, fear, anger, guilt",
+    "Love, sadness, surprise, fear, anger, contempt",
+    "Happiness, sadness, surprise, fear, anger, disgust"
+   ],
+   "aciklama": "The six emotions that are the subject of the book were found by every investigator who studied this question in the last thirty years."
+  },
+  {
+   "soru": "According to the book, which are examples of emotions thought to be shown on the face but not yet as firmly established?",
+   "secenekler": [
+    "Shame and excitement",
+    "Fear and surprise",
+    "The emotions of happiness and sadness",
+    "Anger and disgust"
+   ],
+   "aciklama": "The authors say shame and excitement may also be shown on the face but have not yet been firmly established."
+  },
+  {
+   "soru": "How many different blends of the six basic emotions are shown in the book?",
+   "secenekler": [
+    "Twelve",
+    "Thirty-three",
+    "Sixty-four",
+    "Twenty-one"
+   ],
+   "aciklama": "The authors state that they will show thirty-three different blends of the six emotions."
+  },
+  {
+   "soru": "Why were most accuracy studies inconclusive?",
+   "secenekler": [
+    "Most of the photographs were blurred and unusable",
+    "Only one of the six emotions had been studied",
+    "The people’s actual emotions were not known correctly",
+    "The observers refused to look at the photographs at all"
+   ],
+   "aciklama": "Proving accuracy requires knowing what the person actually felt; in most studies this knowledge was faulty."
+  },
+  {
+   "soru": "In the psychiatric patients experiment, what were the observers asked to do?",
+   "secenekler": [
+    "Find out whether the people in the photographs were lying",
+    "Determine the patients’ age and sex",
+    "Guess which illness the patients had",
+    "Tell whether a photograph was taken at admission or at discharge"
+   ],
+   "aciklama": "Untrained observers correctly judged whether the photographs had been taken at admission or at discharge."
+  },
+  {
+   "soru": "What had Darwin claimed about facial expressions?",
+   "secenekler": [
+    "That they are universal and biologically determined",
+    "That they are seen only in animals",
+    "That, like a language, they must be translated separately from culture to culture",
+    "That they are learned separately in each culture"
+   ],
+   "aciklama": "Darwin wrote that expressions are universal, not learned, and the product of evolution."
+  },
+  {
+   "soru": "In the Japan–U.S. stress film experiment, what were the subjects’ expressions like when they were alone?",
+   "secenekler": [
+    "More masked among the Americans",
+    "Completely different",
+    "Virtually identical",
+    "Absent altogether among the Japanese"
+   ],
+   "aciklama": "When watching alone, the facial muscle movements of Japanese and American students were virtually identical."
+  },
+  {
+   "soru": "In the same experiment, what changed when a research assistant was present?",
+   "secenekler": [
+    "The Americans completely suppressed their emotions",
+    "The Japanese masked their unpleasant feelings more",
+    "The two groups’ expressions became even more similar than when they were alone",
+    "Both groups began to exaggerate their expressions"
+   ],
+   "aciklama": "With another person present, display rules came into play and the Japanese masked negative emotions more."
+  },
+  {
+   "soru": "Which country was NOT part of the five-country study?",
+   "secenekler": [
+    "Chile",
+    "Mexico",
+    "Brazil",
+    "Argentina"
+   ],
+   "aciklama": "The study was conducted in the U.S., Japan, Chile, Argentina and Brazil."
+  },
+  {
+   "soru": "In Figure 2, in which country is the lowest agreement rate for the fear face found?",
+   "secenekler": [
+    "United States (85%)",
+    "Brazil (67%)",
+    "Japan (66%)",
+    "Argentina (54%)"
+   ],
+   "aciklama": "For the fear face the rates are U.S. 85%, Brazil 67%, Chile 68%, Argentina 54% and Japan 66%."
+  },
+  {
+   "soru": "What was the “loophole” that remained after the five-country and Izard studies?",
+   "secenekler": [
+    "Everyone having shared visual contact through the media",
+    "Emotion words not having exact equivalents in every language",
+    "All the observers being college students",
+    "The photographs consisting only of women’s faces"
+   ],
+   "aciklama": "People might have learned expressions from movies and television, or imitated the same actors."
+  },
+  {
+   "soru": "Why was the method changed in New Guinea?",
+   "secenekler": [
+    "They recognized only two of the six emotions",
+    "The observers could not pass a literacy test",
+    "They were unfamiliar with tests and a translator was needed",
+    "Local rules forbade taking photographs in the region"
+   ],
+   "aciklama": "Because they were not accustomed to psychological tests and the language was not known, a method of three photographs and a story was used."
+  },
+  {
+   "soru": "Which two expressions could the New Guineans not distinguish from each other?",
+   "secenekler": [
+    "Fear and surprise",
+    "Anger and disgust",
+    "Sadness and fear",
+    "Happiness and surprise"
+   ],
+   "aciklama": "In both the recognition and the production experiments, the one exception was the confusion between fear and surprise."
+  },
+  {
+   "soru": "Who were the researchers, skeptical of the universality evidence, who repeated the experiment in West Irian?",
+   "secenekler": [
+    "Plutchik and Eibl-Eibesfeldt",
+    "Duchenne and Huber",
+    "Karl and Eleanor Heider",
+    "Carroll Izard and Silvan Tomkins"
+   ],
+   "aciklama": "The Heiders worked with even more isolated people, and they too found evidence of universality."
+  },
+  {
+   "soru": "According to the book, in which two respects do expressions differ across cultures?",
+   "secenekler": [
+    "The number of emotions and the duration of expressions",
+    "The structure of the facial muscles and the appearance of expressions",
+    "Skin color and wrinkle patterns",
+    "Elicitors and conventions for managing the face"
+   ],
+   "aciklama": "What elicits an emotion and how the face is managed in social situations vary by culture."
+  },
+  {
+   "soru": "Which of these is NOT one of the three independently moving areas in the Facial Atlas?",
+   "secenekler": [
+    "Lower face (cheeks, mouth, nose, chin)",
+    "Neck and under the chin",
+    "Eyes/eyelids and root of the nose",
+    "Brow/forehead"
+   ],
+   "aciklama": "The Atlas photographs the face in three areas: brow/forehead, eyes/lids/root of the nose, and lower face."
+  },
+  {
+   "soru": "How many different lower-face photographs are there for surprise in the Atlas?",
+   "secenekler": [
+    "One",
+    "Four",
+    "Eight",
+    "Two"
+   ],
+   "aciklama": "For surprise there is one brow/forehead, one eyes/lids and four lower-face photographs."
+  },
+  {
+   "soru": "Who filled in the gaps in the Atlas table together with the authors?",
+   "secenekler": [
+    "Charles Darwin",
+    "Robert Plutchik",
+    "Carroll Izard",
+    "Silvan Tomkins"
+   ],
+   "aciklama": "The gaps were filled in together with Tomkins, using cross-cultural studies and shared impressions."
+  },
+  {
+   "soru": "What does “experiential validity” test?",
+   "secenekler": [
+    "Whether the Atlas can predict observers’ judgments",
+    "Whether the technical quality of the photographs is adequate for measurement",
+    "Whether Atlas measurements correspond to what the person feels",
+    "Whether the Atlas can be translated into different languages"
+   ],
+   "aciklama": "Experiential validity is whether the measured expression fits the subjective emotional experience; social validity concerns observers’ judgments."
+  },
+  {
+   "soru": "In the first Atlas experiment, roughly how long did it take to measure one minute of videotape?",
+   "secenekler": [
+    "Five hours",
+    "One hour",
+    "Ten minutes",
+    "A full day"
+   ],
+   "aciklama": "Measurement in slow motion, by three technicians for the three areas, took about five hours per minute."
+  },
+  {
+   "soru": "Which physiological measure was used in the second experiential validity experiment?",
+   "secenekler": [
+    "Changes in pupil diameter",
+    "Brain waves",
+    "Changes in heart rate",
+    "Blood sugar level"
+   ],
+   "aciklama": "Different patterns of heart rate acceleration and deceleration in surprise and disgust were predicted and found."
+  },
+  {
+   "soru": "Whose photographs were used in the fourth Atlas experiment?",
+   "secenekler": [
+    "Psychiatric patients",
+    "Dental and nursing students",
+    "New Guinean villagers",
+    "Professional stage and film actors"
+   ],
+   "aciklama": "The posed expressions of dental and nursing students trying to show the six emotions were used."
+  },
+  {
+   "soru": "What was Hjortsjö’s method?",
+   "secenekler": [
+    "Photographing his own face as he contracted each muscle",
+    "Examining the muscles of cadavers",
+    "Collecting spontaneous film recordings from different cultures",
+    "Administering questionnaires to thousands of observers"
+   ],
+   "aciklama": "The Swedish anatomist Hjortsjö photographed his own face and decided himself which emotion each picture showed; his atlas turned out almost identical to the authors’."
+  },
+  {
+   "soru": "How do the authors characterize the information in Chapter 11, “Facial Deceit”?",
+   "secenekler": [
+    "Based only on animal experiments",
+    "Conclusively proven",
+    "Entirely theoretical and untested",
+    "Tentative, their best judgment"
+   ],
+   "aciklama": "The study is not finished; the findings are consistent, but the information should be regarded as tentative."
+  },
+  {
+   "soru": "Which sources were drawn on most in writing the “The Experience of…” sections?",
+   "secenekler": [
+    "Hjortsjö and the Heiders",
+    "Izard and Plutchik",
+    "Darwin and Tomkins",
+    "Huber and Duchenne"
+   ],
+   "aciklama": "According to the authors, the writings of Darwin and Tomkins helped most; the rest was extrapolated from their own experience and thinking."
+  }
+ ],
+ "kartlar": [
+  {"on": "Six basic emotions", "arka": "Happiness, sadness, surprise, fear, anger, disgust"},
+  {"on": "Probable but not yet established emotions", "arka": "Shame and excitement"},
+  {"on": "Number of blends in the book", "arka": "33"},
+  {"on": "Requirement for an accuracy test", "arka": "Knowing what the person actually felt"},
+  {"on": "Psychiatric patient experiment", "arka": "Admission and discharge photographs were correctly distinguished by observers"},
+  {"on": "Film experiment", "arka": "Surgery film vs travelogue; observers could tell from the face which one was being watched"},
+  {"on": "Darwin’s claim", "arka": "Expressions are universal, biological, a product of evolution (1872)"},
+  {"on": "Japan–U.S. experiment", "arka": "Alone, the same expressions; with someone present, the Japanese masked negative emotion"},
+  {"on": "What is universal / what is cultural", "arka": "The facial appearance of the emotion / when and how the expression is managed"},
+  {"on": "Five countries", "arka": "U.S., Japan, Chile, Argentina, Brazil"},
+  {"on": "Izard", "arka": "The same universality finding, independently, in eight cultures"},
+  {"on": "The media loophole", "arka": "Could people have learned expressions from movies and television?"},
+  {"on": "New Guinea method", "arka": "Three photographs + an emotion story (e.g. “his mother died”), point to the matching face"},
+  {"on": "The New Guinea exception", "arka": "Fear and surprise could not be distinguished"},
+  {"on": "Figure 3 instructions", "arka": "Your friend has come (happy), your child has died, you are angry and about to fight, a dead pig"},
+  {"on": "The Heiders", "arka": "Repeated the work, as skeptics, in West Irian; universality was confirmed"},
+  {"on": "Eibl-Eibesfeldt", "arka": "An ethologist using different methods; concluded universality"},
+  {"on": "Cultural difference: 2 areas", "arka": "Elicitors and display rules (e.g. a mildly happy face in mourning)"},
+  {"on": "Atlas sources", "arka": "Darwin, Duchenne, Huber, Plutchik; the gaps with Tomkins"},
+  {"on": "The Atlas’s 3 areas", "arka": "Brow/forehead — eyes/eyelids/root of the nose — lower face"},
+  {"on": "Experiential vs social validity", "arka": "Matching what is felt vs predicting observers’ judgments"},
+  {"on": "Atlas experiment 1", "arka": "Travelogue vs surgery film; 1 min = ~5 hours of measurement; pleasant/unpleasant distinguished"},
+  {"on": "Atlas experiment 2", "arka": "Different heart rate patterns in surprise and disgust"},
+  {"on": "Atlas experiments 3 and 4", "arka": "Other investigators’ photographs; posed faces of dental/nursing students"},
+  {"on": "Hjortsjö", "arka": "Swedish anatomist; photographed his own face; his atlas was almost identical"},
+  {"on": "Theory of nonverbal leakage", "arka": "Detecting concealed emotions from the face and body; the information is tentative"},
+  {"on": "Using the experience sections", "arka": "Compare with yourself and your friends; where it doesn’t fit shows your special experience"},
+  {"on": "FACS", "arka": "Facial Action Coding System (1978): an atlas for measuring facial movement"}
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "These two frames are taken from two students watching a stress-inducing film: one Japanese, one American. According to the book, what were frames like these used to show?",
+   "secenekler": [
+    "That when alone, similar spontaneous expressions were seen in both cultures",
+    "That the Japanese completely hide their emotions under all conditions, even when alone",
+    "That Americans exaggerate their expressions when posing",
+    "That no facial expressions form while watching a film"
+   ],
+   "aciklama": "Figure 1 shows the spontaneous expressions that formed while watching the stress film; when alone, the Japanese and American students’ expressions were virtually identical."
+  },
+  {
+   "soru": "This face, shown to observers in five countries, was judged mostly as which emotion?",
+   "secenekler": ["Surprise", "Fear", "Sadness", "Anger"],
+   "aciklama": "Brows raised and drawn together, wide-open eyes and a stretched mouth make up the fear face; agreement was 85% in the U.S., and the lowest rate was 54% in Argentina."
+  },
+  {
+   "soru": "Agreement on this face was 90% or higher in all five countries. Which emotion is it?",
+   "secenekler": ["Sadness", "Contempt", "Disgust", "Anger"],
+   "aciklama": "A raised upper lip, lowered brows and folds beneath the eyes indicate disgust (90–97% agreement)."
+  },
+  {
+   "soru": "This child’s face was most often named as which emotion in the five countries?",
+   "secenekler": ["Surprise", "Sadness", "Disgust", "Anger"],
+   "aciklama": "Brows pulled down, a hard stare and pressed lips indicate anger; agreement was 67% in the U.S. and 90–94% in the other countries."
+  },
+  {
+   "soru": "Which story was this Fore man told in order to show an emotion?",
+   "secenekler": [
+    "You see a dead pig",
+    "You are angry and about to fight",
+    "Your friend has come and you are happy",
+    "Your child has died"
+   ],
+   "aciklama": "The upper-left frame of Figure 3 was taken with the instruction “your friend has come and you are happy”; the universal happiness expression is visible."
+  },
+  {
+   "soru": "This frame taken in New Guinea was obtained with which instruction?",
+   "secenekler": [
+    "Your friend has come and you are happy",
+    "Your child has died",
+    "You are angry and about to fight",
+    "You see a dead pig"
+   ],
+   "aciklama": "The upper-right frame was taken with the “your child has died” story; the downcast, fallen face shows sadness."
+  },
+  {
+   "soru": "This Fore man’s face corresponds to which instruction?",
+   "secenekler": [
+    "Your friend has come and you are happy",
+    "You see a dead pig",
+    "Your child has died",
+    "You are angry and about to fight"
+   ],
+   "aciklama": "The lower-left frame was taken with the anger instruction: lowered brows and tightened lips."
+  },
+  {
+   "soru": "This frame was obtained with which emotion story?",
+   "secenekler": [
+    "You see a dead pig",
+    "Your friend has come and you are happy",
+    "You are angry and about to fight",
+    "Your child has died"
+   ],
+   "aciklama": "The lower-right frame was taken with the disgust instruction: a wrinkled nose and raised upper lip are signs of disgust regardless of culture."
+  }
+ ]
+}

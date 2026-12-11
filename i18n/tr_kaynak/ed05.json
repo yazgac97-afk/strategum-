@@ -1,0 +1,588 @@
+{
+ "id": "ed05",
+ "kitap": "ekmanduygu",
+ "bolum": "Bölüm 2 — Ne Zaman Duygusallaşırız?",
+ "baslik": "Evrimin Mirası ve Duygunun Dokuz Yolu",
+ "alt": "Temalar nereden gelir, duygu uyarı veritabanı nasıl çalışır?",
+ "ozet": "Ekman evrensel temaların “türe sabit öğrenme” ile değil evrimle edinildiğini savunuyor ve Öhman'ın yılan-örümcek deneyleriyle Darwin'in engerek deneyimini kanıt olarak sunuyor. Ardından temalar ve varyasyonlardan oluşan açık bir duygu uyarı veritabanını (emotion alert database) ve otomatik değerlendirme dışında duyguyu başlatan sekiz yolu daha anlatıyor: toplam dokuz yol.",
+ "dersler": [
+  {
+   "baslik": "Birinci açıklama: türe sabit öğrenme (species-constant learning)",
+   "metin": "Kişisel varyasyonların öğrenildiği açık; peki evrensel temalar beynimize nasıl yerleşiyor? Ekman bunun kanıtının olmadığını ama cevabın temaların ne kadar kolay değiştirilebileceğini etkileyeceğini söylüyor. Birinci açıklamaya göre temalar da öğrenilir: farklı kültürlerde aynı temaların bulunması, herkesin ya da neredeyse herkesin yaşadığı deneyimlerden, yani türe sabit öğrenmeden kaynaklanır. Öfke örneğinde her insan istediği ya da yapmakta olduğu bir şeyde engellenmeyi yaşar ve engelin kaynağına yönelip tehdit ettiğinde ya da saldırdığında bazen engeli kaldırabildiğini öğrenir. Bu açıklama genetik olarak yalnızca hedef peşinde koşma isteğini, tehdit ya da saldırı kapasitesini ve başarıdan öğrenme yeteneğini varsayar. Saldırıya hazırlık için kalp hızının artması ve kanın ellere gitmesi de bu öğrenmeyle açıklanır. Temalar öğreniliyorsa unutulabilir de olmalıdır.",
+   "noktalar": [
+    "Varyasyonlar öğrenilir — temalar?",
+    "Türe sabit öğrenme: herkesin ortak deneyiminden öğrenme",
+    "Öfke örneği: engellenme → tehdit/saldırı → engel kalkar",
+    "Öğrenilmişse unutulabilir olmalı"
+   ]
+  },
+  {
+   "baslik": "Ekman'ı fikir değiştirmeye zorlayan bulgular",
+   "metin": "Ekman araştırmaya duygunun her yönünün, tetikleyiciler dâhil, toplumsal olarak öğrenildiğine inanarak başladı; bulgular fikrini değiştirdi. Türe sabit öğrenme şunları açıklayamıyor: doğuştan görme engelli çocukların ifadelerinin gören çocuklarınkine benzemesi; belirli ifadelerde hangi kasların kullanıldığı, örneğin keyifte dudakların neden aşağı değil yukarı kalktığı ve gözün çevresindeki kasın neden kasıldığı ve bunun dünyanın her yerinde olması; öfke, korku, üzüntü ve tiksintinin kalp hızı, terleme, deri sıcaklığı ve kan akışında farklı değişimlerle belirginleşmesi. Bu bulgular Ekman'ı evrimsel mirasımızın duygusal tepkilerimizi şekillendirmede büyük pay sahibi olduğu sonucuna götürdü. Öyleyse evrim, duyguları tetikleyen evrensel temaları belirlemede de büyük rol oynamalıdır: temalar verilidir, edinilmez; öğrenilen yalnızca varyasyonlar ve ayrıntılardır.",
+   "noktalar": [
+    "Körlerin ifadeleri: öğrenmeyle açıklanamaz",
+    "Kas seçimi evrensel: keyifte dudak yukarı, göz çevresi kasılır",
+    "Her duygunun ayrı fizyolojik profili",
+    "Sonuç: temalar verilidir, varyasyonlar öğrenilir"
+   ]
+  },
+  {
+   "baslik": "Karşıt başparmak, öfke teması ve avcı-toplayıcı mirası",
+   "metin": "Doğal seçilim hayatımızın pek çok yönünü şekillendirdi. Çoğu hayvanda olmayan karşıt başparmağı düşünün: geçmişte genetik çeşitlilik sonucu bu özellikle doğanlar yavru yapmada ve onlara bakmada, av ve avcıyla başa çıkmada daha başarılı oldu; sonraki kuşaklara daha çok yavru bıraktılar ve zamanla neredeyse herkes bu özelliğe sahip oldu. Ekman aynı mantıkla, engellenmeye engeli kaldırmak için güçlü girişimlerle karşılık veren ve niyetini açık bir sinyalle gösterenlerin yiyecek ya da eş rekabetinde kazanmaya daha yatkın olduğunu öne sürüyor. Daha çok yavruları olur ve zamanla herkeste bu öfke teması bulunur. İki açıklamanın farkı, şeylerin ne zaman olduğuna dair: evrimsel açıklama temaların atalarımızın geçmişinde geliştiğini söyler; türe sabit öğrenme ise hedef peşinde koşma isteğinin evrimden, engeli tehditle kaldırmanın ise her insanın kendi hayatında öğrenildiğini savunur. Ekman'a göre doğal seçilimin, neyin duygularımızı tetiklediği kadar önemli ve merkezi bir şeye etki etmemiş olması çok düşük ihtimal. Türümüzün avcı-toplayıcı olarak yaşadığı ata ortamında hayatta kalmayla ilgili olaylara karşı, zamanla açılan bir duyarlılıkla, hazırlıklı doğarız. Otomatik değerlendiricilerin çoğu zaman bizim haberimiz olmadan çevremizde sürekli aradığı temalar evrim boyunca seçilmiştir. Bu nedenle duyguları tetikleyen olaylar yalnızca kişisel deneyimimizden değil, ata geçmişimizden de etkilenir; yazar bunu duygunun en ayırt edici özelliklerinden biri olarak görüyor.",
+   "noktalar": [
+    "Karşıt başparmak: doğal seçilim örneği",
+    "Engeli kaldırıp niyetini açıkça gösterenler kazandı",
+    "Öfke teması seçilimle yayıldı",
+    "Ata ortamına göre “hazır” doğarız",
+    "Tetikleyiciler: kişisel + ata geçmişi"
+   ]
+  },
+  {
+   "baslik": "Arne Öhman: yılan ve örümcek deneyleri",
+   "metin": "İsveçli psikolog Arne Öhman, evrim tarihimizin büyük bölümünde yılanların ve örümceklerin tehlikeli olduğunu düşündü; bunlardan çabuk korkmayı öğrenen atalarımız hayatta kalıp çocuk yetiştirmede daha başarılı olmuş olmalıydı. Öyleyse bugünkü insanlar yılandan ve örümcekten korkmayı çiçekten, mantardan ya da geometrik şekillerden korkmaktan daha hızlı öğrenmeliydi; tam olarak bunu buldu. Öhman elektrik şokunu (öğrenme gerektirmeden uyarılma yarattığı için koşulsuz uyarıcı, unconditioned stimulus) ya korkuyla ilgili (yılan, örümcek) ya da ilgisiz (mantar, çiçek, geometrik şekil) bir uyarıcıyla eşleştirdi. Yılan ya da örümcek için tek bir eşleşme yetti; ilgisiz uyarıcılar için daha çok eşleşme gerekti. Üstelik yılan ve örümcek korkusu kalıcı oldu, diğerlerine duyulan korku zamanla söndü. Bugün de tehlikeli oldukları için mi? Hayır: silah ve elektrik prizine korku koşullamak, çiçeğe koşullamak kadar uzun sürdü; bunlar doğal seçilimin onları evrensel tetikleyici yapmasına yetecek kadar uzun süredir yok.",
+   "noktalar": [
+    "Yılan/örümcek: tek eşleşme yeter, korku kalıcı",
+    "Çiçek/mantar/şekil: çok eşleşme, korku söner",
+    "Koşulsuz uyarıcı: elektrik şoku",
+    "Silah ve priz çiçek gibi davrandı → evrimsel hazırlık"
+   ]
+  },
+  {
+   "baslik": "Darwin'in engereği ve “çağların bilgeliği”",
+   "metin": "Darwin Duyguların İnsanda ve Hayvanlarda İfadesi kitabında yüz yılı aşkın süre önce bir deney anlatır: hayvanat bahçesinde bir engereğin önündeki kalın camın önüne yüzünü yaklaştırır, yılan saldırırsa geri sıçramamaya kesin kararlıdır. Ama yılan saldırdığı anda kararı hiçe dönüşür ve şaşırtıcı bir hızla bir-iki metre geri sıçrar; iradesi ve aklı, hiç yaşamadığı bir tehlikenin hayali karşısında güçsüz kalmıştır. Bu, akılcı düşüncenin doğuştan bir korku temasına verilen tepkiyi engelleyemediğini gösterir. Öhman'ın deneylerinde ise yılanın tetikleyici olması için yine de tek bir olumsuz deneyim gerekiyordu; Darwin ise doğrudan deneyimi olmadan yılandan korktuğunu yazmıştı. Ekman'a göre pratikte fark etmez: her iki durumda da türümüzün deneyiminden yararlanırız. Richard Lazarus'un deyişiyle duygular hem temalarda hem tepkilerde “çağların bilgeliğini” (wisdom of the ages) yansıtır. Bir dipnotta Ekman, E. O. Wilson'ın yılan korkusunu kendi görüşüyle çok uyumlu biçimde tartıştığını belirtir.",
+   "noktalar": [
+    "Darwin camın arkasındaki engerekten geri sıçradı",
+    "İrade ve akıl doğuştan korku temasına yenildi",
+    "Bazı temalar deneyim gerektirmeyebilir",
+    "Lazarus: duygular “çağların bilgeliği”"
+   ]
+  },
+  {
+   "baslik": "Erken öğrenilen tetikleyicilerin gücü",
+   "metin": "Bazen hayatımızın daha erken döneminde önemli olan ama artık önemli olmayan şeylere duygusal tepki veririz. Temalara eklenen varyasyonlar çok erken, bazıları bebeklikte, bazıları çocuklukta öğrenilmeye başlar. Bu yüzden eskiden bizi kızdıran, korkutan ya da tiksindiren ama yetişkin hayatımızda artık uygunsuz bulduğumuz şeylere tepki verebiliriz. Öğrenme mekanizmalarımız henüz yeterince gelişmediği için erken dönemde tetikleyicileri yanlış öğrenme ihtimalimiz daha yüksektir. Üstelik hayatın başında öğrenilen şey, sonradan öğrenilene göre daha güçlü ve unutulmaya daha dirençli olabilir; Ekman bu varsayımın birçok psikoterapi türünde ortak olduğunu ve bazı araştırmalarca desteklendiğini söylüyor.",
+   "noktalar": [
+    "Varyasyonlar bebeklik ve çocuklukta öğrenilmeye başlar",
+    "Artık geçersiz tetikleyicilere tepki verebiliriz",
+    "Erken öğrenmede hata ihtimali yüksek",
+    "Erken öğrenilen daha güçlü ve dirençli"
+   ]
+  },
+  {
+   "baslik": "Duygu uyarı veritabanı (emotion alert database)",
+   "metin": "Bilgisayar benzetmesiyle, otomatik değerlendirme mekanizmaları çevremizde duygu uyarı veritabanımızda saklı olana benzeyen her şeyi arar. Bu veritabanının bir kısmı biyolojimiz tarafından, doğal seçilim yoluyla, bir kısmı da kişisel deneyimimiz tarafından yazılmıştır. Doğal seçilimin yazdığı şey tetikleyicilerin kendisi değil, bazı tetikleyicilerin veritabanına çabucak yerleşmesini sağlayan hazırlıklar olabilir. Pek çok psikolog, yeni bir olayın veritabanındaki bir öğeye uyup uymadığının nasıl değerlendirildiği üzerine modeller önerdi; Ekman bunların geçerliliğinden şüphe ediyor, çünkü insanların anlattıklarına dayanıyorlar ve kimse otomatik değerlendirme anında zihninin ne yaptığının farkında değil. Veritabanı kapalı değil açıktır: hayat boyunca bir temaya ya da varyasyona benzer yorumlanan yeni olaylarla karşılaştıkça bilgi eklenir. Nico Frijda, varyasyonların yalnızca doğrudan deneyimden değil, önemsediğimiz şeylerle, yani kaygılarımızla (concerns) ilgili görünen yeni uyaranlardan da doğduğunu vurgular.",
+   "noktalar": [
+    "Veritabanı: biyoloji + kişisel deneyim",
+    "Evrim belki tetikleyiciyi değil hazırlığı yazdı",
+    "Değerlendirme modelleri kişisel anlatıma dayalı → şüpheli",
+    "Veritabanı açık: sürekli yeni bilgi eklenir",
+    "Frijda: kaygılar (concerns)"
+   ]
+  },
+  {
+   "baslik": "Otomatikliğin gücü ve “başka bir ülkede” yaşamak",
+   "metin": "Duygu tetikleyicisi olmuş olayları izlemek için bilinçli dikkatimizi ayırmamız gerekmez; bilinçli süreçlerimizi başka işlere kullanabiliriz. Ekman, bilinçli zihnin duygusal olayların olmak üzere olduğu ihtimaliyle meşgul olmasının bir ruhsal bozukluk işareti olduğunu belirtiyor. Araba kullanmayı öğrendikten sonra sohbet eder, radyo dinler, sola dönerken doğru şeride kendiliğimizden geçeriz; tehlike çıkarsa yine doğru şeyi yaparız. Bu duyguların en büyük güçlerinden biridir. Ama trafiğin ters yönden aktığı bir ülkede otomatik süreçlerimiz bizi öldürebilir: dönel kavşakta ya da dönüşte yanlış şeyi yapabiliriz, sohbet edemez, radyo dinleyemeyiz; otomatik kararlara karşı bilinçli olarak tetikte olmalıyız. Duygusal olarak da bazen otomatik değerlendiricilerimizin ayarlı olduğu çevreden farklı bir “ülkede” yaşarız; o zaman tepkilerimiz uygunsuz olabilir. Değerlendirme mekanizmaları bu kadar hızlı olmasaydı sorun büyük olmazdı, ama doğa bize o seçeneği vermedi: tür tarihimizde yavaş mekanizmalar daha yararlı olsaydı, hızlı ve bilinç dışı mekanizmalarımız olmazdı.",
+   "noktalar": [
+    "Tetikleyicileri izlemek bilinçli dikkat gerektirmez",
+    "Bilincin sürekli olası tehlikeyle meşgul olması bozukluk işareti",
+    "Ters trafikli ülke: otomatiklik öldürebilir",
+    "Duygusal olarak “başka bir ülkede” yaşamak",
+    "Hız bir seçim değil, evrimin sonucu"
+   ]
+  },
+  {
+   "baslik": "İkinci yol: düşünerek değerlendirme",
+   "metin": "Duygular çoğu zaman otomatik değerlendiricilerle başlar ama tek yol bu değil; Ekman sekiz yol daha anlatıyor ve bazılarının duygusallaşıp duygusallaşmayacağımızı kontrol etmek için daha çok fırsat verdiğini söylüyor. İkinci yolda, ne anlama geldiğinden emin olmadan olanı bilinçli olarak tartarız; durum geliştikçe bir şey “tık” eder, veritabanındaki bir şeye uyar ve otomatik mekanizmalar devralır. Örneğin biri size hayatını anlatmaya başlar, neden anlattığı belli değildir; bir noktada işinizi tehdit ettiğini fark edersiniz ve korku, öfke ya da başka bir duygu başlar. Bu yolun bedeli zamandır; otomatik değerlendirme o anları ya da dakikaları kazandırıp bizi felaketten kurtarabilir. Olumlu yanı ise etki fırsatıdır: kendi sıcak tetikleyicilerimizi, yani her duygu için hayatımızda öne çıkan varyasyonları bilirsek, yorumumuzu çarpıtmalarına bilerek engel olabiliriz. Örneğin üzüntü/ıstırap tetikleyiciniz, bir kadının içten içe sakladığınız değersizlik duygunuzu keşfedip sizi terk edeceğine dair en ufak işaret ise, zaman varsa düşünerek değerlendirmeyle “terk ediliyorum” yargısına karşı tetikte olabilirsiniz; kolay değildir, ama pratikle mümkündür. Ekman bir dipnotta, Dalai Lama ile konuştuktan sonra Budist uygulamacıların yıllarca pratikle otomatik değerlendirmenin yerine düşünerek değerlendirmeyi koymayı başardıkları izlenimine vardığını yazıyor.",
+   "noktalar": [
+    "Belirsiz durum → bilinçli tartma → “tık” → otomatik devralır",
+    "Bedeli: zaman",
+    "Fırsatı: sıcak tetikleyicileri bilerek yorumu korumak",
+    "Terk edilme/değersizlik örneği",
+    "Budist pratik: otomatiğin yerine düşünerek değerlendirme"
+   ]
+  },
+  {
+   "baslik": "Üçüncü, dördüncü ve beşinci yollar: hatırlamak, hayal etmek, anlatmak",
+   "metin": "Geçmiş bir duygusal sahneyi hatırlamak da duygu doğurabilir. Bunu bilerek, olanı anlamak ya da başka nasıl davranabileceğimizi düşünmek için yapabiliriz ya da anı istemsizce aklımıza düşebilir. Aynı duyguları yeniden yaşayabiliriz ya da farklı bir duygu duyabiliriz: biri o sahnede korktuğu için şimdi kendinden tiksinebilir. Robert Levenson ile Ekman laboratuvarda bu yöntemi kullandılar: bağlı olunan birinin öldüğü anı hatırlayıp en yoğun üzüntüyü yeniden yaşamaları istenen katılımcılarda, talimat bitmeden fizyoloji, öznel duygu ve bazılarında yüz ifadesi değişti. Kameralar ve kablolar engel olmadı; insanlar geçmiş duyguları yeniden yaşamaya hevesliydi. Bu değişimler, duygu başka yollarla başladığındaki değişimlere benziyordu. Hayal gücü dördüncü yoldur: bizi duygusallaştırdığını bildiğimiz sahneleri zihnimizde canlandırıp başka yorumları prova ederek bir tetikleyiciyi soğutabiliriz. Beşinci yol geçmiş bir duygusal deneyimi anlatmaktır: o kişiye, bir arkadaşa ya da terapiste anlatırken duygu yeniden canlanabilir. Bu bazen yarar sağlar (konuyu başka biçimde bitirmek, destek ve anlayış görmek), bazen ise başı derde sokar: birkaç gün önceki yanlış anlaşılmayı sakince konuşmayı umarken yeniden, hatta daha çok öfkelenebilirsiniz ve yüzünüzdeki öfke eşinizi de öfkelendirebilir.",
+   "noktalar": [
+    "Yol 3: hatırlama (bilerek ya da istemsizce)",
+    "Anı farklı bir duygu da doğurabilir (korkuya tiksinti)",
+    "Levenson-Ekman: hatırlanan duygunun fizyolojisi gerçeğine benzer",
+    "Yol 4: hayal gücü — tetikleyiciyi soğutmak için prova",
+    "Yol 5: anlatmak — yararlı ya da yeniden alevlendirici"
+   ]
+  },
+  {
+   "baslik": "Altıncı, yedinci ve sekizinci yollar: empati, öğretilmiş duygular, norm ihlali",
+   "metin": "Veterinerin çok sevdiğiniz köpeğinizin kurtulamayacağını söylediğini anlatırken yeniden yas yaşarsınız ve dinleyen arkadaşınız da üzülür; köpek onun değildir ama başkalarının duygusunu empatiyle hissedebiliriz. Bu altıncı yoldur: başkasının duygusal tepkisine tanık olmak. Kişiyi önemsemiyorsak ya da onunla özdeşleşmiyorsak olmaz; bazen de bambaşka bir duygu doğar: çok öfkelendiği için onu küçümseyebilir ya da öfkesinden korkabiliriz. Empati yabancılar için de çalışır; televizyonda, filmde, gazetede ya da kitapta. Ekman, tür tarihinde çok geç gelen yazının duygu uyandırabilmesine şaşırıyor ve yazının zihinde duyuma, resme, sese, kokuya ya da tada dönüştüğünü, değerlendiricilerin bu imgelere tepki verdiğini düşünüyor. Yedinci yol, başkalarının bize neden korkacağımızı, neye kızacağımızı söylemesidir; bu genellikle çocuklukta bakım veren birini içerir ve duygu yüklüyse etkisi güçlenir. Önemli kişilerin neye duygulandığını gözleyip farkında olmadan benimseyebiliriz: kalabalıktan korkan bir annenin çocuğu da bu korkuyu geliştirebilir. Sekizinci yol norm ihlalidir: biz ya da başkası önemli bir toplumsal normu çiğnediğinde öfke, tiksinti, küçümseme, utanç, suçluluk, şaşkınlık, hatta eğlenme ve memnuniyet duyabiliriz. Normlar evrensel değildir; Ekman, ABD'de oral seksin uygunluğu konusunda genç ve yaşlı kuşaklar arasındaki farkı örnek veriyor.",
+   "noktalar": [
+    "Yol 6: empati — önemsediğimiz biriyle, yabancıyla, okuyarak",
+    "Empati farklı bir duygu da doğurabilir",
+    "Yol 7: başkalarının öğrettiği duygular (kalabalıktan korkan anne)",
+    "Yol 8: norm ihlali — normlar evrensel değil"
+   ]
+  },
+  {
+   "baslik": "Dokuzuncu yol: duygunun ifadesini takınmak",
+   "metin": "Son yol beklenmedik biçimde keşfedildi. Ekman ve Friesen yüz kaslarının görünümü nasıl değiştirdiğini öğrenmek için kendilerini kaydederek tek kas hareketlerinden altı kasın birden çalıştığı kombinasyonlara kadar on bin farklı kombinasyon yaptılar; bu çalışma FACS'ın temeli oldu. Ekman bazı ifadeleri yaparken güçlü duygusal duyumlarla dolduğunu fark etti; bunlar herhangi bir ifade değil, yalnızca evrensel olarak belirlediği ifadelerdi. Friesen de aynısını, çoğu zaman çok tatsız biçimde yaşadığını söyledi. Robert Levenson'la on yıl içinde biri Batılı olmayan bir kültürde (Batı Sumatra'daki Minangkabau) olmak üzere dört deney yaptılar: talimatla doğru kasları hareket ettiren insanların fizyolojisi değişti ve çoğu duyguyu hissettiğini söyledi; yine yalnızca evrensel ifadeler bu etkiyi yaptı. Richard Davidson ile yapılan çalışmada yalnızca gerçek keyfi gösteren gülümsemenin, keyifle oluşan beyin değişimlerinin çoğunu ürettiği görüldü. Ekman aynı sonucun sesle de alınabileceğine inanıyor; duygusal sesleri isteyerek çıkarabilen bir kadınla bu doğrulandı. Edgar Allan Poe da “Çalınan Mektup”ta birinin ne düşündüğünü anlamak için yüzünü onunkine benzetip zihninde hangi duyguların doğduğunu beklediğini yazmıştı. Özetle dokuz yol: otomatik değerlendiriciler, düşünerek değerlendirme, hatırlama, hayal etme, anlatma, empati, başkalarının öğretmesi, norm ihlali ve duygunun görünümünü isteyerek takınmak.",
+   "noktalar": [
+    "10.000 kas kombinasyonu; yalnızca evrensel ifadeler duygu uyandırdı",
+    "Levenson: 4 deney, Minangkabau dâhil; fizyoloji değişti",
+    "Davidson: yalnızca gerçek keyif gülümsemesi beyin etkisi yarattı",
+    "Ses de aynı etkiyi yapabilir",
+    "Dokuz yolun özeti"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir korkunun mantıksız olduğunu bilmek onu durdurmayabilir; Darwin'in engerek deneyimini hatırla ve kendine karşı sabırlı ol.",
+  "Çocuklukta öğrenilmiş bir tetikleyiciye kızma; erken öğrenilenler daha güçlü ve dirençlidir, zamanla ve pratikle zayıflar.",
+  "Kendine sor: Duygusal olarak hangi “ülkede” yaşıyorum? Eski çevrene göre ayarlı tepkiler bugünkü hayatına uymayabilir.",
+  "Belirsiz bir konuşmada bir şey “tık” ettiğinde dur ve yorumunu kontrol et; düşünerek değerlendirme sana zaman ve seçim kazandırır.",
+  "Kendi sıcak tetikleyicilerinin listesini yap; Ekman'a göre bilinen tetikleyici yorumu daha az çarpıtır.",
+  "Eski bir kavgayı konuşmaya oturmadan önce öfkenin yeniden alevlenebileceğini kabul et ve sakinleşme planı yap.",
+  "Seni zorlayan bir sahneyi zihninde canlandırıp farklı yorumlarla prova et; hayal gücü tetikleyiciyi soğutmanın bir yolu.",
+  "Bir arkadaşın derdini anlatırken sen de üzülüyorsan bu empatidir; ama başkasının öfkesine korkuyla ya da küçümsemeyle tepki verdiğini de fark et.",
+  "Çocuklarının önünde neye korkup kızdığına dikkat et; kitap, çocukların önemli kişilerin duygu varyasyonlarını farkında olmadan benimsediğini söylüyor.",
+  "Normlar kişiden kişiye ve kuşaktan kuşağa değişir; birinin norm ihlaline sert tepki vermeden önce o normun ortak olup olmadığını düşün.",
+  "Birinin ne hissettiğini anlamak istiyorsan, saygılı bir biçimde yüz ifadesini kısaca kendi yüzünde dene; yazar ifadeyi takınmanın duygu uyandırabildiğini gösteriyor.",
+  "Gerçek bir keyif gülümsemesi, sahte gülümsemenin yapmadığı beyin etkileri yaratır; kendini iyi hissetmek için zoraki değil içten gülümsemeyi gerektiren anlar yarat."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Uçurum kenarındaki bir korkuluğun güvenli olduğunu bildiğin hâlde, ya da bir yılan camın arkasında olduğu hâlde, bedenin geri çekiliyor. Kendini “mantıksız” olduğun için suçluyorsun.",
+   "soru": "Ekman'ın anlattıklarına göre en isabetli yorum hangisi?",
+   "secenekler": [
+    "Yeterince iradeli olsaydın hiç tepki vermezdin",
+    "Akıl, doğuştan bir korku temasını her zaman durduramaz",
+    "Bu tepki kesinlikle bir fobi ve tedavi gerektirir",
+    "Korkunun tamamen çocukluktaki bir travmadan geldiği kesindir"
+   ],
+   "aciklama": "Darwin, saldıran engereğe karşı geri sıçramama kararına rağmen geri sıçradı; irade ve akıl doğuştan korku temasına karşı güçsüz kalabilir."
+  },
+  {
+   "durum": "Bir arkadaşın elektrik prizlerinden değil de örümceklerden çok daha fazla korktuğunu, oysa prizlerin evde daha tehlikeli olduğunu söylüyor.",
+   "soru": "Öhman'ın bulgularına göre bunun açıklaması nedir?",
+   "secenekler": [
+    "Prizler daha tehlikeli olduğu için aslında daha çok korkulur",
+    "İkisine de aynı hızda korku öğrenilir, fark tesadüftür",
+    "Örümceğe karşı evrimsel bir hazırlık var, prize karşı yok",
+    "Örümcek korkusu yalnızca filmlerden öğrenilir"
+   ],
+   "aciklama": "Öhman'ın deneylerinde silah ve prize korku koşullamak çiçeğe koşullamak kadar yavaştı; yılan ve örümcek ise tek eşleşmeyle korku tetikleyicisi oldu."
+  },
+  {
+   "durum": "Yeni tanıştığın biri uzun uzun hayatını anlatıyor; neden anlattığını anlamıyorsun. Bir noktada sözlerinin senin pozisyonunu hedef aldığını fark ediyorsun ve içinde bir öfke başlıyor.",
+   "soru": "Bu duygu hangi yolla başladı?",
+   "secenekler": [
+    "Yalnızca karşıdakine duyulan empati yoluyla",
+    "Norm ihlali yoluyla",
+    "Duygunun yüz ifadesini takınarak",
+    "Önce düşünerek, sonra otomatik değerlendirme"
+   ],
+   "aciklama": "Belirsiz bir durumda bilinçli olarak tartıyordun; bir şey “tık” etti, veritabanına uydu ve otomatik değerlendirme devraldı."
+  },
+  {
+   "durum": "Partnerin bir süredir mesajlarına geç dönüyor. Senin sıcak tetikleyicinin “terk edilmek” olduğunu biliyorsun ve içini bir hüzün kaplamaya başlıyor.",
+   "soru": "Kitabın önerisine en uygun hareket hangisi?",
+   "secenekler": [
+    "Yorumunu kontrol edip başka açıklamaları düşünmek",
+    "Partnerini sürekli arayıp nerede olduğunu sorgulamak",
+    "Hissini tamamen yok sayıp hiçbir şey olmamış gibi davranmak",
+    "Hemen terk edildiğini varsayıp ilişkiyi kendin bitirmek"
+   ],
+   "aciklama": "Ekman, sıcak tetikleyicimizi bilirsek düşünerek değerlendirmeyle “terk ediliyorum” yargısına karşı tetikte olabileceğimizi söyler; kolay değildir ama pratikle mümkündür."
+  },
+  {
+   "durum": "Birkaç gün önceki bir yanlış anlaşılmayı eşinle sakince konuşmak istiyorsun. Konuşma başlayınca eski öfken geri geliyor ve eşin de yüzündeki öfkeyi görünce sertleşiyor.",
+   "soru": "Kitaba göre burada ne oldu?",
+   "secenekler": [
+    "Öfke tamamen yeni bir olaydan kaynaklandı",
+    "Anlatmak öfkeyi yeniden canlandırdı",
+    "Geçmiş olayları konuşmak hiçbir zaman duygu uyandırmaz",
+    "Eşin yalnızca kelimelerine tepki verdi, yüzün önemsizdi"
+   ],
+   "aciklama": "Beşinci yol: geçmiş bir duygusal olayı anlatmak duyguyu yeniden yaşatabilir; çoğu zaman bunu kontrol edemeyiz ve yüzümüz bunu karşı tarafa gösterir."
+  },
+  {
+   "durum": "Bir arkadaşın çok öfkelenip bağırıyor. Sen onunla birlikte öfkelenmek yerine içinde bir korku ya da hafif bir küçümseme hissediyorsun.",
+   "soru": "Kitaba göre bu durum nasıl açıklanır?",
+   "secenekler": [
+    "Bu tepki norm ihlali yolunun tek örneğidir",
+    "Empati yalnızca aynı duyguyu doğurabildiği için bu imkânsızdır",
+    "Başkasının duygusuna tanıklık farklı bir duygu doğurabilir",
+    "Arkadaşını hiç önemsemediğin kesindir"
+   ],
+   "aciklama": "Ekman, başkasının duygusuna tanık olunca bazen bambaşka bir duygu duyabileceğimizi söyler: öfkesi için küçümseme ya da öfkesinden korku."
+  },
+  {
+   "durum": "Çocuğun kalabalık yerlerde gerilmeye başladı. Sen de yıllardır kalabalıktan hoşlanmıyor ve bunu belli ediyorsun.",
+   "soru": "Kitaptaki hangi yol bu durumu açıklayabilir?",
+   "secenekler": [
+    "Geçmiş bir anıyı bilerek hatırlamak",
+    "Duygunun yüz ifadesini isteyerek takınmak",
+    "Otomatik değerlendiricilerin evrensel bir temayı yakalaması",
+    "Önemli birinin korkusunu farkında olmadan benimsemek"
+   ],
+   "aciklama": "Yedinci yol: başkalarının bize neye duygulanacağımızı söylemesi ya da onların tepkilerini gözleyip benimsemek. Kalabalıktan korkan annenin çocuğu da bu korkuyu geliştirebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Türe sabit öğrenme (species-constant learning) açıklamasına göre evrensel temalar nasıl oluşur?",
+   "secenekler": [
+    "Herkesin yaşadığı ortak deneyimlerden öğrenilerek",
+    "Medya ve kültürel ürünlerden taklit edilerek, her kuşakta yeniden",
+    "Yalnızca ebeveynlerin bilinçli öğretimiyle",
+    "Genlerle hazır biçimde aktarılarak"
+   ],
+   "aciklama": "Bu açıklamaya göre temalar, herkesin ya da neredeyse herkesin yaşadığı deneyimlerden öğrenilir."
+  },
+  {
+   "soru": "Türe sabit öğrenme açıklamasının genetik olarak varsaydığı şeylerden biri hangisidir?",
+   "secenekler": [
+    "Öfkeye özgü kalp hızı ve deri sıcaklığı profili",
+    "Hedef peşinde koşma isteği",
+    "Engeli tehditle kaldırmanın işe yaradığı bilgisi",
+    "Öfke ifadesindeki kasların seçimi"
+   ],
+   "aciklama": "Bu açıklama yalnızca hedef peşinde koşma isteğini, tehdit/saldırı kapasitesini ve başarıdan öğrenme yeteneğini doğuştan varsayar."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi türe sabit öğrenmenin açıklayamadığı bulgulardan biri DEĞİLDİR?",
+   "secenekler": [
+    "Duygulara özgü fizyolojik değişimler",
+    "Keyifte dudakların yukarı kalkması",
+    "Farklı kişilerin farklı şeylerden korkması",
+    "Doğuştan görme engelli çocukların ifadeleri"
+   ],
+   "aciklama": "Kişisel farklar öğrenmeyle açıklanabilir; körlerin ifadeleri, kas seçimi ve fizyolojik profiller ise açıklanamaz."
+  },
+  {
+   "soru": "Ekman'ın ulaştığı sonuca göre öğrenilen ve verili olan nedir?",
+   "secenekler": [
+    "Temalar öğrenilir, varyasyonlar verilidir",
+    "Hem temalar hem varyasyonlar tamamen doğuştandır",
+    "Hem temalar hem varyasyonlar tamamen öğrenilir",
+    "Varyasyonlar öğrenilir, temalar verilidir"
+   ],
+   "aciklama": "Temalar evrimle verilmiştir; yalnızca varyasyonlar ve ayrıntılar öğrenilir."
+  },
+  {
+   "soru": "Ekman karşıt başparmak örneğini neyi açıklamak için kullanıyor?",
+   "secenekler": [
+    "Doğal seçilimin bir özelliği nasıl herkese yaydığını",
+    "Sembolik jestlerin neden kültüre özgü olduğunu",
+    "Öfkenin neden ellerde kan akışını artırdığını",
+    "İnsanların neden el hareketleriyle iletişim kurduğunu"
+   ],
+   "aciklama": "Bu özellikle doğanlar daha başarılı oldu, daha çok yavru bıraktı ve zamanla herkes bu özelliğe sahip oldu; öfke teması için de aynı mantık kurulur."
+  },
+  {
+   "soru": "Evrimsel açıklama ile türe sabit öğrenme arasındaki temel fark nedir?",
+   "secenekler": [
+    "Temaların sayısı",
+    "Temaların ne zaman oluştuğu",
+    "Duyguların kelime karşılıkları",
+    "Hangi kültürlerin incelendiği"
+   ],
+   "aciklama": "Evrimsel açıklama temaların ata geçmişinde oluştuğunu söyler; diğeri temanın bir kısmının her bireyin hayatında öğrenildiğini."
+  },
+  {
+   "soru": "Öhman'ın deneyinde elektrik şokuna neden koşulsuz uyarıcı (unconditioned stimulus) deniyor?",
+   "secenekler": [
+    "Katılımcılar ondan habersiz olduğu için",
+    "Hiçbir koşulda ve hiçbir katılımcıda tepki doğurmadığı için",
+    "Öğrenme gerektirmeden uyarılma yarattığı için",
+    "Yalnızca yılanla eşleştirildiği için"
+   ],
+   "aciklama": "Şok, öğrenmeye gerek kalmadan duygusal uyarılma yaratır."
+  },
+  {
+   "soru": "Öhman'ın bulgularına göre yılan ve örümceğe korku koşullamak için ne gerekiyordu?",
+   "secenekler": [
+    "Hiç eşleşme gerekmedi",
+    "Haftalarca süren tekrarlar",
+    "En az on eşleşme",
+    "Tek bir eşleşme"
+   ],
+   "aciklama": "Korkuyla ilgili uyaranlar için şokla tek bir eşleşme yetti."
+  },
+  {
+   "soru": "Öhman'ın deneyinde korkuyla ilgisiz uyaranlara (çiçek, mantar) duyulan korkuya zamanla ne oldu?",
+   "secenekler": [
+    "Söndü",
+    "Değişmeden kaldı",
+    "Yılan korkusuna dönüştü",
+    "Arttı"
+   ],
+   "aciklama": "Yılan ve örümcek korkusu sürdü; çiçek, mantar ve geometrik şekillere duyulan korku zamanla söndü."
+  },
+  {
+   "soru": "Silah ve elektrik prizi sonuçları neden önemlidir?",
+   "secenekler": [
+    "Elektrik prizlerinin evrensel tetikleyici olduğunu gösterdiği için",
+    "Yılan korkusunun evrimsel kökenini desteklediği için",
+    "Modern tehlikelerin hiç korku uyandırmadığını kanıtladığı için",
+    "Silahların yılanlardan daha hızlı korku yarattığını gösterdiği için"
+   ],
+   "aciklama": "Silah ve prize korku koşullamak çiçeğe koşullamak kadar uzun sürdü; bunlar evrimsel tetikleyici olacak kadar uzun süredir yok."
+  },
+  {
+   "soru": "“Çağların bilgeliği” (wisdom of the ages) ifadesi kime aittir ve neyi anlatır?",
+   "secenekler": [
+    "Öhman'a; şokla koşullamanın hızını",
+    "Tomkins'e; yüz ifadelerinin kültürel olmasını",
+    "Lazarus'a; ata deneyiminin izini",
+    "Darwin'e; yılan korkusunun öğrenilmesini"
+   ],
+   "aciklama": "Richard Lazarus'un ifadesi, duyguların hem temalarda hem tepkilerde türümüzün birikmiş deneyimini taşımasını anlatır."
+  },
+  {
+   "soru": "Ekman'a göre erken öğrenilen tetikleyiciler için hangisi doğrudur?",
+   "secenekler": [
+    "Daha az güçlüdürler, çünkü öğrenme mekanizması gelişmemiştir",
+    "Yetişkinlikte otomatik olarak silinirler",
+    "Yalnızca korku duygusu için geçerlidirler",
+    "Hata ihtimali yüksektir ve unutulmaya daha dirençlidirler"
+   ],
+   "aciklama": "Öğrenme mekanizmaları gelişmediği için erken dönemde hata ihtimali yüksektir; erken öğrenilen daha güçlü ve dirençli olabilir."
+  },
+  {
+   "soru": "Duygu uyarı veritabanı (emotion alert database) kimler tarafından “yazılır”?",
+   "secenekler": [
+    "Biyolojimiz ve kişisel deneyimimiz",
+    "Yalnızca kültürümüz",
+    "Yalnızca çocukluk dönemindeki ebeveynlerimiz",
+    "Yalnızca bilinçli kararlarımız"
+   ],
+   "aciklama": "Veritabanının bir kısmı doğal seçilimle biyolojimiz, bir kısmı kişisel deneyimimiz tarafından yazılır."
+  },
+  {
+   "soru": "Ekman'a göre doğal seçilimin veritabanına yazdığı şey ne olabilir?",
+   "secenekler": [
+    "Yalnızca kültüre özgü tetikleyiciler",
+    "Tetikleyicinin hızla yerleşmesine hazırlık",
+    "Bütün tetikleyicilerin eksiksiz ve değişmez bir listesi",
+    "Duyguların kelime karşılıkları"
+   ],
+   "aciklama": "Doğal seçilimin yazdığı şey tetikleyicilerin kendisi değil, bazılarının hızla yerleşmesini sağlayan hazırlıklar olabilir."
+  },
+  {
+   "soru": "Ekman bazı psikologların otomatik değerlendirme modellerine neden şüpheyle bakıyor?",
+   "secenekler": [
+    "Yalnızca beyin taramalarını kullandıkları için",
+    "Hayvan deneylerine dayandıkları için",
+    "İnsanların anlattıklarına dayandıkları için",
+    "Evrimi hiç hesaba katmadıkları için"
+   ],
+   "aciklama": "Bu modeller insanların anlattıklarına dayanır; oysa kimse otomatik değerlendirme anında zihninin ne yaptığının farkında değildir."
+  },
+  {
+   "soru": "Nico Frijda'nın “kaygılar” (concerns) kavramı neyi vurgular?",
+   "secenekler": [
+    "Veritabanının doğumdan sonra kapandığını",
+    "Kaygı bozukluğunun bütün diğer duyguların ortak temeli olduğunu ve onları yönettiğini",
+    "Duyguların yalnızca doğrudan deneyimden öğrenildiğini",
+    "Önemsediğimiz şeylere dair yeni uyaranların da tetikleyici olduğunu"
+   ],
+   "aciklama": "Frijda, varyasyonların yalnızca doğrudan deneyimden değil, önemsediğimiz şeylerle ilgili görünen yeni uyaranlardan da kaynaklandığını vurgular."
+  },
+  {
+   "soru": "Ekman'a göre bilinçli zihnin sürekli olası duygusal olaylarla meşgul olması neye işarettir?",
+   "secenekler": [
+    "Bir ruhsal bozukluğa",
+    "Sağlıklı bir dikkat düzeyine",
+    "Yüksek zekâya",
+    "Evrimsel bir avantaja"
+   ],
+   "aciklama": "Normalde tetikleyicileri izlemek bilinçli dikkat gerektirmez; bilincin bununla meşgul olması bir bozukluk işaretidir."
+  },
+  {
+   "soru": "Trafiğin ters aktığı ülke benzetmesi neyi anlatır?",
+   "secenekler": [
+    "Yurt dışında duyguların tamamen değiştiğini",
+    "Otomatik tepkinin yanlış ortamdaki riskini",
+    "Otomatik süreçlerin her ortamda doğru çalıştığını",
+    "Araba kullanmanın evrensel bir beceri olduğunu"
+   ],
+   "aciklama": "Duygusal olarak da değerlendiricilerimizin ayarlı olduğu çevreden farklı bir “ülkede” yaşayabiliriz; o zaman tepkilerimiz uygunsuz olur."
+  },
+  {
+   "soru": "Düşünerek değerlendirmenin bedeli nedir?",
+   "secenekler": [
+    "Yüz ifadesinin bozulması",
+    "Duygunun hiç oluşmaması",
+    "Zaman",
+    "Enerji kaybı nedeniyle hastalık"
+   ],
+   "aciklama": "Düşünerek değerlendirme zaman alır; otomatik değerlendirme bu süreyi kazandırıp bizi felaketten kurtarabilir."
+  },
+  {
+   "soru": "Ekman'ın Dalai Lama ile konuştuktan sonra Budist uygulamacılar hakkındaki izlenimi neydi?",
+   "secenekler": [
+    "Bütün duygularını kalıcı olarak ve geri dönmeyecek biçimde yok ettikleri",
+    "Yüz ifadelerini tamamen bastırdıkları",
+    "Otomatik değerlendiricileri hızlandırdıkları",
+    "Otomatiğin yerine düşünerek değerlendirmeyi koydukları"
+   ],
+   "aciklama": "Yıllarca pratikle, çoğu zaman duygusallaşmamayı ya da duygusallaşınca zarar vermeden davranmayı seçebildikleri izlenimine vardı."
+  },
+  {
+   "soru": "Levenson ve Ekman'ın hatırlama deneyinde ne bulundu?",
+   "secenekler": [
+    "Değişimler gerçek duygununkine benziyordu",
+    "Hiçbir katılımcıda fizyolojik değişim olmadı",
+    "Kablolar ve kameralar duyguyu tamamen engelledi",
+    "Yalnızca yüz ifadesi değişti, beden aynı kaldı"
+   ],
+   "aciklama": "İnsanlar hevesle duyguyu yeniden yaşadı; değişimler duygu başka yollarla başladığındaki değişimlere benziyordu."
+  },
+  {
+   "soru": "Ekman'a göre yazılı bir metin nasıl duygu uyandırır?",
+   "secenekler": [
+    "Yalnızca sesli okunduğunda",
+    "Zihinde imgelere dönüşerek",
+    "Kelimelerin kendisi doğrudan duygu olduğu için",
+    "Göz kaslarının yorulmasıyla"
+   ],
+   "aciklama": "Ekman, yazının zihinde duyum, resim, ses, koku ya da tada dönüştüğünü ve değerlendiricilerin bu imgelere tepki verdiğini düşünür."
+  },
+  {
+   "soru": "Ekman ve Friesen kas kombinasyonlarını çalışırken neyi keşfettiler?",
+   "secenekler": [
+    "Hiçbir ifadenin duygu uyandırmadığını",
+    "Yalnızca Friesen'in duygu hissettiğini",
+    "Evrensel ifadelerin duygu uyandırdığını",
+    "Her yüz hareketinin bir duygu yarattığını"
+   ],
+   "aciklama": "Yalnızca evrensel olarak belirledikleri ifadeleri yaparken güçlü duygusal duyumlar yaşadılar."
+  },
+  {
+   "soru": "Davidson ile yapılan gülümseme çalışmasının bulgusu neydi?",
+   "secenekler": [
+    "Gülümsemenin beyinde hiçbir etkisi görülmedi",
+    "Sahte gülümseme daha güçlü etki yarattı",
+    "Her türlü gülümseme aynı beyin etkisini yarattı",
+    "Sadece içten gülümseme keyif etkisi yarattı"
+   ],
+   "aciklama": "Yalnızca gerçekten keyfi gösteren gülümseme keyifle oluşan beyin değişimlerinin çoğunu üretti."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Ekman'ın saydığı dokuz yoldan biri değildir?",
+   "secenekler": [
+    "Rüya sembollerini yorumlamak",
+    "Empati",
+    "Norm ihlali",
+    "Duygunun görünümünü takınmak"
+   ],
+   "aciklama": "Dokuz yol: otomatik değerlendirme, düşünerek değerlendirme, hatırlama, hayal etme, anlatma, empati, başkalarının öğretmesi, norm ihlali, ifadeyi takınma."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Türe sabit öğrenme",
+   "arka": "Temaların herkesin ortak deneyimiyle öğrenildiği görüşü."
+  },
+  {
+   "on": "Ekman'ın temalar hakkındaki sonucu",
+   "arka": "Temalar verili (evrim), varyasyonlar öğrenilir."
+  },
+  {
+   "on": "Türe sabit öğrenmeyi zorlayan 3 bulgu",
+   "arka": "Körlerin ifadeleri, evrensel kas seçimi, duyguya özgü fizyoloji."
+  },
+  {
+   "on": "Keyifte yüz",
+   "arka": "Dudaklar yukarı kalkar, göz çevresindeki kas kasılır."
+  },
+  {
+   "on": "Karşıt başparmak",
+   "arka": "Doğal seçilimin bir özelliği herkese yaymasına örnek."
+  },
+  {
+   "on": "Arne Öhman",
+   "arka": "Yılan/örümcek korkusunun hızlı koşullandığını gösteren İsveçli psikolog."
+  },
+  {
+   "on": "Koşulsuz uyarıcı",
+   "arka": "Öğrenme gerektirmeden uyarılma yaratan uyarıcı (elektrik şoku)."
+  },
+  {
+   "on": "Silah ve priz bulgusu",
+   "arka": "Çiçek kadar yavaş koşullandı → evrimsel hazırlık yok."
+  },
+  {
+   "on": "Darwin'in engereği",
+   "arka": "Kararına rağmen geri sıçradı; akıl doğuştan temaya yenildi."
+  },
+  {
+   "on": "Wisdom of the ages",
+   "arka": "Lazarus: duygular atalarımızın birikmiş deneyimini taşır."
+  },
+  {
+   "on": "Erken tetikleyiciler",
+   "arka": "Hataya açık, daha güçlü ve unutulmaya dirençli."
+  },
+  {
+   "on": "Duygu uyarı veritabanı",
+   "arka": "Değerlendiricilerin taradığı temalar ve varyasyonlar; biyoloji + deneyim."
+  },
+  {
+   "on": "Veritabanı açık mı kapalı mı?",
+   "arka": "Açık; hayat boyu yeni bilgi eklenir, ama kolay silinmez."
+  },
+  {
+   "on": "Nico Frijda: concerns",
+   "arka": "Önemsediğimiz şeylerle ilgili yeni uyaranlar da varyasyon olur."
+  },
+  {
+   "on": "Ters trafikli ülke",
+   "arka": "Otomatik tepkiler başka ortamda tehlikeli olabilir."
+  },
+  {
+   "on": "Yol 1",
+   "arka": "Otomatik değerlendiriciler."
+  },
+  {
+   "on": "Yol 2",
+   "arka": "Düşünerek değerlendirme → “tık” → otomatik devralır."
+  },
+  {
+   "on": "Yol 3",
+   "arka": "Geçmiş duygusal sahneyi hatırlamak."
+  },
+  {
+   "on": "Yol 4",
+   "arka": "Hayal gücü."
+  },
+  {
+   "on": "Yol 5",
+   "arka": "Geçmiş duygusal olayı anlatmak."
+  },
+  {
+   "on": "Yol 6",
+   "arka": "Empati: başkasının duygusuna tanıklık."
+  },
+  {
+   "on": "Yol 7",
+   "arka": "Başkalarının neye duygulanacağımızı öğretmesi."
+  },
+  {
+   "on": "Yol 8",
+   "arka": "Toplumsal norm ihlali."
+  },
+  {
+   "on": "Yol 9",
+   "arka": "Duygunun görünümünü (yüz/ses) isteyerek takınmak."
+  },
+  {
+   "on": "Minangkabau",
+   "arka": "Batı Sumatra'da ifade-fizyoloji deneyinin yapıldığı kültür."
+  },
+  {
+   "on": "Edgar Allan Poe",
+   "arka": "“Çalınan Mektup”: karşıdakinin ifadesini takınıp düşüncelerini sezmek."
+  }
+ ],
+ "gorsel_sorular": []
+}

@@ -1,0 +1,442 @@
+{
+ "id": "nv01",
+ "kitap": "voss",
+ "bolum": "Giriş — Müzakerenin yeni kuralları",
+ "baslik": "Yeni kurallar: Müzakere duygusal bir oyundur",
+ "alt": "Harvard profesörlerini şaşırtan FBI yaklaşımı ve taktik empatinin doğuşu",
+ "ozet": "Chris Voss, FBI'ın kaçırılma müzakerelerinde geliştirdiği yöntemlerin iş hayatında ve günlük yaşamda da işe yaradığını anlatır. Kitaba göre insan rasyonel bir hesap makinesi değil, korkuları ve ihtiyaçlarıyla hareket eden duygusal bir varlıktır; bu yüzden müzakerenin merkezinde mantık değil, taktik empati durur.",
+ "dersler": [
+  {
+   "baslik": "Harvard'daki rol oyunu: “Bunu nasıl yapmam gerekiyor?”",
+   "metin": "Voss, Harvard'da kısa bir yönetici kursuna katıldığında Robert Mnookin onu kahveye davet eder; ardından Gabriella Blum da odaya girer ve bir ses kayıt cihazı masaya konur. Mnookin kaçıran rolüne bürünür: “Oğlunu kaçırdık, bir milyon dolar ver yoksa ölür.” Voss uzun ve sakin bir bakıştan sonra gülümser ve sorar: “Bunu nasıl yapmam gerekiyor?” Ardından özür dileyip karşısındakine ilk adıyla hitap eder (“Üzgünüm Robert, oğlumun yaşadığını nereden bileceğim?”); böylece konuşmaya sıcaklık katar ve karşı tarafın ezip geçme planını bozar. Bu, kitabın ileride “kalibre edilmiş sorular” (calibrated questions) dediği açık uçlu sorulardır: Karşı taraf cevap verebilir ama sabit bir cevabı yoktur. Bu sorular zaman kazandırır, karşı tarafa kontrolün onda olduğu yanılsamasını verir ve sohbetin çerçevesini “tehdide nasıl karşılık vereceğim”den “parayı nasıl ayarlayacağız” sorununa kaydırır. Üç dakika sonra Mnookin de Blum da tıkanır; Mnookin sonunda “FBI'ın bize öğreteceği bir şeyler olabilir” der.",
+   "noktalar": [
+    "Kalibre edilmiş soru: cevabı olan ama sabit cevabı olmayan açık uçlu soru",
+    "Zaman kazandırır ve karşı tarafa kontrol yanılsaması verir",
+    "Özür + ilk isim = konuşmaya sıcaklık eklemek",
+    "Çerçeve, karşı tarafın senin sorununu çözmesine kayar"
+   ]
+  },
+  {
+   "baslik": "Odadaki en akıllı “aptal”",
+   "metin": "2006'da Voss, Harvard Hukuk Fakültesi'nin Kış Müzakere Kursu'na katılır; 144 seçkin öğrencinin arasında tek dışarıdan gelen kişidir. Eğitmeni Sheila Heen'dir. Alıcı-satıcı simülasyonunda karşısındaki Andy (takma ad) her teklifini kusursuz bir mantıkla savunur; Voss ise her seferinde “Bunu nasıl yapmam gerekiyor?” cevabının bir türevini verir. Sonuçta Andy'nin bütün bütçesini alır; oysa Andy'nin yönergesi bütçenin dörtte birini ileride yapılacak işler için ayırmasını istiyordu. Ertesi gün aynı şey başka bir partnerle tekrarlanır. Voss kendini 1920'lerin tahta raketli turnuvasına titanyum raketle giden Roger Federer'e benzetir. Heen, Voss'un sadece “Hayır” deyip bakıyormuş gibi göründüğünü söyler; Voss ise “Sadece aynı üç dört açık uçlu soruyu tekrar tekrar soruyorum; cevaplamaktan yoruluyorlar ve istediğim her şeyi veriyorlar” der. Bu sorular karşı tarafa haksız ya da dürüst olmadığını ima ediyormuş gibi gelir ve onları kendi kendileriyle pazarlık etmeye iter.",
+   "noktalar": [
+    "Aynı 3-4 açık uçlu soruyu tekrar tekrar sor",
+    "Bu sorular “Hayır” gibi duyulur ama düşmanca değildir",
+    "Karşı taraf kendi teklifiyle pazarlık etmeye başlar",
+    "Zekâ ve mantık tek başına duygusal beceriyi yenemez"
+   ]
+  },
+  {
+   "baslik": "Hepimiz duygusal hayvanlarız",
+   "metin": "Voss'un Harvard'dan çıkardığı ders şudur: İnsan psikolojisini derinden anlamadan, hepimizin mantıksız, dürtüsel ve duygularla hareket eden varlıklar olduğunu kabul etmeden, ham zekâ ve matematiksel mantık müzakerede pek işe yaramaz. Yazara göre pazarlık eden tek hayvan belki insandır, ama yine de hayvanız: Önce görünmeyen korkularımız, ihtiyaçlarımız, algılarımız ve arzularımızla tepki veririz. Harvard'daki yaklaşım ise entelektüel güce, mantığa, BATNA ve ZOPA gibi kısaltmalara, rasyonel değer kavramlarına ve ahlaki bir adalet anlayışına dayanıyordu. Bunun üstüne bir de belirli sırayla teklif ve karşı teklif içeren bir senaryo (süreç) kurulmuştu; sanki a, b, c, d'yi sırayla yaparsan x'i alırsın gibi. Gerçek hayatta ise önce a sonra d, sonra belki q yapman gerekebilir. Voss'un vardığı nokta çarpıcıdır: Rehin alan banka soyguncusuyla bir milyar dolarlık satın almada fiyatı kıran sert CEO arasında ne fark var? Ona göre kaçıranlar da en iyi fiyatı almaya çalışan iş insanlarıdır.",
+   "noktalar": [
+    "Müzakereci önce duygularla, sonra mantıkla tepki verir",
+    "BATNA/ZOPA ve sabit senaryolar gerçek hayatın karmaşasını kaçırır",
+    "Gerçek müzakere a→b→c değil, a→d→q gibi ilerleyebilir",
+    "Kaçıran da, CEO da en iyi fiyatı arayan pazarlıkçıdır"
+   ]
+  },
+  {
+   "baslik": "Eski usul müzakere ve onu değiştiren felaketler",
+   "metin": "Rehin alma ve rehine pazarlığı tarih kadar eskidir; Eski Ahit'te savaş ganimeti olarak rehineler, Roma'da ise sadakat güvencesi olarak Roma'ya gönderilen prensler vardır. Kitaba göre Nixon dönemine kadar rehine meselesi temelde asker gönderip rehineleri silahla kurtarmaya çalışmaktı; polis de silahla müdahale yolunu bulana kadar konuşurdu. 1971'de Attica cezaevi isyanı silahla bastırılmak istendiğinde 39 rehine öldü; 1972 Münih Olimpiyatları'nda başarısız bir kurtarma girişiminden sonra 11 İsrailli sporcu ve antrenör hayatını kaybetti. En büyük dönüşüm ise 4 Ekim 1971'de Jacksonville'deki pistte yaşandı: George Giffe Jr. kiralık bir uçağı kaçırmıştı; iki rehine Giffe'yi ikna edip uçaktan indi, ama sabırsızlanan ajanlar uçağın motorunu vurdu ve Giffe eşini, pilotu ve kendini öldürdü. 1975'teki Downs - ABD kararında mahkeme, FBI'ın başarılı bir “bekleme oyununu” bir “silahlı çatışmaya” çevirdiğini ve taktik müdahaleden önce makul bir müzakere girişimi yapılması gerektiğini yazdı. Bunun ardından NYPD ülkede ilk özel kriz müzakere ekibini kurdu; FBI ve diğerleri onu izledi.",
+   "noktalar": [
+    "Eski yöntem: konuş, sonra silahla çöz (kaba kuvvet)",
+    "Attica 1971 (39 rehine), Münih 1972 (11 sporcu)",
+    "Jacksonville 4 Ekim 1971 ve Downs - ABD kararı (1975)",
+    "Mahkeme: taktik müdahaleden önce makul müzakere şart",
+    "İlk özel kriz müzakere ekibini NYPD kurdu"
+   ]
+  },
+  {
+   "baslik": "Kalp mi akıl mı: “Getting to Yes” modeli",
+   "metin": "1979'da Harvard Müzakere Projesi (Harvard Negotiation Project) kuruldu; iki yıl sonra kurucuları Roger Fisher ve William Ury “Getting to Yes” kitabını yayımladı. Bu yaklaşım problem çözmeyi sistemleştirerek tarafların karşılıklı faydalı bir anlaşmaya varmasını hedefliyordu. Temel varsayımı, duygusal beynin ortak ve rasyonel bir problem çözme zihniyetiyle aşılabileceğiydi. Dört ilkesi vardı: kişiyi (duyguyu) sorundan ayırmak; karşı tarafın pozisyonuna (ne istediğine) takılmayıp çıkarlarına (neden istediğine) odaklanmak; birlikte kazan-kazan seçenekleri üretmek; çözümleri değerlendirmek için ortak kabul edilen ölçütler belirlemek. Voss bu sentezi parlak bulur ve yıllarca FBI ile NYPD'nin de bu yaklaşımı izlediğini söyler. Ancak kitabın ana tezi, bu modelin duygusal temeli okuma araçları olmadan eksik kaldığıdır.",
+   "noktalar": [
+    "Harvard Müzakere Projesi: 1979; “Getting to Yes”: iki yıl sonra",
+    "1) Kişiyi sorundan ayır",
+    "2) Pozisyona değil çıkara odaklan",
+    "3) Kazan-kazan seçenekleri üret; 4) Ortak ölçütler belirle"
+   ]
+  },
+  {
+   "baslik": "Davranışsal ekonomi: Duygu da bir düşünme biçimidir",
+   "metin": "Ekonomist Amos Tversky ile psikolog Daniel Kahneman, insanın son derece mantıksız bir varlık olduğunu göstererek davranışsal ekonomiyi başlattı; Kahneman Nobel ödülü aldı. Onların bulgusu kitabın deyişiyle şudur: Duygu bir düşünme biçimidir. Kahneman ve Tversky, dünyayı çarpıtarak görmemize yol açan 150'den fazla bilişsel önyargı (Cognitive Bias) tespit etti. Çerçeveleme etkisi (Framing Effect): Aynı seçimi nasıl sunulduğuna göre farklı değerlendiririz; %90'dan %100'e çıkmak, %45'ten %55'e çıkmaktan daha değerli gelir. Beklenti teorisi (Prospect Theory): Belirsiz kayıplar karşısında gereksiz riskler alırız. Kayıptan kaçınma (Loss Aversion): Eşit bir kazanç elde etmekten çok bir kaybı önlemek için harekete geçeriz. Kahneman 2011'deki “Thinking, Fast and Slow” kitabında iki sistem tanımlar: Sistem 1 hızlı, içgüdüsel ve duygusal; Sistem 2 yavaş, temkinli ve mantıklıdır. Sistem 1 çok daha etkilidir ve Sistem 2'nin cevaplarını besler; Voss'un benzetmesiyle nehri besleyen pınardır. Andy örneğinde “Bunu nasıl yapmam gerekiyor?” sorusu Andy'nin Sistem 1'ine teklifin yetersiz olduğunu hissettirdi, Sistem 2'si de daha iyi teklif vermeyi mantıklı gösterdi. Yazara göre duygusal temeli okuyamadan Sistem 2 kavramlarıyla müzakere etmek, yumurta kırmayı bilmeden omlet yapmaya benzer.",
+   "noktalar": [
+    "150'den fazla bilişsel önyargı (Kahneman ve Tversky)",
+    "Çerçeveleme: %90→%100, %45→%55'ten daha değerli gelir",
+    "Kayıptan kaçınma: kaybı önlemek eşit kazançtan daha güçlü motive eder",
+    "Sistem 1 (hızlı, duygusal) Sistem 2'yi (yavaş, mantıklı) yönlendirir",
+    "Soruların sunuluşu Sistem 1'i, o da cevabı etkiler"
+   ]
+  },
+  {
+   "baslik": "FBI duygusallaşıyor: Taktik empatinin doğuşu",
+   "metin": "1992'de Idaho'daki Ruby Ridge ve 1993'te Waco'daki Branch Davidian kuşatmaları, rehine olaylarının çoğunun rasyonel problem çözme durumları olmadığını açıkça gösterdi; Voss'un sorusuyla, kendini mesih sanan biriyle kazan-kazan çözümü nasıl kurarsın? Ekim 1993'te başsavcı yardımcısı Philip B. Heymann “Waco'nun Dersleri” raporunu yayımladı; 1994'te FBI direktörü Louis Freeh, müzakere, kriz yönetimi, davranış bilimleri ve rehine kurtarma ekiplerini birleştiren Kritik Olaylara Müdahale Grubu'nu (CIRG) kurdu. O dönemde Fred Lanceley ve Gary Noesner, 35 deneyimli polise klasik pazarlık durumuyla kaç kez karşılaştıklarını sordu: Hiç el kalkmadı. Duygusal krizdeki, net talebi olmayan biriyle müzakere edenleri sorduklarında ise herkes el kaldırdı. Bundan sonra eğitim, karşılıklı pazarlıktan çok kriz müdahalesinin psikolojik becerilerine yöneldi: insanları sakinleştirmek, uyum (rapport) kurmak, güven kazanmak, ihtiyaçları dile getirtmek ve empatiyi göstermek. Hepsinin temelinde evrensel bir öncül var: İnsanlar anlaşılmak ve kabul görmek ister; dinlemek ise yapabileceğimiz en ucuz ama en etkili tavizdir. Psikoterapi araştırmalarına göre dinlendiğini hisseden insan kendini daha dikkatle dinler, daha az savunmacı olur ve diğer bakış açılarına açılır. Kitabın merkezindeki kavramın adı taktik empatidir (Tactical Empathy): dinlemeyi bir dövüş sanatı gibi kullanmak. Yazara göre dinlemek pasif değil, yapabileceğin en aktif şeydir.",
+   "noktalar": [
+    "Ruby Ridge (1992) ve Waco (1993) dönüm noktasıdır",
+    "CIRG 1994'te kuruldu",
+    "35 polisten hiçbiri “klasik pazarlık” yaşamamıştı",
+    "Dinlemek en ucuz ama en etkili tavizdir",
+    "Taktik empati: dinlemeyi dövüş sanatı gibi kullanmak"
+   ]
+  },
+  {
+   "baslik": "Hayat müzakeredir",
+   "metin": "Voss'a göre iş ve evdeki etkileşimlerimizin çoğu, basit ve hayvansı bir dürtünün ifadesidir: “İstiyorum.” Rehineleri bırakmanı istiyorum; bir milyon dolarlık sözleşmeyi kabul etmeni istiyorum; o araba için 20.000 dolar ödemek istiyorum; %10 zam istiyorum; saat dokuzda yatmanı istiyorum. Müzakerenin iki temel işlevi vardır: bilgi toplamak ve davranışı etkilemek. Kitaba göre müzakere “sonuç alan iletişimdir”; her ilişkide çatışma kaçınılmaz olduğu için ondan zarar vermeden istediğini almayı bilmek gerekir. İlk adım müzakereye karşı duyduğun isteksizliği aşmaktır: Sevmen gerekmez, dünyanın böyle işlediğini kabul etmen yeterli. Müzakere zorbalık ya da karşı tarafı ezmek değil, insan toplumunun kurulu olduğu duygusal oyunu oynamaktır; istediğini istemen, ama doğru biçimde istemen gerekir. Kitabın adı da buradan gelir: Rehine müzakerecisi banka soyguncusuna “Dört rehinen var, farkı bölüşelim, ikisini ver” diyemez; istediği her şeyi, karşılığında önemli bir şey vermeden ve karşı tarafa iyi bir ilişki hissi bırakarak almak zorundadır.",
+   "noktalar": [
+    "Müzakere = bilgi toplamak + davranışı etkilemek",
+    "Müzakere sonuç alan iletişimdir",
+    "Müzakereyi sevmek zorunda değilsin; kabul etmen yeter",
+    "İstediğini iste, ama doğru biçimde iste",
+    "Farkı bölüşmek (split the difference) rehine müzakeresinde seçenek değildir"
+   ]
+  },
+  {
+   "baslik": "Kitabın yol haritası",
+   "metin": "Voss kitabı bir ev inşaatına benzetir: önce temel, sonra taşıyıcı duvarlar, çatı ve iç dekorasyon. Önce aktif dinleme teknikleri (ayna, sessizlik, gece yarısı FM DJ sesi), sonra taktik empati ve etiketleme (labeling) ile suçlama denetimi (accusation audit) gelir. Ardından “Hayır”ın neden müzakereyi başlattığı ve “Aynen öyle” (That's right) cümlesinin gücü, özet ve yeniden ifade etme (paraphrasing) anlatılır. Sonraki bölümler gerçeği bükmeyi (son tarihler, adalet kavramı, çapalama), “Nasıl?” ve “Ne?” ile başlayan kalibre edilmiş soruları, uygulama aşamasını güvenceye almayı, sert pazarlık için Ackerman sistemini ve her müzakerede ortaya çıkarsa her şeyi değiştirecek üç ila beş bilgi parçası olan Kara Kuğu'yu (Black Swan) işler. Her bölüm bir rehine hikâyesiyle başlar, sonra teori ve araçlar, ardından maaş, araba alımı ya da ev içi sorunlar gibi gerçek vakalar gelir. Ek bölümde Müzakere Tek Sayfası (Negotiation One Sheet) adlı bir hazırlık aracı vardır; yazara göre başarılı müzakerenin şartı hazırlıktır.",
+   "noktalar": [
+    "Sıra: aktif dinleme → taktik empati → “Hayır” ve “Aynen öyle” → çerçeveleme → sorular → pazarlık → Kara Kuğu",
+    "Kara Kuğu: her şeyi değiştirecek 3-5 gizli bilgi",
+    "Ackerman sistemi: teklif verme süreci",
+    "Hazırlık için Müzakere Tek Sayfası (ek bölüm)"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir teklif seni köşeye sıkıştırdığında “Bunu nasıl yapmam gerekiyor?” diye sakin bir sesle sor; reddetmeden karşı tarafı senin sorununu çözmeye davet edersin.",
+  "Sert bir açılışa sert cevap verme; kısa bir özür ve karşındakinin adıyla konuşmaya sıcaklık kat.",
+  "Aynı birkaç açık uçlu soruyu tekrarlamaktan çekinme; karşı taraf çoğu zaman kendi teklifini iyileştirir.",
+  "Karşındakinin “mantıklı” davranacağını varsayma; önce korkusunu ve ihtiyacını düşün.",
+  "Teklifini sunarken çerçeveye dikkat et: İnsanlar bir kaybı önlemeye, eşit bir kazancı elde etmekten daha çok önem verir.",
+  "Hazır bir senaryo ezberleyip sırayla uygulamaya çalışma; sohbet a'dan d'ye, oradan q'ya sıçrayabilir.",
+  "Dinlemeyi bir taviz olarak gör: En ucuz ama en etkili tavizdir.",
+  "Zam, kira ya da araba fiyatı gibi konuşmaları “İstiyorum” cümlesine indir; neyi istediğini netleştir.",
+  "Müzakereyi sevmek zorunda değilsin; ama istemekten kaçınma. İstediğini doğru biçimde iste.",
+  "Masaya oturmadan önce hazırlan; kitabın sonundaki Müzakere Tek Sayfası mantığıyla hedefini ve sorularını yaz.",
+  "Ortayı bulmayı (farkı bölüşmeyi) otomatik çözüm sanma; önce karşı tarafın gerçekten neye ihtiyaç duyduğunu öğren."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir ikinci el araba satıcısı “Bu fiyat son fiyat, bugün almazsan başkası alır” diyor ve teklifinin neden mantıklı olduğunu uzun uzun anlatıyor. Bütçeni aşıyor.",
+   "soru": "Kitabın Harvard örneğine göre en etkili ilk hamle hangisi?",
+   "secenekler": [
+    "Bütçeni açıkça söyleyip farkı ortadan bölmeyi teklif etmek",
+    "Satıcının mantığındaki açıkları tek tek çürütmeye çalışmak",
+    "Başka bir galeride daha ucuzunu gördüğünü söyleyip blöf yapmak",
+    "Sakin bir sesle “Bu fiyatı nasıl ödeyebilirim ki?” diye sormak"
+   ],
+   "aciklama": "Voss'un Andy'ye karşı kullandığı “Bunu nasıl yapmam gerekiyor?” türü kalibre edilmiş soru, reddetmeden karşı tarafı senin sorununu çözmeye iter ve onu kendi teklifiyle pazarlık etmeye yöneltir."
+  },
+  {
+   "durum": "Patronun yıllık değerlendirmede zam talebine karşı “Şirketin durumu ortada, mantıklı düşünürsen bu yıl zam istememen gerekir” diyor.",
+   "soru": "Kitabın insan doğası hakkındaki ana tezine en uygun yaklaşım hangisi?",
+   "secenekler": [
+    "Rakamlarla dolu bir sunumla mantığını ispat etmek",
+    "Önce patronun kaygısını ve baskısını anlamaya çalışmak",
+    "Patronun tamamen rasyonel karar verdiğini kabul etmek",
+    "Konuşmayı hemen bitirip insan kaynaklarına yazılı resmî talep göndermek"
+   ],
+   "aciklama": "Yazara göre insanlar önce korkuları ve ihtiyaçlarıyla (Sistem 1) tepki verir. Duygusal zemini anlamadan mantık sunmak, yumurta kırmayı bilmeden omlet yapmaya benzer."
+  },
+  {
+   "durum": "Kiracısı olduğun ev sahibi kira artışını konuşmak istiyor. Sen ise “Pazarlık etmeyi sevmem, ne derse kabul ederim” diye düşünüyorsun.",
+   "soru": "Voss bu tutum için ne önerir?",
+   "secenekler": [
+    "Pazarlığı sevmeyenlerin hiç girişmemesi ve artışı kabullenmesi",
+    "Ev sahibine baskı kurup onu yıpratana kadar ısrar etmek",
+    "Konuyu tamamen bir avukata devredip görüşmeye hiç katılmamak",
+    "Sevmesen de müzakerenin kaçınılmaz olduğunu kabul edip istemek"
+   ],
+   "aciklama": "Kitaba göre ilk adım müzakereye duyulan isteksizliği aşmaktır: Sevmek zorunda değilsin, ama istediğini doğru biçimde istemelisin. Müzakere ezmek ya da yıpratmak demek değildir."
+  },
+  {
+   "durum": "Bir iş görüşmesinde karşı taraf “Teklifimiz 40 bin, sen 50 istedin; 45'te buluşalım, adil olur” diyor.",
+   "soru": "Kitabın adındaki ilke açısından nasıl düşünmelisin?",
+   "secenekler": [
+    "Farkı otomatik bölüşmek yerine önce ihtiyaçları anlamak",
+    "Ortada buluşmak her zaman en adil ve en akıllıca çözümdür",
+    "Hemen kabul edersen ilişkiyi korursun, gerisi önemsiz",
+    "Kendi teklifini düşürüp 42'ye inmek iyi niyet göstergesidir"
+   ],
+   "aciklama": "Voss'a göre rehine müzakerecisi “farkı bölüşelim” diyemez. Otomatik orta nokta yerine karşı tarafın gerçek ihtiyaçlarını ve kısıtlarını keşfetmek daha iyi sonuç verir."
+  },
+  {
+   "durum": "Bir arkadaşın ev alırken emlakçıyla ezberlediği adımları sırayla uyguluyor: önce açılış teklifi, sonra karşı teklif, sonra son teklif. Emlakçı beklenmedik bir şekilde başka bir konuya geçiyor ve arkadaşın ne yapacağını bilemiyor.",
+   "soru": "Kitap bu durumu nasıl açıklar?",
+   "secenekler": [
+    "Arkadaşın senaryoyu daha sıkı uygulamalıydı",
+    "Gerçek müzakere sabit sırayla ilerlemez; esnek olmak gerekir",
+    "Emlakçı oyunun kurallarını çiğnediği için görüşme geçersiz sayılır",
+    "Böyle durumlarda en doğrusu masadan hemen kalkmaktır"
+   ],
+   "aciklama": "Yazar, Harvard yaklaşımının robotla konuşuyormuş gibi a-b-c-d sırasına dayandığını eleştirir; gerçekte a'dan d'ye, sonra q'ya sıçramak gerekebilir."
+  },
+  {
+   "durum": "Partnerinle tatil planı konusunda anlaşamıyorsunuz. Sen tüm mantıklı gerekçeleri sıralıyorsun ama o giderek daha savunmacı oluyor.",
+   "soru": "Kitabın taktik empati anlayışına göre ne yapmalısın?",
+   "secenekler": [
+    "Gerekçelerini daha yüksek sesle ve daha net tekrarlamak",
+    "Konuyu bir daha açmamak üzere tamamen kapatmak",
+    "Durup onun ne hissettiğini ve neden önemsediğini dinlemek",
+    "Ortak bir arkadaşı hakem olarak çağırıp oylama yapmayı önermek"
+   ],
+   "aciklama": "Kitaba göre dinlendiğini hisseden kişi daha az savunmacı olur ve diğer bakış açılarına açılır. Dinlemek en ucuz ama en etkili tavizdir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Voss'un Harvard'da Mnookin'e karşı kullandığı ilk soru neydi?",
+   "secenekler": [
+    "“Bunu nasıl yapmam gerekiyor?”",
+    "“Oğlumun sesini duyabilir miyim?”",
+    "“Ne kadar indirim yaparsınız?”",
+    "“Neden bu kadar para istiyorsun?”"
+   ],
+   "aciklama": "Voss uzun bir bakıştan sonra gülümseyip “Bunu nasıl yapmam gerekiyor?” diye sordu; bu kalibre edilmiş bir sorudur."
+  },
+  {
+   "soru": "Kitaba göre kalibre edilmiş soruların temel özelliği nedir?",
+   "secenekler": [
+    "Sadece evet ya da hayır ile cevaplanabilirler",
+    "Karşı tarafı suçlu hissettirmek için tasarlanırlar",
+    "Cevaplanabilirler ama sabit bir cevapları yoktur",
+    "Yalnızca fiyat konuşulurken kullanılabilirler"
+   ],
+   "aciklama": "Kalibre edilmiş sorular karşı tarafın cevap verebileceği ama tek bir doğru cevabı olmayan açık uçlu sorulardır."
+  },
+  {
+   "soru": "Voss, Mnookin'e “Üzgünüm Robert” diyerek özür ve ilk isim kullandı. Amacı neydi?",
+   "secenekler": [
+    "Hatasını kabul edip geri adım atmak",
+    "Profesöre saygısızlık ettiği için düzeltme yapmak",
+    "Kayıt cihazına resmî bir ifade bırakmak",
+    "Konuşmaya sıcaklık katıp ezme planını bozmak"
+   ],
+   "aciklama": "Voss özür ve ilk ismi, etkileşime sıcaklık katmak ve karşı tarafın onu ezip geçme taktiğini zorlaştırmak için kullandı."
+  },
+  {
+   "soru": "Andy ile yapılan simülasyonda Voss ne elde etti?",
+   "secenekler": [
+    "Bütçenin tam yarısını",
+    "Andy'nin bütün bütçesini",
+    "Bütçenin dörtte birini",
+    "Hiçbir anlaşma sağlanmadı"
+   ],
+   "aciklama": "Sheila Heen'e göre Voss, Andy'nin gelecekteki işler için dörtte birini ayırması gereken bütçenin tamamını almıştı."
+  },
+  {
+   "soru": "Voss kendi yöntemini Harvard sınıfına nasıl açıkladı?",
+   "secenekler": [
+    "Karşı tarafa sürekli yeni teklifler sunduğunu",
+    "Duygusal baskı için sesini yükselttiğini",
+    "Önceden hazırladığı grafiklerle ikna ettiğini",
+    "Aynı üç dört açık uçlu soruyu tekrarladığını"
+   ],
+   "aciklama": "Voss “Sadece aynı üç dört açık uçlu soruyu tekrar tekrar soruyorum” dedi; karşı taraf yorulup istediğini veriyordu."
+  },
+  {
+   "soru": "Voss, Harvard'daki deneyimini hangi benzetmeyle anlatır?",
+   "secenekler": [
+    "1920'lere titanyum raketle giden Federer",
+    "Satranç ustasının acemilerle oynaması",
+    "Kartlarını masaya açık açık koyan poker oyuncusu",
+    "Tek başına bir orduyu yenen asker"
+   ],
+   "aciklama": "Kendini tahta raketli beyefendilerin turnuvasına titanyum raket ve modern antrenmanla giden Roger Federer'e benzetir."
+  },
+  {
+   "soru": "“Getting to Yes”in dört ilkesinden biri hangisidir?",
+   "secenekler": [
+    "Karşı tarafın pozisyonuna sıkıca odaklanmak",
+    "Pozisyon yerine çıkarlara odaklanmak",
+    "Duyguları müzakerenin merkezine koymak",
+    "İlk teklifi her zaman karşı tarafa bırakmak"
+   ],
+   "aciklama": "İlkeler: kişiyi sorundan ayırmak, pozisyona değil çıkara odaklanmak, kazan-kazan seçenekleri üretmek, ortak ölçütler belirlemek."
+  },
+  {
+   "soru": "Kahneman ve Tversky kaç bilişsel önyargı tespit etmiştir (kitaba göre)?",
+   "secenekler": [
+    "Yaklaşık 50",
+    "Tam olarak 100",
+    "150'den fazla",
+    "Yaklaşık 20"
+   ],
+   "aciklama": "Kitaba göre Kahneman ve Tversky 150'den fazla bilişsel önyargı keşfetti."
+  },
+  {
+   "soru": "Kayıptan kaçınma (Loss Aversion) neyi anlatır?",
+   "secenekler": [
+    "Kayıp korkusunun eşit kazançtan daha çok harekete geçirdiğini",
+    "İnsanların kazancı kayıptan daha çok önemsediğini",
+    "Belirsizlik olduğunda insanların asla risk almadığını",
+    "Aynı seçeneğin her sunuluşta aynı algılandığını"
+   ],
+   "aciklama": "Kayıptan kaçınma, insanların eşit bir kazanç elde etmekten çok bir kaybı önlemek için harekete geçme eğilimidir."
+  },
+  {
+   "soru": "Çerçeveleme etkisi örneğinde hangi değişim daha değerli algılanır?",
+   "secenekler": [
+    "%45'ten %55'e çıkmak",
+    "%10'dan %20'ye çıkmak",
+    "%90'dan %100'e çıkmak",
+    "%50'den %60'a çıkmak"
+   ],
+   "aciklama": "İkisi de on puan olsa da yüksek olasılıktan kesinliğe geçiş (%90→%100), %45→%55'ten daha değerli algılanır."
+  },
+  {
+   "soru": "Kahneman'ın iki sistem modelinde hangisi daha etkilidir?",
+   "secenekler": [
+    "Sistem 2, çünkü kararları mantık verir",
+    "İkisi her durumda eşit ağırlıktadır",
+    "Sistem 2, çünkü daha yavaş çalışır",
+    "Sistem 1, çünkü Sistem 2'yi besler"
+   ],
+   "aciklama": "Sistem 1 (hızlı, duygusal) çok daha etkilidir; Sistem 2'nin açık inançlarını ve kararlarını besleyen pınardır."
+  },
+  {
+   "soru": "Downs - ABD kararında (1975) mahkeme ne sonucuna vardı?",
+   "secenekler": [
+    "FBI'ın müdahalesinin tamamen yerinde olduğuna",
+    "Taktik müdahaleden önce makul müzakere gerektiğine",
+    "Uçak kaçıranlarla hiçbir şekilde konuşulmaması gerektiğine",
+    "Müzakereyi yalnızca yerel polisin yürütmesi gerektiğine"
+   ],
+   "aciklama": "Mahkeme FBI'ın başarılı bir “bekleme oyununu” çatışmaya çevirdiğini ve taktik müdahaleden önce makul müzakere girişimi gerektiğini yazdı."
+  },
+  {
+   "soru": "Lanceley ve Noesner'in 35 polise sorduğu sorunun sonucu neydi?",
+   "secenekler": [
+    "Çoğu klasik pazarlıkla çözülen olaylar yaşamıştı",
+    "Yarısı problem çözmeyi en iyi teknik buldu",
+    "Hepsi kazan-kazan modelini başarıyla uygulamıştı",
+    "Hiçbiri klasik pazarlık durumu yaşamamıştı"
+   ],
+   "aciklama": "Problem çözmenin en iyi teknik olduğu klasik pazarlık durumu için hiç el kalkmadı; duygusal kriz durumları için ise herkes el kaldırdı."
+  },
+  {
+   "soru": "Kitaba göre dinlemek nasıl bir taviz olarak tanımlanır?",
+   "secenekler": [
+    "En ucuz ama en etkili taviz",
+    "En pahalı ama en garantili taviz",
+    "Sadece son aşamada verilecek bir taviz",
+    "Zayıflık gösteren riskli bir taviz"
+   ],
+   "aciklama": "Voss'a göre dinlemek, anlaşılmak isteyen insana yapabileceğimiz en ucuz ama en etkili tavizdir."
+  },
+  {
+   "soru": "Taktik empati kitapta nasıl tarif edilir?",
+   "secenekler": [
+    "Karşı tarafa sempati duyup onunla aynı fikirde olmak",
+    "Dinlemeyi bir dövüş sanatı gibi kullanmak",
+    "Duyguları bastırıp yalnızca rakamlara odaklanmak",
+    "Karşı tarafa sürekli iltifat edip onu yumuşatmak"
+   ],
+   "aciklama": "Taktik empati, duygusal zekâ ile etkileme becerisini dengeleyerek dinlemeyi bir dövüş sanatı gibi kullanmaktır."
+  },
+  {
+   "soru": "Kitaba göre müzakerenin iki temel işlevi nedir?",
+   "secenekler": [
+    "Fiyat belirlemek ve sözleşme imzalamak",
+    "Rakibi yenmek ve itibarı korumak",
+    "Bilgi toplamak ve davranışı etkilemek",
+    "Taviz vermek ve taviz koparmak"
+   ],
+   "aciklama": "Voss müzakereyi bilgi toplama ve davranışı etkileme işlevleri olan, neredeyse her etkileşimi kapsayan bir süreç olarak tanımlar."
+  },
+  {
+   "soru": "Voss'a göre kaçıranlar aslında nedir?",
+   "secenekler": [
+    "En iyi fiyatı almaya çalışan iş insanları",
+    "Duygularını kontrol edemeyen akıl hastaları",
+    "Hiçbir zaman pazarlık etmeyen fanatikler",
+    "Kolayca ikna edilebilen amatör suçlular"
+   ],
+   "aciklama": "Yazar, kaçıranların sadece en iyi fiyatı almaya çalışan iş insanları olduğunu söyler; bu yüzden teknikler iş dünyasına da uyar."
+  },
+  {
+   "soru": "Kitapta her şeyi değiştirebilecek 3-5 gizli bilgi parçasına ne ad verilir?",
+   "secenekler": [
+    "Ackerman sistemi",
+    "BATNA",
+    "Kara Kuğu",
+    "ZOPA aralığı"
+   ],
+   "aciklama": "Kara Kuğu (Black Swan), her müzakerede ortaya çıkarsa her şeyi değiştirecek üç ila beş bilgi parçasıdır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kalibre edilmiş soru (calibrated question)",
+   "arka": "Karşı tarafın cevap verebileceği ama sabit cevabı olmayan açık uçlu soru; zaman kazandırır, kontrol yanılsaması verir."
+  },
+  {
+   "on": "“Bunu nasıl yapmam gerekiyor?”",
+   "arka": "Voss'un Harvard'da kullandığı soru; reddetmeden karşı tarafı senin sorununu çözmeye iter."
+  },
+  {
+   "on": "Özür + ilk isim",
+   "arka": "“Üzgünüm Robert…” — konuşmaya sıcaklık katıp karşı tarafın ezme taktiğini bozar."
+  },
+  {
+   "on": "Andy vakası",
+   "arka": "Voss aynı açık uçlu soruları tekrarlayarak Andy'nin tüm bütçesini aldı; Andy kendi teklifiyle pazarlık etti."
+  },
+  {
+   "on": "BATNA",
+   "arka": "Best Alternative To a Negotiated Agreement: müzakere edilmiş anlaşmaya en iyi alternatif. Voss bu kavramı dâhice ama eksik bulur."
+  },
+  {
+   "on": "Getting to Yes'in 4 ilkesi",
+   "arka": "Kişiyi sorundan ayır; pozisyona değil çıkara odaklan; kazan-kazan seçenekleri üret; ortak ölçütler belirle."
+  },
+  {
+   "on": "Sistem 1 / Sistem 2",
+   "arka": "Sistem 1: hızlı, içgüdüsel, duygusal. Sistem 2: yavaş, temkinli, mantıklı. Sistem 1, Sistem 2'yi besler."
+  },
+  {
+   "on": "Çerçeveleme etkisi (Framing Effect)",
+   "arka": "Aynı seçim nasıl sunulduğuna göre farklı değerlendirilir (%90→%100, %45→%55'ten değerli gelir)."
+  },
+  {
+   "on": "Beklenti teorisi (Prospect Theory)",
+   "arka": "Belirsiz kayıplar karşısında neden gereksiz riskler aldığımızı açıklar."
+  },
+  {
+   "on": "Kayıptan kaçınma (Loss Aversion)",
+   "arka": "İnsanlar eşit bir kazanç elde etmekten çok bir kaybı önlemek için harekete geçer."
+  },
+  {
+   "on": "Downs - ABD (1975)",
+   "arka": "Mahkeme: Taktik müdahaleden önce makul bir müzakere girişimi yapılmalı. Jacksonville 1971 uçak kaçırma olayına dayanır."
+  },
+  {
+   "on": "CIRG",
+   "arka": "Kritik Olaylara Müdahale Grubu; 1994'te Ruby Ridge ve Waco sonrası kuruldu."
+  },
+  {
+   "on": "Taktik empati (Tactical Empathy)",
+   "arka": "Dinlemeyi dövüş sanatı gibi kullanmak; duygusal zekâ ile etkileme becerisinin dengesi. Dinlemek en aktif eylemdir."
+  },
+  {
+   "on": "Müzakerenin iki işlevi",
+   "arka": "Bilgi toplamak ve davranışı etkilemek."
+  },
+  {
+   "on": "“Hayat müzakeredir”",
+   "arka": "Etkileşimlerin çoğu “İstiyorum” dürtüsünün ifadesidir: zam, araba fiyatı, çocuğun yatma saati…"
+  },
+  {
+   "on": "Neden “farkı bölüşme”?",
+   "arka": "Rehine müzakerecisi “iki rehine ver, gerisini bölüşelim” diyemez; istediğini önemli bir şey vermeden ve ilişkiyi koruyarak almalıdır."
+  },
+  {
+   "on": "Kara Kuğu (Black Swan)",
+   "arka": "Her müzakerede bulunan, ortaya çıkarsa her şeyi değiştirecek 3-5 bilgi parçası."
+  },
+  {
+   "on": "Müzakere Tek Sayfası",
+   "arka": "Kitabın ekindeki hazırlık aracı; taktik ve stratejilerin kısa bir özetini kendi müzakerene uyarlamanı sağlar."
+  }
+ ],
+ "gorsel_sorular": []
+}

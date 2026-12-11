@@ -1,0 +1,503 @@
+{
+ "id": "dk42",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "The Illusions of Validity and Skill",
+ "alt": "Knowing that our predictions do not work does not change our confidence in them",
+ "ozet": "The first half of Chapter 20 describes the “illusion of validity” that Kahneman discovered while evaluating officer candidates in the army, and explains that subjective confidence is a feeling. It then uses Odean’s research on individual investors, together with data on mutual funds and wealth advisers, to show that skill in picking stocks is largely an illusion.",
+ "dersler": [
+  {
+   "baslik": "Confidence by coherence",
+   "metin": "System 1 is designed to jump to conclusions from little evidence, and it is not designed to know the size of its jumps. Because of WYSIATI, only the evidence at hand counts. Because of confidence by coherence, the subjective confidence we have in our opinions reflects the coherence of the story that System 1 and System 2 have constructed. The amount and quality of the evidence do not count for much, because poor evidence can make a very good story. For some of our most important beliefs, we have no evidence at all except that people we love and trust hold the same beliefs. According to Kahneman, considering how little we know, the confidence we have in our beliefs is preposterous; yet it is also essential.",
+   "noktalar": [
+    "System 1 does not know the size of its jumps",
+    "Confidence reflects the coherence of the story",
+    "The amount and quality of the evidence count for little",
+    "Some beliefs rest only on the beliefs of the people we love",
+    "Our confidence is both preposterous and essential"
+   ]
+  },
+  {
+   "baslik": "The leaderless group challenge",
+   "metin": "During his military service in the Israeli army, Kahneman helped evaluate officer candidates in the Psychology Branch; the methods used had been developed by the British Army in World War II. In one test, eight candidates who were strangers to each other, stripped of all insignia of rank and identified only by numbered tags, had to lift a long log from the ground and carry it to a wall about six feet high. The entire group had to get to the other side without the log touching either the ground or the wall, and without anyone touching the wall; otherwise they had to start again. The evaluators noted who took charge, who was rejected, and who was stubborn, submissive, arrogant, patient or a quitter. They saw the jealous one who stopped working when his idea was rejected, those who lashed out at a teammate for a mistake, and those who stepped forward when the exhausted team had to start over. They felt that under stress each man’s true nature revealed itself; their impressions were as direct and compelling as the color of the sky.",
+   "noktalar": [
+    "Eight strangers, a log and a wall about six feet high",
+    "The method came from the British Army (World War II)",
+    "Leadership, cooperation, stubbornness and reactions to crisis were observed",
+    "The impressions felt as clear as “the color of the sky”"
+   ]
+  },
+  {
+   "baslik": "The illusion of validity",
+   "metin": "When their observations came together into a coherent story, the evaluators were completely sure of their predictions; they were willing to declare, “This one will never make it” or “He will be a star.” Yet at feedback sessions held every few months, they learned how the candidates were doing at officer-training school, and the result was always the same: their ability to predict was negligible, only slightly better than blind guesses. They were dispirited for a while after the bad news, but the next day new candidates arrived; the wall, the log, and within a few minutes the “true natures” were revealed again. The knowledge of their general failure neither shook their confidence nor moderated their predictions. Kahneman compared this to the Müller-Lyer illusion, in which we continue to see the lines as different even though we know they are equal, and he named the experience the “illusion of validity.” It was the first cognitive illusion he discovered.",
+   "noktalar": [
+    "Feedback showed that the predictions were useless",
+    "This knowledge did not change confidence in individual predictions at all",
+    "The Müller-Lyer analogy: even when you know, you keep seeing the illusion",
+    "The first cognitive illusion Kahneman discovered"
+   ]
+  },
+  {
+   "baslik": "The mechanisms behind the illusion",
+   "metin": "Looking back, Kahneman sees the main themes of the book in this story. The expectations about the soldiers’ future were a clear instance of substitution, and of the representativeness heuristic in particular. An hour of observing behavior in an artificial situation felt as if it revealed something about officer training and leadership in combat. The predictions were completely nonregressive: they had no qualms about predicting great success or failure from weak evidence. This was an instance of WYSIATI; they had no good way to represent their ignorance of the factors that would determine how a candidate would perform as an officer. The most striking point was that knowing the general rule had no effect on their confidence in individual cases. This resembles Nisbett and Borgida’s students: they believed the statistics, but did not use the base rates when deciding whether the individual in the video would help. People are reluctant to infer the particular from the general.",
+   "noktalar": [
+    "Substitution and the representativeness heuristic",
+    "Nonregressive prediction: extreme predictions from weak evidence",
+    "WYSIATI: unknown factors are not taken into account",
+    "Knowing the general rule does not carry over to the individual case",
+    "Nisbett and Borgida: people do not infer the particular from the general"
+   ]
+  },
+  {
+   "baslik": "Confidence is a feeling, not a calculation",
+   "metin": "The subjective confidence we have in a judgment is not a reasoned evaluation of the probability that the judgment is correct. Confidence is a feeling; it reflects the coherence of the information and the cognitive ease of processing it. Kahneman’s advice is this: it is wise to take admissions of uncertainty seriously. Declarations of high confidence, on the other hand, mainly tell you that the person has constructed a coherent story in his mind, not that the story is true.",
+   "noktalar": [
+    "Subjective confidence ≠ a calculation of the probability of being correct",
+    "Confidence = a feeling of coherence + cognitive ease",
+    "Take admissions of uncertainty seriously",
+    "High confidence only shows that there is a coherent story"
+   ]
+  },
+  {
+   "baslik": "“When you sell a stock, who buys it?”",
+   "metin": "In 1984, Kahneman, Amos Tversky and Richard Thaler visited a Wall Street firm. Kahneman asked the senior investment manager, “When you sell a stock, who buys it?” The man answered with a wave in the vague direction of the window, indicating that he expected the buyer to be someone else very much like him. That was odd: What made one person buy and the other sell? What did the sellers think they knew that the buyers did not? It is common for more than 100 million shares of a single stock to change hands in one day. Buyers and sellers mostly have the same information; they exchange stocks because they have different opinions. The puzzle is that both sides believe the current price is wrong and that they know better than the market what the price should be. According to Kahneman, for most of them this belief is an illusion; a major industry appears to be built largely on an illusion of skill.",
+   "noktalar": [
+    "Buyer and seller generally have the same information",
+    "The reason for the trade is a difference of opinion",
+    "Both sides believe the price is wrong",
+    "Kahneman: the industry rests largely on an illusion of skill"
+   ]
+  },
+  {
+   "baslik": "The efficient market hypothesis (Malkiel, A Random Walk Down Wall Street)",
+   "metin": "The central idea of Burton Malkiel’s book, which everyone in the investment business reads, is that the price of a stock incorporates all the available knowledge about the value of the company and the best predictions about the stock’s future. If some people believe the price will be higher tomorrow, they will buy more today, which immediately pushes the price up. If all assets in a market are correctly priced, no one can expect either to gain or to lose by trading. In Kahneman’s words, perfect prices leave no scope for cleverness, but they also protect fools from their own folly. The theory is not quite right, however: many individual investors lose consistently by trading, an achievement that a dart-throwing chimp could not match.",
+   "noktalar": [
+    "The price incorporates all available information",
+    "At the correct price, trading offers no expected gain or loss",
+    "Perfect prices leave no room for cleverness, but protect fools",
+    "In reality, individual investors lose consistently"
+   ]
+  },
+  {
+   "baslik": "Odean’s findings: the stocks sold did better than the stocks bought",
+   "metin": "Kahneman’s former student Terry Odean of UC Berkeley studied 10,000 individual brokerage accounts over a seven-year period, almost 163,000 trades. He identified all the occasions on which an investor sold a stock and soon afterward bought another; in doing so, the investor revealed that he expected the stock he was buying to do better than the one he was selling. When Odean compared the returns over the year following each trade, the results were unambiguously bad: the stocks the investors sold did better than those they bought, by an average of 3.2 percentage points per year, above and beyond the costs of the trades. This was an average; some did much better and some much worse. But for the large majority of individual investors, taking a shower and doing nothing would have been a better policy than implementing the ideas that came to their minds.",
+   "noktalar": [
+    "10,000 accounts, 7 years, ~163,000 trades",
+    "The stocks sold did 3.2 points per year better than those bought",
+    "The gap was above the costs of the trades",
+    "For most investors, doing nothing would have been better"
+   ]
+  },
+  {
+   "baslik": "Active traders, men and the wrong stocks",
+   "metin": "According to Odean and Brad Barber’s paper “Trading Is Hazardous to Your Wealth,” on average the most active traders had the poorest results, while the investors who traded the least earned the highest returns. In “Boys Will Be Boys,” they showed that men acted on their useless ideas significantly more often than women, and that as a result women achieved better investment results. On the other side of each trade there are usually institutions and professionals ready to take advantage of the mistakes individual investors make. Individual investors like to lock in their gains by selling “winners,” stocks that have gained value, and to hang on to their losers; yet recent winners tend to do better than recent losers in the short run. They also flock to companies that draw their attention because they are in the news; professionals are more selective in responding to news. According to Kahneman, this provides some justification for the label of “smart money” that finance professionals apply to themselves.",
+   "noktalar": [
+    "The most active traders had the worst results",
+    "Men acted on their ideas more often; women earned more",
+    "Mistake 1: selling winners and holding losers",
+    "Mistake 2: flocking to companies in the news",
+    "Professionals partly deserve the “smart money” label"
+   ]
+  },
+  {
+   "baslik": "The test of skill: persistent achievement",
+   "metin": "Professionals can extract a considerable amount of wealth from amateurs, but few stock pickers, if any, have the skill needed to beat the market consistently, year after year. The diagnostic for the existence of any skill is the consistency of individual differences in achievement. The logic is simple: if differences in any one year are due entirely to luck, the ranking will change erratically and the year-to-year correlation will be zero. Where there is skill, the rankings are more stable. This persistence is how we confirm skill in golfers, car salespeople, orthodontists or speedy toll collectors on the turnpike. For mutual funds, the evidence from more than fifty years of research is conclusive: for a large majority of fund managers, the selection of stocks is more like rolling dice than like playing poker. In any given year, at least two out of every three funds underperform the overall market, and the year-to-year correlation between fund outcomes is barely higher than zero. In highly efficient markets, educated guesses are no more accurate than blind guesses.",
+   "noktalar": [
+    "The diagnostic for skill: year-to-year consistency of differences",
+    "With luck, the year-to-year correlation is close to zero",
+    "At least 2/3 of funds underperform the market each year",
+    "Picking stocks is not poker but rolling dice",
+    "In an efficient market, an educated guess = a blind guess"
+   ]
+  },
+  {
+   "baslik": "Wealth advisers: 28 correlations averaging .01",
+   "metin": "Kahneman was invited to speak to the investment advisers of a firm that served very wealthy clients, and received a spreadsheet summarizing the eight-year results of about twenty-five anonymous advisers. Each adviser’s score for the year was the main determinant of his year-end bonus. He computed the correlations between the rankings of advisers in each pair of years: 28 correlation coefficients. He expected to find weak persistence of skill, but the average was .01; in other words, zero. The results resembled a dice-rolling contest, not a game of skill. At dinner the evening before the seminar, they asked the top executives who determined the bonuses to guess the correlation; they said “not very high,” but no one expected zero. The message was that the firm was rewarding luck as if it were skill. The executives did not dispute this, but the findings were most likely swept under the rug. The advisers’ reaction the next morning was equally bland.",
+   "noktalar": [
+    "~25 advisers, 8 years, 28 correlations",
+    "Average correlation .01 = zero",
+    "The firm was rewarding luck as if it were skill",
+    "The executives did not expect zero; the finding was not absorbed",
+    "To the advisers, their own experience of judging was more convincing than the statistics"
+   ]
+  },
+  {
+   "baslik": "“No one can take that away from me”: facts that are not absorbed",
+   "metin": "After the seminar, one of the executives who drove Kahneman to the airport told him, with a trace of defensiveness, “I have done very well for the firm and no one can take that away from me.” Kahneman smiled and said nothing; but he thought that he had taken it away from him that very morning: if his success was due mostly to chance, how much credit was he entitled to take for it? According to Kahneman, the illusion of skill is not only an individual aberration; it is deeply ingrained in the culture of the industry. Facts that threaten people’s livelihood and self-esteem, and that challenge basic assumptions, are simply not absorbed; the mind does not digest them. This is especially true of statistical studies of performance: they provide base-rate information that people generally ignore when it clashes with their personal impressions from experience.",
+   "noktalar": [
+    "If success comes from luck, the claim to credit is questionable",
+    "The illusion of skill is ingrained in the industry’s culture",
+    "Facts that threaten livelihood and self-esteem are not absorbed",
+    "Statistics are ignored when they clash with personal experience"
+   ]
+  }
+ ],
+ "puf": [
+  "When someone speaks with great certainty, it tells you that their story is coherent, not that it is true; ask about the evidence separately.",
+  "Keep a feedback record of your own confident predictions too: how often did similar predictions come true in the past?",
+  "When an interview or a brief observation gives you the feeling “I saw his true nature,” ask how well this observation predicts the future.",
+  "If you know a general statistic, actually use it when you evaluate the individual case in front of you.",
+  "Before buying or selling a stock, ask yourself: “What do I know that the other side does not?”",
+  "Trade less often: according to Barber and Odean, those who traded the least earned the highest returns.",
+  "Notice the reflex of selling a winning stock and holding the loser just to lock in a profit.",
+  "Do not turn to a company that is much talked about in the news just because it caught your attention.",
+  "When evaluating the success of a fund or a manager, look not at a single year but at the year-to-year consistency of the results.",
+  "When setting bonuses and rewards, look for a way to separate luck from skill; otherwise you will be rewarding luck.",
+  "When evaluating your own success, ask honestly: “How much of this was luck?”",
+  "Do not belittle an expert who admits uncertainty; that admission can be more informative than a declaration of high confidence."
+ ],
+ "senaryolar": [
+  {
+   "durum": "You are running a recruitment day. After watching the candidates in a one-hour group exercise, you feel you can clearly see which one is a “born leader.” Past records, however, show that such group exercises predict job performance very poorly.",
+   "soru": "Which attitude follows best from Kahneman’s experience?",
+   "secenekler": [
+    "Ignoring the past records this time, because the impression is so clear",
+    "Moderating the prediction in line with past records despite the strong impression",
+    "Extending the group exercise to make your impression definite",
+    "Asking the candidates directly about their leadership abilities"
+   ],
+   "aciklama": "In the illusion of validity, knowledge of general failure does not change confidence in individual predictions. The right attitude is to moderate the prediction according to past data despite the strong impression."
+  },
+  {
+   "durum": "A friend tells you he has analyzed the company’s balance sheet and management very well, so the stock is certain to rise.",
+   "soru": "According to Kahneman, which question is missing from your friend’s analysis?",
+   "secenekler": [
+    "Who the company’s competitors are",
+    "How experienced the management is",
+    "Whether this information is already reflected in the price",
+    "Which accounting standard the balance sheet was prepared under"
+   ],
+   "aciklama": "Skill in evaluating a company is not sufficient for success in trading its stock; the real question is whether this information is already reflected in the price."
+  },
+  {
+   "durum": "Your portfolio has two stocks: one has gained 40% and the other has lost 20%. You need cash, and your instinct says “take the profit.”",
+   "soru": "According to Barber and Odean’s findings, what is the typical mistake of individual investors?",
+   "secenekler": [
+    "Selling the winner and holding the loser",
+    "Selling the loser and holding the winner",
+    "Selling both stocks and moving into cash",
+    "Holding both stocks"
+   ],
+   "aciklama": "Individual investors sell winners to lock in their gains and hold on to losers; yet recent winners tend to do better than recent losers in the short run."
+  },
+  {
+   "durum": "A fund beat the market by 15% last year and features this prominently in its advertising. You are thinking of moving your savings into this fund.",
+   "soru": "According to Kahneman’s test of skill, what should you look at first?",
+   "secenekler": [
+    "The fund manager’s educational background and certificates",
+    "The level of the fund’s management fee",
+    "How large the fund’s return figure was last year",
+    "Whether the fund’s success is consistent from year to year"
+   ],
+   "aciklama": "The diagnostic for skill is the persistence of differences in achievement. The year-to-year correlation of fund outcomes is barely above zero; success in a single year is largely luck."
+  },
+  {
+   "durum": "You work at a brokerage firm. Senior management pays bonuses based on the advisers’ annual returns. When you examine the data, you see that the advisers’ rankings are almost entirely unrelated from one year to the next.",
+   "soru": "What does this finding show most of all?",
+   "secenekler": [
+    "That some of the advisers are very talented",
+    "That the firm is rewarding luck as if it were skill",
+    "That the market was very volatile in those years",
+    "That the bonus system is not generous enough"
+   ],
+   "aciklama": "In Kahneman’s wealth adviser data, too, the average of the 28 correlations was .01; the message was that the firm was rewarding luck as if it were skill."
+  },
+  {
+   "durum": "A doctor knows that the record shows the course of this illness is mostly unpredictable; even so, he speaks with great confidence about what will happen in your case.",
+   "soru": "This situation is an example of which concept?",
+   "secenekler": [
+    "Loss aversion",
+    "The anchoring effect",
+    "The illusion of validity",
+    "An availability cascade"
+   ],
+   "aciklama": "This is exactly the example sentence at the end of the chapter: high confidence in an individual case while the general record shows unpredictability is an illusion of validity."
+  },
+  {
+   "durum": "You know someone who accepts the efficient market hypothesis but makes dozens of trades every week. He says, “I’m smarter than the market.”",
+   "soru": "According to the example sentence at the end of the chapter, which question should he be asked?",
+   "secenekler": [
+    "“What makes you believe you are smarter than the market?”",
+    "“Which sectors do you invest in most?”",
+    "“How do you keep your trading costs down?”",
+    "“Which source do you follow market news from?”"
+   ],
+   "aciklama": "The sentence at the end of the chapter: “What makes him believe that he is smarter than the market? Is this an illusion of skill?”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, what does the subjective confidence we have in our opinions mainly reflect?",
+   "secenekler": [
+    "The amount of evidence gathered",
+    "The coherence of the story constructed",
+    "The quality and source of the evidence",
+    "The consensus of experts on the subject"
+   ],
+   "aciklama": "Because of confidence by coherence, subjective confidence reflects the coherence of the story; the amount and quality of the evidence count for little."
+  },
+  {
+   "soru": "What did the candidates have to do in the leaderless group challenge?",
+   "secenekler": [
+    "Climb a high wall one by one using a rope",
+    "Get over the wall with a log without it touching the wall",
+    "Build a bridge and cross a river",
+    "Reach a destination using a map"
+   ],
+   "aciklama": "Eight candidates had to carry a long log to a wall about six feet high and get to the other side without the log or anyone touching the wall."
+  },
+  {
+   "soru": "Where had the army’s evaluation methods come from?",
+   "secenekler": [
+    "From the U.S. Army’s Korean War methods",
+    "From original tests the Israeli army developed from scratch",
+    "From the British Army’s World War II methods",
+    "From the French army’s officer school"
+   ],
+   "aciklama": "Kahneman explains that they used methods developed by the British Army in World War II."
+  },
+  {
+   "soru": "What did the feedback sessions show about the evaluators’ predictions?",
+   "secenekler": [
+    "That the predictions were very accurate",
+    "That the predictions were worse than blind guesses",
+    "That the predictions were correct only for leadership",
+    "That their predictive ability was negligible"
+   ],
+   "aciklama": "Their forecasts were slightly better than blind guesses, but not by much; their ability to predict was negligible."
+  },
+  {
+   "soru": "Kahneman compared the illusion of validity to which visual illusion?",
+   "secenekler": [
+    "The Müller-Lyer illusion",
+    "The Necker cube",
+    "The Ponzo illusion",
+    "The Ebbinghaus circles illusion"
+   ],
+   "aciklama": "In the Müller-Lyer illusion, we see the lines as different even though we know they are equal; likewise the evaluators kept feeling their predictions were valid even though they knew they were useless."
+  },
+  {
+   "soru": "What was the most striking aspect of the illusion of validity?",
+   "secenekler": [
+    "That the evaluators never received any feedback",
+    "That knowledge of the general failure did not affect confidence",
+    "That the candidates cheated on the tests",
+    "That the predictions improved over time"
+   ],
+   "aciklama": "They knew as a general fact that they could not predict, yet they continued to feel and act as if each particular prediction was valid."
+  },
+  {
+   "soru": "Why were the evaluators’ predictions “nonregressive”?",
+   "secenekler": [
+    "Because they stubbornly stuck to average predictions",
+    "Because they tested the candidates again and again",
+    "Because they predicted extreme outcomes from weak evidence",
+    "Because they incorporated past data into their predictions"
+   ],
+   "aciklama": "They had no qualms about predicting great success or failure from weak evidence; they did not pull their predictions toward the mean."
+  },
+  {
+   "soru": "According to Kahneman, what does a declaration of high confidence mainly tell you?",
+   "secenekler": [
+    "That the person is an expert on the subject",
+    "That the story being told is very probably true",
+    "That the person has carefully weighed the evidence",
+    "That the person has constructed a coherent story in his mind"
+   ],
+   "aciklama": "Confidence is a feeling; high confidence shows that a coherent story has been constructed, not that the story is true."
+  },
+  {
+   "soru": "When Kahneman asked the Wall Street manager, “When you sell a stock, who buys it?”, what did the manager do?",
+   "secenekler": [
+    "He waved vaguely in the direction of the window",
+    "He listed the names of large institutions",
+    "He left the question unanswered and changed the subject",
+    "He pointed to small investors"
+   ],
+   "aciklama": "With a wave toward the window, he indicated that the buyer was someone else very much like him."
+  },
+  {
+   "soru": "According to Malkiel’s central idea, what does the price of a stock incorporate?",
+   "secenekler": [
+    "Only past price movements",
+    "All the available knowledge about the company",
+    "Only the opinions of institutional investors",
+    "Only the company’s latest balance sheet"
+   ],
+   "aciklama": "The price incorporates all the available knowledge about the value of the company and the best predictions about the stock’s future."
+  },
+  {
+   "soru": "What was the scope of the data set Odean studied?",
+   "secenekler": [
+    "1,000 accounts, 3 years",
+    "50,000 accounts, 10 years",
+    "10,000 accounts, 7 years",
+    "25,000 accounts, 5 years"
+   ],
+   "aciklama": "10,000 individual brokerage accounts covering seven years, almost 163,000 trades."
+  },
+  {
+   "soru": "According to Odean, by how much on average per year did the stocks individual investors sold outperform those they bought?",
+   "secenekler": [
+    "1.2 points",
+    "More than 5 points",
+    "0.5 points",
+    "3.2 points"
+   ],
+   "aciklama": "An average of 3.2 points per year, above and beyond the costs of the trades."
+  },
+  {
+   "soru": "What is the finding of the paper “Boys Will Be Boys”?",
+   "secenekler": [
+    "Men traded more, women earned more",
+    "Men traded less and ended up with higher returns",
+    "Women chose riskier and more volatile stocks",
+    "There was no meaningful difference in returns between the sexes"
+   ],
+   "aciklama": "Men acted on their useless ideas significantly more often than women; as a result, women achieved better returns."
+  },
+  {
+   "soru": "What is one reason individual investors buy the wrong stocks?",
+   "secenekler": [
+    "They focus only on dividend-paying stocks",
+    "They flock to companies in the news",
+    "They prefer only foreign stocks",
+    "They blindly follow professionals’ recommendations"
+   ],
+   "aciklama": "Individual investors turn to companies that draw their attention because they are in the news; professionals are more selective in responding to news."
+  },
+  {
+   "soru": "According to Kahneman, what is the diagnostic for the existence of any skill?",
+   "secenekler": [
+    "The highest level of achievement reached in a single year",
+    "A long training process and official certificates",
+    "The consistency of individual differences in achievement over time",
+    "The degree of respect and trust colleagues have for the person"
+   ],
+   "aciklama": "Where there is skill, the rankings are stable; where there is luck, the year-to-year correlation is close to zero."
+  },
+  {
+   "soru": "According to the book, what share of mutual funds underperform the overall market in any given year?",
+   "secenekler": [
+    "About one-third",
+    "About half",
+    "About one-quarter",
+    "At least two-thirds"
+   ],
+   "aciklama": "Typically at least two out of every three mutual funds underperform the market in any given year."
+  },
+  {
+   "soru": "What was the average of the 28 correlations computed for the wealth advisers’ rankings over 8 years?",
+   "secenekler": [
+    ".01",
+    ".15",
+    ".30",
+    "Around .45"
+   ],
+   "aciklama": "The average was .01, in other words zero; the results looked like a dice-rolling contest, not a game of skill."
+  },
+  {
+   "soru": "Why does Kahneman say that the statistics undermining the illusion of skill are “not absorbed”?",
+   "secenekler": [
+    "Because the statistics are too complex",
+    "Because they threaten livelihood and self-esteem",
+    "Because the data are not considered reliable",
+    "Because the executives do not know statistics"
+   ],
+   "aciklama": "Facts that challenge basic assumptions and threaten people’s livelihood and self-esteem are simply not absorbed."
+  },
+  {
+   "soru": "What does the similarity with Nisbett and Borgida’s students show?",
+   "secenekler": [
+    "That people do not believe statistics at all",
+    "That the videos were misleading",
+    "That inferring the particular from the general is hard",
+    "That the students predicted better than the soldiers"
+   ],
+   "aciklama": "The students believed the statistics but did not use the base rates in their judgments about the individual in the video."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Confidence by coherence",
+   "arka": "Confidence in an opinion reflects not the amount of evidence but the coherence of the story constructed."
+  },
+  {
+   "on": "The confidence we have in our beliefs",
+   "arka": "Considering how little we know, it is preposterous; but it is also essential."
+  },
+  {
+   "on": "The leaderless group challenge",
+   "arka": "Eight strangers, a long log and a ~six-foot wall; leadership, cooperation and reactions to crisis are observed."
+  },
+  {
+   "on": "The illusion of validity",
+   "arka": "Continuing to feel that each individual prediction is valid even though we know the predictions do not work."
+  },
+  {
+   "on": "The Müller-Lyer analogy",
+   "arka": "We see the lines as different even though we know they are equal; knowledge changes at most our behavior, not our perception."
+  },
+  {
+   "on": "Kahneman’s first cognitive illusion",
+   "arka": "The illusion of validity he noticed while evaluating candidates in the army."
+  },
+  {
+   "on": "Nonregressive prediction",
+   "arka": "Predicting extreme success or failure from weak evidence; not pulling the prediction toward the mean."
+  },
+  {
+   "on": "What is subjective confidence?",
+   "arka": "A feeling: it reflects the coherence of the information and the cognitive ease of processing it; it is not a probability calculation."
+  },
+  {
+   "on": "Admissions of uncertainty",
+   "arka": "Should be taken seriously; low confidence is sometimes more informative than high confidence."
+  },
+  {
+   "on": "The stock market puzzle",
+   "arka": "Buyer and seller have the same information, yet both believe the price is wrong and that they know better than the market."
+  },
+  {
+   "on": "The two faces of perfect prices",
+   "arka": "They leave no scope for cleverness, but they also protect fools from their own folly."
+  },
+  {
+   "on": "Odean’s 3.2 points",
+   "arka": "The stocks individual investors sold did 3.2 points per year better on average (above costs) than those they bought."
+  },
+  {
+   "on": "“Trading Is Hazardous to Your Wealth”",
+   "arka": "Barber and Odean: the most active traders had the worst results, those who traded least the best."
+  },
+  {
+   "on": "“Boys Will Be Boys”",
+   "arka": "Men acted on their useless ideas more often; women earned better returns."
+  },
+  {
+   "on": "The two typical mistakes of the individual investor",
+   "arka": "Selling the winner and holding the loser; flocking to the company that is in the news."
+  },
+  {
+   "on": "Smart money",
+   "arka": "The label professionals apply to themselves; partly justified, because they profit from individual investors’ mistakes."
+  },
+  {
+   "on": "The diagnostic for skill",
+   "arka": "The year-to-year consistency of individual differences in achievement (persistent achievement)."
+  },
+  {
+   "on": "Mutual funds",
+   "arka": "At least 2/3 underperform the market each year; year-to-year correlation barely above zero — dice, not poker."
+  },
+  {
+   "on": "The wealth adviser data",
+   "arka": "~25 advisers, 8 years, 28 correlations; average .01. The firm was rewarding luck as if it were skill."
+  },
+  {
+   "on": "Facts that are not absorbed",
+   "arka": "Statistics that threaten livelihood and self-esteem are not absorbed; the impression of personal experience wins out."
+  }
+ ],
+ "gorsel_sorular": []
+}

@@ -1,0 +1,2 @@
+sorular[16]: Each option pairs a book claim with an editorial evaluation ("this is a cult method"); the evaluation is the module's, not Greene's, so the question tests two things at once and the correct option is guessable from the evaluative half alone.
+sorular[21]: Asks why the book's "pain, followed by tenderness" approach is "problematic"; the book does not call it problematic, so the expected answer ("a cycle that creates dependence") is the module's own judgment rather than book content, and the distractors are implausible.

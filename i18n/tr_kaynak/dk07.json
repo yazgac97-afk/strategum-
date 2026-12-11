@@ -1,0 +1,509 @@
+{
+ "id": "dk07",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Normlar, Sürprizler ve Nedenler",
+ "alt": "Normallik modeli, iki tür sürpriz, norm teorisi, Musa yanılsaması, nedensellik ve niyet algısı",
+ "ozet": "Sistem 1'in ana işlevi, kişisel dünyanda neyin normal olduğunu temsil eden bir modeli sürdürmek ve güncellemektir. Bu modülde aktif ve pasif beklentileri, tek bir olayın tekrarı nasıl normalleştirdiğini, norm teorisini, Musa yanılsamasını, kategori normlarını ve zihnin nedenleri ve niyetleri nasıl doğrudan “gördüğünü” öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Kafamızdaki güçlü bilgisayar",
+   "metin": "Kahneman iki sistemin temel özelliklerini ve işlevlerini tanıttıktan sonra Sistem 1'i daha ayrıntılı ele alıyor. Metaforları serbestçe karıştırarak şöyle diyor: Kafamızda olağanüstü güçlü bir bilgisayar var. Geleneksel donanım standartlarına göre hızlı değil, ama dünyamızın yapısını, çok çeşitli fikirlerden oluşan geniş bir ağdaki çeşitli çağrışım bağlarıyla temsil edebiliyor. Çağrışım makinesindeki aktivasyonun yayılması otomatiktir; ama biz (Sistem 2) bellek aramasını bir ölçüde kontrol edebilir, onu çevredeki bir olayın tespitinin dikkat çekmesini sağlayacak şekilde programlayabiliriz. Bölüm, Sistem 1'in neler yapabildiğine ve sınırlarına daha ayrıntılı bakıyor.",
+   "noktalar": [
+    "Kafamızdaki bilgisayar hızlı değil ama dünyanın yapısını temsil edebiliyor",
+    "Temsil, geniş bir fikir ağındaki çağrışım bağlarıyla yapılır",
+    "Aktivasyonun yayılması otomatiktir",
+    "Sistem 2 bellek aramasını kontrol edip programlayabilir"
+   ]
+  },
+  {
+   "baslik": "Normalliği değerlendirmek: iki tür sürpriz",
+   "metin": "Sistem 1'in ana işlevi, kişisel dünyanın bir modelini sürdürmek ve güncellemektir; bu model o dünyada neyin normal olduğunu temsil eder. Model, aynı anda ya da kısa aralıklarla belli bir düzenlilikle birlikte görülen koşul, olay, eylem ve sonuç fikirlerini bağlayan çağrışımlarla kurulur. Bu bağlar oluşup güçlendikçe, çağrışımlı fikirlerin örüntüsü hayatındaki olayların yapısını temsil etmeye başlar; şimdiyi nasıl yorumladığını ve gelecekten ne beklediğini belirler. Şaşırabilme kapasitesi zihinsel yaşamın temel bir yönüdür ve sürpriz, dünyayı nasıl anladığımızın ve ondan ne beklediğimizin en hassas göstergesidir. İki ana sürpriz türü vardır. Bazı beklentiler aktif ve bilinçlidir: Belli bir olayı beklediğini bilirsin. Saat yaklaşınca çocuğunun okuldan dönüşünü haber veren kapı sesini beklersin; kapı açılınca tanıdık bir ses beklersin. Aktif olarak beklenen olay gerçekleşmezse şaşırırsın. Ama çok daha geniş bir olay kategorisini pasif olarak bekleriz: Onları beklemeyiz ama olunca şaşırmayız. Bunlar bir durumda normal olan, ama aktif olarak beklenecek kadar olası olmayan olaylardır.",
+   "noktalar": [
+    "Sistem 1'in ana işlevi: kişisel dünyanın “normal” modelini sürdürmek",
+    "Model, düzenli olarak birlikte görülen şeylerin çağrışımlarıyla kurulur",
+    "Sürpriz, dünyayı nasıl anladığımızın en hassas göstergesidir",
+    "Aktif beklenti: bilinçli olarak beklenen olay; olmazsa şaşırırız",
+    "Pasif beklenti: beklemeyiz ama olunca şaşırmayız"
+   ]
+  },
+  {
+   "baslik": "Jon tesadüfü: tek bir olay tekrarı normalleştirir",
+   "metin": "Tek bir olay, tekrarını daha az şaşırtıcı hale getirebilir. Kahneman ve eşi birkaç yıl önce Büyük Set Resifi'nde yalnızca kırk misafir odası olan küçük bir ada tatil köyündeyken akşam yemeğinde psikolog bir tanıdıkları olan Jon'la karşılaşıp şaşırdılar. Sıcakça selamlaşıp tesadüf üzerine konuştular; Jon ertesi gün ayrıldı. Yaklaşık iki hafta sonra Londra'da bir tiyatrodaydılar. Işıklar söndükten sonra geç kalan biri Kahneman'ın yanına oturdu. Arada ışıklar yanınca yanındakinin Jon olduğunu gördü. Kahneman ve eşi sonradan iki şeyin aynı anda farkında olduklarını konuştular: Birincisi, bu ilk karşılaşmadan daha dikkat çekici bir tesadüftü; ikincisi, Jon'la ikinci kez karşılaşmaya ilkinden belirgin şekilde daha az şaşırmışlardı. İlk karşılaşma zihinlerindeki Jon fikrini bir şekilde değiştirmişti: O artık “yurt dışına gittiğimizde ortaya çıkan psikolog”du. Sistem 2 bunun saçma bir fikir olduğunu biliyordu, ama Sistem 1 Jon'la tuhaf yerlerde karşılaşmayı neredeyse normal hale getirmişti. Londra'daki tiyatroda yanlarına Jon dışındaki herhangi bir tanıdık otursa çok daha fazla şaşıracaklardı. Oysa olasılık açısından bakılırsa, tiyatroda Jon'la karşılaşmak yüzlerce tanıdıklarından herhangi biriyle karşılaşmaktan çok daha düşük olasılıklıydı; yine de daha normal geldi.",
+   "noktalar": [
+    "Kırk odalı ada otelinde ve iki hafta sonra Londra tiyatrosunda Jon",
+    "İkinci tesadüf daha dikkat çekiciydi ama daha az şaşırttı",
+    "Jon “yurt dışında ortaya çıkan psikolog” oldu",
+    "Sistem 2 saçma bulsa da Sistem 1 bunu normalleştirdi",
+    "Olasılık açısından daha düşük olan, daha normal geldi"
+   ]
+  },
+  {
+   "baslik": "Yanan arabalar: pasif beklenti aktife döner",
+   "metin": "Bazı koşullarda pasif beklentiler hızla aktif hale gelir. Kahneman ve eşi yıllar önce, uzun süredir her hafta yaptıkları gibi bir pazar akşamı New York'tan Princeton'a araba sürüyorlardı. Yolda alışılmadık bir manzara gördüler: yol kenarında yanan bir araba. Ertesi pazar aynı yol kesimine geldiklerinde orada başka bir araba yanıyordu. Yine ikinci seferde ilkinden belirgin şekilde daha az şaşırdılar: Burası artık “arabaların yandığı yer”di. Tekrarın koşulları aynı olduğu için ikinci olay aktif bir beklenti yaratmaya yetti: Aylarca, belki yıllarca, yolun o noktasına her geldiklerinde yanan arabaları hatırladılar ve bir tane daha görmeye oldukça hazırdılar. Ama elbette hiç görmediler.",
+   "noktalar": [
+    "Her pazar aynı yol: iki hafta üst üste aynı yerde yanan araba",
+    "İkinci olay daha az şaşırttı: “arabaların yandığı yer”",
+    "Koşullar aynı olunca tek tekrar aktif beklenti yaratır",
+    "Yıllarca beklendi ama bir daha hiç görülmedi"
+   ]
+  },
+  {
+   "baslik": "Norm teorisi: çorbayı tadınca yüzünü buruşturan misafir",
+   "metin": "Kahneman ve psikolog Dale Miller, olayların nasıl normal ya da anormal algılandığını açıklamaya çalışan bir makale yazdılar. “Norm teorisi” adını verdikleri yaklaşımdan bir örnek (yazar yorumunun biraz değiştiğini söylüyor): Şık bir restoranda yan masadakileri gelişigüzel izleyen bir gözlemci, çorbayı ilk tadan misafirin acı çekiyormuş gibi yüzünü buruşturduğunu fark ediyor. Bu olay pek çok olayın normalliğini değiştirir. Artık çorbayı ilk tadan misafirin garson dokunduğunda şiddetle irkilmesi şaşırtıcı değildir; aynı kâseden çorba tadan başka bir misafirin bir çığlığı bastırması da şaşırtıcı değildir. Bu olaylar ve başka pek çoğu normalde olacağından daha normal görünür; ama önceden beklentileri doğruladıkları için değil. Normal görünürler çünkü ilk olayı çağırır, bellekten geri getirir ve onunla birlikte yorumlanırlar. Gözlemci olarak ilk misafirin çorbaya tuhaf tepkisine şaşırdın, garsonun dokunuşuna verdiği irkilme tepkisine yeniden şaşırdın. Ama ikinci anormal olay ilkini bellekten geri çağırır ve ikisi birlikte anlam kazanır: Misafir olağanüstü gergin biridir. Öte yandan ilk misafirin buruşan yüzünden sonra olan şey başka bir müşterinin çorbayı geri çevirmesiyse, bu iki sürpriz birbirine bağlanır ve suç kesinlikle çorbaya kalır.",
+   "noktalar": [
+    "Norm teorisi: Kahneman ve Dale Miller",
+    "Bir anormal olay, ilgili pek çok olayı daha normal gösterir",
+    "İkinci olay birinciyi bellekten çağırır ve birlikte yorumlanır",
+    "Garsona irkilme → “misafir gergin biri” yorumu",
+    "Başka müşteri de çorbayı geri çevirirse → “suç çorbada” yorumu"
+   ]
+  },
+  {
+   "baslik": "Musa yanılsaması (Moses illusion)",
+   "metin": "“Musa gemiye her türden kaç hayvan aldı?” Bu sorudaki hatayı fark edenlerin sayısı o kadar azdır ki buna “Musa yanılsaması” adı verilmiştir. Musa gemiye hiç hayvan almadı; alan Nuh'tu. Çorbanın tadına bakan misafir olayı gibi Musa yanılsaması da norm teorisiyle kolayca açıklanır. Hayvanların gemiye binmesi fikri İncil'e özgü bir bağlam kurar ve Musa bu bağlamda anormal değildir. Onu olumlu biçimde beklemezsin ama adının geçmesi şaşırtıcı değildir. Musa ile Nuh'un (İngilizcede Moses ve Noah) aynı ünlü sesine ve hece sayısına sahip olması da yardımcı olur. Bilişsel rahatlık yaratan kelime üçlülerinde olduğu gibi, “Musa” ile “gemi” arasında bilinçsizce çağrışımsal tutarlılık sezer ve soruyu hızla kabul edersin. Cümlede Musa yerine George W. Bush koyarsan kötü bir siyasi şaka elde edersin ama yanılsama oluşmaz.",
+   "noktalar": [
+    "Soru: “Musa gemiye her türden kaç hayvan aldı?” — gemiye hayvan alan Nuh'tur",
+    "Musa İncil bağlamında anormal olmadığı için hata fark edilmez",
+    "Moses ve Noah: benzer ünlü sesi ve hece sayısı",
+    "Çağrışımsal tutarlılık sezilir, soru hızla kabul edilir",
+    "Musa yerine bağlam dışı bir isim konursa yanılsama olmaz"
+   ]
+  },
+  {
+   "baslik": "Anormalliği bir saniyenin altında yakalamak",
+   "metin": "Bir şey (çimento) etkin fikirlerin mevcut bağlamına uymadığında sistem bir anormallik sezer; tam da az önce yaşadığın gibi. “Bir şey”den sonra ne geleceğine dair özel bir fikrin yoktu ama “çimento” kelimesi gelince bu cümlede anormal olduğunu bildin. Beyin tepkisi çalışmaları, normallik ihlallerinin şaşırtıcı bir hız ve incelikle fark edildiğini gösteriyor. Yakın tarihli bir deneyde insanlar “Dünya her yıl sorunun etrafında döner” cümlesini duydu. Garip kelimenin başlangıcından itibaren saniyenin onda ikisi içinde beyin etkinliğinde belirgin bir örüntü saptandı. Daha da dikkat çekici olanı, bir erkek sesi “Her sabah midem bulandığı için hamile olduğuma inanıyorum” dediğinde ya da üst sınıf bir ses “Sırtımda büyük bir dövme var” dediğinde de aynı beyin tepkisinin aynı hızla ortaya çıkmasıdır. Uyumsuzluğun tanınması için anında devasa bir dünya bilgisinin devreye girmesi gerekir: Sesin üst sınıf İngiliz aksanı olarak tanınması ve üst sınıfta büyük dövmelerin nadir olduğu genellemesiyle karşılaştırılması gibi.",
+   "noktalar": [
+    "Bağlama uymayan kelime anında anormal olarak sezilir",
+    "“Dünya her yıl sorunun etrafında döner”: 0,2 saniyede beyin tepkisi",
+    "Hamile olduğunu söyleyen erkek sesi aynı hızlı tepkiyi doğurur",
+    "Dövmesi olan üst sınıf sesi: dünya bilgisi anında devreye girer"
+   ]
+  },
+  {
+   "baslik": "Kategori normları ve iletişim: büyük fare, küçük fil",
+   "metin": "Birbirimizle iletişim kurabiliyoruz, çünkü dünya bilgimiz ve kelime kullanımımız büyük ölçüde ortaktır. Başka bir şey belirtmeden bir masadan söz ettiğimde normal bir masayı kastettiğimi anlarsın. Yüzeyinin yaklaşık düz olduğunu ve 25'ten çok daha az bacağı olduğunu kesinlikle bilirsin. Çok sayıda kategori için normlarımız vardır ve bu normlar hamile erkekler ya da dövmeli aristokratlar gibi anormalliklerin anında fark edilmesinin arka planını sağlar. Normların iletişimdeki rolünü görmek için şu cümleyi düşün: “Büyük fare, çok küçük filin hortumunun üzerinden tırmandı.” Fare ve fil boyutları için normlarımızın birbirinden çok farklı olmadığına güvenebilirim. Normlar bu hayvanlar için tipik ya da ortalama bir boyutu, ayrıca kategori içindeki aralık ya da değişkenlik bilgisini içerir. İkimizin de zihninde, filden büyük bir farenin fareden küçük bir filin üzerinden geçtiği imgesinin belirmesi çok olası değildir. Bunun yerine ikimiz de ayrı ayrı ama ortaklaşa, ayakkabıdan küçük bir farenin kanepeden büyük bir filin üzerine tırmandığını canlandırdık. Dili anlayan Sistem 1, hem makul değer aralığını hem de en tipik örnekleri belirten kategori normlarına erişebilir.",
+   "noktalar": [
+    "Ortak dünya bilgisi iletişimi mümkün kılar",
+    "“Masa” denince düz yüzeyli, 25'ten çok az bacaklı bir masa anlaşılır",
+    "Normlar tipik değeri ve kategori içi değişkenliği içerir",
+    "“Büyük fare” yine ayakkabıdan küçük, “küçük fil” yine kanepeden büyüktür",
+    "Sistem 1 kategori normlarına erişerek dili anlar"
+   ]
+  },
+  {
+   "baslik": "Nedenleri görmek: Fred'in öfkesi ve tahvil başlıkları",
+   "metin": "“Fred'in ebeveynleri geç geldi. Yemek servisi yapanların yakında gelmesi bekleniyordu. Fred kızgındı.” Fred'in neden kızgın olduğunu biliyorsun ve bu, yemek servisinin yakında gelecek olması değil. Çağrışım ağında öfke ve dakiksizlik bir sonuç ve olası nedeni olarak bağlıdır; öfke ile yemek servisi beklemek arasında böyle bir bağ yoktur. Okurken anında tutarlı bir hikâye kuruldu ve Fred'in öfkesinin nedenini hemen bildin. Bu tür nedensel bağlantıları bulmak bir hikâyeyi anlamanın parçasıdır ve Sistem 1'in otomatik bir işlemidir; Sistem 2, yani bilinçli benliğin, sunulan nedensel yorumu kabul etti. Nassim Taleb'in “Siyah Kuğu”sundaki bir hikâye bu otomatik neden arayışını gösteriyor: Saddam Hüseyin'in Irak'taki saklandığı yerde yakalandığı gün tahvil fiyatları başta yükseldi. Yatırımcılar o sabah daha güvenli varlıklar arıyordu ve Bloomberg şu başlığı geçti: “ABD HAZİNE TAHVİLLERİ YÜKSELDİ; HÜSEYİN'İN YAKALANMASI TERÖRÜ DİZGİNLEMEYEBİLİR.” Yarım saat sonra tahvil fiyatları geri düştü ve yeni başlık şöyleydi: “ABD HAZİNE TAHVİLLERİ DÜŞTÜ; HÜSEYİN'İN YAKALANMASI RİSKLİ VARLIKLARIN CAZİBESİNİ ARTIRDI.” Hüseyin'in yakalanması günün en büyük olayıydı ve otomatik neden arayışı düşünceyi şekillendirdiği için o gün piyasada ne olursa olsun açıklaması bu olay olacaktı. İki başlık yüzeysel olarak açıklama gibi görünür; ama iki zıt sonucu açıklayabilen bir ifade hiçbir şey açıklamaz. Başlıkların yaptığı tek şey tutarlılık ihtiyacımızı tatmin etmektir: Büyük bir olayın sonuçları olmalı, sonuçların da onları açıklayacak nedenleri. Bir gün hakkında sınırlı bilgimiz vardır ve Sistem 1 elindeki bilgi parçalarını birbirine bağlayan tutarlı bir nedensel hikâye bulmakta ustadır.",
+   "noktalar": [
+    "Fred'in öfkesi: geç kalan ebeveynler → öfke (nedensel bağ otomatik kurulur)",
+    "Nedensel bağlantı bulmak Sistem 1'in otomatik işidir; Sistem 2 kabul eder",
+    "Saddam yakalandığı gün: önce “tahviller yükseldi”, sonra “düştü” başlığı",
+    "İki zıt sonucu açıklayan ifade hiçbir şey açıklamaz",
+    "Başlıklar yalnızca tutarlılık ihtiyacımızı tatmin eder"
+   ]
+  },
+  {
+   "baslik": "Jane'in cüzdanı: kelime orada olmasa da “yankesici”",
+   "metin": "Şu cümleyi oku: New York'un kalabalık sokaklarında güzel manzaraları keşfederek bir gün geçirdikten sonra Jane cüzdanının kaybolduğunu fark etti. Bu kısa hikâyeyi (başka pek çok hikâyeyle birlikte) okuyan kişilere sürpriz bir hatırlama testi yapıldığında, “yankesici” (pickpocket) kelimesi hikâyeyle “manzaralar” (sights) kelimesinden daha güçlü ilişkilendirildi; oysa ikincisi cümlede vardı, birincisi yoktu. Çağrışımsal tutarlılık kuralları ne olduğunu açıklar: Kaybolan bir cüzdan pek çok farklı nedeni çağrıştırabilir; cebinden kaymış olabilir, restoranda unutulmuş olabilir. Ama kayıp cüzdan, New York ve kalabalık fikirleri yan yana gelince birlikte bir yankesicinin kayba yol açtığı açıklamasını uyandırır. Şaşırtıcı çorba hikâyesinde de, sonuç (başka bir müşterinin çorbanın tadına bakıp yüzünü buruşturması ya da ilk kişinin garsonun dokunuşuna aşırı tepkisi) ilk sürprizin çağrışımsal olarak tutarlı bir yorumunu getirerek makul bir hikâyeyi tamamlar.",
+   "noktalar": [
+    "Cümlede “manzara” var, “yankesici” yok",
+    "Hatırlama testinde “yankesici” hikâyeyle daha güçlü ilişkilendirildi",
+    "Kayıp cüzdan + New York + kalabalık → yankesici açıklaması",
+    "Zihin boşluğu tutarlı bir nedensel açıklamayla doldurur"
+   ]
+  },
+  {
+   "baslik": "Nedenselliği ve niyeti doğrudan görmek: Michotte, Heider ve Simmel",
+   "metin": "Aristokrat Belçikalı psikolog Albert Michotte 1945'te (İngilizcesi 1963'te) yayımladığı bir kitapla, en azından Hume'un fikir çağrışımı incelemesine kadar uzanan yüzyıllık nedensellik düşüncesini alt üst etti. Yaygın görüş, fiziksel nedenselliği olaylar arasındaki tekrarlanan korelasyonlardan çıkardığımızdı: Hareket eden bir nesnenin diğerine dokunduğunu ve onun hemen (çoğu zaman aynı yönde) hareket etmeye başladığını sayısız kez görmüşüzdür; bilardo topları ya da sürtünerek devirdiğin bir vazo gibi. Michotte'nin fikri farklıydı: Nedenselliği, rengi gördüğümüz kadar doğrudan gördüğümüzü savundu. Bunu göstermek için kâğıda çizilmiş siyah bir karenin hareket ettiği, başka bir kareye temas ettiği ve diğerinin hemen hareket etmeye başladığı sahneler oluşturdu. Gözlemciler gerçek bir fiziksel temas olmadığını bilir ama yine de güçlü bir “nedensellik yanılsaması” yaşar: İkinci nesne hemen hareket etmeye başlarsa onun ilki tarafından “fırlatıldığını” söylerler. Deneyler altı aylık bebeklerin bu olay dizisini bir neden-sonuç senaryosu olarak gördüğünü ve dizi değiştirildiğinde şaşkınlık belirttiğini gösteriyor. Nedensellik izlenimine doğuştan hazırız; bu izlenimler nedensellik örüntüleri hakkında akıl yürütmeye bağlı değildir, Sistem 1'in ürünleridir. 1944'te, yaklaşık aynı dönemde, psikologlar Fritz Heider ve Mary-Ann Simmel benzer bir yöntemle niyet nedenselliğinin algılanmasını gösterdi. Bir dakika kırk saniyelik bir filmde büyük bir üçgen, küçük bir üçgen ve bir dairenin, kapısı açık bir ev şemasına benzeyen bir şeklin etrafında hareket ettiği görülür. İzleyiciler küçük üçgene zorbalık yapan saldırgan bir büyük üçgen, korkmuş bir daire, zorbayı yenmek için güçlerini birleştiren daire ile küçük üçgen görür; kapının etrafında pek çok etkileşim ve patlayıcı bir final izlerler. Niyet ve duygu algısı karşı konulmazdır; kitaba göre bunu yalnızca otizmli kişiler yaşamaz. Bütün bunlar tamamen senin zihnindedir. Zihnin ajanları tanımlamaya, onlara kişilik özellikleri ve belirli niyetler atfetmeye, eylemlerini bireysel eğilimlerin ifadesi olarak görmeye hazır, hatta heveslidir. Kanıtlar niyet atfına da doğuştan hazır olduğumuzu gösteriyor: Bir yaşından küçük bebekler zorbaları ve kurbanları tanır ve bir kovalayıcının yakalamaya çalıştığı şeye en doğrudan yolu izlemesini bekler.",
+   "noktalar": [
+    "Michotte: nedenselliği rengi gördüğümüz kadar doğrudan görürüz",
+    "Temas yokken bile ikinci kare “fırlatılmış” görünür (nedensellik yanılsaması)",
+    "Altı aylık bebekler bile neden-sonuç sırasının değişmesine şaşırır",
+    "Heider ve Simmel: üçgenler ve daire filminde zorbalık, korku, ittifak görülür",
+    "Bir yaşından küçük bebekler zorba ve kurbanı ayırt eder"
+   ]
+  },
+  {
+   "baslik": "Özgür irade, din ve nedensel düşüncenin yanlış kullanımı",
+   "metin": "Özgürce istenmiş eylem deneyimi fiziksel nedensellikten oldukça ayrıdır. Tuzu alan senin elin olsa da olayı fiziksel bir nedensellik zinciri olarak düşünmezsin; onu, yemeğine tuz eklemek istediğin için bedensiz bir “sen”in verdiği bir kararın sonucu olarak deneyimlersin. Pek çok insan ruhunu eylemlerinin kaynağı ve nedeni olarak tanımlamayı doğal bulur. Psikolog Paul Bloom 2005'te The Atlantic'te yazdığı yazıda, fiziksel ve niyetsel nedenselliği ayırmaya doğuştan hazır oluşumuzun dini inançların neredeyse evrenselliğini açıkladığı iddiasını ortaya attı. Ona göre nesneler dünyasını zihinler dünyasından ayrı algılarız; bu da ruhsuz bedenleri ve bedensiz ruhları hayal etmemizi mümkün kılar. Algılamaya ayarlı olduğumuz bu iki nedensellik biçimi, pek çok dinin iki temel inancını kabul etmemizi doğallaştırır: Maddi olmayan bir ilahi varlık fiziksel dünyanın nihai nedenidir; ölümsüz ruhlar yaşadığımız sürece bedenimizi geçici olarak kontrol eder ve ölünce onu terk eder. Bloom'a göre iki nedensellik kavramı evrim tarafından ayrı ayrı şekillendi ve dinin kökenleri Sistem 1'in yapısına işlendi (bu, Bloom'un kitapta aktarılan görüşüdür). Nedensel sezgilerin belirginliği kitabın tekrar eden bir temasıdır, çünkü insanlar nedensel düşünceyi istatistiksel akıl yürütme gerektiren durumlara uygunsuz biçimde uygulamaya yatkındır. İstatistiksel düşünme, tek tek vakalar hakkındaki sonuçları kategorilerin ve toplulukların özelliklerinden çıkarır. Ne yazık ki Sistem 1 bu akıl yürütme biçimine sahip değildir; Sistem 2 istatistiksel düşünmeyi öğrenebilir ama gerekli eğitimi alan az kişidir. Kahneman psikolojik süreçleri ajan metaforlarıyla anlatma kararının da nedensellik psikolojisine dayandığını söylüyor: Sistem 1'den bazen belli özellikleri ve tercihleri olan bir ajan, bazen de gerçekliği karmaşık bir bağ örüntüsüyle temsil eden bir çağrışım makinesi olarak söz ediyor. Sistem de makine de kurgudur; Heider'in üçgenleri gerçek ajanlar olmadığı halde onları öyle düşünmek kolay ve doğaldır. Bu bir zihinsel ekonomi meselesidir; yazar sistemlerin gerçek olduğuna seni ikna etmeye çalışmıyor, tıpkı Heider'in büyük üçgenin gerçekten zorba olduğuna inanmanı istemediği gibi.",
+   "noktalar": [
+    "Eylemlerimizi fiziksel zincir değil, bedensiz bir “ben”in kararı olarak deneyimleriz",
+    "Bloom: fiziksel ve niyetsel nedensellik ayrımı din inançlarının yaygınlığını açıklayabilir",
+    "İnsanlar nedensel düşünceyi istatistik gerektiren durumlara yanlış uygular",
+    "İstatistiksel düşünme: kategorilerin özelliklerinden tek vakaya sonuç çıkarmak",
+    "Sistem 1 istatistiksel düşünemez; Sistem 2 öğrenebilir ama az kişi eğitim alır",
+    "Ajan ve makine metaforları zihinsel ekonomi için kullanılan kurgulardır"
+   ]
+  }
+ ],
+ "puf": [
+  "İki tesadüf yaşadığında “bu artık normal” hissine kapılma; Jon örneğindeki gibi Sistem 1 çok az tekrarla normalleştirir.",
+  "Bir yerde iki kez kötü bir şey olduysa (iki kaza, iki dolandırıcılık) bunun bir “kalıp” olduğuna karar vermeden önce gerçek sıklığa bak.",
+  "Bir ürüne ya da kampanyaya verilen tepkileri değerlendirirken yalnızca ortalamaya değil, normal tepkilerin bütün aralığına bak.",
+  "Piyasa yorumlarında bir olayın hem yükselişi hem düşüşü “açıkladığını” görürsen bu açıklamaya güvenme; iki zıt sonucu açıklayan ifade hiçbir şey açıklamaz.",
+  "Bir sunum ya da metindeki küçük ama kritik hatayı (Musa yerine Nuh) yakalamak için metni bağlamdan koparıp tek tek cümle düzeyinde kontrol et.",
+  "Kötü bir sonuçla karşılaştığında hemen bir suçlu ya da kasıt arama; bazen yalnızca şanssızlıktır.",
+  "Bir hikâyeyi anlatırken dinleyicinin boşlukları nedensel olarak dolduracağını bil; yanlış anlaşılmayı önlemek için kritik nedenleri açıkça söyle.",
+  "İstatistiksel bir soruyu (ör. bir stratejinin başarı oranı) tek bir canlı örnekten yanıtlama; kategori düzeyinde veriye bak.",
+  "Toplantı notlarında, gerçekte söylenmemiş ama çağrışımla eklenmiş ayrıntılar olabilir (Jane'in cüzdanı); önemli kararlarda ham kaynağa dön.",
+  "İnsanların davranışlarına hızlıca niyet atfettiğini bil; birinin seni bilerek engellediğini düşünmeden önce başka açıklamaları da tart."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir işe alım uzmanı, art arda iki adayın eski bir arkadaşı çıktığını görüyor. İkinci seferde neredeyse hiç şaşırmıyor.",
+   "soru": "Bölüme göre bu tepkinin açıklaması nedir?",
+   "secenekler": [
+    "İkinci tesadüf olasılık olarak birincisinden daha yüksektir",
+    "Çok az tekrarla yeni bir deneyim normal gelmeye başlar",
+    "Uzman ikinci adayın arkadaşı olduğunu önceden bilmektedir",
+    "Sürpriz duygusu yalnızca Sistem 2'de oluştuğu için azalmıştır"
+   ],
+   "aciklama": "Kitaptaki cümle: “İkinci aday da eski bir arkadaşım çıkınca o kadar şaşırmadım. Yeni bir deneyimin normal gelmesi için çok az tekrar yeterli!” Jon örneğinde de ikinci karşılaşma daha olasılıksız ama daha az şaşırtıcıydı."
+  },
+  {
+   "durum": "Bir finans sitesinde aynı gün iki başlık çıkıyor: Sabah “Merkez bankası kararı sonrası hisseler yükseldi: yatırımcı güveni arttı”, öğleden sonra “Merkez bankası kararı sonrası hisseler düştü: belirsizlik endişesi”.",
+   "soru": "Kahneman'ın Saddam başlıkları örneğine göre bu başlıklar hakkında ne söylenebilir?",
+   "secenekler": [
+    "İkisi de piyasadaki hareketin gerçek nedenini doğru biçimde açıklar",
+    "Yalnızca ikinci başlık doğrudur, çünkü kapanışa daha yakındır",
+    "Zıt sonuçları aynı olayla açıklamak aslında hiçbir şey açıklamaz",
+    "Merkez bankası kararı piyasayı hiçbir şekilde etkilemiş olamaz"
+   ],
+   "aciklama": "Günün en büyük olayı, piyasada ne olursa olsun açıklama olarak kullanılır. İki zıt sonucu açıklayabilen bir ifade hiçbir şey açıklamaz; başlıklar yalnızca tutarlılık ihtiyacımızı karşılar."
+  },
+  {
+   "durum": "Bir çalışanın projesi, öngörülemeyen bir tedarikçi iflası yüzünden başarısız oluyor. Çalışan, bir rakip ekibin projesini kasıtlı olarak sabote ettiğine giderek daha çok inanıyor.",
+   "soru": "Bölümün son örnek cümlelerinden hangisi bu durumu en iyi anlatır?",
+   "secenekler": [
+    "“Şanssızlığı kabul edemiyor; nedensel bir hikâyeye ihtiyacı var.”",
+    "“Ürün tepkilerini değerlendirirken yalnızca ortalamaya odaklanmayalım.”",
+    "“Yeni bir deneyimin normal gelmesi için çok az tekrar yeterli!”",
+    "“Sistem 1'i bir hikâye kurdu, Sistem 2'si de inandı.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Sadece şanssız olduğunu kabul edemiyor; nedensel bir hikâyeye ihtiyacı var. Sonunda birinin işini kasıtlı olarak sabote ettiğini düşünecek.” Zihin ajanlara niyet atfetmeye heveslidir."
+  },
+  {
+   "durum": "Bir ürün ekibi yeni bir uygulamanın kullanıcı memnuniyetini yalnızca ortalama puana (5 üzerinden 4,1) bakarak değerlendiriyor ve “herkes memnun” sonucuna varıyor.",
+   "soru": "Norm kavramına göre ekip neyi gözden kaçırıyor olabilir?",
+   "secenekler": [
+    "Ortalama puanın her zaman kullanıcıların çoğunu tam olarak temsil ettiğini",
+    "Tepkilerin bütün aralığını ve dağılımını, yani normal değişkenliği",
+    "Puanların bilişsel rahatlıkla hiçbir ilgisinin olmadığını",
+    "Memnuniyetin yalnızca Sistem 2 tarafından değerlendirildiğini"
+   ],
+   "aciklama": "Normlar yalnızca tipik değeri değil, kategori içindeki aralığı ve değişkenliği de içerir. Kitaptaki cümle: “Yalnızca ortalamaya odaklanmayalım; normal tepkilerin bütün aralığını dikkate alalım.”"
+  },
+  {
+   "durum": "Bir bilgi yarışmasında “Michelangelo, Mona Lisa'yı hangi yüzyılda yaptı?” sorusu soruluyor. Yarışmacıların çoğu hatayı fark etmeden yüzyıl tahmin etmeye başlıyor.",
+   "soru": "Bu durum hangi yanılsamaya benzer?",
+   "secenekler": [
+    "Müller-Lyer yanılsaması",
+    "Musa yanılsaması",
+    "Bir gecede ünlü olma yanılsaması",
+    "Nedensellik yanılsaması"
+   ],
+   "aciklama": "Mona Lisa'yı Leonardo da Vinci yaptı. Musa yanılsamasında olduğu gibi, Michelangelo Rönesans ressamları bağlamında anormal olmadığı için yanlış isim çağrışımsal olarak tutarlı gelir ve soru hızla kabul edilir."
+  },
+  {
+   "durum": "Bir arkadaşın, kalabalık bir konserden sonra telefonunu kaybettiğini anlatıyor. Daha sonra olayı başkasına anlatırken “telefonumu çaldılar” diyor; oysa telefonu nerede kaybettiğini hiç bilmiyor.",
+   "soru": "Jane'in cüzdanı deneyine göre bu nasıl açıklanır?",
+   "secenekler": [
+    "Arkadaşın bilerek yalan söylemektedir",
+    "Kalabalık ortamlardaki kayıpların hepsi gerçekten hırsızlıktır",
+    "Kayıp ve kalabalık birlikte “hırsız” açıklamasını çağrıştırır",
+    "Hafıza olayları her zaman olduğu gibi kaydeder"
+   ],
+   "aciklama": "Jane'in hikâyesinde “yankesici” kelimesi geçmediği halde hatırlamada hikâyeyle daha güçlü ilişkilendirildi. Kayıp cüzdan, kalabalık ve New York birlikte yankesici açıklamasını uyandırır."
+  },
+  {
+   "durum": "Bir yatırımcı, tek bir hissede yaşadığı çarpıcı kayıptan sonra bütün sektörün çok riskli olduğuna karar veriyor ve sektör verilerine hiç bakmıyor.",
+   "soru": "Bölümün nedensellik ve istatistik tartışmasına göre burada ne eksik?",
+   "secenekler": [
+    "Tek vaka yerine kategoriye dayanan istatistiksel düşünme",
+    "Hisse hakkında daha canlı, ayrıntılı ve ikna edici bir hikâye kurmak",
+    "Kaybın arkasındaki kasıtlı bir aktörü bulmak",
+    "Kayba daha güçlü bir duygusal tepki vermek"
+   ],
+   "aciklama": "İnsanlar nedensel düşünceyi istatistiksel akıl yürütme gerektiren durumlara uygular. İstatistiksel düşünme, tek vakalar hakkındaki sonuçları kategorilerin özelliklerinden çıkarır; Sistem 1 bunu yapamaz."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre Sistem 1'in ana işlevi nedir?",
+   "secenekler": [
+    "Karmaşık hesaplamaları adım adım yapmak",
+    "Kişisel dünyanın “normal” modelini sürdürmek",
+    "Bütün kararları bilinçli olarak ve tek tek denetlemek",
+    "İstatistiksel bilgileri tek tek vakalara uygulamak"
+   ],
+   "aciklama": "Sistem 1'in ana işlevi, kişisel dünyanın normal olanı temsil eden bir modelini sürdürmek ve güncellemektir."
+  },
+  {
+   "soru": "Kahneman'a göre dünyayı nasıl anladığımızın en hassas göstergesi nedir?",
+   "secenekler": [
+    "Hafıza",
+    "Sürpriz",
+    "Dikkat",
+    "Ruh hali"
+   ],
+   "aciklama": "Şaşırabilme kapasitesi zihinsel yaşamın temel bir yönüdür; sürpriz, dünyayı nasıl anladığımızın ve ne beklediğimizin en hassas göstergesidir."
+  },
+  {
+   "soru": "“Pasif beklenti” neyi ifade eder?",
+   "secenekler": [
+    "Bilinçli olarak beklediğimiz ve olmazsa şaşırdığımız olayları",
+    "Hiçbir zaman gerçekleşmeyeceğini bildiğimiz olayları",
+    "Beklemediğimiz ama olunca şaşırmadığımız olayları",
+    "Yalnızca uykudayken oluşan beklentileri"
+   ],
+   "aciklama": "Pasif beklenti: Bir durumda normal ama aktif olarak beklenecek kadar olası olmayan olaylar; beklemeyiz ama olunca şaşırmayız."
+  },
+  {
+   "soru": "Jon'la Londra'daki ikinci karşılaşma hakkında Kahneman ve eşi neyi fark etti?",
+   "secenekler": [
+    "Daha olağan bir tesadüftü ve daha az şaşırtıcıydı",
+    "Daha olağan bir tesadüftü ama çok daha şaşırtıcıydı",
+    "Daha dikkat çekici bir tesadüftü ve çok daha şaşırtıcıydı",
+    "Daha dikkat çekiciydi ama daha az şaşırtıcıydı"
+   ],
+   "aciklama": "İkinci karşılaşma daha olasılıksızdı ama daha az şaşırttı; çünkü Jon artık “yurt dışında ortaya çıkan psikolog”du."
+  },
+  {
+   "soru": "Yanan arabalar örneği neyi gösterir?",
+   "secenekler": [
+    "Aynı koşulda tek tekrarın aktif beklenti yaratabileceğini",
+    "Pasif beklentilerin hiçbir koşulda aktif beklentiye dönüşemeyeceğini",
+    "Arabaların o yolda gerçekten sık sık yandığını",
+    "Sürprizin her tekrarda arttığını"
+   ],
+   "aciklama": "Tekrarın koşulları aynı olduğu için ikinci olay aktif bir beklenti yarattı; yıllarca o noktada yanan araba beklediler ama bir daha görmediler."
+  },
+  {
+   "soru": "Norm teorisi Kahneman'ın hangi psikologla birlikte yazdığı çalışmadır?",
+   "secenekler": [
+    "Amos Tversky",
+    "Shane Frederick",
+    "Daniel Gilbert",
+    "Dale Miller"
+   ],
+   "aciklama": "Kahneman ve Dale Miller, olayların nasıl normal ya da anormal algılandığını açıklayan “norm teorisi” üzerine bir makale yazdı."
+  },
+  {
+   "soru": "Çorba örneğinde ilk misafirin yüzünü buruşturmasından sonra garsonun dokunuşuyla irkilmesi nasıl yorumlanır?",
+   "secenekler": [
+    "Çorbanın bozuk olduğu yorumu daha da güçlenir",
+    "Misafirin çok gergin biri olduğu düşünülür",
+    "Garsonun kaba ve dikkatsiz davrandığı sonucuna varılır",
+    "İki olay birbirinden bağımsız sayılır"
+   ],
+   "aciklama": "İkinci anormal olay ilkini bellekten çağırır; ikisi birlikte “misafir çok gergin biri” örüntüsüne oturur. Başka bir müşteri çorbayı geri çevirseydi suç çorbaya kalırdı."
+  },
+  {
+   "soru": "“Musa gemiye her türden kaç hayvan aldı?” sorusundaki hata nedir?",
+   "secenekler": [
+    "Gemiye her türden yalnızca bir hayvan alınmıştır",
+    "Gemiye hayvanları alan Musa değil Nuh'tur",
+    "Gemide hiç hayvan yoktur",
+    "Musa'nın gemisi yoktur ama sandalı vardır"
+   ],
+   "aciklama": "Gemiye hayvanları alan Nuh'tu. Musa İncil bağlamında anormal olmadığı ve isimler ses olarak benzediği için hata çoğunlukla fark edilmez."
+  },
+  {
+   "soru": "Musa yanılsamasının oluşmasına hangi etken katkı yapar?",
+   "secenekler": [
+    "Musa'nın bağlama uyması ve Nuh'la ses benzerliği",
+    "Sorunun çok uzun, karmaşık ve dolambaçlı olması",
+    "İnsanların İncil hikâyelerini hiç bilmemesi",
+    "Sorunun yazılı değil de sözlü olarak sorulması"
+   ],
+   "aciklama": "Bağlam Musa'yı normal kılar; Moses ve Noah aynı ünlü sesine ve hece sayısına sahiptir. Musa yerine George W. Bush denirse yanılsama olmaz."
+  },
+  {
+   "soru": "“Dünya her yıl sorunun etrafında döner” cümlesini duyanların beyninde anormallik tepkisi ne kadar sürede başladı?",
+   "secenekler": [
+    "Yaklaşık 2 saniye içinde",
+    "Yaklaşık 1 saniyede",
+    "Saniyenin onda ikisinde",
+    "Cümle tamamen bittikten sonra"
+   ],
+   "aciklama": "Garip kelimenin başlangıcından itibaren saniyenin onda ikisi içinde belirgin bir beyin etkinliği örüntüsü saptandı."
+  },
+  {
+   "soru": "Üst sınıf bir sesin “Sırtımda büyük bir dövme var” demesine verilen hızlı beyin tepkisi neyi gösterir?",
+   "secenekler": [
+    "Dövmelerin her toplumda her zaman olumsuz algılandığını",
+    "Uyumsuzluk için anında dünya bilgisinin devreye girdiğini",
+    "Beynin yalnızca kelimelerin sözlük anlamına tepki verdiğini",
+    "Ses tonunun anlamı hiç etkilemediğini"
+   ],
+   "aciklama": "Sesin üst sınıf İngiliz aksanı olarak tanınması ve üst sınıfta büyük dövmelerin nadir olduğu genellemesiyle karşılaştırılması anında gerçekleşir."
+  },
+  {
+   "soru": "“Büyük fare, çok küçük filin hortumunun üzerinden tırmandı” cümlesinde çoğu insan ne canlandırır?",
+   "secenekler": [
+    "Filden büyük bir farenin fareden küçük bir filin üzerinden geçtiğini",
+    "Fare ve filin aynı boyutta olduğunu",
+    "Ayakkabıdan küçük bir farenin kanepeden büyük bir file tırmandığını",
+    "Cümlenin anlamsız olduğunu ve hiçbir imge oluşmadığını"
+   ],
+   "aciklama": "Normlar tipik boyutu ve kategori içi değişkenliği içerir; “büyük” fare yine küçük, “küçük” fil yine büyüktür."
+  },
+  {
+   "soru": "“Fred'in ebeveynleri geç geldi. Yemek servisinin yakında gelmesi bekleniyordu. Fred kızgındı.” Fred'in öfkesinin nedenini nasıl biliriz?",
+   "secenekler": [
+    "Sistem 2 bütün seçenekleri karşılaştırıp mantıksal bir çıkarım yapar",
+    "Metin öfkenin nedenini açıkça belirtir",
+    "Öfke ile servis beklemek arasında güçlü bir bağ vardır",
+    "Sistem 1 öfke ile geç kalmayı neden-sonuç olarak otomatik bağlar"
+   ],
+   "aciklama": "Çağrışım ağında öfke ile dakiksizlik sonuç ve olası neden olarak bağlıdır; tutarlı hikâye otomatik olarak kurulur ve Sistem 2 bunu kabul eder."
+  },
+  {
+   "soru": "Saddam Hüseyin'in yakalandığı gün Bloomberg'in iki başlığından çıkan ders nedir?",
+   "secenekler": [
+    "Piyasalar büyük haberlere her zaman aynı yönde tepki verir",
+    "İki zıt sonucu açıklayan bir ifade hiçbir şey açıklamaz",
+    "Haber ajansları piyasa hareketlerini doğru öngörür",
+    "Tahvil fiyatları siyasi olaylardan hiç etkilenmez"
+   ],
+   "aciklama": "Aynı olay hem yükselişin hem düşüşün açıklaması yapıldı; bu tür başlıklar yalnızca tutarlılık ihtiyacımızı tatmin eder."
+  },
+  {
+   "soru": "Jane'in cüzdanı hikâyesinin hatırlama testinde hangi kelime hikâyeyle daha güçlü ilişkilendirildi?",
+   "secenekler": [
+    "Manzaralar (geçen)",
+    "Yankesici (geçmeyen)",
+    "Cüzdan",
+    "Sokaklar"
+   ],
+   "aciklama": "Kayıp cüzdan, New York ve kalabalık birlikte “yankesici” açıklamasını uyandırdı; bu kelime cümlede olmadığı halde “manzaralar”dan daha güçlü ilişkilendirildi."
+  },
+  {
+   "soru": "Albert Michotte nedensellik hakkında ne savundu?",
+   "secenekler": [
+    "Nedenselliği tekrarlanan korelasyonlardan öğreniriz",
+    "Nedenselliği rengi gördüğümüz kadar doğrudan görürüz",
+    "Nedensellik yalnızca dil öğrenildikten sonra algılanır",
+    "Nedensellik algısı tamamen kültürel bir öğrenmedir"
+   ],
+   "aciklama": "Michotte, hareket eden karelerle yaptığı gösterimlerle nedenselliği doğrudan algıladığımızı savundu; altı aylık bebekler bile neden-sonuç sırasındaki değişikliğe şaşırır."
+  },
+  {
+   "soru": "Heider ve Simmel'in filminde izleyiciler ne görür?",
+   "secenekler": [
+    "Yalnızca rastgele hareket eden geometrik şekiller",
+    "Fiziksel çarpışmaların matematiksel olarak hesaplanabilir yörüngelerini",
+    "Zorba bir üçgen, korkmuş bir daire ve ittifaklar",
+    "Birbirine hiç dokunmayan sabit şekiller"
+   ],
+   "aciklama": "Bir dakika kırk saniyelik filmde izleyiciler niyet ve duygu algısına karşı koyamaz: zorba büyük üçgen, korkmuş daire, birleşip zorbayı yenen daire ve küçük üçgen."
+  },
+  {
+   "soru": "Paul Bloom'un iddiasına göre dini inançların yaygınlığını ne açıklayabilir?",
+   "secenekler": [
+    "Fiziksel ve niyetsel nedenselliği doğuştan ayırmamız",
+    "Salt maruz kalma etkisiyle inançların tekrarlanması",
+    "Kullanılabilirlik sezgisiyle mucize haberlerinin kolayca akla gelmesi",
+    "Ego tükenmesinin şüpheyi azaltması"
+   ],
+   "aciklama": "Bloom'a göre nesneler dünyasını zihinler dünyasından ayrı algılarız; bu, bedensiz ruhları ve maddi olmayan bir ilahi nedeni hayal etmeyi doğallaştırır."
+  },
+  {
+   "soru": "Kitaba göre istatistiksel düşünme nedir?",
+   "secenekler": [
+    "Tek bir canlı ve çarpıcı vakadan genel bir kural çıkarmak",
+    "Olaylar arasında nedensel hikâyeler kurmak",
+    "Tek vakaya dair sonucu kategorinin özelliklerinden çıkarmak",
+    "Ortalama değerleri sezgisel olarak tahmin etmek"
+   ],
+   "aciklama": "İstatistiksel düşünme, tek tek vakalar hakkındaki sonuçları kategorilerin ve toplulukların özelliklerinden çıkarır; Sistem 1 bunu yapamaz."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sistem 1'in ana işlevi",
+   "arka": "Kişisel dünyanda neyin normal olduğunu temsil eden modeli sürdürmek ve güncellemek."
+  },
+  {
+   "on": "Sürprizin önemi",
+   "arka": "Dünyayı nasıl anladığımızın ve ondan ne beklediğimizin en hassas göstergesi."
+  },
+  {
+   "on": "Aktif beklenti",
+   "arka": "Bilinçli olarak beklenen olay (çocuğun okuldan dönüşündeki kapı sesi); gerçekleşmezse şaşırırız."
+  },
+  {
+   "on": "Pasif beklenti",
+   "arka": "Beklemediğimiz ama olunca şaşırmadığımız, durumda normal olan olaylar."
+  },
+  {
+   "on": "Jon tesadüfü",
+   "arka": "Büyük Set Resifi'nde ve iki hafta sonra Londra tiyatrosunda aynı tanıdık: İkincisi daha olasılıksız ama daha az şaşırtıcı."
+  },
+  {
+   "on": "Yanan arabalar",
+   "arka": "İki pazar üst üste aynı yerde yanan araba: “arabaların yandığı yer”; pasif beklenti aktife döndü."
+  },
+  {
+   "on": "Norm teorisi (Kahneman ve Miller)",
+   "arka": "Bir anormal olay, sonraki ilgili olayları daha normal gösterir; çünkü onlar ilk olayı çağırıp birlikte yorumlanır."
+  },
+  {
+   "on": "Çorba ve yüzünü buruşturan misafir",
+   "arka": "Sonra garsona irkilirse “gergin misafir”, başkası da çorbayı geri çevirirse “kötü çorba” yorumu oluşur."
+  },
+  {
+   "on": "Musa yanılsaması",
+   "arka": "“Musa gemiye her türden kaç hayvan aldı?” Gemiye hayvanları alan Nuh'tu; bağlam ve ses benzerliği hatayı gizler."
+  },
+  {
+   "on": "Anormallik tepkisinin hızı",
+   "arka": "“Dünya her yıl sorunun etrafında döner” cümlesinde garip kelimeden sonra saniyenin onda ikisinde beyin tepkisi."
+  },
+  {
+   "on": "Kategori normları",
+   "arka": "Tipik değeri ve kategori içi değişkenliği içerir; masa 25'ten çok az bacaklıdır, büyük fare yine ayakkabıdan küçüktür."
+  },
+  {
+   "on": "Fred'in öfkesi",
+   "arka": "Geç kalan ebeveynler → öfke: nedensel hikâye Sistem 1 tarafından otomatik kurulur, Sistem 2 kabul eder."
+  },
+  {
+   "on": "Saddam başlıkları (Taleb)",
+   "arka": "Aynı olay önce tahvil yükselişini, yarım saat sonra düşüşünü açıkladı: İki zıt sonucu açıklayan ifade hiçbir şey açıklamaz."
+  },
+  {
+   "on": "Jane'in cüzdanı",
+   "arka": "Cümlede olmayan “yankesici”, cümlede olan “manzaralar”dan daha güçlü hatırlandı."
+  },
+  {
+   "on": "Michotte",
+   "arka": "Nedenselliği rengi gördüğümüz kadar doğrudan görürüz; temas olmayan karelerde bile “fırlatma” algılanır."
+  },
+  {
+   "on": "Heider ve Simmel",
+   "arka": "1 dk 40 sn'lik üçgenler ve daire filmi: izleyiciler zorbalık, korku ve ittifak görür; niyet algısı karşı konulmazdır."
+  },
+  {
+   "on": "Paul Bloom",
+   "arka": "Fiziksel ve niyetsel nedenselliği ayırmaya doğuştan hazır oluşumuz dini inançların yaygınlığını açıklayabilir (The Atlantic, 2005)."
+  },
+  {
+   "on": "Nedensel ve istatistiksel düşünme",
+   "arka": "İnsanlar nedensel düşünceyi istatistik gerektiren durumlara yanlış uygular; istatistik, kategorinin özelliklerinden tek vakaya sonuç çıkarır."
+  },
+  {
+   "on": "Söz: “İkinci aday da eski bir arkadaşım çıkınca o kadar şaşırmadım. Yeni bir deneyimin normal gelmesi için çok az tekrar yeterli!”",
+   "arka": "Tek tekrar normallik algısını değiştirir."
+  },
+  {
+   "on": "Söz: “Ürün tepkilerini incelerken yalnızca ortalamaya odaklanmayalım. Normal tepkilerin bütün aralığını dikkate almalıyız.”",
+   "arka": "Normlar ortalama kadar değişkenliği de içerir."
+  },
+  {
+   "on": "Söz: “Sadece şanssız olduğunu kabul edemiyor; nedensel bir hikâyeye ihtiyacı var. Sonunda biri işini kasten sabote etti diye düşünecek.”",
+   "arka": "Zihin neden ve niyet aramaya heveslidir."
+  }
+ ],
+ "gorsel_sorular": []
+}

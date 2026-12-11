@@ -1,0 +1,611 @@
+{
+ "id": "dk73",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Skor Tutmak (Keeping Score)",
+ "alt": "Zihinsel hesaplar, batık maliyet, pişmanlık ve sorumluluk",
+ "ozet": "Para çoğu zaman bir skor tablosudur; kafamızda tuttuğumuz zihinsel hesaplar zararı kesmemizi, pişmanlık yaratabilecek adımları atmamızı ve yapmak ile yapmamak arasındaki farkı belirler. Kahneman zihinsel muhasebeyi, elden çıkarma etkisini, batık maliyet yanılgısını, pişmanlığın varsayılan seçenekle ilişkisini ve sorumluluk korkusunun güvenlik kararlarını nasıl çarpıttığını anlatır; sonunda pişmanlığa karşı pratik önlemler önerir.",
+ "dersler": [
+  {
+   "baslik": "Para bir skor tablosudur; zihinsel hesaplar (mental accounts)",
+   "metin": "Geliri hayatta kalmaya denk gelen çok yoksullar dışında, para aramanın ana motivasyonu ekonomik olmayabilir: bir milyar daha arayan milyarder için de, deneyde bir dolar daha arayan katılımcı için de para, öz saygı ve başarı ölçeğinde bir puandır. Bu ödüller ve cezalar kafamızdadır ve onların skorunu dikkatle tutarız. Sonuç olarak başarısızlığı kabul etmek anlamına geldiğinde zararı kesmeyi reddederiz, pişmanlık doğurabilecek eylemlere karşı önyargılıyız ve sorumluluk hissi farklı olduğu için yapmamak (omission) ile yapmak (commission) arasında yanıltıcı ama keskin bir ayrım çizeriz. Ödülün ya da cezanın nihai para birimi çoğu zaman duygusaldır; birey bir kurum adına hareket ettiğinde bu, kaçınılmaz bir çıkar çatışması yaratır. Richard Thaler, muhasebe ile hayatımızı düzenlediğimiz zihinsel hesaplar arasındaki benzerliklerle yıllardır ilgilenir: harçlık, genel birikim, çocuğun eğitimi ya da sağlık acili için ayrılmış birikim gibi hesaplarımız vardır ve bunlardan para çekme isteğimizde net bir hiyerarşi bulunur. Hesapları öz denetim için de kullanırız (ev bütçesi, günlük espresso sınırı, egzersiz süresi) ve bazen öz denetim için para öderiz: aynı anda hem birikim hesabına para koyup hem kredi kartı borcu taşımak gibi. Rasyonel modeldeki Econ'lar zihinsel muhasebe yapmaz; insanlar için ise zihinsel hesaplar sınırlı bir zihnin işleri kontrol altında tutmasını sağlayan bir dar çerçevedir.",
+   "noktalar": [
+    "Para çoğu kişi için öz saygı ve başarı puanıdır",
+    "Skor tutmak: zararı kesmeme, pişmanlıktan kaçınma, yapmak/yapmamak ayrımı",
+    "Hesap türleri: harçlık, genel birikim, amaca ayrılmış birikim",
+    "Öz denetim için para ödemek: birikim + kredi kartı borcu",
+    "Zihinsel hesaplar bir dar çerçeve biçimidir"
+   ]
+  },
+  {
+   "baslik": "Golfçüler ve kar fırtınasındaki maç bileti",
+   "metin": "Zihinsel hesaplar skor tutmak için yoğun biçimde kullanılır. Profesyonel golfçülerin birdie yapmaya çalışırken değil, bogey'den kaçınmaya çalışırken daha başarılı vuruş yaptığını hatırlayın; demek ki en iyi golfçüler yalnızca genel başarı için tek bir hesap değil, her delik için ayrı bir hesap tutar. Thaler'in klasik örneği: iki hevesli taraftar bir basketbol maçı için 40 mil yol gidecek. Biri biletini parayla almış, diğeri bilet almaya giderken bir arkadaşından bedava bilet almış. Maç gecesi için kar fırtınası ilan ediliyor; hangisinin fırtınaya rağmen yola çıkma ihtimali daha yüksektir? Cevap hemen gelir: parasını ödeyen. İkisi de maç için bir hesap açmıştır ve maçı kaçırmak hesabı eksiyle kapatır; ama bileti satın alan hem cebinden para çıkmış hem de maçtan mahrum kalmış olacağı için kapanış bakiyesi daha negatiftir. Econ ise biletin maliyetinin batık (sunk) olduğunu bilir ve bileti nasıl edindiğini umursamaz. Bunu uygulamak için Sistem 2'nin karşı-olgusal soruyu sorması gerekir: “Bileti arkadaşımdan bedava almış olsaydım bu fırtınaya yine çıkar mıydım?” Böyle zor bir soruyu sormak aktif ve disiplinli bir zihin ister.",
+   "noktalar": [
+    "Golfçüler her delik için ayrı hesap tutar (bogey'den kaçınma)",
+    "Bilet için 40 mil, kar fırtınası: parayla alan daha çok yola çıkar",
+    "Neden: maçı kaçırmak hesabı daha negatif kapatır",
+    "Econ için bilet bedeli batıktır, kaynağı önemsizdir",
+    "Sistem 2 sorusu: “Bedava olsaydı yine gider miydim?”"
+   ]
+  },
+  {
+   "baslik": "Elden çıkarma etkisi (disposition effect): kazananı satmak",
+   "metin": "Kızınızın düğün masrafı için hisse satmanız gerekiyor. Her hisseyi aldığınız fiyatı hatırlıyorsunuz: Blueberry Tiles kazanan bir hisse, bugün satarsanız 5.000 dolar kâr ediyorsunuz; eşit tutarda yatırım yaptığınız Tiffany Motors ise aldığınız fiyatın 5.000 dolar altında. İki hissenin değeri son haftalarda sabit. Hangisini satarsınız? Akla yatkın bir formülasyon şudur: Blueberry hesabını kapatıp yatırımcılık sicilime bir başarı ekleyebilir ya da Tiffany hesabını kapatıp bir başarısızlık ekleyebilirim. Problem kendine zevk vermek ile acı vermek arasında bir seçim olarak çerçevelenirse kesinlikle Blueberry'yi satar, yatırım becerinizin tadını çıkarırsınız. Finans araştırmaları kazananları satma yönünde muazzam bir tercih belgelemiştir; bu yanlılığa elden çıkarma etkisi denir. Bu bir dar çerçeve örneğidir: yatırımcı aldığı her hisse için ayrı bir hesap açmış ve her hesabı kazançla kapatmak istiyor. Amos'un bir finans danışmanıyla konuşması da buna örnektir: danışman, her hissenin alış fiyatı dâhil tam listesini istemiş; Amos “Bunun önemli olmaması gerekmiyor mu?” diye sorunca şaşkına dönmüştür.",
+   "noktalar": [
+    "Blueberry Tiles: +5.000 $; Tiffany Motors: −5.000 $",
+    "Çoğu kişi kazananı satıp sicile başarı ekler",
+    "Elden çıkarma etkisi: kazananları satmaya güçlü tercih",
+    "Her hisse için ayrı hesap: dar çerçeve",
+    "Rasyonel ajan: gelecekte en kötü performans beklenen hisseyi satar"
+   ]
+  },
+  {
+   "baslik": "Neden kaybedeni satmalı: vergi, momentum ve %3,4",
+   "metin": "Amos'un danışmanın inancı hakkındaki tahmini muhtemelen doğruydu, ama alış fiyatını tamamen ilgisiz sayması yanlıştı: alış fiyatı Econ'lar için bile önemlidir ve hesaba katılmalıdır. Elden çıkarma etkisi pahalı bir yanlılıktır, çünkü kazananı mı kaybedeni mi satmalı sorusunun net bir cevabı vardır ve bu cevap “fark etmez” değildir. Servetinizi anlık duygularınızdan çok önemsiyorsanız kaybeden Tiffany Motors'u satar, kazanan Blueberry Tiles'ı tutarsınız. En azından ABD'de vergiler güçlü bir teşvik sağlar: zararı realize etmek vergiyi azaltır, kazananı satmak ise vergiye maruz bırakır. Bu, bütün Amerikalı yatırımcıların bildiği bir gerçektir ve yılın tek bir ayında kararlarını belirler: vergiler akıllarındayken aralıkta daha çok kaybeden satarlar; diğer 11 ayda zihinsel muhasebe finansal sağduyuya baskın gelir. Bir başka argüman, yakın zamanda değer kazanmış hisselerin en azından kısa süre kazanmaya devam etme eğilimi olan iyi belgelenmiş piyasa anomalisidir. Net etki büyüktür: Blueberry yerine Tiffany'yi satmanın beklenen vergi sonrası ek getirisi ertesi yıl için %3,4'tür. Bir zihinsel hesabı kazançla kapatmak zevklidir, ama bedelini ödediğiniz bir zevktir; Sistem 2'yi kullanan deneyimli yatırımcılar bu hataya acemilerden daha az düşer.",
+   "noktalar": [
+    "Alış fiyatı önemlidir, ama vergi ve gelecek açısından",
+    "ABD'de zarar realize etmek vergiyi azaltır",
+    "Yatırımcılar kaybedeni çoğunlukla aralıkta satar",
+    "Momentum anomalisi: yeni kazananlar kısa süre kazanmaya devam eder",
+    "Tiffany'yi satmanın vergi sonrası ek getirisi: %3,4"
+   ]
+  },
+  {
+   "baslik": "Batık maliyet yanılgısı (sunk-cost fallacy), vekâlet sorunu ve hayattaki yeri",
+   "metin": "Rasyonel karar verici yalnızca mevcut yatırımların gelecekteki sonuçlarıyla ilgilenir; eski hataları haklı çıkarmak Econ'un derdi değildir. Daha iyi yatırımlar varken kaybettiren bir hesaba ek kaynak yatırma kararına batık maliyet yanılgısı denir; bilet yüzünden fırtınaya çıkmak da bir batık maliyet hatasıdır. Bir şirket bir projeye 50 milyon dolar harcamış; proje gecikmiş ve getiri tahminleri ilk plandakinden kötü. Projeye bir şans vermek için 60 milyon dolar daha gerekiyor; alternatif, aynı tutarı daha yüksek getiri vaat eden yeni bir projeye yatırmak. Batık maliyetlere takılan şirket çoğu zaman fırtınaya doğru sürer ve pahalı bir başarısızlığın hesabını kapatmanın aşağılanmasını kabul etmek yerine kötü paranın peşinden iyi para atar. Bu durum dörtlü örüntünün sağ üst hücresidir: kesin kayıp ile elverişsiz bir kumar arasında seçim, ve kumar çoğu zaman akılsızca tercih edilir. Taahhüdün tırmanması şirket açısından hatadır ama projenin “sahibi” olan yönetici açısından olmayabilir: projeyi iptal etmek siciline kalıcı bir leke sürer; ilk yatırımı geri kazanma umuduyla ya da hesaplaşma gününü ertelemek için kurumun kaynaklarıyla kumar oynamak kişisel çıkarına daha uygun düşebilir. Bu, vekâlet sorununun (agency problem) tanıdık bir türüdür; yönetim kurulları, eski kararlarının yükünü taşıyan ve zararı kesmekte isteksiz CEO'yu sık sık değiştirir. Yeni CEO'nun daha yetkin olduğuna inanmaları gerekmez; aynı zihinsel hesapları taşımadığı için batık maliyetleri görmezden gelmesinin daha kolay olduğunu bilirler. Yanılgı insanları kötü işlerde, mutsuz evliliklerde ve umut vaat etmeyen araştırma projelerinde de gereğinden uzun tutar; Kahneman genç bilim insanlarının bırakıp yenisine başlamak yerine mahkûm projeleri kurtarmaya çabaladığını sık sık gördüğünü söyler. İyi haber: ekonomi ve işletme derslerinde hata olarak öğretilmesi işe yarıyor gibi; bu alanlardaki lisansüstü öğrencilerin başarısız bir projeden vazgeçmeye daha istekli olduğuna dair kanıtlar var.",
+   "noktalar": [
+    "Rasyonel karar: yalnızca gelecekteki sonuçlar",
+    "50 milyon $ harcanmış, 60 milyon $ daha isteniyor",
+    "Dörtlü örüntünün sağ üst hücresi: kesin kayıp vs. elverişsiz kumar",
+    "Vekâlet sorunu: yöneticinin çıkarı ile şirketin çıkarı ayrışır",
+    "Yeni CEO eski zihinsel hesapları taşımaz",
+    "Kötü iş, mutsuz evlilik, umutsuz projede fazla kalmak",
+    "Ekonomi/işletme öğrencileri başarısız projeden daha kolay vazgeçiyor"
+   ]
+  },
+  {
+   "baslik": "Pişmanlık: karşı-olgusal bir duygu (counterfactual emotion)",
+   "metin": "Pişmanlık bir duygudur, aynı zamanda kendimize verdiğimiz bir cezadır. Pişmanlık korkusu pek çok kararda rol oynar (“Bunu yapma, pişman olursun” yaygın bir uyarıdır). İki Hollandalı psikolog pişmanlığı şöyle tarif eder: daha iyi bilmen gerektiği hissi, içinin çökmesi, yapılan hatayı ve kaçırılan fırsatları düşünmek, kendini tekmeleme ve hatayı düzeltme isteği, olayı geri alıp ikinci bir şans isteme. En yoğun pişmanlık, yaptığınızdan farklı bir şey yaptığınızı en kolay hayal edebildiğiniz durumda yaşanır. Pişmanlık, gerçekliğe alternatiflerin erişilebilir olmasıyla tetiklenen karşı-olgusal duygulardan biridir. Her uçak kazasından sonra uçakta “olmaması gereken” yolcuların hikâyeleri anlatılır: son anda yer bulmuşlardır, başka bir havayolundan aktarılmışlardır, bir gün önce uçacakken ertelemişlerdir. Bu hikâyelerin ortak yanı olağandışı olaylar içermeleridir; olağandışı olaylar hayalde normal olaylardan daha kolay geri alınır. Çağrışımsal bellek normal dünyanın ve kurallarının bir temsilini içerir; anormal bir olay dikkat çeker ve aynı koşullarda normal olacak olayın fikrini de etkinleştirir.",
+   "noktalar": [
+    "Pişmanlık hem duygu hem kendine verilen ceza",
+    "Hollandalı psikologlar: içinin çökmesi, kendini tekmeleme, ikinci şans isteği",
+    "En yoğun pişmanlık: alternatifi en kolay hayal edilen durum",
+    "Uçak kazası hikâyeleri: olağandışı olay kolay geri alınır"
+   ]
+  },
+  {
+   "baslik": "Bay Brown ve Bay Smith: pişmanlık ile suçlama aynı değildir",
+   "metin": "Pişmanlığın normallikle bağını görmek için şu senaryoya bakın: Bay Brown otostopçuyu neredeyse hiç arabasına almaz; dün birini aldı ve soyuldu. Bay Smith sık sık otostopçu alır; dün birini aldı ve soyuldu. Hangisi daha çok pişmanlık duyar? Sonuç şaşırtıcı değil: katılımcıların %88'i Bay Brown, %12'si Bay Smith dedi. Ama pişmanlık suçlamayla aynı şey değildir. Başka katılımcılara “Başkaları tarafından en sert kim eleştirilir?” diye soruldu: Bay Brown %23, Bay Smith %77. İkisi de bir normla karşılaştırmadan doğar, ama normlar farklıdır. Duyguları, iki adamın otostopçular konusunda genelde ne yaptığına göre belirlenir: otostopçu almak Bay Brown için anormaldir, bu yüzden daha yoğun pişmanlık beklenir. Yargılayan bir gözlemci ise ikisini de makul davranışın genel normlarıyla kıyaslar ve sürekli makul olmayan riskler aldığı için Bay Smith'i suçlar. Bay Smith'in bunu hak ettiğini, Bay Brown'ın şanssız olduğunu söylemeye meyilliyiz; ama bu sefere özgü olarak karakterine aykırı davranan Bay Brown kendini daha çok tekmeleyecektir.",
+   "noktalar": [
+    "Pişmanlık: %88 Bay Brown, %12 Bay Smith",
+    "Eleştiri: %23 Bay Brown, %77 Bay Smith",
+    "Pişmanlık kişinin kendi alışkanlığına göre ölçülür",
+    "Suçlama toplumun makul davranış normuna göre ölçülür"
+   ]
+  },
+  {
+   "baslik": "Paul ve George: eylem, eylemsizlik ve varsayılan seçenek (default)",
+   "metin": "Paul, A şirketinin hissesine sahip; geçen yıl B şirketine geçmeyi düşündü ama vazgeçti. Şimdi B'ye geçseydi 1.200 dolar daha iyi durumda olacağını öğreniyor. George ise B şirketinin hissesine sahipti; geçen yıl A'ya geçti ve şimdi B'de kalsaydı 1.200 dolar daha iyi durumda olacağını öğreniyor. Kim daha çok pişmanlık duyar? Sonuç net: %8 Paul, %92 George. İkisinin durumu nesnel olarak aynıdır: ikisi de şimdi A'ya sahip ve B'ye sahip olsalar aynı tutarda daha iyi durumda olacaklardı; tek fark George'un oraya eylemle, Paul'ün eylemsizlikle varmasıdır. İnsanlar eylemle doğan bir sonuca, eylemsizlikle doğan aynı sonuca göre daha güçlü duygusal tepki (pişmanlık dâhil) bekler; kumar oynayıp kazanmanın, oynamayıp aynı parayı almaktan daha mutlu edeceği düşünülür. Asimetri kayıplarda en az bu kadar güçlüdür ve suçlama için de geçerlidir. Asıl ayrım yapmak ile yapmamak değil, varsayılan seçenek ile varsayılandan sapan eylemdir: hisse sahibiyken varsayılan satmamaktır, ama sabah iş arkadaşınızla karşılaştığınızda varsayılan selam vermektir. Hisseyi satmak da iş arkadaşına selam vermemek de varsayılandan sapmadır ve pişmanlığın ya da suçlamanın doğal adaylarıdır.",
+   "noktalar": [
+    "Paul (eylemsiz) %8, George (eylemde bulunan) %92",
+    "Nesnel durum aynı: ikisi de 1.200 $ geride",
+    "Eylemle gelen sonuca daha güçlü tepki beklenir",
+    "Asıl ayrım: varsayılandan sapmak",
+    "Hisse için varsayılan satmamak; iş arkadaşı için varsayılan selam vermek"
+   ]
+  },
+  {
+   "baslik": "Blackjack, antrenör ve geleneksel seçimlere kayış",
+   "metin": "Varsayılanın gücünü gösteren bir deneyde katılımcılar bilgisayarda blackjack oynadı. Bazılarına “Kart çekmek ister misin (hit)?”, diğerlerine “Durmak ister misin (stand)?” diye soruldu. Hangi soru sorulursa sorulsun, sonuç kötü olduğunda “evet” demek “hayır” demekten çok daha fazla pişmanlıkla ilişkiliydi; soru varsayılan bir cevap önerir: “Bunu yapmak için güçlü bir isteğim yok.” Pişmanlığı doğuran varsayılandan sapmaktır. Eylemin varsayılan olduğu bir durum da son maçı ağır yenilgiyle kaybeden takımın antrenörüdür: kadro ya da strateji değiştirmesi beklenir, değiştirmezse suçlama ve pişmanlık gelir. Pişmanlık riskindeki asimetri geleneksel ve riskten kaçınan seçimleri kayırır. Seçimlerinin pişmanlık doğurabileceği hatırlatılan tüketiciler markalı ürünleri jeneriklere daha çok tercih eder. Fon yöneticileri yıl sonu yaklaşınca portföylerini alışılmadık ve şüpheli hisselerden temizler. Ağır hasta bir hastası olan doktor için standart tedavi ile kanıtları kesin olmasa da hastanın şansını artırabilecek alışılmadık bir tedavi arasındaki seçimde, alışılmadık tedavi ciddi pişmanlık, suçlama ve belki dava riski taşır; iyi sonuç cesur doktorun itibarına katkı yapsa da, başarı başarısızlıktan daha normal bir sonuç olduğu için olası fayda olası maliyetten küçüktür.",
+   "noktalar": [
+    "Blackjack: hangi soru sorulursa “evet” kötü sonuçta daha çok pişmanlık yaratır",
+    "Kötü yenilen takımın antrenörü için varsayılan değişiklik yapmaktır",
+    "Pişmanlık hatırlatılan tüketici markalı ürüne kayar",
+    "Fon yöneticileri yıl sonunda portföyü temizler",
+    "Doktor: alışılmadık tedavide pişmanlık/dava riski büyük"
+   ]
+  },
+  {
+   "baslik": "Sorumluluk ve tabu takas (taboo tradeoff)",
+   "metin": "Kayıplar, kumarlar arası seçimde, bağış etkisinde ve fiyat değişimlerine tepkide kazançların yaklaşık iki katı tartılır; ama bazı durumlarda katsayı çok daha yüksektir, özellikle sağlık gibi paradan önemli alanlarda. Önemli bir varlığınızı “satmaya” isteksizliğiniz, bu sizi korkunç bir sonuçtan sorumlu kılabilecekse dramatik biçimde artar. Thaler'in örneği: hızlı ve acısız ölüme yol açan bir hastalığa maruz kaldınız, hastalığa yakalanmış olma olasılığınız 1/1.000 ve belirtiler çıkmadan etkili olan bir aşı var; en fazla ne ödersiniz? Çoğu insan anlamlı ama sınırlı bir tutar öder. Değişik versiyon: bu hastalık için araştırmaya gönüllü aranıyor, 1/1.000 olasılıkla hastalığa maruz kalacaksınız (aşı alamayacaksınız); gönüllü olmak için en az ne istersiniz? Gönüllülerin istediği ücret aşı için ödenecek tutardan çok yüksektir; Thaler tipik oranı gayriresmî olarak yaklaşık 50:1 bildirmiştir. Sebepleri: sağlığınızı satmanız meşru bir işlem sayılmaz ve en önemlisi kötü sonuçtan siz sorumlu olursunuz; varsayılanda kalıp hiçbir şey yapmayabilecekken bunu seçmiş olmanın karşı-olgusu hayatınız boyunca peşinizi bırakmaz. Ebeveynlere, şişe başına soluma ve çocuk zehirlenmesi riski 10.000'de 15 olan bir böcek ilacı yerine riski 10.000'de 16 olan daha ucuz bir ürün sorulduğunda, üçte ikiden fazlası hiçbir fiyata almayacağını söyledi; kabul edilebilir bir indirim bulan azınlık ise çok daha büyük bir güvenlik artışı için ödemeye razı olduğu tutardan belirgin biçimde fazlasını istedi.",
+   "noktalar": [
+    "Kayıp katsayısı ~2, sağlık gibi alanlarda çok daha yüksek",
+    "1/1.000 risk: aşıya ödenecek vs. gönüllülük için istenecek ≈ 1:50",
+    "Yüksek satış fiyatının nedenleri: meşru olmayan işlem ve sorumluluk",
+    "Böcek ilacı 15 → 16 / 10.000: üçte ikiden fazlası hiçbir fiyata almaz",
+    "Tabu takas: çocuğun güvenliğini parayla takas etmeye tiksinti"
+   ]
+  },
+  {
+   "baslik": "Güvenlik bütçesi ve ihtiyat ilkesi (precautionary principle)",
+   "metin": "Çocuğu için en küçük risk artışını parayla takas etmeye yanaşmayan ebeveyni herkes anlar; ama Kahneman bu tutumun tutarsız olduğunu ve korumak istediğimiz kişilerin güvenliğine zarar verebileceğini söyler. En sevgi dolu ebeveynin bile çocuğunu korumak için sınırlı zamanı ve parası vardır (“çocuğumu güvende tutma” hesabının bütçesi sınırlıdır) ve bu kaynakları en iyi biçimde kullanmak makuldür. Böcek ilacında küçük bir risk artışını kabul ederek tasarruf edilen para, daha güvenli bir oto koltuğu ya da priz kapakları gibi başka tehlikeleri azaltmaya harcanabilirdi. Yazara göre bu direnç, çocuğun güvenliğini optimize etme isteğinden çok bencil bir pişmanlık korkusundan kaynaklanabilir. Risk artışını başka bir fayda için takas etmeye duyulan yoğun isteksizlik risk yasalarında ve düzenlemelerinde de büyük ölçekte görülür; özellikle Avrupa'da zarar verebilecek her eylemi yasaklayan ihtiyat ilkesi yaygın kabul görür ve güvenliği kanıtlama yükünü tamamen eylemi yapana yükler. Hukukçu Cass Sunstein ihtiyat ilkesinin pahalı olduğunu, katı yorumlandığında felç edici olabileceğini söyler ve bu testi geçemeyecek yeniliklerden bir liste verir: uçaklar, klima, antibiyotikler, otomobiller, klor, kızamık aşısı, açık kalp ameliyatı, radyo, soğutma, çiçek aşısı ve röntgen. İlkenin güçlü versiyonu savunulamaz; ama güçlenmiş kayıptan kaçınma, Sistem 1'den gelen güçlü ve yaygın bir ahlaki sezgiye gömülüdür ve verimli risk yönetimi ile bu ahlaki tutum arasındaki ikilemin basit bir çözümü yoktur.",
+   "noktalar": [
+    "“Çocuğumu güvende tutma” hesabının bütçesi sınırlıdır",
+    "Tasarrufla daha güvenli oto koltuğu, priz kapağı alınabilir",
+    "Direnç bencil bir pişmanlık korkusundan gelebilir",
+    "İhtiyat ilkesi: kanıt yükü tamamen eylemi yapanda",
+    "Sunstein: uçak, antibiyotik, aşılar, röntgen bu testi geçemezdi"
+   ]
+  },
+  {
+   "baslik": "Pişmanlıkla yaşamak: önlemler ve psikolojik bağışıklık sistemi",
+   "metin": "Günümüzün büyük kısmını kendimize vereceğimiz duygusal acıları öngörmeye ve onlardan kaçınmaya harcarız. Econ'larda olmayan bu soyut sonuçlar insanlara pahalıya mal olur: bireylerin servetine, politikaların sağlamlığına ve toplumun refahına zarar veren eylemlere yol açar. Ama pişmanlık ve ahlaki sorumluluk duyguları gerçektir; Econ'larda olmamaları ilgisiz olabilir. Kahneman'a göre pişmanlığa yatkınlık, bayılma nöbetlerine yatkınlık gibi uyum sağlanması gereken bir yaşam gerçeğidir; yeterince zengin ve özünde temkinli bir yatırımcıysanız, serveti en üst düzeye çıkarmasa bile beklenen pişmanlığı en aza indiren bir portföyün lüksünü karşılayabilirsiniz. Pişmanlığa karşı aşı yerine geçecek önlemler de alabilirsiniz; en yararlısı pişmanlık beklentisini açıkça konuşmaktır: işler kötü gittiğinde karar öncesinde pişmanlık ihtimalini dikkatle düşündüğünüzü hatırlarsanız daha az pişmanlık yaşarsınız. Pişmanlık ve geri görüş yanlılığı birlikte gelir; geri görüşü engelleyecek her şey yararlıdır. Yazarın kişisel politikası, uzun vadeli sonuçları olan kararlarda ya çok titiz ya da tamamen rahat davranmaktır; geri görüş en çok, sonradan “neredeyse daha iyisini seçiyordum” diyecek kadar az düşündüğünüzde acıtır. Daniel Gilbert ve arkadaşları, insanların kullanacakları psikolojik savunmaların etkisini (“psikolojik bağışıklık sistemi”) küçümsedikleri için genellikle yaşayacaklarından fazla pişmanlık beklediklerini öne sürer; önerileri pişmanlığa çok ağırlık vermemektir, çünkü yaşasanız bile şimdi düşündüğünüzden az acıtacaktır.",
+   "noktalar": [
+    "Pişmanlık gerçek bir duygu; ama servete ve politikaya pahalıya mal olur",
+    "Zengin ve temkinli yatırımcı pişmanlığı en aza indiren portföyü seçebilir",
+    "En yararlı önlem: pişmanlık ihtimalini kararda açıkça düşünmek",
+    "Kural: ya çok titiz ya tamamen rahat karar ver",
+    "Gilbert: psikolojik bağışıklık sistemi pişmanlığı beklenenden az acıtır"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir şeye zaten para ödediğiniz için devam etmek üzereyken sorun: “Bunu bedava almış olsaydım yine yapar mıydım?”",
+  "Hisse satmanız gerektiğinde alış fiyatına göre “kazanan/kaybeden” etiketine değil, hangisinin gelecekte daha kötü performans beklediğine ve vergi etkisine bakın.",
+  "Zarardaki pozisyonu sırf hesabı eksiyle kapatmamak için tuttuğunuzu fark ederseniz, bunun elden çıkarma etkisi olduğunu adıyla söyleyin.",
+  "Bir projeye ek kaynak isterken “şimdiye kadar harcadığımız” cümlesini masadan kaldırın; yalnızca bundan sonraki maliyet ve getiriyi karşılaştırın.",
+  "Projenin sahibi olan yöneticinin zararı kesmek için kişisel teşviki zayıftır; kritik iptal kararlarında eski hesapları taşımayan birine de danışın.",
+  "Kötü bir iş, ilişki veya araştırma projesinde “bu kadar emek verdim” düşüncesini batık maliyet olarak tanıyın.",
+  "Kararın varsayılandan sapma mı yoksa varsayılanda kalma mı olduğunu fark edin; pişmanlık korkusu sizi varsayılana iter, bu her zaman doğru değildir.",
+  "Markalı ve geleneksel seçeneğe yalnızca “pişman olmayayım” diye yöneliyorsanız, bunun bir maliyeti olabileceğini düşünün.",
+  "Güvenlik harcamalarını tek bir kalemde “her fiyata” diye değil, sınırlı bir bütçenin en iyi kullanımı olarak düşünün (oto koltuğu, priz kapağı örneği).",
+  "Önemli bir karardan önce olası pişmanlığı açıkça yazın; işler kötü giderse bunu düşündüğünüzü hatırlamak pişmanlığı azaltır.",
+  "Uzun vadeli sonuçları olan kararlarda yarım yamalak düşünmeyin: ya çok titiz olun ya da bilerek rahat davranın.",
+  "Gelecekteki pişmanlığınızı büyük ihtimalle abarttığınızı hatırlayın; psikolojik bağışıklık sisteminiz düşündüğünüzden güçlüdür.",
+  "Nakit ve kredi kartı harcamalarını ayrı hesaplar gibi görmeyin; kitaptaki cümleyle: para paradır.",
+  "Sevdiğiniz tek bir yemeği pişman olmamak için hep sipariş etmek de pişmanlıktan kaçınmanın gündelik bir biçimidir; arada denemeye izin verin."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Üç ay önce 12.000 TL'ye bir konferans bileti aldınız. Konferans günü önemli bir müşteri, aynı gün için size çok daha değerli bir toplantı teklif ediyor.",
+   "soru": "Kitaba göre doğru düşünme biçimi hangisidir?",
+   "secenekler": [
+    "12.000 TL boşa gitmesin diye konferansa gitmek",
+    "Bileti bedava almış olsaydım ne yapardım diye sormak",
+    "Bilete ödenen parayı müşteriden geri istemek",
+    "Konferansı yarıda bırakıp toplantıya yetişmeye çalışmak"
+   ],
+   "aciklama": "Bilet bedeli batık maliyettir. Kahneman'ın önerdiği karşı-olgusal soru, bileti bedava almış olsaydınız da gidip gitmeyeceğinizdir."
+  },
+  {
+   "durum": "Portföyünüzde biri %30 kârda, diğeri %30 zararda iki hisse var. Ev peşinatı için birini satmanız gerekiyor; iki hissenin geleceği hakkında özel bir beklentiniz yok ve zarar vergiden düşülebiliyor.",
+   "soru": "Kitaba göre servetini önemseyen bir yatırımcı ne yapar?",
+   "secenekler": [
+    "Kârdakini satıp başarıyı sicile yazar",
+    "İkisinden yarı yarıya satarak dengeler",
+    "Zarardakini satıp kârdakini tutar",
+    "Hangisinin satılacağının bir önemi olmadığını düşünür"
+   ],
+   "aciklama": "Vergi avantajı ve kısa vadeli momentum nedeniyle kaybedeni satmak daha kârlıdır; kitaptaki örnekte vergi sonrası ek getiri %3,4'tür."
+  },
+  {
+   "durum": "Bir fabrikaya 50 milyon dolar yatırılmış, proje gecikmede ve getiri beklentisi düşmüş. Proje direktörü 60 milyon dolar daha istiyor; aynı para daha yüksek getirili yeni bir projeye de yatırılabilir.",
+   "soru": "Kahneman'a göre direktörün ısrarını en iyi ne açıklar?",
+   "secenekler": [
+    "Yeni projenin riskini doğru biçimde ve yerinde fazla tartması",
+    "Kişisel sicilini korumak için kurum kaynaklarıyla kumar oynaması",
+    "Rasyonel biçimde yalnızca gelecekteki getirilere odaklanıp bakması",
+    "Yönetim kurulunun ondan bu projeyi ne olursa olsun bitirmesini istemesi"
+   ],
+   "aciklama": "Batık maliyet ve vekâlet sorunu: projeyi iptal etmek direktörün siciline leke sürer; kişisel çıkarı, şirketin çıkarından farklıdır."
+  },
+  {
+   "durum": "İki arkadaşınız aynı hisse yüzünden aynı miktarda zarar etti. Biri hisseyi yıllardır elinde tutuyordu ve hiçbir şey yapmadı. Diğeri geçen ay elindeki sağlam hisseyi satıp bu hisseye geçmişti.",
+   "soru": "Kitaba göre hangisinin daha çok pişmanlık duyması beklenir ve neden?",
+   "secenekler": [
+    "Hiçbir şey yapmayan; uyarı işaretlerini görmezden geldi",
+    "İkisi de eşit; nesnel kayıp aynı tutarda",
+    "Hiçbir şey yapmayan; uzun süre bekleyip fırsat kaçırdı",
+    "Geçiş yapan; varsayılandan sapıp eylemde bulundu"
+   ],
+   "aciklama": "Paul–George örneği: %92 eylemde bulunan George'un daha çok pişmanlık duyacağını söyler. Varsayılandan sapan eylem daha kolay geri alınır."
+  },
+  {
+   "durum": "Bir doktor, standart tedavi yerine kanıtları umut verici ama kesin olmayan yeni bir tedaviyi düşünüyor. Meslektaşları “kötü giderse herkes seni suçlar” diyor.",
+   "soru": "Kitaba göre bu baskının arkasındaki mekanizma nedir?",
+   "secenekler": [
+    "Alışılmadık seçim kötü sonuçta kolayca geri alınır; pişmanlık ve suçlama büyür",
+    "Yeni tedavilerin her durumda daha riskli olduğu bilimsel olarak kesin biçimde kanıtlanmıştır",
+    "Standart tedavi kötü sonuç verdiğinde doktorlar her zaman çok daha sert suçlanır",
+    "Hastalar alışılmadık ve deneysel tedavileri genellikle kendileri daha çok talep eder"
+   ],
+   "aciklama": "Pişmanlık asimetrisi geleneksel seçimleri kayırır. Geri bakıldığında normal seçimi hayal etmek kolaydır; başarı daha normal olduğu için cesaretin olası faydası olası maliyetinden küçük görünür."
+  },
+  {
+   "durum": "Bir satış görevlisi size en pahalı bebek oto koltuğunu gösterip “en güvenlisi bu” diyor. Daha ucuz modeli almaya bir türlü kendinizi ikna edemiyorsunuz.",
+   "soru": "Kitaptaki konuşma cümlesine göre bu duygu neyin örneğidir?",
+   "secenekler": [
+    "Bağış etkisi",
+    "Elden çıkarma etkisi",
+    "Tabu takas",
+    "Planlama yanılgısı"
+   ],
+   "aciklama": "“Ucuz modeli almaya kendimi ikna edemedim; bir tabu takas gibi geldi.” Çocuğun güvenliğini parayla takas etmeye duyulan tiksinti."
+  },
+  {
+   "durum": "Bir arkadaşınız uzun vadeli bir emeklilik planı seçiyor. Yarım saat bakıp “herhalde bu iyidir” diyor ama sonra iki seçeneği daha kısaca okuyup yine ilkine dönüyor.",
+   "soru": "Kahneman'ın kişisel geri görüş politikasına göre bu yaklaşımın riski nedir?",
+   "secenekler": [
+    "Çok titiz davrandığı için uzun süre karar felcine girmesi",
+    "Biraz düşündüğü için sonradan “neredeyse daha iyisini seçiyordum” demesi",
+    "Rahat davrandığı için ileride pişmanlığın tamamen ortadan kalkması ve hiç sorun yaşamaması",
+    "Fazla seçenek okuduğu için kayıptan kaçınma eğiliminin belirgin biçimde artması"
+   ],
+   "aciklama": "Yazar uzun vadeli kararlarda ya çok titiz ya tamamen rahat davranır; geri görüş en çok, “neredeyse daha iyisini seçiyordum” diyecek kadar biraz düşündüğünüzde acıtır."
+  },
+  {
+   "durum": "Her cuma aynı restorana gidip aynı yemeği sipariş ediyorsunuz. Arkadaşınız menüdeki yeni yemeği önerdiğinde “ya beğenmezsem” diye reddediyorsunuz.",
+   "soru": "Kitaba göre bu davranışın adı nedir?",
+   "secenekler": [
+    "Batık maliyet yanılgısı",
+    "Denominator neglect",
+    "Elden çıkarma etkisi",
+    "Pişmanlıktan kaçınma"
+   ],
+   "aciklama": "Kitaptaki konuşma cümlesi: “O restoranda harika bir yemek keşfettik ve pişman olmamak için başka hiçbir şey denemiyoruz.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre çok yoksullar dışında para aramanın ana motivasyonu çoğu zaman nedir?",
+   "secenekler": [
+    "Temel ihtiyaçlar ve hayatta kalma",
+    "Öz saygı ve başarı ölçeğinde puan",
+    "Vergi avantajı ve servet koruma",
+    "Riskten korunma ve güvence isteği"
+   ],
+   "aciklama": "Milyarder için de deneydeki katılımcı için de para, öz saygı ve başarı ölçeğinde bir puandır."
+  },
+  {
+   "soru": "Aynı anda birikim hesabına para koyup kredi kartı borcu taşımak kitapta neyin örneğidir?",
+   "secenekler": [
+    "Batık maliyet yanılgısının bir türü",
+    "Elden çıkarma etkisinin bir türü",
+    "Öz denetim için para ödemenin",
+    "Geniş çerçeve kullanmanın bir sonucu"
+   ],
+   "aciklama": "Zihinsel hesapları öz denetim için kullanırız ve bazen bunun bedelini öderiz."
+  },
+  {
+   "soru": "Golfçülerin bogey'den kaçınırken daha başarılı olması zihinsel muhasebe açısından neyi gösterir?",
+   "secenekler": [
+    "Her delik için ayrı bir hesap tuttuklarını",
+    "Yalnızca toplam turnuva skoruna odaklandıklarını",
+    "Kazanç alanında bilerek daha çok risk aradıklarını",
+    "Varsayılan seçeneğe bağlı kaldıklarını"
+   ],
+   "aciklama": "En iyi golfçüler yalnızca genel başarı için değil, her delik için ayrı hesap tutar."
+  },
+  {
+   "soru": "Kar fırtınası örneğinde maça gitmek için yola çıkma ihtimali hangi taraftarda daha yüksektir?",
+   "secenekler": [
+    "Bileti bedava alan",
+    "Maça daha yakın oturan",
+    "Bileti parayla alan",
+    "İkisi de eşit ihtimalle"
+   ],
+   "aciklama": "Parasını ödeyen için maçı kaçırmak zihinsel hesabı daha negatif kapatır."
+  },
+  {
+   "soru": "Elden çıkarma etkisi (disposition effect) neyi anlatır?",
+   "secenekler": [
+    "Kaybedenleri satmaya güçlü tercih",
+    "Kazananları satmaya güçlü tercih",
+    "Hisseleri hiç satmama eğilimi",
+    "Yıl sonunda bütün hisseleri satmak"
+   ],
+   "aciklama": "Finans araştırmaları kazananları satma yönünde muazzam bir tercih belgelemiştir."
+  },
+  {
+   "soru": "Örnekte Blueberry Tiles ve Tiffany Motors'un durumu neydi?",
+   "secenekler": [
+    "Blueberry +5.000 $, Tiffany −5.000 $",
+    "Blueberry −5.000 $, Tiffany +5.000 $",
+    "İkisi de aynı oranda, yani +5.000 $ kârda",
+    "Blueberry +3.400 $, Tiffany −3.400 $"
+   ],
+   "aciklama": "Blueberry Tiles kazanandı (+5.000 $), eşit yatırım yapılan Tiffany Motors kaybedendi (−5.000 $)."
+  },
+  {
+   "soru": "Kitaba göre Amerikalı yatırımcılar kaybeden hisseleri en çok hangi ayda satar?",
+   "secenekler": [
+    "Ocak",
+    "Nisan",
+    "Haziran",
+    "Aralık"
+   ],
+   "aciklama": "Vergiler akıllarındayken aralıkta daha çok kaybeden satarlar; diğer 11 ay zihinsel muhasebe baskındır."
+  },
+  {
+   "soru": "Blueberry yerine Tiffany'yi satmanın beklenen vergi sonrası ek getirisi ertesi yıl için ne kadardır?",
+   "secenekler": [
+    "%1,25",
+    "%3,4",
+    "%5,05",
+    "%12,5"
+   ],
+   "aciklama": "Vergi etkisi ve momentum birleşince net ek getiri %3,4'tür."
+  },
+  {
+   "soru": "Kitaba göre Amos'un finans danışmanıyla konuşmasındaki hatası neydi?",
+   "secenekler": [
+    "Alış fiyatını tamamen ilgisiz sayması",
+    "Danışmana tam portföy listesini hiç vermemesi",
+    "Kazanan hisseleri hemen satmayı önermesi",
+    "Vergi avantajının etkisini fazlasıyla abartması"
+   ],
+   "aciklama": "Alış fiyatı Econ'lar için bile önemlidir (ör. vergi açısından); hata, zihinsel hesabın durumunu karar ölçütü yapmaktır."
+  },
+  {
+   "soru": "50 milyon dolarlık proje örneği dörtlü örüntünün hangi hücresindedir?",
+   "secenekler": [
+    "Sol üst: kesin kazanç ile avantajlı kumar arası",
+    "Sol alt: düşük olasılıklı büyük kazanç",
+    "Sağ alt: düşük olasılıklı büyük kayıp",
+    "Sağ üst: kesin kayıp vs. elverişsiz kumar"
+   ],
+   "aciklama": "Kesin kayıp ile elverişsiz bir kumar arasında seçim yapılır ve kumar çoğu zaman akılsızca tercih edilir."
+  },
+  {
+   "soru": "Yönetim kurulları batık maliyetlere takılan CEO'yu değiştirdiğinde neye güvenirler?",
+   "secenekler": [
+    "Yeni CEO'nun mutlaka daha yetkin olmasına",
+    "Yeni CEO'nun eski zihinsel hesapları taşımamasına",
+    "Yeni CEO'nun daha çok risk sevmesine",
+    "Yeni CEO'nun projeyi zaten bitirmeyi vaat etmesine"
+   ],
+   "aciklama": "Kurul yeni CEO'nun daha yetkin olduğuna inanmayabilir; ama aynı zihinsel hesapları taşımadığı için batık maliyeti görmezden gelebileceğini bilir."
+  },
+  {
+   "soru": "Batık maliyet yanılgısının aşılabileceğine dair kitapta verilen kanıt nedir?",
+   "secenekler": [
+    "Yaşlıların başarısız projelerden genelde daha kolay vazgeçmesi",
+    "Ekonomi ve işletme lisansüstü öğrencilerinin daha kolay vazgeçmesi",
+    "Bilim insanlarının umutsuz projeleri çoğu zaman erken bırakması",
+    "Kadın yöneticilerin bu yanılgıya ölçülebilir biçimde daha az düşmesi"
+   ],
+   "aciklama": "Yanılgı bu derslerde hata olarak öğretiliyor ve bu öğrenciler başarısız projeden vazgeçmeye daha istekli."
+  },
+  {
+   "soru": "Kitaba göre en yoğun pişmanlık ne zaman yaşanır?",
+   "secenekler": [
+    "Kaybedilen para miktarı en büyük olduğunda",
+    "Başkaları sizi herkesin önünde en sert eleştirdiğinde",
+    "Farklı davrandığınızı en kolay hayal ettiğinizde",
+    "Sonuç en uzun süre belirsiz kalıp sizi beklettiğinde"
+   ],
+   "aciklama": "Pişmanlık karşı-olgusal bir duygudur; alternatif ne kadar kolay hayal edilirse o kadar yoğundur."
+  },
+  {
+   "soru": "Uçak kazası sonrası “uçakta olmaması gereken” yolcu hikâyelerinin ortak özelliği nedir?",
+   "secenekler": [
+    "Olağandışı olaylar içermeleri",
+    "Hepsinin iş seyahati olması",
+    "Yolcuların uçmaktan korkması",
+    "Kazanın tahmin edilebilir olması"
+   ],
+   "aciklama": "Olağandışı olaylar hayalde normal olaylardan daha kolay geri alınır."
+  },
+  {
+   "soru": "Otostopçu senaryosunda pişmanlık ve eleştiri yanıtları nasıl dağıldı?",
+   "secenekler": [
+    "Pişmanlık: Smith %88; eleştiri: Brown %77",
+    "Pişmanlık: Brown %88; eleştiri: Smith %77",
+    "Pişmanlık: Brown %77; eleştiri: Smith %88",
+    "Pişmanlık: Brown %50,5; eleştiri: Smith %50,5"
+   ],
+   "aciklama": "Pişmanlık: Brown %88 / Smith %12. Eleştiri: Brown %23 / Smith %77."
+  },
+  {
+   "soru": "Pişmanlık ile suçlama arasındaki temel fark nedir?",
+   "secenekler": [
+    "Pişmanlık sadece kayıplarda, suçlama ise yalnızca kazançlarda ortaya çıkar",
+    "Suçlama içsel, pişmanlık ise tamamen dışsal bir değerlendirmedir",
+    "Pişmanlık kişinin alışkanlığına, suçlama genel norma göre ölçülür",
+    "İkisi de aynı normla ölçülür, aralarında yalnızca şiddet farkı vardır"
+   ],
+   "aciklama": "Brown için otostopçu almak anormaldir (pişmanlık); gözlemci ise ikisini makul davranış normuyla kıyaslar ve Smith'i suçlar."
+  },
+  {
+   "soru": "Paul–George örneğinde katılımcıların yüzde kaçı George'un daha çok pişmanlık duyacağını söyledi?",
+   "secenekler": [
+    "%8",
+    "%50",
+    "%77,5",
+    "%92"
+   ],
+   "aciklama": "%92 George (eylemde bulunan), %8 Paul (eylemsiz kalan)."
+  },
+  {
+   "soru": "Kahneman'a göre pişmanlıktaki asıl ayrım hangisidir?",
+   "secenekler": [
+    "Kazanç ile kayıp arasındaki ayrım",
+    "Varsayılan seçenek ile ondan sapan eylem",
+    "Kısa vade ile uzun vade arasındaki ayrım",
+    "Bireysel ile kurumsal karar arasındaki ayrım"
+   ],
+   "aciklama": "Ayrım yapmak/yapmamak değil, varsayılandan sapmaktır: iş arkadaşına selam vermemek de bir sapmadır."
+  },
+  {
+   "soru": "Blackjack deneyinin gösterdiği şey nedir?",
+   "secenekler": [
+    "“Kart çek” demek her koşulda ve her sonuçta daha çok pişmanlık yaratır",
+    "“Dur” demek her koşulda ve her sonuçta daha çok pişmanlık yaratır",
+    "Sorunun biçimi pişmanlığı hiç etkilemez; önemli olan sonuçtur",
+    "Hangi soru sorulursa sorulsun kötü sonuçta “evet” daha çok acıtır"
+   ],
+   "aciklama": "Soru “güçlü bir isteğim yok” varsayılanını önerir; pişmanlığı doğuran varsayılandan sapmaktır."
+  },
+  {
+   "soru": "Seçimlerinin pişmanlık doğurabileceği hatırlatılan tüketiciler ne yapar?",
+   "secenekler": [
+    "Markalı ürünleri jeneriklere daha çok tercih eder",
+    "Jenerik ürünleri markalılara göre daha çok tercih eder",
+    "Pişman olmamak için hiç ürün almaktan vazgeçer",
+    "Raftaki en ucuz seçeneğe ve indirimlere yönelir"
+   ],
+   "aciklama": "Pişmanlık asimetrisi geleneksel seçimleri kayırır: markalı ürünler jeneriklere tercih edilir."
+  },
+  {
+   "soru": "Thaler'in hastalık örneğinde gönüllülük için istenen ücret ile aşıya ödenecek tutar arasındaki tipik oran kaçtır?",
+   "secenekler": [
+    "Yaklaşık 2:1",
+    "Yaklaşık 10:1",
+    "Yaklaşık 50:1",
+    "Yaklaşık 1.000:1"
+   ],
+   "aciklama": "Thaler gayriresmî olarak tipik oranı yaklaşık 50:1 bildirmiştir."
+  },
+  {
+   "soru": "Böcek ilacı anketinde risk 10.000 şişede kaçtan kaça çıkıyordu?",
+   "secenekler": [
+    "1'den 2'ye",
+    "15'ten 16'ya",
+    "10'dan 15'e",
+    "16'dan 20,5'e"
+   ],
+   "aciklama": "Risk 10.000 şişede 15'ten 16'ya çıkıyordu; ebeveynlerin üçte ikiden fazlası hiçbir fiyata almayacağını söyledi."
+  },
+  {
+   "soru": "Kahneman ebeveynlerin tabu takas tutumunu neden sorunlu bulur?",
+   "secenekler": [
+    "Çünkü çocuk güvenliği aslında önemsiz ve ikincil bir konudur",
+    "Çünkü böcek ilaçları aslında tamamen zararsız ürünlerdir",
+    "Çünkü güvenlik bütçesi sınırlı, kaynak başka risklere gidebilir",
+    "Çünkü ucuz ürünler pahalı olanlardan her zaman daha güvenlidir"
+   ],
+   "aciklama": "Tasarruf edilen para daha güvenli bir oto koltuğu ya da priz kapakları için kullanılabilir; direnç bencil pişmanlık korkusundan gelebilir."
+  },
+  {
+   "soru": "Cass Sunstein'ın listesine göre katı ihtiyat ilkesini geçemeyecek yeniliklerden biri hangisidir?",
+   "secenekler": [
+    "İnternet",
+    "Röntgen",
+    "Nükleer santral",
+    "Akıllı telefon"
+   ],
+   "aciklama": "Listede uçaklar, klima, antibiyotikler, otomobiller, klor, kızamık aşısı, açık kalp ameliyatı, radyo, soğutma, çiçek aşısı ve röntgen var."
+  },
+  {
+   "soru": "Daniel Gilbert ve arkadaşlarına göre insanlar neden yaşayacaklarından fazla pişmanlık bekler?",
+   "secenekler": [
+    "Psikolojik savunmalarının etkisini küçümsedikleri için",
+    "Pişmanlığı daha önce hiç gerçekten deneyimlemedikleri için",
+    "Kayıpları kazançlardan sistematik olarak az tarttıkları için",
+    "Varsayılan seçenekleri sevmedikleri ve hep sapmak istedikleri için"
+   ],
+   "aciklama": "“Psikolojik bağışıklık sistemi”nin gücünü küçümseriz; öneri pişmanlığa çok ağırlık vermemektir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Para = skor",
+   "arka": "Çok yoksullar dışında para çoğu zaman öz saygı ve başarı puanıdır; ödül ve cezalar kafamızdadır."
+  },
+  {
+   "on": "Skor tutmanın üç sonucu",
+   "arka": "Başarısızlık kabulü gerektiğinde zararı kesmemek, pişmanlık doğuracak eylemlere karşı önyargı, yapmamak/yapmak arasında keskin ayrım."
+  },
+  {
+   "on": "Zihinsel hesaplar (mental accounts)",
+   "arka": "Harçlık, genel birikim, amaca ayrılmış birikim; öz denetim araçları (bütçe, espresso sınırı). Sınırlı zihin için bir dar çerçeve."
+  },
+  {
+   "on": "Öz denetim için para ödemek",
+   "arka": "Aynı anda birikim hesabına para koyup kredi kartı borcu taşımak."
+  },
+  {
+   "on": "Golfçüler ve hesaplar",
+   "arka": "Bogey'den kaçınırken birdie peşindeyken olduğundan daha iyi vururlar; her delik için ayrı hesap tutarlar."
+  },
+  {
+   "on": "Kar fırtınası ve bilet",
+   "arka": "40 mil uzaktaki maç; bileti parayla alan fırtınaya daha çok çıkar. Sistem 2 sorusu: “Bedava olsaydı gider miydim?”"
+  },
+  {
+   "on": "Batık maliyet (sunk cost)",
+   "arka": "Geri alınamayan, geçmişte harcanmış maliyet; rasyonel kararda yok sayılmalı."
+  },
+  {
+   "on": "Elden çıkarma etkisi (disposition effect)",
+   "arka": "Kazananları satma, kaybedenleri tutma eğilimi; her hisse için ayrı hesap açan dar çerçeve."
+  },
+  {
+   "on": "Blueberry Tiles / Tiffany Motors",
+   "arka": "Kızının düğünü için satış: Blueberry +5.000 $, Tiffany −5.000 $. Doğru seçim: Tiffany'yi satmak (vergi sonrası %3,4 ek getiri)."
+  },
+  {
+   "on": "Aralık etkisi",
+   "arka": "ABD'li yatırımcılar vergi avantajı için kaybedenleri en çok aralıkta satar; diğer 11 ay zihinsel muhasebe baskın."
+  },
+  {
+   "on": "Batık maliyet yanılgısı",
+   "arka": "Daha iyi seçenekler varken kaybettiren hesaba ek kaynak yatırmak; ör. 50 milyon $ harcanmış projeye 60 milyon $ daha."
+  },
+  {
+   "on": "Vekâlet sorunu (agency problem)",
+   "arka": "Projenin sahibi yöneticinin kişisel çıkarı (sicil) ile şirketin çıkarı ayrışır; kurullar CEO'yu değiştirir."
+  },
+  {
+   "on": "Pişmanlığın tarifi (Hollandalı psikologlar)",
+   "arka": "Daha iyi bilmen gerektiği hissi, içinin çökmesi, kendini tekmeleme, hatayı düzeltme ve ikinci şans isteği."
+  },
+  {
+   "on": "Karşı-olgusal duygu",
+   "arka": "Gerçekliğe alternatiflerin kolay hayal edilmesiyle tetiklenen duygu; pişmanlık ve dokunaklılık (poignancy) bunlardandır."
+  },
+  {
+   "on": "Brown ve Smith",
+   "arka": "Pişmanlık: Brown %88 / Smith %12. Eleştiri: Brown %23 / Smith %77."
+  },
+  {
+   "on": "Paul ve George",
+   "arka": "Aynı nesnel durum (1.200 $ geride); pişmanlık: Paul %8, George %92. Eylemle gelen sonuç daha çok acıtır."
+  },
+  {
+   "on": "Varsayılan seçenek (default)",
+   "arka": "Pişmanlığın kaynağı varsayılandan sapmaktır: hisse için varsayılan satmamak, iş arkadaşı için selam vermek."
+  },
+  {
+   "on": "Blackjack deneyi",
+   "arka": "“Kart çekmek ister misin?” ya da “Durmak ister misin?” — hangisi sorulursa “evet” kötü sonuçta daha çok pişmanlık yaratır."
+  },
+  {
+   "on": "Pişmanlık asimetrisinin sonuçları",
+   "arka": "Markalı ürüne kayış, fon yöneticilerinin yıl sonu temizliği, doktorların standart tedaviyi seçmesi."
+  },
+  {
+   "on": "Aşı ve gönüllülük (1/1.000)",
+   "arka": "Riski satmak için istenen ücret, riskten kurtulmak için ödenecek tutarın yaklaşık 50 katı (Thaler)."
+  },
+  {
+   "on": "Tabu takas (taboo tradeoff)",
+   "arka": "Böcek ilacı riski 10.000'de 15 → 16: ebeveynlerin üçte ikiden fazlası hiçbir fiyata almaz."
+  },
+  {
+   "on": "Güvenlik bütçesi",
+   "arka": "“Çocuğumu güvende tutma” hesabı sınırlıdır; tasarruf daha güvenli oto koltuğu veya priz kapağına gidebilir."
+  },
+  {
+   "on": "İhtiyat ilkesi (precautionary principle)",
+   "arka": "Zarar verebilecek her eylemi yasaklar, kanıt yükünü eylemi yapana yükler; Sunstein'a göre pahalı ve katı hâli felç edici."
+  },
+  {
+   "on": "Kahneman'ın geri görüş politikası",
+   "arka": "Uzun vadeli kararlarda ya çok titiz ya tamamen rahat ol; yarım düşünmek “neredeyse daha iyisini seçiyordum” pişmanlığı doğurur."
+  },
+  {
+   "on": "Psikolojik bağışıklık sistemi (Gilbert)",
+   "arka": "İnsanlar psikolojik savunmalarını küçümsediği için gelecekteki pişmanlığı abartır."
+  },
+  {
+   "on": "Speaking of: nakit ve kredi",
+   "arka": "“Nakit ve kredi kartı alışverişleri için ayrı zihinsel hesapları var. Ona sürekli paranın para olduğunu hatırlatıyorum.”"
+  },
+  {
+   "on": "Speaking of: hisse",
+   "arka": "“O hisseyi sadece zihinsel hesabımızı zararla kapatmamak için tutuyoruz. Bu elden çıkarma etkisi.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

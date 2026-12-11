@@ -1,0 +1,553 @@
+{
+ "id": "dk81",
+ "kitap": "kahneman",
+ "bolum": "Part 5 — Two Selves",
+ "baslik": "Chapter 35 — Two Selves",
+ "alt": "The experiencing self and the remembering self do not want the same thing",
+ "ozet": "Kahneman separates two meanings of the word “utility”: the pleasure and pain actually lived (experienced utility) and the desirability revealed in choices (decision utility). The colonoscopy and cold-hand experiments show that memory ignores duration and looks at the worst moment and the final moment. The upshot: our decisions are made by the remembering self, and those decisions do not always make our lived experience as good as it could be.",
+ "dersler": [
+  {
+   "baslik": "Two meanings of utility: experienced utility and decision utility",
+   "metin": "Jeremy Bentham saw mankind as governed by two sovereign masters, pain and pleasure; when he spoke of “utility,” he meant this lived pleasure and pain. Kahneman calls this meaning experienced utility. Over the last hundred years economists have used the same word in a different sense, “wantability,” and the author calls this decision utility. Expected utility theory is entirely about the rules of rationality that govern decision utility; it says nothing at all about pleasure. The two concepts coincide only if people want what they will enjoy and enjoy what they have chosen. The rational-agent assumption quietly takes this coincidence for granted: the agent is supposed to know his present and future tastes and to make decisions that maximize them.",
+   "noktalar": [
+    "Experienced utility: Bentham's pleasure and pain",
+    "Decision utility: the economist's sense of “wantability”",
+    "Expected utility theory says nothing about pleasure",
+    "The rational-agent model assumes the two utilities coincide"
+   ]
+  },
+  {
+   "baslik": "The injection puzzle: from 20 to 18, or from 6 to 4?",
+   "metin": "While working on prospect theory, Kahneman posed this question: someone receives a painful injection every day, always with the same intensity and with no adaptation. Is reducing the planned number of injections from 20 to 18 worth the same as reducing it from 6 to 4? Everyone will pay more for the second reduction, because a one-third reduction looks more impressive than a one-tenth reduction. But if the pain is the same every day, the value of being spared two injections should not depend on how many came before; the difference is absurd. The puzzle introduced two ideas: experienced utility can sometimes be measured as simply as by counting injections, and in some cases experienced utility is the criterion by which a decision should be assessed. In decision theory, the only way a decision can be called wrong is by being inconsistent with other preferences; here, by contrast, the decision is wrong with respect to experience. Kahneman and Tversky did not pursue the topic at the time; the author returned to it years later.",
+   "noktalar": [
+    "Removing two injections of the same pain should be equally valuable in every case",
+    "People pay far more for the 6→4 reduction than for 20→18",
+    "Paying different prices for the same gain in experience is a mistake",
+    "The difference stems from diminishing sensitivity"
+   ]
+  },
+  {
+   "baslik": "The hedonimeter and the “area under the curve”",
+   "metin": "How do we measure how much pain was suffered in a medical procedure, or how much enjoyment came from 20 minutes on a beach? In the nineteenth century the British economist Francis Edgeworth proposed an imaginary “hedonimeter,” analogous to the devices used in weather-recording stations: an instrument that records the level of pleasure or pain a person experiences at each moment. Experienced utility fluctuates over time, like temperature, and can be plotted on a graph. The total amount of pleasure or pain is the area under the curve. Time plays a critical role in this view: if Helen enjoys the beach at the same intensity for 40 minutes instead of 20, her total utility doubles; doubling the number of injections likewise makes the treatment twice as bad.",
+   "noktalar": [
+    "Edgeworth's imaginary instrument: the hedonimeter",
+    "Total experience = area under the curve",
+    "Twice the duration → twice the total pleasure or pain",
+    "The sum of momentary reports is called the “hedonimeter total”"
+   ]
+  },
+  {
+   "baslik": "The colonoscopy study: Patient A and Patient B",
+   "metin": "The study designed by Kahneman and Don Redelmeier, a physician and researcher at the University of Toronto, was carried out in the early 1990s, when anesthetics and amnesic drugs were not yet in wide use for colonoscopies. Every 60 seconds, patients reported their current pain on a scale from 0 (no pain at all) to 10 (intolerable). A total of 154 patients took part; the shortest procedure lasted 4 minutes and the longest 69 minutes. In the sample chart, A's procedure lasts 8 minutes and B's lasts 24 minutes. The question of which patient suffered more is easy: B spent at least as much time as A at every level of pain, and the area under his curve is much larger. The decisive factor is that B's procedure lasted much longer.",
+   "noktalar": [
+    "Redelmeier and Kahneman, early 1990s, 154 patients",
+    "A pain rating from 0 to 10 every 60 seconds",
+    "Patient A: 8 minutes; Patient B: 24 minutes",
+    "By the hedonimeter total, B is clearly worse off"
+   ]
+  },
+  {
+   "baslik": "The peak-end rule and duration neglect",
+   "metin": "When the procedure was over, patients were asked to rate “the total amount of pain” they had experienced; the wording was meant to encourage them to think of the sum of their momentary pain. The patients did nothing of the kind. The statistics revealed two findings. The peak-end rule: the global retrospective rating was well predicted by the average of the pain at the worst moment and the pain at the end. Duration neglect: the duration of the procedure had no effect whatsoever on the ratings of total pain. In the chart, both patients have a worst moment of 8, but the final rating is 7 for A and 1 for B. The peak-end average is therefore 7.5 for A and 4.5 for B. And indeed A remembered the procedure as much worse; his bad luck was that it ended at a bad moment.",
+   "noktalar": [
+    "Overall memory ≈ (worst moment + final moment) / 2",
+    "Duration had no effect on the retrospective rating",
+    "Patient A: (8+7)/2 = 7.5",
+    "Patient B: (8+1)/2 = 4.5 — the better memory"
+   ]
+  },
+  {
+   "baslik": "What should the physician aim for? Two measures, two goals",
+   "metin": "We have two measures that differ systematically: the hedonimeter total computed from momentary reports, and the person's retrospective assessment. The first is duration-weighted: two minutes of pain at level 9 are twice as bad as one minute. The second is insensitive to duration and overweights the peak and the end. If the goal is to reduce the memory of pain, lowering the peak intensity may matter more than shortening the procedure; tapering the pain gradually so that it ends mildly may be better than sudden relief. If the goal is to reduce the pain actually experienced, it may be right to finish the procedure quickly, even if this raises the peak and leaves a bad memory. Kahneman's impression is that most people choose to reduce the memory.",
+   "noktalar": [
+    "The hedonimeter total is duration-weighted",
+    "The retrospective assessment is insensitive to duration",
+    "To improve the memory: lower the peak, end gently",
+    "To reduce the pain experienced: keep the procedure short"
+   ]
+  },
+  {
+   "baslik": "The experiencing self and the remembering self",
+   "metin": "The author sees this dilemma as a conflict of interests between two selves; they are not the same thing as System 1 and System 2. The experiencing self answers the question “Does it hurt now?” and the remembering self answers the question “How was it, on the whole?” Because memories are all we get to keep from our experience of living, the only perspective we can adopt when we think about our lives is that of the remembering self. A member of an audience once told the author that he had listened raptly to a long symphony on a disc that was scratched near the end, producing a shocking sound, and that the bad ending “ruined the whole experience.” But it was not the experience that was ruined, only the memory of it; the 40 minutes of musical pleasure had already been lived and could not be undone.",
+   "noktalar": [
+    "The experiencing self: “Does it hurt now?”",
+    "The remembering self: “How was it, on the whole?”",
+    "The two selves do not correspond to System 1 and System 2",
+    "The scratched symphony: what is ruined is the memory, not the experience"
+   ]
+  },
+  {
+   "baslik": "The tyranny of the remembering self",
+   "metin": "Confusing experience with the memory of it is a compelling cognitive illusion; it is this substitution that makes us believe a past experience can be “ruined.” The experiencing self has no voice. The remembering self is sometimes wrong, but it is the one that keeps score, governs what we learn from living, and makes the decisions. What we learn from the past is to maximize the qualities of our future memories, not necessarily of our future experiences. Kahneman calls this the tyranny of the remembering self.",
+   "noktalar": [
+    "Confusing experience with memory is a substitution",
+    "The experiencing self has no voice",
+    "The remembering self keeps score and makes the decisions",
+    "We maximize memories, not experience"
+   ]
+  },
+  {
+   "baslik": "The cold-hand experiment (cold-pressor)",
+   "metin": "Participants held one hand up to the wrist in painfully cold water while using their free hand to record their momentary pain continuously with arrow keys on a keyboard. In the short episode the hand stayed in water at 14° Celsius for 60 seconds; then the experimenter told the participant to take it out and offered a warm towel. In the long episode the first 60 seconds were identical; then, without saying anything, the experimenter opened a valve, and over 30 seconds the water warmed by roughly 1 degree, bringing a slight decrease in pain. The two episodes were done with different hands, seven minutes apart, with order and hand counterbalanced. Seven minutes later participants were told that one of the two would be repeated exactly in a third trial and were asked which one they would choose. Fully 80% of those who reported that their pain diminished during the final phase chose the long episode; in other words, they volunteered for 30 seconds of needless pain.",
+   "noktalar": [
+    "Short: 60 seconds at 14 °C",
+    "Long: the same 60 seconds + 30 seconds as the water warms by 1 degree",
+    "Participants knew which episode was longer",
+    "80% of those who felt the pain ease chose to repeat the long one"
+   ]
+  },
+  {
+   "baslik": "Not masochism but a mistake: memory governs the choice",
+   "metin": "The people who chose the long episode were not masochists; they simply made a mistake. Had they been asked, “Would you prefer a 90-second immersion or only the first part of it?” they would certainly have chosen the short option. The experimenters did not use these words, and the participants did what came naturally: they chose to repeat the episode that had left the less aversive memory. They knew which episode was longer, but they did not use that knowledge. The choice followed a simple rule of intuitive choice: pick the option you like the most, or dislike the least. Rules of memory determined how much they disliked each option, and that in turn determined their choice. Like the injection puzzle, the experiment exposed the gap between decision utility and experienced utility.",
+   "noktalar": [
+    "The knowledge was there but was not used",
+    "The rule: pick the option you dislike the least",
+    "Memory → degree of dislike → choice",
+    "Decision utility ≠ experienced utility"
+   ]
+  },
+  {
+   "baslik": "Less is more: System 1 represents sets by averages",
+   "metin": "The cold-hand preferences are an instance of the less-is-more effect seen earlier in the book. In Christopher Hsee's study, adding some broken dishes to a 24-piece dinnerware set lowered the set's total value. In the Linda problem, the activist woman was judged more likely to be a “feminist bank teller” than a “bank teller.” All three cases are explained by the same feature of System 1: it represents sets by averages, norms and prototypes, not by sums. Each cold-hand episode is a set of moments, and the remembering self stores it as a typical moment. For an objective observer, what matters is the area under the curve that integrates pain over time, that is, a sum; the memory, by contrast, is a representative moment strongly influenced by the peak and the end.",
+   "noktalar": [
+    "Hsee: adding broken dishes lowers the value of the set",
+    "Linda: adding detail “raises” the probability",
+    "System 1 = averages and prototypes, not sums",
+    "A memory is a representative moment; an experience is a sum"
+   ]
+  },
+  {
+   "baslik": "Evolutionary roots and the clash between biology and rationality",
+   "metin": "In some cases evolution has designed memory to store sums: it is important for a squirrel to “know” the total amount of food it has stored, and the average size of the nuts would be no substitute. But the integral of pleasure or pain over time may be less important biologically. In an experiment in which a light signaled an electric shock to rats, the intensity of fear was determined only by the intensity of the shock, not its duration. Rats that could stimulate the pleasure center of their brains with a lever stimulated themselves until they starved; here too, up to a point, intensity mattered rather than duration. Humans, too, want pain to be brief and pleasure to last, but our memory, a function of System 1, has evolved to represent the peak and the end. According to Kahneman, this is a profound challenge to the cornerstone of the rational-agent model, the idea that people have consistent preferences and know how to maximize them: we cannot fully trust our preferences even when they are based on personal experience from a quarter of an hour earlier.",
+   "noktalar": [
+    "A squirrel must know its total food: sometimes memory stores sums",
+    "Rats neglect duration in both pleasure and pain",
+    "We want brief pain and lasting pleasure; memory forgets duration",
+    "The inconsistency is built into the design of our minds"
+   ]
+  }
+ ],
+ "puf": [
+  "When you evaluate an experience, ask yourself two separate questions: “How is it right now?” and “How will I remember it overall?” If the answers differ, know which one you are basing your decision on.",
+  "When you plan a presentation, meeting or client conversation, finish strong; according to the book, the memory is shaped mostly by the peak and the end.",
+  "If a painful process is unavoidable (difficult news, a tough negotiation), try to soften the harshest moment and make the close mild.",
+  "Before you say “never again” on the basis of how you remember an experience, make sure you have also taken into account its duration and the good moments in the middle.",
+  "When you assess a relationship or project that ended badly, remember the scratched symphony: a bad ending does not undo the good times you actually lived.",
+  "When comparing options, ask the explicit question: “Is this the same as the other option plus a little extra pain?” The mistake in the cold-hand experiment was precisely failing to ask that question.",
+  "If you notice that you are willing to pay different prices for the same gain, stop; as in the injection puzzle, diminishing sensitivity may be misleading you.",
+  "When you review an investment period, do not look only at the worst day of decline and the price at the end of the period; think about the whole path (the area under the curve).",
+  "When deciding for someone else (an employee, a family member), act like an objective observer: make sure the interests of their experiencing self are on the table too.",
+  "When you design a holiday, training course or event, building the program to a rising pace and ending on a good moment increases remembered satisfaction.",
+  "Do not trust your own preferences blindly, even when they rest on an experience you have just had; according to the book, memory can mislead you within a quarter of an hour.",
+  "Look for the difference between “average impression” and “total impact”: adding a low-quality item can lower the perception of the whole package."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A dentist is considering slowing down in the last few minutes of a long filling procedure and finishing gently to reduce the patient's pain; this will make the procedure a few minutes longer.",
+   "soru": "According to the book's findings, what is this change most likely to affect?",
+   "secenekler": [
+    "It will definitely reduce the patient's total pain",
+    "It will worsen the patient's memory of pain because it lasts longer",
+    "It will change neither memory nor experience; it will have no effect",
+    "It will make the patient remember the procedure as less bad"
+   ],
+   "aciklama": "By the peak-end rule, a mild ending improves the memory; because of duration neglect, the extra minutes barely register in memory. The total pain actually experienced (the area under the curve), however, may in fact increase slightly."
+  },
+  {
+   "durum": "A friend whose five-year marriage went very badly in its last six months says, “There wasn't a single good day in that marriage.”",
+   "soru": "Using Kahneman's concepts, which interpretation is most accurate?",
+   "secenekler": [
+    "Her experiencing self is right; there really were no good days",
+    "She is right, because a bad ending retroactively erases all earlier experience",
+    "Her remembering self is speaking; a bad ending does not erase the good years",
+    "She gives too much weight to duration and forgets the short period"
+   ],
+   "aciklama": "As in the book's “Speaking of” example, a divorce is like a symphony with a screeching sound at the end: the fact that it ended badly does not mean it was all bad. The good experience that was lived cannot be undone."
+  },
+  {
+   "durum": "A manager is offered two training programs. A: three intense days, with a very tiring final day. B: the same three days, followed by an added light and enjoyable half day. B scores better in the participant surveys.",
+   "soru": "Which phenomenon best explains this survey result?",
+   "secenekler": [
+    "Loss aversion and the status quo bias",
+    "The anchoring effect and insufficient adjustment",
+    "Duration neglect and the peak-end rule",
+    "Representativeness and neglect of prior probability"
+   ],
+   "aciklama": "It is an analogue of the cold-hand experiment: the longer episode that ends better is remembered more favorably. Although the extra half day lengthens the program, the memory is shaped by the final moment."
+  },
+  {
+   "durum": "An investor is comparing two funds based on a year of experience with them. The first fund made steady gains all year but fell sharply in December. The second was volatile and losing all year but recovered in December. The investor remembers the second fund as “a better experience.”",
+   "soru": "According to the book, what is this investor's mistake?",
+   "secenekler": [
+    "He let the final period and the peak determine his memory",
+    "He chose the wrong fund because he measured risk rather than return",
+    "He evaluated the funds only by their average return",
+    "He watched each month of the year separately with excessive attention"
+   ],
+   "aciklama": "The remembering self does not add up what happened over the period; the peak and the end are decisive. A more accurate evaluation takes the whole period (the area under the curve) into account."
+  },
+  {
+   "durum": "A hospital must choose between two protocols for a painful procedure: the first is fast but ends harshly; the second is a little longer but reduces the pain gradually.",
+   "soru": "According to the book, what does the right choice depend on?",
+   "secenekler": [
+    "On whether it wants to reduce the patient's memory or the pain experienced",
+    "The shortest procedure is the best choice in every case",
+    "Only the average pain level of the procedure should be considered",
+    "The procedure that raises peak pain must be preferred under all conditions"
+   ],
+   "aciklama": "Kahneman separates two goals: reducing the memory (lower the peak, end gently) or reducing the pain experienced (finish quickly). Which self is given priority determines the choice."
+  },
+  {
+   "durum": "A friend says, “The night was terrible, I wasted my money,” because the sound system broke down in the last five minutes of a wonderful two-hour concert.",
+   "soru": "Which option best describes this reaction in the book's language?",
+   "secenekler": [
+    "The experiencing self gives too much weight to the bad ending",
+    "The remembering self is confusing the experience with its memory",
+    "Duration has been overweighted and the ending ignored",
+    "Because of loss aversion, the gain experienced looks small"
+   ],
+   "aciklama": "It is the scratched-symphony example exactly: the bad ending spoiled the memory, not the experience. Almost all of the experience was good, and that cannot be undone."
+  },
+  {
+   "durum": "A company wants to improve its customer complaint process. One team member says, “Let's cut the waiting time in half,” while another proposes, “Let's always close the call with a resolution and a thank-you.”",
+   "soru": "If the goal is for customers to REMEMBER the process more favorably, which is the stronger lever according to the book?",
+   "secenekler": [
+    "Cutting the waiting time, because duration determines the memory",
+    "Improving the end of the call and its worst moment",
+    "Neither, because memories form at random",
+    "Both have exactly equal effects"
+   ],
+   "aciklama": "Because of duration neglect, a shorter wait has a limited effect on memory; the peak-end rule says that the end and the worst moment are decisive. Duration still matters, however, for the experience as lived."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What does Kahneman call Bentham's conception of “utility”?",
+   "secenekler": [
+    "Decision utility",
+    "Experienced utility",
+    "Expected utility theory",
+    "Marginal utility"
+   ],
+   "aciklama": "The author calls Bentham's utility, understood as pleasure and pain, experienced utility."
+  },
+  {
+   "soru": "Which meaning of “utility” have economists used over the last hundred years?",
+   "secenekler": [
+    "Momentary pleasure, that is, hedonic experience itself",
+    "Wantability, that is, decision utility",
+    "Total welfare, that is, social utility",
+    "Quality of memory, that is, memory utility"
+   ],
+   "aciklama": "For economists and decision theorists, utility means “wantability”; the author calls this decision utility."
+  },
+  {
+   "soru": "In the injection puzzle, which reduction are people willing to pay more for?",
+   "secenekler": [
+    "The reduction from 6 to 4",
+    "The reduction from 20 to 18",
+    "The same amount for both",
+    "They will not pay for either"
+   ],
+   "aciklama": "A one-third reduction (6→4) feels more impressive than a one-tenth reduction (20→18), although if the pain is the same, their values should be equal."
+  },
+  {
+   "soru": "According to Kahneman, what is the source of the inconsistency in the injection puzzle?",
+   "secenekler": [
+    "The peak-end rule",
+    "Duration neglect",
+    "Anchoring and adjustment",
+    "Diminishing sensitivity"
+   ],
+   "aciklama": "The author says that the mismatch between decision and experience in the puzzle stems from diminishing sensitivity, while the one in the cold-hand experiment stems from duration neglect and the peak-end rule."
+  },
+  {
+   "soru": "Who proposed the idea of a “hedonimeter”?",
+   "secenekler": [
+    "Jeremy Bentham",
+    "Don Redelmeier",
+    "Daniel Bernoulli (1738)",
+    "Francis Edgeworth"
+   ],
+   "aciklama": "In the nineteenth century, the British economist Francis Edgeworth proposed an imaginary instrument that would measure the pleasure or pain at each moment."
+  },
+  {
+   "soru": "How often did patients report their pain in the colonoscopy study?",
+   "secenekler": [
+    "Every 30 seconds",
+    "Every 5 minutes",
+    "Every 60 seconds",
+    "Only at the end of the procedure"
+   ],
+   "aciklama": "Patients were asked to report their current pain on a 0–10 scale every 60 seconds."
+  },
+  {
+   "soru": "How many patients took part in the colonoscopy study?",
+   "secenekler": [
+    "69",
+    "154",
+    "240",
+    "80"
+   ],
+   "aciklama": "A total of 154 patients took part; the procedures lasted between 4 and 69 minutes."
+  },
+  {
+   "soru": "According to the peak-end rule, what best predicts the global retrospective evaluation?",
+   "secenekler": [
+    "The total pain of all moments",
+    "The average of the first and the final moment",
+    "The total duration of the procedure and the highest pain level",
+    "The average of the worst moment and the final moment"
+   ],
+   "aciklama": "The global rating was well predicted by the average of the pain at the worst moment and the pain at the end."
+  },
+  {
+   "soru": "Why is Patient A's peak-end average 7.5?",
+   "secenekler": [
+    "Because his worst moment was 7 and his final rating 8",
+    "Because his procedure lasted exactly 8 minutes",
+    "Because his worst moment was 8 and his final rating 7",
+    "Because the average of all his ratings was 7.5"
+   ],
+   "aciklama": "A's worst rating is 8 and his final rating is 7: (8+7)/2 = 7.5. For B the final rating is 1, so the average is 4.5."
+  },
+  {
+   "soru": "According to Kahneman, why are hedonimeter totals considered “duration-weighted”?",
+   "secenekler": [
+    "Because they give more weight to the peak and the end",
+    "Because they rely on the patient's own retrospective rating",
+    "Because they give equal weight to every moment and compute the area",
+    "Because they can be computed only for long procedures"
+   ],
+   "aciklama": "The area under the curve assigns equal weight to all moments; two minutes of pain at level 9 are twice as bad as one minute."
+  },
+  {
+   "soru": "If the goal is to reduce the patient's MEMORY of pain, what does the book suggest?",
+   "secenekler": [
+    "Finishing the procedure as quickly as possible",
+    "Lowering the peak and reducing the pain gradually",
+    "Concentrating the pain toward the end of the procedure",
+    "Never telling the patient how long the procedure will take"
+   ],
+   "aciklama": "To reduce the memory, lowering the peak intensity and ending mildly may matter more than shortening the duration."
+  },
+  {
+   "soru": "Which question does the remembering self answer?",
+   "secenekler": [
+    "“How was it, on the whole?”",
+    "“Does it hurt now?”",
+    "“What will happen next?”",
+    "“What will others think?”"
+   ],
+   "aciklama": "The experiencing self answers “Does it hurt now?” and the remembering self answers “How was it, on the whole?”"
+  },
+  {
+   "soru": "In the example of the symphony on a scratched disc, what was actually “ruined”?",
+   "secenekler": [
+    "The memory of the experience",
+    "The entire listening experience",
+    "Only the last 40 minutes",
+    "The musical value of the symphony"
+   ],
+   "aciklama": "The experience was almost entirely good and had already been lived; only its memory was spoiled."
+  },
+  {
+   "soru": "What does Kahneman mean by “the tyranny of the remembering self”?",
+   "secenekler": [
+    "That memories make the decisions",
+    "That memories are completely erased over time",
+    "That the experiencing self dictates all decisions",
+    "That remembering the past is always painful"
+   ],
+   "aciklama": "The remembering self keeps score, governs learning and makes decisions; from the past we learn to maximize the quality of our future memories."
+  },
+  {
+   "soru": "What was the water temperature in the cold-hand experiment?",
+   "secenekler": [
+    "4 °C",
+    "14 °C",
+    "10 °C",
+    "20 °C"
+   ],
+   "aciklama": "The water was 14 °C: cold enough to be painful but not intolerable."
+  },
+  {
+   "soru": "What happened during the last 30 seconds of the long episode?",
+   "secenekler": [
+    "The water was cooled a little further",
+    "The experimenter told the participant to remove the hand",
+    "The participant was given a warm towel",
+    "The water warmed by about 1 degree"
+   ],
+   "aciklama": "The experimenter silently opened a valve, the water warmed by about 1 degree, and the pain eased slightly."
+  },
+  {
+   "soru": "What percentage of those who reported that their pain diminished chose to repeat the long episode?",
+   "secenekler": [
+    "50%",
+    "65%",
+    "95%",
+    "80%"
+   ],
+   "aciklama": "Fully 80% chose the long episode and accepted 30 seconds of needless pain."
+  },
+  {
+   "soru": "Which statement about those who chose the long episode is true?",
+   "secenekler": [
+    "They had no idea which episode was longer",
+    "Tests revealed that they had masochistic tendencies",
+    "They knew the length but did not use that knowledge",
+    "Afterwards they did not remember the short episode at all"
+   ],
+   "aciklama": "The experimenters had asked: participants knew which episode was longer, but they chose according to memory."
+  },
+  {
+   "soru": "According to the book, how does System 1 represent a set (for example, the moments of an episode)?",
+   "secenekler": [
+    "By the sum of all its elements",
+    "By averages and prototypes",
+    "By its longest-lasting element",
+    "By the first element in the set"
+   ],
+   "aciklama": "System 1 represents sets by averages, norms and prototypes rather than by sums; this is why Hsee's dishes, Linda and the cold hand are alike."
+  },
+  {
+   "soru": "In the shock experiment with rats, what determined the intensity of fear?",
+   "secenekler": [
+    "The intensity of the shock",
+    "The duration of the shock",
+    "How long the light stayed on",
+    "The number of trials"
+   ],
+   "aciklama": "The duration of the shock had little or no effect on fear; only the intensity mattered."
+  },
+  {
+   "soru": "Why does Kahneman give the example of the squirrel?",
+   "secenekler": [
+    "To show that evolution sometimes makes memory store sums",
+    "To show that animals never neglect duration",
+    "To show that squirrels know the average size of their nuts",
+    "To show that squirrels follow the peak-end rule"
+   ],
+   "aciklama": "For a squirrel, knowing the total food it has stored is important; the average size of the nuts would be no substitute. But the sum of pleasure and pain may be less important biologically."
+  },
+  {
+   "soru": "According to Kahneman, which cornerstone of the rational-agent model does the cold-hand finding challenge?",
+   "secenekler": [
+    "The idea that markets always price all information efficiently",
+    "The idea that people weigh losses more heavily than gains",
+    "The idea that we have consistent preferences and can maximize them",
+    "The idea that people compute probabilities correctly by intuition"
+   ],
+   "aciklama": "Preferences may not fully reflect our interests even when they rest on recent personal experience; the inconsistency is built into the design of the mind."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Experienced utility",
+   "arka": "Pleasure and pain as actually lived, in Bentham's sense."
+  },
+  {
+   "on": "Decision utility",
+   "arka": "The economist's sense of “wantability”; the value revealed in choices."
+  },
+  {
+   "on": "The injection puzzle",
+   "arka": "We pay more to cut equally painful injections from 6 to 4 than from 20 to 18, although the two should be worth the same."
+  },
+  {
+   "on": "Hedonimeter",
+   "arka": "Edgeworth's imaginary instrument for measuring pleasure or pain at every moment."
+  },
+  {
+   "on": "Hedonimeter total",
+   "arka": "The area under the curve computed from momentary pain reports; duration-weighted."
+  },
+  {
+   "on": "Peak-end rule",
+   "arka": "Retrospective evaluation ≈ the average of the worst moment and the final moment."
+  },
+  {
+   "on": "Duration neglect",
+   "arka": "The duration of an episode has almost no effect on its retrospective evaluation."
+  },
+  {
+   "on": "Colonoscopy: Patients A and B",
+   "arka": "A: 8 min, ending at 7 → memory 7.5. B: 24 min, ending at 1 → memory 4.5. B suffered more but remembered it better."
+  },
+  {
+   "on": "Colonoscopy study: the facts",
+   "arka": "Redelmeier and Kahneman, Toronto, early 1990s, 154 patients, 4–69 minutes."
+  },
+  {
+   "on": "Experiencing self",
+   "arka": "The self that lives life and answers “Does it hurt now?”; it has no voice."
+  },
+  {
+   "on": "Remembering self",
+   "arka": "The self that answers “How was it, on the whole?”, keeps score and makes decisions."
+  },
+  {
+   "on": "The scratched symphony",
+   "arka": "A bad ending ruins the memory, not the experience; 40 minutes of pleasure cannot be undone."
+  },
+  {
+   "on": "The tyranny of the remembering self",
+   "arka": "From the past we learn to maximize the quality of future memories, not of experience."
+  },
+  {
+   "on": "Cold-hand experiment (cold-pressor)",
+   "arka": "Short: 60 s at 14 °C. Long: the same + 30 s of slightly warming water. 80% chose to repeat the long one."
+  },
+  {
+   "on": "The cold-hand choice rule",
+   "arka": "“Pick the option you like the most, or dislike the least”; memory determines the degree of liking."
+  },
+  {
+   "on": "Less is more",
+   "arka": "If the average drops, value drops even when the total rises: Hsee's dishes, Linda, the cold hand."
+  },
+  {
+   "on": "System 1 and sets",
+   "arka": "It represents sets by averages, norms and prototypes, not by sums."
+  },
+  {
+   "on": "Duration neglect in rats",
+   "arka": "Fear of shock and the desire for pleasurable stimulation are determined by intensity, not duration."
+  },
+  {
+   "on": "Two selves ≠ two systems",
+   "arka": "The experiencing/remembering self distinction does not correspond to the System 1/System 2 distinction."
+  },
+  {
+   "on": "The physician's dilemma",
+   "arka": "For memory: lower the peak, end gently. For pain experienced: finish quickly."
+  },
+  {
+   "on": "Biology and rationality",
+   "arka": "We want brief pain and lasting pleasure; but memory keeps the peak and the end and forgets duration."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "The chart shows the pain two patients reported during their procedures. According to the peak-end rule, which one will remember the procedure as WORSE?",
+   "secenekler": [
+    "Patient B, because the procedure lasted three times as long",
+    "Patient A, because the procedure ended at a high level of pain",
+    "They will remember it equally, because the peaks are the same",
+    "Patient B, because he experienced more pain peaks during the procedure"
+   ],
+   "aciklama": "The peaks are the same (8), but A's final rating is 7 and B's is 1. The peak-end average is 7.5 for A and 4.5 for B; duration does not affect the memory."
+  },
+  {
+   "soru": "If we look at the same chart in terms of the hedonimeter total (the area under the curve), which statement is true?",
+   "secenekler": [
+    "Patient B suffered more pain",
+    "Patient A suffered more pain",
+    "The two patients suffered equal pain",
+    "Total pain cannot be computed from the chart"
+   ],
+   "aciklama": "B spent at least as much time as A at every level of pain; because his procedure lasted 24 minutes, the area under his curve is much larger."
+  }
+ ]
+}

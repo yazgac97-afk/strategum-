@@ -1,0 +1,546 @@
+{
+ "id": "dk23",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "The Science of Availability",
+ "alt": "What comes to mind easily is assumed to be frequent: the availability heuristic, fluency and Schwarz’s paradoxes",
+ "ozet": "The availability heuristic is estimating the frequency of a category by the ease with which instances come to mind. Kahneman explains what, other than frequency, increases this ease and which biases result. Norbert Schwarz’s experiments show that what matters is not the number of instances recalled but whether recall feels easier or harder than expected.",
+ "dersler": [
+  {
+   "baslik": "The Eugene year and the definition of the availability heuristic",
+   "metin": "Kahneman and Amos spent their most productive year, 1971–72, in Eugene, Oregon, as guests of the Oregon Research Institute. Their host was Paul Slovic, Amos’s classmate from Ann Arbor, who went on to become the leading psychologist among scholars of risk. Alongside jogging, barbecuing and taking children to basketball games, they ran dozens of experiments; at night Kahneman was writing his book “Attention and Effort.” One of that year’s projects was the availability heuristic. The question was: what do people actually do when they wish to estimate the frequency of a category such as “people who divorce after the age of 60” or “dangerous plants”? The answer: instances are retrieved from memory, and if retrieval is easy and fluent, the category is judged to be large. The definition: the process of judging frequency by “the ease with which instances come to mind.” The two-system approach did not yet exist then; today we know that both systems are involved.",
+   "noktalar": [
+    "1971–72, Eugene; host Paul Slovic",
+    "Definition: judging frequency by the ease with which instances come to mind",
+    "Example categories: people who divorce after 60, dangerous plants",
+    "Both System 1 and System 2 play a role"
+   ]
+  },
+  {
+   "baslik": "Without retrieving a single instance: XUZONLCJM and TAPCERHOB",
+   "metin": "How many instances must be retrieved to get an impression of ease? According to the author, the answer is none. Think of how many words can be constructed from the letter sets XUZONLCJM and TAPCERHOB. Without producing a single word, you know immediately that the second set offers far more possibilities, probably by a factor of 10 or more. Similarly, you have a good idea of how often countries such as Belgium, China, France, Congo, Nicaragua and Romania appeared in the news last year without recalling specific stories. Availability, like other judgment heuristics, substitutes one question for another: you wish to estimate the size of a category or the frequency of an event, but you report an impression of the ease with which instances come to mind. Substitution of questions inevitably produces systematic errors.",
+   "noktalar": [
+    "No instances need to be retrieved for an impression of ease",
+    "TAPCERHOB yields ~10 times as many words as XUZONLCJM, or more",
+    "We know how often countries appear in the news without recalling stories",
+    "Availability = substitution of questions → systematic errors"
+   ]
+  },
+  {
+   "baslik": "A list of sources of bias: salient, dramatic, personal",
+   "metin": "The author proposes a simple procedure for discovering how the heuristic turns into bias: list the factors other than frequency that make it easy to come up with instances; each factor is a potential source of bias. The first is salient events: divorces among Hollywood celebrities and sex scandals among politicians attract a lot of attention, instances come easily to mind, and we exaggerate the frequency of both. The second is dramatic events: a plane crash that gets wide media coverage alters your feelings about the safety of flying for a while; after you see a car burning at the side of the road, accidents stay on your mind for a while and the world looks more dangerous. The third is personal experiences, pictures and vivid examples: these are more available than incidents that happened to others, mere words or statistics. A judicial error that affects you directly undermines your faith in justice far more than a similar incident you read about in a newspaper.",
+   "noktalar": [
+    "Procedure: list the facilitators other than frequency",
+    "Salient events: celebrity divorces, political scandals",
+    "Dramatic events: a plane crash, a burning car (temporary effect)",
+    "Personal experience, pictures, vivid examples > words and statistics",
+    "A judicial error that affects you undermines more than one you read about"
+   ]
+  },
+  {
+   "baslik": "Resisting the bias: tiresome, but sometimes worth it",
+   "metin": "Resisting so many potential availability biases is possible, but tiresome. You have to reconsider your impressions and intuitions by asking such questions as “Is our belief that thefts by teenagers are a major problem due to a few recent instances in our neighborhood?” or “Could it be that I feel no need to get a flu shot because none of my acquaintances got the flu last year?” According to the author, maintaining vigilance against biases is a chore, but the chance to avoid a costly mistake is sometimes worth the effort.",
+   "noktalar": [
+    "Resisting is possible but tiresome",
+    "Question: “Does this belief come from a few recent incidents?”",
+    "Question: “Am I dismissing it because nobody around me experienced it?”",
+    "With costly mistakes, vigilance is worth the effort"
+   ]
+  },
+  {
+   "baslik": "Spouses, teams and contributions that add up to more than 100%",
+   "metin": "In a famous study, spouses were asked, “How large was your personal contribution to keeping the place tidy, in percentages?”; similar questions were asked about taking out the garbage, initiating social engagements and so on. As expected, the spouses’ self-assessed contributions added up to more than 100%. The explanation is a simple availability bias: each spouse remembers his or her own efforts much more clearly than those of the other, and the difference in availability turns into a difference in judged frequency. The bias is not necessarily self-serving: spouses also overestimated their share in causing quarrels, though less than their share in desirable outcomes. The same bias contributes to many members of a team feeling that they have done more than their share and that the others are not adequately grateful. Kahneman is generally not optimistic about personal control of biases, but this is an exception: tensions over unrecognized effort are easy to identify, and remembering that there is usually more than 100% of credit to go around is often enough to defuse the situation.",
+   "noktalar": [
+    "The spouses’ own contribution estimates add up to more than 100%",
+    "Why: you remember your own effort more clearly",
+    "Not self-serving: the share in causing quarrels is also exaggerated (less so)",
+    "In teams, everyone feels they did more than their share",
+    "The fix: remember that “there is more than 100% of credit to go around”"
+   ]
+  },
+  {
+   "baslik": "Schwarz’s experiment: 6 instances or 12? Fluency beats number",
+   "metin": "In the early 1990s, German psychologists led by Norbert Schwarz asked an intriguing question: how does listing a specified number of instances affect the impression of a category’s frequency? Participants were asked first to list six instances in which they had behaved assertively and then to evaluate how assertive they were; others were asked for twelve instances. Listing instances can affect the judgment by two routes: the number of instances retrieved and the ease with which they come to mind. Asking for twelve pits the two against each other: you have found many instances, but the last few were a struggle. The result was clear-cut: people who listed twelve instances rated themselves as less assertive than those who listed six. And those who listed twelve instances in which they had not behaved assertively ended up thinking of themselves as quite assertive. If you cannot easily come up with instances of meek behavior, you conclude that you are not meek at all. Self-ratings were dominated by the ease with which examples came to mind; the experience of fluent retrieval trumped the number retrieved.",
+   "noktalar": [
+    "Assertiveness: 6 instances vs 12 instances",
+    "Two routes: the number of instances and the ease with which they come to mind",
+    "Those who listed 12 rated themselves LESS assertive",
+    "12 “non-assertive” instances → rated themselves assertive",
+    "Fluency beat the number retrieved"
+   ]
+  },
+  {
+   "baslik": "Smilers and frowners",
+   "metin": "Other psychologists in the same group offered an even more direct demonstration of the role of fluency. All participants listed six instances of assertive (or nonassertive) behavior, but while maintaining a specified facial expression. “Smilers” were instructed to contract the zygomaticus muscle, which produces a light smile; “frowners” were told to furrow their brow. Frowning normally accompanies cognitive strain, and the effect is symmetric: people instructed to frown during a task actually try harder and experience more strain. The researchers predicted that frowners would have more difficulty finding examples of assertive behavior and would rate themselves as relatively lacking in assertiveness; and so it was.",
+   "noktalar": [
+    "Smiling: the zygomaticus muscle; frowning: cognitive strain",
+    "Frowning increases strain (the effect is symmetric)",
+    "Frowners struggled to find instances",
+    "Result: they rated themselves as less assertive"
+   ]
+  },
+  {
+   "baslik": "Paradoxical findings: the bicycle, the arguments, the car and the UCLA course",
+   "metin": "Psychologists applied Schwarz’s discovery with gusto. People believe that they use their bicycles less often after recalling many instances; they are less confident in a choice when asked to produce more arguments to support it; they are less confident that an event was avoidable after listing more ways it could have been avoided; and they are less impressed by a car after listing many of its advantages. A professor at UCLA exploited this bias ingeniously: he asked different groups of students to list ways to improve the course and varied the required number. The students who listed more ways to improve the course rated it higher.",
+   "noktalar": [
+    "Recall many instances → believe you use your bicycle less",
+    "Produce more arguments → become less confident in the choice",
+    "List more ways to prevent it → believe less that it was avoidable",
+    "List many advantages → be less impressed by the car",
+    "UCLA: students who listed more improvements rated the course higher"
+   ]
+  },
+  {
+   "baslik": "“Unexplained unavailability” and the background music",
+   "metin": "Perhaps the most interesting finding of this research is that the paradox is not always found; people sometimes go by content rather than by ease. The proof that you truly understand a pattern of behavior is that you know how to reverse it. The first instances come easily, but retrieval soon becomes much harder; the participant expects fluency to drop, but the drop between six and twelve is steeper than expected. The participant makes an inference: if I am having so much more trouble than expected, I can’t be very assertive. This inference rests on a surprise, which is why the author finds it more accurate to describe the heuristic as an “unexplained unavailability” heuristic. Schwarz and his team disrupted the heuristic by providing an explanation for the fluency: they told participants they would hear background music while recalling and that the music would affect performance. Those whose fluency had been “explained” did not use it as a heuristic; those told that the music would make retrieval harder rated themselves as equally assertive after twelve instances as after six. Irrelevant cover stories such as curved or straight text boxes or the background color of the screen produced the same result.",
+   "noktalar": [
+    "The paradox does not always appear; sometimes content decides",
+    "The drop in fluency is steeper than expected → “so I must not be assertive”",
+    "A better name: the “unexplained unavailability” heuristic",
+    "When background music “explained” the difficulty, the effect disappeared",
+    "Explanations like text-box shape or screen color worked too"
+   ]
+  },
+  {
+   "baslik": "System 1’s expectations and the boy in the top hat",
+   "metin": "This process looks like a complex chain of reasoning: an experience of diminishing fluency, wrong expectations about how fast fluency will drop, and the unexpected lowness turning into a judgment. Is the automatic System 1 capable of this? According to the author, no complex reasoning is needed. Among System 1’s basic features is its ability to set expectations and to be surprised when they are violated; it also looks for possible causes of a surprise, usually among recent surprises. System 2 can also reset System 1’s expectations on the fly. If you are told in advance that the three-year-old boy next door frequently wears a top hat in his stroller, you will be far less surprised when you see him in it. In Schwarz’s experiment, the background music had been mentioned as a possible cause of the difficulty; the difficulty of retrieving twelve instances was no longer a surprise and played less of a part in the judgment of assertiveness.",
+   "noktalar": [
+    "System 1 sets expectations and is surprised when they are violated",
+    "It looks for the cause of a surprise among recent surprises",
+    "System 2 can reset expectations on the fly",
+    "The boy in the top hat: if you are warned in advance, you are not surprised"
+   ]
+  },
+  {
+   "baslik": "Personal involvement brings content forward: the cardiac health study",
+   "metin": "Schwarz and his team found that people who are personally involved in a judgment pay more attention to the number of instances they retrieve and rely less on fluency. Two groups of students took part in a study of risks to cardiac health: half had a family history of heart disease and were expected to take the task more seriously. Everyone was asked to recall three or eight behaviors in their routine that could affect their cardiac health — some were asked for risky behaviors, others for protective ones. Those without a family history were casual about the task and followed the availability heuristic: those who struggled to find eight risky behaviors felt relatively safe, and those who struggled to find safe behaviors felt at risk. Those with a family history showed the opposite pattern: they felt safer when they recalled many safe behaviors and in greater danger when they recalled many risky ones. They were also more likely to feel that evaluating their risk would affect their future behavior.",
+   "noktalar": [
+    "No family history: judged by fluency (availability)",
+    "Family history: judged by content (number)",
+    "Risky behaviors hard to find → the illusion “I’m safe”",
+    "Personal involvement brings System 2 into play"
+   ]
+  },
+  {
+   "baslik": "Going with the flow, the sense of power and “Speaking of Availability”",
+   "metin": "The conclusion: the ease with which instances come to mind is a System 1 heuristic, which gives way to a focus on content when System 2 is more engaged. People who let themselves be guided by System 1 are more susceptible to availability biases. The author lists conditions in which people “go with the flow” and are affected more by ease than by content: when they are engaged in another effortful task at the same time; when they are in a good mood because they have just thought of a happy episode in their life; when they score low on a depression scale; when they are “knowledgeable novices” on the topic rather than true experts; when they score high on a scale of faith in intuition; and when they are, or are made to feel, powerful. The author finds the last one most intriguing: the article opens with George W. Bush’s remark of November 2002, “I don’t spend a lot of time taking polls around the world to tell me what I think is the right way to act. I’ve just got to know how I feel.” Reliance on intuition is only in part a personality trait; merely reminding people of a time when they had power increases their trust in their intuition. The chapter’s closing sentences: switching to the train because of two plane crashes is an availability bias — the risk has not changed; someone who underestimates the risks of indoor pollution because the media rarely covers them should look at the statistics; someone who watches too many spy movies sees conspiracies everywhere; and a CEO with several successes in a row does not easily think of failure, and availability makes her overconfident.",
+   "noktalar": [
+    "Ease = System 1; when System 2 is engaged, content comes forward",
+    "Going-with-the-flow conditions: another hard task, a good mood, a low depression score",
+    "…being a knowledgeable novice, high faith in intuition, feeling powerful",
+    "A reminder of power increases trust in intuition (the Bush quotation)",
+    "“Switching to the train because two planes crashed is an availability bias”",
+    "“A string of successes is making the CEO overconfident”"
+   ]
+  }
+ ],
+ "puf": [
+  "When you think about how common a risk is, first ask: “What is making this so vivid for me — the news, or personal experience?”",
+  "If you have just seen news of a major market crash or a fraud, know that your risk perception will be inflated for a while, and postpone big portfolio decisions for a few days.",
+  "When the feeling “I’m the one doing most of the work” arises on a team, remember that everyone may feel the same and that total credit adds up to more than 100%.",
+  "In an argument about the division of household chores, before stating your contribution as a percentage, list the things your partner does that you do not see.",
+  "Do not try to make yourself write ten reasons to confirm an investment decision; as it gets harder, you may start doubting the decision. Weigh the reasons by their content.",
+  "If you want to persuade someone (or yourself), asking for a small number of easy-to-find reasons is more effective; notice this effect and do not abuse it.",
+  "When you struggle to remember, consider that this may be due to fatigue or the setting rather than the topic; an “explained” difficulty does not distort your judgment.",
+  "Double-check important risk decisions when you feel very powerful, very happy or absorbed in something else; in these conditions you are swept along by fluency more.",
+  "If you have a personal connection to the subject (such as a family history), content-focused thinking comes more easily; treat important decisions with that same seriousness.",
+  "For risks that get little media coverage (such as indoor pollution), look at the statistics rather than your feelings.",
+  "After a string of successes, deliberately write out a “what would failure look like?” scenario; it will not come to mind easily.",
+  "Make decisions such as getting a flu shot or buying insurance on the basis of actual frequencies, not the feeling that “nobody around me has experienced it.”"
+ ],
+ "senaryolar": [
+  {
+   "durum": "After seeing news of two plane crashes last month, a friend of yours has started choosing a 12-hour train journey instead of flying for business trips.",
+   "soru": "According to the chapter, what best explains this decision?",
+   "secenekler": [
+    "That the risk of flying really has increased noticeably",
+    "That dramatic news brings the risk to mind very easily",
+    "That train travel is statistically the safer option",
+    "That your friend’s fear of flying is entirely hereditary"
+   ],
+   "aciklama": "The sentence at the end of the chapter: switching to the train because of the coincidence of two planes crashing in the same month is an availability bias; the risk has not really changed."
+  },
+  {
+   "durum": "The project is finished, and on the five-person team everyone separately thinks, “I did at least 35% of the work and nobody appreciated it.” The atmosphere is tense.",
+   "soru": "What defusing observation does Kahneman suggest?",
+   "secenekler": [
+    "Set up a detailed scoring system to measure contributions",
+    "Identify the hardest worker and thank them openly",
+    "Point out that everyone’s shares add up to more than 100%",
+    "Rebuild the team from scratch for the next project"
+   ],
+   "aciklama": "Because everyone remembers their own effort more clearly, the estimates add up to more than 100%. According to the author, noticing that there is more than 100% of credit to go around is sometimes enough to defuse the situation."
+  },
+  {
+   "durum": "A coach asks a client to “write down 12 moments when you felt successful.” The client writes the first four easily, then struggles a great deal, and at the end of the session feels less successful than before.",
+   "soru": "According to Schwarz’s findings, what happened?",
+   "secenekler": [
+    "The client discovered he is not actually a successful person at all",
+    "Recall feeling harder than expected lowered his judgment",
+    "Writing twelve instances always raises self-confidence",
+    "The client consciously resisted the coach’s method"
+   ],
+   "aciklama": "When twelve instances are requested, the last ones come with difficulty; a drop in fluency that is steeper than expected leads to the inference “so I’m not all that.” Fluency dominates number."
+  },
+  {
+   "durum": "The same coach tells the next client in advance, “Because of the noise from outside, most people find it hard to remember things in this room.” Then he asks for 12 successful moments.",
+   "soru": "According to the chapter, what is the expected effect of this explanation?",
+   "secenekler": [
+    "Since the difficulty is attributed to the noise, it affects judgment less",
+    "The client feels even worse because of the noise",
+    "The explanation given in advance has no effect at all on the judgment",
+    "The client refuses to write any instances and leaves the session"
+   ],
+   "aciklama": "As in the background music experiment, when the experience of fluency is given an explanation, people do not use it as a heuristic; the difficulty is no longer a surprise."
+  },
+  {
+   "durum": "Someone considering buying a new car tries, at the salesperson’s suggestion, to write down 15 advantages of the car on paper; after the eleventh he struggles.",
+   "soru": "Based on the findings in the chapter, what might the result be?",
+   "secenekler": [
+    "He becomes far more impressed by the car and buys it at once",
+    "He feels less impressed by the car than before",
+    "As the number of advantages grows, the decision to buy becomes final",
+    "From now on he decides only on the basis of price"
+   ],
+   "aciklama": "One of the paradoxical findings listed in the book: people who list many advantages of a car are less impressed by it."
+  },
+  {
+   "durum": "Sarah, who has a family history of heart disease, and Mark, who does not, are asked to list eight risky behaviors in their routine. Both struggle.",
+   "soru": "According to Schwarz and his team’s findings, who will feel safer?",
+   "secenekler": [
+    "Sarah, because her family history makes her more cautious",
+    "Both will feel safe in exactly the same way",
+    "Both will find themselves at greater risk than before",
+    "Mark, because he reads the struggle as a sign of being safe"
+   ],
+   "aciklama": "Those without a family history follow the availability heuristic: when they struggle to find risky behaviors, they feel safe. Those with a family history focus on content (the number)."
+  },
+  {
+   "durum": "A CEO who has made four successful acquisitions in a row tells the board that she “can see no reason for” a new and very large acquisition “to fail.”",
+   "soru": "Which of the sentences at the end of the chapter describes this situation?",
+   "secenekler": [
+    "“Failure doesn’t come easily to her mind; this makes her overconfident.”",
+    "“Four successes prove that the fifth will certainly succeed too.”",
+    "“The CEO sees conspiracies because she watches too many spy movies.”",
+    "“She sees this risk as bigger than it is because it gets little media coverage.”"
+   ],
+   "aciklama": "The sentence in the book: the CEO has had several successes in a row, so failure doesn’t come easily to her mind; the availability bias is making her overconfident."
+  },
+  {
+   "durum": "Before an investment committee meeting, the executives are in a very good mood and feel powerful because they have been celebrating a big deal. A risky decision is on the agenda.",
+   "soru": "According to the chapter, what can be expected in these conditions?",
+   "secenekler": [
+    "Their decisions will be content-focused and more cautious than usual",
+    "A good mood will eliminate risk perception completely",
+    "The tendency to decide by what comes to mind easily will increase",
+    "The sense of power affects only knowledgeable novices on the topic"
+   ],
+   "aciklama": "A good mood and feeling powerful are among the conditions in which people decide by ease rather than content (“go with the flow”); a reminder of power increases trust in intuition."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What is the book’s definition of the availability heuristic?",
+   "secenekler": [
+    "Judging frequency by the ease with which instances come to mind",
+    "Estimating frequency by looking at official statistical tables",
+    "Estimating probability by similarity to a stereotype",
+    "Setting a value by staying close to the first number heard"
+   ],
+   "aciklama": "The availability heuristic is the process of judging frequency by “the ease with which instances come to mind.”"
+  },
+  {
+   "soru": "In which year and where did Kahneman and Amos spend their most productive year?",
+   "secenekler": [
+    "1969–70, Jerusalem (Israel)",
+    "1979–80, Vancouver (Canada)",
+    "1974–75, Stanford (USA)",
+    "1971–72, Eugene (Oregon)"
+   ],
+   "aciklama": "They spent 1971–72 in Eugene at the Oregon Research Institute; their host was Paul Slovic."
+  },
+  {
+   "soru": "How many instances must be retrieved to get an impression of ease?",
+   "secenekler": [
+    "At least three different instances",
+    "Exactly six instances",
+    "At least twelve instances",
+    "No instances are needed"
+   ],
+   "aciklama": "As in the XUZONLCJM/TAPCERHOB example, we know immediately which set will yield more words without producing a single one."
+  },
+  {
+   "soru": "In the XUZONLCJM and TAPCERHOB example, roughly how many more possibilities does the second set offer?",
+   "secenekler": [
+    "Only about twice as many",
+    "About five times as many",
+    "By a factor of 10 or more",
+    "Almost the same number of words"
+   ],
+   "aciklama": "According to the author, the difference is probably a factor of 10 or more."
+  },
+  {
+   "soru": "According to the book, why do we exaggerate the frequency of Hollywood divorces?",
+   "secenekler": [
+    "Because these events are salient and easily remembered",
+    "Because they really are much more frequent than in other professions",
+    "Because the statistics on this are incompletely kept",
+    "Because celebrities announce their divorces themselves"
+   ],
+   "aciklama": "Salient events are easily retrieved from memory, which leads us to exaggerate their frequency."
+  },
+  {
+   "soru": "According to the author, which of the following is NOT a source of availability bias?",
+   "secenekler": [
+    "The event being salient",
+    "The event being experienced dramatically",
+    "The event being a personal experience",
+    "The event actually being frequent"
+   ],
+   "aciklama": "The sources of bias are factors OTHER than frequency that make instances easy to find; actual frequency is a legitimate reason for ease."
+  },
+  {
+   "soru": "Why do spouses’ estimates of their contributions to household chores add up to more than 100%?",
+   "secenekler": [
+    "Everyone remembers their own effort more clearly",
+    "Spouses knowingly and willingly exaggerate their contributions",
+    "The amount of housework cannot be measured objectively",
+    "Participants frequently misunderstand the question"
+   ],
+   "aciklama": "Remembering their own contributions more clearly than the other’s turns into a difference in judged frequency."
+  },
+  {
+   "soru": "Which finding shows that the bias in the spouses study is not self-serving?",
+   "secenekler": [
+    "Spouses generally underestimated their own contributions",
+    "The spouses’ estimates were almost exactly equal to each other",
+    "Spouses also overestimated their share in starting quarrels",
+    "Spouses could not remember their contributions in detail"
+   ],
+   "aciklama": "Spouses also overestimated their share in causing quarrels, although to a smaller extent than their share in desirable outcomes."
+  },
+  {
+   "soru": "In Schwarz’s experiment, how did people who listed 12 assertive behaviors rate themselves?",
+   "secenekler": [
+    "More assertive than those who listed 6",
+    "They refused to make any rating at all",
+    "At exactly the same level as those who listed 6",
+    "Less assertive than those who listed 6"
+   ],
+   "aciklama": "Because the last instances were hard to find, fluency dropped and they rated themselves as less assertive."
+  },
+  {
+   "soru": "What happened to those who listed 12 situations in which they had NOT behaved assertively?",
+   "secenekler": [
+    "They found themselves quite assertive",
+    "They saw themselves as quite meek people",
+    "Their ratings did not change",
+    "They struggled and abandoned the task"
+   ],
+   "aciklama": "When they could not easily find instances of meek behavior, they concluded that they were not meek at all."
+  },
+  {
+   "soru": "In the experiment with smiling and frowning participants, why did the frowners rate themselves as less assertive?",
+   "secenekler": [
+    "Because frowning created a bad mood",
+    "Because frowning made it harder to find instances",
+    "Because the frowners were asked harder questions",
+    "Because the frowners were asked for fewer instances"
+   ],
+   "aciklama": "Frowning accompanies cognitive strain and increases it; the strained participants had difficulty finding instances."
+  },
+  {
+   "soru": "In the UCLA professor’s experiment, what did students who listed more suggestions for improving the course do?",
+   "secenekler": [
+    "They gave the course a much lower rating",
+    "They seriously considered dropping the course",
+    "They gave the course a higher rating",
+    "They openly refused to list suggestions"
+   ],
+   "aciklama": "Because finding many improvements was hard, the course gave the impression of “not being so bad after all,” and ratings went up."
+  },
+  {
+   "soru": "Why does the author find it more accurate to call the heuristic an “unexplained unavailability” heuristic?",
+   "secenekler": [
+    "Because participants cannot correctly recall any of the instances",
+    "Because the inference rests on fluency being worse than expected",
+    "Because participants refuse to explain their results to the researchers",
+    "Because the purpose of the experiment is hidden from participants"
+   ],
+   "aciklama": "When the drop in fluency is steeper than expected, the inference “if I’m struggling more than I expected, I’m not that assertive” is made; the inference rests on a surprise."
+  },
+  {
+   "soru": "In the background music experiment, what happened to those told that the music would make retrieval harder?",
+   "secenekler": [
+    "After 12 instances they found themselves much less assertive",
+    "They found themselves meeker than those who listed 6 instances",
+    "Because of the music they found almost no instances and quit",
+    "They rated themselves equally assertive after 12 and after 6 instances"
+   ],
+   "aciklama": "Because the experience of fluency had been “explained,” it was not used as a heuristic; ratings after 12 and 6 instances were equal."
+  },
+  {
+   "soru": "Which feature of System 1 does the example of the boy in the top hat illustrate?",
+   "secenekler": [
+    "That its expectations can be reset by System 2",
+    "That it recognizes faces and clothing very quickly",
+    "That it sorts the objects it sees into categories",
+    "That it is instinctively protective toward children"
+   ],
+   "aciklama": "Information given in advance (System 2) resets the expectation; you are much less surprised when you see the boy in his top hat."
+  },
+  {
+   "soru": "How did students with a family history behave in the cardiac health study?",
+   "secenekler": [
+    "They applied the availability heuristic more strongly than the other group",
+    "They took the task more lightly than the other group",
+    "They decided based on the content of the instances they recalled",
+    "They refused outright to list their risky behaviors"
+   ],
+   "aciklama": "Those who were personally involved considered the number of instances (content): they felt safer after recalling many safe behaviors and in greater danger after recalling many risky ones."
+  },
+  {
+   "soru": "Which of the following is NOT one of the conditions in which people “go with the flow”?",
+   "secenekler": [
+    "Being engaged in another effortful task at the same time",
+    "Scoring low on a depression scale",
+    "Being a true, experienced expert on the topic",
+    "Having been made to feel powerful"
+   ],
+   "aciklama": "The list mentions “knowledgeable novices” in contrast to “true experts”; true expertise is not a condition for going with the flow."
+  },
+  {
+   "soru": "According to the book, what is the effect of reminding people of a time when they had power?",
+   "secenekler": [
+    "It increases their trust in their own intuition",
+    "It makes them commission more polls",
+    "It markedly raises their perception of risk",
+    "It makes them recall more instances"
+   ],
+   "aciklama": "Reliance on intuition is only in part a personality trait; even a reminder of power increases trust in intuition."
+  },
+  {
+   "soru": "According to the sentences at the end of the chapter, what should a person who underestimates the risks of indoor pollution do?",
+   "secenekler": [
+    "Watch more news",
+    "Trust his own experience",
+    "Ignore expert opinion",
+    "Look at the statistics"
+   ],
+   "aciklama": "“He underestimates the risks of indoor pollution because there are few media stories on them. That’s an availability effect. He should look at the statistics.”"
+  },
+  {
+   "soru": "The availability heuristic is an example of which general mechanism?",
+   "secenekler": [
+    "Loss aversion",
+    "Substitution of questions",
+    "The endowment effect",
+    "The framing effect"
+   ],
+   "aciklama": "Instead of the question about frequency, the question “how easily do instances come to mind?” is answered; substitution produces systematic errors."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Availability heuristic",
+   "arka": "Judging the frequency of a category by the ease with which instances come to mind."
+  },
+  {
+   "on": "The Eugene year",
+   "arka": "1971–72; Oregon Research Institute; host Paul Slovic. At night Kahneman wrote “Attention and Effort.”"
+  },
+  {
+   "on": "XUZONLCJM / TAPCERHOB",
+   "arka": "Without producing any words, we know the second set offers ~10 times as many possibilities or more: no instances are needed for an impression of ease."
+  },
+  {
+   "on": "Procedure for finding biases",
+   "arka": "List the factors other than frequency that make instances easy to find; each is a potential bias."
+  },
+  {
+   "on": "Salient events",
+   "arka": "Celebrity divorces, political sex scandals: easily remembered, so their frequency is exaggerated."
+  },
+  {
+   "on": "Dramatic events",
+   "arka": "A plane crash covered by the media or a car burning at the roadside temporarily increases the availability of the category."
+  },
+  {
+   "on": "Personal experience",
+   "arka": "A judicial error that affects you undermines faith in justice more than one you read about in a newspaper; a vivid example beats statistics."
+  },
+  {
+   "on": "Questions for resisting",
+   "arka": "“Is our belief that thefts by teenagers are a major problem due to a few recent instances in our neighborhood?” “Could it be that I feel no need to get a flu shot because none of my acquaintances got the flu last year?”"
+  },
+  {
+   "on": "Contributions over 100%",
+   "arka": "The self-estimated contributions of spouses/team members add up to more than 100%; everyone remembers their own effort more clearly."
+  },
+  {
+   "on": "Is the bias self-serving?",
+   "arka": "No: spouses also overestimated their share in starting quarrels (less than in desirable outcomes)."
+  },
+  {
+   "on": "Schwarz: 6 or 12?",
+   "arka": "Those who listed 12 assertive behaviors rated themselves LESS assertive; fluency beat the number."
+  },
+  {
+   "on": "The reverse case",
+   "arka": "Those who listed 12 moments when they were “not assertive” rated themselves as quite assertive."
+  },
+  {
+   "on": "Smilers / frowners",
+   "arka": "Frowning increased strain; frowners struggled to find instances and rated themselves as less assertive."
+  },
+  {
+   "on": "Paradoxical findings",
+   "arka": "Many instances → believe you use your bicycle less; many arguments → less confident; many ways to prevent → less avoidable; many advantages → less impressed by the car."
+  },
+  {
+   "on": "The UCLA professor",
+   "arka": "Students who listed more suggestions for improvement rated the course higher."
+  },
+  {
+   "on": "Unexplained unavailability",
+   "arka": "What matters is fluency being worse than expected (a surprise). When the difficulty is explained, the effect disappears."
+  },
+  {
+   "on": "Background music experiment",
+   "arka": "Those told the music would make retrieval harder rated themselves equally assertive after 12 and after 6 instances."
+  },
+  {
+   "on": "The boy in the top hat",
+   "arka": "If you are warned in advance, you are not surprised: System 2 can reset System 1’s expectations on the fly."
+  },
+  {
+   "on": "The cardiac health study",
+   "arka": "Those without a family history judged by fluency, those with one by content; the involved group also expected their behavior to change."
+  },
+  {
+   "on": "Conditions for going with the flow",
+   "arka": "Another effortful task; a good mood; a low depression score; being a knowledgeable novice; high faith in intuition; being (made to feel) powerful."
+  },
+  {
+   "on": "Power and intuition",
+   "arka": "An article that opens with a Bush quotation: even a reminder of power increases trust in intuition."
+  },
+  {
+   "on": "Speaking of: plane crashes",
+   "arka": "“Because of the coincidence of two planes crashing last month, she now prefers to take the train. That’s silly. The risk hasn’t really changed; it is an availability bias.”"
+  },
+  {
+   "on": "Speaking of: indoor pollution",
+   "arka": "“He underestimates the risks of indoor pollution because there are few media stories on them. That’s an availability effect. He should look at the statistics.”"
+  },
+  {
+   "on": "Speaking of: spy movies",
+   "arka": "“She has been watching too many spy movies recently, so she’s seeing conspiracies everywhere.”"
+  },
+  {
+   "on": "Speaking of: the CEO",
+   "arka": "“The CEO has had several successes in a row, so failure doesn’t come easily to her mind. The availability bias is making her overconfident.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

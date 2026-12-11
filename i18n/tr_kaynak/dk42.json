@@ -1,0 +1,503 @@
+{
+ "id": "dk42",
+ "kitap": "kahneman",
+ "bolum": "Kısım 3 — Aşırı Güven",
+ "baslik": "Geçerlilik ve Beceri Yanılsaması",
+ "alt": "Tahminlerimizin işe yaramadığını bilmek, onlara duyduğumuz güveni değiştirmez",
+ "ozet": "Bölüm 20'nin ilk yarısı, Kahneman'ın orduda subay adaylarını değerlendirirken keşfettiği “geçerlilik yanılsamasını” ve öznel güvenin bir duygu olduğunu anlatıyor. Ardından Odean'ın bireysel yatırımcı araştırmaları, yatırım fonları ve servet danışmanlarının verileriyle borsada hisse seçme becerisinin büyük ölçüde bir yanılsama olduğunu gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Tutarlılıktan doğan güven",
+   "metin": "Sistem 1 az kanıtla sonuca atlamak üzere tasarlanmıştır ve sıçrayışlarının büyüklüğünü bilmek üzere tasarlanmamıştır. WYSIATI yüzünden yalnızca eldeki kanıt sayılır. Tutarlılıktan doğan güven (confidence by coherence) nedeniyle görüşlerimize duyduğumuz öznel güven, Sistem 1 ve Sistem 2'nin kurduğu hikâyenin tutarlılığını yansıtır. Kanıtın miktarı ve kalitesi pek önemli değildir, çünkü zayıf kanıt çok iyi bir hikâye çıkarabilir. En önemli inançlarımızın bazıları için, sevdiğimiz ve güvendiğimiz insanların da öyle inanması dışında hiçbir kanıtımız yoktur. Kahneman'a göre ne kadar az bildiğimizi düşünürsek inançlarımıza duyduğumuz güven saçmadır; ama aynı zamanda gereklidir.",
+   "noktalar": [
+    "Sistem 1 sıçrayışının büyüklüğünü bilmez",
+    "Güven, hikâyenin tutarlılığını yansıtır",
+    "Kanıtın miktarı ve kalitesi az önemsenir",
+    "Bazı inançların tek dayanağı sevdiklerimizin inancıdır",
+    "Güvenimiz hem saçma hem gerekli"
+   ]
+  },
+  {
+   "baslik": "Liderliksiz grup görevi (leaderless group challenge)",
+   "metin": "Kahneman, İsrail ordusunda askerlik yaparken Psikoloji Birimi'nde subay adaylarını değerlendirmeye yardım ediyordu; kullanılan yöntemler İngiliz ordusunun İkinci Dünya Savaşı'nda geliştirdiği yöntemlerdi. Testlerden birinde rütbe işaretleri sökülmüş, sadece numaralı etiket taşıyan birbirine yabancı sekiz aday, yerdeki uzun bir kütüğü yaklaşık 1,8 metre yüksekliğindeki bir duvara taşımak zorundaydı. Kütük yere ya da duvara, kimse de duvara değmeden bütün grup karşıya geçmeliydi; aksi hâlde baştan başlıyorlardı. Değerlendiriciler kimin liderliği aldığını, kimin reddedildiğini, kimin inatçı, itaatkâr, kibirli, sabırlı ya da pes eden biri olduğunu not etti. Fikri reddedilince çalışmayı bırakan kıskançlığı, bir arkadaşının hatası yüzünden ona çıkışanları, yorgun takım yeniden başlarken öne çıkanları gördüler. Stres altında her adamın gerçek doğasının ortaya çıktığını hissediyorlardı; izlenimleri gökyüzünün rengi kadar doğrudan ve ikna ediciydi.",
+   "noktalar": [
+    "Sekiz yabancı aday, kütük ve yaklaşık 1,8 m'lik duvar",
+    "Yöntem İngiliz ordusundan (İkinci Dünya Savaşı) alınmıştı",
+    "Liderlik, işbirliği, inat, kriz tepkisi gözlendi",
+    "İzlenimler “gökyüzünün rengi kadar” net geliyordu"
+   ]
+  },
+  {
+   "baslik": "Geçerlilik yanılsaması (illusion of validity)",
+   "metin": "Gözlemler tutarlı bir hikâyede birleşince değerlendiriciler tahminlerinden tamamen emindi: “Bu asla başaramaz”, “Bu yıldız olacak” diyebiliyorlardı. Oysa birkaç ayda bir yapılan geri bildirim oturumlarında adayların subay okulundaki performansını öğreniyorlardı ve sonuç hep aynıydı: tahmin güçleri ihmal edilebilir düzeydeydi, kör tahminden biraz iyiydi. Kötü haberden sonra bir süre moralleri bozuldu, ama ertesi gün yeni adaylar geldi; duvar, kütük ve birkaç dakika içinde yine “gerçek doğalar” ortaya çıktı. Genel başarısızlık bilgisi ne güvenlerini sarstı ne tahminlerini ılımlılaştırdı. Kahneman bunu, çizgilerin eşit olduğunu bildiğimiz hâlde farklı görmeye devam ettiğimiz Müller-Lyer illüzyonuna benzetti ve deneyime “geçerlilik yanılsaması” adını verdi. Bu, keşfettiği ilk bilişsel yanılsamaydı.",
+   "noktalar": [
+    "Tahminlerin işe yaramadığı geri bildirimle biliniyordu",
+    "Bu bilgi bireysel tahminlere güveni hiç değiştirmedi",
+    "Müller-Lyer benzetmesi: bilsen de yanılsamayı görmeye devam edersin",
+    "Kahneman'ın keşfettiği ilk bilişsel yanılsama"
+   ]
+  },
+  {
+   "baslik": "Yanılsamanın arkasındaki mekanizmalar",
+   "metin": "Kahneman geriye bakınca bu hikâyede kitabın ana temalarını görür. Askerlerin geleceğine dair beklentiler açık bir ikame örneğiydi, özellikle de temsil edicilik buluşsalının. Yapay bir ortamda bir saatlik davranış gözlemi, subay eğitimi ve savaştaki liderlik hakkında bilgi veriyormuş gibi geldi. Tahminler tamamen ortalamaya dönüşsüzdü (nonregressive): zayıf kanıttan büyük başarı ya da başarısızlık öngörmekten çekinmediler. Bu bir WYSIATI örneğiydi; adayın ileride nasıl bir subay olacağını belirleyecek etkenler hakkındaki cehaletlerini temsil etmenin iyi bir yolu yoktu. En çarpıcı nokta, genel kuralı bilmenin bireysel vakalara güveni etkilememesiydi. Bu, Nisbett ve Borgida'nın öğrencilerine benzer: istatistiklere inanmışlar ama videodaki kişinin yardım edip etmeyeceğine karar verirken temel oranları kullanmamışlardı. İnsanlar genelden özele çıkarım yapmaya isteksizdir.",
+   "noktalar": [
+    "İkame ve temsil edicilik buluşsalı",
+    "Dönüşsüz tahmin: zayıf kanıttan uç tahmin",
+    "WYSIATI: bilinmeyen etkenler hesaba katılmaz",
+    "Genel kuralı bilmek tekil vakaya yansımaz",
+    "Nisbett ve Borgida: özele genelden çıkarım yapılmaz"
+   ]
+  },
+  {
+   "baslik": "Güven bir duygudur, bir hesap değil",
+   "metin": "Bir yargıya duyulan öznel güven, o yargının doğru olma olasılığının akıl yürüterek yapılmış bir değerlendirmesi değildir. Güven bir duygudur; bilginin tutarlılığını ve onu işlemenin bilişsel kolaylığını yansıtır. Kahneman'ın önerisi şudur: belirsizlik itiraflarını ciddiye almak akıllıcadır. Yüksek güven beyanları ise size esas olarak o kişinin kafasında tutarlı bir hikâye kurduğunu söyler; hikâyenin doğru olduğunu değil.",
+   "noktalar": [
+    "Öznel güven ≠ doğruluk olasılığının hesabı",
+    "Güven = tutarlılık + bilişsel kolaylık duygusu",
+    "Belirsizlik itiraflarını ciddiye al",
+    "Yüksek güven sadece tutarlı bir hikâye olduğunu gösterir"
+   ]
+  },
+  {
+   "baslik": "“Hisseyi satınca kim alıyor?”",
+   "metin": "1984'te Kahneman, Amos Tversky ve Richard Thaler bir Wall Street firmasını ziyaret etti. Kahneman kıdemli yatırım yöneticisine “Bir hisseyi sattığınızda onu kim alıyor?” diye sordu. Adam belirsiz bir şekilde pencereye doğru el salladı; alıcının kendisine çok benzeyen başka biri olduğunu düşünüyordu. Bu tuhaftı: Biri neden alıyor, öbürü neden satıyordu? Satıcılar, alıcıların bilmediği neyi bildiklerini düşünüyordu? Tek bir hissenin bir günde 100 milyondan fazla adedinin el değiştirmesi olağandır. Alıcılar ve satıcılar çoğunlukla aynı bilgiye sahiptir; farklı görüşlere sahip oldukları için alışveriş yaparlar. Bilmece, her iki tarafın da mevcut fiyatın yanlış olduğuna ve fiyatın ne olması gerektiğini piyasadan iyi bildiklerine inanmasıdır. Kahneman'a göre çoğu için bu inanç bir yanılsamadır; koca bir sektör büyük ölçüde beceri yanılsaması üzerine kurulmuş gibidir.",
+   "noktalar": [
+    "Alıcı ve satıcı genelde aynı bilgiye sahiptir",
+    "İşlemin nedeni farklı görüşlerdir",
+    "İki taraf da fiyatın yanlış olduğuna inanır",
+    "Kahneman: sektör büyük ölçüde beceri yanılsamasına dayanıyor"
+   ]
+  },
+  {
+   "baslik": "Etkin piyasa teorisi (Malkiel, “A Random Walk Down Wall Street”)",
+   "metin": "Yatırım sektöründe herkesin okuduğu Burton Malkiel'in kitabının ana fikri, bir hissenin fiyatının şirketin değeri hakkındaki tüm mevcut bilgiyi ve hissenin geleceğine dair en iyi tahminleri içerdiğidir. Bazıları fiyatın yarın yükseleceğine inanırsa bugün daha çok alır, bu da fiyatı hemen yükseltir. Bir piyasadaki tüm varlıklar doğru fiyatlanmışsa kimse işlem yaparak kazanmayı ya da kaybetmeyi bekleyemez. Kahneman'ın ifadesiyle kusursuz fiyatlar zekâya yer bırakmaz ama aptalları da kendi ahmaklıklarından korur. Ancak teori tam doğru değildir: pek çok bireysel yatırımcı işlem yaparak sürekli kaybeder; dart atan bir şempanzenin bile beceremeyeceği bir başarı.",
+   "noktalar": [
+    "Fiyat tüm mevcut bilgiyi içerir",
+    "Doğru fiyatta işlemden beklenen kazanç da kayıp da yoktur",
+    "Kusursuz fiyat zekâya yer bırakmaz, aptalı da korur",
+    "Gerçekte bireysel yatırımcılar sürekli kaybediyor"
+   ]
+  },
+  {
+   "baslik": "Odean'ın bulguları: satılan hisse alınandan iyi gitti",
+   "metin": "Kahneman'ın eski öğrencisi, UC Berkeley'den Terry Odean, yedi yıllık dönemi kapsayan 10.000 bireysel aracı kurum hesabını, yaklaşık 163.000 işlemi inceledi. Bir yatırımcının bir hisseyi satıp kısa süre sonra başka bir hisse aldığı tüm durumları belirledi; yatırımcı böylece alacağı hissenin satacağından iyi gideceğini düşündüğünü ortaya koyuyordu. İşlemden sonraki bir yıllık getirileri karşılaştırınca sonuç açıkça kötüydü: satılan hisseler alınanlardan, işlem maliyetlerinin de ötesinde, yılda ortalama 3,2 puan daha iyi performans gösterdi. Bu bir ortalamaydı; bazıları çok daha iyi, bazıları çok daha kötü yaptı. Ama bireysel yatırımcıların büyük çoğunluğu için duş alıp hiçbir şey yapmamak, akıllarına gelen fikirleri uygulamaktan daha iyi bir politika olurdu.",
+   "noktalar": [
+    "10.000 hesap, 7 yıl, ~163.000 işlem",
+    "Satılan hisse, alınandan yılda 3,2 puan iyi gitti",
+    "Fark işlem maliyetlerinin üzerinde",
+    "Çoğu yatırımcı için hiçbir şey yapmamak daha iyiydi"
+   ]
+  },
+  {
+   "baslik": "Çok işlem yapanlar, erkekler ve yanlış hisseler",
+   "metin": "Odean ve Brad Barber'ın “Trading Is Hazardous to Your Wealth” başlıklı makalesine göre ortalamada en aktif işlem yapanlar en kötü sonuçları aldı, en az işlem yapanlar en yüksek getiriyi elde etti. “Boys Will Be Boys” makalesinde ise erkeklerin işe yaramaz fikirlerine kadınlardan belirgin şekilde daha sık göre davrandığını ve bu yüzden kadınların daha iyi yatırım sonuçları aldığını gösterdiler. Her işlemin karşı tarafında genellikle bireysel yatırımcıların hatalarından yararlanmaya hazır kurumlar ve profesyoneller vardır. Bireysel yatırımcılar kazancı kilitlemek için değer kazanmış “kazananları” satıp kaybedenleri tutmayı sever; oysa yakın dönemin kazananları kısa vadede kaybedenlerden iyi gitme eğilimindedir. Ayrıca haberlerde oldukları için dikkatlerini çeken şirketlere üşüşürler; profesyoneller habere daha seçici tepki verir. Kahneman'a göre bu, profesyonellerin kendilerine yakıştırdığı “akıllı para” (smart money) etiketini bir ölçüde haklı çıkarır.",
+   "noktalar": [
+    "En aktif işlemciler en kötü sonucu aldı",
+    "Erkekler fikirlerine daha sık göre davrandı; kadınlar daha iyi kazandı",
+    "Hata 1: kazananı satıp kaybedeni tutmak",
+    "Hata 2: haberdeki şirkete üşüşmek",
+    "Profesyoneller “akıllı para” etiketini kısmen hak ediyor"
+   ]
+  },
+  {
+   "baslik": "Becerinin testi: kalıcı başarı",
+   "metin": "Profesyoneller amatörlerden ciddi miktarda servet çekebilir, ama piyasayı yıldan yıla tutarlı biçimde yenecek beceriye sahip hisse seçici ya hiç yoktur ya çok azdır. Herhangi bir becerinin varlığının teşhisi, bireysel başarı farklarının tutarlılığıdır. Mantık basittir: bir yıldaki farklar tamamen şanstan kaynaklanıyorsa sıralama düzensizce değişir ve yıldan yıla korelasyon sıfır olur. Beceri varsa sıralamalar daha istikrarlıdır. Golfçülerde, otomobil satıcılarında, ortodontistlerde ya da otoyoldaki hızlı gişe görevlilerinde beceriyi bu kalıcılıkla teyit ederiz. Yatırım fonlarında ise elli yılı aşkın araştırma kesindir: fon yöneticilerinin büyük çoğunluğu için hisse seçmek poker oynamaktan çok zar atmaya benzer. Herhangi bir yılda fonların en az üçte ikisi genel piyasanın altında kalır ve fon sonuçlarının yıldan yıla korelasyonu sıfırın biraz üstündedir. Çok etkin piyasalarda bilgili tahminler kör tahminlerden daha isabetli değildir.",
+   "noktalar": [
+    "Becerinin teşhisi: farkların yıldan yıla tutarlılığı",
+    "Şans varsa yıldan yıla korelasyon sıfıra yakın olur",
+    "Fonların en az 2/3'ü her yıl piyasanın altında kalır",
+    "Fon seçimi poker değil, zar atmak gibidir",
+    "Etkin piyasada bilgili tahmin = kör tahmin"
+   ]
+  },
+  {
+   "baslik": "Servet danışmanları: 28 korelasyonun ortalaması .01",
+   "metin": "Kahneman, çok varlıklı müşterilere hizmet veren bir firmanın yatırım danışmanlarına konuşma yapmaya davet edildi ve yaklaşık yirmi beş anonim danışmanın sekiz yıllık sonuçlarını gösteren bir tablo aldı. Her danışmanın yıllık puanı, yıl sonu priminin ana belirleyicisiydi. Her yıl çifti arasındaki sıralama korelasyonunu hesapladı: 28 korelasyon katsayısı. Zayıf bir beceri kalıcılığı bulmayı bekliyordu, ama ortalama .01 çıktı; yani sıfır. Sonuçlar bir beceri oyununa değil zar yarışmasına benziyordu. Seminerden önceki akşam primleri belirleyen üst yöneticilerle yemekte korelasyonu tahmin etmelerini istediler; “çok yüksek değil” dediler ama kimse sıfır beklemiyordu. Mesaj, firmanın şansı beceri gibi ödüllendirdiğiydi. Yöneticiler buna inanmamazlık etmedi ama bulgular büyük ihtimalle halının altına süpürüldü. Ertesi sabah danışmanların tepkisi de aynı ölçüde kayıtsızdı.",
+   "noktalar": [
+    "~25 danışman, 8 yıl, 28 korelasyon",
+    "Ortalama korelasyon .01 = sıfır",
+    "Firma şansı beceri gibi ödüllendiriyordu",
+    "Yöneticiler sıfır beklemiyordu; bulgu sindirilmedi",
+    "Danışmanlara kendi yargı deneyimi istatistikten daha ikna edici geldi"
+   ]
+  },
+  {
+   "baslik": "“Bunu kimse elimden alamaz”: sindirilemeyen gerçekler",
+   "metin": "Seminerden sonra Kahneman'ı havaalanına bırakan yöneticilerden biri, biraz savunmacı bir tavırla firmaya çok iyi kazandırdığını ve bunu kimsenin elinden alamayacağını söyledi. Kahneman gülümsedi ve sustu; ama içinden, bu sabah tam da bunu elinden aldığını, başarısı büyük ölçüde şanstan kaynaklanıyorsa bunun için ne kadar övgü hak ettiğini düşündü. Kahneman'a göre beceri yanılsaması yalnızca bireysel bir sapma değil, sektörün kültürüne derinden işlemiş bir şeydir. İnsanların geçimini ve özsaygısını tehdit eden, temel varsayımlara meydan okuyan gerçekler basitçe emilmez; zihin onları sindirmez. Bu özellikle performansa dair istatistiksel çalışmalar için geçerlidir: bunlar, kişisel deneyim izlenimleriyle çatıştığında insanların genellikle görmezden geldiği temel oran bilgisi sunar.",
+   "noktalar": [
+    "Başarı şanstan geliyorsa övgü hakkı sorgulanır",
+    "Beceri yanılsaması sektör kültürüne işlemiştir",
+    "Geçimi ve özsaygıyı tehdit eden gerçekler sindirilmez",
+    "İstatistik, kişisel deneyimle çatışınca görmezden gelinir"
+   ]
+  }
+ ],
+ "puf": [
+  "Birinin çok emin konuşması sana hikâyesinin tutarlı olduğunu söyler, doğru olduğunu değil; kanıtı ayrıca sor.",
+  "Kendi kesin tahminlerin için de geri bildirim kaydı tut: geçmişte benzer tahminlerin ne kadar tuttu?",
+  "Bir mülakatta ya da kısa bir gözlemde “gerçek doğasını gördüm” hissine kapıldığında, bu gözlemin geleceği ne kadar öngördüğünü sor.",
+  "Genel bir istatistiği biliyorsan, önündeki tekil vakayı değerlendirirken de onu gerçekten kullan.",
+  "Bir hisse alıp satmadan önce kendine sor: “Karşı taraf neyi bilmiyor da ben biliyorum?”",
+  "İşlem sıklığını azalt: Barber ve Odean'a göre en az işlem yapanlar en yüksek getiriyi aldı.",
+  "Sadece kâr kilitlemek için kazanan hisseyi satıp kaybedeni tutma refleksini fark et.",
+  "Haberlerde çok konuşulan bir şirkete sırf dikkatini çektiği için yönelme.",
+  "Bir fon ya da yöneticinin başarısını değerlendirirken tek yıla değil, sonuçların yıldan yıla tutarlılığına bak.",
+  "Primleri ve ödülleri belirlerken şansla beceriyi ayırmanın yolunu ara; yoksa şansı ödüllendirirsin.",
+  "Kendi başarını değerlendirirken “Bunun ne kadarı şanstı?” sorusunu dürüstçe sor.",
+  "Belirsizliği itiraf eden bir uzmanı küçümseme; bu itiraf yüksek güven beyanından daha bilgilendirici olabilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir işe alım günü düzenliyorsun. Adayları bir saatlik grup çalışmasında izledikten sonra hangisinin “doğuştan lider” olduğunu net biçimde gördüğünü hissediyorsun. Geçmiş kayıtlar ise bu tür grup çalışmalarının iş performansını çok zayıf öngördüğünü gösteriyor.",
+   "soru": "Kahneman'ın deneyiminden çıkan en doğru tavır hangisidir?",
+   "secenekler": [
+    "İzlenimin çok net olduğu için geçmiş kayıtları bu sefer önemsememek",
+    "Güçlü izlenime rağmen tahmini geçmiş kayıtlara göre yumuşatmak",
+    "Grup çalışmasını uzatarak izlenimini kesinleştirmek",
+    "Adaylara doğrudan liderlik yeteneklerini sormak"
+   ],
+   "aciklama": "Geçerlilik yanılsamasında genel başarısızlık bilgisi bireysel tahminlere güveni değiştirmez. Doğru tavır, güçlü izlenime rağmen tahmini geçmiş verilere göre ılımlılaştırmaktır."
+  },
+  {
+   "durum": "Bir arkadaşın, şirketin bilançosunu ve yönetimini çok iyi analiz ettiğini, bu yüzden hissenin kesin yükseleceğini söylüyor.",
+   "soru": "Kahneman'a göre arkadaşının analizindeki eksik soru hangisidir?",
+   "secenekler": [
+    "Şirketin rakiplerinin kim olduğu",
+    "Yönetimin ne kadar deneyimli olduğu",
+    "Bu bilginin zaten fiyata yansıyıp yansımadığı",
+    "Bilançonun hangi muhasebe standardıyla hazırlandığı"
+   ],
+   "aciklama": "Şirketi değerlendirme becerisi hisse alım satımında başarı için yeterli değildir; asıl soru bu bilginin zaten fiyata yansıyıp yansımadığıdır."
+  },
+  {
+   "durum": "Portföyünde biri %40 kazandırmış, biri %20 kaybettirmiş iki hisse var. Nakde ihtiyacın var ve içgüdün “kârı realize et” diyor.",
+   "soru": "Barber ve Odean'ın bulgularına göre bireysel yatırımcıların tipik hatası nedir?",
+   "secenekler": [
+    "Kazananı satıp kaybedeni tutmak",
+    "Kaybedeni satıp kazananı tutmak",
+    "İki hisseyi birden satıp nakde geçmek",
+    "İki hisseyi birden tutmak"
+   ],
+   "aciklama": "Bireysel yatırımcılar kazancı kilitlemek için kazananları satar, kaybedenleri tutar; oysa yakın dönemin kazananları kısa vadede kaybedenlerden iyi gitme eğilimindedir."
+  },
+  {
+   "durum": "Bir fon geçen yıl piyasayı %15 yendi ve reklamlarında bunu öne çıkarıyor. Birikimini bu fona aktarmayı düşünüyorsun.",
+   "soru": "Kahneman'ın beceri testine göre ilk bakman gereken şey nedir?",
+   "secenekler": [
+    "Fon yöneticisinin eğitim geçmişi ve sertifikaları",
+    "Fonun yönetim ücretinin düzeyi",
+    "Fonun geçen yılki getiri rakamının ne kadar büyük olduğu",
+    "Fonun başarısının yıldan yıla tutarlı olup olmadığı"
+   ],
+   "aciklama": "Becerinin teşhisi, başarı farklarının kalıcılığıdır. Fon sonuçlarının yıldan yıla korelasyonu sıfırın biraz üstündedir; tek yıllık başarı büyük ölçüde şanstır."
+  },
+  {
+   "durum": "Bir aracı kurumda çalışıyorsun. Üst yönetim, danışmanların yıllık getirilerine göre prim dağıtıyor. Verileri incelediğinde danışman sıralamalarının yıldan yıla neredeyse hiç ilişkili olmadığını görüyorsun.",
+   "soru": "Bu bulgu en çok neyi gösterir?",
+   "secenekler": [
+    "Danışmanların bazılarının çok yetenekli olduğunu",
+    "Firmanın şansı beceri gibi ödüllendirdiğini",
+    "Piyasanın o yıllarda çok oynak olduğunu",
+    "Prim sisteminin yeterince cömert olmadığını"
+   ],
+   "aciklama": "Kahneman'ın servet danışmanları verisinde de 28 korelasyonun ortalaması .01 çıkmıştı; mesaj, firmanın şansı beceri gibi ödüllendirdiğiydi."
+  },
+  {
+   "durum": "Bir doktor, kayıtların bu hastalığın seyrinin büyük ölçüde öngörülemez olduğunu gösterdiğini biliyor; yine de senin vakanda ne olacağından çok emin konuşuyor.",
+   "soru": "Bu durum hangi kavrama örnektir?",
+   "secenekler": [
+    "Kayıptan kaçınma",
+    "Çapalama etkisi",
+    "Geçerlilik yanılsaması",
+    "Erişilebilirlik çağlayanı"
+   ],
+   "aciklama": "Bölüm sonundaki örnek cümle tam da budur: genel kayıt öngörülemezliği gösterirken bireysel vakada yüksek güven, geçerlilik yanılsamasıdır."
+  },
+  {
+   "durum": "Elinde etkin piyasa teorisini kabul eden ama her hafta onlarca işlem yapan bir tanıdığın var. “Ben piyasadan akıllıyım” diyor.",
+   "soru": "Bölümün sonundaki örnek cümleye göre ona hangi soru sorulmalı?",
+   "secenekler": [
+    "“Piyasadan akıllı olduğuna seni ne inandırıyor?”",
+    "“Hangi sektörlere daha çok yatırım yapıyorsun?”",
+    "“İşlem maliyetlerini nasıl düşürüyorsun?”",
+    "“Piyasa haberlerini hangi kaynaktan takip ediyorsun?”"
+   ],
+   "aciklama": "Bölüm sonundaki cümle: “Onu piyasadan akıllı olduğuna ne inandırıyor? Bu bir beceri yanılsaması mı?”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre görüşlerimize duyduğumuz öznel güven esas olarak neyi yansıtır?",
+   "secenekler": [
+    "Toplanan kanıtın miktarını",
+    "Kurulan hikâyenin tutarlılığını",
+    "Kanıtın kalitesini ve kaynağını",
+    "Uzmanların konudaki ortak görüşünü"
+   ],
+   "aciklama": "Tutarlılıktan doğan güven nedeniyle öznel güven, hikâyenin tutarlılığını yansıtır; kanıtın miktarı ve kalitesi pek önemsenmez."
+  },
+  {
+   "soru": "Liderliksiz grup görevinde adaylar ne yapmak zorundaydı?",
+   "secenekler": [
+    "Bir halatla yüksek bir duvara sırayla tırmanmak",
+    "Bir kütüğü duvara değdirmeden karşıya geçmek",
+    "Bir köprü inşa edip nehri geçmek",
+    "Haritayla bir hedefe ulaşmak"
+   ],
+   "aciklama": "Sekiz aday uzun bir kütüğü yaklaşık 1,8 metrelik duvara taşıyıp kütük ve kimse duvara değmeden karşıya geçmeliydi."
+  },
+  {
+   "soru": "Ordudaki değerlendirme yöntemleri nereden alınmıştı?",
+   "secenekler": [
+    "Amerikan ordusunun Kore Savaşı yöntemlerinden",
+    "İsrail ordusunun sıfırdan kendi geliştirdiği özgün testlerden",
+    "İngiliz ordusunun İkinci Dünya Savaşı yöntemlerinden",
+    "Fransız ordusunun subay okulundan"
+   ],
+   "aciklama": "Kahneman, İngiliz ordusunun İkinci Dünya Savaşı'nda geliştirdiği yöntemleri kullandıklarını anlatır."
+  },
+  {
+   "soru": "Geri bildirim oturumları değerlendiricilerin tahminleri hakkında ne gösterdi?",
+   "secenekler": [
+    "Tahminlerin çok isabetli olduğunu",
+    "Tahminlerin kör tahminden kötü olduğunu",
+    "Tahminlerin yalnızca liderlik için doğru olduğunu",
+    "Tahmin gücünün ihmal edilebilir düzeyde olduğunu"
+   ],
+   "aciklama": "Tahminleri kör tahminden biraz iyiydi ama fazla değil; tahmin güçleri ihmal edilebilir düzeydeydi."
+  },
+  {
+   "soru": "Kahneman geçerlilik yanılsamasını hangi görsel illüzyona benzetti?",
+   "secenekler": [
+    "Müller-Lyer illüzyonu",
+    "Necker küpü",
+    "Ponzo illüzyonu",
+    "Ebbinghaus daireleri illüzyonu"
+   ],
+   "aciklama": "Müller-Lyer'de çizgilerin eşit olduğunu bilsek de farklı görürüz; değerlendiriciler de tahminlerin işe yaramadığını bilse de geçerli hissetmeye devam etti."
+  },
+  {
+   "soru": "Geçerlilik yanılsamasının en çarpıcı yanı neydi?",
+   "secenekler": [
+    "Değerlendiricilerin hiçbir zaman geri bildirim almaması",
+    "Genel başarısızlık bilgisinin güveni etkilememesi",
+    "Adayların testlerde hile yapması",
+    "Tahminlerin zamanla iyileşmesi"
+   ],
+   "aciklama": "Tahmin edemediklerini genel bir gerçek olarak biliyorlardı, ama her bir tahmin geçerliymiş gibi hissetmeye ve davranmaya devam ettiler."
+  },
+  {
+   "soru": "Değerlendiricilerin tahminleri neden “dönüşsüz” (nonregressive) idi?",
+   "secenekler": [
+    "Ortalama tahminlerde inatla ısrar ettikleri için",
+    "Adayları tekrar tekrar test ettikleri için",
+    "Zayıf kanıttan uç sonuçlar öngördükleri için",
+    "Geçmiş verileri tahminlere kattıkları için"
+   ],
+   "aciklama": "Zayıf kanıttan büyük başarı ya da başarısızlık öngörmekten çekinmediler; tahminlerini ortalamaya doğru çekmediler."
+  },
+  {
+   "soru": "Kahneman'a göre yüksek güven beyanı size esas olarak ne söyler?",
+   "secenekler": [
+    "Kişinin konuda uzman olduğunu",
+    "Anlattığı hikâyenin büyük olasılıkla doğru olduğunu",
+    "Kişinin kanıtı dikkatle tarttığını",
+    "Kişinin kafasında tutarlı bir hikâye kurduğunu"
+   ],
+   "aciklama": "Güven bir duygudur; yüksek güven, tutarlı bir hikâye kurulduğunu gösterir, hikâyenin doğru olduğunu değil."
+  },
+  {
+   "soru": "Kahneman Wall Street'teki yöneticiye “Hisseyi satınca kim alıyor?” diye sorduğunda yönetici ne yaptı?",
+   "secenekler": [
+    "Pencereye doğru belirsizce el salladı",
+    "Büyük kurumların adını saydı",
+    "Soruyu cevapsız bırakıp konuyu değiştirdi",
+    "Küçük yatırımcıları işaret etti"
+   ],
+   "aciklama": "Pencereye doğru el sallayarak alıcının kendisine çok benzeyen başka biri olduğunu ima etti."
+  },
+  {
+   "soru": "Malkiel'in ana fikrine göre bir hissenin fiyatı neyi içerir?",
+   "secenekler": [
+    "Yalnızca geçmiş fiyat hareketlerini",
+    "Şirket hakkındaki tüm mevcut bilgiyi",
+    "Sadece kurumsal yatırımcıların görüşlerini",
+    "Yalnızca şirketin son bilançosunu"
+   ],
+   "aciklama": "Fiyat, şirketin değeri hakkındaki tüm mevcut bilgiyi ve hissenin geleceğine dair en iyi tahminleri içerir."
+  },
+  {
+   "soru": "Odean'ın incelediği veri setinin kapsamı neydi?",
+   "secenekler": [
+    "1.000 hesap, 3 yıl",
+    "50.000 hesap, 10 yıl",
+    "10.000 hesap, 7 yıl",
+    "25.000 hesap, 5 yıl"
+   ],
+   "aciklama": "Yedi yılı kapsayan 10.000 bireysel aracı kurum hesabı, yaklaşık 163.000 işlem."
+  },
+  {
+   "soru": "Odean'a göre bireysel yatırımcıların sattığı hisseler, aldıklarından yılda ortalama ne kadar daha iyi gitti?",
+   "secenekler": [
+    "1,2 puan",
+    "5 puandan fazla",
+    "0,5 puan",
+    "3,2 puan"
+   ],
+   "aciklama": "İşlem maliyetlerinin de ötesinde yılda ortalama 3,2 puan."
+  },
+  {
+   "soru": "“Boys Will Be Boys” makalesinin bulgusu nedir?",
+   "secenekler": [
+    "Erkekler daha çok işlem yaptı, kadınlar daha iyi kazandı",
+    "Erkekler daha az işlem yaptı ve sonuçta daha yüksek getiri aldı",
+    "Kadınlar daha riskli ve oynak hisseler seçti",
+    "Cinsiyetler arasında anlamlı bir getiri farkı çıkmadı"
+   ],
+   "aciklama": "Erkekler işe yaramaz fikirlerine göre kadınlardan belirgin şekilde daha sık davrandı; sonuç olarak kadınlar daha iyi getiri elde etti."
+  },
+  {
+   "soru": "Bireysel yatırımcıların yanlış hisse almalarının bir nedeni nedir?",
+   "secenekler": [
+    "Yalnızca temettü veren hisselere odaklanmaları",
+    "Haberlerdeki şirketlere üşüşmeleri",
+    "Sadece yabancı hisseleri tercih etmeleri",
+    "Profesyonellerin önerilerini körü körüne izlemeleri"
+   ],
+   "aciklama": "Bireysel yatırımcılar haberlerde olduğu için dikkatlerini çeken şirketlere yönelir; profesyoneller habere daha seçici tepki verir."
+  },
+  {
+   "soru": "Kahneman'a göre herhangi bir becerinin varlığının teşhisi nedir?",
+   "secenekler": [
+    "Tek bir yılda elde edilen en yüksek başarı düzeyi",
+    "Uzun eğitim süreci ve resmî sertifikalar",
+    "Bireysel başarı farklarının zaman içinde tutarlılığı",
+    "Meslektaşların kişiye duyduğu saygı ve güvenin derecesi"
+   ],
+   "aciklama": "Beceri varsa sıralamalar istikrarlıdır; şans varsa yıldan yıla korelasyon sıfıra yakındır."
+  },
+  {
+   "soru": "Kitaba göre herhangi bir yılda yatırım fonlarının ne kadarı genel piyasanın altında kalır?",
+   "secenekler": [
+    "Yaklaşık üçte biri",
+    "Yaklaşık yarısı",
+    "Yaklaşık dörtte biri",
+    "En az üçte ikisi"
+   ],
+   "aciklama": "Tipik olarak her üç fondan en az ikisi herhangi bir yılda piyasanın altında performans gösterir."
+  },
+  {
+   "soru": "Servet danışmanlarının 8 yıllık sıralamaları için hesaplanan 28 korelasyonun ortalaması kaçtı?",
+   "secenekler": [
+    ".01",
+    ".15",
+    ".30",
+    ".45 civarında"
+   ],
+   "aciklama": "Ortalama .01, yani sıfır; sonuçlar beceri oyunu değil zar yarışması gibiydi."
+  },
+  {
+   "soru": "Kahneman, beceri yanılsamasını sarsan istatistiklerin neden “sindirilmediğini” söyler?",
+   "secenekler": [
+    "İstatistiklerin çok karmaşık olması nedeniyle",
+    "Geçimi ve özsaygıyı tehdit ettikleri için",
+    "Verilerin güvenilir bulunmaması nedeniyle",
+    "Yöneticilerin istatistik bilmemesi nedeniyle"
+   ],
+   "aciklama": "Temel varsayımlara meydan okuyan ve insanların geçimini, özsaygısını tehdit eden gerçekler basitçe emilmez."
+  },
+  {
+   "soru": "Nisbett ve Borgida'nın öğrencileriyle olan benzerlik neyi gösterir?",
+   "secenekler": [
+    "İnsanların istatistiklere hiç inanmadığını",
+    "Videoların yanıltıcı olduğunu",
+    "Genelden özele çıkarımın zor yapıldığını",
+    "Öğrencilerin askerlerden daha iyi tahmin yaptığını"
+   ],
+   "aciklama": "Öğrenciler istatistiklere inandı ama videodaki bireyle ilgili yargılarında temel oranları kullanmadı."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Tutarlılıktan doğan güven (confidence by coherence)",
+   "arka": "Görüşe duyulan güven, kanıtın miktarını değil, kurulan hikâyenin tutarlılığını yansıtır."
+  },
+  {
+   "on": "İnançlarımıza duyduğumuz güven",
+   "arka": "Ne kadar az bildiğimiz düşünülürse saçmadır; ama aynı zamanda gereklidir."
+  },
+  {
+   "on": "Liderliksiz grup görevi",
+   "arka": "Sekiz yabancı aday, uzun kütük ve ~1,8 m'lik duvar; liderlik, işbirliği ve kriz tepkisi gözlenir."
+  },
+  {
+   "on": "Geçerlilik yanılsaması (illusion of validity)",
+   "arka": "Tahminlerin işe yaramadığını bildiğimiz hâlde her bir tahmini geçerli hissetmeye devam etmek."
+  },
+  {
+   "on": "Müller-Lyer benzetmesi",
+   "arka": "Çizgilerin eşit olduğunu bilsek de farklı görürüz; bilgi, algıyı değil en fazla davranışı değiştirir."
+  },
+  {
+   "on": "Kahneman'ın ilk bilişsel yanılsaması",
+   "arka": "Ordudaki aday değerlendirmelerinde fark ettiği geçerlilik yanılsaması."
+  },
+  {
+   "on": "Dönüşsüz (nonregressive) tahmin",
+   "arka": "Zayıf kanıttan uç başarı ya da başarısızlık öngörmek; tahmini ortalamaya çekmemek."
+  },
+  {
+   "on": "Öznel güven nedir?",
+   "arka": "Bir duygu: bilginin tutarlılığını ve işlemenin bilişsel kolaylığını yansıtır, olasılık hesabı değildir."
+  },
+  {
+   "on": "Belirsizlik itirafları",
+   "arka": "Ciddiye alınmalı; düşük güven bazen yüksek güvenden daha bilgilendiricidir."
+  },
+  {
+   "on": "Borsa bilmecesi",
+   "arka": "Aynı bilgiye sahip alıcı ve satıcı, ikisi de fiyatın yanlış olduğuna ve piyasadan iyi bildiğine inanır."
+  },
+  {
+   "on": "Kusursuz fiyatların iki yüzü",
+   "arka": "Zekâya yer bırakmaz ama aptalları da kendi ahmaklıklarından korur."
+  },
+  {
+   "on": "Odean'ın 3,2 puanı",
+   "arka": "Bireysel yatırımcıların sattığı hisseler, aldıklarından yılda ortalama 3,2 puan (maliyetlerin üstünde) iyi gitti."
+  },
+  {
+   "on": "“Trading Is Hazardous to Your Wealth”",
+   "arka": "Barber ve Odean: en aktif işlemciler en kötü, en az işlem yapanlar en iyi sonucu aldı."
+  },
+  {
+   "on": "“Boys Will Be Boys”",
+   "arka": "Erkekler işe yaramaz fikirlerine daha sık göre davrandı; kadınlar daha iyi getiri aldı."
+  },
+  {
+   "on": "Bireysel yatırımcının iki tipik hatası",
+   "arka": "Kazananı satıp kaybedeni tutmak; haberde olan şirkete üşüşmek."
+  },
+  {
+   "on": "Akıllı para (smart money)",
+   "arka": "Profesyonellerin kendine yakıştırdığı etiket; bireysel yatırımcının hatalarından yararlandıkları için kısmen haklı."
+  },
+  {
+   "on": "Becerinin teşhisi",
+   "arka": "Bireysel başarı farklarının yıldan yıla tutarlılığı (kalıcı başarı)."
+  },
+  {
+   "on": "Yatırım fonları",
+   "arka": "Her yıl en az 2/3'ü piyasanın altında; yıldan yıla korelasyon sıfırın biraz üstü — poker değil zar."
+  },
+  {
+   "on": "Servet danışmanları verisi",
+   "arka": "~25 danışman, 8 yıl, 28 korelasyon; ortalama .01. Firma şansı beceri gibi ödüllendiriyordu."
+  },
+  {
+   "on": "Sindirilmeyen gerçekler",
+   "arka": "Geçimi ve özsaygıyı tehdit eden istatistikler emilmez; kişisel deneyim izlenimi baskın çıkar."
+  }
+ ],
+ "gorsel_sorular": []
+}

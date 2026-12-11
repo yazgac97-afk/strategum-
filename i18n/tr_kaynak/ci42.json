@@ -1,0 +1,525 @@
+{
+ "id": "ci42",
+ "kitap": "cialdini",
+ "bolum": "5. Bölüm — Sevme (Liking)",
+ "baslik": "Sevme II: Çağrışım, Yansıyan Şan ve Sevme Tuzağından Korunma",
+ "alt": "Kötü haberin habercisinden spor taraftarının “biz”ine; ve “satıcıyı anlaşmadan ayır” savunması",
+ "ozet": "Kitaba göre insanlar ve ürünler, yalnızca bağlantılı oldukları iyi ya da kötü şeylerin rengini alır: Kötü haber getiren sevilmez, güzel modelin yanındaki araba daha iyi bulunur, yemek sırasında duyulan görüş daha çok beğenilir. Aynı ilkeyle biz de kazananlarla bağımızı öne çıkarıp kaybedenlerden uzaklaşırız. Modül, çağrışım ilkesini, yansıyan şanla parlamayı, sevme kuralına karşı Cialdini'nin önerdiği savunmayı ve MCI okur raporunu anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "Kötü haberin habercisi: Hava durumu sunucusu ve Pers ulakları",
+   "metin": "Bir gün yerel bir televizyonun hava durumu sunucusu Cialdini'yi arar: Herkes onun havayı yalnızca haber verdiğini bilirken neden kötü havada suçlanıyordu? Sel sırasında nefret mektupları almış, biri yağmur durmazsa onu vuracağını söylemişti; iş arkadaşları bile yayında sıcak hava dalgası yüzünden ona laf sokuyordu. Cialdini ona, birbirine yalnızca bağlı görünen şeylere karşı insanların eski bir klik-vızz tepkisi olduğunu anlatır. Örnek olarak eski Pers imparatorluğunun askeri ulaklarını verir: Zafer haberi getiren ulak sarayda kahraman gibi ağırlanır, yenilgi haberi getiren ise derhal öldürülürdü. Shakespeare de bunu tek cümleyle söyler: Kötü haberin doğası onu getireni de bulaştırır. Kitaba göre haberi biz yaratmasak bile kötü haberle aramızdaki bağ, insanların bizden hoşlanmamasına yeter.",
+   "noktalar": [
+    "Haber vereni haberin kendisiyle özdeşleştiririz",
+    "Pers ulakları: zafer haberi ödül, yenilgi haberi ölüm",
+    "Shakespeare: kötü haber, haberciye bulaşır",
+    "Sebep olmak gerekmez; bağlantı yeter"
+   ]
+  },
+  {
+   "baslik": "Çağrışım iki yönlüdür: Phoenix'teki güneş ve sunucuların başına gelenler",
+   "metin": "Görüşmenin sonunda sunucu rahatlamış olarak “Neyse ki Phoenix'teyim, güneş yılda üç yüz gün parlıyor; Buffalo'da hava durumu sunmuyorum” der. Cialdini'ye göre sunucu kendisine anlatılandan fazlasını kavramıştı: Kötü havayla bağlantı zarar verir, ama güneşle bağlantı popülerliğe iyi gelir. Çağrışım ilkesi geneldir; iyi ya da kötü şeylerle masum bir bağ bile insanların bizim hakkımızda ne hissettiğini etkiler. Kitapta yer alan bir Associated Press haberinde (Şekil 5-2) sunucuların şemsiyeyle dövüldüğü, barda sarhoşlarca tehdit edildiği, kar topu ve lastik çizmelerle hedef alındığı anlatılır. Little Rock'taki bir sunucuya barda sarhoş bir çiftçi “O kasırgayı sen gönderdin” diye saldırınca sunucu, “Doğru, geri çekilmezsen bir tane daha gönderirim” diye karşılık vermişti. Bir başka sunucuya Noel'de kar yağarsa yeni yılı göremeyeceği söylenmiş, bir kadın düğün gününde yağan yağmur için sunucuyu suçlamış, biri de karı getirdiği için sunucunun tutuklanmasını istemişti; Detroit'te tahmininden fazla kar yağınca iş arkadaşları ertesi gün yayında üzerine yaklaşık iki yüz lastik çizme yağdıran bir düzenek kurmuştu. Sunucuların çoğu bir günlük tahminlerde yüzde 80-90 isabetli olduklarını ve bilgiyi bilgisayarlardan ve meteoroloji kurumlarından aldıklarını söylese de öfke ekrandaki yüze yönelir.",
+   "noktalar": [
+    "Olumsuz ve olumlu bağlantılar aynı ilkeyle çalışır",
+    "Güneşle anılmak popülerliği artırır",
+    "AP haberi: sunuculara şemsiye, kar topu, ölüm tehdidi",
+    "Öfke bilginin kaynağına değil, ekrandaki yüze yönelir"
+   ]
+  },
+  {
+   "baslik": "Annelerin dersi ve reklamlardaki güzel modeller",
+   "metin": "Kitaba göre olumsuz çağrışımı bize en çok anneler öğretti: “Sokaktaki kötü çocuklarla oynama; sen bir şey yapmasan da arkadaşlarından tanınırsın.” Bu, çağrışım yoluyla suçluluktur ve anneler haklıydı: İnsanlar bizim de arkadaşlarımızla aynı özelliklere sahip olduğumuzu varsayar. Olumlu çağrışımı ise satış profesyonelleri öğretir; sürekli kendilerini ya da ürünlerini sevdiğimiz şeylerle yan yana koyarlar. Araba reklamlarındaki güzel modellerin amacı, güzellik ve çekicilik gibi özelliklerini otomobile “ödünç vermektir”. Bir çalışmada çekici bir kadın modelin yer aldığı yeni araba reklamını gören erkekler, arabayı modelsiz reklamı görenlere göre daha hızlı, daha çekici, daha pahalı görünümlü ve daha iyi tasarlanmış buldu. Sonradan sorulduğunda ise modelin kararlarını etkilediğine inanmayı reddettiler.",
+   "noktalar": [
+    "“Arkadaşlarından tanınırsın”: çağrışım yoluyla suçluluk",
+    "İnsanlar bize arkadaşlarımızın özelliklerini yükler",
+    "Reklamdaki model, özelliklerini ürüne ödünç verir",
+    "Modelli reklam: araba daha hızlı, pahalı ve iyi tasarlanmış bulundu",
+    "Erkekler etkilendiklerini reddetti"
+   ]
+  },
+  {
+   "baslik": "Kültürel moda, ünlüler ve siyasetçiler",
+   "metin": "Çağrışım ilkesi bu kadar iyi ve bilinç dışı çalıştığı için üreticiler ürünlerini o günün kültürel modasıyla bağlamaya koşar. İlk Amerikan Ay yolculuğu döneminde kahvaltı içeceğinden deodoranta her şey uzay programına göndermeyle satıldı; olimpiyat yıllarında hangi saç spreyinin ve kâğıt mendilin “resmi” olimpiyat ürünü olduğu söylenir. 1970'lerde “doğallık” rüzgârı öyle güçlüydü ki bir reklam saçınızı “doğal olarak” boyamayı öneriyordu. Ünlülerle ürün eşleştirmek de aynı ilkedir: Sporcular spor ayakkabısı gibi ilgili ya da gazlı içecek, külotlu çorap gibi ilgisiz ürünlere bağlanır; reklamcı için bağın mantıklı değil, olumlu olması yeter. Siyasetçiler de ünlü destekçiler toplar; Los Angeles'ta bir kadının sigara yasağı referandumu için söylediği gibi: “İki tarafta da büyük yıldızlar var, nasıl oy vereceğini bilemiyorsun.” Kongre üyeleri de kendi eyaletlerine iş getiren federal projeleri, katkıları olmasa ve hatta aleyhine oy verseler bile basına kendileri duyururlar.",
+   "noktalar": [
+    "Ürünler günün kültürel modasına bağlanır (Ay yolculuğu, olimpiyat, doğallık)",
+    "Ünlü ile ürün bağı mantıklı değil, olumlu olmalı",
+    "Siyasette ünlü desteği seçmeni etkiler",
+    "Kongre üyeleri katkıları olmadığı projeleri de duyurur"
+   ]
+  },
+  {
+   "baslik": "Öğle yemeği tekniği (luncheon technique) ve Pavlov'un zili",
+   "metin": "Siyasetçiler en çok yemekle çağrışımı ustaca kullanır: Beyaz Saray geleneğinde kararsız milletvekilleri yemekte ikna edilmeye çalışılır, bağış toplantılarında konuşmalar ve yeni bağış çağrıları hiçbir zaman yemekten önce değil, yemek sırasında ya da sonrasında yapılır. Bunun zaman kazandırmak ve karşılıklılığı çalıştırmak gibi faydaları var; ama en az bilineni psikolog Gregory Razran'ın 1930'lardaki bulgusudur. Razran'ın “öğle yemeği tekniği” deneylerinde katılımcılar, yemek yerken karşılaştıkları insanlardan ve şeylerden daha çok hoşlandı; daha önce puanladıkları siyasi ifadelerden yalnızca yemek sırasında gösterilenlerin onayı arttı. Katılımcılar hangi ifadeleri yemekte gördüklerini hatırlamıyordu; değişim bilinç dışıydı. Razran, Rus psikoloji literatürünün ilk çevirmenlerindendi ve bu literatüre sindirim sistemi çalışmalarıyla Nobel ödülü de almış olan Ivan Pavlov hâkimdi: Pavlov, yemeğe eşlik eden zil sesinin, sonunda yemek olmadan da köpeğin salya salgılamasına yol açtığını göstermişti. Razran'ın içgörüsü, yemeğe verilen tepkilerden birinin de hoş bir duygu olduğu ve bu duygunun yemekle birlikte sunulan her şeye aktarılabileceğiydi. Bu yüzden radyolar istasyon cıngılını büyük bir hit şarkının hemen önüne koyar ve Tupperware partisindeki Ahır Tombalası'nda kadınlar ödüle koşmadan önce “Tombala” değil “Tupperware” diye bağırır.",
+   "noktalar": [
+    "Beyaz Saray ve bağış yemekleri: ricalar yemek sırasında ya da sonrasında",
+    "Razran: yemek sırasında görülen görüşler daha çok beğenildi",
+    "Etki bilinç dışıydı",
+    "Pavlov: zil, yemekle eşleşince tek başına salya getirdi",
+    "Cıngıl hit şarkıdan önce, “Tupperware” tombaladan önce"
+   ]
+  },
+  {
+   "baslik": "İyi habere yakın, kötü habere uzak dur: Georgia deneyi",
+   "metin": "Çağrışım ilkesinin çoğu zaman farkında olmadan kurbanı olsak da onu anlıyor ve kendimiz de kullanıyoruz. Georgia Üniversitesi'ndeki araştırmada deney için bekleyen öğrencilere, bir başka öğrenciye önemli bir telefon geldiğini iletme görevi verildi. Haber yarı durumda iyi, yarı durumda kötüydü. Haber iyiyse öğrenciler mutlaka bunu vurguladı: “Sana harika haberlerle bir telefon geldi, ayrıntılar için deneyciye git.” Haber kötüyse kendilerini ondan uzak tuttular: “Sana bir telefon geldi, ayrıntılar için deneyciye git.” Kitaba göre öğrenciler sevilmek için iyi haberle bağ kurmayı, kötü haberden uzak durmayı çoktan öğrenmişti.",
+   "noktalar": [
+    "Çağrışımı biz de bilinçli ya da sezgisel olarak kullanırız",
+    "İyi haberde “harika haber” vurgusu yapıldı",
+    "Kötü haberde içerik hiç anılmadı",
+    "Amaç: iyi haberle anılmak, kötü haberden uzak durmak"
+   ]
+  },
+  {
+   "baslik": "Spor taraftarının tutkusu: “Benliğimiz tehlikede”",
+   "metin": "Avrupa'daki stadyum isyanları, Güney Amerika'da futbolcu ve hakemlerin öfkeli kalabalıklarca öldürülmesi ya da zaten zengin oyunculara yapılan aşırı hediyeler rasyonel olarak anlamsız görünür. Cialdini'ye göre taraftar ile spor arasındaki ilişki oyun değil; ciddi, yoğun ve kişiseldir. Kitaptaki hikâyede II. Dünya Savaşı'ndan Balkanlar'daki evine dönen bir asker, fiziksel bir neden olmadan konuşmayı bırakır ve otuz yıl bir gaziler hastanesinde sessiz kalır. Bir gün koğuştaki radyoda memleket takımının maçında hakem kendi takımı aleyhine faul çalınca yerinden fırlar, otuz yılın ilk sözlerini hakeme bağırır ve sonra bir daha hiç konuşmaz. Ders iki yönlüdür: Olgunun gücü ve onun kişisel olması. 1980 Kış Olimpiyatları'nda ABD hokey takımı çok favori Sovyet takımını yenince, hayatında hiç içki içmemiş kaleci Jim Craig'in babası kendisine uzatılan konyağı içti; Raleigh'de bir yüzme yarışı “USA! USA!” tezahüratıyla durdu, Cambridge'de bir süpermarket tuvalet kâğıdı savaşına döndü ve buna müdür de katıldı. Isaac Asimov'a göre kendi cinsimizi, kültürümüzü, yöremizi tutarız; tuttuğumuz kişi bizi temsil eder, o kazanınca biz kazanırız. Bu yüzden ev sahibi taraftarlar zafer getirenlere minnettar, yenilgiyle anılanlara acımasızdır: Utah Jazz koçu Frank Layden, takım ligde lider olduğu halde tükürülmek, bir saat bekleyip ona küfreden taraftarlar ve “Ben avukatım, vur bana da dava açayım” diyen biri gibi olaylar yüzünden istifa etti; “Bence Amerika bütün sporları fazla ciddiye alıyor” dedi.",
+   "noktalar": [
+    "Taraftarlıkta benlik tehlikededir: “o kazanırsa ben kazanırım”",
+    "Balkanlı gazi: otuz yıllık sessizliği maç bozdu",
+    "1980 hokey zaferi: alışılmadık coşku davranışları",
+    "Asimov: tuttuğumuz bizi temsil eder",
+    "Frank Layden: lider takımın koçu taraftar tacizi yüzünden bıraktı"
+   ]
+  },
+  {
+   "baslik": "Yansıyan şanla parlamak (basking in reflected glory): Tişörtler, kese kâğıtları ve “biz”",
+   "metin": "Kitaba göre taraftarlar kendilerini, hatta başkalarına, üstün göstermek için takımlarının kazanmasını ister; maçı izlemeseler bile memleket şampiyonluğundan pay alırlar. Arizona State, Louisiana State, Notre Dame, Michigan, Ohio State, Pittsburgh ve Southern California kampüslerinde pazartesi sabahları okul tişörtleri sayıldı: Takım cumartesi kazandıysa çok daha fazla okul tişörtü giyiliyordu ve fark büyüdükçe tişört sayısı arttı. Tersini de yaparız: 1980'de üst üste kaybeden New Orleans Saints'in kombine bilet sahipleri yüzlerini kese kâğıdıyla örterek stada gelmeye başladı; takımın sonunda kazanacağı belli olunca kâğıtları attılar. En basit yol zamirlerdir: Zaferden sonra kameraya “Biz bir numarayız!” diye bağırılır, “Onlar bir numara” denmez; kimse de “Biz sonuncuyuz!” diye tezahürat yapmaz. Cialdini ve Avril Thorne'un telefon araştırmasında Arizona State öğrencileri kazanılan maçı “Biz kazandık”, kaybedileni “Onlar kaybetti” diye anlattı; bir öğrenci “Arizona State kaybetti” dedikten sonra “Ulusal şampiyonluk şansımızı çöpe attılar!” diye isyan etti.",
+   "noktalar": [
+    "Galibiyet sonrası okul tişörtü artar; fark büyüdükçe daha çok",
+    "Kaybedince saklanırız: Saints taraftarlarının kese kâğıtları",
+    "Zaferde “biz”, yenilgide “onlar”",
+    "Bağlantının görünürlüğünü bilinçli yönetiriz"
+   ]
+  },
+  {
+   "baslik": "İmaj zedelenince daha çok parlamak isteriz",
+   "metin": "Kitaba göre yansıyan şana en çok, kendimizi iyi göstermediğimizi hissettiğimizde başvururuz. Arizona State telefon araştırmasında öğrencilere maç sorulmadan önce bir genel kültür testi verildi; test, bazılarının çok kötü, bazılarının iyi yapacağı şekilde ayarlanmıştı. Testte başarısız olup imajı zedelenen öğrenciler kaybedilen maçı anlatırken yalnızca yüzde 17 oranında “biz” dedi; kazanılan maçta bu oran yüzde 41'e çıktı. Testte başarılı olanlar ise galibiyet (yüzde 25) ve yenilgide (yüzde 24) “biz”i neredeyse eşit kullandı; kendi başarılarıyla imajlarını güçlendirdikleri için başkalarının başarısına ihtiyaç duymadılar. Cialdini, 1980 hokey zaferindeki coşkunun, ABD'nin İran'daki rehineler ve Sovyetlerin Afganistan işgali karşısında çaresiz kaldığı, prestijin düştüğü bir döneme denk geldiğini not eder. Arenanın dışında, maça gitmemiş insanlar bilet koçanlarının bir çiftine yüz dolar ödüyordu.",
+   "noktalar": [
+    "Prestij düşükken yansıyan şan ihtiyacı artar",
+    "Başarısızlar: yenilgide %17, galibiyette %41 “biz”",
+    "Başarılılar: galibiyette %25, yenilgide %24 “biz”",
+    "1980 coşkusu: ulusal prestijin düştüğü döneme denk geldi",
+    "Gidilmemiş maçın bilet koçanına 100 dolar"
+   ]
+  },
+  {
+   "baslik": "Düşük benlik algısı: İsim düşürenler ve “sahne anneleri”",
+   "metin": "Cialdini'ye göre yansıyan şan hepimizde biraz vardır; ama kar altında bekleyip gitmedikleri maçın bilet parçasına elli dolar verenler başka bir türdür. Yazara göre bunlar yalnızca büyük spor meraklıları değil, gizli bir kişilik kusuru taşıyan, düşük benlik algısına sahip kişilerdir: Prestiji kendi başarılarından değil, başarılı kişilerle bağlarından ararlar. Sürekli tanıdık isim düşüren kişi ve ünlü bir müzisyenle “birlikte olduğunu” arkadaşlarına anlatmak için ilişkiye giren hayran (groupie) bu türün örnekleridir. Bazıları da bağlı oldukları kişinin başarısını şişirmeye çalışır: Çocuğunu yıldız yapmaya takıntılı “sahne annesi” gibi. 1991'de Iowa, Davenport'ta bir kadın doğum uzmanı, oğlu basketbol maçlarında yeterince oynatılmadı diye üç okul yöneticisinin eşlerine hizmeti kesti; eşlerden biri sekiz aylık hamileydi. “ABD'nin En İyi Doktorları” kitabının yazarı John Pekkanen'e listeye alınmayan doktorlardan çok eşlerinden itiraz geldi; bir eş, kocasının listeye girmeyi hak ettiğinin kanıtı olarak onun ünlü sunucu Merv Griffin'le çekilmiş fotoğrafını gönderdi.",
+   "noktalar": [
+    "Yazara göre aşırı yansıyan şan arayışı düşük benlik algısına işaret eder",
+    "Başarıyı kendinde değil, dışarıdaki bağlantılarda arama",
+    "İsim düşüren ve groupie örnekleri",
+    "Sahne annesi: bağlı olunan kişinin başarısını şişirme",
+    "Pekkanen: kanıt diye ünlüyle çekilmiş fotoğraf"
+   ]
+  },
+  {
+   "baslik": "Nasıl hayır denir: Fazla sevdiysen dur ve satıcıyı anlaşmadan ayır",
+   "metin": "Kitaba göre sevgiyi artırmanın o kadar çok yolu var ki her biri için ayrı karşı taktik geliştirmek anlamsızdır; üstelik çekicilik, tanıdıklık ve çağrışım gibi etkenler bilinç dışında çalışır. Cialdini bu yüzden genel bir yaklaşım önerir: Etkenlerin işlemesine izin ver, dikkatini nedenlere değil sonuca ver. Kritik an, satıcıyı koşullara göre beklenenden daha hızlı ya da daha çok sevdiğini fark ettiğin andır; bu his bir taktiğin kullanıldığına dair uyarıdır. Bu, profesyonellerin kendi jujitsu tarzını onlara karşı kullanmaktır: Güç ne kadar büyükse o kadar göze çarpar. Örnekte “Dealin' Dan” adlı bir araba satıcısı anlaşmayı kapatmak ister; sormamız gereken soru şudur: “Yirmi beş dakikadır tanıdığım bu adamı beklediğimden fazla mı sevdim?” Nedenini bilmek zorunda değiliz; Dan bize kahve ve çörek ikram etmiş, seçimimizi övmüş, bizi güldürmüş, müdürüne karşı bizimle işbirliği yapmış olabilir. Dan'den nefret etmek de doğru değildir; bazı insanlar doğal olarak sevimlidir ve en iyi teklifi onlar veriyor olabilir. Doğru tepki, Dan'i arabadan zihinsel olarak ayırmaktır: Bayiden Dan'le değil arabayla çıkacağız; o yüzden yalnızca anlaşmanın ve arabanın değerine odaklanmalıyız.",
+   "noktalar": [
+    "Her sevgi etkenine ayrı savunma kurmak imkânsız",
+    "Nedene değil sonuca odaklan: “Beklediğimden fazla mı sevdim?”",
+    "Jujitsu: güç büyüdükçe daha kolay fark edilir",
+    "Satıcıdan nefret etme; sevimli olmak suç değil",
+    "Satıcıyı anlaşmadan ayır: arabayı sürecek olan sensin"
+   ]
+  },
+  {
+   "baslik": "Okur raporu: MCI “Arkadaşlar ve Aile” arama çemberi",
+   "metin": "Chicago'lu bir okur, hiç Tupperware partisine gitmediği halde aynı arkadaşlık baskısını bir uzun mesafe telefon şirketinin satış temsilcisinden gelen aramada tanıdığını yazar. Temsilci, New Jersey'e taşınan çocukluk arkadaşı Brad'in onu MCI'ın “Friends and Family Calling Circle” listesine eklediğini söyler. Listedeki kişiler MCI abonesi olursa Brad onlara yaptığı aramalarda yüzde yirmi tasarruf edecektir. Okur MCI'ın hizmetleriyle hiç ilgilenmez ve mevcut şirketinden memnundur; ama Brad'in para kazanmasını istemediğini söylemek arkadaşlığa hakaret gibi geleceği için MCI'a geçer. Artık kadınların neden istemedikleri ürünleri arkadaşlarının partilerinde aldığını merak etmediğini söyler. Consumer Reports dergisinin konuştuğu bir MCI satıcısı yöntemin onda dokuz işe yaradığını söylemiştir.",
+   "noktalar": [
+    "Arkadaşın adı, satışı ürün değerinden kopardı",
+    "Reddetmek arkadaşlığa hakaret gibi hissettirdi",
+    "Okur memnun olduğu şirketi bıraktı",
+    "MCI satıcısı: “onda dokuz işe yarıyor”"
+   ]
+  }
+ ],
+ "puf": [
+  "Kötü bir haberi iletmen gerekiyorsa haberle kendini özdeşleştirme; bilgiyi kaynağıyla birlikte ver, çözüm ya da destek önerisi ekle.",
+  "İyi haberleri paylaşırken haberci olmaktan çekinme; kitaba göre iyi haberle anılmak seni daha sevilir yapar.",
+  "Bir reklamda ya da tanıtımda güzel model, ünlü ya da “resmi sponsor” görünce kendine sor: Bu bağ ürünün kalitesi hakkında ne söylüyor?",
+  "Önemli bir görüşmeyi yemekle birleştirmek etkiyi artırabilir; ama sen davet edilen tarafsan ricanın yemekten sonra geldiğini fark et ve kararı ertesi güne bırak.",
+  "Sunduğun ürün ya da projeyi gerçekten olumlu şeylerle (başarılı referanslar, sevilen bir değer) bağla; uydurma bağlar güveni bozar.",
+  "Siyasetçi ya da yöneticinin “bu projeyi biz getirdik” sözünü, gerçekte ne katkı yaptığına bakarak tart.",
+  "Kendini bir kaybın içinde “onlar” derken yakalarsan bunun doğal bir mesafe koyma refleksi olduğunu bil; ekip liderliğinde başarıda da başarısızlıkta da “biz” demek güven verir.",
+  "Moralin bozukken başkalarının başarısıyla övünme isteğin artar; kendi küçük başarılarına odaklanmak bu ihtiyacı azaltır.",
+  "Tanıdık isim düşürerek etkilemeye çalışan birine karşı, kişinin kendi yaptıklarını sor.",
+  "Satış görüşmesinde kendine “Bu kişiyi koşullara göre beklediğimden fazla mı sevdim?” diye sor.",
+  "Cevap evetse satıcıyı üründen zihinsel olarak ayır: Ürünü kullanacak olan sensin, satıcıyı değil.",
+  "Sevimli satıcıya düşman olma; en iyi teklifi o veriyor olabilir. Yalnızca kararı teklifin kendisine göre ver.",
+  "Arkadaşın adıyla gelen kampanya tekliflerinde (“arkadaşın seni ekledi”) arkadaşına doğrudan sor; çoğu zaman onun için önemli değildir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Şirketinde yöneticisin ve ekibine bütçe kesintisi olduğunu duyurman gerekiyor. Kesinti kararını sen vermedin.",
+   "soru": "Çağrışım ilkesini bilen biri olarak en sağlıklı iletişim hangisi?",
+   "secenekler": [
+    "Duyuruyu e-postayla, hiçbir açıklama ve görüşme yapmadan göndermek",
+    "Kararın kaynağını ve ekibe nasıl destek olacağını açıklamak",
+    "Haberi bir alt kademedeki çalışana duyurtup kendini geri çekmek",
+    "Kesintiyi ekipten gizleyip etkileri ortaya çıkınca konuşmak"
+   ],
+   "aciklama": "Kötü haber habercisine bulaşır; ama haberi saklamak ya da başkasına yıkmak güveni zedeler. Kaynağı açıkça söylemek ve destek önermek, olumsuz çağrışımı yumuşatır."
+  },
+  {
+   "durum": "Bir otomobil fuarında, ünlü bir futbolcunun yanında poz verdiği bir SUV'un önünde duruyorsun ve aracı birden daha “sağlam” bulmaya başlıyorsun.",
+   "soru": "Kitaba göre burada ne oluyor olabilir?",
+   "secenekler": [
+    "Futbolcu aracı test ettiği için gerçek bir uzman görüşü sunuyor",
+    "Fuar ortamındaki kalabalık sosyal kanıt yoluyla aracı tercih ettiriyor",
+    "Aracın fiyatı yüksek olduğu için kaliteli olduğuna karar veriyorsun",
+    "Ünlünün olumlu imajı çağrışım yoluyla araca aktarılıyor"
+   ],
+   "aciklama": "Reklamcı için bağın mantıklı olması gerekmez, olumlu olması yeter. Modelli araba reklamı çalışmasında da erkekler etkilendiklerini reddetmişti."
+  },
+  {
+   "durum": "Bir tedarikçi seni lüks bir akşam yemeğine davet ediyor; tatlı servis edilirken yeni ve büyük bir sözleşme teklifini masaya koyuyor.",
+   "soru": "Öğle yemeği tekniğini bilen biri olarak en iyi tepki hangisi?",
+   "secenekler": [
+    "Yemeği yarıda bırakıp masadan kalkmak",
+    "İkram edildiği için teklifi nezaketen o akşam hemen kabul etmek",
+    "Yemeğin tadını çıkarıp teklifi ertesi gün değerlendirmek",
+    "Teklifi okumadan reddedip hesabı kendin ödemek"
+   ],
+   "aciklama": "Razran'a göre yemek sırasında karşılaşılan görüşler bilinç dışı olarak daha çok beğenilir. Kararı yemekten ayırmak, olumlu duygunun teklife yapışmasını engeller."
+  },
+  {
+   "durum": "Tuttuğun takım ağır bir yenilgi aldı. Ertesi gün iş yerinde bir arkadaşın “Takımın ne oldu?” diye takılıyor ve kendini “Onlar yine rezil oldu” derken buluyorsun.",
+   "soru": "Cialdini'nin araştırmasına göre bu tepkiyi en iyi ne açıklar?",
+   "secenekler": [
+    "Yenilgiyle kendi imajın arasına mesafe koymaktır",
+    "Takımı artık eskisi kadar tutmadığının göstergesidir",
+    "Takıma karşı öfkenin dışa vurumudur",
+    "Arkadaşını kızdırmamak için yapılan nezakettir"
+   ],
+   "aciklama": "Telefon araştırmasında öğrenciler galibiyette “biz”, yenilgide “onlar” dedi. Bu, kaybedenden uzaklaşıp imajı koruma refleksidir."
+  },
+  {
+   "durum": "Bir sosyal ortamda tanıştığın biri ilk on dakikada beş ünlü tanıdığından ve kimlerle yemek yediğinden söz ediyor; kendi işinden hiç bahsetmiyor.",
+   "soru": "Kitabın bakış açısıyla en dengeli yorum hangisi?",
+   "secenekler": [
+    "Bu kişi çok başarılıdır; onunla kesinlikle iş birliği yapılmalıdır",
+    "Ünlülerle bağı olduğu için onun görüşleri daha değerlidir",
+    "Bağlantıları değil, kendi yaptıklarını sormak daha sağlıklıdır",
+    "Bu kişinin söyledikleri mutlaka yalandır; hemen uzaklaşmalı"
+   ],
+   "aciklama": "Kitaba göre isim düşürme, prestiji kendi başarısında değil bağlantılarda arama örneğidir. Yargılamadan önce kişinin kendi katkısını sormak gerçek resmi gösterir."
+  },
+  {
+   "durum": "Bir telefon mağazasında satıcı seninle aynı takımı tutuyor, aynı memleketten, sana kahve ısmarladı ve seni sürekli güldürüyor. Yarım saat sonra pahalı bir paketi imzalamak üzeresin.",
+   "soru": "Cialdini'nin önerdiği savunma hangisi?",
+   "secenekler": [
+    "Satıcının neden bu kadar sevimli olduğunu tek tek analiz etmek",
+    "Beklenmedik sevgiyi fark edip paketi satıcıdan ayrı değerlendirmek",
+    "Satıcıya soğuk davranıp sevgini bastırmaya çalışmak",
+    "Sevdiğin satıcıdan alışveriş yapmanın her zaman doğru olduğunu kabul etmek"
+   ],
+   "aciklama": "Kitaba göre nedenleri tek tek bulmak gerekmez; fazla sevdiğini fark etmek yeter. Satıcıyı üründen ayırıp yalnızca paketin değerine bakmak doğru tepkidir."
+  },
+  {
+   "durum": "Bir telefon operatörü seni arıyor: “Arkadaşın Emre sizi aile paketine ekledi; geçerseniz o yüzde yirmi indirim alacak.” Mevcut operatöründen memnunsun.",
+   "soru": "MCI okur raporundan çıkan derse göre en mantıklı adım hangisi?",
+   "secenekler": [
+    "Emre'ye sorup kararı kendi ihtiyacına göre vermek",
+    "Emre'ye ayıp olmasın diye hemen operatör değiştirmek",
+    "Operatöre bir daha aramamasını söyleyip Emre'ye kırılmak",
+    "Hem eski hem yeni operatörde aynı anda hat açmak"
+   ],
+   "aciklama": "MCI okuru arkadaşına hakaret etmiş olmamak için memnun olduğu şirketi bıraktı. Arkadaşına sormak, çoğu zaman baskının hayali olduğunu gösterir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Hava durumu sunucusu kötü havada neden suçlanıyordu?",
+   "secenekler": [
+    "Tahminleri sürekli yanlış çıktığı için",
+    "Yayında izleyicilerle alay ettiği için",
+    "Kanalın politikası nedeniyle",
+    "Kötü haberle bağlantılı olduğu için"
+   ],
+   "aciklama": "Kitaba göre haber vereni haberle özdeşleştiririz; sebep olmasak da bağlantı yeter."
+  },
+  {
+   "soru": "Eski Pers ulakları örneği hangi ilkeyi gösterir?",
+   "secenekler": [
+    "Unvan sahibine sorgusuz itaat",
+    "Verilen iyiliğe karşılık verme isteği",
+    "Kalabalığın davranışını örnek alma",
+    "Haberin habercisine bulaşması"
+   ],
+   "aciklama": "Zafer haberi getiren ödüllendirilir, yenilgi haberi getiren öldürülürdü: haberle bağlantı yeterliydi."
+  },
+  {
+   "soru": "Sunucunun “Neyse ki Phoenix'teyim” sözü neyi kavradığını gösterir?",
+   "secenekler": [
+    "İzleyicilerin Buffalo'da daha sert olduğunu",
+    "Güneşli şehirlerde tahminin kolay olduğunu",
+    "Çağrışımın olumlu yönde de çalıştığını",
+    "İyi havanın reytingleri düşürdüğünü"
+   ],
+   "aciklama": "Kötü havayla anılmak zarar verir; güneşle anılmak ise popülerliğe iyi gelir."
+  },
+  {
+   "soru": "Annelerin “Arkadaşlarından tanınırsın” uyarısı hangi kavrama karşılık gelir?",
+   "secenekler": [
+    "Hale etkisi",
+    "Algıda zıtlık ilkesi ve kıyaslama",
+    "Çağrışım yoluyla suçluluk",
+    "Psikolojik tepkisellik"
+   ],
+   "aciklama": "Anneler çağrışım ilkesinin olumsuz yüzünü öğretiyordu: İnsanlar bize arkadaşlarımızın özelliklerini yükler."
+  },
+  {
+   "soru": "Çekici modelli araba reklamı çalışmasında erkekler arabayı nasıl değerlendirdi?",
+   "secenekler": [
+    "Daha hızlı ve daha iyi tasarlanmış",
+    "Fiyatına göre ucuz ve sıradan görünümlü",
+    "Daha yavaş ama çok daha güvenli bir araç",
+    "Modelsiz reklamdakiyle tamamen aynı"
+   ],
+   "aciklama": "Model olan reklamda araba daha hızlı, çekici, pahalı görünümlü ve iyi tasarlanmış bulundu; erkekler etkiyi reddetti."
+  },
+  {
+   "soru": "Kitaba göre reklamcı için ünlü ile ürün arasındaki bağ nasıl olmalıdır?",
+   "secenekler": [
+    "Bilimsel olarak kanıtlanmış",
+    "Mutlaka mantıklı ve ilgili",
+    "Olumlu olması yeterli",
+    "Uzun süreli bir sözleşmeye dayalı"
+   ],
+   "aciklama": "Sporcular ilgisiz ürünlere de bağlanır; önemli olan bağın mantıklı değil olumlu olmasıdır."
+  },
+  {
+   "soru": "Bağış yemeklerinde konuşmalar ve yeni bağış çağrıları ne zaman yapılır?",
+   "secenekler": [
+    "Yemek sırasında ya da sonrasında",
+    "Yemek servis edilmeden hemen önce",
+    "Davetiyeler gönderilirken",
+    "Ertesi gün telefonla arayarak"
+   ],
+   "aciklama": "Kitaba göre çağrılar asla yemekten önce değil, yemek sırasında ya da sonrasında gelir."
+  },
+  {
+   "soru": "Razran'ın öğle yemeği tekniği deneyinde hangi siyasi ifadelerin onayı arttı?",
+   "secenekler": [
+    "En kısa ve net olanların",
+    "Ünlüler tarafından okunanların",
+    "Yemek yenirken gösterilenlerin",
+    "Deneyin başında gösterilenlerin"
+   ],
+   "aciklama": "Yalnızca yemek sırasında gösterilen ifadeler daha çok beğenildi; katılımcılar bunları hatırlamıyordu."
+  },
+  {
+   "soru": "Razran'ın tekniği hangi bilim insanının çalışmasından esinlenmiştir?",
+   "secenekler": [
+    "Stanley Milgram",
+    "Ivan Pavlov",
+    "Muzafer Sherif",
+    "Jack Brehm"
+   ],
+   "aciklama": "Razran, Pavlov'un hâkim olduğu Rus psikoloji literatürünün ilk çevirmenlerindendi."
+  },
+  {
+   "soru": "Radyoların istasyon cıngılını büyük bir hit şarkının hemen önüne koyması neye dayanır?",
+   "secenekler": [
+    "Dinleyiciyi kanal değiştirmekten caydıran kıtlığa",
+    "Şarkının sevgisini cıngıla aktaran çağrışıma",
+    "Reklam sürelerini kısaltan yasal zorunluluğa",
+    "Dinleyicide borç hissi yaratan karşılıklılığa"
+   ],
+   "aciklama": "Pavlov'un zili gibi, sevilen şeyle yan yana gelen işaret o sevgiyi devralır."
+  },
+  {
+   "soru": "Georgia deneyinde öğrenciler kötü haberi nasıl ilettiler?",
+   "secenekler": [
+    "Haberin kötü olduğunu hiç belirtmediler",
+    "Haberi iletmeyi reddettiler",
+    "Haberin içeriğini tüm ayrıntılarıyla anlattılar",
+    "Haberi yazılı not olarak bıraktılar"
+   ],
+   "aciklama": "İyi haberde “harika haber” dendi; kötü haberde yalnızca “bir telefon geldi” denip mesafe konuldu."
+  },
+  {
+   "soru": "Balkanlı gazinin hikâyesinden çıkan iki ders nedir?",
+   "secenekler": [
+    "Olgunun gücü ve taraftarlığın kişisel olması",
+    "Hastanelerin yetersizliği ve sporun sağlığa yararı",
+    "Hakemlerin taraflılığı ve radyonun etkisi",
+    "Savaşın travması ve aile desteğinin önemi"
+   ],
+   "aciklama": "Takım tutkusu otuz yıllık sessizliği bozacak kadar güçlü ve benliğe dokunacak kadar kişiseldir."
+  },
+  {
+   "soru": "Okul tişörtü araştırmasında en çok tişört ne zaman giyildi?",
+   "secenekler": [
+    "Ezici bir galibiyetin ardından",
+    "Kıl payı kaybedilen maçtan sonra",
+    "Sezon açılışından önce",
+    "Çekişmeli bir beraberlikten sonra"
+   ],
+   "aciklama": "Galibiyet sonrası tişört artıyor, fark büyüdükçe daha da artıyordu; yakın maç değil ezici zafer belirleyiciydi."
+  },
+  {
+   "soru": "New Orleans Saints taraftarlarının kese kâğıdı takması neyin örneğidir?",
+   "secenekler": [
+    "Takıma destek için ortak gösteri",
+    "Kaybedenle bağını gizleme",
+    "Kötü hava koşullarına karşı önlem",
+    "Kulüp yönetimini protesto etme kampanyası"
+   ],
+   "aciklama": "Yansıyan şanın ayna görüntüsü: Kaybeden takımla görünür bağdan kaçınmak. Kazanma belli olunca kâğıtlar atıldı."
+  },
+  {
+   "soru": "Genel kültür testinde başarısız olan öğrenciler kazanılan maçı anlatırken yüzde kaç oranında “biz” dedi?",
+   "secenekler": [
+    "Yüzde 41",
+    "Yüzde 25",
+    "Yaklaşık yarısı",
+    "Yüzde 17"
+   ],
+   "aciklama": "İmajı zedelenenler galibiyette %41, yenilgide %17 “biz” dedi; başarılılar %25 ve %24 ile neredeyse eşitti."
+  },
+  {
+   "soru": "Testte başarılı olan öğrenciler neden “biz” zamirini galibiyette ve yenilgide eşit kullandı?",
+   "secenekler": [
+    "Maçları hiç izlemedikleri için",
+    "Takımlarını daha az önemsedikleri için",
+    "Araştırmacıların gerçek amacını önceden fark ettikleri için",
+    "Kendi başarılarıyla imajlarını güçlendirdikleri için"
+   ],
+   "aciklama": "Kendi başarısıyla prestijini artıran kişi, başkalarının başarısına yaslanmaya ihtiyaç duymaz."
+  },
+  {
+   "soru": "Cialdini'ye göre maça gitmeden bilet koçanına para ödeyen kişilerde hangi özellik görülebilir?",
+   "secenekler": [
+    "Yüksek sosyal zekâ",
+    "Düşük benlik algısı",
+    "Koleksiyon yapma tutkusu",
+    "Aşırı rekabetçilik"
+   ],
+   "aciklama": "Yazar, prestiji kendi başarısında değil bağlantılarda arayan düşük benlik algısına işaret eder (bu yazarın yorumudur)."
+  },
+  {
+   "soru": "Davenport'taki kadın doğum uzmanı örneği neyi gösterir?",
+   "secenekler": [
+    "Hekimlerin spor kulüpleriyle hiç ilgilenmemesi gerektiğini",
+    "Okul yöneticilerinin kayırmacılığını",
+    "Hasta haklarının yetersizliğini",
+    "Bağlı olunan kişinin başarısını şişirme çabasını"
+   ],
+   "aciklama": "Oğlu yeterince oynatılmadı diye yöneticilerin eşlerine hizmeti kesen hekim, “sahne annesi” davranışının bir örneğidir."
+  },
+  {
+   "soru": "Cialdini'ye göre sevme kuralına karşı savunmada dikkat neye yöneltilmelidir?",
+   "secenekler": [
+    "Sevgiyi doğuran her bir etkene",
+    "Beklenmedik ölçüde sevmiş olma hissine",
+    "Satıcının geçmişine, referanslarına ve sicil kaydına",
+    "Ürünün rakip fiyatlarına"
+   ],
+   "aciklama": "Nedenleri tek tek yakalamak neredeyse imkânsızdır; sonucu, yani beklenenden fazla sevmeyi fark etmek yeterlidir."
+  },
+  {
+   "soru": "Satıcıyı beklenenden çok sevdiğini fark ettiğinde Cialdini hangi tepkiyi önerir?",
+   "secenekler": [
+    "Satıcıdan bilinçli olarak hoşlanmamaya çalışmak",
+    "Satıcıdan yazılı garanti istemek",
+    "Görüşmeyi hemen sonlandırmak",
+    "Satıcıyı üründen zihinsel olarak ayırmak"
+   ],
+   "aciklama": "Satıcıdan nefret etmek haksız olabilir; doğru tepki, kararı yalnızca anlaşmanın ve ürünün değerine göre vermektir."
+  },
+  {
+   "soru": "MCI okur raporunda okur neden operatör değiştirdi?",
+   "secenekler": [
+    "MCI daha ucuz olduğu için",
+    "Eski şirketinden uzun süredir şikâyetçi olduğu için",
+    "Arkadaşını kırmış olmaktan çekindiği için",
+    "Kampanya süresi dolmak üzere olduğu için"
+   ],
+   "aciklama": "Okur MCI hizmetleriyle ilgilenmiyordu; reddetmek arkadaşlığa hakaret gibi geleceği için geçti."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Çağrışım ilkesi",
+   "arka": "İyi ya da kötü şeylerle masum bir bağ bile insanların bize karşı hislerini etkiler."
+  },
+  {
+   "on": "Pers ulakları",
+   "arka": "Zafer haberi getiren ödüllendirilir, yenilgi haberi getiren öldürülürdü."
+  },
+  {
+   "on": "Shakespeare'in sözü",
+   "arka": "Kötü haberin doğası, onu getirene bulaşır."
+  },
+  {
+   "on": "Çağrışım yoluyla suçluluk",
+   "arka": "“Arkadaşlarından tanınırsın”: insanlar bize arkadaşlarımızın özelliklerini yükler."
+  },
+  {
+   "on": "Modelli araba reklamı",
+   "arka": "Araba daha hızlı, çekici, pahalı görünümlü ve iyi tasarlanmış bulundu; erkekler etkiyi reddetti."
+  },
+  {
+   "on": "Kültürel moda",
+   "arka": "Ay yolculuğu, “resmi” olimpiyat ürünleri, “doğal” saç boyası: ürünü günün rüzgârına bağlamak."
+  },
+  {
+   "on": "Ünlü bağlantısı",
+   "arka": "Bağın mantıklı olması gerekmez; olumlu olması yeter."
+  },
+  {
+   "on": "Öğle yemeği tekniği (Razran)",
+   "arka": "Yemek sırasında karşılaşılan görüşler ve kişiler, bilinç dışı olarak daha çok beğenilir."
+  },
+  {
+   "on": "Pavlov",
+   "arka": "Yemekle eşleşen zil, sonunda tek başına salya salgısına yol açtı."
+  },
+  {
+   "on": "Cıngıl ve “Tupperware!”",
+   "arka": "Sevilen şarkıdan önce cıngıl; tombalada “Bingo” yerine “Tupperware” diye bağırmak."
+  },
+  {
+   "on": "Georgia deneyi",
+   "arka": "İyi haberde “harika haber” vurgusu; kötü haberde yalnızca “bir telefon geldi”."
+  },
+  {
+   "on": "Asimov'un taraftarlık sözü",
+   "arka": "Tuttuğun kişi seni temsil eder; o kazanınca sen kazanırsın."
+  },
+  {
+   "on": "Yansıyan şanla parlamak",
+   "arka": "Kazananlarla bağımızı görünür kılarak kendimizi iyi gösterme çabası."
+  },
+  {
+   "on": "Okul tişörtü bulgusu",
+   "arka": "Galibiyet sonrası daha çok tişört; fark büyüdükçe daha da fazla."
+  },
+  {
+   "on": "“Biz” ve “onlar”",
+   "arka": "Zaferde “biz kazandık”, yenilgide “onlar kaybetti”."
+  },
+  {
+   "on": "İmaj zedelenince",
+   "arka": "Başarısızlar: galibiyette %41, yenilgide %17 “biz”; başarılılar %25 / %24."
+  },
+  {
+   "on": "Düşük benlik algısı (yazarın yorumu)",
+   "arka": "Prestiji kendi başarısı yerine başarılılarla bağlantıdan arama: isim düşürme, groupie, sahne annesi."
+  },
+  {
+   "on": "Sevmeye karşı savunma",
+   "arka": "Nedenlere değil sonuca bak: “Bu kişiyi beklediğimden fazla mı sevdim?”"
+  },
+  {
+   "on": "Dealin' Dan dersi",
+   "arka": "Bayiden Dan'le değil arabayla çıkacaksın; satıcıyı anlaşmadan ayır."
+  },
+  {
+   "on": "MCI Calling Circle",
+   "arka": "Arkadaşın tasarrufu bahanesiyle operatör değiştirtme; satıcıya göre onda dokuz işe yaradı."
+  }
+ ],
+ "gorsel_sorular": []
+}

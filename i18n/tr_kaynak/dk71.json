@@ -1,0 +1,582 @@
+{
+ "id": "dk71",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Nadir Olaylar (Rare Events)",
+ "alt": "Küçük olasılıkları neden ya abartır ya da tamamen unuturuz",
+ "ozet": "Kahneman, nadir olayların ne zaman göz ardı edildiğini, ne zaman fazla ağırlıklandırıldığını anlatıyor. Canlılık, odaklanmış dikkat, riskin anlatılış biçimi (yüzde mi, “kaç kişiden kaçı” mı) ve olayı daha önce yaşayıp yaşamamış olmak karar ağırlığını belirliyor. Bölüm, terör ve piyangodan basketbol bahislerine, aşı risklerinden mahkeme salonuna kadar örneklerle ilerliyor.",
+ "dersler": [
+  {
+   "baslik": "Kudüs otobüsleri ve kullanılabilirlik çağlayanı (availability cascade)",
+   "metin": "Aralık 2001 ile Eylül 2004 arasında İsrail'de otobüslere toplam 23 intihar saldırısı yapıldı ve 236 kişi öldü; aynı dönemde günde yaklaşık 1,3 milyon kişi otobüse biniyordu. Yani tek bir yolcu için risk çok küçüktü, ama halk otobüslerden kaçıyor, yolculukta çevresindeki paketleri ve kalın giysileri tarıyordu. Kahneman kiralık arabayla dolaşırken kendisinin de kırmızı ışıkta otobüsün yanında durmaktan hoşlanmadığını, ışık yanınca her zamankinden hızlı uzaklaştığını fark edip utanmış. Aslında trafik kazası riski otobüsün yanında durma riskinden büyüktü. Onu yönlendiren hayatta kalma hesabı değil, anın deneyimiydi: otobüs bombaları düşündürüyordu, o da başka bir şey düşünmek istiyordu. Yazara göre terörün etkili olmasının sebebi budur: medya ve sohbetlerle sürekli beslenen canlı bir ölüm imgesi belirli bir durumla (otobüs görmek) eşleşir ve kullanılabilirlik çağlayanı başlatır.",
+   "noktalar": [
+    "23 saldırı, 236 ölü, günde ~1,3 milyon yolcu: bireysel risk çok küçük",
+    "Kaçınma davranışı rasyonel değil, rahatsız edici düşünceden kaçıştı",
+    "Duygusal uyarılma çağrışımsal, otomatik ve kontrolsüzdür",
+    "Sistem 2 olasılığın düşük olduğunu “bilir” ama Sistem 1 kapatılamaz"
+   ]
+  },
+  {
+   "baslik": "Olasılık değil olanak: terör ve piyango",
+   "metin": "Duygu yalnızca olasılıkla orantısız değildir, olasılığın tam düzeyine de duyarsızdır. Kahneman şunu sorar: bir şehre iki bombacının saldırıya hazır olduğu, diğerine tek bombacı olduğu söylense, ikinci şehrin sakinleri riskleri yarıya indiği için kendilerini çok daha güvende hisseder mi? Büyük ikramiyeli piyangoların psikolojisi de terörünkine benzer: büyük ödül hayali iş yerinde ve evde paylaşılır, bilet almak hemen hoş hayallerle ödüllendirilir; tıpkı otobüsten kaçınmanın anında korkudan rahatlama sağlaması gibi. İki durumda da gerçek olasılık önemsizleşir, yalnızca olanak (possibility) önemlidir. Beklenti kuramının ilk hâli “çok olası olmayan olaylar ya yok sayılır ya da fazla ağırlıklandırılır” diyordu ama hangisinin ne zaman olacağını söylemiyordu. Yazarın bugünkü görüşü, duyguların ve canlılığın akıcılığı, kullanılabilirliği ve olasılık yargılarını etkileyerek bu aşırı tepkiyi açıkladığıdır.",
+   "noktalar": [
+    "Duygu olasılık düzeyine duyarsız: 1 bombacı ile 2 bombacı neredeyse aynı korku",
+    "Piyango ve terör aynı mekanizma: anında ödül veya rahatlama",
+    "Beklenti kuramı: nadir olay ya yok sayılır ya abartılır",
+    "Canlılık + duygu → akıcılık → kullanılabilirlik → olasılık yargısı"
+   ]
+  },
+  {
+   "baslik": "Abartılı tahmin ve fazla ağırlıklandırma (overestimation / overweighting)",
+   "metin": "İki soru düşünün: ABD'nin bir sonraki başkanının üçüncü parti adayı olma olasılığı nedir ve bu olursa 1.000 dolar ödeyen bir bahis için ne kadar ödersiniz? İlki bir olasılık yargısı, ikincisi bir karar ağırlığıdır. Kahneman'ın basitleştirilmiş cevabı: insanlar olası olmayan olayların olasılığını abartır ve kararlarında onlara fazla ağırlık verir. İki olgu farklıdır ama aynı mekanizmalardan beslenir: odaklanmış dikkat, doğrulama yanlılığı ve bilişsel rahatlık. Belirli bir betimleme Sistem 1'in çağrışım makinesini çalıştırır; zihin ifadeyi doğru kılacak kanıtları seçerek getirir ve yargıyı akla gelen makul senaryonun akıcılığı belirler (bu bir hayal oyunu değildir, gerçekçi bir senaryo aranır). Hedef olay çok olasıysa zihin alternatifine odaklanır: “Yerel hastanede doğan bebeğin üç gün içinde taburcu olma olasılığı nedir?” sorusunda bebeğin çıkamamasına yol açacak sorunları düşünürsünüz. Zihnimiz tuhaf ve olağandışı olana kendiliğinden yönelir; ABD'de taburcunun genelde iki üç gün sürdüğünü fark edince (her ülkede standart aynı değildir) dikkat anormal alternatife döner. Kullanılabilirlik devreye girer ve doğrulama modunda olduğunuz için sorunların sıklığını büyük ihtimalle olduğundan yüksek tahmin edersiniz.",
+   "noktalar": [
+    "Abartılı tahmin: olasılığı yüksek bulmak; fazla ağırlık: kararda fazla önem vermek",
+    "Ortak mekanizmalar: odaklanmış dikkat, doğrulama yanlılığı, bilişsel rahatlık",
+    "Hedef olay çok olasıysa odak alternatife (tuhaf olana) kayar",
+    "Bebek örneği: üretilen sorun senaryoları sıklığı abartır"
+   ]
+  },
+  {
+   "baslik": "Craig Fox'un NBA deneyi: %240'lık olasılıklar ve 287 dolarlık bahisler",
+   "metin": "Nadir bir olayın olasılığı en çok, alternatifi tam belirlenmediğinde abartılır. Amos'un öğrencisi Craig Fox, basketbol hayranlarından play-off'taki sekiz takımın her birinin şampiyon olma olasılığını ayrı ayrı tahmin etmelerini istedi. Chicago Bulls'u düşünen taraftarın zihni Bulls için bir zafer kurar; “diğer yedi takımdan biri” ise dağınık ve az çağrışımlıdır; sıra Lakers'a gelince aynı seçici etkinleşme Lakers lehine çalışır. Sonuç: sekiz takımın olasılıkları toplamı %240 etti; oysa %100 olmalıydı. Şampiyonun Doğu mu Batı konferansından mı çıkacağı sorulduğunda odak olay ve alternatifi eşit belirgindi ve toplam %100 etti. Fox ayrıca her takım için 160 dolar kazandıran bir bahsin nakit karşılığını sordu: sekiz bahsin toplamı 287 dolar çıktı, yani hepsini alan ortalama katılımcı garanti 127 dolar kaybederdi. Taraftarlar hem olasılığı abarttı hem de bahse fazla istekliydi. Kahneman buradan planlama yanılgısına bağlanır: başarı somut ve hayal etmesi kolaydır, başarısızlık sayısız yoldan gelebildiği için dağınıktır; girişimciler ve yatırımcılar hem şanslarını abartır hem de bu tahminlere fazla ağırlık verir.",
+   "noktalar": [
+    "Alternatif dağınıksa odak olay abartılır",
+    "Sekiz takımın olasılık toplamı %240; Doğu/Batı sorusunda %100",
+    "Ödül 160 $, nakit karşılıklar toplamı 287 $, garanti kayıp 127 $",
+    "Başarı tek ve somut, başarısızlık dağınık: planlama yanılgısının kaynağı"
+   ]
+  },
+  {
+   "baslik": "Canlı sonuçlar: para, öpücük ve elektrik şoku",
+   "metin": "Fayda kuramında karar ağırlığı olasılığa eşittir: %90'lık şansın ağırlığı tam 90'dır, %10'unkinin 9 katı. Beklenti kuramında olasılık değişimleri ağırlıkları daha az etkiler; daha önce anılan bir deneyde %90 için karar ağırlığı 71,2, %10 için 18,6 bulundu. Olasılık oranı 9,0 iken ağırlık oranı yalnızca 3,83'tü. İki kuram da ağırlığın yalnızca olasılığa bağlı olduğunu, sonucun 100 dolar, bir düzine gül ya da elektrik şoku olmasının fark etmeyeceğini öngörür; bu öngörü yanlış çıktı. Chicago Üniversitesi'nden psikologların “Money, Kisses, and Electric Shocks” başlıklı makalesine göre, sonuç duygusal olduğunda (sevdiğiniz film yıldızıyla öpüşmek, acı verici ama tehlikesiz bir şok) kumarların değeri olasılığa çok daha az duyarlıydı. Kalp atışı gibi fizyolojik ölçümler de şok korkusunun şok olasılığıyla neredeyse hiç ilişkili olmadığını göstermişti; şokun yalnızca mümkün olması tam bir korku tepkisi yaratıyordu. Chicago ekibi bunu “duygu yüklü imgelemin” olasılığa tepkiyi bastırmasıyla açıkladı.",
+   "noktalar": [
+    "Fayda kuramı: karar ağırlığı = olasılık",
+    "Beklenti kuramı: %90 → 71,2; %10 → 18,6 (oran 3,83)",
+    "Duygusal sonuçlarda olasılığa duyarlılık çok daha düşük",
+    "Şok korkusu şok olasılığıyla neredeyse ilişkisiz"
+   ]
+  },
+  {
+   "baslik": "Princeton itirazı: sorun duygu değil, para istisna",
+   "metin": "On yıl sonra Princeton'dan bir ekip bu sonuca itiraz etti: duygusal sonuçlarda görülen düşük olasılık duyarlılığı normaldir, istisna olan para kumarlarıdır, çünkü onların belirli bir beklenen değeri vardır. “%84 şansla 59 dolar” ile “%84 şansla cam vazoda bir düzine kırmızı gül” karşılaştırıldığında birinci soru çok daha kolaydır: hesap yapmadan değerin 50 dolara yakın olduğunu sezersiniz (tam olarak 49,56 dolar) ve bu kaba tahmin bir çapa olur; güller için böyle bir çapa yoktur. %21'lik kumarlar da sorulduğunda yüksek ve düşük olasılık arasındaki fark parada güllere göre çok daha belirgin çıktı. Ekip duygunun sebep olmadığını göstermek için, %21 ya da %84 olasılıkla üç yatak odalı bir daireyi hafta sonu boyunca boyamak ile yurt banyosunda hafta sonu kullanılmış üç tuvalet bölmesini temizlemek kumarlarından kaçınmak için ödenecek tutarları karşılaştırdı. İkincisi çok daha duygusal olduğu hâlde karar ağırlıkları farklı çıkmadı. Bir deneyde güllerin fiyatı da yazıldı (“Değeri 59 $”), ama değerlendirmeler yine olasılığa duyarsız kaldı.",
+   "noktalar": [
+    "Para kumarında beklenen değer bir çapa sağlar (84% × 59 $ = 49,56 $)",
+    "Güller gibi somut ödüllerde çapa yok, olasılığa duyarlılık düşük",
+    "Boya badana vs. tuvalet temizliği: duygu yoğunluğu ağırlığı değiştirmedi",
+    "Fiyat bilgisi eklemek bile duyarlılığı geri getirmedi"
+   ]
+  },
+  {
+   "baslik": "Zengin temsil hipotezi: mavi karton zarf",
+   "metin": "Kahneman'ın yorumu şu: sonucun zengin ve canlı bir temsili, duygusal olsun olmasın, belirsiz bir beklentinin değerlendirilmesinde olasılığın rolünü azaltır. Yazar buradan oldukça emin olduğu bir öngörü çıkarır: parasal bir sonuca alakasız ama canlı ayrıntılar eklemek de hesabı bozar. “%21 (ya da %84) şansla gelecek pazartesi 59 dolar almak” ile “%21 (ya da %84) şansla gelecek pazartesi sabahı içinde 59 dolar olan büyük mavi karton bir zarf almak” karşılaştırıldığında, ikincisinde olasılığa duyarlılığın daha az olması beklenir. Çünkü mavi zarf soyut bir para miktarından daha zengin ve akıcı bir imge yaratır; olasılığı düşük olduğunu bilseniz de imge zihninizde durur. Bilişsel rahatlık kesinlik etkisini de besler: canlı bir olayın gerçekleşmeme ihtimali de canlı temsil edilir ve fazla ağırlıklandırılır. Güçlenmiş olanak etkisi ile güçlenmiş kesinlik etkisi birleşince, %21 ile %84 arasında karar ağırlığının değişmesine pek yer kalmaz.",
+   "noktalar": [
+    "Canlı temsil, duygusal olmasa bile olasılığın rolünü azaltır",
+    "Mavi zarf: alakasız canlı ayrıntı hesabı bozar",
+    "Olanak etkisi ve kesinlik etkisi birlikte güçlenir",
+    "Sonuç: %21 ile %84 arasında ağırlık az değişir"
+   ]
+  },
+  {
+   "baslik": "Canlı olasılıklar: iki torba ve payda ihmali (denominator neglect)",
+   "metin": "Bilinen bir deneyde kırmızı bilye çeken ödül kazanır ve iki torbadan biri seçilir: A torbasında 10 bilyeden 1'i kırmızı, B torbasında 100 bilyeden 8'i kırmızıdır. Kazanma şansı A'da %10, B'de %8'dir; ama öğrencilerin yaklaşık %30–40'ı daha iyi şansı değil, kazanan bilye sayısı daha çok olan B torbasını seçer. Seymour Epstein bunu, kendisinin deneyimsel sistem dediği Sistem 1'in yüzeysel işleyişine bağlar. Kahneman, Paul Slovic'i izleyerek bu yanlılığa payda ihmali der: dikkat kazanan bilyelere çekilince kazandırmayanlar aynı özenle hesaba katılmaz. Yazar küçük torbada belirsiz beyaz bir zemin üstünde tek kırmızı bilye, büyük torbada sekiz kırmızı bilye gördüğünü ve bunun daha umutlu bir his verdiğini anlatır. Aynı şey kesinlik etkisi için de geçerlidir: %90 kazanma şansında, kaybettiren bilyeler 100'de 10 olduğunda 10'da 1 olmasından daha belirgin görünür.",
+   "noktalar": [
+    "A: 1/10 (%10), B: 8/100 (%8)",
+    "Öğrencilerin %30–40'ı kötü torbayı (B) seçiyor",
+    "Payda ihmali: payı görür, paydayı aynı özenle tartmayız",
+    "Kazanan bilyelerin canlılığı olanak etkisini büyütür"
+   ]
+  },
+  {
+   "baslik": "Sıklık formatı: “100.000 çocuktan 1'i” ile “%0,001”",
+   "metin": "Payda ihmali, riski anlatmanın farklı yollarının neden bu kadar farklı etki yarattığını açıklar. “Ölümcül bir hastalığa karşı koruyan aşının kalıcı sakatlık riski %0,001” cümlesi riski küçük gösterir. Aynı risk “Aşılanan her 100.000 çocuktan biri kalıcı olarak sakat kalacak” diye söylendiğinde zihinde tek bir sakat çocuğun imgesi belirir, sağlıklı aşılanan 999.999 çocuk arka plana çekilir. Düşük olasılıklı olaylar soyut “şans, risk, olasılık” diliyle değil “kaç kişide kaçı” diye göreli sıklıkla anlatıldığında çok daha ağır tartılır; Sistem 1 bireylerle kategorilerden çok daha iyi başa çıkar. Bir çalışmada “her 10.000 kişiden 1.286'sını öldüren hastalık”, “nüfusun %24,14'ünü öldüren hastalıktan” daha tehlikeli bulundu; oysa ilki ikincinin yarısı kadardır. Hatta “10.000'de 1.286” ifadesi “100'de 24,4” ifadesinden de tehlikeli bulundu. Doğrudan karşılaştırma istense etki azalırdı, ama hayat genellikle denekler arası bir deneydir: bir seferde tek bir anlatım görürsünüz.",
+   "noktalar": [
+    "%0,001 = 100.000'de 1 ama etkisi çok farklı",
+    "Sıklık formatı tek bir kurbanın imgesini çağırır",
+    "1.286/10.000 (%12,86), %24,14'ten daha tehlikeli algılandı",
+    "Hayat denekler arası deneydir: alternatif anlatımı nadiren görürüz"
+   ]
+  },
+  {
+   "baslik": "Uzmanlar, avukatlar ve kampanyacılar: formatın gücü",
+   "metin": "Deneyimli adli psikolog ve psikiyatristler de formatın etkisinden kurtulamaz. Şiddet geçmişi olan Bay Jones'un taburcu edilip edilmeyeceği sorulduğunda, “benzer hastaların ilk birkaç ayda başkalarına şiddet uygulama olasılığı %10” ile “benzer her 100 hastadan 10'u şiddet uyguluyor” aynı istatistikti. Sıklık formatını görenlerin taburcuyu reddetme oranı neredeyse iki kat yüksekti: %41'e karşı %21. Bu güç manipülasyona kapı açar: Slovic, “ilaç almayan ağır ruh hastalarının yılda yaklaşık 1.000 cinayet işlediğini” söyleyen bir yazıyı aktarır. Aynı gerçek “273.000.000 Amerikalıdan 1.000'i”, “yıllık olasılık yaklaşık %0,00036” ya da “intihardan ölenlerin otuzda birinden az, gırtlak kanserinden ölenlerin yaklaşık dörtte biri” diye de söylenebilirdi; savunucular kamuyu korkutup ruh sağlığı fonlarını artırmak istediklerini açıkça söylüyordu. DNA kanıtını sorgulamak isteyen iyi bir avukat “yanlış eşleşme şansı %0,1” demez, “1.000 ağır ceza davasından 1'inde yanlış eşleşme olur” der; savcı ise ondalık sayılarla dolu soyut çerçeveyi tercih eder.",
+   "noktalar": [
+    "Bay Jones: sıklık formatında ret %41, olasılık formatında %21",
+    "Aynı 1.000 cinayet dört farklı biçimde anlatılabilir",
+    "Savunucular korku yaratmak için sıklık formatını seçti",
+    "Avukat “1.000'de 1” der, savcı “%0,1” der"
+   ]
+  },
+  {
+   "baslik": "Betimlemeden seçim ve deneyimden seçim (choice from description / experience)",
+   "metin": "Son yıllarda deneyimden seçim üzerine çok çalışma yapıldı ve bunlar beklenti kuramının incelediği betimlemeden seçimden farklı kurallara uyar. Tipik deneyde iki düğme vardır; her basış rastgele ya para ya da hiçbir şey verir (ör. “%5 şansla 12 $” ya da “%95 şansla 1 $”). Beklenen değerler yaklaşık eşittir ama biri daha risklidir (biri denemelerin %5'inde 10 $, öteki %50'sinde 1 $ verebilir). Deneyimden seçimde katılımcı pek çok denemede sonuçları görür, kritik denemede bir düğme seçer; betimlemeden seçimde ise sadece sözlü tanımı okur. Betimlemede nadir sonuçlar olasılıklarına göre fazla ağırlıklandırılır; deneyimde ise fazla ağırlıklandırma hiç görülmez, düşük ağırlıklandırma yaygındır. Bu durum aynı kaynaktan değişken sonuçlar aldığımız hayat durumlarını temsil eder: genelde iyi olup ara sıra harika ya da berbat yemek çıkaran restoran, genelde iyi ama bazen huysuzlaşan arkadaş, nadiren deprem yaşanan Kaliforniya.",
+   "noktalar": [
+    "Betimlemeden seçim: nadir olay fazla ağırlıklandırılır (olanak etkisi)",
+    "Deneyimden seçim: fazla ağırlıklandırma yok, düşük ağırlık yaygın",
+    "Örnekler: restoran, arkadaş, deprem için kazanı sabitlemek",
+    "Rastgele örneklem istatistiksel kurulumu tam yansıtmayabilir"
+   ]
+  },
+  {
+   "baslik": "Hiç yaşanmamış felaket, Adele ile Brian ve genel tablo",
+   "metin": "Nadir olayların düşük ağırlıklandırılmasının ana nedeni üzerinde uzlaşı var: birçok kişi nadir olayı hiç yaşamaz. Çoğu Kaliforniyalı büyük deprem görmemiştir, 2007'de hiçbir bankacı yıkıcı bir finansal krizi bizzat yaşamamıştı; Ralph Hertwig ve Ido Erev, konut balonunun patlaması gibi olayların hak ettiğinden az etki yarattığını, çevre tehditlerine gösterilen ılık tepkiyi örnek vererek belirtir. Düşük ağırlık olay yaşanmış olsa da çıkar: zor bir soru için tutarlı ve genelde yardımsever Adele ile çoğu zaman daha az yardımsever ama bazen olağanüstü cömert Brian arasında seçim yaparken, olanak etkisi Brian'ı kayırmalıydı. Oysa Sistem 1 iki kişinin genel izlenimini karşılaştırır; izlenim tipik ve yakın zamanlı örneklere kayar ve Adele kazanır. Nadir olay ancak ayrıca akla gelecek kadar uçsa (Brian'ın yardım isteyen birine sözlü saldırması gibi) ayrı tartılır; deneydeki düğmeler de zamanla duygusal tepkilerin bağlandığı “kişilikler” kazanır. Kahneman'ın özeti: nadir olayın olasılığı belleğin doğrulama yanlılığı yüzünden (çoğu zaman, her zaman değil) abartılır; dikkat özellikle ona çekilirse fazla ağırlıklandırılır. Belirginliği olayın anılması, canlılığı ve olasılığın formatı artırır; takıntılı kaygılar (Kudüs otobüsü), canlı imgeler (güller), somut temsiller (1.000'de 1) ve açık hatırlatmalar fazla ağırlığa yol açar, fazla ağırlık olmadığında ise ihmal olur. İstisnalar da var: yanlış bir kuram olayı imkânsız gösterebilir ya da nasıl olacağını hayal edememek onun olmayacağına inandırabilir; yazara göre zihnimiz nadir olasılıklarda doğruyu bulmak için tasarlanmamıştır.",
+   "noktalar": [
+    "Düşük ağırlığın ana nedeni: nadir olayı hiç yaşamamak (Hertwig ve Erev)",
+    "Adele/Brian: karar genel izlenimle verilir, tipik ve yeni örnekler baskın",
+    "Fazla ağırlık kaynakları: takıntı, canlı imge, somut temsil, açık hatırlatma",
+    "Fazla ağırlık yoksa ihmal vardır",
+    "İstisna: yanlış kuram veya hayal edememek olayı imkânsız gösterebilir"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir riskten korktuğunuzda kendinize sorun: korktuğum şey olasılık mı, yoksa sadece aklımdan çıkmayan bir imge mi?",
+  "Bir senaryonun olasılığını tahmin ederken alternatiflerini de tek tek yazın ve olasılıkların toplamının %100 etmesini sağlayın.",
+  "Bir girişimi veya projeyi değerlendirirken başarı hikâyesinin somutluğuna kapılmayın; başarısızlığa giden yolları da listeleyin.",
+  "Size bir risk “X kişiden 1'i” diye anlatıldığında yüzdeye, yüzde diye anlatıldığında “kaç kişide kaçı” diye çevirin; ikisini yan yana koyun.",
+  "İki seçeneği kıyaslarken pay kadar paydaya da bakın: 8 kazanan 100'de, 1 kazanan 10'da.",
+  "Biri risk anlatırken format seçiyorsa, hangi tepkiyi uyandırmak istediğini düşünün; kitaptaki kampanyacılar ve avukatlar bunu bilerek yapıyor.",
+  "Ödülü canlı bir imgeyle sunulan bahislerde (zarf, araba, tatil) beklenen değeri kâğıda yazarak hesaplayın.",
+  "Hiç yaşamadığınız felaketlere karşı (kriz, deprem, balon) “bugüne kadar olmadı” düşüncesini kanıt saymayın; düşük ağırlık deneyimsizlikten gelir.",
+  "Medyada çok konuşulan bir tehlike karşısında önce taban oranı arayın: kaç olay, kaç kişi, hangi dönem?",
+  "Kitaptaki “felaket döngüsünü” hatırlayın: önce abartma ve fazla ağırlık, sonra ihmal; iki uca da karşı tetikte olun.",
+  "Riskli bir kararı açık olasılıklarla yazdığınızda nadir sonucu fazla ağırlıklandırabileceğinizi, deneyimle verdiğinizde ise küçümseyebileceğinizi bilin.",
+  "Ekipte tek bir senaryo üzerinde fazla durulduğunu fark ederseniz, rakip senaryoları da aynı ayrıntıda anlatmayı önerin."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Ekip, yeni ürününüzün piyasaya çıkışını konuşuyor. Herkes başarının nasıl geleceğini ayrıntılı anlatıyor; başarısızlık ihtimali ise tek cümleyle geçiliyor.",
+   "soru": "Kitaba göre bu tartışmada en büyük tehlike nedir?",
+   "secenekler": [
+    "Başarısızlık dağınık kaldığı için başarı olasılığının abartılması",
+    "Ekibin kayıptan kaçınma yüzünden fazla temkinli ve çekingen davranması",
+    "Başarı senaryosu fazla soyut kaldığı için başarının küçümsenmesi",
+    "Başarısızlık senaryosu fazla canlı olduğu için riskin abartılması"
+   ],
+   "aciklama": "Fox deneyindeki gibi, odak olay (başarı) somut, alternatifi (başarısızlık) dağınık olduğunda odak olayın olasılığı abartılır. Kahneman bunu planlama yanılgısına ve girişimcilerin iyimserliğine bağlar."
+  },
+  {
+   "durum": "Bir yatırım bültenini okuyorsunuz: “Bu yapılandırılmış üründe sermaye kaybı riski yalnızca %0,5.” Ertesi gün aynı ürün için başka bir yazı: “Bu ürünü alan her 200 yatırımcıdan biri sermayesini kaybediyor.”",
+   "soru": "Kitaba göre hangi tepki beklenir?",
+   "secenekler": [
+    "Yüzde formatı daha korkutucu gelir, çünkü ondalık sayı daha kesin ve teknik görünür",
+    "İki ifade aynı riski anlattığı için iki gün de tepkiniz aynı kalır",
+    "İkinci ifade riski daha ağır hissettirir; tek bir kaybedeni hayal ettirir",
+    "Sıklık formatı riski küçültür, çünkü paydadaki 199 kazananı öne çıkarır"
+   ],
+   "aciklama": "Payda ihmali: “200'de 1” tek bir kaybeden yatırımcının imgesini çağırır, paydadaki diğerleri arka plana düşer. Düşük olasılıklar sıklık formatında daha ağır tartılır."
+  },
+  {
+   "durum": "Bir arkadaşınız iki fondan birini seçiyor. Fon A on yıldır istikrarlı, ortalamanın biraz üstünde getiri sağlıyor. Fon B genelde biraz daha zayıf ama birkaç kez çok parlak bir yıl geçirmiş. Arkadaşınız bu fonları yıllardır kendi hesabından izliyor.",
+   "soru": "Kitaptaki Adele–Brian tartışmasına göre arkadaşınız büyük ihtimalle nasıl karar verir?",
+   "secenekler": [
+    "Parlak yılları fazla ağırlıklandırıp Fon B'yi seçer",
+    "Genel izlenime göre karar verip Fon A'ya yönelir",
+    "Olasılıkları tek tek hesaplayıp beklenen değeri seçer",
+    "İki fonu da eşit ağırlıkla portföye ekler"
+   ],
+   "aciklama": "Deneyimden gelen bilgide Sistem 1 genel bir izlenim oluşturur; bu izlenim tipik ve yeni örneklere kayar. Nadir parlak yıllar ayrıca akla gelmedikçe fazla ağırlıklandırılmaz."
+  },
+  {
+   "durum": "Bir yönetim kurulu toplantısında finans müdürü, şirketin hiçbir zaman ciddi bir likidite krizi yaşamadığını, bu yüzden acil kredi hattına para ödemenin gereksiz olduğunu söylüyor.",
+   "soru": "Kitaba göre bu akıl yürütmenin zayıf noktası nedir?",
+   "secenekler": [
+    "Kriz olasılığını zihindeki canlı bir imge yüzünden abartıyor",
+    "Kriz riskini sıklık formatıyla anlattığı için kurulu korkutuyor",
+    "Kredi hattının yıllık maliyetini kararda fazla ağırlıklandırıyor",
+    "Krizi hiç yaşamamış olmak onu düşük ağırlıklandırmaya itiyor"
+   ],
+   "aciklama": "Hertwig ve Erev'in vurguladığı gibi düşük ağırlığın ana nedeni nadir olayı hiç deneyimlememektir; 2007'de hiçbir bankacı yıkıcı bir krizi bizzat yaşamamıştı."
+  },
+  {
+   "durum": "Bir seyahat acentesinde çalışıyorsunuz. Bir müşteri, birkaç hafta önce haberlerde gördüğü bir tsunami görüntüsü yüzünden Japonya tatilini iptal etmek istiyor.",
+   "soru": "Kitaptaki “Speaking of” cümlelerine en uygun yorum hangisi?",
+   "secenekler": [
+    "Tsunami Japonya'da bile nadirdir; imge canlı olduğu için olasılık abartılır",
+    "Japonya'da tsunami sık yaşandığı için müşterinin endişesi tamamen isabetlidir",
+    "Müşteri riski küçümsüyor, çünkü daha önce hiç tsunami yaşamamış biri",
+    "Görüntü haberde çıktığı için risk artık herkesçe tamamen yok sayılıyor"
+   ],
+   "aciklama": "Kitaptaki cümle: tsunamiler Japonya'da bile çok nadirdir, ama imge o kadar canlıdır ki turistler olasılığı abartır."
+  },
+  {
+   "durum": "Bir sigorta şirketinin reklam ajansı iki metin hazırladı. Biri “Bu yıl her 1.000 evden 1'i yanacak”, diğeri “Bu yıl ev yangını olasılığı %0,1” diyor. Şirket poliçe satışını artırmak istiyor.",
+   "soru": "Kitaba göre ajans hangi metni seçerse amacına daha uygun davranmış olur ve neden?",
+   "secenekler": [
+    "“%0,1” metni; ondalık sayı uzman görüntüsü verir",
+    "İkisi de aynı; olasılık değişmediği için karar değişmez",
+    "“1.000'de 1” metni; payda ihmaline dayanır",
+    "“%0,1” metni; düşük yüzdeler fazla ağırlıklandırılır"
+   ],
+   "aciklama": "Kitaptaki konuşma cümlesi bunu anlatır: insanları endişelendirmek isteyenler riski “1.000'de 1” diye anlatır, payda ihmaline güvenirler."
+  },
+  {
+   "durum": "Sizden bir maçta kendi takımınızın kazanma olasılığını, ardından rakibin kazanma olasılığını, en son beraberlik olasılığını ayrı ayrı tahmin etmeniz isteniyor. Toplam %130 çıkıyor.",
+   "soru": "Kitaba göre bu tutarsızlığı en iyi ne düzeltir?",
+   "secenekler": [
+    "Yalnızca en olası sonucu tahmin edip diğer sonuçları hiç sormamak",
+    "Tahminleri ayrı ayrı değil, toplamı %100 edecek biçimde birlikte yapmak",
+    "Her sonuç için daha ayrıntılı ve daha canlı bir senaryo kurmak",
+    "İlk tahmine sadık kalıp sonraki iki tahmini ona göre hiç küçültmemek"
+   ],
+   "aciklama": "Fox deneyinde sorun her odak olayın ayrı ayrı canlandırılmasıydı. Kitaptaki öneri: tek senaryoya odaklanmayın, alternatifleri somutlaştırıp olasılıkların toplamını %100'e eşitleyin."
+  },
+  {
+   "durum": "Bir doktor, iki hastasına aynı ilacın yan etkisini anlatıyor. Birine “yüzde 2 risk var” diyor, diğerine “bu ilacı kullanan her 50 kişiden biri bu yan etkiyi yaşıyor” diyor.",
+   "soru": "Kitaba göre ikinci hastanın ilacı reddetme ihtimali neden daha yüksek olabilir?",
+   "secenekler": [
+    "Çünkü 50 sayısı 2'den büyük olduğu için risk de büyük görünür",
+    "Çünkü sıklık formatı riski küçültüp hastada şüphe uyandırır",
+    "Çünkü yüzde formatı Sistem 2'yi tamamen devre dışı bırakır",
+    "Çünkü sıklık formatı yan etkiyi yaşayan birini hayal ettirir"
+   ],
+   "aciklama": "Bay Jones deneyinde olduğu gibi, sıklık formatı daha canlı bir temsil yaratır ve aynı olasılık için daha yüksek karar ağırlığı üretir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Aralık 2001 – Eylül 2004 arasında İsrail'deki otobüs saldırılarının sayısı ve yol açtığı toplam ölüm kaçtı?",
+   "secenekler": [
+    "23 saldırı, 236 ölüm",
+    "32 saldırı, 263 ölüm",
+    "23 saldırı, 1.300 ölüm",
+    "236 saldırı, 23.000 ölüm"
+   ],
+   "aciklama": "Kitapta 23 saldırı ve toplam 236 ölüm veriliyor; günlük otobüs yolcusu yaklaşık 1,3 milyondu."
+  },
+  {
+   "soru": "Kahneman'ın otobüslerin yanında durmaktan kaçınmasının asıl nedeni neydi?",
+   "secenekler": [
+    "Trafik istatistiklerini inceleyip otobüs yanındaki riski yüksek bulması",
+    "Otobüsün yanında durmanın bombaları düşündürmesi ve bunun hoş olmaması",
+    "Kiralık arabanın sigortasının olası bir saldırıyı kapsamıyor olması",
+    "Yetkililerin sürücüleri otobüslerden uzak durmaya resmen çağırması"
+   ],
+   "aciklama": "Yazar hayatta kalma hesabıyla değil, anın deneyimiyle hareket ettiğini, başka şey düşünmek istediğini söylüyor."
+  },
+  {
+   "soru": "Kitaba göre terörü bu kadar etkili kılan mekanizma hangisidir?",
+   "secenekler": [
+    "Çapalama etkisi (anchoring)",
+    "Temsil edicilik sezgisi",
+    "Kullanılabilirlik çağlayanı",
+    "Bağış etkisi (endowment)"
+   ],
+   "aciklama": "Medya ve sohbetlerle beslenen canlı imge belirli bir durumla eşleşip kullanılabilirlik çağlayanı (availability cascade) yaratır."
+  },
+  {
+   "soru": "Kahneman'ın iki bombacı – tek bombacı örneği neyi göstermek içindir?",
+   "secenekler": [
+    "Duygunun olasılığın tam düzeyine duyarsız olduğunu",
+    "Riskin yarıya inmesinin korkuyu da yarıya indirdiğini",
+    "İnsanların tek bombacıyı daha tehlikeli bulduğunu",
+    "Şehirler arasında risk algısının eşit dağıldığını"
+   ],
+   "aciklama": "Risk yarıya inse de insanlar kendilerini çok daha güvende hissetmez; duygu olasılık düzeyine duyarsızdır."
+  },
+  {
+   "soru": "Kahneman'a göre abartılı tahmin ve fazla ağırlıklandırmada ortak rol oynayan üç mekanizma hangileridir?",
+   "secenekler": [
+    "Çapalama, çerçeveleme ve kayıptan kaçınma eğilimi",
+    "Taban oranı ihmali, aşırı güven ve geri görüş yanlılığı",
+    "Bağış etkisi, statüko yanlılığı ve beklenen pişmanlık",
+    "Odaklanmış dikkat, doğrulama yanlılığı, bilişsel rahatlık"
+   ],
+   "aciklama": "Kitap iki olgunun farklı olduğunu ama aynı mekanizmalardan beslendiğini söyler: odaklanmış dikkat, doğrulama yanlılığı ve bilişsel rahatlık."
+  },
+  {
+   "soru": "“Bebek üç gün içinde taburcu olur mu?” sorusunda zihin neye odaklanır?",
+   "secenekler": [
+    "Bebeğin eve gidiş anının canlı ve sıcak imgesine",
+    "Bebeğin normal sürede çıkamamasına yol açacak sorunlara",
+    "Hastanenin geçmiş yıllardaki taburcu istatistiklerine",
+    "Başka ülkelerdeki ortalama taburcu sürelerine ve kurallara"
+   ],
+   "aciklama": "Hedef olay çok olasıysa zihin tuhaf ve olağandışı alternatife odaklanır; bu yüzden sorunların sıklığı abartılır."
+  },
+  {
+   "soru": "Craig Fox'un deneyinde sekiz NBA takımının şampiyonluk olasılıklarının toplamı kaç çıktı?",
+   "secenekler": [
+    "%100",
+    "%160",
+    "%240",
+    "%62,5"
+   ],
+   "aciklama": "Ayrı ayrı istenen olasılıklar toplamda %240 etti; Doğu/Batı sorusunda ise %100."
+  },
+  {
+   "soru": "Fox deneyinde Doğu–Batı konferansı sorusunda toplamın %100 çıkmasının nedeni neydi?",
+   "secenekler": [
+    "Taraftarların konferansları takımlar kadar sevmemesi",
+    "Sorunun bu kez para ödüllü bir bahis olarak sorulması",
+    "Taraftarların önceden sekiz takımı tek tek tahmin etmiş olması",
+    "Odak olay ile alternatifinin eşit belirginlikte olması"
+   ],
+   "aciklama": "Alternatif dağınık değil, odak olay kadar somuttu; bu yüzden abartma kayboldu."
+  },
+  {
+   "soru": "Fox'un bahis bölümünde ödül 160 dolarken sekiz bahsin nakit karşılıkları toplamı kaç dolardı?",
+   "secenekler": [
+    "287 dolar",
+    "127 dolar",
+    "1.280 dolar",
+    "160 dolar"
+   ],
+   "aciklama": "Toplam 287 dolar; hepsini alan biri garanti 127 dolar kaybederdi."
+  },
+  {
+   "soru": "Kitaba göre bir planın başarısı neden olasılığından fazla görünür?",
+   "secenekler": [
+    "Başarıya dair elde her zaman daha çok veri bulunduğu için",
+    "Başarı somut ve kolay hayal edilir, başarısızlık ise dağınıktır",
+    "Başarısızlık senaryoları zihinde çok canlı olduğu için",
+    "Yatırımcılar başarısızlık riskini zaten fiyatlara kattığı için"
+   ],
+   "aciklama": "Başarı tek ve somut bir senaryodur; başarısızlık sayısız yoldan gelebildiği için dağınıktır. Girişimciler ve yatırımcılar hem abartır hem fazla ağırlık verir."
+  },
+  {
+   "soru": "Kitapta anılan deneyde %90 ve %10 olasılıkların karar ağırlıkları kaçtı?",
+   "secenekler": [
+    "90 ve 10",
+    "81,4 ve 13,25",
+    "71,2 ve 18,6",
+    "64,05 ve 21,0"
+   ],
+   "aciklama": "%90 için 71,2, %10 için 18,6; olasılık oranı 9 iken ağırlık oranı yalnızca 3,83."
+  },
+  {
+   "soru": "Chicago Üniversitesi araştırmasının (Money, Kisses, and Electric Shocks) ana bulgusu neydi?",
+   "secenekler": [
+    "Para kumarlarının olasılık değişimlerine hiç duyarlı olmadığı",
+    "Elektrik şoku korkusunun olasılıkla doğru orantılı olarak arttığı",
+    "Sonuç duygusal olduğunda değerlemenin olasılığa az duyarlı olduğu",
+    "Öpücük ödülünün paradan her koşulda daha değerli bulunduğu"
+   ],
+   "aciklama": "Sonuç duygusal olduğunda değerleme olasılığa çok daha az duyarlıydı; fizyolojik ölçümler de şok korkusunun olasılıktan bağımsız olduğunu gösterdi."
+  },
+  {
+   "soru": "Princeton ekibine göre para kumarlarında olasılığa duyarlılığın yüksek olmasının sebebi nedir?",
+   "secenekler": [
+    "Paranın duygusal açıdan tamamen nötr bir ödül olması",
+    "Belirli bir beklenen değerin çapa işlevi görmesi",
+    "Katılımcıların çoğunun ekonomi eğitimi almış olması",
+    "Para ödülünün güllerin piyasa değerinden büyük olması"
+   ],
+   "aciklama": "%84 şansla 59 doların değerinin 50 dolar civarı olduğu hemen sezilir (49,56 $); bu kaba tahmin bir çapa olur."
+  },
+  {
+   "soru": "Daire boyamak ile tuvalet bölmesi temizlemek karşılaştırması neyi göstermek için yapıldı?",
+   "secenekler": [
+    "Duygu yoğunluğunun karar ağırlığını belirlemediğini",
+    "Temizlik işlerinin boyamaya göre çok daha fazla kaçınma yarattığını",
+    "Hafta sonu işlerinin para kumarları kadar olasılığa duyarlı olduğunu",
+    "Tiksintinin her zaman olasılığı abartmaya yol açtığını"
+   ],
+   "aciklama": "İkinci sonuç çok daha duygusal olduğu hâlde karar ağırlıkları farklı değildi; yani açıklama duygu yoğunluğu değil."
+  },
+  {
+   "soru": "Güllerin fiyatı (59 $) da yazıldığında sonuç ne oldu?",
+   "secenekler": [
+    "Değerlendirmeler olasılığa tam duyarlı hâle geldi",
+    "Katılımcılar gülleri değil parayı seçti",
+    "Değerlendirmeler yine olasılığa duyarsız kaldı",
+    "Yüksek olasılıklı kumarın değeri düştü"
+   ],
+   "aciklama": "Fiyat bilgisi eklemek sonucu değiştirmedi; gülü düşünenler fiyatı çapa olarak kullanmadı."
+  },
+  {
+   "soru": "Kahneman'ın “mavi karton zarf” örneğiyle öne sürdüğü hipotez nedir?",
+   "secenekler": [
+    "Zarf gibi ambalajların ödülün değerini artırdığı",
+    "Paranın fiziksel hâlinin kayıptan kaçınmayı azalttığı",
+    "Pazartesi sabahı gibi zaman ayrıntılarının sabrı artırdığı",
+    "Alakasız ama canlı ayrıntıların olasılık hesabını bozduğu"
+   ],
+   "aciklama": "Zengin ve akıcı bir temsil, duygusal olmasa bile olasılığa duyarlılığı azaltır; yazar bu öngörüden oldukça emindir."
+  },
+  {
+   "soru": "A torbasında 10 bilyeden 1'i, B torbasında 100 bilyeden 8'i kırmızıysa öğrencilerin ne kadarı B'yi seçiyor?",
+   "secenekler": [
+    "Yaklaşık %5–10",
+    "Yaklaşık %30–40",
+    "Yaklaşık %60–70 kadarı",
+    "Neredeyse tamamı (%90+)"
+   ],
+   "aciklama": "A %10, B %8 şans verdiği hâlde öğrencilerin yaklaşık %30–40'ı kazanan bilyesi çok olan B'yi seçiyor."
+  },
+  {
+   "soru": "Kahneman'ın Paul Slovic'ten alarak kullandığı “denominator neglect” terimi neyi anlatır?",
+   "secenekler": [
+    "Kazananlara bakıp toplam sayıyı aynı özenle tartmamayı",
+    "Büyük sayıları küçük sayılardan daha güvenilir bulmaya yatkınlığı",
+    "Olasılıkları yüzdeye çevirirken sistematik hesap hatası yapmayı",
+    "Kaybetme ihtimalini kazanma ihtimalinden fazla tartma eğilimini"
+   ],
+   "aciklama": "Payda ihmali: dikkat kazanan bilyelere çekilince kazandırmayanlar aynı özenle değerlendirilmez."
+  },
+  {
+   "soru": "“10.000'de 1.286 kişiyi öldüren hastalık” ile “nüfusun %24,14'ünü öldüren hastalık” karşılaştırmasında ne oldu?",
+   "secenekler": [
+    "İkinci hastalık, iki kat ölümcül olduğu için daha tehlikeli bulundu",
+    "Katılımcılar iki hastalığı aşağı yukarı eşit tehlikeli buldu",
+    "Katılımcılar iki ifadenin matematiksel olarak eşdeğer olduğunu fark etti",
+    "İlki, yarı yarıya az ölümcül olduğu hâlde daha tehlikeli bulundu"
+   ],
+   "aciklama": "1.286/10.000 yaklaşık %12,86'dır, yani %24,14'ün yarısı; yine de sıklık formatı daha tehlikeli algılandı."
+  },
+  {
+   "soru": "Bay Jones deneyinde sıklık formatını gören uzmanların taburcuyu reddetme oranı neydi?",
+   "secenekler": [
+    "%10",
+    "%21",
+    "%41",
+    "%61,5"
+   ],
+   "aciklama": "Sıklık formatında %41, olasılık formatında %21; yani neredeyse iki katı."
+  },
+  {
+   "soru": "DNA kanıtına şüphe düşürmek isteyen avukat kitaba göre hangi ifadeyi tercih eder?",
+   "secenekler": [
+    "“Yanlış eşleşme şansı yalnızca %0,1'dir.”",
+    "“1.000 ağır ceza davasından birinde yanlış eşleşme olur.”",
+    "“Yanlış eşleşme olasılığı ihmal edilebilir bir düzeydedir.”",
+    "“DNA testleri bilimsel olarak %99,9 doğrudur.”"
+   ],
+   "aciklama": "Sıklık formatı, sanığın yanlış DNA yüzünden mahkûm edildiği imgeyi çağırır; savcı ise ondalık sayılarla soyut çerçeveyi tercih eder."
+  },
+  {
+   "soru": "Deneyimden seçimde (choice from experience) nadir olaylarla ilgili tipik bulgu nedir?",
+   "secenekler": [
+    "Nadir olaylar betimlemedekinden de fazla ağırlıklandırılır",
+    "Nadir olaylar istisnasız tam olasılıklarıyla tartılır",
+    "Fazla ağırlık görülmez; çoğu zaman düşük ağırlık alırlar",
+    "Nadir olaylar yalnızca kazanç alanında belirgin biçimde abartılır"
+   ],
+   "aciklama": "Betimlemede olanak etkisi görülür; deneyimde fazla ağırlıklandırma hiç görülmez, düşük ağırlıklandırma yaygındır."
+  },
+  {
+   "soru": "Kitaba göre nadir olayların düşük ağırlıklandırılmasının ana nedenlerinden biri nedir?",
+   "secenekler": [
+    "Çoğu insanın nadir olayı hiç yaşamamış olması",
+    "Nadir olayların medyada sürekli ve canlı konuşulması",
+    "İnsanların olasılıkları yüzde olarak doğru bilmemesi",
+    "Nadir olayların genellikle duygusal yük taşımaması"
+   ],
+   "aciklama": "Çoğu Kaliforniyalı büyük depremi, 2007'deki bankacılar da yıkıcı bir krizi bizzat yaşamamıştı."
+  },
+  {
+   "soru": "Adele–Brian örneğinde Kahneman'a göre daha makul yorum hangisidir?",
+   "secenekler": [
+    "Seçim iki kumar arasındadır ve olanak etkisi Brian'ı kayırır",
+    "Seçim rastgeledir, çünkü iki kişinin ortalaması aynıdır",
+    "Seçim Brian'ın en cömert gününe göre yapılır",
+    "Seçim genel izlenime göre yapılır ve Adele kayrılır"
+   ],
+   "aciklama": "Sistem 1 iki kişinin bütünleşik temsillerini, yaklaşma-kaçınma eğilimleriyle birlikte karşılaştırır; nadir olay ayrıca akla gelmedikçe fazla ağırlıklandırılmaz."
+  },
+  {
+   "soru": "Kitaptaki konuşma cümlesine göre “bilinen felaket döngüsü” nasıl işler?",
+   "secenekler": [
+    "Önce ihmal, sonra panik ve aşırı tepki gelir",
+    "Önce abartma ve fazla ağırlık, sonra ihmal gelir",
+    "Önce doğru tahmin, sonra yavaş yavaş unutma gelir",
+    "Önce sigorta talebi düşer, sonra sabit kalır"
+   ],
+   "aciklama": "“Önce abartma ve fazla ağırlıklandırma, ardından ihmal başlar.”"
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kullanılabilirlik çağlayanı (availability cascade)",
+   "arka": "Medya ve sohbetlerle sürekli beslenen canlı bir imgenin kolay erişilir hâle gelip korkuyu ve korunma dürtüsünü büyütmesi; terörün etkisinin kaynağı."
+  },
+  {
+   "on": "İsrail otobüs saldırıları rakamları",
+   "arka": "Aralık 2001 – Eylül 2004: 23 saldırı, 236 ölüm; günde yaklaşık 1,3 milyon otobüs yolcusu."
+  },
+  {
+   "on": "Olanak mı olasılık mı?",
+   "arka": "Terör ve büyük ikramiyeli piyangoda gerçek olasılık önemsizleşir; yalnızca olanak (possibility) önemlidir."
+  },
+  {
+   "on": "Abartılı tahmin vs. fazla ağırlıklandırma",
+   "arka": "İlki olasılık yargısıdır (olasılığı yüksek bulmak), ikincisi karar ağırlığıdır (kararda olaya fazla önem vermek)."
+  },
+  {
+   "on": "Fox'un NBA deneyi",
+   "arka": "Sekiz takımın ayrı ayrı şampiyonluk olasılıkları toplamı %240; Doğu/Batı sorusunda %100. Bahiste 160 $ ödüle 287 $ nakit karşılık, garanti kayıp 127 $."
+  },
+  {
+   "on": "Alternatif dağınık olursa…",
+   "arka": "Odak olayın olasılığı abartılır. Başarı somut, başarısızlık dağınık olduğu için planlar iyimser görünür."
+  },
+  {
+   "on": "Karar ağırlıkları: %90 ve %10",
+   "arka": "71,2 ve 18,6. Olasılık oranı 9,0; ağırlık oranı 3,83 — olasılığa yetersiz duyarlılık."
+  },
+  {
+   "on": "Money, Kisses, and Electric Shocks",
+   "arka": "Chicago'lu psikologlar: duygusal sonuçlarda kumar değerleri olasılığa çok daha az duyarlı. Açıklamaları: duygu yüklü imgelem."
+  },
+  {
+   "on": "Princeton itirazı",
+   "arka": "Düşük olasılık duyarlılığı normaldir; istisna para kumarlarıdır, çünkü beklenen değer çapa sağlar (%84 × 59 $ = 49,56 $)."
+  },
+  {
+   "on": "Mavi karton zarf hipotezi",
+   "arka": "Parasal sonuca alakasız ama canlı bir ayrıntı eklemek de olasılığa duyarlılığı azaltır; zengin temsil olasılığın rolünü küçültür."
+  },
+  {
+   "on": "Payda ihmali (denominator neglect)",
+   "arka": "Kazanan sayısına bakıp toplam sayıyı aynı özenle tartmamak. 8/100'lük torbayı 1/10'luk torbaya tercih etmek (%30–40 öğrenci)."
+  },
+  {
+   "on": "Seymour Epstein'ın terimi",
+   "arka": "Sistem 1'e “deneyimsel sistem” (experiential system) der; torba seçimlerini bu sistemin yüzeysel işleyişine bağlar."
+  },
+  {
+   "on": "%0,001 mi, 100.000'de 1 mi?",
+   "arka": "Aynı risk; ama sıklık formatı tek bir sakat çocuğun imgesini çağırır, risk daha ağır tartılır."
+  },
+  {
+   "on": "1.286/10.000 vs. %24,14",
+   "arka": "İlki yarı yarıya az ölümcül olduğu hâlde daha tehlikeli bulundu; “100'de 24,4” ifadesinden bile tehlikeli bulundu."
+  },
+  {
+   "on": "Bay Jones deneyi",
+   "arka": "Uzmanlar sıklık formatında taburcuyu %41, olasılık formatında %21 oranında reddetti."
+  },
+  {
+   "on": "Aynı 1.000 cinayet, dört anlatım",
+   "arka": "Yılda 1.000 cinayet; 273 milyonda 1.000; yıllık %0,00036; intiharın otuzda birinden az, gırtlak kanserinin yaklaşık dörtte biri."
+  },
+  {
+   "on": "DNA kanıtı ve format",
+   "arka": "Avukat “1.000 davada 1 yanlış eşleşme” der (canlı imge); savcı “%0,1” der (soyut ondalık)."
+  },
+  {
+   "on": "Betimlemeden seçim vs. deneyimden seçim",
+   "arka": "Betimlemede nadir sonuç fazla ağırlıklandırılır; deneyimde fazla ağırlık hiç görülmez, düşük ağırlık yaygındır."
+  },
+  {
+   "on": "Hertwig ve Erev",
+   "arka": "Konut balonu patlaması gibi nadir olayların olasılıkları hak ettiğinden az etki yaratır; çevre tehditlerine ılık tepki örneği."
+  },
+  {
+   "on": "Adele ve Brian",
+   "arka": "Deneyimle tanıdığımız seçeneklerde karar genel izlenime göre verilir; tipik ve yeni örnekler baskın, nadir iyilik ayrıca akla gelmedikçe tartılmaz."
+  },
+  {
+   "on": "Fazla ağırlığın dört kaynağı",
+   "arka": "Takıntılı kaygılar (otobüs), canlı imgeler (güller), somut temsiller (1.000'de 1), açık hatırlatmalar (betimlemeden seçim)."
+  },
+  {
+   "on": "Speaking of: tek senaryo",
+   "arka": "“Tek bir senaryoya odaklanmayalım; belirli alternatifler kurup olasılıkların toplamını %100 yapalım.”"
+  },
+  {
+   "on": "Speaking of: 1.000'de 1",
+   "arka": "“İnsanların endişelenmesini istiyorlar; o yüzden 1.000'de 1 ölüm diyorlar. Payda ihmaline güveniyorlar.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

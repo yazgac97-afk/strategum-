@@ -1,0 +1,487 @@
+{
+ "id": "dk82",
+ "kitap": "kahneman",
+ "bolum": "Kısım 5 — İki Benlik",
+ "baslik": "Bölüm 36 — Bir Hikâye Olarak Hayat",
+ "alt": "Hatırlayan benlik hikâye yazar; hikâyede süre değil son önemlidir",
+ "ozet": "La Traviata'nın son on dakikasından yola çıkan Kahneman, hayatları da hikâye gibi değerlendirdiğimizi gösteriyor: Diener'in Jen deneyinde ömrü ikiye katlamak hiçbir şeyi değiştirmiyor, mutlu bir hayata “biraz mutlu” beş yıl eklemek ise onu daha kötü gösteriyor. Tatil seçimlerini de hatırlayan benlik yapıyor; anıların silineceği düşünce deneyleri, deneyimleyen benliğe aslında ne kadar az değer verdiğimizi ortaya koyuyor.",
+ "dersler": [
+  {
+   "baslik": "La Traviata: neden son on dakikayı önemsiyoruz?",
+   "metin": "Verdi'nin operasında Violetta, sevgilisinin ailesinin onurunu korumak için onu terk ediyormuş gibi davranır ve veremden ölmek üzeredir. Son perdede sevgilisinin Paris'e koştuğu haberini alır; seyirci “Zamanında yetişecek mi?” gerginliğiyle kıvranır. Yetişir, güzel düetler söylenir ve on dakika sonra Violetta ölür. Kahneman eve dönerken şunu fark etti: Violetta'nın 28 değil de 27 yaşında öldüğünü öğrense, kaçırılan bir mutlu yıl onu hiç etkilemezdi; ama son on dakikayı kaçırma ihtimali çok önemliydi. Âşıkların on dakika değil bir hafta birlikte olduğunu öğrense duygusu değişmezdi; sevgili geç kalsaydı ise bambaşka bir hikâye olurdu. Hikâye zamanın akışı değil, önemli olaylar ve unutulmaz anlarla ilgilidir; hikâyede süre ihmali normaldir ve hikâyenin karakterini çoğu zaman sonu belirler.",
+   "noktalar": [
+    "Bir yıl daha yaşamak umursanmaz; son on dakika çok önemlidir",
+    "Hikâye = önemli olaylar ve unutulmaz anlar",
+    "Hikâyede süre ihmali normaldir",
+    "Sonu, hikâyenin karakterini belirler"
+   ]
+  },
+  {
+   "baslik": "Hayatı bir hikâye olarak görmek ve başkalarının hikâyesini önemsemek",
+   "metin": "Hatırlayan benlik hikâyeler kurar ve onları ileride kullanmak üzere saklar; aynı kurallar kolonoskopi, tatil ve film hatıralarında da görülür. Yıllarca kızıyla küs kalmış bir kadının öldüğünü duyunca, ölümden önce barışıp barışmadıklarını merak ederiz; derdimiz yalnızca kızın duyguları değil, annenin hayat hikâyesidir. İnsanlara özen göstermek çoğu zaman duygularından çok hikâyelerinin kalitesini önemsemek biçimini alır. Karısının sevgisine inanarak ölen, ama karısının yıllarca sevgilisi olduğu ve onunla yalnızca parası için kaldığı anlaşılan adama acırız; oysa adam mutlu yaşamıştı. Ölümünden sonra önemli keşfi yanlış çıkan bir bilim insanının aşağılanmasını hissederiz, kendisi hiç yaşamamış olsa da. En önemlisi, hepimiz kendi hayat hikâyemizi derinden önemseriz ve onun iyi bir kahramanı olan iyi bir hikâye olmasını isteriz.",
+   "noktalar": [
+    "Küs anne-kız: barıştılar mı diye merak ederiz",
+    "Aldatılan koca: mutlu yaşamış olsa da ona acırız",
+    "Ölümünden sonra çürütülen keşif bizi üzer",
+    "Kendi hikâyemizin iyi bir kahramanı olsun isteriz"
+   ]
+  },
+  {
+   "baslik": "Jen deneyi: hayatlar da doruk ve sona göre yargılanır",
+   "metin": "Psikolog Ed Diener ve öğrencileri, süre ihmali ile doruk-son kuralının bütün bir hayatın değerlendirilmesinde de geçerli olup olmadığını sınadı. Hiç evlenmemiş, çocuğu olmayan ve bir trafik kazasında anında, acısız ölen hayali bir kadın olan Jen'in kısa biyografisini kullandılar. Bir versiyonda Jen 30 ya da 60 yıllık ömrü boyunca son derece mutluydu: işinden keyif alıyor, tatile çıkıyor, arkadaşları ve hobileriyle vakit geçiriyordu. Katılımcılara iki soru soruldu: Jen'in hayatı bir bütün olarak ne kadar arzu edilirdi ve Jen hayatında toplam ne kadar mutluluk yaşadı? Farklı katılımcıların farklı versiyonları gördüğü denekler arası (between-subjects) düzende ömrü ikiye katlamanın ne arzu edilirliğe ne de toplam mutluluk yargısına hiçbir etkisi olmadı. Jen'in hayatı zaman dilimlerinin toplamıyla değil, tipik bir zaman dilimiyle temsil edilmişti.",
+   "noktalar": [
+    "Ed Diener ve öğrencileri, hayali Jen'in biyografisi",
+    "Ömür 30 ya da 60 yıl: yargıda hiçbir fark yok",
+    "“Toplam mutluluk” = tipik bir dönemin mutluluğu",
+    "Denekler arası düzende süre ihmali"
+   ]
+  },
+  {
+   "baslik": "Beş “biraz mutlu” yıl hayatı daha mı kötü yapar?",
+   "metin": "Başka bir versiyonda Jen'in ömrüne 5 yıl eklendi; artık 35 ya da 65 yaşında ölüyordu ve bu ek yıllar hoş ama öncekiler kadar mutlu değildi. Sonuç bir daha azı daha çoktur (less-is-more) etkisiydi: çok mutlu bir hayata 5 “biraz mutlu” yıl eklemek, o hayatın toplam mutluluğuna ilişkin değerlendirmeleri belirgin biçimde düşürdü. Bu, toplamın yerine ortalamanın (prototipin) konduğunun güçlü bir işaretidir. Kahneman'ın ısrarıyla aynı kişinin iki versiyonu art arda değerlendirdiği denekler içi (within-subject) bir deney de yapıldı. Yazar, akıllı insanların bu durumda bile böyle bir yargı vermeyeceğine inanıyordu; yanıldı. Diener'in ekibi bunu önce genç öğrencilerin saflığına bağladı, ama öğrencilerin ebeveynleri ve yaşça büyük arkadaşları da aynı örüntüyü gösterdi.",
+   "noktalar": [
+    "+5 hoş ama daha az mutlu yıl → hayat “daha kötü”",
+    "Toplam yerine ortalama: daha azı daha çoktur",
+    "Denekler içi düzende de etki sürdü; Kahneman yanıldığını kabul etti",
+    "Ebeveynler ve büyükler de aynı yargıyı verdi"
+   ]
+  },
+  {
+   "baslik": "İtiraz: doğum sancısı ve tatil süresi",
+   "metin": "Süre ihmaline karşı hep iki örnek gösterilir: doğumun 6 değil 24 saat sürmesi çok daha kötüdür; iyi bir tatil köyünde 6 gün 3 günden iyidir. Kahneman'a göre burada süre önemli gibi görünür, ama bunun tek sebebi sonun kalitesinin süreyle değişmesidir. Anne 24 saat sonra 6 saat sonrasına göre çok daha tükenmiş ve çaresizdir; tatilci 6 gün sonra 3 gün sonrasına göre çok daha dinlenmiş ve tazelenmiştir. Bu tür epizodları sezgisel olarak değerlendirirken asıl önemli olan, süren deneyimin giderek kötüleşmesi ya da iyileşmesi ve kişinin sonda nasıl hissettiğidir.",
+   "noktalar": [
+    "Uzun doğum daha kötü, uzun tatil daha iyi görünür",
+    "Sebep süre değil, sonun değişmesi",
+    "Önemli olan gidişat: kötüleşme mi iyileşme mi?",
+    "Ve sondaki his"
+   ]
+  },
+  {
+   "baslik": "Tatil: dinlenme mi, hatıra biriktirme mi?",
+   "metin": "Geçen yıl gittiğin tanıdık plajda rahat bir hafta mı istersin, yoksa anı hazineni zenginleştirmek mi? Bu iki seçeneğe hizmet eden ayrı sektörler gelişmiştir: tatil köyleri dinlendirici rahatlama sunar, turizm ise insanların hikâye kurmasına ve anı biriktirmesine yardım eder. Pek çok turistin telaşlı fotoğraf çekmesi, anı saklamanın önemli bir hedef olduğunu gösterir. Fotoğrafçı manzarayı tadılacak bir an olarak değil, tasarlanacak gelecekteki bir hatıra olarak görür. Fotoğraflar hatırlayan benliğe yararlı olabilir, gerçi onlara nadiren, beklediğimizden az ya da hiç bakarız; ama fotoğraf çekmek deneyimleyen benliğin manzaradan keyif alması için en iyi yol olmayabilir. Tatil öne çıkanlarını tarif ederken sık kullanılan “unutulmaz” (memorable) kelimesi deneyimin hedefini açıkça ele verir. Aşk gibi başka durumlarda “bu anı asla unutmayacağım” demek, her zaman doğru olmasa da anın karakterini değiştirir; bilinçli olarak unutulmaz kılınan bir deneyim başka türlü sahip olmayacağı bir ağırlık kazanır.",
+   "noktalar": [
+    "Tatil köyü = dinlenme; turizm = hikâye ve anı",
+    "Fotoğrafçı anı yaşamaz, gelecekteki hatırayı tasarlar",
+    "Fotoğraflara beklediğimizden az bakarız",
+    "“Unutulmaz” kelimesi hedefin hatıra olduğunu gösterir"
+   ]
+  },
+  {
+   "baslik": "Tatili seçen hatırlayan benliktir: bahar tatili günlükleri",
+   "metin": "Ed Diener'in ekibi, tatilleri hatırlayan benliğin seçtiğine dair kanıt sundu. Öğrenciler bahar tatili boyunca günlük tuttu ve her günün deneyimini puanladı. Tatil bitince tatile genel bir puan verdiler ve aynı tatili tekrarlamak isteyip istemediklerini belirttiler. İstatistiksel analiz, gelecekteki tatil niyetlerinin tamamen son genel değerlendirme tarafından belirlendiğini gösterdi; o puan günlüklerde anlatılan deneyimin kalitesini doğru yansıtmadığında bile. Soğuk el deneyindeki gibi, doğru ya da yanlış, bir deneyimi tekrarlayıp tekrarlamamaya karar verirken hafızaya göre seçeriz.",
+   "noktalar": [
+    "Günlük puanlar + tatil sonu genel puan + tekrar niyeti",
+    "Niyeti yalnızca genel (hatırlanan) puan belirledi",
+    "Günlükler başka bir şey söylese bile",
+    "Tekrarlama kararlarını hafıza verir"
+   ]
+  },
+  {
+   "baslik": "Düşünce deneyi 1: anıları silinen tatil",
+   "metin": "Bir sonraki tatilinin sonunda tüm fotoğraf ve videoların yok edileceğini, üstelik tatille ilgili bütün anılarını silen bir iksir içeceğini düşün. Bu, planlarını nasıl etkiler; normal, akılda kalan bir tatile göre buna ne kadar ödersin? Kahneman bunu resmî olarak incelemedi, ama insanlarla konuşmalarından edindiği izlenim, anıların silinmesinin deneyimin değerini büyük ölçüde düşürdüğü yönünde. Bazıları kendine amnezik bir başkasına davranır gibi davranıp daha önce mutlu oldukları bir yere dönerek toplam keyfi en çoklamayı seçiyor. Bazıları ise hiç gitmeyeceğini söylüyor; yani yalnızca hatırlayan benliğini önemsiyor ve amnezik deneyimleyen benliğine amnezik bir yabancıdan bile daha az değer veriyor. Pek çok kişi ne kendini ne de amnezik bir başkasını dağa tırmanmaya ya da ormanda yürüyüşe göndermeyeceğini belirtiyor; çünkü bu deneyimler anında çoğunlukla acı vericidir ve değerlerini acının da hedefe ulaşma sevincinin de unutulmaz olacağı beklentisinden alır.",
+   "noktalar": [
+    "Anılar silinirse tatilin değeri büyük ölçüde düşer",
+    "Bazıları eski mutlu yere döner: toplam keyfi en çoklar",
+    "Bazıları hiç gitmez: yalnızca hatırlayan benlik önemli",
+    "Dağcılık ve orman yürüyüşü değerini hatıradan alır"
+   ]
+  },
+  {
+   "baslik": "Düşünce deneyi 2: hatırlanmayacak ameliyat",
+   "metin": "Bilincin açık kalacağı acılı bir ameliyat olacağını, acıdan bağırıp cerraha durması için yalvaracağını düşün; ama tüm anıyı tamamen silecek bir ilaç vaat ediliyor. Bu ihtimal hakkında ne hissedersin? Kahneman'ın gayriresmî gözlemine göre insanların çoğu deneyimleyen benliklerinin acısına şaşırtıcı derecede kayıtsız. Bazıları hiç umursamadığını söylüyor. Bazıları ise yazarın hissini paylaşıyor: acı çeken benliğine acıyor, ama acı çeken bir yabancıya duyacağından fazla değil. Kahneman'ın vardığı tuhaf sonuç şu: “Ben hatırlayan benliğimim”; yaşamımı yaşayan deneyimleyen benlik ise bana bir yabancı gibi.",
+   "noktalar": [
+    "Unutulacak acıya çoğu insan kayıtsız kalıyor",
+    "Bazıları acı çeken benliğine bir yabancıya acır gibi acıyor",
+    "Kahneman: “Ben hatırlayan benliğimim”",
+    "Deneyimleyen benlik bize yabancı gibidir"
+   ]
+  },
+  {
+   "baslik": "Bölümün gündelik dili: hikâye, süre ihmali ve Alzheimer",
+   "metin": "Kahneman bölümün sonunda kavramların günlük konuşmada nasıl kullanılacağını örnekliyor. Son bir olayla tehlikeye giren dürüst bir hayat anlatısını umutsuzca korumaya çalışan biri, hikâyesini koruyor demektir. Tek gecelik bir birliktelik için çok uzun yollara giden biri, tam bir süre ihmali sergiliyordur. Bütün tatilini anı inşa etmeye ayıran birine kamerayı bırakıp, çok unutulmaz olmasa bile anın tadını çıkarması önerilebilir. Bir Alzheimer hastası artık hayatının anlatısını sürdüremez, ama deneyimleyen benliği güzelliğe ve şefkate hâlâ duyarlıdır.",
+   "noktalar": [
+    "Dürüstlük anlatısını korumak = hikâyeyi korumak",
+    "Kısa bir deneyim için aşırı bedel = süre ihmali",
+    "Kamerayı bırak, anı yaşa",
+    "Alzheimer: anlatı yok, deneyimleyen benlik var"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir projeyi, işi ya da ilişkiyi değerlendirirken “Nasıl bitti?” sorusunun cevabını “Nasıldı?” sorusunun cevabı yerine koyma.",
+  "Tatil planlarken önce kendine sor: dinlenmek mi istiyorum, hikâye biriktirmek mi? İkisi farklı seçimler gerektirir.",
+  "Fotoğraf çekmek için manzarayı kaçırdığını fark edersen kamerayı bir süre kaldır; fotoğraflara sandığından az bakacaksın.",
+  "Tekrar etmeyi düşündüğün bir deneyimi (bir otel, restoran, kurs) yalnızca son izlenimine göre değil, yaşadığın günlerin ortalamasına göre değerlendir; gerekirse kısa notlar tut.",
+  "Uzun ve iyi geçen bir dönemi sonu biraz sönük diye küçümseme: Jen deneyi, ek “biraz iyi” yılların hayatı kötüleştirmediğini ama öyle göründüğünü gösteriyor.",
+  "Bir müşteri ya da ekip için deneyim tasarlarken gidişatı yükselen bir çizgide tut ve sonu güçlü bitir; sezgisel değerlendirme gidişata ve sona bakar.",
+  "Kısa bir haz için orantısız bedel ödemeye hazırlandığında kendine süre ihmali yapıp yapmadığını sor.",
+  "Zor ama anlamlı bir hedef (maraton, zorlu bir proje) seçerken değerinin büyük kısmının hatıradan geldiğini bil; anlık deneyimin acı olacağını kabul ederek karar ver.",
+  "Başkalarının hayat hikâyesine duyduğun ilginin, onların gerçek duygularından farklı olabileceğini hatırla; birine destek olurken o anki hislerini de önemse.",
+  "Hafızası zayıflayan yakınlarınla vakit geçirirken unutulacak diye anları değersiz sayma; deneyimleyen benlik güzelliğe ve şefkate duyarlıdır.",
+  "“Bunu asla unutmayacağım” dediğin anın ağırlık kazandığını, ama bunun bir tahmin olduğunu bil; çoğu böyle an yıllar sonra unutulur."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir arkadaşın iki tatil seçeneği arasında kararsız: geçen yıl çok dinlendiği sakin bir sahil kasabası ya da yorucu ama “anlatacak çok şey” bırakacak bir sırt çantası turu.",
+   "soru": "Kitabın çerçevesine göre bu kararı netleştirecek en iyi soru hangisi?",
+   "secenekler": [
+    "Hangisi daha ucuz ve daha kısa sürüyor?",
+    "Öncelik deneyimleyen mi, hatırlayan benlik mi?",
+    "Hangisinin fotoğrafları sosyal medyada daha iyi durur?",
+    "Hangisinde daha çok yeni insanla tanışma imkânı olur?"
+   ],
+   "aciklama": "Kahneman, tatil köylerinin dinlenmeye (deneyimleyen benlik), turizmin ise hikâye ve anıya (hatırlayan benlik) hizmet ettiğini söylüyor. Hangi benliğe yatırım yapıldığını bilmek seçimi netleştirir."
+  },
+  {
+   "durum": "Bir işletme sahibi, otel misafirlerinin tekrar gelme niyetini artırmak istiyor. Konaklama boyunca küçük aksaklıklar oluyor ama çıkış günü çoğunlukla sorunsuz geçiyor.",
+   "soru": "Diener'in bahar tatili bulgusuna göre tekrar gelme niyetini en çok ne belirler?",
+   "secenekler": [
+    "Her günün ayrı ayrı yaşanan kalitesi",
+    "Konaklamanın toplam süresi",
+    "Rezervasyon sırasında ödenen fiyat",
+    "Sondaki genel değerlendirme"
+   ],
+   "aciklama": "Diener'in çalışmasında tekrar niyetini tamamen tatil sonu genel puan belirledi, günlük kayıtlar farklı bir tablo çizse bile."
+  },
+  {
+   "durum": "Bir yazar, 30 yıl boyunca çok başarılı bir kariyer yaptıktan sonra son 5 yılını daha sakin ve orta karar işlerle geçiriyor. Çevresi “Keşke 30. yılda bıraksaydı, kariyeri daha parlak görünürdü” diyor.",
+   "soru": "Bu yargı hangi olgunun örneğidir?",
+   "secenekler": [
+    "Önsel olasılığın ihmal edilmesi (taban oranı)",
+    "Çapalama ve yetersiz ayarlama",
+    "Daha azı daha çoktur etkisi",
+    "Kayıptan kaçınmanın etkisi"
+   ],
+   "aciklama": "Jen deneyindeki gibi, iyi bir döneme daha az iyi yıllar eklemek, toplam katkı artsa bile bütünün daha kötü değerlendirilmesine yol açıyor."
+  },
+  {
+   "durum": "Bir arkadaşın tatilin her anını telefonla kaydediyor ve sonunda “Hiçbir şeyi tam yaşayamadım” diyor.",
+   "soru": "Kahneman'ın bakış açısıyla en uygun tavsiye hangisi?",
+   "secenekler": [
+    "Daha kaliteli bir kamera alıp daha az ama iyi çek",
+    "Tatil sonrası fotoğrafları düzenleyerek anıyı güçlendir",
+    "Kamerayı bir süre bırakıp anın tadını çıkar",
+    "Bir dahaki tatili daha uzun tutarak açığı kapat"
+   ],
+   "aciklama": "Bölümdeki “Speaking of” cümlesi: tatilini anı inşasına ayıran biri belki kamerayı kaldırıp, çok unutulmaz olmasa da anın keyfini çıkarmalı."
+  },
+  {
+   "durum": "Bir doğum hekimi, “Doğum ne kadar uzun sürerse o kadar kötü hatırlanır, demek ki süre önemli” diyor.",
+   "soru": "Kahneman bu itiraza nasıl cevap verirdi?",
+   "secenekler": [
+    "Sondaki tükenmişlik hatırayı kötüleştirir",
+    "Haklı; doğum süre ihmalinin istisnası",
+    "Uzun doğumlar aslında her zaman daha iyi hatırlanır",
+    "Doğum deneyimi hafızada hiç saklanmaz"
+   ],
+   "aciklama": "Yazara göre süre önemli görünür çünkü sonun kalitesi süreyle değişir: anne 24 saat sonra 6 saat sonrasına göre çok daha tükenmiştir."
+  },
+  {
+   "durum": "Biri, keşfinin kendisi öldükten sonra yanlış çıktığı bir bilim insanının hikâyesini okuyunca derin bir üzüntü duyuyor; oysa bilim insanı bunu hiç öğrenmedi.",
+   "soru": "Bu üzüntü kitaba göre neyi gösterir?",
+   "secenekler": [
+    "Bilim insanının deneyimleyen benliğinin acı çektiğini",
+    "İnsanların duygularını değil hikâyelerini önemsediğimizi",
+    "Bu tür haberlerin yalnızca bilim çevrelerini etkilediğini",
+    "Ölümden sonraki olayların hiçbir anlam taşımadığını"
+   ],
+   "aciklama": "Kahneman'a göre başkalarına özen çoğu zaman onların hikâyesinin kalitesine özen biçimindedir; ölmüş birinin hikâyesini değiştiren olaylar bile bizi etkiler."
+  },
+  {
+   "durum": "Bir yatırım danışmanı, iki yıl boyunca istikrarlı getiri sağlayan müşteri portföyünün son iki ayda geri çekilmesi yüzünden müşterinin “Bu iki yıl boşa gitti” dediğini duyuyor.",
+   "soru": "Danışmanın müşteriye en yararlı hatırlatması hangisi olur?",
+   "secenekler": [
+    "İki yılın toplam sonucuna ve gidişatına bakmasını",
+    "Değerlendirmeyi yalnızca son iki aya göre yapmasını",
+    "Yeni bir döneme geçmeden kayıpları hemen realize etmesini",
+    "Kötü bitişin önceki kazançları geriye dönük sildiğini"
+   ],
+   "aciklama": "Hikâye modunda son, değerlendirmeyi domine eder; ama dönemin gerçek sonucu tüm zaman dilimlerinin toplamıdır. Kötü son öncesini silmez."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman, La Traviata'da en çok neyi önemsediğimizi fark etti?",
+   "secenekler": [
+    "Violetta'nın kaç yaşında öldüğünü",
+    "Âşıkların toplam ne kadar birlikte kaldığını",
+    "Operanın toplam süresinin ne kadar olduğunu",
+    "Sevgilinin son anlara yetişmesini"
+   ],
+   "aciklama": "Bir yıl az yaşamak umursanmazken son on dakikayı kaçırma ihtimali çok önemliydi."
+  },
+  {
+   "soru": "Kitaba göre bir hikâye esas olarak neyle ilgilidir?",
+   "secenekler": [
+    "Zamanın eşit ve kesintisiz biçimde akışıyla",
+    "Karakterlerin toplam mutluluğuyla",
+    "Önemli olaylar ve unutulmaz anlarla",
+    "Olayların gerçekçi süresiyle"
+   ],
+   "aciklama": "Hikâye zamanın akışı değil önemli olaylar ve unutulmaz anlarla ilgilidir; süre ihmali hikâyede normaldir."
+  },
+  {
+   "soru": "Kahneman, başkalarına özen göstermenin çoğu zaman ne biçimini aldığını söylüyor?",
+   "secenekler": [
+    "Onların maddi refahını artırma çabası",
+    "Anlık duygularını sürekli izleme",
+    "Onların kararlarına karışmama",
+    "Hikâyelerinin kalitesini önemseme"
+   ],
+   "aciklama": "Özen çoğu zaman duygulardan çok hikâyelerin kalitesine yönelir; küs anne-kızın barışıp barışmadığını merak etmemiz gibi."
+  },
+  {
+   "soru": "Aldatıldığını hiç öğrenmeden mutlu ölen adama neden acırız?",
+   "secenekler": [
+    "Deneyimleyen benliği çok acı çektiği için",
+    "Mirası karısına kaldığı için",
+    "Hayatının süresi kısa olduğu için",
+    "Hayat hikâyesi bozulduğu için"
+   ],
+   "aciklama": "Mutlu yaşamış olsa da hikâyesi bozulmuştur; ölmüş insanların hikâyesini değiştiren olaylar bile bizi etkiler."
+  },
+  {
+   "soru": "Jen deneyini kim yürüttü?",
+   "secenekler": [
+    "Don Redelmeier ve Kahneman",
+    "Ed Diener ve öğrencileri",
+    "Daniel Gilbert ve Timothy Wilson",
+    "Christopher Hsee"
+   ],
+   "aciklama": "Psikolog Ed Diener ve öğrencileri, süre ihmali ile doruk-son kuralını bütün bir hayat için sınadı."
+  },
+  {
+   "soru": "Jen deneyinde ömrü 30'dan 60 yıla çıkarmak değerlendirmeleri nasıl etkiledi?",
+   "secenekler": [
+    "Arzu edilirliği iki katına çıkardı",
+    "Toplam mutluluğu biraz artırdı",
+    "Hiçbir etkisi olmadı",
+    "Değerlendirmeleri düşürdü"
+   ],
+   "aciklama": "Denekler arası düzende ömrü ikiye katlamanın ne arzu edilirliğe ne de toplam mutluluğa etkisi oldu."
+  },
+  {
+   "soru": "Jen'in mutlu hayatına 5 “biraz mutlu” yıl eklemek ne sonuç verdi?",
+   "secenekler": [
+    "Toplam mutluluk puanı belirgin biçimde düştü",
+    "Bütün değerlendirmeler belirgin biçimde yükseldi",
+    "Yalnızca yaşlı katılımcılarda değişiklik oldu",
+    "Arzu edilirlik değişmedi ama mutluluk arttı"
+   ],
+   "aciklama": "Bu bir daha azı daha çoktur etkisidir: ortalama (prototip) toplamın yerine konmuştur."
+  },
+  {
+   "soru": "Kahneman, denekler içi Jen deneyi hakkında neyi itiraf ediyor?",
+   "secenekler": [
+    "Deneyin sonuçlarını hiç yayımlamadığını",
+    "Etkinin kaybolacağını sanıp yanıldığını",
+    "Deneyin istatistiksel olarak anlamsız çıktığını",
+    "Katılımcıların soruyu yanlış anladığını"
+   ],
+   "aciklama": "Akıllı insanların art arda değerlendirmede böyle bir yargı vermeyeceğine inanıyordu; yanıldı, sezgi çok güçlüydü."
+  },
+  {
+   "soru": "Diener'in ekibi bulguyu önce neye bağladı, sonra ne oldu?",
+   "secenekler": [
+    "Gençlerin saflığına; ebeveynler de aynısını yaptı",
+    "Ölçek hatasına; ölçek değişince etki kayboldu",
+    "Kültürel farka; başka bir ülkede etki tamamen tersine döndü",
+    "Şansa; tekrarlandığında etki çok küçüldü"
+   ],
+   "aciklama": "Öğrencilerin ebeveynleri ve yaşça büyük arkadaşları da aynı örüntüyü gösterdi."
+  },
+  {
+   "soru": "Kahneman'a göre uzun doğumun daha kötü görünmesinin asıl nedeni nedir?",
+   "secenekler": [
+    "Annenin sonda çok daha tükenmiş olması",
+    "Toplam acının süreyle doğru orantılı olması",
+    "Doruk acının uzun doğumda daha yüksek olması",
+    "Uzun doğumların daha iyi hatırlanması"
+   ],
+   "aciklama": "Süre önemli gibi görünür çünkü sonun kalitesi süreyle değişir; önemli olan gidişat ve sondaki histir."
+  },
+  {
+   "soru": "Kahneman'a göre turizm sektörü esas olarak neye hizmet eder?",
+   "secenekler": [
+    "Dinlendirici rahatlamaya",
+    "Sağlıklı yaşam alışkanlıklarına",
+    "Ucuz konaklama ihtiyacına",
+    "Hikâye ve anı biriktirmeye"
+   ],
+   "aciklama": "Tatil köyleri dinlenme sunar; turizm insanların hikâye kurmasına ve anı toplamasına yardım eder."
+  },
+  {
+   "soru": "Kitaba göre fotoğraf çeken turist manzarayı nasıl görür?",
+   "secenekler": [
+    "Tadılacak bir an olarak",
+    "Başkalarıyla hemen paylaşılacak bir ürün olarak",
+    "Tasarlanacak bir gelecek hatırası olarak",
+    "Bir daha görülmeyecek bir fırsat olarak"
+   ],
+   "aciklama": "Fotoğrafçı sahneyi gelecekte hatırlanacak, tasarlanması gereken bir anı olarak görür."
+  },
+  {
+   "soru": "Tatil anlatımlarında sık geçen “unutulmaz” kelimesi neyi ele verir?",
+   "secenekler": [
+    "Deneyimin hedefinin hatıra olduğunu",
+    "Tatilin aslında kötü geçtiğini",
+    "Kişinin sonradan fotoğraflara çok baktığını",
+    "Tatilin çok uzun sürdüğünü"
+   ],
+   "aciklama": "“Memorable” kelimesi deneyimin amacının hatıra biriktirmek olduğunu açıkça gösterir."
+  },
+  {
+   "soru": "Diener'in bahar tatili çalışmasında gelecekteki tatil niyetini ne belirledi?",
+   "secenekler": [
+    "Günlüklerdeki günlük puanların ortalaması",
+    "Tatilin toplam süresi ve maliyeti",
+    "Tatil sonundaki genel değerlendirme",
+    "Tatildeki en iyi günün puanı"
+   ],
+   "aciklama": "Niyetler tamamen son genel değerlendirmeyle belirlendi; o puan günlüklerdeki deneyimi doğru yansıtmasa bile."
+  },
+  {
+   "soru": "Anıların silineceği tatil düşünce deneyinde bazı insanların “hiç gitmem” demesi neyi gösterir?",
+   "secenekler": [
+    "Tatilin pahalı olduğunu düşündüklerini",
+    "Yeni yerlere karşı kaygı duyduklarını",
+    "Yalnızca hatırlayan benliklerini önemsediklerini",
+    "Deneyimleyen benliklerine çok fazla değer verdiklerini"
+   ],
+   "aciklama": "Amnezik deneyimleyen benliklerine amnezik bir yabancıdan bile daha az değer veriyorlar."
+  },
+  {
+   "soru": "İnsanlar neden amnezik birini dağa tırmanmaya göndermeyeceklerini söylüyor?",
+   "secenekler": [
+    "Dağcılığın tehlikeli ve pahalı olması nedeniyle",
+    "Değerin hatıra beklentisinden gelmesi nedeniyle",
+    "Amnezik birinin yolunu kaybedeceği düşüncesiyle",
+    "Dağcılığın yalnızca grup hâlinde yapılabilmesi nedeniyle"
+   ],
+   "aciklama": "Bu deneyimler anında çoğunlukla acı vericidir; değerlerini acının ve hedefe ulaşma sevincinin hatırlanacağı beklentisinden alırlar."
+  },
+  {
+   "soru": "Hatırlanmayacak ameliyat düşünce deneyinde çoğu insan nasıl tepki veriyor?",
+   "secenekler": [
+    "Unutulacak acıya şaşırtıcı ölçüde kayıtsız",
+    "Ameliyatı kesinlikle reddediyor",
+    "İlacı reddedip acıyı mutlaka hatırlamak istiyor",
+    "Acının iki katı kötü olacağını düşünüyor"
+   ],
+   "aciklama": "Kahneman'ın gayriresmî gözlemine göre çoğu insan unutulacak acıya kayıtsız; bazıları ancak bir yabancıya duyduğu kadar acıma hissediyor."
+  },
+  {
+   "soru": "Kahneman bölümün sonunda kendini hangi benlikle özdeşleştiriyor?",
+   "secenekler": [
+    "Deneyimleyen benlikle",
+    "Hatırlayan benlikle",
+    "Sistem 1 ile",
+    "Her iki benlikle eşit biçimde"
+   ],
+   "aciklama": "“Ben hatırlayan benliğimim” diyor; yaşamı yaşayan deneyimleyen benlik ona bir yabancı gibi geliyor."
+  },
+  {
+   "soru": "Bölüme göre bir Alzheimer hastası hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Ne anlatısı ne de deneyimleyen bir benliği kalmıştır",
+    "Anlatısı yok ama şefkate hâlâ duyarlıdır",
+    "Anlatısını korur ama deneyimleri silinir",
+    "Yalnızca uzun süreli anılarla yaşar"
+   ],
+   "aciklama": "Hayatının anlatısını sürdüremez, ama deneyimleyen benliği güzelliğe ve şefkate hâlâ duyarlıdır."
+  },
+  {
+   "soru": "Tek gecelik bir birliktelik için çok uzun yollara giden biri için kitap hangi kavramı kullanıyor?",
+   "secenekler": [
+    "Çapa etkisi",
+    "Odaklanma yanılsaması",
+    "Kayıptan kaçınma",
+    "Tam bir süre ihmali"
+   ],
+   "aciklama": "Kısa bir deneyim için orantısız çaba, sürenin ihmal edildiğini gösterir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "La Traviata dersi",
+   "arka": "Bir yıl az yaşamak umursanmaz; son on dakikayı kaçırmak çok önemli görünür. Hikâyede son belirleyicidir."
+  },
+  {
+   "on": "Hikâye nedir?",
+   "arka": "Zamanın akışı değil, önemli olaylar ve unutulmaz anlar."
+  },
+  {
+   "on": "Hatırlayan benlik ne yapar?",
+   "arka": "Hikâyeler kurar ve ileride kullanmak üzere saklar."
+  },
+  {
+   "on": "Küs anne-kız örneği",
+   "arka": "Barışıp barışmadıklarını merak ederiz: kızın duygusundan çok annenin hikâyesini önemseriz."
+  },
+  {
+   "on": "Aldatılan koca örneği",
+   "arka": "Mutlu yaşasa da hikâyesi bozulduğu için ona acırız."
+  },
+  {
+   "on": "Ölümünden sonra çürütülen keşif",
+   "arka": "Bilim insanı yaşamadığı hâlde onun yerine aşağılanma hissederiz."
+  },
+  {
+   "on": "Jen deneyi",
+   "arka": "Ed Diener: 30 ya da 60 yıllık mutlu hayat aynı değerlendirildi; ömür ikiye katlanınca fark yok."
+  },
+  {
+   "on": "Jen + 5 yıl",
+   "arka": "Mutlu hayata 5 “biraz mutlu” yıl eklemek toplam mutluluk değerlendirmesini düşürdü (daha azı daha çoktur)."
+  },
+  {
+   "on": "Denekler arası (between-subjects)",
+   "arka": "Farklı katılımcılar farklı versiyonları görür."
+  },
+  {
+   "on": "Denekler içi (within-subject)",
+   "arka": "Aynı katılımcı versiyonların hepsini art arda değerlendirir; Jen etkisi burada da sürdü."
+  },
+  {
+   "on": "Doğum ve tatil itirazı",
+   "arka": "Süre önemli görünür çünkü sonun kalitesi değişir: tükenmiş anne, dinlenmiş tatilci."
+  },
+  {
+   "on": "Tatil köyü vs turizm",
+   "arka": "Tatil köyü dinlenme sunar; turizm hikâye ve anı biriktirmeye hizmet eder."
+  },
+  {
+   "on": "Fotoğraf çeken turist",
+   "arka": "Anı tatmak yerine gelecekteki hatırayı tasarlar; fotoğraflara nadiren bakarız."
+  },
+  {
+   "on": "“Unutulmaz” kelimesi",
+   "arka": "Deneyimin hedefinin hatıra olduğunu açıkça gösterir."
+  },
+  {
+   "on": "Bahar tatili günlükleri",
+   "arka": "Tekrar etme niyetini yalnızca tatil sonu genel puan belirledi, günlükler değil."
+  },
+  {
+   "on": "Anıları silinen tatil",
+   "arka": "Değeri büyük ölçüde düşer; bazıları hiç gitmez, bazıları eski mutlu yerine döner."
+  },
+  {
+   "on": "Dağcılık neden amneziğe göre değil?",
+   "arka": "Anında acı vericidir; değeri acının ve zaferin hatırlanacağı beklentisinden gelir."
+  },
+  {
+   "on": "Hatırlanmayacak ameliyat",
+   "arka": "Çoğu insan unutulacak acıya kayıtsız; Kahneman: “Ben hatırlayan benliğimim.”"
+  },
+  {
+   "on": "Alzheimer örneği",
+   "arka": "Anlatı kaybolur ama deneyimleyen benlik güzelliğe ve şefkate duyarlı kalır."
+  },
+  {
+   "on": "Sezgisel değerlendirmede asıl önemli olan",
+   "arka": "Deneyimin giderek iyileşmesi ya da kötüleşmesi ve sondaki his."
+  }
+ ],
+ "gorsel_sorular": []
+}

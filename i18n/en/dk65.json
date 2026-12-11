@@ -1,0 +1,637 @@
+{
+ "id": "dk65",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "The Fourfold Pattern",
+ "alt": "The possibility effect, the certainty effect and decision weights",
+ "ozet": "Explains that people weigh probabilities not as they are but through “decision weights”: very low probabilities are overweighted and near-certain ones are underweighted. This module covers the Allais paradox, the table of decision weights, the insecticide study, the fourfold pattern, settlements in lawsuits, and the cost of deviating from expected value in the long run.",
+ "dersler": [
+  {
+   "baslik": "Assigning weights and the expectation principle",
+   "metin": "Whenever you form a global evaluation of a complex object (a car you may buy, your son-in-law, or an uncertain situation), you assign weights to its characteristics; that is, some characteristics influence your assessment more than others. This weighting occurs whether or not you are aware of it; it is an operation of System 1. In evaluating a car, you may put more or less weight on gas economy, comfort or appearance; in judging your son-in-law, on how rich, handsome or reliable he is. When assessing an uncertain prospect, you likewise assign weights to the possible outcomes. The weights are of course correlated with probabilities: a 50% chance to win a million is much more attractive than a 1% chance. Weighting is sometimes conscious and deliberate, but most often you are just an observer of the global evaluation that System 1 delivers. One reason the gambling metaphor is popular in decision research is that it provides a natural rule for weighting outcomes: the more probable an outcome, the more weight it should have. The expected value of a gamble is the average of its outcomes, each weighted by its probability; for example, the expected value of “20% chance to win $1,000 and 75% chance to win $100” is $275. Bernoulli retained this method, the expectation principle, but applied it to the psychological value of the outcomes. According to Kahneman, the expectation principle does not correctly describe how we think about the probabilities attached to risky prospects. Consider four cases in which your chance of receiving $1 million improves by 5 points each: A) from 0 to 5%; B) from 5% to 10%; C) from 60% to 65%; D) from 95% to 100%. According to the expectation principle, your utility increases in each case by exactly 5% of the utility of $1 million. Everyone agrees that 0→5% and 95→100% are far more impressive than the other two.",
+   "noktalar": [
+    "Global evaluation = assigning weights to characteristics (System 1’s job)",
+    "Weights are correlated with probabilities but not identical to them",
+    "Expectation principle: a more probable outcome gets more weight",
+    "20%×1,000 + 75%×100 = $275",
+    "Four 5-point increases do not feel equal",
+    "0→5 and 95→100 are the most impressive"
+   ]
+  },
+  {
+   "baslik": "The possibility effect",
+   "metin": "Raising the chance from 0 to 5% transforms the situation: it creates a possibility that did not exist before, a hope of winning the prize. This is a qualitative change, whereas going from 5 to 10 is only a quantitative improvement. Moving from 5% to 10% doubles the probability of winning, but everyone agrees that the psychological value of the prospect does not double. The large impact of 0→5 illustrates the possibility effect: highly unlikely outcomes are weighted disproportionately more than they “deserve.” People who buy lottery tickets in vast amounts show that they are willing to pay much more than expected value for very small chances of winning a large prize.",
+   "noktalar": [
+    "0→5%: hope is born, a qualitative change",
+    "5→10%: the probability doubles but the value does not",
+    "Low probabilities receive disproportionate weight",
+    "Lottery buyers pay far above expected value"
+   ]
+  },
+  {
+   "baslik": "The certainty effect: the inheritance case",
+   "metin": "The move from 95% to 100% is another qualitative change with a large impact: the certainty effect. Outcomes that are almost certain are given less weight than their probability justifies. Kahneman sets up the following situation: you inherited $1 million, but your greedy stepsister has contested the will in court; the decision is expected tomorrow. Your lawyer says you have a strong case and a 95% chance to win, but also reminds you that judicial decisions are never perfectly predictable. A risk-adjustment company offers to buy your case for $910,000 outright; take it or leave it. The offer is $40,000 lower than the expected value of waiting for the judgment ($950,000); yet are you sure you would reject it? If something like this happens to you, you should know there is a large industry of “structured settlements” that provides certainty at a hefty price by taking advantage of the certainty effect.",
+   "noktalar": [
+    "95→100%: a qualitative change, the certainty effect",
+    "Near-certain outcomes get less weight than they should",
+    "Inheritance: a 95% chance, expected value $950,000",
+    "The offer of $910,000: $40,000 short, yet tempting",
+    "The structured settlements industry exploits this effect"
+   ]
+  },
+  {
+   "baslik": "Possibility and certainty in the domain of losses",
+   "metin": "Possibility and certainty have similarly powerful effects in the domain of losses. When a loved one is wheeled into surgery, a 5% risk that an amputation will be necessary is very bad; it feels much more than half as bad as a 10% risk. Because of the possibility effect, we overweight small risks and are willing to pay far more than expected value to eliminate them altogether. The psychological difference between a 95% risk of disaster and certain disaster appears even greater; the sliver of hope that everything could still be okay looms very large. The overweighting of small probabilities increases the attractiveness of both gambles and insurance policies. The conclusion is clear: the decision weights people assign to outcomes are not identical to the probabilities of those outcomes; improbable outcomes are overweighted (the possibility effect), and near-certain ones are underweighted relative to actual certainty. According to Kahneman, the expectation principle is poor psychology.",
+   "noktalar": [
+    "A 5% risk of amputation feels much more than half as bad as 10%",
+    "We overpay to eliminate small risks",
+    "A 95% risk of disaster vs certain disaster: the sliver of hope looms large",
+    "Overweighting small probabilities makes gambling and insurance attractive",
+    "Decision weights ≠ probabilities"
+   ]
+  },
+  {
+   "baslik": "Von Neumann–Morgenstern and Allais’s paradox",
+   "metin": "There is also a powerful argument involved: a decision maker who wishes to be rational must conform to the expectation principle. In the axiomatic utility theory they introduced in 1944, von Neumann and Morgenstern proved that any weighting of uncertain outcomes that is not strictly proportional to probability leads to inconsistencies and other disasters; this derivation was recognized as a monumental achievement. In 1952 a meeting was convened in Paris to discuss the economics of risk; among those present were the future Nobel laureates Paul Samuelson, Kenneth Arrow and Milton Friedman, and the leading statistician Jimmie Savage. One of the organizers, Maurice Allais (who also later received a Nobel Prize), wanted to show that his guests were susceptible to the certainty effect. A simplified version: A) a 61% chance to win $520,000, or a 63% chance to win $500,000? B) a 98% chance to win $520,000, or a 100% chance to win $500,000? Most people choose the left-hand option in A and the right-hand option in B; this is a logical sin. Imagine an urn with 100 marbles: you win if you draw red and lose if you draw white. The urns of B are the urns of A with 37 white marbles replaced by winning red ones; the improvement on the left is worth more, because each red marble wins $520,000 on the left and $500,000 on the right. Yet the preference switches to the right; the explanation is the certainty effect: the 2-point difference between 100% and 98% in B is far more impressive than the same difference between 63% and 61% in A.",
+   "noktalar": [
+    "Von Neumann–Morgenstern (1944): rational weights must be proportional to probability",
+    "Paris 1952: Samuelson, Arrow, Friedman, Savage",
+    "A: 61% → 520,000 vs 63% → 500,000 (most choose the left)",
+    "B: 98% → 520,000 vs 100% → 500,000 (most choose the right)",
+    "37 white marbles in the urn are replaced by red; the preference still switches"
+   ]
+  },
+  {
+   "baslik": "Reactions to Allais: “lawyers for the misguided”",
+   "metin": "As Allais had anticipated, the sophisticated participants did not notice that their preferences violated utility theory until he drew their attention to it as the meeting was about to end. Allais hoped this would be a bombshell, and that his guests would give up the approach he rather contemptuously called “the American school” and adopt the alternative logic of choice he had developed; he was sorely disappointed. Economists who were not aficionados of decision theory, as often happens when a widely adopted and useful theory is challenged, noted the Allais problem as an anomaly and continued using expected utility theory as if nothing had happened. Decision theorists (a mixed community of statisticians, economists, philosophers and psychologists), on the other hand, took the challenge very seriously. Most of them, Allais included, maintained their belief in human rationality and tried to bend the rules of rational choice to make the Allais pattern permissible; Tversky called these theorists, who tried to rationalize violations of utility theory, “lawyers for the misguided.” Kahneman and Tversky went in another direction: they retained utility theory as the logic of rational choice but abandoned the idea that people are perfectly rational choosers. In prospect theory, decision weights would not be identical to probabilities.",
+   "noktalar": [
+    "The participants did not notice the violation until Allais told them",
+    "Allais hoped to make them abandon “the American school” and was disappointed",
+    "Economists noted the paradox as an anomaly and carried on",
+    "Tversky: those who rationalize violations are “lawyers for the misguided”",
+    "The solution: keep utility theory as logic, treat people descriptively"
+   ]
+  },
+  {
+   "baslik": "The table of decision weights",
+   "metin": "Years after publishing prospect theory, Kahneman and Tversky measured the decision weights that explain people’s preferences for gambles with modest monetary stakes (Table 4, for gains). At the extremes, decision weights are identical to probabilities: both are 0 when an outcome is impossible and both are 100 when it is certain. But near these points they depart sharply from probabilities. At the low end there is the possibility effect: the decision weight corresponding to a 2% chance is 8.1; according to the axioms of rational choice it should be 2, so the rare event is overweighted by a factor of 4. The certainty effect at the high end is even more striking: a 2% risk of not winning the prize reduces the utility of the gamble by 13%, from 100 to 87.1. To feel the asymmetry, imagine first a 1% chance of winning $1 million that you will learn about tomorrow, and then a situation in which you are almost certain to win $1 million but there is a 1% chance you will not; the anxiety in the second is more salient than the hope in the first. The certainty effect is also more striking when the outcome is a surgical disaster rather than a financial gain: the intensity of focusing on the faint sliver of hope in an operation that is almost certain to be fatal is greater than the fear of a 1% risk. These two effects at the extremes are accompanied by inadequate sensitivity to intermediate probabilities: probabilities between 5% and 95% correspond to a much narrower range of decision weights (from 13.2 to 79.3), about two-thirds as much as rationally expected. Neuroscientists have found that the response of brain regions that react to changes in the probability of winning is strikingly similar to the decision weights estimated from choices.",
+   "noktalar": [
+    "At the extremes: 0 → 0 and 100 → 100",
+    "2% probability → decision weight 8.1 (overweighted about 4 times)",
+    "98% probability → 87.1 (the gamble’s utility drops 13%)",
+    "5%–95% → 13.2–79.3: about two-thirds of the expected sensitivity",
+    "The anxiety of a 1% chance of losing is more salient than the hope of a 1% chance of winning"
+   ]
+  },
+  {
+   "baslik": "Very rare events, worry and the certainty premium (insecticide)",
+   "metin": "Probabilities below 1% or above 99% are a special case. It is difficult to assign a single decision weight to very rare events, because they are sometimes ignored altogether, effectively given a weight of zero. On the other hand, when you do not ignore them, you certainly overweight them. Most of us spend little time worrying about nuclear meltdowns or fantasizing about large inheritances from unknown relatives; but when an unlikely event becomes the focus of attention, we assign it much more weight than its probability deserves. We are also almost completely insensitive to variations of risk among small probabilities: a cancer risk of 0.001% is not easily distinguished from one of 0.00001%, although the former corresponds to 3,000 cancers in the US population and the latter to 30. When you pay attention to a threat, you worry, and the decision weights reflect how much you worry. Because of the possibility effect, worry is not proportional to the probability of the threat; reducing the risk is not enough, and to eliminate the worry the probability must be brought down to zero. A question adapted from a study by a team of economists in the 1980s on the rationality of consumers’ valuations of health risks was put to parents of small children. Suppose you use an insect spray that costs $10 a bottle and causes 15 inhalation poisonings and 15 child poisonings for every 10,000 bottles. You learn of a more expensive insecticide that reduces each risk to 5 per 10,000 bottles; how much would you pay for it? Parents were willing to pay an additional $2.38 on average to reduce the risks by two-thirds (from 15 to 5). To eliminate the risk completely, they were willing to pay more than three times as much, $8.09. Other questions showed that parents treated the two risks (inhalation and child poisoning) as separate worries and were willing to pay a certainty premium for the complete elimination of either one. This premium is compatible with the psychology of worry but not with the rational model.",
+   "noktalar": [
+    "Below 1% and above 99%: either ignored or overweighted",
+    "A risk of 0.001% is not distinguished from 0.00001% (3,000 vs 30 cases in the US)",
+    "To end the worry, the probability must be brought to zero",
+    "Insecticide: $10 a bottle; 15 inhalation + 15 child poisonings per 10,000 bottles",
+    "+$2.38 to cut the risk from 15 to 5, +$8.09 to eliminate it",
+    "Certainty premium: fits the psychology of worry, contradicts the rational model"
+   ]
+  },
+  {
+   "baslik": "The fourfold pattern",
+   "metin": "Kahneman and Tversky quickly reached two conclusions: people attach values to gains and losses rather than to wealth, and the decision weights they assign to outcomes differ from probabilities. Together, these two ideas explained a distinctive pattern of preferences they called the fourfold pattern. In Figure 13, the first row of each cell shows an illustrative prospect, the second row the focal emotion it evokes, the third row how most people behave when choosing between a gamble and a sure outcome equal to its expected value (risk averse if the sure thing is chosen, risk seeking if the gamble is chosen), and the fourth row the expected attitudes of a defendant and a plaintiff discussing a settlement of a civil suit. Top left (high-probability gain, a 95% chance of $10,000): fear of disappointment, risk aversion, accepting an unfavorable settlement; this is the cell Bernoulli discussed. Bottom left (low-probability gain, a 5% chance of $10,000): hope of a large gain, risk seeking; this is where the popularity of lotteries comes from, and a ticket buys more than a chance of winning: the right to dream pleasantly. Bottom right (low-probability loss, a 5% chance of losing $10,000): fear of a large loss, risk aversion; this is where insurance is bought, and people eliminate a worry and purchase peace of mind. Top right (high-probability loss, a 95% chance of losing $10,000): hope to avoid the loss, risk seeking, rejecting a favorable settlement; this is the new and unexpected cell that initially surprised the pair.",
+   "noktalar": [
+    "Two ideas: valuing gains/losses + decision weights",
+    "Top left: a 95% gain → risk aversion (Bernoulli)",
+    "Bottom left: a 5% gain → risk seeking (lotteries)",
+    "Bottom right: a 5% loss → risk aversion (insurance)",
+    "Top right: a 95% loss → risk seeking (new and unexpected)"
+   ]
+  },
+  {
+   "baslik": "The two causes of the top right cell, and its tragedy",
+   "metin": "When the pair looked at bad options, they realized they were just as risk seeking in the domain of losses as they were risk averse in the domain of gains. They were not the first to observe risk seeking with negative prospects, but they had a framework that made the finding easy to interpret, and they identified two causes. The first is diminishing sensitivity: the reaction to a loss of $900 is more than 90% as intense as the reaction to a loss of $1,000, so the sure loss is very aversive. The second may be even more powerful: the decision weight corresponding to a probability of 90% is only about 71, much lower than the probability. Thus, when choosing between a sure loss and a larger loss with a high probability, diminishing sensitivity makes the sure loss more aversive and the certainty effect reduces the aversiveness of the gamble; when the outcomes are positive, the same two factors make the sure thing more attractive and the gamble less attractive. In the top row, the two factors work in the same direction; in the bottom row, they work in opposite directions: diminishing sensitivity continues to favor risk aversion for gains and risk seeking for losses, but the overweighting of low probabilities overcomes this and produces the pattern of gambling for gains and caution for losses. Many unfortunate human situations unfold in the top right cell: people facing very bad options take desperate gambles, accepting a high probability of making things worse in exchange for a small hope of avoiding a large loss. Risk taking of this kind often turns manageable failures into disasters. Businesses losing ground to a superior technology waste their remaining assets in futile attempts to catch up; the losing side in a war keeps fighting long after the other side’s victory is certain.",
+   "noktalar": [
+    "Cause 1: diminishing sensitivity (losing 900 hurts more than 90% as much as losing 1,000)",
+    "Cause 2: the decision weight of a 90% probability is only ~71",
+    "In the top row the two factors work together, in the bottom row against each other",
+    "Desperate gambles turn manageable failures into disasters",
+    "Companies trying to catch up with superior technology, the losing side in wars"
+   ]
+  },
+  {
+   "baslik": "Gambling in the shadow of the law: a strong case and a frivolous case",
+   "metin": "The legal scholar Chris Guthrie applied the fourfold pattern to two situations in which the plaintiff and the defendant in a civil suit discuss a settlement. In the first, you are the plaintiff with a claim for a large sum in damages; the trial is going very well, and your lawyer, citing expert opinion, says you have a 95% chance to win outright but that you never really know until the jury comes in, and urges you to accept a settlement in which you would get only 90% of your claim. You are in the top left cell: the attraction of a sure and substantial gain and the fear of intense disappointment and regret if you reject the settlement and lose push in the same direction; the plaintiff with a strong case is risk averse. As the defendant in the same case, the trial is going poorly and the other side wants you to pay 90% of the claim: you are in the top right cell. The settlement is almost as painful as the worst outcome, and there is still hope of winning in court; the defendant with a weak case is risk seeking. Facing a risk-averse plaintiff, the risk-seeking defendant holds the stronger hand, and the plaintiff settles for less than the statistically expected outcome of the trial; this prediction was confirmed by experiments with law students and judges and by analyses of actual settlements. In frivolous litigation, by contrast, a plaintiff with a flimsy case files a large claim, and both sides know the probabilities; the negotiation takes place in the bottom row. The plaintiff is in the bottom left cell: the frivolous claim is a lottery ticket for a large prize, and he overweights the small chance of success and acts boldly. For the defendant, the suit is a nuisance with a small risk of a very bad outcome; settling for a modest amount is buying insurance against an unlikely bad verdict. As a result, plaintiffs with frivolous claims obtain a more generous settlement than the statistics of the situation justify.",
+   "noktalar": [
+    "Strong case, 95% chance to win, 90% settlement: the plaintiff is risk averse (top left)",
+    "In a case going badly, the defendant is risk seeking (top right)",
+    "The defendant is in the stronger position; the plaintiff settles for less than expected",
+    "Frivolous case: the plaintiff holds a lottery ticket (bottom left)",
+    "The defendant buys insurance by settling (bottom right); the plaintiff gets a generous settlement"
+   ]
+  },
+  {
+   "baslik": "The cost of deviating from expected value in the long run",
+   "metin": "The decisions described by the fourfold pattern are not obviously unreasonable; in each case you can empathize with the feelings that lead the plaintiff and the defendant to adopt a combative or an accommodating posture. In the long run, however, deviations from expected value are likely to be costly. Consider a large organization: suppose the City of New York faces 200 “frivolous” suits each year, each with a 5% chance of costing the city $1 million, and that it could settle each suit for $100,000. The city considers two policies to apply to all the suits (legal costs are ignored for simplicity). If it goes to trial in all 200 cases, it loses 10; the total loss is $10 million. If it settles every case for $100,000, its total loss is $20 million. When you take the long view of many similar decisions, you see that paying a premium to avoid a small risk of a large loss is costly. A similar analysis applies to every cell of the fourfold pattern: systematic deviations from expected value, whether risk averse or risk seeking, are costly in the long run; consistently overweighting improbable outcomes eventually leads to inferior results.",
+   "noktalar": [
+    "Decisions in the fourfold pattern are understandable but costly in the long run",
+    "New York: 200 suits, each with a 5% chance of $1 million",
+    "Trial in all: 10 losses = $10 million",
+    "A $100,000 settlement in all = $20 million",
+    "Systematic deviations are costly both in risk aversion and in risk seeking"
+   ]
+  }
+ ],
+ "puf": [
+  "If you make similar decisions again and again (lawsuits, insurance, warranties), evaluate them as a policy rather than one by one; individual deviations add up to a high cost.",
+  "If you cannot close a losing position because of the “hope of breaking even,” recognize that you are in the top right cell; risk seeking in losses can turn a manageable loss into a disaster.",
+  "When you receive a sure but low offer in a matter you will win with 95% probability, calculate how far the certainty effect is pulling you below expected value; choose knowing the difference.",
+  "Accept that part of what you pay for a lottery or for very-low-probability big prizes is actually “the right to dream.”",
+  "Question the extra fee paid to eliminate a small risk completely (a warranty, extra insurance); reducing the risk with the same money is often more efficient.",
+  "If a very rare risk suddenly occupies your mind (the news, something that happened to someone you know), remember that you are giving it more weight than its probability deserves.",
+  "Do not settle a frivolous but frightening claim just to prevent a small possible disaster; if you receive many similar claims, not yielding is cheaper in the long run.",
+  "Negotiate knowing that, from a strong position, you may be too eager to settle, while the other side, from a weak position, will seek risk.",
+  "In personal plans such as vacations, make paying a high price for certainty a conscious choice; know what you are buying.",
+  "You cannot intuitively tell apart small probabilities such as 1% and 0.01%; translate them into population or frequency figures (e.g., 3,000 versus 30 cases).",
+  "When deciding whether to finish an investment or project, ask whether you are wasting the remaining assets on a futile attempt to catch up; accepting the loss is sometimes the best option.",
+  "When you get a request to reduce a hazard whose risk is very small, see that it comes from the possibility effect and the need for peace of mind; shape your communication accordingly."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Your company faces many similar, most likely frivolous damage claims every year. The head of legal wants to settle each one for a reasonable amount, saying “what if our luck runs out.”",
+   "soru": "Which stance is closest to Kahneman’s recommendation?",
+   "secenekler": [
+    "Evaluate each case individually and settle all the frightening ones",
+    "Do not overweight the small probability; as a policy, do not yield",
+    "Close cases faster by raising the settlement amount",
+    "Double the risk by countersuing in every case"
+   ],
+   "aciklama": "The line from the book: “He is tempted to settle this frivolous claim to avoid a freak loss, however unlikely. That’s overweighting of small probabilities. Since he is likely to face many similar problems, he would be better off not yielding.” In the New York example, going to trial costs $10 million and settling $20 million."
+  },
+  {
+   "durum": "A friend says she never leaves her vacations to last-minute deals and prefers to pay a much higher price for a confirmed booking.",
+   "soru": "According to the chapter, what does this preference reflect?",
+   "secenekler": [
+    "The possibility effect; overweighting small chances",
+    "Being willing to pay a lot for certainty",
+    "Risk seeking in the domain of losses",
+    "Oversensitivity to intermediate probabilities"
+   ],
+   "aciklama": "The line from the book: “We never let our vacations hang on a last-minute deal. We’re willing to pay a lot for certainty.” This is the certainty effect."
+  },
+  {
+   "durum": "A fund manager will not close a losing position; he says, “I won’t sell while there’s a chance of breaking even,” and as the position grows, so does the loss.",
+   "soru": "Which cell of the fourfold pattern does this behavior correspond to?",
+   "secenekler": [
+    "High-probability gain: risk aversion",
+    "Low-probability gain: risk seeking",
+    "Low-probability loss: risk aversion",
+    "High-probability loss: risk seeking"
+   ],
+   "aciklama": "The line from the book: “They will not cut their losses so long as there is a chance of breaking even. This is risk-seeking in the losses.” The top right cell: accepting the sure loss is too painful, and the hope of complete relief too enticing."
+  },
+  {
+   "durum": "The residents of an apartment building know that the risk of a gas explosion is extremely low, but they still want the risk reduced with additional measures.",
+   "soru": "How does Kahneman explain this request?",
+   "secenekler": [
+    "The possibility effect and the wish for peace of mind",
+    "The risk actually being high",
+    "The certainty effect and the expectation of a large gain",
+    "A low loss aversion ratio"
+   ],
+   "aciklama": "The line from the book: “They know the risk of a gas explosion is minuscule, but they want it mitigated. It’s a possibility effect, and they want peace of mind.”"
+  },
+  {
+   "durum": "According to your lawyer, your chance of winning your $1 million inheritance case is 95%. The day before the decision, a company offers to buy your case for $910,000 outright.",
+   "soru": "Which assessment of this offer is correct?",
+   "secenekler": [
+    "The offer is exactly $40,000 above the expected value",
+    "The offer is exactly equal to the expected value",
+    "The offer is $40,000 below the expected value",
+    "The offer is $90,000 below the expected value"
+   ],
+   "aciklama": "The expected value is 95% × 1,000,000 = $950,000; the offer is $40,000 lower. Yet because of the certainty effect it is tempting; the structured settlements industry relies on this."
+  },
+  {
+   "durum": "You are the plaintiff in a civil suit; the trial is going very well and your chance of winning is 95%. Your lawyer urges you to accept a settlement in which you would get 90% of your claim.",
+   "soru": "According to the fourfold pattern, how are you most likely to behave?",
+   "secenekler": [
+    "You will be risk averse and accept the settlement",
+    "You will seek risk and insist on going to trial",
+    "You will raise your claim and negotiate again",
+    "You will leave the decision entirely to a coin toss"
+   ],
+   "aciklama": "The top left cell: the attraction of a sure and substantial gain and the fear of disappointment/regret at rejecting it and losing push in the same direction; the plaintiff with a strong case is risk averse."
+  },
+  {
+   "durum": "You have a small child. The insect spray you use causes 15 inhalation and 15 child poisonings for every 10,000 bottles. There is a more expensive product that reduces the risk to 5, and another that eliminates it completely.",
+   "soru": "According to the study, how much were parents willing to pay?",
+   "secenekler": [
+    "What they paid to reduce the risk to 5 was the same as what they paid to eliminate it",
+    "They paid more to reduce the risk to 5 and less to eliminate it",
+    "They were unwilling to pay any extra",
+    "More than three times as much to eliminate it as to reduce it"
+   ],
+   "aciklama": "They were willing to pay $2.38 on average to reduce the risk from 15 to 5, and $8.09 to eliminate it completely: a certainty premium."
+  },
+  {
+   "durum": "A company whose technology lags behind its rival’s plans to invest its last cash in a new product attempt to catch up; the chance of success is very low.",
+   "soru": "What does Kahneman say about decisions like this?",
+   "secenekler": [
+    "It is a typical example of risk aversion",
+    "Thanks to the possibility effect, it is a sensible investment",
+    "It is a desperate gamble; it often turns into a disaster",
+    "It is the right decision because its expected value is positive"
+   ],
+   "aciklama": "According to Kahneman, businesses losing ground to a superior technology waste their remaining assets in futile attempts to catch up; risk taking of this kind turns manageable failures into disasters."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What is the expected value of the gamble “20% chance to win $1,000 and 75% chance to win $100”?",
+   "secenekler": [
+    "$200",
+    "$275",
+    "$300",
+    "$1,100"
+   ],
+   "aciklama": "0.20 × 1,000 + 0.75 × 100 = 200 + 75 = $275."
+  },
+  {
+   "soru": "Which 5-point increases in the chance of winning $1 million are found most impressive?",
+   "secenekler": [
+    "5→10 and 60→65",
+    "0→5 and 95→100",
+    "60→65 and 95→100",
+    "0→5 and 5→10"
+   ],
+   "aciklama": "0→5 (hope is born) and 95→100 (certainty) are qualitative changes; the others are only quantitative."
+  },
+  {
+   "soru": "What does the possibility effect refer to?",
+   "secenekler": [
+    "The systematic underweighting of near-certain outcomes",
+    "Intermediate probabilities receiving excessive weight",
+    "The disproportionate overweighting of very low probabilities",
+    "Probabilities being equal to decision weights"
+   ],
+   "aciklama": "The possibility effect is the weighting of highly unlikely outcomes more than they deserve."
+  },
+  {
+   "soru": "What does the book say about raising the chance from 5% to 10%?",
+   "secenekler": [
+    "It also exactly doubles the psychological value",
+    "It has no psychological effect at all",
+    "It is more impressive than going from 0 to 5",
+    "The probability doubles, the value does not"
+   ],
+   "aciklama": "The move from 5% to 10% doubles the probability, but everyone agrees that the psychological value of the prospect does not double."
+  },
+  {
+   "soru": "In the inheritance example, what is the expected value of waiting for the judgment, and how does the offer compare?",
+   "secenekler": [
+    "$950,000; the offer is $40,000 lower",
+    "$910,000; the offer is exactly equal",
+    "$1,000,000; the offer is $90,000 lower",
+    "$950,000; the offer is $40,000 higher"
+   ],
+   "aciklama": "95% × $1 million = $950,000; the $910,000 offer is $40,000 lower."
+  },
+  {
+   "soru": "According to the surgery example, how does a 5% risk of amputation feel compared with a 10% risk?",
+   "secenekler": [
+    "Exactly half as bad",
+    "Much less than half as bad",
+    "It is not taken seriously at all",
+    "Much more than half as bad"
+   ],
+   "aciklama": "Because of the possibility effect, a 5% risk feels much more than half as bad as a 10% risk."
+  },
+  {
+   "soru": "What did von Neumann and Morgenstern prove in 1944?",
+   "secenekler": [
+    "That people always weigh probabilities correctly",
+    "That losses weigh twice as much as gains",
+    "That disproportionate weighting leads to inconsistency",
+    "That the certainty effect is rational"
+   ],
+   "aciklama": "They proved that any weighting of uncertain outcomes that is not strictly proportional to probability leads to inconsistencies and other disasters."
+  },
+  {
+   "soru": "Which of the following was NOT at the 1952 Paris meeting?",
+   "secenekler": [
+    "Paul A. Samuelson",
+    "Kenneth Arrow",
+    "Milton Friedman",
+    "Daniel Bernoulli"
+   ],
+   "aciklama": "The guests included Samuelson, Arrow, Friedman and the statistician Jimmie Savage. Bernoulli was an eighteenth-century thinker."
+  },
+  {
+   "soru": "In the Allais problem, what do most people prefer?",
+   "secenekler": [
+    "In A, 63%–500,000; in B, 98%–520,000",
+    "In A, 61%–520,000; in B, 100%–500,000",
+    "Always the higher-prize option in A and B",
+    "Always the higher-probability option in A and B"
+   ],
+   "aciklama": "In A the left option (61% → 520,000) is chosen, in B the right one (100% → 500,000); this violates utility theory."
+  },
+  {
+   "soru": "In the urn explanation of Allais’s problem, how are B’s urns obtained from A’s?",
+   "secenekler": [
+    "By replacing 37 white marbles with red ones",
+    "By replacing 2 red marbles with white ones",
+    "By doubling the prize amounts",
+    "By adding another 100 marbles to the urn"
+   ],
+   "aciklama": "In each urn, 37 white marbles are replaced by winning red ones; the improvement on the left is worth more, yet the preference switches to the right."
+  },
+  {
+   "soru": "What did Tversky call the theorists who tried to rationalize violations of utility theory?",
+   "secenekler": [
+    "Allais’s American school",
+    "Lawyers for the misguided",
+    "Defenders of blind theory",
+    "Loyal guardians of the rational model"
+   ],
+   "aciklama": "Tversky called them “lawyers for the misguided.” “The American school” was Allais’s contemptuous label."
+  },
+  {
+   "soru": "How did most economists react to the Allais paradox?",
+   "secenekler": [
+    "They immediately abandoned expected utility theory",
+    "They adopted Allais’s alternative logic of choice",
+    "They noted it as an anomaly and kept using the theory",
+    "They began developing prospect theory"
+   ],
+   "aciklama": "Economists who were not aficionados of decision theory noted the problem as an anomaly and carried on as if nothing had happened."
+  },
+  {
+   "soru": "According to Table 4, what is the decision weight corresponding to a 2% probability?",
+   "secenekler": [
+    "2",
+    "4",
+    "8.1",
+    "13.2"
+   ],
+   "aciklama": "The decision weight for 2% is 8.1; rationally it should be 2, so it is overweighted about 4 times."
+  },
+  {
+   "soru": "By how much does a 2% risk of not winning the prize (that is, a 98% probability) reduce the utility of the gamble?",
+   "secenekler": [
+    "2%; from 100 to 98",
+    "5%; from 100 to 95",
+    "13%; from 100 to 87.1",
+    "20.7%; from 100 to 79.3"
+   ],
+   "aciklama": "The decision weight of a 98% probability is 87.1; the 2% risk reduces utility by 13%. The certainty effect is more striking than the possibility effect."
+  },
+  {
+   "soru": "Probabilities between 5% and 95% correspond to what range of decision weights?",
+   "secenekler": [
+    "5 to 95",
+    "Between 8.1 and 87.1",
+    "13.2 to 79.3",
+    "0 to 100"
+   ],
+   "aciklama": "Between 13.2 and 79.3; a range about two-thirds as wide as rationally expected: inadequate sensitivity to intermediate probabilities."
+  },
+  {
+   "soru": "Cancer risks of 0.001% and 0.00001% correspond to how many cases in the US population?",
+   "secenekler": [
+    "3,000 versus 30",
+    "300 versus 3",
+    "30,000 versus 300",
+    "3,000 versus 300"
+   ],
+   "aciklama": "The first corresponds to 3,000 cases, the second to 30; yet people do not easily distinguish the two risks."
+  },
+  {
+   "soru": "According to the book, what is needed to eliminate the worry a threat creates?",
+   "secenekler": [
+    "Cutting the risk in half",
+    "Reducing the risk by at least a third",
+    "Bringing the probability down to zero",
+    "Ignoring the risk"
+   ],
+   "aciklama": "Because of the possibility effect, worry is not proportional to probability; reducing the risk is not enough, it must be brought to zero."
+  },
+  {
+   "soru": "In the insecticide study, how much on average were parents willing to pay to eliminate the risk completely?",
+   "secenekler": [
+    "$2.38",
+    "$10.00",
+    "$5.00",
+    "$8.09"
+   ],
+   "aciklama": "$2.38 to reduce the risk from 15 to 5, and $8.09 to eliminate it completely; more than three times as much."
+  },
+  {
+   "soru": "Which cell of the fourfold pattern initially surprised Kahneman and Tversky?",
+   "secenekler": [
+    "High-probability gains",
+    "Low-probability gains",
+    "Low-probability losses",
+    "High-probability losses"
+   ],
+   "aciklama": "The top right cell (risk seeking for high-probability losses) was new and unexpected."
+  },
+  {
+   "soru": "In which cell of the fourfold pattern is insurance bought?",
+   "secenekler": [
+    "Low-probability loss",
+    "High-probability loss",
+    "Low-probability gain",
+    "High-probability gain"
+   ],
+   "aciklama": "The bottom right cell: fear of a large loss, risk aversion; people eliminate a worry and buy peace of mind."
+  },
+  {
+   "soru": "What is the approximate decision weight corresponding to a 90% probability?",
+   "secenekler": [
+    "90",
+    "71",
+    "87.1",
+    "50"
+   ],
+   "aciklama": "About 71; much lower than the probability. This is the second reason the gamble is preferred over a sure loss."
+  },
+  {
+   "soru": "In the bottom row of the fourfold pattern, how do the value function and the decision weights interact?",
+   "secenekler": [
+    "They work in the same direction and reinforce each other",
+    "In opposite directions; the overweighting of low probabilities wins",
+    "In opposite directions; diminishing sensitivity wins",
+    "Neither has any effect in the bottom row"
+   ],
+   "aciklama": "In the bottom row the two factors work in opposite directions; the overweighting of low probabilities overcomes diminishing sensitivity and produces gambling for gains and caution for losses."
+  },
+  {
+   "soru": "In Guthrie’s analysis, why is the defendant in a case that is going badly in the stronger position?",
+   "secenekler": [
+    "He seeks risk against a risk-averse plaintiff",
+    "He is always legally in the right",
+    "He has better lawyers than the plaintiff",
+    "He is not affected by the certainty effect in any way"
+   ],
+   "aciklama": "The plaintiff (top left) is risk averse, the defendant (top right) risk seeking; the risk-seeking party holds the stronger hand, and the plaintiff settles for less than the expected value."
+  },
+  {
+   "soru": "In the New York example, what is the total cost if the city settles all 200 frivolous suits?",
+   "secenekler": [
+    "$10 million",
+    "$20 million",
+    "$5 million",
+    "$200 million"
+   ],
+   "aciklama": "200 × 100,000 = $20 million. If it goes to trial it loses 10 cases (200 × 5%), and the cost is $10 million."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Decision weights",
+   "arka": "The weights people assign to outcomes; correlated with probabilities but not identical to them."
+  },
+  {
+   "on": "Expectation principle",
+   "arka": "Weighting each outcome by its probability; according to Kahneman, poor psychology."
+  },
+  {
+   "on": "Possibility effect",
+   "arka": "The disproportionate overweighting of very low probabilities; 0→5% creates hope."
+  },
+  {
+   "on": "Certainty effect",
+   "arka": "Near-certain outcomes are underweighted relative to actual certainty; 95→100% has a large impact."
+  },
+  {
+   "on": "The inheritance case example",
+   "arka": "A 95% chance, expected value 950,000; an outright offer of $910,000 is 40,000 short but tempting."
+  },
+  {
+   "on": "Structured settlements",
+   "arka": "An industry that sells certainty at a hefty price by exploiting the certainty effect."
+  },
+  {
+   "on": "Allais’s paradox",
+   "arka": "A: 61%→520,000 > 63%→500,000; B: 100%→500,000 > 98%→520,000. Illogical, but explained by the certainty effect."
+  },
+  {
+   "on": "Paris 1952",
+   "arka": "The meeting at which Allais caught Samuelson, Arrow, Friedman and Savage with the certainty effect."
+  },
+  {
+   "on": "“Lawyers for the misguided”",
+   "arka": "Tversky’s name for the theorists who tried to rationalize violations of utility theory."
+  },
+  {
+   "on": "Decision weight of a 2% probability",
+   "arka": "8.1 (overweighted about 4 times)."
+  },
+  {
+   "on": "Decision weight of a 98% probability",
+   "arka": "87.1 (the gamble’s utility drops 13%)."
+  },
+  {
+   "on": "Decision weights for the 5%–95% range",
+   "arka": "13.2–79.3; about two-thirds of what is rationally expected."
+  },
+  {
+   "on": "Decision weight of a 90% probability",
+   "arka": "About 71."
+  },
+  {
+   "on": "Very rare events (below 1%)",
+   "arka": "Either ignored completely or greatly overweighted once they become the focus of attention."
+  },
+  {
+   "on": "Insensitivity to small differences in risk",
+   "arka": "Cancer risks of 0.001% and 0.00001% are not distinguished; 3,000 versus 30 cases in the US."
+  },
+  {
+   "on": "The insecticide study",
+   "arka": "+$2.38 for 15→5 poisonings; +$8.09 to eliminate them: a certainty premium."
+  },
+  {
+   "on": "Fourfold pattern — top left",
+   "arka": "A 95% chance to win $10,000: fear of disappointment, risk aversion, accepting an unfavorable settlement."
+  },
+  {
+   "on": "Fourfold pattern — top right",
+   "arka": "A 95% chance to lose $10,000: hope to avoid the loss, risk seeking, rejecting a favorable settlement."
+  },
+  {
+   "on": "Fourfold pattern — bottom left",
+   "arka": "A 5% chance to win $10,000: hope of a large gain, risk seeking (lotteries)."
+  },
+  {
+   "on": "Fourfold pattern — bottom right",
+   "arka": "A 5% chance to lose $10,000: fear of a large loss, risk aversion (insurance)."
+  },
+  {
+   "on": "What does a lottery ticket buy?",
+   "arka": "More than a chance to win: the right to dream pleasantly."
+  },
+  {
+   "on": "What does insurance buy?",
+   "arka": "More than protection against a possible disaster: freedom from worry, peace of mind."
+  },
+  {
+   "on": "Two causes of risk seeking in losses",
+   "arka": "Diminishing sensitivity, and the decision weight of a 90% probability being only ~71."
+  },
+  {
+   "on": "Frivolous litigation",
+   "arka": "A lottery ticket for the plaintiff, insurance for the defendant; the plaintiff gets a more generous settlement than the statistics justify."
+  },
+  {
+   "on": "New York’s 200 suits",
+   "arka": "Each with a 5% chance of $1 million: trial costs 10 million, settlements of 100,000 cost $20 million."
+  },
+  {
+   "on": "The long-term lesson",
+   "arka": "Systematic deviations from expected value, whether risk averse or risk seeking, are costly in the long run."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Compared with a sure $9,500, how do most people behave toward this prospect, and which emotion dominates?",
+   "secenekler": [
+    "They choose the risk; hope of a large gain dominates",
+    "They choose the sure thing; fear of disappointment dominates",
+    "They choose the risk; hope of avoiding the loss dominates",
+    "They choose the sure thing; fear of a large loss dominates"
+   ],
+   "aciklama": "The top left cell: with a high-probability gain, fear of disappointment prevails; people are risk averse and accept even an unfavorable settlement."
+  },
+  {
+   "soru": "What is someone facing this prospect (e.g., a defendant in a case that is going badly) most likely to do against a sure loss of $9,500?",
+   "secenekler": [
+    "Choose the gamble and reject the settlement",
+    "Accept the sure loss and settle",
+    "Remain indifferent and toss a coin",
+    "Insure the loss and wait"
+   ],
+   "aciklama": "The top right cell: with a high-probability loss, the hope of avoiding the loss dominates; people seek risk and reject even a favorable settlement."
+  },
+  {
+   "soru": "Which real-life behavior does the cell of the fourfold pattern containing this prospect explain?",
+   "secenekler": [
+    "Buying insurance",
+    "Holding on to a losing stock",
+    "Accepting a sure settlement",
+    "Buying lottery tickets"
+   ],
+   "aciklama": "The bottom left cell: a low-probability large gain; because of the possibility effect, people seek risk. This is where the popularity of lotteries comes from."
+  },
+  {
+   "soru": "Facing this prospect, do most people prefer a sure loss equal to its expected value, or the gamble?",
+   "secenekler": [
+    "The gamble; because risk is always sought in losses",
+    "The gamble; because small probabilities are ignored",
+    "The sure loss; they behave cautiously",
+    "Indifferent; the two options seem equal"
+   ],
+   "aciklama": "The bottom right cell: with a low-probability large loss, fear of a large loss dominates; the possibility effect overweights the small risk and people are risk averse. Insurance is bought in this cell."
+  }
+ ]
+}

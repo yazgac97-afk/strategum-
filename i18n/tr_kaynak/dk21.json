@@ -1,0 +1,554 @@
+{
+ "id": "dk21",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Küçük Sayılar Yasası",
+ "alt": "Küçük örneklemler neden aşırı sonuç verir ve zihnimiz neden şansa sebep uydurur?",
+ "ozet": "Kahneman bu bölüme böbrek kanseri haritasıyla başlıyor ve gösteriyor ki küçük örneklemler hem çok yüksek hem çok düşük sonuçları daha sık üretir. Sistem 1 her şeye bir sebep arar, “salt istatistiksel” gerçeklerle ise başa çıkamaz. Rastlantıda desen görme eğilimi; sıcak el yanılgısından küçük okul yatırımına kadar pahalı hatalara yol açar.",
+ "dersler": [
+  {
+   "baslik": "Böbrek kanseri haritası: aynı ilçeler hem en iyi hem en kötü",
+   "metin": "ABD’deki 3.141 ilçede böbrek kanseri sıklığına bakıldığında, en düşük oranların çoğunlukla kırsal, seyrek nüfuslu ve geleneksel olarak Cumhuriyetçi eyaletlerdeki ilçelerde olduğu görülür. İlk akla gelen açıklama kırsal hayatın temizliğidir: hava ve su kirliliği yok, katkısız taze yiyecek var. Ama en yüksek oranlar da aynı türden ilçelerde çıkar ve bu kez akla yoksulluk, sağlık hizmetine erişimsizlik, yağlı beslenme, alkol ve tütün gelir. Kırsal yaşam hem çok yüksek hem çok düşük oranı birden açıklayamaz. Asıl etken, kırsal ilçelerin nüfusunun küçük olmasıdır. Yazar örneği istatistikçiler Howard Wainer ve Harris Zwerling’den aldığını söylüyor. Ders epidemiyoloji değil; zihnimizle istatistik arasındaki zor ilişki.",
+   "noktalar": [
+    "3.141 ilçe; en düşük ve en yüksek oranlar aynı tip (kırsal, seyrek) ilçelerde",
+    "Kırsal yaşam iki zıt sonucu birden açıklayamaz",
+    "Gerçek etken: küçük nüfus = küçük örneklem",
+    "Sistem 1 nedensellik bulmakta usta, “salt istatistik” karşısında beceriksiz"
+   ]
+  },
+  {
+   "baslik": "Torba ve bilyeler: tesadüfün düzenli matematiği",
+   "metin": "Tek bir rastlantısal olay açıklanamaz ama rastlantısal olayların toplamı çok düzenli davranır. Yarısı kırmızı, yarısı beyaz bilyelerle dolu bir torbadan körlemesine 4 bilye çekip geri attığınızı ve bunu defalarca tekrarladığınızı düşünün. “2 kırmızı 2 beyaz” sonucu, “4 kırmızı” ya da “4 beyaz” sonucundan neredeyse tam 6 kat daha sık çıkar. Bu, yumurtaya çekiçle vurunca ne olacağını bilmek kadar kesin bir matematik gerçeğidir; kabuğun nasıl dağılacağını tek tek bilemezsiniz ama genel sonucu bilirsiniz. Fark şu: çekiç-yumurta örneğindeki tatmin edici sebep-sonuç hissi, örneklemede hiç yoktur. Jack her seferinde 4, Jill 7 bilye çekerse, tamamen tek renk (homojen) örneği Jack 8 kat daha sık görür: beklenen oranlar %12,5 ve %1,56.",
+   "noktalar": [
+    "4 bilyede “2-2” sonucu “4-0”dan ~6 kat sık",
+    "Jack (4 bilye) homojen örneği Jill’den (7 bilye) 8 kat sık görür",
+    "Beklenen oranlar: %12,5’e karşı %1,56",
+    "Örneklemede çekiç-yumurta gibi bir nedensellik hissi yoktur"
+   ]
+  },
+  {
+   "baslik": "Yapay sonuç (artifact): açıklanacak bir şey yok",
+   "metin": "ABD nüfusunu dev bir torba gibi düşünün; bazı bilyeler “BK” (böbrek kanseri) işaretli. Her ilçeyi bu torbadan çekilmiş bir örneklemle doldurduğunuzda, kırsal ilçelerin örneklemi küçük olur. Jack ile Jill oyununda olduğu gibi aşırı sonuçlar en çok seyrek nüfuslu ilçelerde çıkar. Bu açıklama nedensel değil, istatistikseldir: küçük nüfus kanseri ne yapar ne önler, sadece oranın çok yüksek ya da çok düşük görünmesine izin verir. Analizi gelecek yıl tekrarlasanız aynı genel desen çıkar ama geçen yıl kanserin yaygın göründüğü ilçeler bu yıl öyle olmayabilir. Bilim insanlarının “artifact” dediği şey budur: tamamen araştırma yönteminin bir özelliğinden, burada örneklem büyüklüğünden doğan gözlem.",
+   "noktalar": [
+    "Aşırı sonuçlar (yüksek de düşük de) küçük örneklemlerde daha olası",
+    "Açıklama nedensel değil istatistiksel",
+    "Artifact: yöntemin (örneklem büyüklüğünün) ürettiği gözlem",
+    "Ertesi yıl “uç” ilçeler değişebilir; desen aynı kalır"
+   ]
+  },
+  {
+   "baslik": "Biliyordunuz ama iyi bilmiyordunuz",
+   "metin": "Büyük örneklemlerin küçüklerden daha güvenilir olduğunu, istatistik bilmeyen insanlar bile büyük sayılar yasası adıyla duymuştur. Ama yazara göre “bilmek” evet-hayır meselesi değildir. Hikâyeyi okurken “seyrek nüfuslu” özelliği muhtemelen hemen dikkatinizi çekmedi, 4 ile 7 bilye arasındaki farkın büyüklüğü de sizi biraz şaşırttı. Şu iki cümlenin tamamen aynı anlama geldiğini görmek hâlâ çaba ister: “Büyük örneklemler küçüklerden daha kesindir” ve “Küçük örneklemler aşırı sonuçları daha sık üretir.” İlki kulağa doğru gelir, ama ikincisi sezgisel olarak oturmadan ilkini gerçekten anlamış sayılmazsınız. Kahneman’a göre Amos’la yaptıkları ilk çalışma, deneyimli araştırmacıların bile örnekleme etkileri konusunda zayıf sezgilere sahip olduğunu gösterdi.",
+   "noktalar": [
+    "Büyük sayılar yasası: büyük örneklem daha güvenilir",
+    "“Daha kesin” ile “küçük örneklem daha sık uç sonuç verir” aynı şey",
+    "İkinci cümle sezgisel oturmadan birinci anlaşılmış değildir",
+    "Uzman araştırmacılar da örnekleme sezgisinde zayıf"
+   ]
+  },
+  {
+   "baslik": "Araştırmacının kumarı ve “Küçük Sayılar Yasasına İnanç”",
+   "metin": "Kahneman ile Amos’un işbirliği 1970’lerin başında, eğitimsiz insanların iyi “sezgisel istatistikçi” olduğu iddiasıyla başladı; Michigan Üniversitesi’ndeki bazı araştırmacılar bu konuda iyimserdi. Bir araştırmacı için örnekleme oynaklığı pahalı bir engeldir: altı yaşındaki kızların kelime dağarcığı erkeklerden gerçekten geniş olsa bile, şansa bağlı olarak sonuçsuz ya da tersi bir örneklem seçebilirsiniz. Riski azaltmanın tek yolu yeterince büyük örneklemdir. Yazarın okuduğu bir makale, psikologların doğru hipotezlerini doğrulayamama riskinin %50 olduğu kadar küçük örneklemler seçtiğini gösteriyordu. Kahneman istatistik öğrettiği hâlde örneklem büyüklüğünü hiç hesapla seçmemişti; gelenek ve sezgisine güvenmişti. Amos’la, aralarında iki istatistik ders kitabı yazarının da bulunduğu uzmanlara anket uyguladılar. Ortak makalelerinin adı “Küçük Sayılar Yasasına İnanç” oldu: sezgiler, büyük sayılar yasasının küçük sayılara da uygulandığını varsayar gibi davranıyordu. Öneri netti: istatistiksel sezgilere şüpheyle bakın, mümkün olduğunda izlenim yerine hesap kullanın.",
+   "noktalar": [
+    "Michigan’daki iyimserler: insanlar iyi sezgisel istatistikçidir (yanlış çıktı)",
+    "Psikologların örneklemleri %50 başarısızlık riski taşıyordu",
+    "Kahneman da örneklem büyüklüğünü hesapla değil sezgiyle seçmişti",
+    "Makale: “Belief in the Law of Small Numbers”",
+    "Öneri: izlenim oluşturmayı mümkün olduğunca hesapla değiştir"
+   ]
+  },
+  {
+   "baslik": "Şüphe yerine kesinlik önyargısı",
+   "metin": "“300 yaşlıyla yapılan bir telefon anketinde %60 başkanı destekliyor.” Bunu üç kelimeyle özetleyin derseniz büyük ihtimalle “yaşlılar başkanı destekliyor” dersiniz. Anketin telefonla ve 300 kişiyle yapılması arka plan bilgisidir ve ilgi çekmez; örneklem 150 ya da 3.000 olsa da özetiniz değişmez. Mesajda iki tür bilgi vardır: hikâye ve hikâyenin kaynağı; doğal olarak hikâyeye odaklanırız. Güvenilirlik açıkça düşükse (“taraflı bir grubun çarpık anketi”) mesajı reddederiz, ama “New York Times’ta okudum” ile “su sebilinin başında duydum” arasını yeterince ayırt eder miyiz? WYSIATI (gördüğün neyse o) ilkesi, Sistem 1’in inanç derecelerini ayırt edemediğini düşündürür. Sistem 1 şüpheye yatkın değildir; belirsizliği bastırır ve olabildiğince tutarlı hikâyeler kurar. Sistem 2 şüphe edebilir ama şüpheyi sürdürmek kesinliğe kaymaktan daha zordur.",
+   "noktalar": [
+    "İnsanlar örneklem büyüklüğüne yeterince duyarlı değil (150 ≈ 3.000)",
+    "Mesaj = hikâye + kaynak; dikkat hikâyeye gider",
+    "Sistem 1 şüphe etmez, tutarlı hikâye kurar",
+    "Sistem 2 şüphe edebilir ama bu emek ister",
+    "Küçük sayılar yasası, kesinliği şüpheye tercih eden genel önyargının bir yüzü"
+   ]
+  },
+  {
+   "baslik": "Fazla anlamlı bir dünya: hale etkisiyle akrabalık",
+   "metin": "Küçük örneklemlerin geldikleri topluluğa çok benzediğine inanma eğilimi daha büyük bir hikâyenin parçasıdır: gördüğümüz şeyin tutarlılığını abartırız. Araştırmacıların birkaç gözlemden öğrenilebileceklere aşırı güvenmesi, hale etkisiyle yakından ilişkilidir; çok az tanıdığımız birini anladığımız hissi de buradan gelir. Sistem 1 kırıntı kanıtlardan zengin bir resim kurarak gerçeklerin önünden koşar. Yazarın deyişiyle, sonuca atlayan bir makine küçük sayılar yasasına inanıyormuş gibi davranır ve gerçekliğin olduğundan daha anlamlı bir temsilini üretir.",
+   "noktalar": [
+    "Gördüğümüzün tutarlılığını abartırız",
+    "Birkaç gözleme aşırı güven ≈ hale etkisi",
+    "Sistem 1 kırıntılardan zengin resim kurar",
+    "Sonuca atlayan makine = küçük sayılar yasasına inanan makine"
+   ]
+  },
+  {
+   "baslik": "Sebep ve şans: altı bebek ve aslanlar",
+   "metin": "Çağrışımsal makine sebep arar; istatistiksel bakış ise olayı “onun yerine ne olabilirdi” sorusuyla ilişkilendirir. Bir hastanede art arda doğan altı bebeğin cinsiyet sırasını düşünün: EEEKKK, KKKKKK ve EKEEKE. Olaylar bağımsız ve E ile K yaklaşık eşit olası olduğu için altı doğumluk her dizi diğeri kadar olasıdır. Yine de sezgi “tabii ki değil” der ve sadece üçüncüsü rastlantısal göründüğü için ona daha yüksek olasılık verir. Biz desen arayan, tutarlı bir dünyaya inanan varlıklarız; altı kızlık bir dizinin mekanik bir sebepten ya da birinin niyetinden doğduğunu düşünürüz. Yazara göre nedensellik varsaymanın evrimsel bir avantajı olmuş olabilir: aslanlar ovada rastgele zamanlarda görünse bile, görünme sıklığındaki belirgin bir artışı fark edip tepki vermek, bu artış rastlantısal dalgalanma olsa bile daha güvenlidir.",
+   "noktalar": [
+    "Bağımsız olaylarda her dizi eşit olasıdır (EEEKKK = KKKKKK = EKEEKE)",
+    "Sadece “karışık görünen” dizi rastlantısal görünür",
+    "Desen gördüğümüzde sürecin rastlantısal olduğunu çabucak reddederiz",
+    "Evrimsel uyanıklık: aslan sıklığında artış varsaymak güvenliydi"
+   ]
+  },
+  {
+   "baslik": "Londra bombardımanı ve iki filo",
+   "metin": "İstatistikçi William Feller’in örneğinde, İkinci Dünya Savaşı’nda Londra’ya yağan roketlerin isabet haritasında göze batan boşluklar vardı; bombardımanın rastgele olamayacağı düşünüldü, hatta bazıları hasarsız bölgelerde Alman casusları olduğundan şüphelendi. Dikkatli analiz, dağılımın tipik bir rastlantısal süreç olduğunu gösterdi. Feller’in sözüyle, eğitimsiz göze rastlantı düzenlilik ya da kümelenme eğilimi gibi görünür. Kahneman bunu 1973 Yom Kippur Savaşı’nda uyguladı: Aynı üsten uçan iki filodan biri dört uçak kaybetmiş, diğeri hiç kaybetmemişti ve “şanssız” filonun neyi yanlış yaptığını bulmak için soruşturma başlatılmıştı. İki filo arasında önceden bir fark beklemek için sebep yoktu ve operasyonel fark bulunamadı. Yazar soruşturmanın durdurulmasını önerdi: en olası açıklama şanstı, belirsiz bir sebebi rastgele aramak umutsuzdu ve kayıp veren filonun pilotlarına, kendilerinin ve ölen arkadaşlarının suçlu olduğu hissini yüklemek gereksizdi.",
+   "noktalar": [
+    "Feller: rastlantı eğitimsiz göze kümelenme gibi görünür",
+    "Londra’daki “boşluklar” casus değil şanstı",
+    "1973: bir filo 4 uçak, diğeri 0 kaybetti",
+    "Kahneman’ın tavsiyesi: şansı kabul et, soruşturmayı durdur"
+   ]
+  },
+  {
+   "baslik": "Sıcak el yanılgısı (hot hand)",
+   "metin": "Amos ile öğrencileri Tom Gilovich ve Robert Vallone, basketboldaki “sıcak el” inancını incelediler. Bir oyuncu art arda üç dört basket atınca, onun o an “ısındığı”, sayı atma eğiliminin geçici olarak arttığı yargısına direnmek imkânsız gibidir; takım arkadaşları ona daha çok pas verir, rakip ona çift adam savunma yapar. Binlerce atış dizisinin analizi hayal kırıklığı yaratan bir sonuç verdi: profesyonel basketbolda ne sahadan atışta ne serbest atışta sıcak el diye bir şey vardı. Bazı oyuncular elbette daha isabetlidir ama isabet ve ıska dizileri rastlantısallığın bütün testlerini geçer. Sıcak el tamamen izleyenin gözündedir. Basın bulguyu şaşırtıcı olduğu için haberleştirdi ve genel tepki inanmamak oldu; Boston Celtics’in ünlü koçu Red Auerbach “Bu adam da kim? Bir araştırma yapmış. Umurumda değil” dedi. Yazara göre rastlantıda desen görme eğilimi, bir araştırmadan çok daha etkileyicidir.",
+   "noktalar": [
+    "Gilovich, Vallone ve Tversky’nin basketbol çalışması",
+    "Profesyonel basketbolda sıcak el bulunamadı (saha ve serbest atış)",
+    "Atış dizileri rastlantısallık testlerini geçiyor",
+    "Red Auerbach’ın tepkisi: “Umurumda değil”",
+    "Sıcak el yaygın ve güçlü bir bilişsel yanılsama"
+   ]
+  },
+  {
+   "baslik": "Yatırım danışmanı, CEO ve küçük okullar",
+   "metin": "Desen yanılsaması basketbol sahası dışında da etkilidir. Bir yatırım danışmanının olağanüstü yetenekli olduğuna karar vermek için kaç iyi yıl beklemelisiniz? Bir CEO’nun satın almalarda üstün yetenekli olduğuna inanmak için kaç başarılı satın alma gerekir? Yazarın kısa cevabı: sezginizi izlerseniz çoğu zaman rastlantısal bir olayı sistematik sanma hatası yaparsınız. Wainer ve Zwerling’in makalesi Gates Vakfı’nın başarılı okulların özelliklerine dair bulguları izlemek için yaptığı yaklaşık 1,7 milyar dolarlık yatırımı anlatır. Pennsylvania’daki 1.662 okulluk bir araştırmada en iyi 50 okulun 6’sı küçüktü; bu 4 kat fazla temsil demekti. Vakıf küçük okullar kurmaya, büyük okulları bölmeye yöneldi; Annenberg Vakfı, Pew Charitable Trust ve ABD Eğitim Bakanlığı’nın Smaller Learning Communities programı da katıldı. Oysa en kötü okullara bakılsaydı onların da ortalamadan küçük olduğu görülecekti: küçük okullar daha iyi değil, sadece daha değişkendir. Wainer ve Zwerling’e göre büyük okullar, özellikle ders seçeneğinin değerli olduğu üst sınıflarda, daha iyi sonuç bile veriyor olabilir.",
+   "noktalar": [
+    "Kaç iyi yıl “yetenek” demeye yeter? Sezgi rastlantıyı sistematik sanar",
+    "Gates Vakfı: ~1,7 milyar dolar, küçük okullar",
+    "1.662 okul; en iyi 50’nin 6’sı küçük (4 kat fazla temsil)",
+    "En kötü okullar da küçük: küçük okul = daha değişken",
+    "Kolay kurulan nedensel hikâye (kişisel ilgi) yanlış olgulara dayanıyordu"
+   ]
+  },
+  {
+   "baslik": "İki büyük ders ve “Küçük sayılar üzerine konuşurken”",
+   "metin": "Yazara göre küçük sayılar yasası zihnin işleyişine dair iki büyük hikâyenin parçasıdır. Birincisi: mesajların içeriğine, güvenilirlik bilgisinden daha çok dikkat ederiz ve sonunda verilerin haklı çıkardığından daha basit ve tutarlı bir dünya görüşüne varırız. Sonuca atlamak, hayal dünyamızda gerçek dünyadakinden daha güvenli bir spordur. İkincisi: istatistik, nedensel açıklama ister gibi görünen ama buna izin vermeyen pek çok gözlem üretir; dünyadaki birçok olgu örnekleme kazaları dahil şansa bağlıdır ve şans olaylarının nedensel açıklamaları kaçınılmaz olarak yanlıştır. Bölüm sonundaki örnek cümleler bunu iş hayatına taşır: yeni CEO’dan sonra üç başarılı filmi olan stüdyo için “sıcak el” ilan etmek için erken; yeni trader’ın serisinin şans olma olasılığını bir istatistikçiye hesaplatmadan ona dahi denmemeli; gözlem sayısı çıkarım için az; ve yeterli örneklem olana kadar deney sonuçlarını gizli tutmak, erken sonuca varma baskısını önler.",
+   "noktalar": [
+    "İçeriğe güvenilirlikten çok dikkat ederiz → fazla basit dünya görüşü",
+    "Şans olaylarının nedensel açıklamaları kaçınılmaz olarak yanlış",
+    "“Üç başarılı film sıcak el demek için erken”",
+    "“Trader’ın serisinin şans olasılığını istatistikçiye sor”",
+    "“Yeterli örneklem olana kadar sonuçları gizli tut”"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir “en iyi” listesine bakarken “en kötü” listesine de bak; ikisinde de aynı tip (küçük) birimler varsa büyük ihtimalle şans görüyorsun.",
+  "Bir oranın kaç kişi/işlem üzerinden hesaplandığını mutlaka sor; küçük tabanlı oranlar uç değerlere yatkındır.",
+  "Bir fon yöneticisinin ya da trader’ın birkaç iyi yılını “yetenek” saymadan önce bu serinin şansla çıkma olasılığını hesapla ya da hesaplat.",
+  "Kendi deney veya test sonuçlarını (A/B testi, pilot proje) yeterli örneklem toplanana kadar paylaşma; erken baskı seni yanlış sonuca iter.",
+  "Haberi okurken “kaynak ne, örneklem kaç?” sorularını hikâyenin kendisi kadar önemse.",
+  "Rastgele bir dizide (fiyat hareketi, kazanma serisi) düzen görüyorsan, önce “bu tamamen şans olsaydı neye benzerdi?” diye sor.",
+  "Bir ekibin kötü sonucu için suçlu arayan bir soruşturma başlatmadan önce, iki ekip arasında gerçek bir fark beklemek için sebep var mı diye bak.",
+  "Örneklem büyüklüğünü sezgiyle değil hesapla belirle; Kahneman’ın tavsiyesi izlenim yerine hesap kullanmak.",
+  "“Sıcak el” hissine kapılıp bir kişiye ya da stratejiye fazla kaynak yığmadan önce dizinin rastlantı testlerinden geçip geçmediğine bak.",
+  "Birkaç gözlemden bir insan hakkında zengin bir kanaat oluşturduğunu fark ettiğinde, bunun hale etkisi olabileceğini hatırla.",
+  "“Küçük birimler daha iyi” gibi bir bulguya dayanarak büyük yatırım yapmadan önce küçük birimlerin sadece daha değişken olup olmadığını kontrol et.",
+  "Bir dönem iyi giden bir yöneticiye ya da şirkete “artık hep böyle gider” demek yerine, gözlem sayısının çıkarım için yeterli olup olmadığını sor."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir gazete, ülkedeki en düşük boşanma oranına sahip ilçelerin çoğunun küçük dağ köyleri olduğunu yazıyor ve bunu “geleneksel yaşamın gücü” ile açıklıyor.",
+   "soru": "Kahneman’ın yaklaşımıyla ilk sorman gereken şey ne?",
+   "secenekler": [
+    "Geleneksel yaşamın aile bağlarını nasıl güçlendirdiği",
+    "En yüksek oranlı ilçeler de küçük yerler mi acaba?",
+    "Gazetenin bu haberi hangi siyasi amaçla yaptığı",
+    "Dağ köylerinde ortalama evlilik yaşının kaç olduğu"
+   ],
+   "aciklama": "Küçük nüfuslu birimler hem çok düşük hem çok yüksek oranları daha sık üretir. En kötü listede de küçük yerler varsa, gördüğün şey bir sebep değil örnekleme etkisidir (artifact)."
+  },
+  {
+   "durum": "Ekibine yeni katılan bir trader ilk dört ayın dördünde de kâr etti. Müdürün ona hemen iki kat limit vermek istiyor.",
+   "soru": "Bölümün bakış açısına en uygun tepki hangisi?",
+   "secenekler": [
+    "Dört ayın dördü de kârlı olduğuna göre yeteneği artık açıktır",
+    "Limiti hemen artırmak, motivasyonunu korumak için gerekli",
+    "Serinin şans olma olasılığını tahmin etmeden dahi ilan etme",
+    "Kârlı ayların ardından zarar gelecek, limiti hemen düşür"
+   ],
+   "aciklama": "Bölüm sonundaki örnek cümle tam da bu: yeni trader’ın serisinin tesadüf olma ihtimalini bir istatistikçiye hesaplatmadan ona dahi denmemeli. Zarar geleceğini kesin varsaymak da ayrı bir nedensel hatadır."
+  },
+  {
+   "durum": "Şirketin iki satış bölgesi var; aynı ürün, benzer ekip. Bu çeyrekte bölgelerden biri hedefin çok altında kaldı, diğeri hedefi tutturdu. Yönetim zayıf bölgeyi mercek altına almak için uzun bir iç soruşturma başlatıyor.",
+   "soru": "Kahneman’ın Yom Kippur Savaşı’ndaki tavsiyesine göre ne önerirdin?",
+   "secenekler": [
+    "Önce aralarında gerçek fark beklemek için sebep var mı bak",
+    "Zayıf bölgedeki bütün çalışanları tek tek sorgulayıp raporla",
+    "Başarılı bölgenin yöntemlerini hemen zayıf bölgeye kopyalat",
+    "Zayıf bölgenin müdürünü bir uyarıyla hemen görevden al"
+   ],
+   "aciklama": "İki filo örneğinde olduğu gibi, önceden bir fark beklemek için sebep yoksa en olası açıklama şanstır. Rastgele sebep aramak umutsuzdur ve ekibe gereksiz suçluluk yükler."
+  },
+  {
+   "durum": "Bir arkadaşın rulette son altı turun hepsinde kırmızı geldiğini görüyor ve “Bu masa bozuk, ya da sıradaki kesin siyah” diyor.",
+   "soru": "Bölüme göre doğru düşünce hangisi?",
+   "secenekler": [
+    "Art arda altı kırmızı, masanın hileli olduğunu kanıtlar",
+    "Sırada siyah gelme olasılığı artık belirgin şekilde yüksek",
+    "Kırmızı ısınmış durumda, kırmızıya oynamaya devam etmek gerekir",
+    "Bağımsız turlarda her altılı dizi eşit derecede olasıdır"
+   ],
+   "aciklama": "Altı bebek örneğindeki gibi bağımsız olaylarda her dizi eşit olasıdır. Düzen gören zihin hemen “rastlantı değil” sonucuna atlar; rastlantısal süreçler de düzenli görünen diziler üretir."
+  },
+  {
+   "durum": "Bir vakıf, ülkedeki en başarılı 100 okulun belirgin biçimde küçük okullardan oluştuğunu görüp büyük okulları bölmek için büyük bir bütçe ayırmayı planlıyor.",
+   "soru": "Karar vermeden önce hangi veriye bakılmalı?",
+   "secenekler": [
+    "Küçük okullardaki öğretmenlerin memnuniyet anketleri",
+    "En başarısız okulların da küçük olup olmadığı",
+    "Büyük okulları bölmenin bina ve taşınma maliyeti",
+    "Velilerin küçük okulları tercih edip etmediği"
+   ],
+   "aciklama": "Gates Vakfı örneğinde en kötü okulların da küçük olduğu ortaya çıktı. Küçük okullar daha iyi değil, daha değişkendir; nedensel hikâye yanlış olgulara kurulmuştu."
+  },
+  {
+   "durum": "Bir ürün sayfasında “Kullanıcılarımızın %90’ı memnun!” yazıyor; küçük harflerle ankete 10 kişinin katıldığı belirtilmiş.",
+   "soru": "Bölüme göre zihnin bu mesajı nasıl işleme eğiliminde?",
+   "secenekler": [
+    "Örneklemin yalnızca 10 kişi olduğunu hemen fark edip mesajı reddeder",
+    "Hikâyeye (memnuniyet) odaklanıp örneklem bilgisini geçiştirir",
+    "Rakamı abartılı bulup mesajın tam tersine inanmaya başlar",
+    "Sadece güvenilir bir kaynaktan geliyorsa mesajı dikkate alır"
+   ],
+   "aciklama": "Telefon anketi örneğindeki gibi insanlar örneklem büyüklüğüne yeterince duyarlı değildir; mesajın hikâyesi kaynağının güvenilirliğinden daha çok dikkat çeker. Sistem 1 inanç derecelerini ayırt etmekte zayıftır."
+  },
+  {
+   "durum": "Yeni bir film stüdyosu CEO’su göreve geldikten sonra arka arkaya üç gişe başarısı geldi. Yönetim kurulu ona beş yıllık dev bir prim paketi önermek istiyor.",
+   "soru": "Bölümün “konuşurken” cümlelerinden hangisi buraya uyar?",
+   "secenekler": [
+    "“Üç film, CEO’nun sıcak eli olduğunu söylemek için erken.”",
+    "“Üç başarı yeteneği kanıtlar, primi hemen verelim.”",
+    "“Başarıların ardından mutlaka bir çöküş gelecektir.”",
+    "“Filmlerin başarısının tamamı aslında pazarlama ekibine aittir.”"
+   ],
+   "aciklama": "Bölüm sonundaki ilk cümle birebir bu durumu anlatır: üç başarılı film sıcak el ilan etmek için yeterli değildir."
+  },
+  {
+   "durum": "Bir müşteri temsilcisi, geçen hafta şikâyet eden üç müşterinin hepsinin aynı mahalleden olduğunu fark edip mahallede “bir sorun olduğu” sonucuna varıyor.",
+   "soru": "Bu düşünceyi bölümle ilişkilendirirsek en isabetli yorum hangisi?",
+   "secenekler": [
+    "Üç gözlem, bir eğilimi kesin olarak kanıtlamak için yeterlidir",
+    "Mahallede kesinlikle bir rakip firma faaliyet gösteriyor",
+    "Kümelenme rastlantıda da çıkar; az gözlemle sebep uydurmayalım",
+    "Şikâyetler tesadüf olamaz, çünkü hepsi aynı hafta içinde geldiler"
+   ],
+   "aciklama": "Feller’in dediği gibi rastlantı eğitimsiz göze kümelenme olarak görünür. Örneklem çok küçükken sebep aramak küçük sayılar yasasına teslim olmaktır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "ABD’deki böbrek kanseri örneğinde en düşük VE en yüksek oranların kırsal ilçelerde çıkmasının asıl nedeni nedir?",
+   "secenekler": [
+    "Kırsal bölgelerde sağlık kayıtlarının eksik tutulması",
+    "Cumhuriyetçi eyaletlerdeki sağlık politikaları",
+    "Kırsal yaşamın hem sağlıklı hem sağlıksız yönleri",
+    "Kırsal ilçelerin nüfuslarının çok küçük olması"
+   ],
+   "aciklama": "Küçük nüfus küçük örneklem demektir; küçük örneklemler iki yönde de uç sonuçları daha sık üretir."
+  },
+  {
+   "soru": "Yarısı kırmızı yarısı beyaz bir torbadan 4 bilye çekildiğinde “2 kırmızı 2 beyaz” sonucu “4 kırmızı” sonucuna göre yaklaşık kaç kat sık çıkar?",
+   "secenekler": [
+    "Yaklaşık 2 kat",
+    "Yaklaşık 4 kat",
+    "Yaklaşık 6 kat",
+    "Yaklaşık 10 kat"
+   ],
+   "aciklama": "Kitaba göre “2-2” sonucu, “4 kırmızı” ya da “4 beyaz” sonucundan neredeyse tam 6 kat daha sık gözlenir."
+  },
+  {
+   "soru": "Jack her seferinde 4, Jill 7 bilye çekiyor. Tamamen tek renkli örnek gözlemleme oranları kitapta nasıl verilir?",
+   "secenekler": [
+    "Jack %12,5 — Jill %1,56",
+    "Jack %25,0 — Jill %6,25",
+    "Jack %6,25 — Jill %1,56",
+    "Jack %12,5 — Jill %3,125"
+   ],
+   "aciklama": "Beklenen oranlar %12,5 ve %1,56’dır; yani Jack homojen örneği 8 kat daha sık görür."
+  },
+  {
+   "soru": "Bilimde “artifact” (yapay sonuç) ne demektir?",
+   "secenekler": [
+    "Bir deneyde bilerek ve kasıtlı olarak üretilmiş sahte veri",
+    "Tamamen araştırma yönteminin bir yönünden doğan gözlem",
+    "Tekrarlandığında aynen çıkan güvenilir ve sağlam bir bulgu",
+    "Nedensel bir mekanizmanın dolaylı ama güçlü bir kanıtı"
+   ],
+   "aciklama": "Kitaptaki tanım: tamamen araştırma yönteminin bir özelliğinden (burada örneklem büyüklüğü farkından) üretilen gözlem."
+  },
+  {
+   "soru": "Yazara göre hangi iki cümle tamamen aynı anlama gelir?",
+   "secenekler": [
+    "“Büyük örneklem daha kesindir” / “Küçük örneklem daha sık uç sonuç verir”",
+    "“Küçük örneklem daha hızlıdır” / “Büyük örneklem daha pahalıdır”",
+    "“Büyük örneklem daha temsilidir” / “Küçük örneklem daha yanlıdır”",
+    "“Küçük örneklem daha az güvenilirdir” / “Büyük örneklem her zaman doğrudur”"
+   ],
+   "aciklama": "İkinci ifade sezgisel olarak oturmadan, birinciyi gerçekten anlamış sayılmazsınız."
+  },
+  {
+   "soru": "Kahneman’ın okuduğu makaleye göre psikologlar örneklemlerini ne kadar küçük seçiyordu?",
+   "secenekler": [
+    "Doğru hipotezleri doğrulayamama riski yaklaşık %10 olacak kadar",
+    "Doğru hipotezleri doğrulayamama riski %25 olacak kadar",
+    "Doğru hipotezleri doğrulayamama riski %50 olacak kadar",
+    "Doğru hipotezleri doğrulayamama riski %75 olacak kadar"
+   ],
+   "aciklama": "Makale, psikologların doğru hipotezlerini doğrulayamama riskini %50’ye çıkaran küçüklükte örneklemler seçtiğini gösteriyordu."
+  },
+  {
+   "soru": "Kahneman ve Tversky’nin ilk ortak makalesinin adı nedir?",
+   "secenekler": [
+    "“Heuristics and Biases in Judgment”",
+    "“Belief in the Law of Small Numbers”",
+    "“Prospect Theory: Decision Under Risk”",
+    "“The Hot Hand in Basketball Shooting”"
+   ],
+   "aciklama": "Makale “Küçük Sayılar Yasasına İnanç” adını taşıyordu."
+  },
+  {
+   "soru": "O makaledeki tavsiyeye göre araştırmacılar ne yapmalı?",
+   "secenekler": [
+    "Sezgilerine güvenip deneyime göre örneklem büyüklüğü seçmeli",
+    "Küçük örneklemli sonuçları hiçbir zaman yayımlamamalı",
+    "Sadece büyük ve deneyimli ekiplerle araştırma yapmalı",
+    "İzlenim yerine mümkün olduğunca hesap kullanmalı"
+   ],
+   "aciklama": "Öneri: istatistiksel sezgilere uygun şüpheyle bakmak ve mümkün olduğunda izlenim oluşturmayı hesapla değiştirmek."
+  },
+  {
+   "soru": "“300 yaşlıyla telefon anketinde %60 başkanı destekliyor” cümlesi hakkında yazarın vurguladığı nokta nedir?",
+   "secenekler": [
+    "Örneklem 150 ya da 3.000 olsa da özetimiz pek değişmez",
+    "İnsanlar telefon anketlerine genellikle hiç güvenmez",
+    "Yaşlıların siyasi görüşü anketlerle sağlıklı ölçülemez",
+    "Örneklem büyüklüğü cümlede okurun ilk dikkatini çeken unsurdur"
+   ],
+   "aciklama": "Profesyonel değilseniz 150 ile 3.000 kişilik örneğe pek farklı tepki vermezsiniz; insanlar örneklem büyüklüğüne yeterince duyarlı değildir."
+  },
+  {
+   "soru": "Kitaba göre şüphe ile kesinlik arasındaki ilişki nasıldır?",
+   "secenekler": [
+    "Sistem 1 doğası gereği şüphecidir, Sistem 2 ise kesinlik arar",
+    "İki sistem de şüpheyi kendiliğinden ve kolayca sürdürür",
+    "Sistem 2 şüphe edebilir ama bu kesinliğe kaymaktan zordur",
+    "Kesinlik hissi ancak büyük örneklemlerde ortaya çıkar"
+   ],
+   "aciklama": "Sistem 2 birbiriyle uyumsuz olasılıkları aynı anda tutabildiği için şüphe edebilir; ama şüpheyi sürdürmek kesinliğe kaymaktan daha çok emek ister."
+  },
+  {
+   "soru": "EEEKKK, KKKKKK ve EKEEKE bebek dizilerinin olasılıkları için doğru olan hangisi?",
+   "secenekler": [
+    "EKEEKE diğer iki diziden daha olasıdır",
+    "KKKKKK üçü arasında en düşük olasılıklıdır",
+    "EEEKKK ile EKEEKE eşit, KKKKKK daha düşüktür",
+    "Üç dizinin olasılığı da birbirine eşittir"
+   ],
+   "aciklama": "Doğumlar bağımsız ve E ile K yaklaşık eşit olası olduğu için altı doğumluk her dizi diğeri kadar olasıdır."
+  },
+  {
+   "soru": "Yazara göre nedensellik varsaymanın evrimsel avantajını hangi örnek açıklar?",
+   "secenekler": [
+    "Ovada görünen aslanların sıklığındaki artışa tepki vermek",
+    "Mevsimlere göre avın göç yollarını dikkatle takip etmek",
+    "Yenilebilir bitkileri renklerinden ve kokularından tanımak",
+    "Kabile içinde liderin hareketlerini izleyip taklit etmek"
+   ],
+   "aciklama": "Aslanlar rastgele zamanlarda görünse bile, görünme sıklığında belirgin bir artış fark edip tepki vermek daha güvenliydi."
+  },
+  {
+   "soru": "İkinci Dünya Savaşı’nda Londra’ya düşen roketlerin haritasıyla ilgili sonuç neydi?",
+   "secenekler": [
+    "Boşluklar Alman casuslarının yaşadığı bölgeleri gösteriyordu",
+    "Harita eksik veriler yüzünden yanıltıcı çizilmişti",
+    "Roketler belirli hedeflere bilinçli yönlendirilmişti",
+    "İsabetlerin dağılımı tipik bir rastlantısal süreçti"
+   ],
+   "aciklama": "Feller’in aktardığı analiz, isabet dağılımının tipik bir rastlantısal süreç olduğunu ve aynı zamanda rastlantı olmadığı izlenimi uyandırdığını gösterdi."
+  },
+  {
+   "soru": "Yom Kippur Savaşı’nda Kahneman’ın iki filo hakkındaki tavsiyesi neydi?",
+   "secenekler": [
+    "Kayıp veren filonun eğitim programını yenilemek",
+    "İki filonun pilotlarını karıştırıp yeniden dağıtmak",
+    "Farkı şansa bağlayıp pilotlarla görüşmeleri durdurmak",
+    "Kayıpsız filonun taktiklerini tüm hava kuvvetlerine yaymak"
+   ],
+   "aciklama": "En olası açıklama şanstı; belirsiz bir sebebi rastgele aramak umutsuzdu ve pilotlara ek suçluluk yükü bindirmemek gerekiyordu."
+  },
+  {
+   "soru": "Gilovich, Vallone ve Tversky’nin basketbol araştırmasının sonucu neydi?",
+   "secenekler": [
+    "Sıcak el sadece serbest atışlarda vardır",
+    "Sıcak el yalnızca yıldız oyuncularda görülür",
+    "Atış dizileri rastlantısallık testlerini geçer",
+    "Sıcak el, ev sahibi takımlarda daha belirgindir"
+   ],
+   "aciklama": "Binlerce atış dizisinin analizi, profesyonel basketbolda ne saha atışında ne serbest atışta sıcak el olmadığını gösterdi."
+  },
+  {
+   "soru": "Pennsylvania’daki 1.662 okulluk araştırmada en iyi 50 okul içinde küçük okulların durumu neydi?",
+   "secenekler": [
+    "50 okulun 6’sı küçüktü; 4 kat fazla temsil",
+    "50 okulun 12’si küçüktü; 2 kat fazla temsil",
+    "50 okulun 4’ü küçüktü; 6 kat fazla temsil",
+    "50 okulun 25’i küçüktü; 3 kat fazla temsil"
+   ],
+   "aciklama": "En iyi 50 okulun 6’sı küçüktü; bu, 4 katlık bir fazla temsil anlamına geliyordu."
+  },
+  {
+   "soru": "Gates Vakfı örneğinde temel hata neydi?",
+   "secenekler": [
+    "Küçük okulların öğretmen maaşları hesaba katılmamıştı",
+    "Büyük okulların verileri hiç toplanmamış, eksik kalmıştı",
+    "Yatırım tek bir eyalete fazlasıyla yoğunlaşmıştı",
+    "En kötü okulların da küçük olduğu gözden kaçmıştı"
+   ],
+   "aciklama": "Kötü okullar da ortalamadan küçüktü; küçük okullar daha iyi değil sadece daha değişkendi."
+  },
+  {
+   "soru": "Yazara göre şans olaylarına getirilen nedensel açıklamalar için ne söylenebilir?",
+   "secenekler": [
+    "Çoğu zaman kısmen doğrudur",
+    "Büyük örneklemde doğru olur",
+    "Uzmanlar yaptığında doğrudur",
+    "Kaçınılmaz olarak yanlıştır"
+   ],
+   "aciklama": "Kitaptaki sonuç cümlesi: şans olaylarının nedensel açıklamaları kaçınılmaz olarak yanlıştır."
+  },
+  {
+   "soru": "Küçük örneklemlere aşırı güven, kitapta hangi etkiyle yakından ilişkilendirilir?",
+   "secenekler": [
+    "Çapalama etkisi",
+    "Hale (halo) etkisi",
+    "Sahiplik etkisi",
+    "Seyirci etkisi"
+   ],
+   "aciklama": "Birkaç gözlemden çok şey çıkarılabileceğine inanmak, çok az tanıdığımız birini anladığımızı sanmamıza yol açan hale etkisiyle yakından ilişkilidir."
+  },
+  {
+   "soru": "Bölümün sonundaki örnek cümlelerden birine göre deney sonuçları neden gizli tutulmalı?",
+   "secenekler": [
+    "Erken sonuca varma baskısından korunmak için",
+    "Rakiplerin fikri çalmasını önlemek için",
+    "Katılımcıların davranışını etkilememek için",
+    "Sonuçları daha çarpıcı biçimde açıklamak için"
+   ],
+   "aciklama": "“Yeterince büyük örneklem olana kadar sonuçları gizli tutacağım; yoksa erken sonuca varma baskısıyla karşılaşırız.”"
+  },
+  {
+   "soru": "Kahneman’ın istatistikle ilgili kişisel itirafı neydi?",
+   "secenekler": [
+    "Üniversitede hiçbir zaman istatistik dersi almamış olması",
+    "İstatistik öğretiyordu ama örneklem sayısını hiç hesaplamamıştı",
+    "Örneklemlerini hep gereğinden büyük seçip yıllarca zaman kaybetmişti",
+    "Amos’un hesaplarını yıllarca hiç kontrol etmeden kullanmıştı"
+   ],
+   "aciklama": "Örneklem büyüklüğünü nasıl hesaplayacağını bilip öğrettiği hâlde, kendi deneylerinde gelenek ve sezgiye güvenmişti."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Küçük sayılar yasası (law of small numbers)",
+   "arka": "Büyük sayılar yasasının küçük örneklemlere de uygulandığını sanan sezgi; küçük örneklemlerin topluluğa çok benzediğine inanmak."
+  },
+  {
+   "on": "Böbrek kanseri örneği",
+   "arka": "3.141 ABD ilçesi: en düşük ve en yüksek oranlar aynı tip kırsal, seyrek nüfuslu ilçelerde. Sebep: küçük nüfus."
+  },
+  {
+   "on": "4 bilyede “2-2” ile “4-0” oranı",
+   "arka": "“2 kırmızı 2 beyaz”, “4 kırmızı” ya da “4 beyaz”dan yaklaşık 6 kat sık çıkar."
+  },
+  {
+   "on": "Jack (4) ve Jill (7)",
+   "arka": "Homojen örnek oranları %12,5 ve %1,56; Jack 8 kat daha sık uç sonuç görür."
+  },
+  {
+   "on": "Artifact (yapay sonuç)",
+   "arka": "Tamamen araştırma yönteminden (ör. örneklem büyüklüğü farkı) doğan gözlem."
+  },
+  {
+   "on": "Aynı anlama gelen iki cümle",
+   "arka": "“Büyük örneklemler daha kesindir” = “Küçük örneklemler daha sık uç sonuç üretir.”"
+  },
+  {
+   "on": "%50 risk",
+   "arka": "Psikologların seçtiği küçük örneklemler, doğru hipotezleri doğrulayamama riskini %50’ye çıkarıyordu."
+  },
+  {
+   "on": "Makalenin tavsiyesi",
+   "arka": "İstatistiksel sezgilere şüpheyle bak; mümkün olduğunda izlenim yerine hesap kullan."
+  },
+  {
+   "on": "Telefon anketi örneği",
+   "arka": "300 yaşlı, %60 destek → özet: “yaşlılar başkanı destekliyor”. 150 ya da 3.000 olsa da özet değişmez."
+  },
+  {
+   "on": "Mesajın iki bilgisi",
+   "arka": "Hikâye ve hikâyenin kaynağı; dikkat hikâyeye gider, güvenilirlik geri planda kalır."
+  },
+  {
+   "on": "Sistem 1 ve şüphe",
+   "arka": "Sistem 1 şüpheye yatkın değildir, belirsizliği bastırır; Sistem 2 şüphe edebilir ama bu zordur."
+  },
+  {
+   "on": "Altı bebek dizisi",
+   "arka": "EEEKKK, KKKKKK, EKEEKE eşit olasıdır; ama sadece sonuncusu rastlantısal görünür."
+  },
+  {
+   "on": "Feller’in sözü",
+   "arka": "“Eğitimsiz göze rastlantı, düzenlilik ya da kümelenme eğilimi gibi görünür.”"
+  },
+  {
+   "on": "Londra roket bombardımanı",
+   "arka": "Haritadaki boşluklar casus şüphesi doğurdu; dağılım aslında tipik bir rastlantıydı."
+  },
+  {
+   "on": "İki filo (1973)",
+   "arka": "Biri 4 uçak, diğeri 0 kaybetti. Kahneman: şans; soruşturmayı durdurun, pilotlara suç yüklemeyin."
+  },
+  {
+   "on": "Sıcak el (hot hand)",
+   "arka": "Profesyonel basketbolda bulunamadı; isabet dizileri rastlantı testlerini geçiyor. Yaygın bir bilişsel yanılsama."
+  },
+  {
+   "on": "Red Auerbach",
+   "arka": "Boston Celtics koçu; sıcak el araştırmasına “Bu adam da kim? Umurumda değil” dedi."
+  },
+  {
+   "on": "Gates Vakfı ve küçük okullar",
+   "arka": "~1,7 milyar dolar; en iyi okullar küçüktü ama en kötüler de küçüktü. Küçük okul = daha değişken."
+  },
+  {
+   "on": "Pennsylvania okulları",
+   "arka": "1.662 okul; en iyi 50’nin 6’sı küçük, yani 4 kat fazla temsil."
+  },
+  {
+   "on": "Bölümün iki büyük dersi",
+   "arka": "1) İçeriğe güvenilirlikten çok dikkat ederiz. 2) Şans olaylarına nedensel açıklama kaçınılmaz olarak yanlıştır."
+  },
+  {
+   "on": "Konuşurken: yeni CEO",
+   "arka": "“Üç başarılı film var ama sıcak eli olduğunu söylemek için erken.”"
+  },
+  {
+   "on": "Konuşurken: yeni trader",
+   "arka": "“Serisinin şans olma olasılığını bir istatistikçiye sormadan ona dahi demem.”"
+  },
+  {
+   "on": "Konuşurken: gizli sonuçlar",
+   "arka": "“Örneklem yeterince büyüyene kadar sonuçları gizli tutalım; yoksa erken sonuç baskısı gelir.”"
+  },
+  {
+   "on": "Konuşurken: küçük örneklem",
+   "arka": "“Gözlem sayısı çıkarım yapmak için çok az; küçük sayılar yasasına uymayalım.”"
+  },
+  {
+   "on": "Sonuca atlayan makine",
+   "arka": "Küçük sayılar yasasına inanıyormuş gibi davranır; gerçekliği olduğundan daha anlamlı gösterir."
+  }
+ ],
+ "gorsel_sorular": []
+}

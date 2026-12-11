@@ -1,0 +1,637 @@
+{
+ "id": "ey02",
+ "kitap": "ekmanyuz",
+ "bolum": "Temeller — yüzü okumaya hazırlık",
+ "baslik": "Yüz ifadelerini okurken neden hata yaparız?",
+ "alt": "Çok sinyalli yüz, yüzlere bakmama alışkanlığı, iletişim bombardımanı ve yüz kontrolü",
+ "ozet": "Yüz aynı anda birçok türde sinyal ve mesaj yayar; duygu mesajı yalnızca hızlı sinyallerdedir. Çoğu zaman yüzlere bakmayız, sözler dikkatimizi çalar ve insanlar ifadelerini bilerek ya da alışkanlıkla kontrol eder. Bu modül hataların dört kaynağını ve bunlardan nasıl korunacağını anlatır.",
+ "dersler": [
+  {
+   "baslik": "Çok sinyalli sistem ve üç sinyal türü: durağan, yavaş, hızlı",
+   "metin": "Yüz birden fazla türde sinyalle birden fazla türde mesaj iletir; duygu mesajını ararken yanlış sinyale bakarsan yanılırsın. Yazarlar bunu trafik levhalarıyla anlatır: levhalar üç sinyal türü (şekil, renk, yazı/çizim) kullanarak üç mesaj türü (kural: dur, U dönüşü yok; uyarı: okul geçidi, çift yönlü trafik; bilgi: dinlenme tesisi, bisiklet yolu, kamp) iletir. Kamp yeri arıyorsan mavi ya da yeşil levhaya bakarsın (sarı uyarı, kırmızı kural verir). Yüzde de birinin ne hissettiğini öğrenmek istiyorsan geçici, hızlı değişiklikleri izlemelisin; yaşı tahmin etmek isteseydin kas tonusu ve kalıcı kırışıklıklara bakardın. Yüz üç tür sinyal verir. Durağan (static) sinyaller az çok kalıcıdır: ten rengi, yüz şekli, kemik yapısı, kıkırdak, yağ dokusu, kaş-göz-burun-ağzın boyutu, şekli ve yeri. Yavaş (slow) sinyaller zamanla ortaya çıkar: kalıcı kırışıklıklar, kas tonusu, cilt dokusu ve renginde yaşla gelen değişiklikler (özellikle ileri yetişkinlikte). Hızlı (rapid) sinyaller yüz kaslarının hareketiyle oluşur: yüzün görünümü, özelliklerin yeri ve şekli geçici olarak değişir, geçici kırışıklıklar belirir; bunlar saniyeler ya da saniyenin kesirleri kadar sürer. Üç türün hepsi değiştirilebilir ya da gizlenebilir, ama durağan ve yavaş sinyalleri değiştirmek daha zordur: saç modeli (ör. alnı küçülten ya da kırışıkları örten kâkül), makyaj, güneş gözlüğü, en uç noktada estetik cerrahi. Hızlı sinyaller ise kas hareketini bastırarak, bir ifadeyi başka bir ifadeyle maskeleyerek ya da yüzü sakal veya güneş gözlüğüyle saklayarak gizlenir. Dolayısıyla her üç sinyal türüyle de, kasıtlı ya da kazara, yanıltılabiliriz.",
+   "noktalar": [
+    "Levha: şekil/renk/yazı → kural/uyarı/bilgi; duygu için hızlı sinyale bak",
+    "Durağan: ten rengi, yüz şekli, kemik yapısı, özelliklerin boyutu/yeri",
+    "Yavaş: kalıcı kırışıklık, kas tonusu, cilt dokusu/rengi (yaşla)",
+    "Hızlı: kas hareketleri, geçici kırışıklık; saniye ya da daha kısa",
+    "Durağan/yavaş: saç, makyaj, gözlük, estetik cerrahiyle değiştirilir",
+    "Hızlı: bastırma, maskeleme, sakal/gözlükle saklama"
+   ]
+  },
+  {
+   "baslik": "Yüzün mesaj türleri ve bu kitabın odağı",
+   "metin": "Yüz duygu, ruh hali, tutum, karakter, zekâ, çekicilik, yaş, cinsiyet, ırk ve muhtemelen başka konularda da mesaj yayar. Kitap tek bir mesaj ve tek bir sinyal türüne odaklanır: hızlı sinyallerle iletilen duygu mesajları. Yazarların “duygu” dediği şey korku, öfke, şaşkınlık gibi geçici hislerdir; bu hisler ortaya çıktığında yüz kasları kasılır, kırışıklıklar belirip kaybolur, kaşların, gözlerin, göz kapaklarının, burun deliklerinin, dudakların, yanakların ve çenenin yeri ya da şekli geçici olarak değişir. Duygu mesajı durağan ya da yavaş sinyallerle iletilmez: yüzün ince ya da dolgun, kırışık ya da pürüzsüz, genç ya da yaşlı, kadın ya da erkek olması kişinin mutlu mu öfkeli mi olduğunu söylemez. Ancak bu özellikler duygunun yorumunu etkileyebilir: hızlı sinyaller birinin öfkeli olduğunu söylediğinde, neden öfkelendiğine ve ne yapacağına dair izlenimin yaşına, cinsiyetine ya da mizacına dair çıkarımlarından etkilenebilir. Kitap bu ileri yorumlara girmez; asıl soru şudur: Birinin ne hissettiğini yüzünden nasıl anlarsın ve ifadesi gerçek mi sahte mi?",
+   "noktalar": [
+    "Yüzün mesajları: duygu, ruh hali, tutum, karakter, zekâ, çekicilik, yaş, cinsiyet, ırk",
+    "Kitabın odağı: hızlı sinyallerdeki duygu mesajı",
+    "Duygu = geçici his (korku, öfke, şaşkınlık...)",
+    "Durağan/yavaş sinyaller duyguyu iletmez, yorumunu etkileyebilir",
+    "Ana soru: ne hissediyor ve ifade gerçek mi?"
+   ]
+  },
+  {
+   "baslik": "Duygu ile ruh hali (mood) farkı",
+   "metin": "Ruh hali duyguya yakındır ve bir kısmı hızlı sinyallerde görünür; fark süredir. Birkaç dakika, hatta bir saat süren öfke bir duygudur; ama kişi bütün gün öfkeliyse, gün içinde onlarca kez öfkeleniyorsa ya da günlerce öfkeliyse bu bir ruh halidir: “sinirli/huysuz” (irritable). Böyle bir ruh halinde tam bir öfke yüzünün saatlerce kalması mümkün ama olası değildir. Daha sık görülen, öfke ifadesinin bir izinin uzun süre tutulmasıdır: sıkılmış çene, gerilmiş alt göz kapağı, birbirine bastırılmış dudaklar ya da aşağı çekilip birleşmiş kaşlar. Ruh hali, tam ifadenin belli bir sürede ne sıklıkta yanıp söndüğüyle de anlaşılır: bu öğleden sonra o kadar sık öfkelendi ki huysuz olduğu belli. Hızlı yüz ifadelerinde görülen diğer ruh halleri: depresyon (üzüntü, korku ya da ikisinin karışımı), kaygı (korku) ve öfori (mutluluk ve heyecan).",
+   "noktalar": [
+    "Fark süre: dakikalar-saat = duygu; gün boyu/günlerce = ruh hali",
+    "Ruh halinde genelde ifadenin izi uzun tutulur",
+    "Öfke izi: sıkılmış çene, gergin alt kapak, bastırılmış dudaklar, çatılmış kaş",
+    "İkinci ipucu: tam ifadenin yanıp sönme sıklığı",
+    "Depresyon: üzüntü/korku; kaygı: korku; öfori: mutluluk+heyecan"
+   ]
+  },
+  {
+   "baslik": "Amblemler ve duygu amblemleri (emblems)",
+   "metin": "Hızlı yüz sinyalleri amblem mesajları da gönderir. Amblem, anlamı çok belirli olan, bir kelimenin ya da deyimin sözsüz karşılığı olan sinyaldir: onay (“tamam”, “tabii”) ya da flört (“var mısın?”) anlamında göz kırpmak gibi. Yüz amblemleri el sallamaya ya da “evet/hayır” baş sallamaya benzer; hareket hep belirlidir ve kültürdeki herkes anlamını bilir. Kitap yalnızca duygu ifadelerine hareket ya da mesaj olarak yakın olan amblemleri ele alır. Örnek: kaşları kaldırıp tutmak ama yüzün geri kalanını boş bırakmak. Bu kaş hareketi şaşkınlık sinyalinin parçasıdır; göz kapakları ve alt yüz katılmadığında soru sorma anlamına gelir. Bir de duygu amblemleri vardır: duygu ifadesine benzerler ama karşıdaki kişi, yapanın o an öyle hissetmediğini, sadece duygudan söz ettiğini anlar. Örneğin iğrenmenin bir duygu amblemi burnu kırıştırmaktır; tek başına, üst dudak pek kalkmadan ve hızla yanıp sönerek yapılır. Mesajı: “iğrenme (şu an öyle hissetmiyorum)”.",
+   "noktalar": [
+    "Amblem: kelime/deyim karşılığı belirli sinyal",
+    "Örnek: göz kırpma — onay ya da flört",
+    "Kaş kalkık + yüzün geri kalanı boş → soru sorma amblemi",
+    "Duygu amblemi: duygudan söz edilir, hissedilmez",
+    "İğrenme amblemi: tek başına, hızlı burun kırıştırma"
+   ]
+  },
+  {
+   "baslik": "Konuşma noktalayıcıları ve kitabın kapsam dışı bıraktıkları",
+   "metin": "Hızlı sinyaller konuşma noktalayıcısı (conversational punctuator) olarak da kullanılır: bazı insanlar konuşurken bir kelimeyi elleriyle vurgular; aynı şey yüzle de yapılır, sözlere yüz aksanları, virgüller ve noktalar eklenir. Yüz duygu, amblem ve noktalayıcı dışında da hızlı sinyaller gönderir: yüz buruşturma, mimikle canlandırma (pantomim), konuşmanın gerektirdiği hareketler, dudak ısırma, dudak silme. Bunlar duygu ifadeleriyle ilgili olmadığı ya da sık karıştırılmadığı için kitapta yer almaz. İnsanlar yüzden tutum, kişilik, ahlaki karakter ve zekâ da okuduklarını düşünür; yazarlar bunları tartışmaz, çünkü insanların bu konuda hemfikir olup olmadığı, olsalar bile haklı olup olmadıkları ve bu yargıların hangi sinyale dayandığı bilinmiyor. Cinsiyet, yaş ve ırk yargıları muhtemelen en azından bazen doğrudur; ama bunların kesin yüz planları da bilinmez (dudak şekli mi, kaş kılı mı, çene şekli mi?). Duygu ifadeleri hakkında ise çok şey biliniyor: insanlar doğru yargıda bulunabilir ve her duygu için yüzün her bölgesindeki özgül sinyaller bilinir. Duygu için durağan ve yavaş sinyallere bakmak boşunadır.",
+   "noktalar": [
+    "Noktalayıcı: sözü yüzle vurgulamak (el jestlerine benzer)",
+    "Kapsam dışı: yüz buruşturma, pantomim, konuşma hareketleri, dudak ısırma/silme",
+    "Kişilik, karakter, zekâ okumaları tartışılmaz (doğrulukları bilinmiyor)",
+    "Cinsiyet/yaş/ırk planları da tam bilinmiyor",
+    "Duygu için durağan/yavaş sinyallere bakmak boşuna"
+   ]
+  },
+  {
+   "baslik": "Yüzlere bakmamak: mikro ifadeler, makro ifadeler ve sahte (mock) ifadeler",
+   "metin": "Sorunların bir kaynağı, insanların çoğu zaman birbirinin yüzüne bakmamasıdır; ifadelerin çoğu kısa olduğu için önemli mesajlar kaçar. Bazı ifadeler saniyenin bir kesri kadar sürer; yazarlar bunlara mikro ifade (micro-expression) der. Çoğu insan bunları görmez ya da önemini anlamaz; 11. bölümde saklanan duyguları nasıl ele verdikleri anlatılır. Daha olağan makro ifadeler bile çoğunlukla birkaç saniye sürer. Bir duygu ifadesinin 5-10 saniye sürmesi nadirdir; sürüyorsa his çok yoğundur ve büyük olasılıkla sese de yansır (ağlama, gülme, kükreme ya da sözler). Bu yüzden yoğun duyguları bakmasan bile duyarsın. Çok uzun süren ifadeler çoğu zaman gerçek değil, sahte/oyun ifadesidir (mock expression): kişi duyguyu abartarak oynar ve bu açıkça belli olur. Bazen de sorumluluğunu almadan duyguyu göstermenin bir yoludur: Riskli bir maceraya katılmayı kabul ettin ve yaklaştıkça gözün korktu; sahte bir korku yüzü yaparsın. Arkadaşın da çekiniyorsa o da söyleyebilir; anlayışsızsa seninle alay edemez, çünkü “yalnızca oynuyordun”.",
+   "noktalar": [
+    "Mikro ifade: saniyenin kesri kadar; çoğu kişi kaçırır",
+    "Makro ifade: genelde 2-3 saniye",
+    "5-10 saniyelik ifade nadir: ya çok yoğun (sese yansır) ya da sahte",
+    "Sahte (mock) ifade: abartılı, oyun olduğu belli",
+    "Sahte ifade, duyguyu sorumluluk almadan göstermeye yarayabilir"
+   ]
+  },
+  {
+   "baslik": "Yüz dikkat çeker ama bakmayız: sohbette ne zaman yüze bakarız?",
+   "metin": "Yazarlar bir paradoksa dikkat çeker: yüz görme, işitme, koku, tat ve konuşmanın merkezidir; kimliğimizi kısmen yüzümüzle özdeşleştiririz, yüzü güzelleştiren sektörler vardır, biri en kolay yüzünden tanınır, utanç verici bir yüz fotoğrafı mahremiyeti beden fotoğrafından çok daha fazla ihlal eder, tanımadığımız birinin önce yüzünü görmek isteriz ve cinsel ilgi yoksa yüze bedenden çok bakarız. Yine de makro ifadeler bile kaçırılır. Sohbet ederken karşındakinin yüzüne sürekli bakmazsın; muhtemelen ona bakmadan geçen zaman daha fazladır. Sandalyeleri genelde karşı karşıya değil, yan yana ya da açılı yerleştiririz; başımız gövdemizle hizalıyken ikimiz de boşluğa bakarız, yüzü görmek için başımızı çevirmemiz gerekir. Araştırmalara göre konuşan kişi, dinleyenin onaylayıp onaylamadığını, eğlenip eğlenmediğini, kızgın, ilgili ya da sıkılmış olup olmadığını görmek için bakar; karşı tarafın söz almak isteyip istemediğine, bir süredir dinleyici sesi (“hı hı”, “evet”, “öyle mi”) çıkarmadıysa onu kontrol etmeye ve sözü devretmeye bakar. Sözü bırakmak istemiyorsan duraksarken karşındakine bakmamaya dikkat etmelisin. Dinleyen kişi ise konuşan bir kelimeyi vurguladığında ya da cümle sonunda tonlaması yükselip tepki davet ettiğinde bakar. Bazı durumlarda yüze çok daha uzun bakılır: seyirci sahnedeki sanatçıya, sorgulayıcı sorguladığı kişiye, resmi otoritesi olan kişi karşısındakine; tam tersi uçta da, hâlâ flört aşamasındaki sevgililer birbirlerinin yüzüne utanmadan uzun uzun bakar.",
+   "noktalar": [
+    "Paradoks: yüz dikkat çeker, kimlik ve mahremiyetle özdeş; ama ifadeler kaçırılır",
+    "Sohbette çoğu zaman yüze bakılmaz; oturma düzeni açılıdır",
+    "Konuşan: tepkiyi, söz isteğini, sessiz dinleyiciyi kontrol etmek ve sözü devretmek için bakar",
+    "Sözü tutmak isteyen duraksarken bakmaz",
+    "Dinleyen: vurgulu kelimede ve yükselen tonlamada bakar",
+    "Sürekli bakış: seyirci, sorgulayıcı, otorite ve flörtteki sevgililer"
+   ]
+  },
+  {
+   "baslik": "Neden bakmıyoruz? Nezaket, sorumluluk ve çocukluk alışkanlıkları",
+   "metin": "Yüze bakmamanın bir nedeni nezakettir: (en azından ABD ve bazı kültürlerde) dik dik bakmamak öğretilir; karşının vermediği bilgiyi almak kaba ve müdahaleci sayılır, ikimizi de utandırabilir. Yüzü izlemek mahrem bir şeydir; bu hakkı ya karşı taraf sahnedeki biri olarak verir, ya sosyal rolün verir (sorgulayıcı, işveren, jüri üyesi, ebeveyn), ya da açıkça yakınlık arıyorsundur. İkinci neden daha az masumdur: bilmek istememek. Yüzüne bakmazsan bilmezsin ya da bilmiyormuş gibi yapabilirsin; söze dökülmediyse onun duygularıyla ilgilenmek zorunda değilsin. Öfkesini gördüysen ve gördüğünü biliyorsa, sebebin sen olup olmadığını öğrenmen gerekebilir; üzüntü ya da korku görürsen teselli etmen, yardım etmen gerekebilir. Üçüncü neden çocukluktur: bir çocuk, öfkeliyken babasının yüzüne bakmanın tehlikeli olduğunu öğrenebilir. Bu öğrenme o kadar erken olabilir ki yetişkin, bazı duyguları ya da bazı kişilerin bazı duygularını fark etmeden görmekten kaçınır. Yazarlara göre ilerlemek için karşındakinin ne hissettiğini ne zaman bilmek istediğini yeniden sorgulamalı ve farkında olmadan edindiğin alışkanlıklara karşı koymalısın.",
+   "noktalar": [
+    "Nezaket: dik bakmamak, müdahaleci olmamak",
+    "Yüzü izleme hakkı: sahne, sosyal rol ya da açık yakınlık arayışı",
+    "Bilmek istememek: görürsen sorumluluk doğar",
+    "Çocukluk: “öfkeli babanın yüzüne bakma” gibi bilinçsiz kaçınmalar",
+    "Çözüm: ne zaman bilmek istediğini sorgulamak"
+   ]
+  },
+  {
+   "baslik": "İletişim bombardımanı: iki kanal, yedi kaynak",
+   "metin": "Yüz, sohbetteki bilgi kaynaklarından yalnızca biridir ve dikkat için diğerleriyle yarışır. Batılı sanayi toplumlarında sohbette pek dokunma olmaz, kokular da gizlenir; geriye görme ve işitme kalır. İşitsel kanalda en az üç kaynak vardır: kullanılan kelimeler, sesin tınısı ve konuşma hızı, duraklamalar, “ııı/eee” gibi kesintiler. Görsel kanalda en az dört kaynak vardır: yüz, baş eğimleri, genel beden duruşu ve kol, el, bacak, ayakların hareketleri. Hepsi duygu hakkında bir şey söyleyebilir. Kanalların farkları: Gönderen işitsel kanalı tamamen kapatabilir (susar); görsel kanal ise hep açıktır, çünkü bir duruşun, el pozisyonunun, yüz halinin olmak zorundadır. İşitsel mesaj daha kesin ulaşır, dinleyici kulağını çevirmek zorunda değildir; görsel mesaj ise karşı taraf o an bakmıyorsa kaçar. Bu, gönderene bir fırsat verir: sıkıcı bir sohbetten kurtarılmak için konuştuğu kişiye çaktırmadan bir başkasına görsel işaret “sıkıştırabilir”. Ama mesajın karşısındakine ulaşmasını istiyorsa, onun gözü kendisine dönene kadar beklemelidir. Öte yandan alıcı dinliyormuş gibi yapmayı bakıyormuş gibi yapmaktan daha kolay taklit eder: ara sıra baş sallayıp “hı hı” demek yeter. Bakışta ise odak dışı bakış ya da başka birini izleyen göz hareketleri ele verir. Bu yüzden istenmeyen bakanlara karşı istenmeyen dinleyenlere göre daha korunaklıyızdır.",
+   "noktalar": [
+    "İşitsel 3 kaynak: kelimeler, ses tınısı, hız/duraklama/kesintiler",
+    "Görsel 4 kaynak: yüz, baş eğimi, beden duruşu, kol-el-bacak-ayak hareketleri",
+    "Ses kanalı kapatılabilir; görsel kanal hep açık",
+    "Görsel kanalda üçüncü kişiye gizli mesaj “sıkıştırılabilir”",
+    "Dinliyormuş gibi yapmak, bakıyormuş gibi yapmaktan kolay"
+   ]
+  },
+  {
+   "baslik": "Kanalların iş bölümü: söz bilgi için, yüz duygu için",
+   "metin": "Kanallar arasında doğal bir iş bölümü vardır. Çoğu mesaj, özellikle olgusal olanlar, en iyi sözle iletilir: müze nerede, filmde başrolü kim oynadı, aç mısın, yemek ne kadar. Görsel kanala ancak konuşamıyor ya da duyulamıyorsan veya mesaj mekânsal ise (postaneye nasıl gidilir) başvurursun. Ses tonu ve görsel kaynaklar söze nüans, vurgu ve ne kadar ciddiye alınacağına dair talimat ekler. İşaret dili ya da sağırların dili de olgusal mesaj taşıyabilir ama avantaj sözdedir. Duygularda ise avantaj görsel kanaldadır, çünkü hızlı yüz sinyalleri duyguların birincil ifade sistemidir. Kelimeler her zaman hissi anlatamaz ve duygu söz konusu olduğunda yüzler kadar güvenilmez. Biri öfkeli olduğunu söylüyor ve yüzü de gösteriyorsa sorun yok. Söylüyor ama yüzünde iz yoksa şüphelenirsin. Tersine, öfkeli görünüyor ama söz etmiyorsa sözlerden şüphe edersin, öfkeden değil; neden itiraf etmediğini merak edersin. Ses, duruş ve el-kol-bacak hareketleri de duygu taşıyabilir; ama yazarlara göre birinin “üzgün/rahatsız” olduğunu söyleyip bunun öfke mi korku mu iğrenme mi üzüntü mü olduğunu yüz kadar kesin söyleyip söylemedikleri henüz bilinmiyor. Sonuç: Görsel kanalda yüze bedenden daha çok bakılır; ama en çok dikkat sözlere gider, çünkü sözler her zaman ulaşır, yüzü görmek için ise bakmak gerekir. Yine de duygu konusunda yüz sözden daha önemlidir.",
+   "noktalar": [
+    "Olgusal mesaj: söz; mekânsal mesaj: görsel kanal da",
+    "Ses tonu ve görsel kaynak: nüans, vurgu, ciddiyet talimatı",
+    "Duygu: avantaj yüzde; yüz sözden daha güvenilir",
+    "“Öfkeliyim” deyip yüzü göstermiyorsa → şüphe",
+    "Öfkeli görünüp söylemiyorsa → sözden şüphe, öfkeden değil",
+    "Diğer kaynaklar belki yalnızca “rahatsız” der, hangi duygu olduğunu değil"
+   ]
+  },
+  {
+   "baslik": "Yüzü kontrol etmek: niteleme, ayarlama, kesme, bastırma, taklit",
+   "metin": "Yüz ifadesi kontrollü ya da kontrolsüz, istemli ya da istemsiz, doğru ya da sahte olabilir; sorun hangisinin hangisi olduğunu ayırmaktır. Birini korkutan bir şey olduğunda yüzüne gelen korku ifadesi otomatiktir. Ama araya köklü bir alışkanlık ya da anlık bilinçli bir seçim girebilir. Küçük müdahaleler ifadeyi niteler ya da ayarlar; büyük müdahaleler keser ya da tamamen bastırır. Niteleme (qualify): korkuya biraz gülümseme eklemek, “dişini sıkıp katlanıyorum” demek. Ayarlama (modulate): yoğunluğu değiştirmek, güçlü korkuyu hafif endişe gibi göstermek. Kesme (interrupt): ifadenin yalnızca bir izinin görünmesi. Bastırma (inhibit): yüzde hiçbir şey görünmemesi ya da sadece kaskatı bir görünüm. Ayrıca taklit (simulate) vardır: hiç hissetmediği ya da başka bir şey (ör. üzüntü) hissettiği halde korku gibi görünen bir ifade takınmak.",
+   "noktalar": [
+    "İstemsiz ifade otomatik gelir; müdahale alışkanlık ya da seçimle olur",
+    "Niteleme: ifadeye başka bir ifade eklemek (korku + hafif gülümseme)",
+    "Ayarlama: yoğunluğu değiştirmek",
+    "Kesme: yalnızca iz; bastırma: hiçbir şey ya da kaskatı yüz",
+    "Taklit: hissedilmeyen duyguyu göstermek"
+   ]
+  },
+  {
+   "baslik": "Gösterim kuralları (display rules) ve kontrolün nedenleri",
+   "metin": "İfadeler çeşitli nedenlerle kontrol edilir. Kültürel gösterim kuralları (display rules), insanların kamuda yüzlerini nasıl yöneteceğini belirleyen toplumsal geleneklerdir; örneğin ABD'de birçok erkek çocuğu “küçük erkekler ağlamaz, korkmuş görünmez” kuralını öğrenir. Kişisel gösterim kuralları ise bir ailenin kendine özgü kurallarıdır: babaya asla öfkeyle bakmamak, hayal kırıklığında asla üzgün görünmemek gibi. İki tür kural da o kadar erken ve iyi öğrenilir ki kontrol farkında olmadan, otomatik yapılır. Meslek de kontrol gerektirir: oyuncu, hatta satış elemanı inandırıcı taklitler yapabilmelidir; diplomat ise gerçek hissini asla belli etmemelidir. Bir de anlık çıkar vardır: sınavda kopya çeken öğrenci, gözetmen yanından geçerken endişesini gizler. Yani yüz hem doğru hem yanlış duygu mesajları taşır: kontrolsüz, istemsiz, doğru ifadeler ile nitelenmiş, ayarlanmış ya da sahte ifadeler; bastırma yoluyla ihmal yalanları (lies of omission) ve taklit yoluyla eylem yalanları (lies of commission). İlk adım gerçekten hissedilen duyguların yüzde nasıl göründüğünü öğrenmektir (4-9. bölümler); bu bilgi olmadan kontrol ipuçlarını yakalayamazsın. Yazarlara göre ipuçlarının bir kısmı ifadenin şeklinde, bir kısmı zamanlamasında, bir kısmı konuşma akışındaki yerinde, bir kısmı da kişinin yaptığı diğer her şeyle ilişkisindedir.",
+   "noktalar": [
+    "Kültürel gösterim kuralı: ör. “erkekler ağlamaz”",
+    "Kişisel gösterim kuralı: aileye özgü (babaya öfkeyle bakma)",
+    "Meslek: oyuncu/satıcı taklit eder, diplomat hiç göstermez",
+    "Anlık çıkar: kopya çeken öğrenci",
+    "İhmal yalanı = bastırma; eylem yalanı = taklit",
+    "İpuçları: şekil, zamanlama, konuşmadaki yer, diğer davranışlarla uyum"
+   ]
+  }
+ ],
+ "puf": [
+  "Duyguyu anlamak için kişinin yüz hatlarına (ince dudak, kalın kaş) değil, o an değişen hareketlere bak.",
+  "Birinin “hep öfkeli” göründüğünü düşünüyorsan sıkılmış çene, gergin alt kapak ya da bastırılmış dudak gibi bir izin uzun süre kalıp kalmadığına bak; bu bir ruh hali işareti olabilir.",
+  "Karşındaki kaşlarını kaldırıp yüzünün geri kalanını sabit tutuyorsa bunu “şaşırdı” değil, “soru soruyor/şüpheleniyor” diye oku.",
+  "Hızlı bir burun kırıştırmayı hemen sana duyulan iğrenme sanma; çoğu zaman anlattığı bir şeye dair duygu amblemidir.",
+  "Çok uzun ve abartılı tutulan bir ifade büyük olasılıkla oyundur (mock); gerçek ifadeler genelde birkaç saniye sürer.",
+  "Sözü elinde tutmak istiyorsan duraksadığında karşındakine bakma; bakış sözü devretme işareti olarak okunur.",
+  "Dinleyiciyken vurgulanan kelimede ve cümle sonundaki yükselen tonda konuşana bak; tepki beklenen anlar bunlardır.",
+  "Birinin duygusunu bilmekten kaçınıyorsan bunu fark et; kitaba göre bakmamak çoğu zaman sorumluluk almamanın yoludur.",
+  "Sözle yüz çeliştiğinde duygu konusunda yüze daha fazla ağırlık ver: öfkeli görünüp “bir şeyim yok” diyen biri muhtemelen öfkelidir.",
+  "Bir grupta konuşurken kurtarılmak istiyorsan görsel bir işaret işe yarar; ama karşındakinin de aynı şeyi yapabileceğini unutma.",
+  "Biri seni dinliyormuş gibi yapıyorsa baş sallaması seni yanıltmasın; odak dışı bakışa ve başka yere kayan gözlere dikkat et.",
+  "Gülümsemeyle “nitelenmiş” bir korku ya da endişe yüzü gördüğünde gülümsemeyi değil, altındaki duyguyu dikkate al.",
+  "Kendi ailende hangi duyguları göstermenin yasak olduğunu düşün; o kişisel gösterim kuralları bugün otomatik olarak yüzünü yönetiyor olabilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir toplantıda ekip arkadaşın “Harika fikir, bayıldım” diyor ama yüzünde hiçbir canlılık yok, ifadesi kaskatı.",
+   "soru": "Kitabın sözle yüz uyumu hakkındaki görüşüne göre ne düşünmek en mantıklı?",
+   "secenekler": [
+    "Fikirden kesinlikle nefret ettiğini ve bunu herkesten ustaca gizlediğini varsaymak",
+    "Sözlerinden şüphe etmek; duygu söylenip yüzde görünmüyorsa güven azalır",
+    "Yüz ifadesinin sadece kişiliğini yansıttığını düşünüp önemsememek",
+    "Sözlerini olduğu gibi kabul etmek; duyguda sözler yüzden güvenilirdir"
+   ],
+   "aciklama": "Kitaba göre biri bir duyguyu söyleyip yüzünde hiç iz yoksa şüphelenilir. Ama bu, hangi duyguyu sakladığını kesin bildiğimiz anlamına gelmez."
+  },
+  {
+   "durum": "Kafede bir arkadaşın dün yaşadığı trafik kazasını anlatırken bir an dudaklarını yana doğru gerip hemen bırakıyor, sonra gülümseyerek devam ediyor.",
+   "soru": "Bu kısa hareket büyük olasılıkla ne anlama gelir?",
+   "secenekler": [
+    "Şu anda sana karşı derin bir korku hissettiğinin açık işareti",
+    "Konuşma sırasında dudak ısırma gibi anlamsız bir hareket",
+    "Kazada yaşadığı korkudan söz eden bir duygu amblemi",
+    "Hikâyesinin tamamen uydurma olduğunu gösteren bir sızıntı"
+   ],
+   "aciklama": "Duygu amblemleri, kişinin o an hissetmediği bir duygudan söz ederken kısa ve parçalı biçimde yapılır."
+  },
+  {
+   "durum": "Bir arkadaşınla gece yürüyüşüne çıktınız; ıssız bir sokağa girerken o abartılı, uzun bir “korkmuş” yüz yapıyor ve gülüyor.",
+   "soru": "Kitaba göre bu tür bir ifade ne işe yarayabilir?",
+   "secenekler": [
+    "Çekincesini sorumluluk almadan gösterip sana da söz hakkı bırakmak",
+    "Sana duyduğu öfkeyi abartılı bir korku maskesiyle gizlemek",
+    "Gerçekte hiçbir şey hissetmediğini herkese kesin olarak ispat etmek",
+    "Seni korkutmak için bilinçli bir manipülasyon yapmak"
+   ],
+   "aciklama": "Sahte (mock) ifade, duyguyu sorumluluk almadan göstermenin yoludur: sen de çekiniyorsan söyleyebilirsin, anlayışsızsan alay edemezsin çünkü “oynuyordu”."
+  },
+  {
+   "durum": "Bir iş görüşmesinde aday her sorudan sonra kaşlarını aşağı indirip dudaklarını hafifçe bastırıyor; gün boyu farklı görüşmecilerle aynı ifadeyi sürdürmüş.",
+   "soru": "Kitabın duygu-ruh hali ayrımına göre bu ne olabilir?",
+   "secenekler": [
+    "Kişinin kalıcı yüz yapısından kaynaklanan durağan sinyal",
+    "Konuşmayı vurgulayan bir noktalayıcı hareket",
+    "Tek bir soruya verilen ani bir duygu tepkisi",
+    "Gün boyu süren bir ruh halinin yüzdeki izi"
+   ],
+   "aciklama": "Bir duygunun izi (çatılmış kaş, bastırılmış dudak) uzun süre tutuluyorsa bu çoğu zaman ruh halinin işaretidir."
+  },
+  {
+   "durum": "Sohbet ederken karşındaki, sen duraksadığında gözlerini kaçırıp boşluğa bakıyor, cümlesini bitirince sana dönüyor.",
+   "soru": "Kitaba göre bu bakış düzeni neyle ilgilidir?",
+   "secenekler": [
+    "Sözü elinde tutma isteği; duraksamada bakmak sözü devreder",
+    "Seni dinlemediğini ve aslında sıkıldığını gösteren bir amblem",
+    "Yalan söylediğini gösteren kesin bir göz işareti",
+    "Sana karşı derin bir korku ve kaçınma duygusu"
+   ],
+   "aciklama": "Sözü bırakmak istemeyen kişi duraksarken karşısındakine bakmamaya dikkat eder; bakış, sözü devretme fırsatı olarak işlev görür."
+  },
+  {
+   "durum": "Arkadaşın üzgün görünüyor ama bir şey söylemiyor. Sen fark etmemiş gibi davranıp konuyu değiştirme eğilimindesin.",
+   "soru": "Kitap bu eğilimi nasıl açıklar?",
+   "secenekler": [
+    "Arkadaşının yüzüne bakmanın her koşulda kesin bir saygısızlık olması",
+    "Üzüntünün sadece seste fark edilebilmesi",
+    "Görürsen teselli etme yükü doğacağı için bilmemeyi seçmek",
+    "Üzüntünün yüzde hiç görülemeyen bir duygu olması"
+   ],
+   "aciklama": "Yazarlara göre yüze bakmamak çoğu zaman karşının duygusuyla ilgilenme yükünü almamanın bir yoludur."
+  },
+  {
+   "durum": "Çocukken öfkeli babasının yüzüne bakmaktan korkan bir arkadaşın, yetişkinlikte iş yerinde öfkelenen müdürünü hiç fark etmiyor.",
+   "soru": "Kitaba göre bunun olası nedeni nedir?",
+   "secenekler": [
+    "Müdürünün yüz hatlarının öfkeyi gizleyen durağan sinyaller taşıması",
+    "Öfkenin yetişkinlerde yüzde görülmemesi",
+    "Öfkenin yalnızca kalıcı kırışıklıklarla anlaşılabilmesi",
+    "Erken öğrenilmiş, farkında olunmayan bir kaçınma alışkanlığı"
+   ],
+   "aciklama": "Yazarlar, çocuklukta belli kişilerin ya da belli ifadelerin yüzüne bakmamanın öğrenilebileceğini ve yetişkinlikte fark edilmeden sürebileceğini söyler."
+  },
+  {
+   "durum": "Bir yaşlı akrabanın yüzü derin kırışıklarla dolu ve sen onun her zaman “üzgün” olduğunu düşünüyorsun.",
+   "soru": "Kitaba göre bu yargıdaki hata nedir?",
+   "secenekler": [
+    "Duyguyu hızlı sinyallerden okumaya çalışmak",
+    "Duyguyu yavaş sinyallerden okumaya çalışmak",
+    "Yaşlıların duygularını hiç göstermediğini varsaymak",
+    "Duyguyu sesten değil yüzden okumak"
+   ],
+   "aciklama": "Kalıcı kırışıklıklar yavaş sinyaldir; duygu mesajı yalnızca hızlı sinyallerle iletilir. Durağan ve yavaş sinyaller en fazla yorumu etkileyebilir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Trafik levhası benzetmesinde, yüzde duygu bilgisini almak için hangi sinyale odaklanılmalıdır?",
+   "secenekler": [
+    "Kemik yapısına ve genel yüz şekline",
+    "Kalıcı kırışıklıklara",
+    "Ten rengine ve cilt dokusuna",
+    "Geçici, hızlı kas hareketlerine"
+   ],
+   "aciklama": "Kamp yeri için mavi/yeşil levhaya bakıldığı gibi, duygu için de hızlı sinyaller izlenmelidir."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi yavaş (slow) sinyaldir?",
+   "secenekler": [
+    "Kemik yapısı",
+    "Kalıcı kırışıklıklar",
+    "Gözlerin anlık açılması",
+    "Kaşların kalkması"
+   ],
+   "aciklama": "Yavaş sinyaller zamanla gelişen değişikliklerdir: kalıcı kırışıklık, kas tonusu, cilt dokusu ve rengi."
+  },
+  {
+   "soru": "Hızlı sinyaller kitapta nasıl gizlenebilir diye anlatılır?",
+   "secenekler": [
+    "Bastırarak, maskeleyerek ya da yüzü saklayarak",
+    "Ten rengini güneşle koyulaştırarak",
+    "Saç modelini, kâkülü ve makyajı tamamen değiştirerek",
+    "Yalnızca estetik cerrahi yoluyla"
+   ],
+   "aciklama": "Hızlı sinyaller bastırma, maskeleme ya da sakal/güneş gözlüğüyle yüzü saklama yoluyla gizlenir."
+  },
+  {
+   "soru": "Kitaba göre durağan ve yavaş sinyallerin duygu mesajıyla ilişkisi nedir?",
+   "secenekler": [
+    "Duygu yorumuyla hiçbir ilgileri yoktur",
+    "Yalnızca mutluluk ve üzüntüyü iletirler",
+    "Duyguyu iletmezler ama yorumu etkileyebilirler",
+    "Duyguyu hızlı sinyallerden çok daha net iletirler"
+   ],
+   "aciklama": "Yüzün yaşlı ya da genç olması kişinin ne hissettiğini söylemez; ama neden öyle hissettiğine dair izlenimi etkileyebilir."
+  },
+  {
+   "soru": "Bütün gün süren öfkeye kitap ne ad verir?",
+   "secenekler": [
+    "Konuşma noktalayıcısı",
+    "Ruh hali (mood)",
+    "Duygu amblemi",
+    "Mikro ifade"
+   ],
+   "aciklama": "Birkaç dakika ya da bir saat süren öfke duygu, gün boyu süren ya da sık tekrarlayan öfke ruh halidir."
+  },
+  {
+   "soru": "Kitaba göre kaygı (anxiety) ruh hali yüzde hangi duygunun belirtileriyle görünür?",
+   "secenekler": [
+    "Korku",
+    "Mutluluk",
+    "Üzüntü",
+    "Öfke"
+   ],
+   "aciklama": "Depresyonda üzüntü, korku ya da karışımları; kaygıda korku; öforide mutluluk ve heyecan görülür."
+  },
+  {
+   "soru": "Amblemi diğer yüz hareketlerinden ayıran özellik nedir?",
+   "secenekler": [
+    "Kişinin gerçek duygusunu istemeden ele vermesi",
+    "Yalnızca güçlü duygular sırasında ortaya çıkması",
+    "Saniyenin kesri kadar kısa sürüp çoğu kişice fark edilmemesi",
+    "Anlamının bir kelime gibi belirli ve herkesçe bilinmesi"
+   ],
+   "aciklama": "Amblem, bir kelimenin sözsüz karşılığıdır; hareket belirlidir, anlamını kültürdeki herkes bilir."
+  },
+  {
+   "soru": "Kaşları kaldırıp tutmak ama göz kapakları ve alt yüzü oynatmamak hangi mesajı verir?",
+   "secenekler": [
+    "Korku",
+    "Selamlaşma",
+    "Soru sorma",
+    "Tam şaşkınlık"
+   ],
+   "aciklama": "Bu kaş hareketi şaşkınlığın parçasıdır; göz ve alt yüz katılmadığında soru sorma amblemidir."
+  },
+  {
+   "soru": "İğrenme duygu ambleminin gerçek iğrenme ifadesinden farkı nedir?",
+   "secenekler": [
+    "Yalnızca gözlerde görülmesi",
+    "Yüzün tamamını kapsaması ve birkaç saniye boyunca tutulması",
+    "Tek başına, az dudak kalkmasıyla ve çok kısa yapılması",
+    "Her zaman sesli bir tepkiyle birlikte gelmesi"
+   ],
+   "aciklama": "Amblem olarak burun kırıştırma tek başına, üst dudak pek kalkmadan ve hızla yanıp sönerek yapılır."
+  },
+  {
+   "soru": "Kitap, aşağıdaki yüz hareketlerinden hangisini konu dışı bırakır?",
+   "secenekler": [
+    "Konuşma noktalayıcıları",
+    "Mikro ifadeler",
+    "Duygu amblemleri",
+    "Dudak ısırma"
+   ],
+   "aciklama": "Yüz buruşturma, pantomim, konuşma hareketleri, dudak ısırma ve silme duygu ifadeleriyle ilgisiz olduğu için ele alınmaz."
+  },
+  {
+   "soru": "Yazarlar yüzden kişilik ve zekâ okunmasını neden tartışmaz?",
+   "secenekler": [
+    "Bu konular yalnızca hukukçuları ve psikologları ilgilendirdiği için",
+    "Bu yargıların doğruluğu ve dayanağı bilinmediği için",
+    "Bu bilgiler yalnızca hızlı sinyallerde olduğu için",
+    "Bu yargılar her zaman doğru olduğu için"
+   ],
+   "aciklama": "İnsanların bu konularda hemfikir olup olmadığı, haklı olup olmadıkları ve hangi sinyale dayandıkları bilinmiyor."
+  },
+  {
+   "soru": "Mikro ifade nedir?",
+   "secenekler": [
+    "Saniyenin kesri kadar süren çok hızlı ifade",
+    "Bilerek abartılan oyun ifadesi",
+    "Gün boyu süren hafif ifade izi",
+    "Yalnızca tek bir yüz bölgesinde görülen kısmi ifade"
+   ],
+   "aciklama": "Mikro ifadeler saniyenin bir kesri kadar sürer; çoğu insan onları görmez ya da önemini anlamaz."
+  },
+  {
+   "soru": "Kitaba göre 5-10 saniye süren bir yüz ifadesi büyük olasılıkla nedir?",
+   "secenekler": [
+    "Her zaman bastırılmaya çalışılan bir duygunun sızıntısı",
+    "Konuşmayı vurgulayan bir noktalayıcı",
+    "Kişinin kalıcı yüz yapısının bir özelliği",
+    "Ya çok yoğun bir duygu ya da sahte (mock) bir ifade"
+   ],
+   "aciklama": "Uzun ifadeler nadirdir: ya yoğun duygudur ve sese de yansır ya da kişi duyguyu oynuyordur."
+  },
+  {
+   "soru": "Kitaba göre insanlar sohbet ederken oturma düzenini genellikle nasıl kurar?",
+   "secenekler": [
+    "Tam karşı karşıya, göz hizasında",
+    "Sırt sırta, yüzleri görmeden",
+    "Yan yana ya da birbirine açılı",
+    "Masanın iki ucunda, uzak mesafede"
+   ],
+   "aciklama": "Yazarlara göre genellikle karşı karşıya değil, yan yana ya da açılı otururuz; yüzü görmek için başı çevirmek gerekir."
+  },
+  {
+   "soru": "Konuşan kişi sözü elinde tutmak istiyorsa neye dikkat etmelidir?",
+   "secenekler": [
+    "Konuşurken yüzünü tamamen sabit tutmaya",
+    "Duraksarken karşısındakine bakmamaya",
+    "Her cümle sonunda göz teması kurmaya",
+    "Dinleyiciden sürekli onay sesi istemeye"
+   ],
+   "aciklama": "Duraksama anında bakmak, karşı tarafa söz alma fırsatı verme işaretidir."
+  },
+  {
+   "soru": "İşitsel kanalın gönderen açısından avantajı nedir?",
+   "secenekler": [
+    "Gönderen susarak kanalı tamamen kapatabilir",
+    "Gönderen duygusunu sözle daha güvenilir iletir",
+    "Gönderen hiçbir zaman yanlış anlaşılmaz",
+    "Gönderen mesajını yalnızca bir kişiye ulaştırabilir"
+   ],
+   "aciklama": "Ses kanalı kapatılabilir; görsel kanal ise her zaman açıktır, çünkü bir duruş ve yüz hali hep vardır."
+  },
+  {
+   "soru": "Görsel kanalın hangi özelliği sıkıcı bir sohbetten “kurtarılma” işaretine izin verir?",
+   "secenekler": [
+    "Mesajın yalnızca bakan kişiye ulaşması",
+    "Mesajın her zaman yanlış anlaşılması",
+    "Mesajın odadaki herkese aynı anda ulaşması",
+    "Mesajın sesten daha yüksek olması"
+   ],
+   "aciklama": "Görsel mesaj, o an bakmayan kişiye ulaşmaz; bu yüzden konuşulan kişiye çaktırmadan üçüncü birine işaret gönderilebilir."
+  },
+  {
+   "soru": "Kitaba göre dinliyormuş gibi yapmak neden bakıyormuş gibi yapmaktan kolaydır?",
+   "secenekler": [
+    "İnsanlar karşısındakinin sesini yüzünden çok daha dikkatli izler",
+    "Ara sıra baş sallamak her zaman gerçek ve dikkatli ilgiyi gösterir",
+    "Gözler, konuşurken hiçbir zaman başka bir şeyi takip etmez",
+    "Dinlemeyi ele veren görünür işaret yok, bakışı ise göz ele verir"
+   ],
+   "aciklama": "Bakışta odak dışı bakış ya da başka birini izleyen göz hareketleri ele verir; dinlemede böyle bir işaret yoktur."
+  },
+  {
+   "soru": "Biri öfkeli görünüyor ama öfkesinden hiç söz etmiyorsa, kitaba göre insanlar neden şüphe eder?",
+   "secenekler": [
+    "Kendi algılarından",
+    "Ses tonundan",
+    "Sözlerden",
+    "Öfkeden"
+   ],
+   "aciklama": "Öfkeli görünüp söylemeyen birinde sözlerden şüphe edilir, öfkeden değil; neden itiraf etmediği merak edilir."
+  },
+  {
+   "soru": "Korku ifadesine biraz gülümseme eklemek hangi kontrol türüdür?",
+   "secenekler": [
+    "Taklit (simulate)",
+    "Niteleme (qualify)",
+    "Bastırma (inhibit)",
+    "Ayarlama (modulate)"
+   ],
+   "aciklama": "Niteleme, ifadeye bir yorum ekler: “dişimi sıkıp katlanıyorum”."
+  },
+  {
+   "soru": "Güçlü bir korkuyu sadece hafif endişe gibi göstermek hangi kontrol türüdür?",
+   "secenekler": [
+    "Niteleme",
+    "Kesme",
+    "Ayarlama",
+    "Taklit etme"
+   ],
+   "aciklama": "Ayarlama, ifadenin görünen yoğunluğunu değiştirmektir."
+  },
+  {
+   "soru": "“Küçük erkekler ağlamaz, korkmuş görünmez” kuralı neye örnektir?",
+   "secenekler": [
+    "Mesleki taklit zorunluluğu",
+    "Kişisel gösterim kuralı",
+    "Duygu amblemi",
+    "Kültürel gösterim kuralı"
+   ],
+   "aciklama": "Bir kültürde çoğu insanın paylaştığı, yüzün kamuda nasıl yönetileceğine dair kurallar kültürel gösterim kurallarıdır."
+  },
+  {
+   "soru": "Bastırma yoluyla yapılan yalana kitap ne ad verir?",
+   "secenekler": [
+    "Eylem yalanı (lie of commission)",
+    "İhmal yalanı (lie of omission)",
+    "Nitelenmiş ifade",
+    "Sahte amblem"
+   ],
+   "aciklama": "Bastırma ile duygu hiç gösterilmez: ihmal yalanı. Taklit ile hissedilmeyen duygu gösterilir: eylem yalanı."
+  },
+  {
+   "soru": "Yazarlara göre kontrollü ifadeleri yakalamanın ilk adımı nedir?",
+   "secenekler": [
+    "Hissedilen duyguların gerçek görünümünü öğrenmek",
+    "Kişinin beden duruşunu ayrıntılı incelemek",
+    "Yalnızca saniyelik mikro ifadelere odaklanmak",
+    "Ses tonundaki ince değişiklikleri tek tek ezberlemek"
+   ],
+   "aciklama": "Hissedilen duyguların görünüşünü bilmeden kontrol ipuçları fark edilemez; bu yüzden 4-9. bölümler önce gelir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Üç sinyal türü",
+   "arka": "Durağan (ten rengi, kemik), yavaş (kalıcı kırışıklık, kas tonusu), hızlı (kas hareketi)"
+  },
+  {
+   "on": "Duygu hangi sinyalde?",
+   "arka": "Yalnızca hızlı sinyallerde; durağan/yavaş sinyaller sadece yorumu etkiler"
+  },
+  {
+   "on": "Trafik levhası benzetmesi",
+   "arka": "Şekil/renk/yazı → kural/uyarı/bilgi; doğru mesaj için doğru sinyale bak"
+  },
+  {
+   "on": "Duygu vs ruh hali",
+   "arka": "Fark süre: dakikalar/saat = duygu; gün boyu ya da sık tekrar = ruh hali"
+  },
+  {
+   "on": "Ruh halinde öfke izi",
+   "arka": "Sıkılmış çene, gergin alt kapak, bastırılmış dudaklar, aşağı-birleşik kaşlar"
+  },
+  {
+   "on": "Depresyon / kaygı / öfori",
+   "arka": "Üzüntü-korku / korku / mutluluk-heyecan"
+  },
+  {
+   "on": "Amblem",
+   "arka": "Bir kelimenin sözsüz karşılığı; ör. onay ya da flört için göz kırpma"
+  },
+  {
+   "on": "Soru sorma amblemi",
+   "arka": "Kaşlar kalkık ve tutulur, yüzün geri kalanı boş"
+  },
+  {
+   "on": "Duygu amblemi",
+   "arka": "Duygudan söz edilir ama hissedilmez; kısa, parçalı ifade"
+  },
+  {
+   "on": "İğrenme amblemi",
+   "arka": "Tek başına, hızlı burun kırıştırma; “iğrenç (şu an hissetmiyorum)”"
+  },
+  {
+   "on": "Konuşma noktalayıcısı",
+   "arka": "Bir kelimeyi yüz hareketiyle vurgulamak — el jestinin yüzdeki karşılığı"
+  },
+  {
+   "on": "Mikro ifade",
+   "arka": "Saniyenin kesri kadar süren ifade; saklanan duyguyu ele verebilir (11. bölüm)"
+  },
+  {
+   "on": "Sahte (mock) ifade",
+   "arka": "Uzun ve abartılı tutulan oyun ifadesi; sorumluluk almadan duygu göstermeye yarar"
+  },
+  {
+   "on": "Konuşan neden bakar?",
+   "arka": "Onay/tepkiyi görmek, söz isteğini anlamak, sessiz dinleyiciyi kontrol, sözü devretmek"
+  },
+  {
+   "on": "Dinleyen ne zaman bakar?",
+   "arka": "Vurgulu kelimede ve yükselen tonlamayla biten cümlede"
+  },
+  {
+   "on": "Sürekli yüze bakılan durumlar",
+   "arka": "Seyirci-sanatçı, sorgulayıcı, otorite ilişkisi, flört eden sevgililer"
+  },
+  {
+   "on": "Yüze bakmamanın 3 nedeni",
+   "arka": "Nezaket, sorumluluk almamak, çocuklukta öğrenilen kaçınma"
+  },
+  {
+   "on": "İletişimin 7 kaynağı",
+   "arka": "Ses: kelime, ses tınısı, hız/duraklama. Görsel: yüz, baş eğimi, duruş, uzuv hareketleri"
+  },
+  {
+   "on": "Ses kanalı vs görsel kanal",
+   "arka": "Ses kapatılabilir ve kesin ulaşır; görsel hep açık ama bakılmazsa kaçar"
+  },
+  {
+   "on": "Söz mü yüz mü?",
+   "arka": "Olgusal bilgi için söz; duygu için yüz daha güvenilir"
+  },
+  {
+   "on": "Kontrol türleri",
+   "arka": "Niteleme, ayarlama, kesme, bastırma; ayrıca taklit"
+  },
+  {
+   "on": "Kültürel gösterim kuralı",
+   "arka": "Toplumun yüz yönetimi kuralı; ör. “erkekler ağlamaz”"
+  },
+  {
+   "on": "Kişisel gösterim kuralı",
+   "arka": "Aileye özgü kural; ör. babaya asla öfkeyle bakmamak"
+  },
+  {
+   "on": "İhmal vs eylem yalanı",
+   "arka": "İhmal: bastırma; eylem: taklit"
+  },
+  {
+   "on": "Kontrol ipuçlarının 4 yeri",
+   "arka": "Şekil, zamanlama, konuşma akışındaki yer, diğer davranışlarla ilişki"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu yüzde yalnızca bir bölge nötr yüzden farklıdır ve birkaç saniye böyle tutulmaktadır. Kitaba göre bu ne tür bir mesajdır?",
+   "secenekler": [
+    "Gün boyu süren bir ruh hali",
+    "Bastırılmaya çalışılan bir korku sızıntısı",
+    "Tam bir şaşkınlık duygusu",
+    "Şüphe ya da soru bildiren bir amblem"
+   ],
+   "aciklama": "Kalkık kaş tek başına birkaç saniye tutulursa şüphe/soru amblemidir (Şekil 5B). Göz ve alt yüz katılmadığı için duygu ifadesi değildir."
+  },
+  {
+   "soru": "Bu ifade bir arkadaşın geçen hafta yaşadığı bir olayı anlatırken yüzünde kısa süre beliriyor. Kitaba göre en olası yorum hangisi?",
+   "secenekler": [
+    "Anlattığı olaydan dolayı şu an iğrendiği",
+    "Yüz yapısından kaynaklanan durağan bir sinyal",
+    "O zamanki şaşkınlığından söz eden bir amblem",
+    "Şu anda sana karşı derin bir korku hissettiği"
+   ],
+   "aciklama": "Yalnızca düşmüş çene ağzı açık kalmışlığı (dumbfounded) anlatır; kişi bunu o an hissetmeden, başka bir zamanki şaşkınlığından söz etmek için de yapabilir (Şekil 8B)."
+  },
+  {
+   "soru": "Bu ifade bir kaza hikâyesi anlatılırken bir an yüzde görünüp kayboluyor. Kitabın bu bölümdeki kavramlarına göre bu hangisi olabilir?",
+   "secenekler": [
+    "Konuşmayı vurgulayan şaşkınlık noktalayıcısı",
+    "Geçmişteki korkudan söz eden duygu amblemi",
+    "Gün boyu süren öfkeli ruh hali",
+    "Kişinin kalıcı yüz yapısı"
+   ],
+   "aciklama": "Gerilmiş korku ağzı tek başına hızla görünüp kaybolursa, kazayı anlatan kişinin o zamanki korkusundan ya da acısından söz ettiği bir amblem olabilir (Şekil 17)."
+  },
+  {
+   "soru": "Bu ifade, bir arkadaşın yemek hakkında şaka yaparken yüzünde uzun uzun, abartılı biçimde tutuluyor. Kitaba göre bu nedir?",
+   "secenekler": [
+    "Sahte (mock) iğrenme, yani bir oyun",
+    "Soru sorma amblemi",
+    "Konuşma noktalayıcısı",
+    "Bastırılmış bir mikro ifade sızıntısı"
+   ],
+   "aciklama": "Tam iğrenme ifadesinin olağandışı uzun tutulması, duyguyu oynamak anlamına gelen sahte (mock) ifadedir."
+  }
+ ]
+}

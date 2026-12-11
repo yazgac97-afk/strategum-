@@ -1,0 +1,514 @@
+{
+ "id": "dk48",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "The Engine of Capitalism: Optimists and Entrepreneurs",
+ "alt": "Optimism is both a blessing and a risk",
+ "ozet": "The first half of Chapter 24 argues that the optimistic bias may be the most significant of the cognitive biases. It covers the advantages optimists enjoy, how entrepreneurs overestimate their chances of success, Åstebro’s study of inventors, the hubris hypothesis in mergers, overly optimistic CEOs and the story of the couple who owned a motel.",
+ "dersler": [
+  {
+   "baslik": "The optimistic bias: the most important bias?",
+   "metin": "The planning fallacy is only one of the manifestations of a pervasive optimistic bias. Most of us see the world as more benign than it really is, our own attributes as more favorable than they truly are, and the goals we adopt as more achievable than they are likely to be. We also exaggerate our ability to forecast the future, which feeds optimistic overconfidence. According to Kahneman, in terms of its consequences for decisions, the optimistic bias may well be the most significant of the cognitive biases. Because the optimistic bias can be both a blessing and a risk, if your temperament is optimistic you should be both happy and wary.",
+   "noktalar": [
+    "We see the world, ourselves and our goals as better than they are",
+    "We exaggerate our ability to forecast → optimistic overconfidence",
+    "Perhaps the most important bias in terms of decisions",
+    "If you are an optimist, be both happy and careful"
+   ]
+  },
+  {
+   "baslik": "The advantages of optimists",
+   "metin": "Optimism is normal, but some fortunate people are more optimistic than others. An optimistic attitude is largely inherited, and it is part of a general disposition for well-being, which may also include a tendency to see the bright side of everything. Kahneman suggests that if you were allowed one wish for your child, you should seriously consider wishing for optimism. Optimists are normally cheerful and happy, and therefore popular; they are resilient in adapting to failures and hardships, their chances of clinical depression are reduced, their immune systems are stronger, they take better care of their health, they feel healthier, and they are in fact likely to live longer. A study of people who exaggerated their expected life span beyond actuarial predictions showed that they worked longer hours, were more optimistic about their future income, were more likely to remarry after divorce (the classic “triumph of hope over experience”), and were more prone to bet on individual stocks. But the blessings of optimism are offered only to people who are mildly biased and who are able to “accentuate the positive” without losing touch with reality.",
+   "noktalar": [
+    "Optimism is largely inherited",
+    "Happy, popular, resilient, less depression, a stronger immune system",
+    "Those who overestimate their life span: work longer, remarry, bet on stocks",
+    "“The triumph of hope over experience”",
+    "The blessings go only to those who are mildly biased and stay realistic"
+   ]
+  },
+  {
+   "baslik": "Optimists are the ones who shape our lives",
+   "metin": "Optimistic individuals play a disproportionate role in shaping our lives. Their decisions make a difference: they are the inventors, the entrepreneurs, the political and military leaders, not average people. They got where they are by seeking challenges and taking risks. They are talented and they have been lucky, almost certainly luckier than they acknowledge. They are probably optimistic by temperament; a survey of founders of small businesses concluded that entrepreneurs are more sanguine than midlevel managers about life in general. Their experiences of success have confirmed their faith in their judgment and in their ability to control events, and their self-confidence is reinforced by the admiration of others. This line of reasoning leads to a hypothesis: the people who have the greatest influence on the lives of others are likely to be optimistic and overconfident, and to take more risks than they realize.",
+   "noktalar": [
+    "Inventors, entrepreneurs, leaders: mostly optimists",
+    "Talented, and luckier than they acknowledge",
+    "Entrepreneurs are more optimistic than midlevel managers",
+    "Success and admiration reinforce self-confidence",
+    "Hypothesis: the most influential people take too many risks without realizing it"
+   ]
+  },
+  {
+   "baslik": "Risk takers underestimate the odds, but optimism also has its uses",
+   "metin": "The evidence suggests that when individuals or institutions voluntarily take on significant risks, the optimistic bias plays a role, and sometimes the dominant role. Risk takers often underestimate the odds they face and do not invest sufficient effort to find out what the odds are. Because they misread the risks, optimistic entrepreneurs often believe they are prudent, even when they are not. Their confidence in their future success sustains a positive mood that helps them obtain resources from others, raise the morale of their employees and enhance their prospects of prevailing. According to Kahneman, when action is needed, optimism, even of the mildly delusional variety, may be a good thing.",
+   "noktalar": [
+    "In voluntary large risks, optimism can play the dominant role",
+    "Risk takers make little effort to learn the odds",
+    "The optimistic entrepreneur thinks he is prudent",
+    "Confidence brings resources, morale and a better chance of winning",
+    "When action is needed, even mildly delusional optimism can help"
+   ]
+  },
+  {
+   "baslik": "Entrepreneurial delusions: 35% reality, 60% and 81% perception",
+   "metin": "In the United States, the chance that a small business will survive for five years is about 35%. But the people who open such businesses do not believe that the statistics apply to them. According to one survey, American entrepreneurs tend to believe they are in a promising line of business: their average estimate of the chances of success for “any business like yours” was 60%, almost double the true value. The bias was even more glaring when they assessed the odds of their own venture: fully 81% of the entrepreneurs put their personal chances of success at 7 out of 10 or higher, and 33% said their chance of failing was zero. The direction of the bias is not surprising: you would not expect someone who has just opened an Italian restaurant to underestimate its prospects or to have a poor view of her own ability as a restaurateur. But you should wonder: would she still have invested her money and time if she had made a reasonable effort to learn the odds, or, having learned them (60% of new restaurants are out of business after three years), had paid attention to them? Adopting the outside view probably never occurred to her.",
+   "noktalar": [
+    "A small business’s chance of surviving 5 years: ~35%",
+    "The estimate for “any business like yours”: 60%",
+    "81% of entrepreneurs put their own chances at ≥ 7/10",
+    "33% consider their chance of failure to be zero",
+    "60% of new restaurants close within three years"
+   ]
+  },
+  {
+   "baslik": "Åstebro’s inventors: persisting despite bad news",
+   "metin": "One of the benefits of an optimistic temperament is that it encourages persistence in the face of obstacles; but persistence can be costly. Thomas Åstebro’s impressive studies show what happens when optimists receive bad news. His data came from a Canadian organization, the Inventor’s Assistance Program, which for a small fee provides inventors with an objective assessment of the commercial prospects of their idea. The evaluations rely on careful ratings of each invention on 37 criteria, including the need for the product, the cost of production and the estimated trend of demand. The analysts summarize the ratings with a letter grade; D and E predict failure, a prediction made for more than 70% of the inventions they review. The forecasts of failure are remarkably accurate: of the 411 projects given the lowest grades, only 5 reached commercialization, and none was successful. The discouraging news led about half of the inventors to quit after receiving a grade that unequivocally predicted failure. But 47% continued developing their projects even after being told they were hopeless, and on average these persistent (or obstinate) individuals doubled their initial losses before giving up. Persistence after discouraging advice was more common among inventors who scored high on a measure of optimism; inventors in general scored higher on this measure than the general population.",
+   "noktalar": [
+    "The Inventor’s Assistance Program: 37 criteria, a letter grade",
+    "A D/E grade is given to more than 70% of inventions",
+    "Of 411 lowest-graded projects, 5 were commercialized and none succeeded",
+    "47% continued anyway and doubled their losses",
+    "Persistence was more common among those with high optimism scores"
+   ]
+  },
+  {
+   "baslik": "The cost of optimism: the returns on invention and self-employment",
+   "metin": "Overall, the return on private invention was small; according to the study, “lower than the return on private equity and on high-risk securities.” More generally, the financial benefits of self-employment are mediocre: people with the same qualifications achieve higher average returns by selling their skills to employers than by setting up their own businesses. According to Kahneman, the evidence shows that optimism is widespread, stubborn and costly. Psychologists have also confirmed that most people genuinely believe they are superior to most others on most desirable traits; in the laboratory they are even willing to bet small amounts of money on these beliefs. In the marketplace, however, beliefs in one’s superiority have significant consequences.",
+   "noktalar": [
+    "The return on private invention is lower than on private equity and high-risk securities",
+    "A person with the same qualifications earns more as an employee",
+    "Optimism is widespread, stubborn and costly",
+    "Most people believe they are superior on most good traits"
+   ]
+  },
+  {
+   "baslik": "Mergers and the hubris hypothesis",
+   "metin": "The leaders of large businesses sometimes make huge bets in expensive mergers and acquisitions, acting on the mistaken belief that they can manage another company’s assets better than its current owners. The stock market often responds by downgrading the value of the acquiring firm, because experience has shown that efforts to integrate large firms fail more often than they succeed. Misguided acquisitions have been explained by a “hubris hypothesis”: the executives of the acquiring firm are less competent than they think they are.",
+   "noktalar": [
+    "Executives believe they will run another company better than its owners",
+    "The market often downgrades the acquiring company",
+    "Integrations of large firms mostly fail",
+    "The hubris hypothesis: executives are less competent than they think"
+   ]
+  },
+  {
+   "baslik": "Overly optimistic CEOs and award-winning executives (Malmendier and Tate)",
+   "metin": "The economists Ulrike Malmendier and Geoffrey Tate identified optimistic CEOs by the amount of company stock they owned personally, and observed that highly optimistic leaders took excessive risks. These CEOs preferred to take on debt rather than issue equity, and were more likely than others to overpay for target companies and to undertake value-destroying mergers. Remarkably, the stock of the acquiring company suffered substantially more in mergers if the CEO was overly optimistic; the stock market apparently is able to identify overconfident CEOs. This observation exonerates CEOs from one accusation while convicting them of another: leaders who make unsound bets do not do so because they are betting other people’s money; on the contrary, they take greater risks when they personally have more at stake. The damage caused by overconfident CEOs is compounded when the business press anoints them as celebrities: the evidence indicates that prestigious press awards to the CEO are costly to shareholders. According to the authors, the firms of award-winning CEOs subsequently underperform in both stock and operating performance; at the same time CEO compensation increases, CEOs spend more time on activities outside the company, such as writing books and sitting on other boards, and they are more likely to engage in earnings management.",
+   "noktalar": [
+    "The measure of optimism: the CEO’s personal shareholding",
+    "The overly optimistic CEO borrows, overpays and makes value-destroying mergers",
+    "The market recognizes and penalizes the overconfident CEO",
+    "Risk rises not with other people’s money but when one’s own stake is large",
+    "The award-winning CEO: the firm lags, pay rises, outside activities, earnings management"
+   ]
+  },
+  {
+   "baslik": "The motel-owning couple and the government’s dilemma",
+   "metin": "Years ago, while on vacation on Vancouver Island, Kahneman and his wife came across an attractive but deserted motel in the middle of a forest, on a little-traveled road. The owners were a charming young couple who needed little prompting to tell their story. They had been schoolteachers in the province of Alberta; they had decided to change their lives and had used all their savings to buy this motel, built a dozen years earlier. Without irony or self-consciousness, they told them they had been able to buy it cheap, “because six or seven previous owners had failed to make a go of it.” They also talked about plans to take out a loan to make the motel more attractive by building a restaurant next to it. They felt no need to explain why they would succeed where six or seven others had failed. According to Kahneman, a common thread of boldness and optimism links businesspeople, from motel owners to superstar CEOs. The optimistic risk taking of entrepreneurs contributes to the economic dynamism of a capitalist society, even if most risk takers end up disappointed. However, Marta Coelho of the London School of Economics points out that difficult policy issues arise when founders of small businesses ask the government to support them in decisions that are most likely to end badly: should the government provide loans to entrepreneurs who will probably go bankrupt within a few years? Many behavioral economists are comfortable with the “libertarian paternalistic” procedures that help people raise their savings rate beyond what they would achieve on their own; but there is no equally satisfying answer to the question of whether the government should support small business.",
+   "noktalar": [
+    "A motel ruined by six or seven previous owners, “so it was cheap”",
+    "The couple felt no need to explain why they would succeed",
+    "The common thread from motel owner to CEO: boldness and optimism",
+    "Optimistic risk taking contributes to economic dynamism",
+    "Coelho: should the state lend to a venture likely to go bust?"
+   ]
+  }
+ ],
+ "puf": [
+  "If your temperament is optimistic, use it as an advantage, but always check big decisions against the outside view.",
+  "Before starting a business, learn the industry’s real survival rates: what percentage of “businesses like mine” survive 3–5 years?",
+  "After writing down your own chance of success, compare it with the base rate for businesses of the same kind; the gap is your optimism premium.",
+  "When you receive an objective, negative assessment, set a stopping point and a loss limit before continuing.",
+  "Before treating persistence as a virtue, ask: Is there new evidence here, or is it just stubbornness?",
+  "If you are considering self-employment, also factor in what you would earn as an employee with the same qualifications.",
+  "When evaluating an acquisition or merger, demand a concrete answer to the question “why will we run this asset better than its current owner?”",
+  "Do not invest in a company just because its CEO is praised in the press or has won an award; the evidence shows that awards can be costly to shareholders.",
+  "If an investment opportunity is “cheap because previous owners ran it into the ground,” explain in writing why you will get a different result.",
+  "Do not assume you will be more cautious in ventures where you put in your own money; research shows that risk can grow as the personal stake grows.",
+  "Keep your team’s morale high with optimism, but base planning and budgeting on realistic data."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A friend wants to open a café. She knows that most similar cafés in the area closed within a few years, but she says, “My concept is different; my chance of failing is almost zero.”",
+   "soru": "According to the chapter, your friend’s thinking is a typical example of what?",
+   "secenekler": [
+    "A realistic risk assessment",
+    "Entrepreneurs overestimating their own chances",
+    "A correct analysis of the competition",
+    "Careful use of base rates"
+   ],
+   "aciklama": "81% of entrepreneurs put their own chance of success at 7 out of 10 or higher, and 33% considered their chance of failure to be zero; they do not accept that the statistics apply to them too."
+  },
+  {
+   "durum": "An independent organization assessed the commercial potential of an invention on 37 criteria and gave it the lowest grade, meaning “will fail.” The inventor says, “They didn’t understand my vision,” and wants to keep investing his savings.",
+   "soru": "According to Åstebro’s findings, what is the most likely outcome?",
+   "secenekler": [
+    "The project is soon successfully commercialized",
+    "The assessment very probably turns out to be wrong",
+    "The inventor increases his losses and eventually quits",
+    "Investors take an interest in the project"
+   ],
+   "aciklama": "Of the 411 projects with the lowest grades, only 5 were commercialized and none succeeded; the 47% who continued doubled their initial losses on average before quitting."
+  },
+  {
+   "durum": "A large holding company plans to buy a rival company at a high premium. The CEO says, “We will run this company much better than its current management.”",
+   "soru": "According to the findings Kahneman reports, what is to be expected in this case?",
+   "secenekler": [
+    "The stock market downgrading the value of the acquiring company",
+    "The acquiring company’s stock rising immediately",
+    "The integration very probably going smoothly",
+    "The target company’s value falling immediately"
+   ],
+   "aciklama": "The market usually reacts by downgrading the value of the acquiring company; integrations of large firms mostly fail. This is explained by the hubris hypothesis."
+  },
+  {
+   "durum": "A magazine named a CEO “leader of the year.” The shareholders are delighted; the CEO has now started writing books and joining the boards of other companies.",
+   "soru": "According to Malmendier and Tate’s findings, what is likely to happen?",
+   "secenekler": [
+    "The company’s performance rising markedly",
+    "The CEO’s pay falling",
+    "The CEO devoting more time to the company",
+    "The company lagging in stock and operating performance"
+   ],
+   "aciklama": "The firms of award-winning CEOs subsequently lag in both stock and operating performance; their pay rises and they devote more time to outside activities."
+  },
+  {
+   "durum": "A couple bought a hotel that its six previous owners had run into the ground, “because it was cheap,” and are now thinking of taking out a loan to build a restaurant next to it.",
+   "soru": "From Kahneman’s perspective, what is the couple failing to do?",
+   "secenekler": [
+    "Not counting the hotel’s low price as an advantage",
+    "Not looking for a reason that would explain why they would succeed",
+    "Not asking for a large enough loan for the restaurant",
+    "Not evaluating the hotel’s location sufficiently"
+   ],
+   "aciklama": "The motel owners on Vancouver Island likewise felt no need to explain why they would succeed where six or seven others had failed; the outside view had not occurred to them."
+  },
+  {
+   "durum": "An investor believes that CEOs with large stakes in their own company will behave more cautiously because “they are risking their own money.”",
+   "soru": "What does Malmendier and Tate’s finding say about this assumption?",
+   "secenekler": [
+    "It fully confirms the assumption",
+    "It shows that risk can grow as the personal stake grows",
+    "It shows that the CEO’s shareholding is irrelevant",
+    "It shows that it holds only for small companies"
+   ],
+   "aciklama": "CEOs who make unsound bets do not do so because they are playing with other people’s money; they take greater risks when they personally have more at stake."
+  },
+  {
+   "durum": "A very optimistic entrepreneur friend of yours is very good at finding investors for his new company and motivating his team. But you notice that he never looks at the risks.",
+   "soru": "According to the chapter, what is the most balanced assessment of this optimism?",
+   "secenekler": [
+    "It is entirely harmful and should be suppressed at once",
+    "It is entirely beneficial; there is no need to look at the risks",
+    "It is useful in execution, but dangerous in assessing risk",
+    "It works only in large companies"
+   ],
+   "aciklama": "Confidence helps raise resources and morale; when action is needed, even mildly delusional optimism can be good. But risk takers underestimate the odds and believe themselves prudent."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, which may be the most significant cognitive bias in terms of its consequences for decisions?",
+   "secenekler": [
+    "The anchoring effect",
+    "The optimistic bias",
+    "The availability heuristic",
+    "Loss aversion"
+   ],
+   "aciklama": "Because the optimistic bias can be both a blessing and a risk, it may well be the most significant bias in terms of decisions."
+  },
+  {
+   "soru": "According to the book, what is largely the source of an optimistic attitude?",
+   "secenekler": [
+    "Level of education",
+    "Economic situation",
+    "Heredity",
+    "Childhood experiences"
+   ],
+   "aciklama": "An optimistic attitude is largely inherited and is part of a general disposition for well-being."
+  },
+  {
+   "soru": "Which of the following is not listed in the book as a trait of optimists?",
+   "secenekler": [
+    "A stronger immune system",
+    "Less clinical depression",
+    "A greater likelihood of living longer",
+    "More cautious investment choices"
+   ],
+   "aciklama": "On the contrary, those who overestimated their life span were found to be more prone to bet on individual stocks."
+  },
+  {
+   "soru": "Which of the following was found in the study of people who overestimate their life span?",
+   "secenekler": [
+    "They are more likely to remarry after divorce",
+    "They prefer to work shorter hours",
+    "They are pessimistic about their future income",
+    "They stay away from individual stocks"
+   ],
+   "aciklama": "They work longer hours, are optimistic about their income, are more likely to remarry (“the triumph of hope over experience”) and are prone to bet on stocks."
+  },
+  {
+   "soru": "According to the book, to whom are the blessings of optimism offered?",
+   "secenekler": [
+    "To those who are extremely and unconditionally optimistic",
+    "To those who are mildly biased and stay realistic",
+    "To those who have never known pessimism in their lives",
+    "Only to entrepreneurs who take risks"
+   ],
+   "aciklama": "The blessings are offered only to those who are mildly biased and can accentuate the positive without losing touch with reality."
+  },
+  {
+   "soru": "According to the survey of small business founders, entrepreneurs are more optimistic than whom?",
+   "secenekler": [
+    "Scientists",
+    "Civil servants",
+    "Midlevel managers",
+    "CEOs of large companies"
+   ],
+   "aciklama": "Entrepreneurs are generally more sanguine about life than midlevel managers."
+  },
+  {
+   "soru": "According to Kahneman’s hypothesis, what kind of people have the greatest influence on others’ lives?",
+   "secenekler": [
+    "Cautious, analytical and risk-averse people",
+    "Pessimistic but extremely hardworking people",
+    "Unlucky but persistent people",
+    "Optimistic, overconfident people who take too many risks"
+   ],
+   "aciklama": "They rose by seeking challenges and taking risks; they are probably optimistic, overconfident and take more risks than they realize."
+  },
+  {
+   "soru": "In the United States, roughly what is the chance that a small business will survive for five years?",
+   "secenekler": [
+    "35%",
+    "60%",
+    "81%",
+    "10%"
+   ],
+   "aciklama": "About 35%; the entrepreneurs’ estimate for “any business like yours,” by contrast, was 60%."
+  },
+  {
+   "soru": "What percentage of entrepreneurs put their own chance of success at 7 out of 10 or higher?",
+   "secenekler": [
+    "33%",
+    "81%",
+    "60%",
+    "47%"
+   ],
+   "aciklama": "Fully 81%; and 33% said their chance of failing was zero."
+  },
+  {
+   "soru": "According to the book, what percentage of new restaurants are out of business after three years?",
+   "secenekler": [
+    "20%",
+    "40%",
+    "60%",
+    "80%"
+   ],
+   "aciklama": "60% of new restaurants are out of business after three years; the person opening an Italian restaurant probably never thinks of finding this out."
+  },
+  {
+   "soru": "Where did Åstebro’s data come from?",
+   "secenekler": [
+    "From U.S. patent office records",
+    "From a large venture capital fund",
+    "From the archive of a university technology park",
+    "From the Inventor’s Assistance Program in Canada"
+   ],
+   "aciklama": "A Canadian organization that, for a small fee, objectively assesses the commercial potential of inventions."
+  },
+  {
+   "soru": "On how many criteria does the Inventor’s Assistance Program rate inventions?",
+   "secenekler": [
+    "37",
+    "12",
+    "5",
+    "100"
+   ],
+   "aciklama": "37 criteria, such as the need for the product, the cost of production and the trend of demand."
+  },
+  {
+   "soru": "Of the 411 projects given the lowest grades, how many reached commercialization?",
+   "secenekler": [
+    "None",
+    "5",
+    "41",
+    "About half"
+   ],
+   "aciklama": "Only 5 were commercialized, and none was successful."
+  },
+  {
+   "soru": "What happened to the inventors who continued with projects that had been called hopeless?",
+   "secenekler": [
+    "Most eventually achieved great success",
+    "They quickly made up their losses",
+    "They doubled their losses and then quit",
+    "They found investors and handed the project over"
+   ],
+   "aciklama": "47% continued, and these persistent individuals doubled their initial losses on average before giving up."
+  },
+  {
+   "soru": "Among which inventors was persistence despite bad advice most common?",
+   "secenekler": [
+    "Among the least experienced young inventors",
+    "Among those in the best financial situation",
+    "Among the oldest inventors",
+    "Among those with high optimism scores"
+   ],
+   "aciklama": "Persistence was more common among inventors who scored high on the optimism scale."
+  },
+  {
+   "soru": "According to the book, by what route do people with the same qualifications achieve higher average returns?",
+   "secenekler": [
+    "By selling their skills to employers",
+    "By setting up their own independent businesses",
+    "By selling the patents for their inventions",
+    "By forming a partnership"
+   ],
+   "aciklama": "The financial benefits of self-employment are mediocre; working as an employee pays more on average."
+  },
+  {
+   "soru": "What does the “hubris hypothesis” in mergers propose?",
+   "secenekler": [
+    "That the value of target companies is exaggerated",
+    "That executives are less competent than they think",
+    "That the stock market misjudges mergers",
+    "That mergers are always successful"
+   ],
+   "aciklama": "Misguided acquisitions are explained by executives being less competent than they think they are."
+  },
+  {
+   "soru": "How did Malmendier and Tate identify optimistic CEOs?",
+   "secenekler": [
+    "By the results of personality tests",
+    "By the tone of their press interviews",
+    "By their personal shareholdings",
+    "By their salary and bonus levels"
+   ],
+   "aciklama": "They measured how much company stock the CEOs owned personally."
+  },
+  {
+   "soru": "What did overly optimistic CEOs prefer in financing?",
+   "secenekler": [
+    "Issuing equity",
+    "Using cash reserves",
+    "Selling assets",
+    "Taking on debt"
+   ],
+   "aciklama": "They took on debt instead of issuing equity, overpaid for target companies and undertook value-destroying mergers."
+  },
+  {
+   "soru": "Of which accusation does Malmendier and Tate’s finding clear CEOs?",
+   "secenekler": [
+    "Gambling with other people’s money",
+    "Being overconfident and optimistic",
+    "Making value-destroying mergers",
+    "Frequently engaging in earnings management"
+   ],
+   "aciklama": "They do not make bad bets because they are playing with other people’s money; on the contrary, they take more risk when their personal stake is large."
+  },
+  {
+   "soru": "Why did the motel owners on Vancouver Island say they had bought the motel cheap?",
+   "secenekler": [
+    "Because the motel was very old and run-down",
+    "Because six or seven previous owners had failed",
+    "Because the road in front of it would soon close",
+    "Because the former owners urgently needed cash"
+   ],
+   "aciklama": "Without irony, they explained that “six or seven previous owners had failed to make a go of it.”"
+  },
+  {
+   "soru": "Which policy problem does Marta Coelho draw attention to?",
+   "secenekler": [
+    "Tax rates killing entrepreneurship",
+    "Incentives given to large companies",
+    "Government loans to ventures likely to fail",
+    "Low savings rates"
+   ],
+   "aciklama": "Difficult questions arise when founders ask the government to support decisions that are likely to end badly; there is no satisfying answer."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The optimistic bias",
+   "arka": "Seeing the world, ourselves and our goals as better than they are; perhaps the most important bias in terms of decisions."
+  },
+  {
+   "on": "Optimistic overconfidence",
+   "arka": "Arises from exaggerating our ability to forecast the future."
+  },
+  {
+   "on": "The advantages of optimists",
+   "arka": "Happy and popular, resilient, less depression, a stronger immune system, better care of health, a longer life."
+  },
+  {
+   "on": "“The triumph of hope over experience”",
+   "arka": "People who overestimate their life span being more likely to remarry after divorce."
+  },
+  {
+   "on": "The condition for optimism",
+   "arka": "The blessings are offered only to those who are mildly biased and stay in touch with reality."
+  },
+  {
+   "on": "The most-influential-people hypothesis",
+   "arka": "Those who shape our lives are probably optimistic, overconfident and take more risks than they realize."
+  },
+  {
+   "on": "The optimistic entrepreneur’s illusion",
+   "arka": "Because he misreads the risks, he believes he is prudent."
+  },
+  {
+   "on": "A small business’s real chances",
+   "arka": "In the U.S., a ~35% chance of surviving 5 years; the entrepreneur’s estimate is 60%."
+  },
+  {
+   "on": "81% and 33%",
+   "arka": "81% of entrepreneurs put their own chances at ≥7/10; 33% see their chance of failure as zero."
+  },
+  {
+   "on": "New restaurants",
+   "arka": "60% close within three years."
+  },
+  {
+   "on": "Åstebro’s study",
+   "arka": "The Inventor’s Assistance Program, 37 criteria; of 411 lowest-graded projects, 5 were commercialized and none succeeded."
+  },
+  {
+   "on": "Persistence despite bad news",
+   "arka": "47% of inventors continued and doubled their initial losses on average; optimists continued more often."
+  },
+  {
+   "on": "The return on self-employment",
+   "arka": "Mediocre; with the same qualifications, working as an employee pays more on average."
+  },
+  {
+   "on": "The belief in superiority",
+   "arka": "Most people believe they are superior to most others on most desirable traits."
+  },
+  {
+   "on": "The hubris hypothesis",
+   "arka": "The executives of the acquiring company are less competent than they think; the market penalizes the acquirer."
+  },
+  {
+   "on": "Malmendier and Tate",
+   "arka": "The overly optimistic CEO with a large personal stake borrows, overpays and makes value-destroying mergers."
+  },
+  {
+   "on": "Award-winning CEOs",
+   "arka": "The firm lags afterward; pay rises, books and outside boards, and earnings management increase."
+  },
+  {
+   "on": "The motel-owning couple",
+   "arka": "They bought a motel six or seven people had failed with because it was “cheap”; they felt no need to explain why they would succeed."
+  },
+  {
+   "on": "The social effect of optimistic risk taking",
+   "arka": "Even though most risk takers are disappointed, it contributes to the economic dynamism of capitalism."
+  },
+  {
+   "on": "Coelho’s question",
+   "arka": "Should the government lend to entrepreneurs likely to go bankrupt? There is no satisfying answer."
+  }
+ ],
+ "gorsel_sorular": []
+}

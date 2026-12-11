@@ -1,0 +1,634 @@
+{
+ "id": "dk75",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Çerçeveler ve Gerçeklik (Frames and Reality)",
+ "alt": "Aynı gerçeği anlatan farklı cümleler neden farklı seçimler doğurur",
+ "ozet": "Mantıken eşdeğer iki ifade (“İtalya kazandı” / “Fransa kaybetti”) Sistem 1'de farklı çağrışımlar uyandırır; bu yüzden insanlar gerçekliğe değil çerçeveye bağlıdır. Kahneman duygusal çerçevelemeyi, KEEP/LOSE beyin deneyini, cerrahi–radyasyon ve Asya hastalığı problemlerini, Schelling'in vergi örneğini ve “iyi çerçeveleri” (tiyatro bileti, galon/mil, organ bağışında varsayılan) anlatır.",
+ "dersler": [
+  {
+   "baslik": "“İtalya kazandı” ile “Fransa kaybetti” aynı şey mi?",
+   "metin": "2006 Dünya Kupası finalinde İtalya ile Fransa karşılaştı. “İtalya kazandı” ve “Fransa kaybetti” cümlelerinin ikisi de sonucu anlatır; aynı anlama mı gelirler? Cevap, anlam derken ne kastettiğinize bağlıdır. Mantıksal akıl yürütme açısından iki betimleme birbirinin yerine kullanılabilir, çünkü aynı dünya durumunu gösterirler; filozofların deyişiyle doğruluk koşulları aynıdır. Econ'lar böyle düşünür: inançları ve tercihleri gerçekliğe bağlıdır (reality-bound), seçimlerinin nesneleri onları anlatmak için seçilen kelimelerden etkilenmeyen dünya durumlarıdır. Ama başka bir anlam türü daha vardır: bir cümlenin anlamı, onu anlarken çağrışım makinenizde olup bitenlerdir. “İtalya kazandı” İtalyan takımını ve kazanmak için ne yaptığını, “Fransa kaybetti” ise Fransız takımını ve kaybetmesine neyin yol açtığını, Fransız yıldız Zidane'ın bir İtalyan oyuncuya attığı unutulmaz kafa darbesi dâhil, düşündürür. Sistem 1'in tepkisi açısından iki cümle gerçekten farklı şeyler “anlatır”; mantıken eşdeğer ifadelerin farklı tepkiler uyandırması, insanların Econ'lar kadar güvenilir biçimde rasyonel olmasını imkânsız kılar.",
+   "noktalar": [
+    "Mantıksal anlam: doğruluk koşulları aynı",
+    "Econ'ların tercihleri gerçekliğe bağlıdır",
+    "Psikolojik anlam: çağrışım makinesinde olanlar",
+    "“Fransa kaybetti” Zidane'ın kafa darbesini çağırır",
+    "Eşdeğer ifadelere farklı tepki → insanlar Econ kadar rasyonel olamaz"
+   ]
+  },
+  {
+   "baslik": "Duygusal çerçeveleme: kayıp değil, bilet bedeli",
+   "metin": "Kahneman ve Tversky, ifade biçiminin inançlar ve tercihler üzerindeki haksız etkisine çerçeveleme etkisi (framing effect) adını verdi. Örneklerden biri: %10 şansla 95 dolar kazanıp %90 şansla 5 dolar kaybettiren bir kumarı kabul eder misiniz? Ve: %10 şansla 100 dolar kazandıran, %90 şansla hiçbir şey vermeyen bir piyangoya katılmak için 5 dolar öder misiniz? İki problem aynıdır: ikisinde de sizi ya 95 dolar zengin ya da 5 dolar fakir bırakacak belirsiz bir beklentiyi kabul edip etmeyeceğinize karar verirsiniz. Tercihleri gerçekliğe bağlı biri iki soruya aynı cevabı verirdi, ama böyle insanlar nadirdir; ikinci versiyon çok daha fazla “evet” alır. Kötü bir sonuç, kazanmayan bir piyango biletinin bedeli olarak çerçevelendiğinde, basitçe bir kumarı kaybetmek olarak anlatıldığından çok daha kabul edilebilir gelir. Şaşırmamalıyız: kayıplar, maliyetlerden daha güçlü olumsuz duygular uyandırır. Seçimler gerçekliğe bağlı değildir, çünkü Sistem 1 gerçekliğe bağlı değildir.",
+   "noktalar": [
+    "Çerçeveleme etkisi: ifade biçiminin haksız etkisi",
+    "%10 → +95 $ / %90 → −5 $ ile 5 $'lık piyango bileti aynı",
+    "Piyango versiyonu çok daha fazla kabul alır",
+    "Kayıp, maliyetten daha çok acıtır",
+    "Sistem 1 gerçekliğe bağlı değildir"
+   ]
+  },
+  {
+   "baslik": "Thaler: “maliyetler kayıp değildir”, nakit indirimi ve kredi kartı ek ücreti",
+   "metin": "Bu problem Richard Thaler'den öğrenilenlerden etkilenmişti. Thaler, lisansüstü öğrenciyken panosuna “maliyetler kayıp değildir” (costs are not losses) yazan bir kart iliştirmişti. Tüketici davranışı üzerine erken makalesinde, benzin istasyonlarının nakit ve kredi kartıyla yapılan alımlar için farklı fiyat uygulamasına izin verilip verilmeyeceği tartışmasını anlatır. Kredi kartı lobisi farklı fiyatlandırmanın yasaklanması için yoğun baskı yaptı ama bir geri çekilme pozisyonu da vardı: fark serbest bırakılırsa adı kredi kartı ek ücreti değil, nakit indirimi olmalıydı. Psikolojileri sağlamdı: insanlar bir indirimden vazgeçmeyi bir ek ücret ödemeye göre çok daha kolay kabul eder. İkisi ekonomik olarak eşdeğer olabilir, ama duygusal olarak eşdeğer değildir.",
+   "noktalar": [
+    "Thaler'in kartı: maliyetler kayıp değildir",
+    "Benzin istasyonu: nakit ve kredi kartı fiyat farkı tartışması",
+    "Lobinin geri çekilme pozisyonu: “nakit indirimi” etiketi",
+    "İndirimden vazgeçmek, ek ücret ödemekten kolaydır",
+    "Ekonomik eşdeğer ≠ duygusal eşdeğer"
+   ]
+  },
+  {
+   "baslik": "Beyin deneyi: SAKLA 20 £ mı, KAYBET 30 £ mı?",
+   "metin": "University College London'dan bir sinirbilim ekibi çerçeveleme etkisini beyin etkinliği kayıtlarıyla birleştirdi; güvenilir ölçüm için deney çok sayıda denemeden oluşuyordu. Her denemenin ilk aşamasında katılımcıdan belirli bir miktar para aldığını hayal etmesi istenir, örneğin 50 £. Sonra kesin bir sonuç ile bir şans çarkındaki kumar arasında seçim yapar: çark beyazda durursa tüm parayı “alır”, siyahta durursa hiçbir şey alamaz. Kesin sonuç kumarın beklenen değeridir, bu örnekte 20 £'luk kazanç. Aynı kesin sonuç iki farklı biçimde çerçevelenebilir: SAKLA 20 £ (KEEP) ya da KAYBET 30 £ (LOSE). Nesnel sonuçlar tamamen aynıdır ve gerçekliğe bağlı bir Econ iki çerçeveye aynı tepkiyi verirdi; ama kelimeler yaklaşma ya da kaçınma eğilimleri uyandırır ve Sistem 1'in kesin seçeneği SAKLA dendiğinde kayırması, KAYBET dendiğinde ondan kaçınması beklenir. Her katılımcı hem SAKLA hem KAYBET çerçevesinde pek çok problemle karşılaştı. Denemeler sonradan iki gruba ayrıldı: seçimin çerçeveye uyduğu denemeler (SAKLA'da kesin seçenek, KAYBET'te kumar) ve uymadığı denemeler.",
+   "noktalar": [
+    "Başlangıç: 50 £ aldığını hayal et",
+    "Kumar: beyaz → hepsi, siyah → hiçbir şey",
+    "Kesin seçenek = beklenen değer = 20 £",
+    "Aynı seçenek: SAKLA 20 £ ya da KAYBET 30 £",
+    "Çerçeveye uyan: SAKLA'da kesin, KAYBET'te kumar"
+   ]
+  },
+  {
+   "baslik": "Nöroekonominin üç bulgusu: amigdala, ön singulat ve frontal bölge",
+   "metin": "Sonuçlar, bir kişinin karar verirken beyninin ne yaptığını inceleyen yeni disiplin nöroekonominin potansiyelini gösterir. Sinirbilimciler binlerce deneyde, görevin türüne göre belirli beyin bölgelerinin “yandığını” (artan oksijen akışı, yani yoğunlaşmış sinirsel etkinlik) görmeyi öğrenmiştir; “beynin şu bölgesi şunu yapar” dilinden özenle kaçınsalar da bölgelerin “kişilikleri” hakkında çok şey öğrenmişlerdir. Birinci bulgu: duygusal uyarılmayla ilişkilendirilen bölge (amigdala), katılımcıların seçimleri çerçeveye uyduğunda en çok etkindi; amigdalaya duygusal uyaranlarla çok hızlı erişilir ve Sistem 1'in muhtemel bir parçasıdır. İkinci bulgu: çatışma ve öz denetimle ilişkili bölge (ön singulat korteks, anterior cingulate), katılımcılar doğal geleni yapmadığında, yani KAYBET etiketine rağmen kesin seçeneği seçtiğinde daha etkindi; Sistem 1'in eğilimine direnmek çatışma içerir. Üçüncü bulgu: çerçeveleme etkisine en az kapılan en “rasyonel” katılımcılarda, duygu ile akıl yürütmeyi birleştirerek kararlara yön veren frontal bir bölgede artmış etkinlik vardı. Dikkat çekici olan, bu “rasyonel” kişilerin en güçlü çatışma kanıtı gösterenler olmamasıydı; bu seçkin katılımcılar (çoğu zaman, her zaman değil) az çatışmayla gerçekliğe bağlıydı. Çalışma, bir kelimenin uyandırdığı duygunun nihai seçime nasıl “sızdığını” gösterir.",
+   "noktalar": [
+    "Amigdala: seçim çerçeveye uyduğunda en etkin (Sistem 1 adayı)",
+    "Ön singulat: çerçeveye karşı gelindiğinde etkin (çatışma, öz denetim)",
+    "Frontal bölge: en rasyonel katılımcılarda artmış etkinlik",
+    "Rasyonel olanlar en çok çatışma yaşayanlar değildi",
+    "Kelimenin duygusu seçime sızar"
+   ]
+  },
+  {
+   "baslik": "Cerrahi mi radyasyon mu: %90 hayatta kalma, %10 ölüm",
+   "metin": "Amos'un Harvard Tıp Fakültesi'nden meslektaşlarıyla yaptığı deney duygusal çerçevelemenin klasik örneğidir. Hekim katılımcılara akciğer kanseri için iki tedavinin, cerrahi ve radyasyonun sonuç istatistikleri verildi. Beş yıllık hayatta kalma oranları açıkça cerrahiden yanaydı, ama kısa vadede cerrahi radyasyondan daha riskliydi. Katılımcıların yarısı hayatta kalma oranlarını, diğer yarısı aynı bilgiyi ölüm oranları olarak okudu. Cerrahinin kısa vadeli sonucu şöyle anlatıldı: “Bir aylık hayatta kalma oranı %90'dır” ya da “İlk ayda %10 ölüm vardır.” Cerrahi birinci çerçevede çok daha popülerdi (hekimlerin %84'ü seçti); ikinci çerçevede ise %50'si radyasyonu tercih etti. Mantıksal eşdeğerlik açıktır; ama Sistem 1 duygusal kelimelere nadiren kayıtsızdır: ölüm kötüdür, hayatta kalma iyidir; %90 hayatta kalma cesaret verir, %10 ölüm korkutur. Önemli bir bulgu, hekimlerin çerçeveleme etkisine tıbbi bilgisi olmayan kişiler (hastane hastaları ve bir işletme okulundaki lisansüstü öğrenciler) kadar açık olmasıydı; tıp eğitimi çerçevelemenin gücüne karşı bir savunma değildir.",
+   "noktalar": [
+    "Uzun vadede cerrahi, kısa vadede radyasyon daha iyi",
+    "“%90 hayatta kalma” çerçevesinde hekimlerin %84'ü cerrahiyi seçti",
+    "“%10 ölüm” çerçevesinde %50'si radyasyonu seçti",
+    "Hekimler hastalar ve işletme öğrencileri kadar etkilendi",
+    "Tıp eğitimi çerçevelemeye karşı koruma sağlamaz"
+   ]
+  },
+  {
+   "baslik": "Yeniden çerçevelemek zahmetlidir",
+   "metin": "SAKLA–KAYBET çalışması ile hayatta kalma–ölüm deneyi önemli bir açıdan farklıydı. Beyin görüntüleme çalışmasındaki katılımcılar farklı çerçevelerle pek çok denemede karşılaştı. Çerçevelerin dikkat dağıtan etkisini fark etme ve ortak bir çerçeve benimseyerek, örneğin KAYBET tutarını SAKLA karşılığına çevirerek görevi basitleştirme fırsatları vardı. Bunu öğrenmek zeki bir kişi ve uyanık bir Sistem 2 gerektirir; bunu başaran az sayıdaki katılımcı muhtemelen deneycilerin tespit ettiği “rasyonel” ajanlar arasındaydı. Buna karşılık hayatta kalma çerçevesinde istatistikleri okuyan hekimlerin, aynı rakamları ölüm çerçevesinde duysalar farklı seçim yapacaklarından şüphelenmeleri için bir neden yoktu. Yeniden çerçevelemek çaba ister ve Sistem 2 normalde tembeldir. Aksini gerektiren açık bir neden olmadıkça çoğumuz karar problemlerini çerçevelendikleri hâliyle pasif biçimde kabul ederiz ve tercihlerimizin ne ölçüde gerçekliğe değil çerçeveye bağlı olduğunu keşfetme fırsatını nadiren buluruz.",
+   "noktalar": [
+    "Çok denemeli deneyde çerçeveyi fark etme fırsatı vardı",
+    "Çözüm: KAYBET'i SAKLA karşılığına çevirmek",
+    "Tek seferlik okumada hekimlerin şüphelenmesi için neden yok",
+    "Yeniden çerçeveleme çaba ister, Sistem 2 tembeldir",
+    "Problemleri genellikle verildiği çerçeveyle kabul ederiz"
+   ]
+  },
+  {
+   "baslik": "Asya hastalığı problemi (Asian disease problem) ve boş sezgiler",
+   "metin": "Kahneman ve Tversky çerçeveleme tartışmasını “Asya hastalığı problemi” olarak bilinen örnekle başlattı. ABD'nin 600 kişiyi öldürmesi beklenen olağandışı bir Asya hastalığına hazırlandığını düşünün. Birinci versiyon: A programı uygulanırsa 200 kişi kurtulacak; B programı uygulanırsa üçte bir olasılıkla 600 kişi kurtulacak, üçte iki olasılıkla kimse kurtulmayacak. Büyük bir çoğunluk A'yı, yani kumar yerine kesin seçeneği seçer. İkinci versiyon: A' programında 400 kişi ölecek; B' programında üçte bir olasılıkla kimse ölmeyecek, üçte iki olasılıkla 600 kişi ölecek. A ile A', B ile B' tamamen aynıdır; ama ikinci çerçevede büyük bir çoğunluk kumarı seçer. Bu, beklenti kuramına uyar: sonuçlar iyi olduğunda kesin seçenek tercih edilir (riskten kaçınma), iki sonuç da olumsuz olduğunda kumar seçilir (risk arama); hastalık problemi kuralın para kadar hayatlar için de geçerli olduğunu gösterir. Amos bu problemi aşılar ve diğer programlar hakkında karar veren halk sağlığı uzmanlarına da sordu; onlar da çerçeveden etkilendi. Daha da rahatsız edici olan, insanlar tutarsızlıklarıyla yüzleştirildiğinde ne olduğudur: “Bir çerçevede kesin 200 hayatı kurtarmayı, diğerinde 400 ölümü kabul etmek yerine kumarı seçtiniz; şimdi nasıl karar verirsiniz?” Cevap genellikle mahcup bir sessizliktir: sezgiler Sistem 1'den gelmişti ve 20 £ saklama tercihinden daha fazla ahlaki temele sahip değildi; çoğu insan Sistem 2'sinin bu soruyu yanıtlayacak kendi ahlaki sezgileri olmadığını fark eder.",
+   "noktalar": [
+    "600 kişi: A = 200 kurtulur; B = 1/3 olasılıkla 600 kurtulur",
+    "A' = 400 ölür; B' = 1/3 olasılıkla kimse ölmez",
+    "Kurtarma çerçevesinde kesin seçenek, ölüm çerçevesinde kumar",
+    "Halk sağlığı uzmanları da etkilendi",
+    "Yüzleşince: mahcup sessizlik; Sistem 2'nin kendi ahlaki sezgisi yok"
+   ]
+  },
+  {
+   "baslik": "Schelling'in çocuk muafiyeti: sezgiler betimlemelere bağlıdır",
+   "metin": "Kahneman'ın en sevdiği çerçeveleme örneği, büyük iktisatçı Thomas Schelling'in Choice and Consequence kitabından gelir; kitap çerçeveleme çalışmalarından önce yazılmıştı. Schelling, Harvard'daki Kennedy School'da vergi kanunundaki çocuk muafiyetini anlatırken öğrencilerine her çocuk için gelirden bağımsız standart bir muafiyet olduğunu söyledi ve sordu: çocuk muafiyeti zenginler için yoksullardan daha büyük olmalı mı? Öğrenciler zenginleri kayıracak bu fikri tamamen kabul edilemez buldu. Schelling sonra vergi kanununun keyfî olduğunu gösterdi: kanun çocuksuz aileyi varsayılan kabul edip her çocuk için vergiyi düşürür, ama iki çocuklu aile varsayılan alınarak da yazılabilirdi; o zaman daha az çocuklu aileler ek vergi öderdi. Yeni soru: çocuksuz yoksullar, çocuksuz zenginler kadar büyük bir ek vergi ödemeli mi? Öğrenciler bunu da aynı şiddetle reddetti. Ama ikisini mantıken birlikte reddedemezsiniz: ilk versiyonda yoksulun çocuk sahibi olmaktan zenginle aynı (ya da daha büyük) faydayı görmesini istiyorsanız, ikincide yoksulun çocuksuz olduğu için en az zengin kadar ceza ödemesini istemeniz gerekir. Sistem 1'in kuralı basittir: şüphedeysen yoksulu kayır; ama bu kural çerçeveye göre çelişkili cevaplar üretir. Asıl soru, yani her ailenin ne kadar vergi ödeyeceği, karşısında zorlayıcı ahlaki sezgilerimiz yoktur; ahlaki duygularımız gerçekliğe değil betimlemelere bağlıdır. Kahneman'ın mesajı serttir: çerçeveleme, altta yatan bir tercihi maskeleyen ya da çarpıtan bir müdahale olarak görülmemelidir; en azından bu örnekte, Asya hastalığında ve cerrahi–radyasyonda, maskelenen bir tercih yoktur.",
+   "noktalar": [
+    "Soru 1: muafiyet zengine daha büyük mü olsun? → hayır",
+    "Soru 2: çocuksuz yoksul, çocuksuz zengin kadar ek vergi mi ödesin? → hayır",
+    "İkisini mantıken birlikte reddedemezsiniz",
+    "Sistem 1 kuralı: şüphedeysen yoksulu kayır → çelişkili sonuç",
+    "Tercihler ve ahlaki sezgiler betimlemelere bağlı; altta gizli bir tercih yok"
+   ]
+  },
+  {
+   "baslik": "İyi çerçeveler: kaybolan tiyatro biletleri",
+   "metin": "Bütün çerçeveler eşit değildir; bazıları aynı şeyi anlatmanın ya da düşünmenin diğer yollarından açıkça daha iyidir. Bir kadın 80'er dolardan iki tiyatro bileti almış; tiyatroya varınca cüzdanını açıyor ve biletlerin kaybolduğunu görüyor. İki bilet daha alır mı? İkinci versiyon: bir kadın tanesi 80 dolar olan iki bilet almak için tiyatroya gidiyor; cüzdanını açınca bilet için ayırdığı 160 doların kaybolduğunu görüyor, kredi kartını kullanabilir. Biletleri alır mı? Yalnızca bir versiyonu görenler çerçeveye göre farklı sonuca varır: çoğu, bileti kaybeden kadının oyunu izlemeden eve döneceğini, parayı kaybedenin ise kartla bilet alacağını düşünür. Açıklama zihinsel muhasebe ve batık maliyettir: kaybolan biletler o oyunun hesabına yazılır, maliyet ikiye katlanmış görünür ve deneyimin değerini aşabilir; kaybolan nakit ise “genel gelir” hesabına yazılır ve kadın yalnızca biraz daha fakir hisseder. Nakit versiyonu daha makul kararlara götürür, çünkü kayıp, bilet de olsa batıktır ve batık maliyet yok sayılmalıdır. Kahneman bileti kaybeden kişiye şöyle der: “Aynı tutarda nakit kaybetmiş olsaydın bilet alır mıydın? Evet ise, git yenilerini al.” Daha geniş çerçeveler ve kapsayıcı hesaplar genellikle daha rasyonel kararlara götürür.",
+   "noktalar": [
+    "İki bilet × 80 $ = 160 $",
+    "Bilet kaybı: çoğu eve döner; nakit kaybı: çoğu kartla bilet alır",
+    "Bilet kaybı oyunun hesabına, nakit kaybı genel gelir hesabına yazılır",
+    "Kayıp her durumda batık: nakit çerçevesi daha iyi",
+    "Soru: “Aynı tutarda nakit kaybetseydin yine alır mıydın?”"
+   ]
+  },
+  {
+   "baslik": "MPG yanılsaması: mil/galon yerine galon/mil",
+   "metin": "Richard Larrick ve Jack Soll'ün 2008'de Science dergisinde yayımlanan “The MPG Illusion” makalesi, yanıltıcı bir çerçeveyi pasif biçimde kabul etmenin ciddi bedelleri ve politika sonuçları olduğu bir durumu tespit etti. Araba alıcılarının çoğu yakıt verimliliğini önemli bir ölçüt sayar, ama ABD'de geleneksel olarak kullanılan çerçeve, galon başına mil (mpg), bireylere ve politika yapıcılara çok kötü yol gösterir. Adam 12 mpg'lik bir benzin canavarından 14 mpg'lik biraz daha az obur bir araca geçiyor; çevre dostu Beth ise 30 mpg'lik arabasından 40 mpg'lik bir arabaya geçiyor. İkisi yılda eşit mesafe giderse hangisi daha çok yakıt tasarruf eder? Yaygın sezgi Beth'tir: mpg'yi 2 değil 10 artırmış, altıda bir değil üçte bir iyileşme sağlamıştır. Sistem 2 ile hesaplayınca: ikisi de 10.000 mil giderse Adam'ın tüketimi 833 galondan 714 galona düşer, yani 119 galon tasarruf; Beth'in tüketimi 333 galondan 250 galona düşer, yani yalnızca 83 galon tasarruf. Mpg çerçevesi yanlıştır ve yerini galon/mil (ya da çoğu ülkede kullanılan litre/100 km) çerçevesine bırakmalıdır. Obama döneminde Bilgi ve Düzenleme İşleri Ofisi'nin başına geçen ve Richard Thaler'le birlikte Nudge'ı yazan Cass Sunstein'ın etkisiyle, 2013'ten itibaren her yeni arabada bulunacak yakıt ekonomisi ve çevre etiketi ABD'de ilk kez galon/mil bilgisini içerecek; ne yazık ki doğru bilgi küçük puntoyla, mpg büyük puntoyla yer alıyor, ama adım doğru yönde. Makaleyle kısmi düzeltme arasındaki beş yıllık süre, psikoloji biliminin kamu politikasına önemli bir uygulaması için muhtemelen bir hız rekorudur.",
+   "noktalar": [
+    "Adam: 12 → 14 mpg; Beth: 30 → 40 mpg",
+    "10.000 milde Adam 833 → 714 galon (119 galon tasarruf)",
+    "Beth 333 → 250 galon (83 galon tasarruf)",
+    "Doğru çerçeve: galon/mil ya da litre/100 km",
+    "2013 etiketi: galon/mil ilk kez, ama küçük puntoyla; 5 yıl = hız rekoru"
+   ]
+  },
+  {
+   "baslik": "Organ bağışı: varsayılan seçeneğin gücü ve rasyonel ajan kuramı",
+   "metin": "Birçok ülkede kaza sonucu ölüm hâlinde organ bağışı tercihi ehliyete işlenir ve bu ifadenin biçimi, bir çerçevenin diğerinden açıkça üstün olduğu başka bir örnektir. Organ bağışının önemsiz olduğunu pek az kişi savunur, ama çoğu insanın bu seçimi düşünmeden yaptığına dair güçlü kanıtlar vardır. 2003'te yayımlanan bir makaleye göre bağış oranı Avusturya'da %100'e yakın, Almanya'da yalnızca %12; İsveç'te %86, Danimarka'da yalnızca %4'tü. Bu büyük farklar kritik sorunun biçiminden kaynaklanan bir çerçeveleme etkisidir: yüksek bağışlı ülkelerde çıkma (opt-out) formu vardır, bağışçı olmak istemeyen bir kutuyu işaretlemelidir; düşük bağışlı ülkelerde katılma (opt-in) formu vardır, bağışçı olmak için kutuyu işaretlemeniz gerekir. İnsanların organlarını bağışlayıp bağışlamayacağının en iyi tek öngörücüsü, kutu işaretlemeden benimsenecek varsayılan seçenektir. Sistem 1'e bağlanan diğer çerçeveleme etkilerinden farklı olarak, organ bağışı etkisi en iyi Sistem 2'nin tembelliğiyle açıklanır: önceden karar vermiş olan kutuyu işaretler, hazırlıksız olan düşünme çabasına girmek zorundadır. Kahneman, kutulardan birinde 2 + 2 = ?, diğerinde 13 × 37 = ? sorusu olan bir form hayal eder; bağış oranı kesinlikle etkilenirdi. Politika sorusu açıktır: çok sayıda bağışlanmış organın toplum için iyi olduğuna inanıyorsanız, neredeyse %100 bağış sağlayan bir ifade ile sürücülerin %4'ünden bağış alan bir ifade arasında tarafsız kalamazsınız. Önemli bir seçimin tamamen önemsiz bir özellik tarafından kontrol edilmesi utandırıcıdır ve rasyonel ajan kuramına karşı bir puandır: kuram adına layık bir kuram bazı olayların imkânsız olduğunu söyler ve “imkânsız” olay gözlenince yanlışlanır; ama kuramlar yanlışlandıktan sonra da uzun süre yaşayabilir. Rasyonel modele inananlar ifade biçiminin önemli seçimleri belirleyemeyeceğini varsayar ve konuyu araştırmaya bile ilgi duymaz, bu yüzden çoğu zaman daha kötü sonuçlarla baş başa kalırız; şüpheciler ise önemsiz etkenlerin gücüne duyarlı olacak biçimde eğitilmiştir ve yazar okurların da bu duyarlılığı kazanmasını umar.",
+   "noktalar": [
+    "Avusturya ~%100 vs. Almanya %12; İsveç %86 vs. Danimarka %4 (2003)",
+    "Yüksek bağış: çıkma (opt-out); düşük bağış: katılma (opt-in)",
+    "En iyi öngörücü: varsayılan seçenek",
+    "Açıklama: Sistem 2'nin tembelliği (2+2 vs. 13×37)",
+    "Rasyonel ajan kuramına karşı bir puan; inananlar konuyu araştırmaz bile"
+   ]
+  }
+ ],
+ "puf": [
+  "Size sunulan bir seçeneği okurken aynı bilgiyi ters çerçevede yeniden yazın: “%90 hayatta kalma” → “%10 ölüm”, “SAKLA 20” → “KAYBET 30”.",
+  "Bir işlem maliyetini veya prim ödemesini “kayıp” değil “bilet bedeli” olarak görmek kabulü kolaylaştırır; bunun bir çerçeve olduğunu bilerek karar verin.",
+  "Fiyatlandırma tasarlıyorsanız “ek ücret” yerine “indirim” çerçevesinin çok daha kolay kabul edildiğini unutmayın; müşteri olarak da bu tuzağı fark edin.",
+  "Bir kaybı tek bir harcama kalemine yazmak yerine “genel gelir” hesabına yazın; kitaptaki öneri: kendinizi daha iyi hissedersiniz ve daha makul karar verirsiniz.",
+  "Kaybettiğiniz bir şeyin yenisini alıp almayacağınıza karar verirken sorun: “Aynı tutarda nakit kaybetseydim yine alır mıydım?”",
+  "Bir varlığın değerini tartarken referans noktasını değiştirin: “Buna sahip olmasaydık, ne kadar değerli bulurduk?”",
+  "Verimlilik oranlarını karşılaştırırken payda ve paydayı ters çevirin (mpg yerine galon/mil, getiri yerine maliyet); sezgi bazen yanlış ölçeği seçer.",
+  "Önemli formlarda varsayılan seçeneğe dikkat edin; işaretlemediğiniz kutu sizin yerinize karar veriyor olabilir.",
+  "Bir e-posta listesinden çıkmak için kutu işaretlemeniz isteniyorsa, şirket varsayılanın gücünü kullanıyor demektir.",
+  "Ekipte bir karar verirken problemi en az iki çerçevede sunun (kurtarılan/kaybedilen, kazanç/kayıp); tutarsızlık ortaya çıkarsa tartışın.",
+  "Sonucu “ne kadar kaybettik” yerine “ne kadar sakladık” diye ifade etmek duygusal yükü azaltır; ama kararı nesnel rakamlarla verin.",
+  "Uzman olmanın çerçevelemeye karşı koruma sağlamadığını hatırlayın; kitapta hekimler hastalar kadar etkilendi.",
+  "Ahlaki bir sezginiz bir çerçevede güçlü, diğerinde ters yönde güçlüyse (Schelling örneği), sezginin gerçekliğe değil betimlemeye bağlı olduğunu kabul edin."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir hekim hastasına ameliyat seçeneğini anlatıyor. Hasta, ameliyatı ilk ayda “%10 ölüm riski” olarak duyunca ret eğiliminde. Aynı rakam “%90 hayatta kalma” olarak da söylenebilirdi.",
+   "soru": "Kitaba göre bu durumda en doğru yaklaşım hangisidir?",
+   "secenekler": [
+    "Hastayı korkutmamak için yalnızca hayatta kalma oranını öne çıkarmak",
+    "İki çerçeveyi de verip kararı nesnel sonuçlar üzerinden konuşmak",
+    "Ölüm oranını vurgulamak, çünkü bu her zaman daha dürüst bir çerçevedir",
+    "Hiç rakam vermeden yalnızca hekimin kendi tavsiyesini söylemek"
+   ],
+   "aciklama": "Harvard deneyinde aynı bilgi hayatta kalma çerçevesinde %84 cerrahi, ölüm çerçevesinde %50 radyasyon tercihi doğurdu. Tek bir çerçeve kararı çarpıtır; ikisini birlikte görmek Sistem 2'yi devreye sokar."
+  },
+  {
+   "durum": "Şirketiniz kartla ödemelerde ek komisyon almak istiyor. Pazarlama ekibi iki metin hazırladı: “Kartla ödemelerde %2 ek ücret” ve “Nakit ödemelerde %2 indirim.” Fiyatlar aynı.",
+   "soru": "Kitaba göre müşteri tepkisi açısından hangisi daha iyi karşılanır ve neden?",
+   "secenekler": [
+    "Ek ücret metni; insanlar şeffaf ek ücretleri genellikle daha adil bulur",
+    "İkisi de aynı karşılanır; ekonomik olarak tamamen eşdeğer oldukları için",
+    "Ek ücret metni; kayıp çerçevesi müşterinin dikkatini daha çok çeker",
+    "İndirim metni; indirimden vazgeçmek ek ücret ödemekten kolay"
+   ],
+   "aciklama": "Kredi kartı lobisinin geri çekilme pozisyonu tam olarak buydu: “nakit indirimi” etiketi. Ekonomik olarak eşdeğer ama duygusal olarak eşdeğer değil."
+  },
+  {
+   "durum": "Konser için aldığınız iki bileti (tanesi 1.500 TL) kaybettiniz. Kapıda yeni bilet satılıyor. İçinizden “3.000 TL'ye konser izlemek fazla” diye geçiyor.",
+   "soru": "Kahneman'ın önerdiği soru hangisidir?",
+   "secenekler": [
+    "“Aynı tutarda nakit kaybetseydim yine bilet alır mıydım?”",
+    "“Kaybettiğim biletlerin parasını geri alabilir miyim?”",
+    "“Konsere gitmezsem biletlerin parası boşa gitmiş olur mu?”",
+    "“Bu konser gerçekten 3.000 TL'lik bir deneyim mi?”"
+   ],
+   "aciklama": "Kaybolan biletler batık maliyettir; onları konser hesabına yazınca maliyet ikiye katlanmış görünür. Nakit kaybı çerçevesi daha iyidir: evet ise yenilerini alın."
+  },
+  {
+   "durum": "Şirket filosunu yenileyen iki müdür var. Biri 20 aracı 6 L/100 km'den 5 L/100 km'ye, diğeri 20 aracı 15 L/100 km'den 12 L/100 km'ye geçiriyor. Araçlar yılda eşit mesafe yapıyor.",
+   "soru": "Kitaptaki MPG yanılsaması mantığına göre hangisi daha çok yakıt tasarrufu sağlar?",
+   "secenekler": [
+    "Birinci müdür; yüzde olarak daha büyük iyileşme sağladı",
+    "İkisi eşit; ikisi de aynı sayıda aracı yeniledi",
+    "İkinci müdür; 100 km'de 3 litre, diğeri 1 litre tasarruf",
+    "Birinci müdür; zaten verimli araçları daha da verimli yaptı"
+   ],
+   "aciklama": "Litre/100 km doğru çerçevedir: tasarruf doğrudan okunur. Kitaptaki örnekte de 12 → 14 mpg'ye geçen Adam (119 galon) 30 → 40 mpg'ye geçen Beth'ten (83 galon) çok tasarruf etti."
+  },
+  {
+   "durum": "Bir İK müdürü, çalışanların bireysel emeklilik planına katılım oranını artırmak istiyor. Şu an çalışanlar katılmak için formda bir kutuyu işaretlemek zorunda ve katılım düşük.",
+   "soru": "Kitaptaki organ bağışı bulgusuna göre en etkili değişiklik hangisidir?",
+   "secenekler": [
+    "Katılımın faydalarını anlatan çok daha ayrıntılı bir broşür hazırlamak",
+    "Varsayılanı katılım yapıp istemeyenin kutu işaretlemesini istemek",
+    "Formu daha kısa ve sade hâle getirip işaretlenecek kutuyu büyütmek",
+    "Plana katılan her çalışana küçük bir hediye kartı vermek"
+   ],
+   "aciklama": "Organ bağışında en iyi tek öngörücü varsayılan seçenekti: çıkma (opt-out) ülkelerinde oran %100'e yakın, katılma (opt-in) ülkelerinde %4–12."
+  },
+  {
+   "durum": "Bir yatırım komitesinde iki versiyon tartışılıyor. Versiyon 1: “Bu hedge ile 1.000 birimlik pozisyonun 600'ünü kesin koruruz.” Versiyon 2: “Bu hedge ile 1.000 birimlik pozisyonun 400'ünü kesin kaybederiz.” Alternatif her iki versiyonda da aynı riskli strateji.",
+   "soru": "Asya hastalığı problemine göre ne beklenir?",
+   "secenekler": [
+    "Versiyon 1'de kesin seçenek, Versiyon 2'de riskli strateji seçilir",
+    "Versiyon 1'de riskli strateji, Versiyon 2'de kesin seçenek tercih edilir",
+    "Komite uzman olduğu için iki versiyonda da aynı kararı verir",
+    "İki versiyonda da çoğunlukla riskli strateji tercih edilir"
+   ],
+   "aciklama": "Kazanç (kurtarma/koruma) çerçevesinde riskten kaçınma, kayıp (ölüm/kaybetme) çerçevesinde risk arama görülür; halk sağlığı uzmanları da etkilenmişti."
+  },
+  {
+   "durum": "Elinizdeki bir hisseyi satmak için fiyat belirliyorsunuz ve aklınıza gelen rakam piyasa değerinin çok üstünde.",
+   "soru": "Kitaptaki konuşma cümlelerinden hangisi bu durumda en yararlı yeniden çerçevedir?",
+   "secenekler": [
+    "“Hisseyi kaybedersek ne kadar pişman oluruz?”",
+    "“Bu hisseyi alırken ne kadar ödediğimizi hatırlayalım.”",
+    "“Zarar hesabını genel gelir hesabına yazalım.”",
+    "“Ona sahip olmasaydık, ne kadar değerli bulurduk?”"
+   ],
+   "aciklama": "“Referans noktasını değiştirerek problemi yeniden çerçeveleyelim. Buna sahip olmadığımızı düşünelim; ne kadar değerli bulurduk?”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "“İtalya kazandı” ve “Fransa kaybetti” cümleleri hangi anlamda aynıdır?",
+   "secenekler": [
+    "Uyandırdıkları çağrışımlar açısından",
+    "Doğruluk koşulları açısından",
+    "Duygusal etkileri açısından",
+    "Akla getirdikleri oyuncular açısından"
+   ],
+   "aciklama": "Mantıksal açıdan doğruluk koşulları aynıdır; çağrışımlar açısından ise farklı şeyler “anlatırlar”."
+  },
+  {
+   "soru": "“Fransa kaybetti” cümlesinin akla getirdiği unutulmaz an kitapta hangisidir?",
+   "secenekler": [
+    "Zidane'ın bir İtalyan oyuncuya kafa atması",
+    "Fransa'nın uzatmada kritik bir penaltı kaçırması",
+    "İtalyan kalecinin son dakikadaki kurtarışı",
+    "Hakemin tartışmalı bir Fransız golünü iptal etmesi"
+   ],
+   "aciklama": "Fransız yıldız Zidane'ın bir İtalyan oyuncuya attığı kafa darbesi."
+  },
+  {
+   "soru": "Kahneman ve Tversky'ye göre çerçeveleme etkisi nedir?",
+   "secenekler": [
+    "Bilgi eksikliğinin kararları geciktirmesi",
+    "Olasılıkların yanlış hesaplanması",
+    "İfade biçiminin inanç ve tercihlere haksız etkisi",
+    "Seçenek sayısının artmasıyla kararların zorlaşması"
+   ],
+   "aciklama": "Çerçeveleme etkisi, aynı içeriğin farklı ifade edilmesinin yargıları haksız biçimde değiştirmesidir."
+  },
+  {
+   "soru": "“%10 şansla 95 $ kazan, %90 şansla 5 $ kaybet” ile “%10 şansla 100 $ kazandıran piyangoya 5 $ öde” karşılaştırmasında hangisi daha çok kabul alır?",
+   "secenekler": [
+    "Kumar versiyonu",
+    "İkisi eşit kabul alır",
+    "Hangisinin önce sorulduğuna bağlıdır",
+    "Piyango bileti versiyonu"
+   ],
+   "aciklama": "Kötü sonuç bir piyango biletinin bedeli olarak çerçevelenince daha kabul edilebilir gelir; kayıplar maliyetlerden çok acıtır."
+  },
+  {
+   "soru": "Richard Thaler'in panosundaki kartta ne yazıyordu?",
+   "secenekler": [
+    "“Batık maliyetleri unut.”",
+    "“Maliyetler kayıp değildir.”",
+    "“Para paradır.”",
+    "“Biraz kazanırsın, biraz kaybedersin.”"
+   ],
+   "aciklama": "Thaler lisansüstü öğrenciyken panosuna “costs are not losses” yazan bir kart iliştirmişti."
+  },
+  {
+   "soru": "Kredi kartı lobisi farklı fiyatlandırmaya izin verilirse farkın nasıl adlandırılmasını istedi?",
+   "secenekler": [
+    "Nakit indirimi",
+    "Kredi kartı ek ücreti",
+    "Hizmet bedeli",
+    "İşlem vergisi"
+   ],
+   "aciklama": "İnsanlar bir indirimden vazgeçmeyi ek ücret ödemekten daha kolay kabul eder."
+  },
+  {
+   "soru": "UCL beyin deneyinde 50 £ aldığını hayal eden katılımcıya sunulan kesin seçenek neydi?",
+   "secenekler": [
+    "SAKLA 30 £ ya da KAYBET 20 £",
+    "SAKLA 50 £ ya da KAYBET 0 £",
+    "SAKLA 20 £ ya da KAYBET 30 £",
+    "SAKLA 25 £ ya da KAYBET 25,5 £"
+   ],
+   "aciklama": "Kesin seçenek kumarın beklenen değeri olan 20 £'du: SAKLA 20 £ ya da KAYBET 30 £ olarak çerçevelendi."
+  },
+  {
+   "soru": "UCL deneyinde seçimler çerçeveye uyduğunda en çok hangi bölge etkindi?",
+   "secenekler": [
+    "Ön singulat korteks",
+    "Frontal bölge",
+    "Görsel korteks",
+    "Amigdala"
+   ],
+   "aciklama": "Duygusal uyarılmayla ilişkili amigdala, seçim çerçeveye uyduğunda en etkindi; Sistem 1'in muhtemel bir parçasıdır."
+  },
+  {
+   "soru": "Ön singulat korteks (anterior cingulate) ne zaman daha etkindi?",
+   "secenekler": [
+    "Katılımcılar SAKLA çerçevesinde kesin seçeneği seçtiğinde",
+    "KAYBET etiketine rağmen kesin seçenek seçildiğinde",
+    "Katılımcılar çark kumarını seçip kazandığında",
+    "Katılımcılar uzun süre karar vermeyi reddettiğinde"
+   ],
+   "aciklama": "Çatışma ve öz denetimle ilişkili bu bölge, Sistem 1'in eğilimine direnildiğinde etkinleşti."
+  },
+  {
+   "soru": "Çerçevelemeye en az kapılan “rasyonel” katılımcılar hakkında hangisi doğrudur?",
+   "secenekler": [
+    "En güçlü sinirsel çatışma kanıtını gösterdiler",
+    "Amigdalaları deney boyunca hiç etkinleşmedi",
+    "Frontal bir bölgede artmış etkinlik gösterdiler",
+    "Çark kumarını her denemede reddettiler"
+   ],
+   "aciklama": "Duygu ve akıl yürütmeyi birleştiren frontal bir bölgede etkinlik arttı; en çok çatışma yaşayanlar değil, az çatışmayla gerçekliğe bağlı kalanlardı."
+  },
+  {
+   "soru": "Harvard Tıp Fakültesi deneyinde “bir aylık hayatta kalma %90” çerçevesinde hekimlerin yüzde kaçı cerrahiyi seçti?",
+   "secenekler": [
+    "%50",
+    "%84",
+    "%90,5",
+    "%10"
+   ],
+   "aciklama": "Hayatta kalma çerçevesinde %84 cerrahi; ölüm çerçevesinde %50 radyasyonu tercih etti."
+  },
+  {
+   "soru": "Cerrahi–radyasyon deneyinin önemli bulgularından biri nedir?",
+   "secenekler": [
+    "Hekimler çerçevelemeye hastalardan çok daha az kapıldı",
+    "Hekimler, tıbbi bilgisi olmayanlar kadar etkilendi",
+    "İşletme öğrencileri çerçevelemeye hiç kapılmadı",
+    "Ölüm çerçevesi hekimlerin çoğunu cerrahiye yöneltti"
+   ],
+   "aciklama": "Tıp eğitimi çerçevelemeye karşı savunma sağlamadı; hekimler hastalar ve işletme öğrencileri kadar etkilendi."
+  },
+  {
+   "soru": "Kahneman'a göre insanlar neden tercihlerinin çerçeveye bağlı olduğunu nadiren keşfeder?",
+   "secenekler": [
+    "Yeniden çerçevelemek çaba ister, Sistem 2 tembeldir",
+    "Çerçeveler her zaman tek bir doğru biçimde sunulur",
+    "Sistem 1 farklı çerçeveleri otomatik olarak düzeltir",
+    "Çerçeveleme etkisi yalnızca laboratuvarlarda görülür"
+   ],
+   "aciklama": "Açık bir neden yoksa problemleri verildiği çerçeveyle pasif biçimde kabul ederiz."
+  },
+  {
+   "soru": "Asya hastalığı probleminin birinci versiyonunda A programı ne vaat ediyordu?",
+   "secenekler": [
+    "400 kişinin ölmesi",
+    "Üçte bir olasılıkla 600 kişinin kurtulması",
+    "600 kişinin tamamının kurtulması",
+    "200 kişinin kurtulması"
+   ],
+   "aciklama": "A: 200 kişi kurtulacak (kesin). A' ise aynı sonucu “400 kişi ölecek” diye anlatır."
+  },
+  {
+   "soru": "Asya hastalığı probleminin ikinci (ölüm) versiyonunda çoğunluk ne seçer?",
+   "secenekler": [
+    "Kesin seçeneği (A')",
+    "Kumarı (B')",
+    "İkisini eşit oranda",
+    "Hiçbirini"
+   ],
+   "aciklama": "İki sonuç da olumsuz çerçevelendiğinde insanlar risk arar ve kumarı seçer."
+  },
+  {
+   "soru": "Asya hastalığı problemindeki tutarsızlıkları kendilerine gösterilen kişilerin tipik tepkisi nedir?",
+   "secenekler": [
+    "Hemen ilk seçimlerini savunurlar",
+    "Kumarın her zaman doğru olduğunu söylerler",
+    "Mahcup bir sessizlik",
+    "Problemin hatalı kurulduğunu kanıtlarlar"
+   ],
+   "aciklama": "Sezgiler Sistem 1'den gelmiştir; çoğu kişi Sistem 2'sinin bu soruya cevap verecek kendi ahlaki sezgisi olmadığını fark eder."
+  },
+  {
+   "soru": "Schelling'in örneği hangi okulda ve hangi konuda geçiyor?",
+   "secenekler": [
+    "Kennedy School'da, çocuk muafiyeti",
+    "Chicago Üniversitesi'nde, emeklilik sistemi",
+    "Princeton'da, genel sağlık sigortası",
+    "Stanford'da, asgari ücret düzenlemesi"
+   ],
+   "aciklama": "Harvard'daki Kennedy School'da vergi kanunundaki çocuk muafiyeti tartışılıyordu."
+  },
+  {
+   "soru": "Schelling'in öğrencileri neden iki önermeyi birlikte reddedemezdi?",
+   "secenekler": [
+    "Çünkü iki önerme farklı vergi yıllarına ve kanunlara aitti",
+    "Çünkü ikinci önerme yalnızca zengin aileleri ilgilendiriyordu",
+    "Çünkü çocuksuz aile varsayılanı kanunen değiştirilemez",
+    "Çünkü aynı farkı biri indirim, öteki ek vergi diye sunuyordu"
+   ],
+   "aciklama": "Çocuksuz ve iki çocuklu aile arasındaki fark ilk versiyonda vergi indirimi, ikincide ek vergidir; biri reddedilirse diğeri kabul edilmelidir."
+  },
+  {
+   "soru": "Kahneman'a göre Schelling örneğinden çıkan “sert mesaj” nedir?",
+   "secenekler": [
+    "Çerçeve gerçek bir tercihi maskeler, ama gizlenen tercih bulunabilir",
+    "Ahlaki sezgiler betimlemelere bağlıdır; maskelenen tercih yoktur",
+    "Vergi kanunları her ülkede ve her zaman zenginleri kayırır",
+    "Sistem 2'nin her soruya cevap veren güçlü ahlaki sezgileri vardır"
+   ],
+   "aciklama": "Çerçeveleme altta yatan bir tercihi çarpıtan bir müdahale değildir; tercihlerimiz çerçevelenmiş problemlere aittir."
+  },
+  {
+   "soru": "Tiyatro bileti örneğinde nakit kaybı neden daha iyi bir çerçevedir?",
+   "secenekler": [
+    "Çünkü nakit kaybı bilet kaybından daha az acı verir",
+    "Çünkü kayıp her durumda batıktır, yok sayılmalıdır",
+    "Çünkü kredi kartıyla hemen yeniden ödeme yapılabilir",
+    "Çünkü tiyatro biletleri genellikle sigortalı satılır"
+   ],
+   "aciklama": "Kaybolan biletler de batık maliyettir; önemli olan şimdiki seçenekler ve sonuçlarıdır. Nakit çerçevesi bunu görmeyi sağlar."
+  },
+  {
+   "soru": "MPG örneğinde 10.000 mil giden Adam (12 → 14 mpg) kaç galon tasarruf eder?",
+   "secenekler": [
+    "83 galon",
+    "119 galon",
+    "250 galon",
+    "1.547 galon"
+   ],
+   "aciklama": "833 galondan 714 galona: 119 galon. Beth (30 → 40 mpg) ise 333'ten 250'ye: 83 galon."
+  },
+  {
+   "soru": "“The MPG Illusion” makalesi hangi yıl ve hangi dergide yayımlandı?",
+   "secenekler": [
+    "2003, Nature",
+    "2013, Nudge",
+    "2008, Science",
+    "2006, Psychological Science"
+   ],
+   "aciklama": "Larrick ve Soll, 2008, Science. 2013 etiketine kadar geçen beş yıl bir hız rekoru sayılır."
+  },
+  {
+   "soru": "2003 makalesine göre organ bağışı oranları hangisinde doğru verilmiştir?",
+   "secenekler": [
+    "Almanya ~%100, Avusturya %12",
+    "Danimarka %86, İsveç %4",
+    "Avusturya %12, Almanya %86",
+    "İsveç %86, Danimarka %4"
+   ],
+   "aciklama": "Avusturya %100'e yakın, Almanya %12; İsveç %86, Danimarka %4."
+  },
+  {
+   "soru": "Kahneman organ bağışı etkisini en iyi neyle açıklar?",
+   "secenekler": [
+    "Sistem 2'nin tembelliği",
+    "Sistem 1'in duygusal tepkisi",
+    "Kültürel farklılıklar",
+    "Dini inançlar"
+   ],
+   "aciklama": "Diğer çerçeveleme etkilerinden farklı olarak, hazırlıksız kişinin düşünme çabasından kaçınmasıyla, yani Sistem 2'nin tembelliğiyle açıklanır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Gerçekliğe bağlı (reality-bound)",
+   "arka": "Tercihlerin, seçenekleri anlatan kelimelerden değil dünya durumlarından etkilenmesi; Econ'ların özelliği."
+  },
+  {
+   "on": "İki anlam türü",
+   "arka": "Mantıksal anlam: doğruluk koşulları. Psikolojik anlam: cümleyi anlarken çağrışım makinesinde olanlar."
+  },
+  {
+   "on": "Çerçeveleme etkisi (framing effect)",
+   "arka": "İfade biçiminin inançlar ve tercihler üzerindeki haksız etkisi."
+  },
+  {
+   "on": "Kumar mı piyango bileti mi?",
+   "arka": "%10 +95 $ / %90 −5 $ ile 5 $'lık piyango (%10 → 100 $) aynıdır; piyango çerçevesi çok daha fazla kabul alır."
+  },
+  {
+   "on": "Maliyetler kayıp değildir",
+   "arka": "Thaler'in panosundaki kart. Kayıplar, maliyetlerden daha güçlü olumsuz duygu uyandırır."
+  },
+  {
+   "on": "Nakit indirimi vs. kredi kartı ek ücreti",
+   "arka": "Ekonomik olarak eşdeğer, duygusal olarak değil; insanlar indirimden kolay vazgeçer, ek ücrete direnir."
+  },
+  {
+   "on": "SAKLA 20 £ / KAYBET 30 £",
+   "arka": "50 £ başlangıç, kumarın beklenen değeri 20 £. Aynı kesin seçenek; SAKLA'da kesin seçenek, KAYBET'te kumar kayrılır."
+  },
+  {
+   "on": "Nöroekonomi",
+   "arka": "Kişi karar verirken beyninin ne yaptığını inceleyen disiplin."
+  },
+  {
+   "on": "Amigdala",
+   "arka": "Duygusal uyarılma bölgesi; seçim çerçeveye uyduğunda en etkin. Sistem 1'in muhtemel bir parçası."
+  },
+  {
+   "on": "Ön singulat korteks (anterior cingulate)",
+   "arka": "Çatışma ve öz denetim bölgesi; KAYBET etiketine rağmen kesin seçenek seçildiğinde etkin."
+  },
+  {
+   "on": "En rasyonel katılımcılar",
+   "arka": "Duygu ve aklı birleştiren frontal bölgede artmış etkinlik; az çatışmayla gerçekliğe bağlı."
+  },
+  {
+   "on": "Cerrahi vs. radyasyon",
+   "arka": "“Bir aylık hayatta kalma %90” → %84 cerrahi. “İlk ayda %10 ölüm” → %50 radyasyon. Hekimler de hastalar kadar etkilendi."
+  },
+  {
+   "on": "Yeniden çerçeveleme",
+   "arka": "Örneğin KAYBET'i SAKLA karşılığına çevirmek; çaba ister, Sistem 2 tembel olduğu için nadiren yapılır."
+  },
+  {
+   "on": "Asya hastalığı problemi",
+   "arka": "600 kişi. A: 200 kurtulur / B: 1/3 olasılıkla 600 kurtulur → çoğunluk A. A': 400 ölür / B': 1/3 olasılıkla kimse ölmez → çoğunluk B'."
+  },
+  {
+   "on": "Boş sezgiler (empty intuitions)",
+   "arka": "Tutarsızlık gösterilince mahcup sessizlik: Sistem 2'nin kendi ahlaki sezgisi yoktur."
+  },
+  {
+   "on": "Schelling'in çocuk muafiyeti",
+   "arka": "“Muafiyet zengine büyük mü olsun?” → hayır. “Çocuksuz yoksul, çocuksuz zengin kadar ek vergi mi ödesin?” → hayır. İkisi birlikte reddedilemez."
+  },
+  {
+   "on": "Ahlaki sezgi ve çerçeve",
+   "arka": "Ahlaki duygularımız gerçekliğe değil betimlemelere bağlıdır; çerçeve gizli bir tercihi maskelemez."
+  },
+  {
+   "on": "Tiyatro biletleri (2 × 80 $)",
+   "arka": "Bilet kaybolursa çoğu eve döner; 160 $ nakit kaybolursa çoğu kartla bilet alır. Nakit çerçevesi daha iyi."
+  },
+  {
+   "on": "Kahneman'ın bilet tavsiyesi",
+   "arka": "“Aynı tutarda nakit kaybetmiş olsaydın bilet alır mıydın? Evet ise, git yenilerini al.”"
+  },
+  {
+   "on": "MPG yanılsaması",
+   "arka": "Adam 12 → 14 mpg: 833 → 714 galon (119). Beth 30 → 40 mpg: 333 → 250 galon (83). Doğru çerçeve: galon/mil."
+  },
+  {
+   "on": "2013 yakıt etiketi",
+   "arka": "ABD'de ilk kez galon/mil bilgisi; ama küçük puntoyla, mpg büyük puntoyla. Makaleden 5 yıl sonra: hız rekoru."
+  },
+  {
+   "on": "Organ bağışı oranları (2003)",
+   "arka": "Avusturya ~%100 / Almanya %12; İsveç %86 / Danimarka %4."
+  },
+  {
+   "on": "Opt-out vs. opt-in",
+   "arka": "Çıkma formu (istemeyen işaretler) yüksek bağış; katılma formu (isteyen işaretler) düşük bağış. En iyi öngörücü varsayılan."
+  },
+  {
+   "on": "2 + 2 ve 13 × 37",
+   "arka": "Kahneman'ın düşünce deneyi: kutulara farklı zorlukta işlem konsa bağış oranı değişirdi; Sistem 2'nin tembelliği."
+  },
+  {
+   "on": "Rasyonel ajan kuramına karşı puan",
+   "arka": "İyi bir kuram bazı olayları imkânsız sayar; “imkânsız” olay gözlenince kuram yanlışlanır, ama kuramlar yanlışlandıktan sonra da uzun yaşar."
+  },
+  {
+   "on": "Speaking of: genel gelir",
+   "arka": "“Kaybı ‘genel gelir’ zihinsel hesabına yaz, kendini daha iyi hissedersin!”"
+  },
+  {
+   "on": "Speaking of: e-posta listesi",
+   "arka": "“Listeden çıkmak için kutu işaretlemeni istiyorlar. Katılmak için işaretlemeni isteselerdi listeleri küçülürdü!”"
+  },
+  {
+   "on": "Speaking of: sakladık mı kaybettik mi",
+   "arka": "“Sonucu ne kadar kaybettikleriyle değil, ne kadar sakladıklarıyla çerçevelerlerse daha iyi hissedecekler.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Şemadaki iki alt kutu, 50 £ aldığını hayal eden bir katılımcıya sunulan kesin seçeneği gösteriyor. Bu iki kutu nesnel olarak neyi temsil eder?",
+   "secenekler": [
+    "Biri diğerinden 10 £ daha kârlı iki ayrı seçeneği",
+    "Aynı sonucun iki farklı çerçevesini",
+    "Biri kesin, diğeri riskli iki ayrı seçeneği",
+    "Beklenen değeri farklı iki ayrı kumarı"
+   ],
+   "aciklama": "50 £'dan 20 £ saklamak ile 30 £ kaybetmek tamamen aynı sonuçtur; yalnızca çerçeve farklıdır."
+  },
+  {
+   "soru": "Şemadaki deneyde katılımcıların kesin seçeneği tercih etme eğilimi hangi kutuda daha güçlü olur?",
+   "secenekler": [
+    "Sağdaki kutuda, çünkü kayıptan kaçınma kesinliği artırır",
+    "İki kutuda eşit, çünkü sonuç nesnel olarak aynı",
+    "Hiçbirinde, çünkü çark her zaman tercih edilir",
+    "Soldaki kutuda, çünkü kelime yaklaşma eğilimi uyandırır"
+   ],
+   "aciklama": "SAKLA kelimesi kesin seçeneğe yaklaşma, KAYBET kelimesi ondan kaçınma (kumara yönelme) eğilimi uyandırır."
+  },
+  {
+   "soru": "Şemadaki çark kumarında beyaz kazandırır (50 £), siyah hiçbir şey vermez. Kesin seçeneğin kumarın beklenen değerine eşit olduğu bilindiğine göre, beyazın payı yaklaşık ne kadardır?",
+   "secenekler": [
+    "%20",
+    "%30",
+    "%40",
+    "%62,5"
+   ],
+   "aciklama": "Kesin seçenek 20 £ = 50 £ × beyaz payı; beyaz payı %40'tır."
+  },
+  {
+   "soru": "Katılımcı sağdaki kutunun etiketine rağmen kesin seçeneği seçerse, beyin görüntülemesinde hangi bölgenin daha etkin olması beklenir?",
+   "secenekler": [
+    "Ön singulat korteks",
+    "Amigdala (duygu merkezi)",
+    "Görsel korteks",
+    "Beyincik (serebellum)"
+   ],
+   "aciklama": "Çatışma ve öz denetimle ilişkili ön singulat, Sistem 1'in eğilimine direnildiğinde daha etkindi."
+  }
+ ]
+}

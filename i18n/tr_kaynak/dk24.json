@@ -1,0 +1,575 @@
+{
+ "id": "dk24",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Kullanılabilirlik, Duygu ve Risk",
+ "alt": "Ölüm nedenleri, duygu sezgisi, uzman–halk tartışması ve kullanılabilirlik çağlayanları",
+ "ozet": "Kullanılabilirlik, risk algısını derinden çarpıtır: medyada çok yer bulan ölüm nedenleri olduğundan sık, sessiz olanlar olduğundan nadir sanılır. Slovic’in duygu sezgisi, “Bunu seviyor muyum?” sorusunun “Ne düşünüyorum?” sorusunun yerine geçtiğini gösterir. Kahneman, risk politikasında Slovic ile Sunstein arasındaki tartışmayı, kullanılabilirlik çağlayanlarını ve olasılık ihmalini anlatıyor.",
+ "dersler": [
+  {
+   "baslik": "Felaket, kaygı, gevşeme döngüsü: Kunreuther’in gözlemi",
+   "metin": "Ekonomist Howard Kunreuther, kullanılabilirlik etkilerinin felaketlerden sonra sigorta alımı ve koruyucu önlem örüntüsünü açıkladığını fark etti. Kurbanlar ve kıl payı kurtulanlar felaketten sonra çok endişelidir. Her büyük depremden sonra Kaliforniyalılar bir süre sigorta almakta ve önlem almakta çok titizdir: kazanlarını sabitler, bodrum kapılarını sele karşı yalıtır, acil durum malzemelerini düzenli tutarlar. Ama felaketin anısı zamanla soluklaşır, endişe ve titizlik de onunla birlikte azalır. Hafızanın bu dinamiği, büyük acil durumlar üzerine çalışanların bildiği felaket–kaygı–artan gevşeklik döngülerini açıklar. Kunreuther ayrıca bireylerin ya da devletlerin koruyucu önlemlerinin genellikle gerçekten yaşanmış en kötü felakete göre tasarlandığını gözlemledi. Firavunlar Mısır’ından beri toplumlar taşan nehirlerin en yüksek su seviyesini kaydedip ona göre hazırlanmış, selin bu seviyeyi aşmayacağını varsaymışlardır. Daha kötü bir felaketin görüntüsü kolay akla gelmez.",
+   "noktalar": [
+    "Felaketten sonra sigorta ve önlem artar, anı soldukça azalır",
+    "Döngü: felaket → kaygı → artan gevşeklik",
+    "Önlemler yaşanmış en kötü felakete göre tasarlanır",
+    "Firavunlar Mısır’ı: en yüksek su seviyesine göre hazırlık",
+    "Daha kötüsünün görüntüsü kolay akla gelmez"
+   ]
+  },
+  {
+   "baslik": "Ölüm nedenleri araştırması: medya algıyı nasıl çarpıtır",
+   "metin": "Eugene’deki Paul Slovic, uzun süreli çalışma arkadaşı Sarah Lichtenstein ve eski öğrencileri Baruch Fischhoff, halkın risk algısı üzerine çığır açan çalışmalar yaptı. Katılımcılara diyabet–astım ya da felç–kazalar gibi ölüm nedeni çiftleri soruldu: hangisi daha sık, oran ne? Yargılar dönemin sağlık istatistikleriyle karşılaştırıldı. Felç, tüm kazaların toplamının neredeyse iki katı ölüme yol açtığı hâlde katılımcıların %80’i kaza ölümünü daha olası buldu. Hortumlar astımdan daha sık öldürücü sanıldı, oysa astım 20 kat daha fazla ölüme yol açıyordu. Yıldırım çarpması botulizmden daha az olası sanıldı, oysa 52 kat daha sıktı. Hastalıktan ölüm kaza ölümünden 18 kat olasıyken ikisi yaklaşık eşit sanıldı. Kaza ölümü diyabetten 300 kattan fazla olası sanıldı, gerçek oran ise 1’e 4’tü.",
+   "noktalar": [
+    "Felç ≈ tüm kazaların 2 katı; ama %80 kazayı daha olası buldu",
+    "Astım hortumdan 20 kat ölümcül; hortum daha sık sanıldı",
+    "Yıldırım botulizmden 52 kat sık; daha az olası sanıldı",
+    "Hastalık kazadan 18 kat olası; eşit sanıldı",
+    "Kaza diyabetten 300+ kat sanıldı; gerçek oran 1:4"
+   ]
+  },
+  {
+   "baslik": "Kafamızdaki dünya gerçeğin kopyası değildir",
+   "metin": "Ders açık: ölüm nedenlerine dair tahminler medyanın haber yapma biçimiyle çarpıtılır. Haberler de yeniliğe ve dokunaklılığa doğru yanlıdır. Medya sadece halkın neyle ilgilendiğini şekillendirmez, halk tarafından da şekillendirilir; editörler belirli konuların ve görüşlerin geniş yer bulması yönündeki talebi görmezden gelemez. Botulizm gibi sıra dışı olaylar orantısız ilgi görür ve gerçekte olduklarından daha az sıra dışı algılanır. Yazara göre kafamızdaki dünya gerçekliğin kesin bir kopyası değildir; olayların sıklığına dair beklentilerimiz, maruz kaldığımız mesajların yaygınlığı ve duygusal yoğunluğuyla çarpıtılır. Ölüm nedeni tahminleri, çağrışım hafızasındaki fikir aktivasyonunun neredeyse doğrudan bir temsilidir ve ikamenin iyi bir örneğidir.",
+   "noktalar": [
+    "Medya haberleri yeniliğe ve dokunaklılığa yanlıdır",
+    "Medya halkı şekillendirir, halk da medyayı",
+    "Sıra dışı olaylar (botulizm) daha az sıra dışı sanılır",
+    "Sıklık beklentisi = mesajların yaygınlığı + duygusal yoğunluğu"
+   ]
+  },
+  {
+   "baslik": "Duygu sezgisi (affect heuristic) ve Damasio",
+   "metin": "Slovic ve ekibi daha derin bir şey gördü: çeşitli risklere dair fikirlerin akla gelme kolaylığı ile bu risklere duygusal tepkiler birbirinden ayrılamaz biçimde bağlıdır. Korkutucu düşünceler ve görüntüler özellikle kolay akla gelir; akıcı ve canlı tehlike düşünceleri de korkuyu büyütür. Slovic sonunda duygu sezgisi kavramını geliştirdi: insanlar duygularına danışarak yargıda bulunur ve karar verir: Bunu seviyor muyum? Nefret ediyor muyum? Ne kadar güçlü hissediyorum? Hayatın pek çok alanında insanlar duygularını ve yaklaşma–kaçınma eğilimlerini doğrudan yansıtan görüş ve seçimler yapar, çoğu zaman bunu fark etmeden. Duygu sezgisi bir ikame örneğidir: kolay sorunun (“Bu konuda ne hissediyorum?”) cevabı çok daha zor bir sorunun (“Bu konuda ne düşünüyorum?”) cevabı yerine geçer. Slovic görüşlerini nörobilimci Antonio Damasio’nun çalışmalarına bağladı: Damasio’ya göre sonuçlara dair duygusal değerlendirmeler ve bunlara eşlik eden bedensel durumlar karar vermede merkezi rol oynar. Karar öncesinde uygun duyguları göstermeyen insanlar, örneğin beyin hasarı yüzünden, iyi karar verme yeteneğinde de bozulma gösterir. Kötü sonuçlardan “sağlıklı bir korku” duyamamak felaket bir kusurdur.",
+   "noktalar": [
+    "Kolay akla gelme ile duygusal tepki iç içe",
+    "Duygu sezgisi: “Seviyor muyum, nefret mi ediyorum?”",
+    "İkame: “Ne hissediyorum?” → “Ne düşünüyorum?” yerine",
+    "Damasio: duygular ve bedensel durumlar kararı yönlendirir",
+    "Uygun duygu yoksa karar kalitesi bozulur (“sağlıklı korku”)"
+   ]
+  },
+  {
+   "baslik": "Duygusal kuyruk rasyonel köpeği sallar: teknoloji deneyi",
+   "metin": "Slovic’in ekibi su florlama, kimya tesisleri, gıda koruyucuları ve otomobil gibi teknolojilere dair görüşleri araştırdı ve katılımcılardan bunların faydalarını ve risklerini değerlendirmelerini istedi. Deneyin en iyi kısmı sonra geldi: katılımcılar çeşitli teknolojilerin lehine kısa metinler okudu. Bazı metinler teknolojinin çok sayıda faydasını, bazıları risklerinin düşüklüğünü vurguluyordu. Mesajlar teknolojilerin duygusal çekiciliğini değiştirdi. Çarpıcı bulgu şuydu: faydaları öven mesajı okuyanlar, risk hakkında hiçbir yeni kanıt almadıkları hâlde, teknolojinin risklerine dair inançlarını da değiştirdi; artık daha çok sevdikleri teknoloji daha az riskli görünüyordu. Benzer biçimde sadece risklerin hafif olduğu söylenenler faydalar hakkında da daha olumlu düşünmeye başladı. Psikolog Jonathan Haidt’in başka bir bağlamda dediği gibi: “Duygusal kuyruk rasyonel köpeği sallar.” Duygu sezgisi gerçeklikten çok daha düzenli bir dünya yaratır: iyi teknolojilerin maliyeti az, kötülerin hiç faydası yoktur ve bütün kararlar kolaydır. Gerçek dünyada ise çoğu zaman faydalar ile maliyetler arasında acı ödünleşimlerle karşılaşırız.",
+   "noktalar": [
+    "Teknolojiler: su florlama, kimya tesisleri, gıda koruyucuları, otomobil",
+    "Fayda mesajı → risk algısı da düştü (yeni kanıt olmadan)",
+    "Düşük risk mesajı → fayda algısı da arttı",
+    "Haidt: “Duygusal kuyruk rasyonel köpeği sallar”",
+    "Gerçek dünyada fayda ile maliyet arasında ödünleşim vardır"
+   ]
+  },
+  {
+   "baslik": "Halk ve uzmanlar: Slovic’in bakışı",
+   "metin": "Slovic’in çizdiği “Bay ve Bayan Vatandaş” portresi pek iltifat edici değildir: akıldan çok duyguyla yönlenen, önemsiz ayrıntılarla kolayca etkilenen ve düşük olasılıklar ile ihmal edilebilir düşüklükteki olasılıklar arasındaki farka yeterince duyarlı olmayan biri. Uzmanlar sayılarla çok daha iyidir ve aynı önyargıları daha hafif biçimde gösterir, ama risk yargıları çoğu zaman halktan farklılaşır. Slovic bu farkın bir kısmının gerçek bir değer çatışmasını yansıttığını vurgular. Uzmanlar riski çoğunlukla kaybedilen hayat (ya da yaşam yılı) sayısıyla ölçer; halk ise “iyi ölümler” ile “kötü ölümler” arasında, ya da rastgele kaza ölümleri ile kayak gibi gönüllü etkinliklerde olan ölümler arasında ayrım yapar. Sadece vaka sayan istatistikler bu meşru ayrımları gözden kaçırır. Slovic’e göre halkın risk kavrayışı uzmanlarınkinden daha zengindir; bu yüzden uzmanların yönetmesi ve görüşlerinin sorgusuz kabul edilmesi fikrine güçlü biçimde karşı çıkar: “Her iki taraf da diğerinin içgörüsüne ve zekâsına saygı duymalı.”",
+   "noktalar": [
+    "Halk: duyguyla yönlenir, ayrıntıyla etkilenir, düşük olasılıkları ayırt edemez",
+    "Uzmanlar: sayılarda üstün, önyargıları daha hafif",
+    "Değer çatışması: uzman hayat sayar, halk “iyi/kötü ölüm” ayırır",
+    "Gönüllü (kayak) ve rastgele ölümler farklı algılanır",
+    "“Her iki taraf da diğerinin zekâsına saygı duymalı”"
+   ]
+  },
+  {
+   "baslik": "“Risk” nesnel değildir: tanımlamak bir güç gösterisidir",
+   "metin": "Slovic, risk politikasının tek başına uzmanlara bırakılmaması için uzmanlığın temelini de sorguladı: riskin nesnel olduğu fikrini. Ona göre “risk” zihnimizden ve kültürümüzden bağımsız olarak “dışarıda” ölçülmeyi bekleyen bir şey değildir. İnsanlar hayatın tehlikeleri ve belirsizlikleriyle başa çıkmak için risk kavramını icat etmiştir; tehlikeler gerçektir ama “gerçek risk” ya da “nesnel risk” diye bir şey yoktur. Bunu göstermek için havaya zehirli madde salınmasıyla ilişkili ölüm riskini tanımlamanın, “milyon kişi başına ölüm”den “üretilen milyon dolarlık ürün başına ölüm”e uzanan dokuz yolunu sıralar. Riskin değerlendirilmesi ölçü seçimine bağlıdır ve bu seçim bir sonucu tercih etme isteğiyle yapılmış olabilir. Slovic’in vardığı sonuç: “Riski tanımlamak bu yüzden bir güç egzersizidir.” Yazar, yargı psikolojisi deneylerinden bu kadar çetrefil politika sorularına varılmasını şaşırtıcı bulsa da politikanın sonunda insanlarla, onların ne istediği ve neyin onlar için iyi olduğuyla ilgili olduğunu hatırlatır.",
+   "noktalar": [
+    "Slovic: “gerçek risk” ya da “nesnel risk” yoktur",
+    "Risk, tehlikeyle başa çıkmak için icat edilmiş bir kavram",
+    "Zehirli madde salınımı riskinin 9 farklı tanımı",
+    "Ölçü seçimi istenen sonuca göre yapılabilir",
+    "“Riski tanımlamak bir güç egzersizidir”"
+   ]
+  },
+  {
+   "baslik": "Sunstein’ın karşı görüşü: uzmanlar popülizme karşı set",
+   "metin": "Kahneman’ın çok beğendiği bir başka dostu, ABD’nin önde gelen hukuk akademisyenlerinden Cass Sunstein, uzman–vatandaş meselesinde Slovic’e keskin biçimde karşı çıkar ve uzmanları “popülist” aşırılıklara karşı bir set olarak savunur. Sunstein’a göre ABD’deki düzenleme sistemi önceliklerini çok kötü belirler; bu, dikkatli nesnel analizden çok kamuoyu baskısına tepkiyi yansıtır. Risk düzenlemesi ve risk azaltmaya yönelik devlet müdahalesi, maliyet ve faydaların rasyonel tartılmasıyla yönlendirilmelidir; bunun doğal birimleri kurtarılan hayat sayısı (ya da gençleri kurtarmaya daha çok ağırlık veren kurtarılan yaşam yılı) ve ekonomiye dolar cinsinden maliyettir. Kötü düzenleme hem hayatları hem parayı israf eder; ikisi de nesnel olarak ölçülebilir. Sunstein, riskin öznel olduğu argümanına ikna olmamıştır; bilimin, uzmanlığın ve dikkatli müzakerenin nesnellik sağlayabileceğine inanır. Ona göre risklere yanlı tepkiler kamu politikasındaki tutarsız ve yanlış önceliklerin önemli bir kaynağıdır; yasa koyucular hem siyasi hassasiyetten hem de aynı bilişsel önyargılara sahip oldukları için vatandaşların akıl dışı kaygılarına fazla duyarlı olabilir.",
+   "noktalar": [
+    "Sunstein uzmanları popülist aşırılıklara karşı set olarak görür",
+    "ABD düzenlemesi öncelikleri kötü belirliyor (kamuoyu baskısı)",
+    "Ölçü: kurtarılan hayat / yaşam yılı ve dolar maliyeti",
+    "Risk nesnel ölçülebilir: bilim, uzmanlık, müzakere",
+    "Yasa koyucular aynı önyargılara sahip ve baskıya açık"
+   ]
+  },
+  {
+   "baslik": "Kullanılabilirlik çağlayanı (availability cascade)",
+   "metin": "Sunstein ve hukukçu Timur Kuran, önyargıların politikaya akış mekanizmasına bir ad verdiler: kullanılabilirlik çağlayanı. Onlara göre sosyal bağlamda “bütün sezgiler eşittir ama kullanılabilirlik diğerlerinden daha eşittir.” Burada kullanılabilirlik sıklık dışı yargılar için de kullanılır: bir fikrin önemi çoğu zaman o fikrin akla gelme akıcılığıyla (ve duygusal yüküyle) yargılanır. Çağlayan, görece küçük bir olayın medya haberleriyle başlayıp kamusal paniğe ve büyük çaplı devlet müdahalesine uzanabilen, kendi kendini besleyen bir olaylar zinciridir. Bir risk haberi halkın bir kesiminin ilgisini çeker, insanlar tedirgin olur; bu duygusal tepki başlı başına haber olur, daha çok habere ve daha çok kaygıya yol açar. Döngü bazen sürekli endişe verici haber akışı sağlamaya çalışan “kullanılabilirlik girişimcileri” tarafından bilerek hızlandırılır. Medya dikkat çekici manşetler için yarıştıkça tehlike abartılır. Korkuyu yatıştırmaya çalışan bilim insanları az ilgi görür ve ilginin çoğu düşmancadır; tehlikenin abartıldığını söyleyen herkes “iğrenç bir örtbas” ile ilişkilendirilir. Konu herkesin aklında olduğu için siyasi önem kazanır ve siyasi sistemin tepkisi kamu duygusunun yoğunluğuyla yönlenir. Çağlayan öncelikleri yeniden belirlemiştir; diğer riskler ve kaynakların kamu yararına kullanılabileceği diğer yollar arka plana düşer.",
+   "noktalar": [
+    "Kuran ve Sunstein: “kullanılabilirlik diğerlerinden daha eşittir”",
+    "Fikrin önemi, akla gelme akıcılığı ve duygusal yüküyle yargılanır",
+    "Zincir: haber → kaygı → daha çok haber → panik → devlet müdahalesi",
+    "“Kullanılabilirlik girişimcileri” akışı bilerek besler",
+    "Yatıştırmaya çalışan bilim insanları “örtbasçı” sayılır"
+   ]
+  },
+  {
+   "baslik": "Love Canal ve Alar: iki tartışmalı çağlayan",
+   "metin": "Love Canal’da 1979’un yağışlı mevsiminde gömülü zehirli atıklar açığa çıktı; su standart sınırların çok üstünde kirlendi ve kötü bir koku yayıldı. Öfkeli ve korkmuş sakinlerden Lois Gibbs ilgiyi canlı tutmak için özellikle etkindi. Çağlayan standart senaryoyla ilerledi: zirvede her gün Love Canal haberleri çıkıyor, tehlikenin abartıldığını söyleyen bilim insanları görmezden geliniyor ya da susturuluyordu; ABC News “The Killing Ground” adlı bir program yayımladı, meclisin önünde boş bebek tabutları taşındı. Çok sayıda sakin devlet masrafıyla taşındı ve zehirli atık kontrolü 1980’lerin baş çevre sorunu oldu. Temizliği zorunlu kılan CERCLA yasası bir Süperfon kurdu ve önemli bir başarı sayılıyor; ama pahalıydı ve bazılarına göre aynı para başka önceliklere harcansa çok daha fazla hayat kurtarabilirdi. Sağlığa gerçek zarar iddiaları kanıtlanmış görünmüyor; Kuran ve Sunstein olayı neredeyse bir sahte-olay gibi yazdı, çevreciler ise hâlâ “Love Canal felaketi” diyor. 1989’daki Alar olayında da görüşler bölünmüş. Alar, elmaların büyümesini düzenleyip görünüşünü iyileştirmek için püskürtülen bir kimyasaldı. Korku, devasa dozlarda tüketildiğinde fare ve sıçanlarda kanserli tümörlere yol açtığı haberleriyle başladı. Konu gündemi sardı; aktris Meryl Streep Kongre’de ifade verdi. Elma sektörü büyük zarar gördü; bir vatandaş elma suyunu lavaboya dökmenin mi zehirli atık sahasına götürmenin mi daha güvenli olduğunu sordu. Üretici ürünü geri çekti, FDA yasakladı. Sonraki araştırmalar maddenin olası kanserojen olarak çok küçük bir risk taşıyabileceğini doğruladı; ama olay küçük bir soruna devasa bir aşırı tepkiydi. Daha az sağlıklı elma tüketildiği için olayın halk sağlığına net etkisi muhtemelen olumsuzdu.",
+   "noktalar": [
+    "Love Canal (1979): gömülü atık, Lois Gibbs, “The Killing Ground”, bebek tabutları",
+    "Sonuç: tahliye, CERCLA ve Süperfon; sağlık zararı kanıtlanmış görünmüyor",
+    "Alar (1989): elmaya püskürtülen kimyasal; devasa dozda kemirgenlerde tümör",
+    "Meryl Streep Kongre’de; üretici geri çekti, FDA yasakladı",
+    "Net etki muhtemelen olumsuz: daha az elma tüketildi"
+   ]
+  },
+  {
+   "baslik": "Olasılık ihmali ve terörizm",
+   "metin": "Alar hikâyesi zihnimizin küçük risklerle başa çıkmadaki temel bir sınırını gösterir: onları ya tamamen görmezden geliriz ya da çok fazla ağırlık veririz; arası yok. Partiden geç kalan genç kızını bekleyen her ebeveyn bu duyguyu bilir: aslında (neredeyse) endişelenecek bir şey olmadığını bilirsiniz ama felaket görüntülerinin aklınıza gelmesine engel olamazsınız. Slovic’in savunduğu gibi endişenin miktarı zarar olasılığına yeterince duyarlı değildir; payı, yani haberde gördüğünüz trajik hikâyeyi hayal edersiniz, paydayı düşünmezsiniz. Sunstein bu örüntüye “olasılık ihmali” (probability neglect) adını verdi. Olasılık ihmali ile çağlayanların sosyal mekanizmalarının birleşimi küçük tehditlerin kaçınılmaz olarak aşırı abartılmasına yol açar. Yazara göre bugünün dünyasında kullanılabilirlik çağlayanı yaratma sanatının en önemli uygulayıcıları teröristlerdir. 11 Eylül gibi birkaç korkunç istisna dışında terör saldırılarındaki kayıplar diğer ölüm nedenlerine göre çok azdır. Yoğun terör kampanyalarının hedefi olan İsrail gibi ülkelerde bile haftalık kayıp sayısı neredeyse hiçbir zaman trafik ölümlerine yaklaşmadı. Fark, iki riskin kullanılabilirliğindedir; medyada sonsuz tekrarlanan dehşet verici görüntüler herkesi diken üstünde tutar. Yazar kendi deneyiminden, kendini tam bir sükûnete ikna etmenin zor olduğunu söylüyor: terörizm doğrudan Sistem 1’e konuşur.",
+   "noktalar": [
+    "Küçük riskler: ya tamamen yok sayılır ya da aşırı ağırlık verilir",
+    "Geç kalan genç kız: payı (trajik hikâye) görürüz, paydayı değil",
+    "Sunstein: olasılık ihmali (probability neglect)",
+    "İsrail’de haftalık terör kayıpları trafik ölümlerine neredeyse hiç yaklaşmadı",
+    "Terörizm doğrudan Sistem 1’e konuşur"
+   ]
+  },
+  {
+   "baslik": "Kahneman’ın sentezi ve “Kullanılabilirlik çağlayanları üzerine konuşurken”",
+   "metin": "Kahneman iki dostu arasındaki tartışmada nerede duruyor? Kullanılabilirlik çağlayanları gerçektir ve kamu kaynaklarının dağılımında öncelikleri şüphesiz çarpıtır. Sunstein, karar vericileri kamuoyu baskısından yalıtacak, kaynakların bütün riskleri ve kaynakları geniş açıdan gören tarafsız uzmanlarca dağıtılacağı mekanizmalar arar. Slovic ise uzmanlara daha az, halka biraz daha çok güvenir ve uzmanları halkın duygularından yalıtmanın halkın reddedeceği politikalar üreteceğini, bunun demokraside imkânsız bir durum olduğunu söyler. Yazar ikisine de katılıyor. Akıl dışı korkuların ve çağlayanların risk politikasına etkisinden Sunstein gibi rahatsız; ama Slovic gibi yaygın korkuların, akıl dışı olsalar bile, politika yapıcılarca göz ardı edilmemesi gerektiğine inanıyor. Rasyonel olsun ya da olmasın korku acı verir ve insanı zayıflatır; politika yapıcılar halkı sadece gerçek tehlikelerden değil korkudan da korumaya çalışmalıdır. Çağlayanların uzun vadeli bir faydası da olabilir: risk sınıflarına dikkat çekip risk azaltma bütçesini büyütebilirler; Love Canal zehirli atığa aşırı kaynak ayrılmasına yol açmış olabilir ama çevre kaygılarının öncelik düzeyini de yükseltti. Demokrasi kaçınılmaz olarak dağınıktır; psikoloji, uzmanların bilgisini halkın duygu ve sezgileriyle birleştiren risk politikalarının tasarımına bilgi sağlamalıdır. Bölüm sonu cümleleri: büyük faydası olup hiç maliyeti olmayan bir yenilik hakkında coşkuyla konuşan biri için duygu sezgisinden şüphelenin; medya ve halkın şişirdiği, ekranları kaplayan bir “olmayan olay” bir kullanılabilirlik çağlayanıdır.",
+   "noktalar": [
+    "Sunstein: karar vericileri kamuoyu baskısından yalıt",
+    "Slovic: halkın reddedeceği politika demokraside imkânsız",
+    "Kahneman ikisine de katılıyor: korku da politika konusudur",
+    "Çağlayanların faydası olabilir: risk bütçesini ve dikkati artırır",
+    "“Faydası büyük, maliyeti yok” coşkusu → duygu sezgisi şüphesi",
+    "“Medyanın şişirdiği olmayan olay” → kullanılabilirlik çağlayanı"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir riskin büyüklüğünü düşünürken haberde gördüğün trajik hikâyeyi (payı) değil, o riskin kaç kişiden kaçında gerçekleştiğini (paydayı) sor.",
+  "Bir felaketten hemen sonra aldığın önlemleri anı soldukça bırakma eğiliminde olduğunu bil; sigorta ve acil durum hazırlığını takvime bağla.",
+  "Önlemlerini sadece “şimdiye kadar yaşanan en kötü”ye göre değil, daha kötüsünün olabileceğini varsayarak planla.",
+  "Bir yatırımı ya da ürünü çok sevdiğinde risklerini olduğundan düşük görme eğiliminde olduğunu hatırla; fayda ve riski ayrı ayrı yaz.",
+  "“Büyük faydası var, hiç maliyeti yok” cümlesini duyduğunda (kendinden bile) duygu sezgisinden şüphelen.",
+  "Bir şirket hakkında çok olumlu bir haber okuduysan, riskleri hakkındaki görüşünün de yeni kanıt olmadan değişmiş olabileceğini kontrol et.",
+  "Gündemi sarmış bir korku haberi gördüğünde, haberin kendisinin mi yoksa insanların tepkisinin mi haber olduğunu ayırt et.",
+  "Bir riski yatıştırmaya çalışan uzmanları otomatik olarak “örtbasçı” sayma; kanıtlarına bak.",
+  "Risk kıyaslarken “hangisi daha çok konuşuluyor?” değil, “hangisi daha çok can alıyor?” diye sor (ör. trafik vs terör).",
+  "Bir risk ölçüsünü değerlendirirken hangi tanımın (kişi başı, yıl başı, ürün başı) seçildiğine ve neden seçildiğine dikkat et.",
+  "Korkuyu akıl dışı bulsan bile ciddiye al; yazara göre korku gerçek bir acıdır ve yönetilmesi gerekir.",
+  "Medyada az yer bulan sessiz riskleri (felç, diyabet, astım gibi) düzenli olarak gerçek istatistiklerle karşılaştır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bölgende büyük bir sel oldu. Komşuların hemen sel sigortası yaptırdı. Üç yıl sonra çoğu poliçeyi yenilemedi; “artık öyle bir şey olmaz” diyorlar.",
+   "soru": "Bölüme göre bu örüntüyü en iyi ne açıklar?",
+   "secenekler": [
+    "Selin anısı soldukça kaygı ve titizlik de azalıyor",
+    "Sel riskinin bölgede gerçekten ortadan kalkmış olması",
+    "Sigorta şirketlerinin primleri bilerek artırması",
+    "Komşuların selin tekrarlamayacağını hesaplamış olması"
+   ],
+   "aciklama": "Kunreuther’in gözlemi: felaketten sonra önlem alınır, anı soldukça endişe ve titizlik azalır. Felaket–kaygı–gevşeklik döngüsü hafızanın dinamiğiyle açıklanır."
+  },
+  {
+   "durum": "Bir arkadaşın, havada asılı kalan teleferik kazası haberlerinden sonra kayak tatilini iptal ediyor ama her gün emniyet kemeri takmadan araç kullanıyor.",
+   "soru": "Bu tutarsızlığı bölümle en iyi hangisi açıklar?",
+   "secenekler": [
+    "Kayak gerçekten trafikten çok daha tehlikeli bir etkinliktir",
+    "Dramatik ve medyatik riskler, sessiz risklerden sık sanılır",
+    "Emniyet kemeri kısa yolculuklarda koruma sağlamaz zaten",
+    "Arkadaşın riskleri istatistiklere göre dikkatle tartıyor"
+   ],
+   "aciklama": "Ölüm nedenleri araştırmasındaki gibi, medyada çok yer bulan dramatik ölümler olduğundan sık, sessiz riskler olduğundan nadir algılanır."
+  },
+  {
+   "durum": "Bir yatırımcı, çok heyecan duyduğu yeni bir teknoloji şirketinin sunumunu izledi. Sunum sadece faydaları anlatıyordu ama yatırımcı artık şirketin risklerinin de “çok düşük” olduğunu düşünüyor.",
+   "soru": "Slovic’in deneyine göre ne oldu?",
+   "secenekler": [
+    "Sunum risklere dair gizli ama güçlü kanıtlar içeriyordu",
+    "Yatırımcı riskleri analiz edip düşük buldu",
+    "Fayda mesajı, kanıt olmadan risk algısını da düşürdü",
+    "Teknoloji şirketlerinin riski genelde düşüktür"
+   ],
+   "aciklama": "Faydaları öven mesajı okuyanlar, yeni kanıt almadan risk inançlarını da değiştirdi. “Duygusal kuyruk rasyonel köpeği sallar.”"
+  },
+  {
+   "durum": "Bir belediye meclisinde hava kirliliğiyle ilgili riskin nasıl raporlanacağı tartışılıyor: bir grup “kişi başına ölüm”, diğer grup “üretim birimi başına ölüm” ölçüsünü savunuyor.",
+   "soru": "Slovic’in görüşüne göre bu tartışmada ne oluyor?",
+   "secenekler": [
+    "Ölçü seçimi sonucu etkilediği için bir güç mücadelesi var",
+    "Sadece biri doğru, nesnel ölçüdür; diğeri tamamen hatalıdır",
+    "Hangi ölçünün seçildiği sonucu hiçbir biçimde etkilemez",
+    "Bu tür teknik tartışmalar halkı hiç ilgilendirmez"
+   ],
+   "aciklama": "Slovic’e göre risk değerlendirmesi ölçü seçimine bağlıdır ve seçim istenen sonuca göre yapılabilir: “Riski tanımlamak bir güç egzersizidir.”"
+  },
+  {
+   "durum": "Bir gıda katkı maddesi hakkında çıkan tek bir haber sosyal medyada patladı; ünlüler paylaşım yaptı, haber kanalları her gün konuyu işliyor. Maddeyi savunan bir toksikoloğa “kimden para aldın?” diye saldırılıyor ve meclis acil yasak tartışıyor.",
+   "soru": "Bu süreç bölümdeki hangi kavrama karşılık gelir?",
+   "secenekler": [
+    "Çapalama ve yetersiz ayarlama",
+    "Kullanılabilirlik çağlayanı",
+    "Ortalamaya doğru gerileme",
+    "Sıcak el (hot hand) yanılgısı"
+   ],
+   "aciklama": "Küçük bir haberle başlayıp kaygı, daha çok haber, yatıştırmaya çalışanların “örtbasçı” sayılması ve siyasi müdahaleyle süren kendi kendini besleyen zincir, kullanılabilirlik çağlayanıdır."
+  },
+  {
+   "durum": "Kızın gece yarısı eve dönmedi ve telefonu kapalı. Kızının büyük ihtimalle arkadaşında olduğunu biliyorsun ama aklına sürekli haberde gördüğün korkunç olaylar geliyor.",
+   "soru": "Bölüme göre burada işleyen mekanizma nedir?",
+   "secenekler": [
+    "Zihin olasılığı doğru hesaplayıp riski gerçekten yüksek buluyor",
+    "Endişe, zarar olasılığından çok trajik hikâyeye bağlı",
+    "Haberler gerçek riski doğru ve dengeli biçimde yansıtıyor",
+    "Ebeveynler küçük riskleri her zaman yok sayar"
+   ],
+   "aciklama": "Slovic’e göre endişenin miktarı olasılığa yeterince duyarlı değildir: payı (trajik hikâye) hayal ederiz, paydayı düşünmeyiz. Sunstein buna olasılık ihmali diyor."
+  },
+  {
+   "durum": "Bir arkadaşın, şirketinin yeni ürününün “müthiş faydaları olduğunu ve hiçbir dezavantajı bulunmadığını” coşkuyla anlatıyor.",
+   "soru": "Bölüm sonundaki cümleye göre ne düşünmelisin?",
+   "secenekler": [
+    "Ürün gerçekten kusursuzdur, çünkü arkadaşın içeriden biliyor",
+    "Coşkulu anlatım ürünün başarısız olacağını gösterir",
+    "Duygu sezgisi devrede olabilir; maliyetleri ayrıca sor",
+    "Faydaları abartıyorsa riskleri de kesin abartıyordur"
+   ],
+   "aciklama": "“Büyük faydası olan ve hiç maliyeti olmayan bir yenilik hakkında coşkuyla konuşuyor. Duygu sezgisinden şüpheleniyorum.” Gerçek dünyada fayda ve maliyet arasında ödünleşim vardır."
+  },
+  {
+   "durum": "Bir ülke, terör korkusu yüzünden güvenlik harcamalarını büyük ölçüde artırıp trafik güvenliği bütçesini kısıyor. Oysa trafik kazaları her hafta terörden çok daha fazla can alıyor.",
+   "soru": "Kahneman’ın sentezine göre bu durumda hangisi doğrudur?",
+   "secenekler": [
+    "Korku akıl dışıysa politika yapıcılar onu tamamen yok saymalı",
+    "Çağlayan öncelikleri çarpıtıyor; ama korku da yönetilmeli",
+    "Terör korkusu doğru risk ölçüsünün en iyi göstergesidir",
+    "Trafik ölümleri haber olmadığı için aslında önemsizdir"
+   ],
+   "aciklama": "Çağlayanlar öncelikleri çarpıtır (Sunstein); ama yazara göre korku acı verir ve politika yapıcılar halkı sadece gerçek tehlikelerden değil korkudan da korumalıdır (Slovic)."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kunreuther’e göre koruyucu önlemler genellikle neye göre tasarlanır?",
+   "secenekler": [
+    "Bilimsel olarak öngörülen en kötü senaryoya göre",
+    "Sigorta şirketlerinin istediği seviyeye göre",
+    "Komşu ülkelerin uyguladığı standartlara göre",
+    "Gerçekten yaşanmış en kötü felakete göre"
+   ],
+   "aciklama": "Önlemler genellikle gerçekten yaşanmış en kötü felakete yetecek biçimde tasarlanır; daha kötüsünün görüntüsü kolay akla gelmez."
+  },
+  {
+   "soru": "Firavunlar Mısır’ı örneği neyi gösterir?",
+   "secenekler": [
+    "Hazırlığın görülmüş en yüksek su seviyesine göre yapıldığını",
+    "Eski toplumların sel riskini hiç önemsemediğini",
+    "Nehir taşkınlarının her yıl neredeyse aynı seviyede kaldığını",
+    "Taşkın kayıtlarının güvenilmez biçimde ve eksik tutulduğunu"
+   ],
+   "aciklama": "Toplumlar en yüksek su seviyesini kaydedip selin onu aşmayacağını varsayarak hazırlanmıştır."
+  },
+  {
+   "soru": "Slovic ve arkadaşlarının araştırmasında felç ve kazalar için hangisi doğrudur?",
+   "secenekler": [
+    "Kazalar felçten iki kat fazla ölüme yol açıyordu",
+    "İkisi gerçekte yaklaşık eşit sayıda ölüme yol açıyordu",
+    "Felç kazaların toplamının neredeyse iki katı ölümcüldü",
+    "Katılımcıların %80’i felç ölümünü kazalardan daha olası buldu"
+   ],
+   "aciklama": "Felç tüm kazaların toplamının neredeyse iki katı ölüme yol açıyordu, ama katılımcıların %80’i kaza ölümünü daha olası buldu."
+  },
+  {
+   "soru": "Astım, hortumlara göre kaç kat daha fazla ölüme yol açıyordu?",
+   "secenekler": [
+    "5 kat",
+    "300 kat",
+    "52 kat",
+    "20 kat"
+   ],
+   "aciklama": "Hortumlar daha sık öldürücü sanıldı ama astım 20 kat daha fazla ölüme yol açıyordu."
+  },
+  {
+   "soru": "Yıldırım çarpması ile botulizm hakkında bulgu nedir?",
+   "secenekler": [
+    "Botulizm yıldırımdan 52 kat daha sık, ama daha nadir sanıldı",
+    "Yıldırım 18 kat sık ve doğru biçimde tahmin edildi",
+    "İkisi gerçekte eşit sıklıktaydı ve eşit sanıldı",
+    "Yıldırım botulizmden 52 kat sık, ama daha nadir sanıldı"
+   ],
+   "aciklama": "Yıldırımla ölüm botulizmden 52 kat daha sık olduğu hâlde daha az olası sanıldı."
+  },
+  {
+   "soru": "Kaza ölümleri ile diyabet ölümleri arasındaki gerçek oran neydi?",
+   "secenekler": [
+    "300’den fazlaya 1 (kaza lehine)",
+    "1’e 1 (yaklaşık eşit)",
+    "1’e 4 (diyabet lehine)",
+    "18’e 1 (kaza lehine)"
+   ],
+   "aciklama": "Kaza ölümü diyabetten 300 kattan fazla olası sanıldı; gerçek oran 1’e 4’tü."
+  },
+  {
+   "soru": "Kitaba göre medyanın haberleri neye doğru yanlıdır?",
+   "secenekler": [
+    "Yeniliğe ve dokunaklı hikâyelere",
+    "İstatistiğe ve sayısal kesinliğe",
+    "Uzun vadeli eğilimlere ve verilere",
+    "Uzman ve akademisyen görüşlerine"
+   ],
+   "aciklama": "Medyanın haberleri yeniliğe ve dokunaklılığa yanlıdır; medya hem halkı şekillendirir hem de ondan şekillenir."
+  },
+  {
+   "soru": "Duygu sezgisinde hangi soru hangisinin yerine geçer?",
+   "secenekler": [
+    "“Ne hissediyorum?” sorusu “Ne düşünüyorum?” sorusunun",
+    "“Ne düşünüyorum?” sorusu “Ne hissediyorum?” sorusunun yerine",
+    "“Ne kadar sık?” sorusu “Ne kadar olası?” sorusunun",
+    "“Kim söyledi?” sorusu “Ne söyledi?” sorusunun"
+   ],
+   "aciklama": "Kolay soru (Bu konuda ne hissediyorum?) zor sorunun (Bu konuda ne düşünüyorum?) cevabı yerine kullanılır."
+  },
+  {
+   "soru": "Damasio’nun gözlemine göre karar öncesi uygun duyguları gösteremeyen insanlarda ne görülür?",
+   "secenekler": [
+    "Daha rasyonel ve isabetli kararlar alma",
+    "Kararlarda daha hızlı uzlaşma",
+    "Riskleri daha doğru tahmin etme",
+    "İyi karar verme yeteneğinde bozulma"
+   ],
+   "aciklama": "Uygun duyguları göstermeyen insanların (ör. beyin hasarı nedeniyle) iyi karar verme yetenekleri de bozulur; “sağlıklı korku” eksikliği felaket bir kusurdur."
+  },
+  {
+   "soru": "Slovic’in teknoloji deneyinde sadece risklerin hafif olduğu söylenen katılımcılarda ne oldu?",
+   "secenekler": [
+    "Faydalar hakkında da daha olumlu düşünmeye başladılar",
+    "Faydaları eskisinden daha düşük değerlendirdiler",
+    "Risk ve fayda algıları hiç değişmeden kaldı",
+    "Teknolojiye karşı şüpheleri ve kaygıları belirgin biçimde arttı"
+   ],
+   "aciklama": "Düşük risk mesajı teknolojinin duygusal çekiciliğini artırdı ve fayda algısı da olumlu yönde değişti."
+  },
+  {
+   "soru": "“Duygusal kuyruk rasyonel köpeği sallar” sözü kime aittir?",
+   "secenekler": [
+    "Paul Slovic",
+    "Cass Sunstein",
+    "Jonathan Haidt",
+    "Antonio Damasio"
+   ],
+   "aciklama": "Kahneman bu sözü psikolog Jonathan Haidt’e atfediyor (başka bir bağlamda söylenmiş)."
+  },
+  {
+   "soru": "Slovic’e göre uzmanlar ile halk arasındaki farkın bir kısmı neyi yansıtır?",
+   "secenekler": [
+    "Halkın istatistik eğitimi eksikliğini",
+    "Gerçek bir değer çatışmasını",
+    "Uzmanların çıkar çatışmasını",
+    "Medyanın yanlış haberciliğini"
+   ],
+   "aciklama": "Uzmanlar hayat sayarken halk “iyi ve kötü ölümler”, gönüllü ve rastgele ölümler arasında meşru ayrımlar yapar; bu bir değer çatışmasıdır."
+  },
+  {
+   "soru": "Slovic’in “Bay ve Bayan Vatandaş” portresinde hangisi YER ALMAZ?",
+   "secenekler": [
+    "Akıldan çok duygularla yönlendirilmek",
+    "Önemsiz ayrıntılarla kolayca etkilenmek",
+    "Düşük ve ihmal edilebilir olasılıkları ayırt edememek",
+    "Sayılarla uzmanlardan daha iyi olmak"
+   ],
+   "aciklama": "Uzmanlar sayılar ve miktarlar konusunda açıkça üstündür; diğer üç özellik Slovic’in halk portresindedir."
+  },
+  {
+   "soru": "Slovic zehirli madde salınımıyla ilgili ölüm riskini kaç farklı biçimde tanımlar?",
+   "secenekler": [
+    "Üç",
+    "Beş",
+    "Dokuz",
+    "On iki"
+   ],
+   "aciklama": "“Milyon kişi başına ölüm”den “üretilen milyon dolarlık ürün başına ölüm”e uzanan dokuz yol."
+  },
+  {
+   "soru": "Sunstein’a göre risk düzenlemesinin doğal ölçü birimleri nelerdir?",
+   "secenekler": [
+    "Kurtarılan hayat / yaşam yılı ve dolar maliyeti",
+    "Kamuoyu anketleri ve medyadaki ilgi düzeyi",
+    "Halkın korku düzeyi ve öfkesinin yoğunluğu",
+    "Uzmanların sayısı ve ortalama mesleki deneyim süresi"
+   ],
+   "aciklama": "Sunstein maliyet–fayda analizinde kurtarılan hayat sayısını (ya da yaşam yılını) ve ekonomiye dolar maliyetini doğal birimler olarak görür."
+  },
+  {
+   "soru": "Kuran ve Sunstein’ın ünlü cümlesi hangisidir?",
+   "secenekler": [
+    "“Bütün riskler eşittir ama terör diğerlerinden daha eşittir.”",
+    "“Bütün uzmanlar eşittir ama bazıları daha uzmandır.”",
+    "“Bütün sezgiler eşittir ama kullanılabilirlik daha eşittir.”",
+    "“Bütün haberler eşittir ama kötü haber daha eşittir.”"
+   ],
+   "aciklama": "Sosyal bağlamda “bütün sezgiler eşittir ama kullanılabilirlik diğerlerinden daha eşittir.”"
+  },
+  {
+   "soru": "Kullanılabilirlik çağlayanında “kullanılabilirlik girişimcileri” ne yapar?",
+   "secenekler": [
+    "Riskleri bağımsız ve bilimsel olarak ölçer",
+    "Sürekli endişe verici haber akışı sağlar",
+    "Halkı sakinleştirmek için açıklamalar yapar",
+    "Devletin risk bütçesini bağımsızca denetler"
+   ],
+   "aciklama": "Bireyler ya da kuruluşlar, endişe verici haberlerin sürekli akmasını sağlayarak döngüyü bilerek hızlandırır."
+  },
+  {
+   "soru": "Love Canal olayının sonuçlarından biri hangisidir?",
+   "secenekler": [
+    "Alar’ın FDA tarafından yasaklanması",
+    "Elma sektörünün büyük zarar görmesi",
+    "Bölgedeki nükleer santrallerin kapatılması",
+    "CERCLA yasası ve Süperfon’un kurulması"
+   ],
+   "aciklama": "Zehirli alanların temizliğini zorunlu kılan CERCLA yasası bir Süperfon kurdu; pahalıydı ve paranın başka yerde daha çok hayat kurtarabileceği tartışıldı."
+  },
+  {
+   "soru": "Alar olayının halk sağlığına net etkisi yazara göre neydi?",
+   "secenekler": [
+    "Muhtemelen olumsuzdu; daha az sağlıklı elma yenildi",
+    "Elmalardaki kanser riskini ortadan kaldırarak çok olumlu oldu",
+    "Halk sağlığı üzerinde ölçülebilir hiçbir etkisi olmadı",
+    "Elma tüketimini artırdığı için genel olarak olumlu oldu"
+   ],
+   "aciklama": "Olay küçük bir soruna devasa bir aşırı tepkiydi; daha az iyi elma tüketildiği için net etki muhtemelen olumsuzdu."
+  },
+  {
+   "soru": "Sunstein’ın “olasılık ihmali” kavramı neyi tanımlar?",
+   "secenekler": [
+    "Olasılıkları her durumda sistematik olarak abartma eğilimini",
+    "Endişenin zarar olasılığına yeterince duyarlı olmamasını",
+    "Uzmanların olasılık hesaplarında yaptığı teknik hataları",
+    "Halkın resmi istatistiklere hiçbir zaman güvenmemesini"
+   ],
+   "aciklama": "Kaygının miktarı zarar olasılığına duyarsızdır; payı (trajik hikâye) düşünür, paydayı unuturuz."
+  },
+  {
+   "soru": "Kahneman’a göre teröristler neden kullanılabilirlik çağlayanı yaratmada etkilidir?",
+   "secenekler": [
+    "Kayıpları her hafta trafik ölümlerinden fazla olduğu için",
+    "Medya terör haberlerini çoğunlukla yayımlamadığı için",
+    "Uzmanlar terör riskini hiçbir şekilde hesaplayamadığı için",
+    "Tekrarlanan dehşet görüntüleri Sistem 1’e konuştuğu için"
+   ],
+   "aciklama": "Kayıplar trafik ölümlerine kıyasla azdır; fark kullanılabilirliktedir. Tekrarlanan görüntüler herkesi diken üstünde tutar; terörizm doğrudan Sistem 1’e konuşur."
+  },
+  {
+   "soru": "Kahneman, Slovic–Sunstein tartışmasında hangi görüşü benimsiyor?",
+   "secenekler": [
+    "Sadece Sunstein’ı: kararlar tamamen uzmanlara bırakılmalı",
+    "Sadece Slovic’i: uzmanlar hiç dinlenmemeli",
+    "İkisine de katılıyor: korku da politika konusudur",
+    "İkisine de katılmıyor: risk politikası gereksizdir"
+   ],
+   "aciklama": "Yazar ikisini de makul buluyor; çağlayanlar öncelikleri çarpıtır, ama akıl dışı korkular da göz ardı edilmemelidir çünkü korku acı verir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kunreuther’in döngüsü",
+   "arka": "Felaket → kaygı ve önlem (sigorta, kazan sabitleme) → anı solunca artan gevşeklik."
+  },
+  {
+   "on": "En kötü yaşanan felaket",
+   "arka": "Önlemler genellikle gerçekten yaşanmış en kötü felakete göre tasarlanır (Mısır’da en yüksek su seviyesi)."
+  },
+  {
+   "on": "Slovic, Lichtenstein, Fischhoff",
+   "arka": "Halkın risk algısını inceleyen Eugene’deki ekip; ölüm nedenleri çiftleri araştırması."
+  },
+  {
+   "on": "Felç vs kazalar",
+   "arka": "Felç ≈ tüm kazaların 2 katı ölüm; ama katılımcıların %80’i kazayı daha olası buldu."
+  },
+  {
+   "on": "Astım vs hortum",
+   "arka": "Astım 20 kat daha ölümcül; hortum daha sık öldürücü sanıldı."
+  },
+  {
+   "on": "Yıldırım vs botulizm",
+   "arka": "Yıldırım 52 kat daha sık; daha az olası sanıldı."
+  },
+  {
+   "on": "Hastalık vs kaza",
+   "arka": "Hastalıktan ölüm 18 kat olası; ikisi yaklaşık eşit sanıldı."
+  },
+  {
+   "on": "Kaza vs diyabet",
+   "arka": "Kaza 300 kattan fazla olası sanıldı; gerçek oran 1:4 (diyabet lehine)."
+  },
+  {
+   "on": "Medya ve algı",
+   "arka": "Haberler yeniliğe ve dokunaklılığa yanlı; kafamızdaki dünya gerçeğin kopyası değil."
+  },
+  {
+   "on": "Duygu sezgisi (affect heuristic)",
+   "arka": "Duygulara danışarak yargı: “Seviyor muyum?” Kolay soru (“Ne hissediyorum?”) zor sorunun (“Ne düşünüyorum?”) yerine geçer."
+  },
+  {
+   "on": "Damasio",
+   "arka": "Duygusal değerlendirmeler kararda merkezi; uygun duyguyu gösteremeyenlerde karar yeteneği bozulur."
+  },
+  {
+   "on": "Teknoloji deneyi",
+   "arka": "Fayda mesajı risk algısını, düşük risk mesajı fayda algısını değiştirdi; yeni kanıt yokken."
+  },
+  {
+   "on": "Haidt’in sözü",
+   "arka": "“Duygusal kuyruk rasyonel köpeği sallar.”"
+  },
+  {
+   "on": "Halk vs uzman",
+   "arka": "Uzman hayat/yaşam yılı sayar; halk “iyi/kötü ölüm”, gönüllü/rastgele ölüm ayırır. Slovic: halkın kavrayışı daha zengin."
+  },
+  {
+   "on": "Slovic: risk nesnel değil",
+   "arka": "“Gerçek risk” yoktur; zehirli salınım riskinin 9 tanımı. “Riski tanımlamak bir güç egzersizidir.”"
+  },
+  {
+   "on": "Sunstein’ın görüşü",
+   "arka": "Uzmanlar popülizme karşı set; maliyet–fayda (kurtarılan hayat, dolar maliyeti); risk nesnel ölçülebilir."
+  },
+  {
+   "on": "Kullanılabilirlik çağlayanı",
+   "arka": "Küçük bir haberden kamu paniğine ve devlet müdahalesine uzanan kendi kendini besleyen zincir (Kuran ve Sunstein)."
+  },
+  {
+   "on": "Kullanılabilirlik girişimcileri",
+   "arka": "Sürekli endişe verici haber akışı sağlayan bireyler/kuruluşlar."
+  },
+  {
+   "on": "Love Canal (1979)",
+   "arka": "Gömülü atık, Lois Gibbs, ABC’nin “The Killing Ground”u, bebek tabutları; tahliye, CERCLA/Süperfon; sağlık zararı kanıtlanmış görünmüyor."
+  },
+  {
+   "on": "Alar (1989)",
+   "arka": "Elmaya püskürtülen kimyasal; devasa dozda kemirgen tümörü; Meryl Streep Kongre’de; FDA yasakladı; aşırı tepki."
+  },
+  {
+   "on": "Olasılık ihmali (probability neglect)",
+   "arka": "Sunstein: kaygı olasılığa duyarsız; payı (trajik hikâye) görürüz, paydayı değil."
+  },
+  {
+   "on": "Küçük riskler",
+   "arka": "Ya tamamen yok sayılır ya da aşırı ağırlık verilir; arası yoktur."
+  },
+  {
+   "on": "Terörizm",
+   "arka": "Kayıplar trafik ölümlerinden çok az (İsrail örneği) ama görüntüler sürekli tekrarlanır; doğrudan Sistem 1’e konuşur."
+  },
+  {
+   "on": "Kahneman’ın sentezi",
+   "arka": "Çağlayanlar öncelikleri çarpıtır; ama korku acı verir ve yönetilmelidir. Uzman bilgisi + halkın duyguları birlikte."
+  },
+  {
+   "on": "Konuşurken: duygu sezgisi",
+   "arka": "“Büyük faydası olup hiç maliyeti olmayan bir yenilik hakkında coşkuyla konuşuyor. Duygu sezgisinden şüpheleniyorum.”"
+  },
+  {
+   "on": "Konuşurken: çağlayan",
+   "arka": "“Bu bir kullanılabilirlik çağlayanı: medya ve halkın şişirip ekranları doldurduğu bir olmayan olay.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

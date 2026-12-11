@@ -1,0 +1,637 @@
+{
+ "id": "dk65",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Dörtlü Örüntü",
+ "alt": "Olasılık etkisi, kesinlik etkisi ve karar ağırlıkları",
+ "ozet": "İnsanların olasılıkları oldukları gibi değil, “karar ağırlıklarıyla” tarttığını anlatıyor: çok düşük olasılıklar abartılır, neredeyse kesin olanlar küçümsenir. Allais paradoksu, karar ağırlıkları tablosu, böcek ilacı araştırması, dörtlü örüntü, davalarda uzlaşma ve uzun vadede beklenen değerden sapmanın bedeli bu modülde.",
+ "dersler": [
+  {
+   "baslik": "Ağırlık vermek ve beklenti ilkesi (expectation principle)",
+   "metin": "Karmaşık bir nesne hakkında genel bir değerlendirme yaptığınızda (alacağınız bir araba, damadınız ya da belirsiz bir durum) onun özelliklerine ağırlıklar verirsiniz; yani bazı özellikler değerlendirmenizi diğerlerinden daha çok etkiler. Bu ağırlıklandırma farkında olsanız da olmasanız da gerçekleşir; Sistem 1'in bir işlemidir. Bir arabayı değerlendirirken yakıt ekonomisine, konfora ya da görünüme daha çok veya daha az ağırlık verebilirsiniz; damadınızı değerlendirirken zenginliğine, yakışıklılığına ya da güvenilirliğine. Belirsiz bir beklentiyi değerlendirirken de olası sonuçlara ağırlık verirsiniz. Ağırlıklar elbette olasılıklarla ilişkilidir: milyon kazanmak için %50 şans, %1 şanstan çok daha caziptir. Ağırlık verme bazen bilinçli ve kasıtlıdır; ama çoğu zaman Sistem 1'in sunduğu genel değerlendirmenin yalnızca izleyicisisinizdir. Kumar metaforunun karar araştırmalarında popüler olmasının bir nedeni, sonuçlara ağırlık vermek için doğal bir kural sunmasıdır: bir sonuç ne kadar olasıysa o kadar ağırlık almalıdır. Bir kumarın beklenen değeri, sonuçlarının olasılıklarıyla ağırlıklandırılmış ortalamasıdır; örneğin “%20 ihtimalle 1.000 dolar ve %75 ihtimalle 100 dolar” kumarının beklenen değeri 275 dolardır. Bernoulli bu yöntemi, yani beklenti ilkesini (expectation principle) korudu ama onu sonuçların psikolojik değerine uyguladı. Kahneman'a göre beklenti ilkesi riskli beklentilerle ilgili olasılıkları nasıl düşündüğümüzü doğru anlatmaz. 1 milyon dolar kazanma şansınızın her biri 5 puan arttığı dört durumu düşünün: A) %0'dan %5'e; B) %5'ten %10'a; C) %60'tan %65'e; D) %95'ten %100'e. Beklenti ilkesine göre faydanız her durumda tam olarak 1 milyon doların faydasının %5'i kadar artar. Herkes 0→5% ve 95→100% artışlarının diğer ikisinden çok daha etkileyici olduğunda hemfikirdir.",
+   "noktalar": [
+    "Genel değerlendirme = özelliklere ağırlık vermek (Sistem 1'in işi)",
+    "Ağırlıklar olasılıklarla ilişkilidir ama aynı değildir",
+    "Beklenti ilkesi: daha olası sonuç daha çok ağırlık alır",
+    "%20×1.000 + %75×100 = 275 dolar",
+    "Dört 5 puanlık artış eşit hissedilmez",
+    "0→5 ve 95→100 en etkileyici olanlar"
+   ]
+  },
+  {
+   "baslik": "Olasılık etkisi (possibility effect)",
+   "metin": "Şansı 0'dan %5'e çıkarmak durumu dönüştürür: daha önce olmayan bir olasılık, ödülü kazanma umudu doğar. Bu niteliksel bir değişimdir; 5'ten 10'a çıkmak ise yalnızca niceliksel bir iyileşmedir. %5'ten %10'a geçiş kazanma olasılığını ikiye katlar, ama herkes beklentinin psikolojik değerinin ikiye katlanmadığında hemfikirdir. 0→5'in büyük etkisi olasılık etkisini gösterir: son derece düşük olasılıklı sonuçlara “hak ettiklerinden” orantısız biçimde fazla ağırlık verilir. Çok miktarda piyango bileti alan insanlar, büyük bir ödülü kazanmak için çok küçük şanslara beklenen değerin çok üstünde para ödemeye razı olduklarını gösterir.",
+   "noktalar": [
+    "0→5%: umut doğar, niteliksel değişim",
+    "5→10%: olasılık ikiye katlanır ama değer ikiye katlanmaz",
+    "Düşük olasılıklar orantısız ağırlık alır",
+    "Piyango alıcıları beklenen değerin çok üstünde öder"
+   ]
+  },
+  {
+   "baslik": "Kesinlik etkisi (certainty effect): miras davası",
+   "metin": "%95'ten %100'e geçiş de büyük etkisi olan niteliksel bir değişimdir: kesinlik etkisi. Neredeyse kesin sonuçlara olasılıklarının haklı çıkardığından daha az ağırlık verilir. Kahneman şöyle bir durum kuruyor: 1 milyon dolar miras kaldı, ama açgözlü üvey kız kardeşiniz vasiyete mahkemede itiraz etti; karar yarın açıklanacak. Avukatınız güçlü bir davanız olduğunu ve kazanma şansınızın %95 olduğunu söylüyor, ama yargı kararlarının asla tam öngörülemeyeceğini de hatırlatıyor. Bir risk ayarlama şirketi davanızı peşin 910.000 dolara satın almayı teklif ediyor; al ya da bırak. Teklif, kararı beklemenin beklenen değerinden (950.000 dolar) 40.000 dolar düşüktür; yine de reddetmekten emin misiniz? Böyle bir şey başınıza gelirse, kesinlik etkisinden yararlanarak yüklü bir bedel karşılığında kesinlik sağlayan büyük bir “yapılandırılmış uzlaşma” (structured settlements) sektörü olduğunu bilmelisiniz.",
+   "noktalar": [
+    "95→100%: niteliksel değişim, kesinlik etkisi",
+    "Neredeyse kesin sonuçlar olması gerekenden az ağırlık alır",
+    "Miras: %95 şans, beklenen değer 950.000 dolar",
+    "Teklif 910.000 dolar: 40.000 dolar eksik ama cazip",
+    "Yapılandırılmış uzlaşma sektörü bu etkiden yararlanır"
+   ]
+  },
+  {
+   "baslik": "Kayıplar alanında olasılık ve kesinlik",
+   "metin": "Olasılık ve kesinlik kayıplar alanında da benzer güçlü etkilere sahiptir. Sevdiğiniz biri ameliyata alınırken ampütasyon gerekme riskinin %5 olması çok kötüdür; %10'luk riskin yarısından çok daha kötü hissedilir. Olasılık etkisi yüzünden küçük riskleri abartır ve onları tamamen ortadan kaldırmak için beklenen değerin çok üstünde ödemeye razı oluruz. %95 felaket riski ile kesin felaket arasındaki psikolojik fark daha da büyük görünür; her şeyin yine de yolunda gidebileceğine dair ince umut ışığı çok büyük görünür. Küçük olasılıkların abartılması hem kumarların hem de sigorta poliçelerinin çekiciliğini artırır. Sonuç açıktır: insanların sonuçlara verdiği karar ağırlıkları bu sonuçların olasılıklarıyla aynı değildir; olasılığı düşük sonuçlar abartılır (olasılık etkisi), neredeyse kesin olanlar gerçek kesinliğe göre küçümsenir. Kahneman'a göre beklenti ilkesi kötü bir psikolojidir.",
+   "noktalar": [
+    "%5 ampütasyon riski, %10'un yarısından çok daha kötü hissedilir",
+    "Küçük riskleri sıfırlamak için fazla öderiz",
+    "%95 felaket ile kesin felaket: ince umut büyük görünür",
+    "Küçük olasılıkları abartmak kumarı ve sigortayı cazip yapar",
+    "Karar ağırlıkları ≠ olasılıklar"
+   ]
+  },
+  {
+   "baslik": "Von Neumann–Morgenstern ve Allais paradoksu",
+   "metin": "İşin içinde güçlü bir argüman da var: rasyonel olmak isteyen bir karar verici beklenti ilkesine uymalıdır. Von Neumann ve Morgenstern 1944'te sundukları aksiyomatik fayda teorisinde, belirsiz sonuçları olasılıkla tam orantılı olmayan her türlü ağırlıklandırmanın tutarsızlıklara ve başka felaketlere yol açtığını kanıtladı; bu türetme anıtsal bir başarı sayıldı. 1952'de Paris'te riskin iktisadını tartışmak için bir toplantı düzenlendi; aralarında geleceğin Nobel ödüllüleri Paul Samuelson, Kenneth Arrow ve Milton Friedman ile önde gelen istatistikçi Jimmie Savage vardı. Düzenleyicilerden Maurice Allais (o da sonradan Nobel aldı) konuklarının kesinlik etkisine açık olduğunu göstermek istiyordu. Basitleştirilmiş hâli: A) %61 ihtimalle 520.000 dolar mı, %63 ihtimalle 500.000 dolar mı? B) %98 ihtimalle 520.000 dolar mı, %100 ihtimalle 500.000 dolar mı? Çoğu kişi A'da soldakini, B'de sağdakini seçer; bu bir mantık günahıdır. 100 bilyeli bir torba düşünün: kırmızı çekerseniz kazanırsınız, beyaz çekerseniz kaybedersiniz. B'nin torbaları, A'nın torbalarında 37 beyaz bilyenin kazandıran kırmızıyla değiştirilmiş hâlidir; soldaki iyileştirme daha değerlidir, çünkü her kırmızı bilye solda 520.000, sağda 500.000 dolar kazandırır. Yine de tercih sağa döner; açıklama kesinlik etkisidir: B'deki %100 ile %98 arasındaki 2 puanlık fark, A'daki %63 ile %61 arasındaki aynı farktan çok daha etkileyicidir.",
+   "noktalar": [
+    "Von Neumann–Morgenstern (1944): rasyonel ağırlık olasılıkla orantılı olmalı",
+    "Paris 1952: Samuelson, Arrow, Friedman, Savage",
+    "A: %61 → 520.000 vs %63 → 500.000 (çoğu solu seçer)",
+    "B: %98 → 520.000 vs %100 → 500.000 (çoğu sağı seçer)",
+    "Torbada 37 beyaz bilye kırmızıyla değişir; tercih yine de döner"
+   ]
+  },
+  {
+   "baslik": "Allais'ye verilen tepkiler: “yanlış yoldakilerin avukatları”",
+   "metin": "Allais'nin beklediği gibi seçkin katılımcılar, tercihlerinin fayda teorisini ihlal ettiğini, toplantı bitmek üzereyken o dikkatlerini çekene kadar fark etmedi. Allais bunun bir bomba etkisi yaratmasını, konukların küçümseyerek “Amerikan okulu” dediği yaklaşımdan vazgeçip kendi geliştirdiği alternatif seçim mantığını benimsemesini umuyordu; büyük hayal kırıklığına uğradı. Karar teorisi meraklısı olmayan iktisatçılar, yaygın ve yararlı bir teori sorgulandığında sık olduğu gibi Allais problemini bir anomali olarak not edip hiçbir şey olmamış gibi beklenen fayda teorisini kullanmaya devam etti. Karar teorisyenleri (istatistikçi, iktisatçı, filozof ve psikologlardan oluşan karma bir topluluk) ise meydan okumayı çok ciddiye aldı. Allais dahil çoğu, insan rasyonelliğine inancını korudu ve Allais örüntüsünü meşru kılmak için rasyonel seçim kurallarını esnetmeye çalıştı; Tversky, fayda teorisinin ihlallerini rasyonelleştirmeye çalışan bu teorisyenlere “yanlış yoldakilerin avukatları” diyordu. Kahneman ve Tversky başka bir yöne gitti: fayda teorisini rasyonel seçimin mantığı olarak korudular ama insanların kusursuz rasyonel seçiciler olduğu fikrini bıraktılar. Beklenti teorisinde karar ağırlıkları olasılıklarla aynı olmayacaktı.",
+   "noktalar": [
+    "Katılımcılar ihlali Allais söyleyene kadar fark etmedi",
+    "Allais “Amerikan okulu”nu terk ettirmeyi umdu, hayal kırıklığına uğradı",
+    "İktisatçılar paradoksu anomali sayıp yoluna devam etti",
+    "Tversky: ihlalleri rasyonelleştirenler “yanlış yoldakilerin avukatları”",
+    "Çözüm: fayda teorisi mantık olarak kalsın, insanlar betimsel olarak ele alınsın"
+   ]
+  },
+  {
+   "baslik": "Karar ağırlıkları tablosu",
+   "metin": "Beklenti teorisini yayımladıktan yıllar sonra Kahneman ve Tversky, küçük parasal tutarlı kumarlarda insanların tercihlerini açıklayan karar ağırlıklarını ölçtü (kazançlar için Tablo 4). Karar ağırlıkları uç noktalarda olasılıklarla aynıdır: sonuç imkânsızsa ikisi de 0, kesinse ikisi de 100'dür. Ama bu noktaların yakınında olasılıklardan keskin biçimde ayrılırlar. Alt uçta olasılık etkisi vardır: %2'lik şansa karşılık gelen karar ağırlığı 8,1'dir; rasyonel seçim aksiyomlarına göre 2 olmalıydı, yani nadir olay 4 kat abartılır. Üst uçtaki kesinlik etkisi daha da çarpıcıdır: ödülü kazanamama riskinin %2 olması kumarın faydasını %13 düşürür, 100'den 87,1'e. Asimetriyi hissetmek için önce yarın öğreneceğiniz %1'lik bir 1 milyon dolar kazanma şansını, sonra 1 milyonu neredeyse kesin kazanacağınız ama %1 kaybetme ihtimaliniz olan durumu düşünün; ikincisindeki kaygı birincisindeki umuttan daha belirgindir. Sonuç parasal bir kazanç değil cerrahi bir felaket olduğunda da kesinlik etkisi daha çarpıcıdır: neredeyse kesin ölümcül bir ameliyattaki ince umuda odaklanmanın yoğunluğu, %1'lik risk korkusundan büyüktür. Uçlardaki bu iki etkiye ara olasılıklara yetersiz duyarlılık eşlik eder: %5 ile %95 arasındaki olasılıklar çok daha dar bir karar ağırlığı aralığına (13,2'den 79,3'e) karşılık gelir; rasyonel olarak beklenenin yaklaşık üçte ikisi. Sinirbilimciler kazanma olasılığındaki değişimlere tepki veren beyin bölgelerinin tepkisinin seçimlerden tahmin edilen karar ağırlıklarına çarpıcı biçimde benzediğini buldu.",
+   "noktalar": [
+    "Uçlarda: 0 → 0 ve 100 → 100",
+    "%2 olasılık → karar ağırlığı 8,1 (yaklaşık 4 kat abartı)",
+    "%98 olasılık → 87,1 (kumarın faydası %13 düşer)",
+    "%5–%95 → 13,2–79,3: beklenenin ~üçte ikisi kadar duyarlılık",
+    "%1 kaybetme kaygısı, %1 kazanma umudundan belirgindir"
+   ]
+  },
+  {
+   "baslik": "Çok nadir olaylar, endişe ve kesinlik primi (böcek ilacı)",
+   "metin": "%1'in altı ya da %99'un üstündeki olasılıklar özel bir durumdur. Çok nadir olaylara tek bir karar ağırlığı vermek zordur, çünkü bazen tamamen göz ardı edilirler, yani fiilen sıfır ağırlık alırlar. Öte yandan göz ardı etmediğinizde onları kesinlikle abartırsınız. Çoğumuz nükleer kazalar için endişelenmeye ya da tanımadığımız akrabalardan büyük miras hayal etmeye pek vakit ayırmayız; ama olası olmayan bir olay dikkatin odağına girdiğinde ona olasılığının hak ettiğinden çok daha fazla ağırlık veririz. Ayrıca küçük olasılıklar arasındaki risk farklarına neredeyse tamamen duyarsızızdır: %0,001'lik kanser riski %0,00001'lik riskten kolayca ayırt edilmez, oysa birincisi ABD nüfusunda 3.000, ikincisi 30 kanser vakasına karşılık gelir. Bir tehdide dikkat ettiğinizde endişelenirsiniz ve karar ağırlıkları ne kadar endişelendiğinizi yansıtır. Olasılık etkisi yüzünden endişe tehdidin olasılığıyla orantılı değildir; riski azaltmak yetmez, endişeyi ortadan kaldırmak için olasılığın sıfıra indirilmesi gerekir. 1980'lerde bir grup iktisatçının tüketicilerin sağlık riski değerlemelerinin rasyonelliği üzerine yaptığı çalışmadan uyarlanan soru, küçük çocuk ebeveynlerine yöneltildi. Şişesi 10 dolar olan bir böcek ilacı kullandığınızı ve her 10.000 şişe için 15 soluma zehirlenmesi ve 15 çocuk zehirlenmesine yol açtığını düşünün. Her iki riski de 10.000 şişede 5'e indiren daha pahalı bir ilaç olduğunu öğreniyorsunuz; buna ne kadar ödersiniz? Ebeveynler, riskleri üçte iki oranında (15'ten 5'e) azaltmak için ortalama 2,38 dolar fazla ödemeye razıydı. Riski tamamen ortadan kaldırmak için ise bunun üç katından fazlasını, 8,09 dolar ödemeye razıydılar. Diğer sorular, ebeveynlerin iki riski (soluma ve çocuk zehirlenmesi) ayrı endişeler olarak ele aldığını ve her birinin tamamen ortadan kaldırılması için kesinlik primi ödemeye razı olduğunu gösterdi. Bu prim endişenin psikolojisiyle uyumludur ama rasyonel modelle uyumlu değildir.",
+   "noktalar": [
+    "%1 altı ve %99 üstü: ya yok sayılır ya abartılır",
+    "%0,001 ile %0,00001 riski ayırt edilmez (ABD'de 3.000'e karşı 30 vaka)",
+    "Endişeyi bitirmek için olasılık sıfırlanmalı",
+    "Böcek ilacı: şişe 10 dolar; 10.000 şişede 15 soluma + 15 çocuk zehirlenmesi",
+    "Riski 15'ten 5'e indirmek için +2,38, sıfırlamak için +8,09 dolar",
+    "Kesinlik primi: endişe psikolojisine uygun, rasyonel modele aykırı"
+   ]
+  },
+  {
+   "baslik": "Dörtlü örüntü (fourfold pattern)",
+   "metin": "Kahneman ve Tversky çabucak iki sonuca vardı: insanlar servete değil kazanç ve kayıplara değer verir ve sonuçlara verdikleri karar ağırlıkları olasılıklardan farklıdır. Birlikte bu iki fikir, dörtlü örüntü adını verdikleri ayırt edici bir tercih örüntüsünü açıkladı. Şekil 13'te her hücrenin ilk satırı örnek bir beklenti, ikinci satırı uyandırdığı odak duygu, üçüncü satırı kumar ile beklenen değerine denk kesin sonuç arasında çoğu insanın davranışı (kesin olan seçilirse riskten kaçınma, kumar seçilirse risk arayışı), dördüncü satırı da bir hukuk davasında uzlaşmayı tartışan davalı ve davacının beklenen tutumudur. Sol üst (yüksek olasılıklı kazanç, %95 ihtimalle 10.000 dolar): hayal kırıklığı korkusu, riskten kaçınma, elverişsiz uzlaşmayı kabul; Bernoulli'nin ele aldığı hücre. Sol alt (düşük olasılıklı kazanç, %5 ihtimalle 10.000 dolar): büyük kazanç umudu, risk arayışı; piyangoların popülerliği buradan gelir ve bilet, kazanma şansından fazlasını, güzel hayaller kurma hakkını da satın alır. Sağ alt (düşük olasılıklı kayıp, %5 ihtimalle 10.000 dolar kaybetmek): büyük kayıp korkusu, riskten kaçınma; sigorta burada alınır ve insanlar endişeden kurtulup gönül rahatlığı satın alır. Sağ üst (yüksek olasılıklı kayıp, %95 ihtimalle 10.000 dolar kaybetmek): kayıptan kaçma umudu, risk arayışı, elverişli uzlaşmayı reddetme; ikiliyi başta şaşırtan yeni ve beklenmedik hücre budur.",
+   "noktalar": [
+    "İki fikir: kazanç/kayıp değerlemesi + karar ağırlıkları",
+    "Sol üst: %95 kazanç → riskten kaçınma (Bernoulli)",
+    "Sol alt: %5 kazanç → risk arayışı (piyango)",
+    "Sağ alt: %5 kayıp → riskten kaçınma (sigorta)",
+    "Sağ üst: %95 kayıp → risk arayışı (yeni ve beklenmedik)"
+   ]
+  },
+  {
+   "baslik": "Sağ üst hücrenin iki nedeni ve trajedisi",
+   "metin": "İkili kötü seçeneklere bakınca, kazançlar alanında ne kadar riskten kaçınıyorlarsa kayıplar alanında o kadar risk aradıklarını fark etti. Olumsuz beklentilerde risk arayışını ilk gözlemleyenler onlar değildi, ama bulguyu yorumlamayı kolaylaştıran bir çerçeveleri vardı ve iki neden belirlediler. Birincisi azalan duyarlılık: 900 dolarlık kayba tepki 1.000 dolarlık kayba tepkinin %90'ından yoğundur, bu yüzden kesin kayıp çok iticidir. İkincisi belki daha güçlüdür: %90 olasılığa karşılık gelen karar ağırlığı yalnızca 71 civarındadır, olasılıktan çok düşüktür. Böylece kesin kayıp ile yüksek olasılıklı daha büyük kayıp arasında seçerken azalan duyarlılık kesin kaybı daha itici yapar, kesinlik etkisi de kumarın iticiliğini azaltır; sonuçlar olumlu olduğunda aynı iki etken kesin olanı daha cazip, kumarı daha az cazip yapar. Üst satırda iki etken aynı yönde çalışır; alt satırda ise zıt yönlerde: azalan duyarlılık kazançta riskten kaçınmayı, kayıpta risk arayışını kayırmaya devam eder, ama düşük olasılıkların abartılması bunu aşar ve kazançta kumar, kayıpta temkin örüntüsünü üretir. Pek çok talihsiz insan durumu sağ üst hücrede yaşanır: çok kötü seçeneklerle karşılaşanlar, büyük bir kayıptan kaçmak için küçük bir umut karşılığında durumu kötüleştirme olasılığı yüksek umutsuz kumarlara girer. Bu tür risk alma çoğu zaman yönetilebilir başarısızlıkları felakete çevirir. Daha üstün bir teknolojiye karşı zemin kaybeden şirketler kalan varlıklarını boşuna yetişme çabalarında harcar; savaşın kaybeden tarafı, karşı tarafın zaferi kesinleştikten çok sonra bile savaşmayı sürdürür.",
+   "noktalar": [
+    "Neden 1: azalan duyarlılık (900 kaybı, 1.000 kaybının %90'ından acı)",
+    "Neden 2: %90 olasılığın karar ağırlığı yalnızca ~71",
+    "Üst satırda iki etken aynı yönde, alt satırda zıt yönde",
+    "Umutsuz kumarlar yönetilebilir başarısızlığı felakete çevirir",
+    "Üstün teknolojiye yetişmeye çalışan şirketler, kaybeden taraf savaşları"
+   ]
+  },
+  {
+   "baslik": "Hukukun gölgesinde kumar: güçlü dava ve asılsız dava",
+   "metin": "Hukuk akademisyeni Chris Guthrie dörtlü örüntüyü, bir hukuk davasında davacı ile davalının uzlaşmayı tartıştığı iki duruma uyguladı. Birinci durumda yüksek bir tazminat talebinde bulunan davacısınız; dava çok iyi gidiyor, avukatınız uzman görüşüne dayanarak doğrudan kazanma şansınızın %95 olduğunu ama jüri kararını açıklayana kadar asla bilemeyeceğinizi söylüyor ve talebinizin yalnızca %90'ını alacağınız bir uzlaşmayı kabul etmenizi öneriyor. Sol üst hücredesiniz: kesin ve büyük kazancın çekiciliği ile uzlaşmayı reddedip kaybederseniz duyacağınız yoğun hayal kırıklığı ve pişmanlık korkusu aynı yöne iter; güçlü davası olan davacı riskten kaçınır. Aynı davada davalı olarak dava kötü gidiyor ve karşı taraf talebin %90'ını ödemenizi istiyor: sağ üst hücredesiniz. Uzlaşma en kötü sonuç kadar acıdır ve mahkemede kazanma umudu hâlâ vardır; zayıf davası olan davalı risk arar. Riskten kaçınan davacıya karşı risk arayan davalı daha güçlü konumdadır ve davacı davanın istatistiksel beklenen sonucundan daha azına razı olur; bu tahmin hukuk öğrencileri ve hâkimlerle yapılan deneylerle ve gerçek uzlaşma analizleriyle doğrulandı. Asılsız davada (frivolous litigation) ise zayıf davalı bir davacı büyük bir talepte bulunur ve iki taraf da olasılıkları bilir; müzakere alt satırda yürür. Davacı sol alttadır, asılsız talep büyük ödüllü bir piyango biletidir ve küçük başarı şansını abartıp cüretkâr davranır. Davalı için dava, çok kötü bir sonucun küçük riskini taşıyan bir baş belasıdır; makul bir tutarla uzlaşmak olası kötü bir karara karşı sigorta almaktır. Sonuçta asılsız talepli davacılar durumun istatistiklerinin haklı çıkardığından daha cömert bir uzlaşma elde eder.",
+   "noktalar": [
+    "Güçlü dava, %95 kazanma, %90 uzlaşma: davacı riskten kaçınır (sol üst)",
+    "Kötü giden davada davalı risk arar (sağ üst)",
+    "Davalı güçlü konumda; davacı beklenenden aza razı olur",
+    "Asılsız dava: davacı piyango bileti tutar (sol alt)",
+    "Davalı uzlaşarak sigorta alır (sağ alt); davacı cömert uzlaşma elde eder"
+   ]
+  },
+  {
+   "baslik": "Uzun vadede beklenen değerden sapmanın bedeli",
+   "metin": "Dörtlü örüntünün tarif ettiği kararlar açıkça mantıksız değildir; her durumda davacının ve davalının kavgacı ya da uzlaşmacı tavır almasına yol açan duygularla empati kurabilirsiniz. Ama uzun vadede beklenen değerden sapmalar büyük ihtimalle pahalıya patlar. Büyük bir kurum düşünün: New York şehrinin her yıl, her biri şehre %5 ihtimalle 1 milyon dolara mal olabilecek 200 “asılsız” davayla karşılaştığını ve her davayı 100.000 dolara uzlaşarak kapatabileceğini varsayın. Şehir bütün davalara uygulayacağı iki politikayı değerlendiriyor (basitlik için avukatlık masrafları göz ardı ediliyor). 200 davanın hepsinde mahkemeye giderse 10'unu kaybeder; toplam kayıp 10 milyon dolar. Her davayı 100.000 dolara uzlaşırsa toplam kaybı 20 milyon dolar olur. Benzer pek çok karara uzun vadeli bakınca, büyük bir kaybın küçük riskinden kaçınmak için prim ödemenin pahalı olduğunu görürsünüz. Benzer analiz dörtlü örüntünün her hücresine uygulanır: beklenen değerden sistematik sapmalar, ister riskten kaçınma ister risk arayışı olsun, uzun vadede pahalıdır; olasılığı düşük sonuçları tutarlı biçimde abartmak sonunda daha kötü sonuçlara götürür.",
+   "noktalar": [
+    "Dörtlü örüntüdeki kararlar anlaşılır ama uzun vadede pahalı",
+    "New York: 200 dava, her biri %5 ihtimalle 1 milyon dolar",
+    "Hepsinde mahkeme: 10 kayıp = 10 milyon dolar",
+    "Hepsinde 100.000 dolarlık uzlaşma = 20 milyon dolar",
+    "Sistematik sapmalar hem riskten kaçınmada hem risk arayışında pahalıdır"
+   ]
+  }
+ ],
+ "puf": [
+  "Benzer kararları tekrar tekrar veriyorsan (davalar, sigortalar, garantiler) her birini tek tek değil bir politika olarak değerlendir; tekil sapmalar toplamda pahalıya patlar.",
+  "Zararda olan bir pozisyonu “başa baş umudu” yüzünden kapatamıyorsan sağ üst hücrede olduğunu fark et; kayıpta risk arayışı yönetilebilir zararı felakete çevirebilir.",
+  "%95 kazanacağın bir işte kesin ama düşük bir teklif aldığında kesinlik etkisinin seni beklenen değerin altına çektiğini hesapla; farkı bilerek seç.",
+  "Piyango ya da çok düşük olasılıklı büyük ödüller için ödediğin paranın bir kısmının aslında “hayal kurma hakkı” olduğunu kabul et.",
+  "Küçük bir riski tamamen sıfırlamak için ödenen ek ücreti (garanti, ek sigorta) sorgula; aynı parayla riski azaltmak çoğu zaman daha verimlidir.",
+  "Çok nadir bir risk aniden gündemine oturduysa (haberler, bir tanıdığın başına gelen olay) ona olasılığının hak ettiğinden fazla ağırlık verdiğini hatırla.",
+  "Asılsız ama korkutucu bir talep karşısında sırf olası küçük bir felaketi önlemek için uzlaşma; benzer çok talep alıyorsan teslim olmamak uzun vadede daha ucuz.",
+  "Güçlü bir pozisyondayken uzlaşmaya fazla hevesli olabileceğini, karşı tarafın ise zayıf pozisyonda risk arayacağını hesaba katarak müzakere et.",
+  "Tatil gibi kişisel planlarda kesinlik için yüksek bedel ödemeyi bilinçli bir tercih olarak yap; neyi satın aldığını bil.",
+  "%1 ile %0,01 gibi küçük olasılık farklarını sezgiyle ayıramazsın; nüfus ya da sıklık rakamına çevir (ör. 3.000'e karşı 30 vaka).",
+  "Bir yatırım ya da projeyi bitirmeye karar verirken kalan varlıkları boşa yetişme çabasına harcayıp harcamadığını sor; kaybı kabullenmek bazen en iyi seçenektir.",
+  "Riski çok küçük bir tehlikeyi azaltma talebi aldığında bunun olasılık etkisinden ve gönül rahatlığı ihtiyacından kaynaklandığını gör; iletişimini buna göre kur."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Şirketin her yıl çok sayıda benzer, büyük ihtimalle asılsız tazminat talebiyle karşılaşıyor. Hukuk müdürü “ya şansımız yaver gitmezse” diyerek her birini makul bir tutarla uzlaşarak kapatmak istiyor.",
+   "soru": "Kahneman'ın önerisine en yakın tutum hangisidir?",
+   "secenekler": [
+    "Her davayı tek tek değerlendirip korkutucu olanların hepsinde uzlaşmak",
+    "Küçük olasılığı abartmamak; politika olarak teslim olmamak",
+    "Uzlaşma tutarını artırarak davaları daha hızlı kapatmak",
+    "Bütün davalarda karşı dava açarak riski ikiye katlamak"
+   ],
+   "aciklama": "Kitaptaki cümle: “Olası olmayan bir kaybı önlemek için bu asılsız talebi uzlaşmaya meyilli. Bu küçük olasılıkları abartmak. Benzer pek çok sorunla karşılaşacağı için teslim olmasa daha iyi olur.” New York örneğinde mahkeme 10, uzlaşma 20 milyon dolar tutar."
+  },
+  {
+   "durum": "Bir arkadaşın tatillerini asla son dakika fırsatlarına bırakmadığını, kesin rezervasyon için çok daha yüksek fiyat ödemeyi tercih ettiğini söylüyor.",
+   "soru": "Bölüme göre bu tercih neyi yansıtır?",
+   "secenekler": [
+    "Olasılık etkisini; küçük şansları abartmayı",
+    "Kesinlik için çok ödemeye razı olmayı",
+    "Kayıplar alanında risk arayışını",
+    "Ara olasılıklara aşırı duyarlılığı"
+   ],
+   "aciklama": "Kitaptaki cümle: “Tatillerimizi asla son dakika fırsatına bırakmayız. Kesinlik için çok ödemeye razıyız.” Bu kesinlik etkisidir."
+  },
+  {
+   "durum": "Bir fon yöneticisi zarardaki bir pozisyonu kapatmıyor; “başa baş gelme şansı varken satmam” diyor ve pozisyon büyüdükçe zarar da büyüyor.",
+   "soru": "Bu davranış dörtlü örüntünün hangi hücresine karşılık gelir?",
+   "secenekler": [
+    "Yüksek olasılıklı kazanç: riskten kaçınma",
+    "Düşük olasılıklı kazanç: risk arayışı",
+    "Düşük olasılıklı kayıp: riskten kaçınma",
+    "Yüksek olasılıklı kayıp: risk arayışı"
+   ],
+   "aciklama": "Kitaptaki cümle: “Başa baş gelme şansı olduğu sürece kayıplarını kesmeyecekler. Bu kayıplarda risk arayışı.” Sağ üst hücre: kesin kaybı kabullenmek çok acı, tam kurtuluş umudu çok cazip."
+  },
+  {
+   "durum": "Bir apartmanın sakinleri doğalgaz patlaması riskinin son derece düşük olduğunu biliyor ama yine de bu riskin ek önlemlerle azaltılmasını istiyor.",
+   "soru": "Kahneman bu isteği nasıl açıklar?",
+   "secenekler": [
+    "Olasılık etkisi ve gönül rahatlığı isteği",
+    "Riskin aslında yüksek olması",
+    "Kesinlik etkisi ve büyük bir kazanç beklentisi",
+    "Kayıptan kaçınma oranının düşüklüğü"
+   ],
+   "aciklama": "Kitaptaki cümle: “Gaz patlaması riskinin çok küçük olduğunu biliyorlar ama azaltılmasını istiyorlar. Bu bir olasılık etkisi; gönül rahatlığı istiyorlar.”"
+  },
+  {
+   "durum": "1 milyon dolarlık miras davanı kazanma şansın avukatına göre %95. Karardan bir gün önce bir şirket davanı peşin 910.000 dolara satın almayı teklif ediyor.",
+   "soru": "Bu teklif hakkında hangi değerlendirme doğrudur?",
+   "secenekler": [
+    "Teklif beklenen değerin tam 40.000 dolar üstündedir",
+    "Teklif beklenen değere tam olarak eşittir",
+    "Teklif beklenen değerin 40.000 dolar altındadır",
+    "Teklif beklenen değerin 90.000 dolar altındadır"
+   ],
+   "aciklama": "Beklenen değer %95 × 1.000.000 = 950.000 dolardır; teklif 40.000 dolar düşüktür. Yine de kesinlik etkisi yüzünden cazip gelir; yapılandırılmış uzlaşma sektörü buna dayanır."
+  },
+  {
+   "durum": "Bir hukuk davasında davacısın; dava çok iyi gidiyor ve kazanma şansın %95. Avukatın talebinin %90'ını alacağın bir uzlaşmayı kabul etmeni öneriyor.",
+   "soru": "Dörtlü örüntüye göre büyük ihtimalle nasıl davranırsın?",
+   "secenekler": [
+    "Riskten kaçınıp uzlaşmayı kabul edersin",
+    "Risk arayıp mahkemeye gitmekte ısrar edersin",
+    "Talebini artırıp yeniden pazarlık edersin",
+    "Kararı tamamen yazı-turaya bırakırsın"
+   ],
+   "aciklama": "Sol üst hücre: kesin ve büyük kazancın çekiciliği ve reddedip kaybetmenin yaratacağı hayal kırıklığı/pişmanlık korkusu aynı yöne iter; güçlü davası olan davacı riskten kaçınır."
+  },
+  {
+   "durum": "Küçük bir çocuğun var. Kullandığın böcek ilacı her 10.000 şişede 15 soluma ve 15 çocuk zehirlenmesine yol açıyor. Riski 5'e indiren daha pahalı bir ürün ve riski tamamen ortadan kaldıran bir başka ürün var.",
+   "soru": "Araştırmaya göre ebeveynlerin ödeme isteği nasıldı?",
+   "secenekler": [
+    "Riski 5'e indirmek için ödedikleri, sıfırlamak için ödedikleriyle aynıydı",
+    "Riski 5'e indirmek için daha fazla, sıfırlamak için daha az ödediler",
+    "Hiçbir ek ücret ödemeye razı olmadılar",
+    "Sıfırlamaya, azaltmaya ödediklerinin üç katından fazlası"
+   ],
+   "aciklama": "Riski 15'ten 5'e indirmek için ortalama 2,38 dolar, tamamen ortadan kaldırmak için 8,09 dolar ödemeye razıydılar: kesinlik primi."
+  },
+  {
+   "durum": "Teknolojisi rakibinin gerisinde kalan bir şirket, son nakdini de rakibine yetişmek için yeni bir ürün denemesine yatırmayı planlıyor; başarı ihtimali çok düşük.",
+   "soru": "Kahneman bu tür kararlar için ne söyler?",
+   "secenekler": [
+    "Bu, riskten kaçınmanın tipik bir örneğidir",
+    "Olasılık etkisi sayesinde mantıklı bir yatırımdır",
+    "Umutsuz bir kumardır; çoğu zaman felakete döner",
+    "Beklenen değeri pozitif olduğu için doğru karardır"
+   ],
+   "aciklama": "Kahneman'a göre üstün teknolojiye karşı zemin kaybeden şirketler kalan varlıklarını boşuna yetişme çabalarında harcar; bu tür risk alma yönetilebilir başarısızlıkları felakete çevirir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "“%20 ihtimalle 1.000 dolar ve %75 ihtimalle 100 dolar” kumarının beklenen değeri nedir?",
+   "secenekler": [
+    "200 dolar",
+    "275 dolar",
+    "300 dolar",
+    "1.100 dolar"
+   ],
+   "aciklama": "0,20 × 1.000 + 0,75 × 100 = 200 + 75 = 275 dolar."
+  },
+  {
+   "soru": "1 milyon dolar kazanma şansındaki hangi 5 puanlık artışlar en etkileyici bulunur?",
+   "secenekler": [
+    "5→10 ve 60→65",
+    "0→5 ve 95→100",
+    "60→65 ve 95→100",
+    "0→5 ve 5→10"
+   ],
+   "aciklama": "0→5 (umut doğar) ve 95→100 (kesinlik) niteliksel değişimlerdir; diğerleri yalnızca niceliksel."
+  },
+  {
+   "soru": "Olasılık etkisi neyi ifade eder?",
+   "secenekler": [
+    "Neredeyse kesin sonuçların sistematik olarak küçümsenmesini",
+    "Ara olasılıkların aşırı ağırlık almasını",
+    "Çok düşük olasılıkların orantısız abartılmasını",
+    "Olasılıkların karar ağırlığına eşit olmasını"
+   ],
+   "aciklama": "Olasılık etkisi, son derece düşük olasılıklı sonuçlara hak ettiklerinden fazla ağırlık verilmesidir."
+  },
+  {
+   "soru": "Şansı %5'ten %10'a çıkarmak hakkında kitap ne söylüyor?",
+   "secenekler": [
+    "Psikolojik değeri de tam olarak ikiye katlar",
+    "Hiçbir psikolojik etki yaratmaz",
+    "0'dan 5'e çıkmaktan daha etkileyicidir",
+    "Olasılık ikiye katlanır, değer katlanmaz"
+   ],
+   "aciklama": "%5'ten %10'a geçiş olasılığı ikiye katlar ama beklentinin psikolojik değerinin ikiye katlanmadığında herkes hemfikirdir."
+  },
+  {
+   "soru": "Miras davası örneğinde kararı beklemenin beklenen değeri ve teklif farkı nedir?",
+   "secenekler": [
+    "950.000 dolar; teklif 40.000 dolar düşük",
+    "910.000 dolar; teklif tam eşit",
+    "1.000.000 dolar; teklif 90.000 dolar düşük",
+    "950.000 dolar; teklif 40.000 dolar yüksek"
+   ],
+   "aciklama": "%95 × 1 milyon = 950.000 dolar; 910.000 dolarlık teklif 40.000 dolar düşüktür."
+  },
+  {
+   "soru": "Ameliyat örneğine göre %5'lik ampütasyon riski %10'luk riske göre nasıl hissedilir?",
+   "secenekler": [
+    "Tam olarak yarısı kadar kötü",
+    "Yarısından çok daha az kötü",
+    "Hiç önemsenmez",
+    "Yarısından çok daha kötü"
+   ],
+   "aciklama": "Olasılık etkisi yüzünden %5'lik risk, %10'luk riskin yarısından çok daha kötü hissedilir."
+  },
+  {
+   "soru": "Von Neumann ve Morgenstern 1944'te neyi kanıtladı?",
+   "secenekler": [
+    "İnsanların olasılıkları her zaman doğru tarttığını",
+    "Kayıpların kazançlardan iki kat ağır bastığını",
+    "Orantısız ağırlığın tutarsızlığa yol açtığını",
+    "Kesinlik etkisinin rasyonel olduğunu"
+   ],
+   "aciklama": "Belirsiz sonuçlara olasılıkla tam orantılı olmayan her ağırlıklandırmanın tutarsızlıklara ve başka felaketlere yol açtığını kanıtladılar."
+  },
+  {
+   "soru": "1952 Paris toplantısında aşağıdakilerden hangisi YOKTU?",
+   "secenekler": [
+    "Paul A. Samuelson",
+    "Kenneth Arrow",
+    "Milton Friedman",
+    "Daniel Bernoulli"
+   ],
+   "aciklama": "Konuklar arasında Samuelson, Arrow, Friedman ve istatistikçi Jimmie Savage vardı. Bernoulli 18. yüzyıl düşünürüdür."
+  },
+  {
+   "soru": "Allais probleminde çoğu kişinin tercihi nasıldır?",
+   "secenekler": [
+    "A'da %63–500.000, B'de %98–520.000",
+    "A'da %61–520.000, B'de %100–500.000",
+    "A'da ve B'de daima yüksek ödüllü seçenek",
+    "A'da ve B'de daima yüksek olasılıklı seçenek"
+   ],
+   "aciklama": "A'da soldaki (%61 → 520.000), B'de sağdaki (%100 → 500.000) seçilir; bu, fayda teorisini ihlal eder."
+  },
+  {
+   "soru": "Allais'nin torba açıklamasında B'nin torbaları A'nınkilerden nasıl elde edilir?",
+   "secenekler": [
+    "37 beyaz bilye kırmızıyla değiştirilerek",
+    "2 kırmızı bilye beyaz bilyeyle değiştirilerek",
+    "Ödül miktarları iki katına çıkarılarak",
+    "Torbaya 100 bilye daha eklenerek"
+   ],
+   "aciklama": "Her iki torbada da 37 beyaz bilye kazandıran kırmızı bilyeyle değiştirilir; soldaki iyileştirme daha değerlidir ama tercih sağa döner."
+  },
+  {
+   "soru": "Tversky, fayda teorisinin ihlallerini rasyonelleştirmeye çalışan teorisyenlere ne diyordu?",
+   "secenekler": [
+    "Allais'nin Amerikan okulu",
+    "Yanlış yoldakilerin avukatları",
+    "Kör teorinin savunucuları",
+    "Rasyonel modelin sadık bekçileri"
+   ],
+   "aciklama": "Tversky onlara “lawyers for the misguided”, yani yanlış yoldakilerin avukatları diyordu. “Amerikan okulu” ise Allais'nin küçümseyici ifadesiydi."
+  },
+  {
+   "soru": "Allais paradoksuna iktisatçıların çoğu nasıl tepki verdi?",
+   "secenekler": [
+    "Beklenen fayda teorisini hemen terk etti",
+    "Allais'nin alternatif seçim mantığını benimsedi",
+    "Anomali sayıp teoriyi kullanmaya devam etti",
+    "Beklenti teorisini geliştirmeye başladı"
+   ],
+   "aciklama": "Karar teorisi meraklısı olmayan iktisatçılar problemi anomali olarak not edip hiçbir şey olmamış gibi devam etti."
+  },
+  {
+   "soru": "Tablo 4'e göre %2'lik olasılığa karşılık gelen karar ağırlığı kaçtır?",
+   "secenekler": [
+    "2",
+    "4",
+    "8,1",
+    "13,2"
+   ],
+   "aciklama": "%2 için karar ağırlığı 8,1'dir; rasyonel olarak 2 olmalıydı, yani yaklaşık 4 kat abartı."
+  },
+  {
+   "soru": "Ödülü kazanamama riskinin %2 olması (yani %98 olasılık) kumarın faydasını ne kadar düşürür?",
+   "secenekler": [
+    "%2; 100'den 98'e",
+    "%5; 100'den 95'e",
+    "%13; 100'den 87,1'e",
+    "%20,7; 100'den 79,3'e"
+   ],
+   "aciklama": "%98 olasılığın karar ağırlığı 87,1'dir; %2'lik risk faydayı %13 düşürür. Kesinlik etkisi olasılık etkisinden daha çarpıcıdır."
+  },
+  {
+   "soru": "%5 ile %95 arasındaki olasılıklar hangi karar ağırlığı aralığına karşılık gelir?",
+   "secenekler": [
+    "5 ile 95",
+    "8,1 ile 87,1 arası",
+    "13,2 ile 79,3",
+    "0 ile 100"
+   ],
+   "aciklama": "13,2 ile 79,3 arası; rasyonel olarak beklenenin yaklaşık üçte ikisi kadar bir aralık: ara olasılıklara yetersiz duyarlılık."
+  },
+  {
+   "soru": "%0,001 ile %0,00001'lik kanser riskleri ABD nüfusunda kaç vakaya karşılık gelir?",
+   "secenekler": [
+    "3.000'e karşı 30",
+    "300'e karşı 3",
+    "30.000'e karşı 300",
+    "3.000'e karşı 300"
+   ],
+   "aciklama": "Birincisi 3.000, ikincisi 30 vakaya karşılık gelir; yine de insanlar bu iki riski kolayca ayırt etmez."
+  },
+  {
+   "soru": "Kitaba göre bir tehdidin yarattığı endişeyi ortadan kaldırmak için ne gerekir?",
+   "secenekler": [
+    "Riski yarıya indirmek",
+    "Riski en az üçte bir azaltmak",
+    "Olasılığı sıfıra indirmek",
+    "Riski görmezden gelmek"
+   ],
+   "aciklama": "Olasılık etkisi yüzünden endişe olasılıkla orantılı değildir; riski azaltmak yetmez, sıfıra indirilmelidir."
+  },
+  {
+   "soru": "Böcek ilacı araştırmasında ebeveynler riski tamamen ortadan kaldırmak için ortalama ne kadar ödemeye razıydı?",
+   "secenekler": [
+    "2,38 dolar",
+    "10,00 dolar",
+    "5,00 dolar",
+    "8,09 dolar"
+   ],
+   "aciklama": "Riski 15'ten 5'e indirmek için 2,38, tamamen ortadan kaldırmak için 8,09 dolar; üç katından fazla."
+  },
+  {
+   "soru": "Dörtlü örüntünün hangi hücresi Kahneman ve Tversky'yi başta şaşırttı?",
+   "secenekler": [
+    "Yüksek olasılıklı kazançlar",
+    "Düşük olasılıklı kazançlar",
+    "Düşük olasılıklı kayıplar",
+    "Yüksek olasılıklı kayıplar"
+   ],
+   "aciklama": "Sağ üst hücre (yüksek olasılıklı kayıplarda risk arayışı) yeni ve beklenmedikti."
+  },
+  {
+   "soru": "Dörtlü örüntüde sigortanın satın alındığı hücre hangisidir?",
+   "secenekler": [
+    "Düşük olasılıklı kayıp",
+    "Yüksek olasılıklı kayıp",
+    "Düşük olasılıklı kazanç",
+    "Yüksek olasılıklı kazanç"
+   ],
+   "aciklama": "Sağ alt hücre: büyük kayıp korkusu, riskten kaçınma; insanlar endişeden kurtulup gönül rahatlığı satın alır."
+  },
+  {
+   "soru": "%90 olasılığa karşılık gelen karar ağırlığı yaklaşık kaçtır?",
+   "secenekler": [
+    "90",
+    "71",
+    "87,1",
+    "50"
+   ],
+   "aciklama": "Yaklaşık 71; olasılıktan çok düşük. Bu, kesin kayıp yerine kumarın tercih edilmesinin ikinci nedenidir."
+  },
+  {
+   "soru": "Dörtlü örüntünün alt satırında değer fonksiyonu ile karar ağırlıkları nasıl etkileşir?",
+   "secenekler": [
+    "Aynı yönde çalışır ve birbirini güçlendirir",
+    "Zıt yönde; düşük olasılık abartısı baskın çıkar",
+    "Zıt yönde çalışır; azalan duyarlılık baskın çıkar",
+    "Alt satırda ikisi de hiçbir etki yapmaz"
+   ],
+   "aciklama": "Alt satırda iki etken zıt yönde çalışır; düşük olasılıkların abartılması azalan duyarlılığı aşar ve kazançta kumar, kayıpta temkin üretir."
+  },
+  {
+   "soru": "Guthrie'nin analizinde kötü giden bir davadaki davalı neden güçlü konumdadır?",
+   "secenekler": [
+    "Riskten kaçınan davacıya karşı risk arar",
+    "Hukuki olarak her zaman haklıdır",
+    "Davacıdan daha iyi avukatları vardır",
+    "Kesinlik etkisinden hiçbir şekilde etkilenmez"
+   ],
+   "aciklama": "Davacı (sol üst) riskten kaçınır, davalı (sağ üst) risk arar; risk arayan taraf daha güçlü elle oynar ve davacı beklenen değerin altına razı olur."
+  },
+  {
+   "soru": "New York örneğinde şehir 200 asılsız davanın hepsini uzlaşmayla kapatırsa toplam maliyeti ne olur?",
+   "secenekler": [
+    "10 milyon dolar",
+    "20 milyon dolar",
+    "5 milyon dolar",
+    "200 milyon dolar"
+   ],
+   "aciklama": "200 × 100.000 = 20 milyon dolar. Mahkemeye giderse 10 dava kaybeder (200 × %5), maliyet 10 milyon dolar olur."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Karar ağırlıkları (decision weights)",
+   "arka": "İnsanların sonuçlara verdiği ağırlıklar; olasılıklarla ilişkili ama onlarla aynı değil."
+  },
+  {
+   "on": "Beklenti ilkesi (expectation principle)",
+   "arka": "Her sonucun olasılığıyla ağırlıklandırılması; Kahneman'a göre kötü bir psikoloji."
+  },
+  {
+   "on": "Olasılık etkisi (possibility effect)",
+   "arka": "Çok düşük olasılıkların orantısız abartılması; 0→5% umut doğurur."
+  },
+  {
+   "on": "Kesinlik etkisi (certainty effect)",
+   "arka": "Neredeyse kesin sonuçların gerçek kesinliğe göre küçümsenmesi; 95→100% büyük etki yapar."
+  },
+  {
+   "on": "Miras davası örneği",
+   "arka": "%95 şans, beklenen değer 950.000; 910.000 dolarlık peşin teklif 40.000 eksik ama cazip."
+  },
+  {
+   "on": "Yapılandırılmış uzlaşmalar (structured settlements)",
+   "arka": "Kesinlik etkisinden yararlanarak yüklü bedelle kesinlik satan sektör."
+  },
+  {
+   "on": "Allais paradoksu",
+   "arka": "A: %61→520.000 > %63→500.000; B: %100→500.000 > %98→520.000. Mantıksız ama kesinlik etkisiyle açıklanır."
+  },
+  {
+   "on": "Paris 1952",
+   "arka": "Allais'nin Samuelson, Arrow, Friedman ve Savage'ı kesinlik etkisiyle yakaladığı toplantı."
+  },
+  {
+   "on": "“Yanlış yoldakilerin avukatları”",
+   "arka": "Tversky'nin fayda teorisi ihlallerini rasyonelleştirmeye çalışan teorisyenlere taktığı ad."
+  },
+  {
+   "on": "%2 olasılığın karar ağırlığı",
+   "arka": "8,1 (yaklaşık 4 kat abartı)."
+  },
+  {
+   "on": "%98 olasılığın karar ağırlığı",
+   "arka": "87,1 (kumarın faydası %13 düşer)."
+  },
+  {
+   "on": "%5–%95 aralığının karar ağırlıkları",
+   "arka": "13,2–79,3; rasyonel olarak beklenenin yaklaşık üçte ikisi."
+  },
+  {
+   "on": "%90 olasılığın karar ağırlığı",
+   "arka": "Yaklaşık 71."
+  },
+  {
+   "on": "Çok nadir olaylar (%1 altı)",
+   "arka": "Ya tamamen yok sayılır ya da dikkat odağına girince aşırı abartılır."
+  },
+  {
+   "on": "Küçük risk farklarına duyarsızlık",
+   "arka": "%0,001 ile %0,00001 kanser riski ayırt edilmez; ABD'de 3.000'e karşı 30 vaka."
+  },
+  {
+   "on": "Böcek ilacı araştırması",
+   "arka": "15→5 zehirlenme için +2,38 dolar; sıfırlamak için +8,09 dolar: kesinlik primi."
+  },
+  {
+   "on": "Dörtlü örüntü — sol üst",
+   "arka": "%95 ihtimalle 10.000 dolar kazanç: hayal kırıklığı korkusu, riskten kaçınma, elverişsiz uzlaşmayı kabul."
+  },
+  {
+   "on": "Dörtlü örüntü — sağ üst",
+   "arka": "%95 ihtimalle 10.000 dolar kayıp: kayıptan kaçma umudu, risk arayışı, elverişli uzlaşmayı reddetme."
+  },
+  {
+   "on": "Dörtlü örüntü — sol alt",
+   "arka": "%5 ihtimalle 10.000 dolar kazanç: büyük kazanç umudu, risk arayışı (piyango)."
+  },
+  {
+   "on": "Dörtlü örüntü — sağ alt",
+   "arka": "%5 ihtimalle 10.000 dolar kayıp: büyük kayıp korkusu, riskten kaçınma (sigorta)."
+  },
+  {
+   "on": "Piyango bileti ne satın alır?",
+   "arka": "Kazanma şansından fazlasını: güzel hayaller kurma hakkını."
+  },
+  {
+   "on": "Sigorta ne satın alır?",
+   "arka": "Olası felakete karşı korumadan fazlasını: endişeden kurtulmayı, gönül rahatlığını."
+  },
+  {
+   "on": "Kayıplarda risk arayışının iki nedeni",
+   "arka": "Azalan duyarlılık ve %90 olasılığın karar ağırlığının yalnızca ~71 olması."
+  },
+  {
+   "on": "Asılsız dava (frivolous litigation)",
+   "arka": "Davacı için piyango bileti, davalı için sigorta; davacı istatistiğin haklı çıkardığından cömert uzlaşma alır."
+  },
+  {
+   "on": "New York'un 200 davası",
+   "arka": "Her biri %5 ihtimalle 1 milyon: mahkeme 10 milyon, 100.000'lik uzlaşmalar 20 milyon dolar."
+  },
+  {
+   "on": "Uzun vadeli ders",
+   "arka": "Beklenen değerden sistematik sapmalar, riskten kaçınmada da risk arayışında da uzun vadede pahalıdır."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu beklenti, kesin 9.500 dolar seçeneğiyle karşılaştırıldığında çoğu insan nasıl davranır ve hangi duygu baskındır?",
+   "secenekler": [
+    "Riski seçer; büyük kazanç umudu baskındır",
+    "Kesini seçer; hayal kırıklığı korkusu baskındır",
+    "Riski seçer; kayıptan kaçma umudu baskındır",
+    "Kesin olanı seçer; büyük kayıp korkusu baskındır"
+   ],
+   "aciklama": "Sol üst hücre: yüksek olasılıklı kazançta hayal kırıklığı korkusu ağır basar, insanlar riskten kaçınır ve elverişsiz bir uzlaşmayı bile kabul eder."
+  },
+  {
+   "soru": "Bu beklentiyle karşılaşan biri (ör. kötü giden bir davadaki davalı) kesin 9.500 dolarlık kayba karşı büyük ihtimalle ne yapar?",
+   "secenekler": [
+    "Kumarı seçip uzlaşmayı reddeder",
+    "Kesin kaybı kabul edip uzlaşır",
+    "Kayıtsız kalıp yazı-tura atar",
+    "Kaybı sigortalayıp beklemeye geçer"
+   ],
+   "aciklama": "Sağ üst hücre: yüksek olasılıklı kayıpta kayıptan kaçma umudu baskındır; insanlar risk arar ve elverişli bir uzlaşmayı bile reddeder."
+  },
+  {
+   "soru": "Dörtlü örüntüde bu beklentinin bulunduğu hücre hangi gerçek hayat davranışını açıklar?",
+   "secenekler": [
+    "Sigorta satın almayı",
+    "Zarardaki hisseyi tutmayı",
+    "Kesin uzlaşmayı kabul etmeyi",
+    "Piyango bileti almayı"
+   ],
+   "aciklama": "Sol alt hücre: düşük olasılıklı büyük kazanç; olasılık etkisi yüzünden insanlar risk arar. Piyangoların popülerliği buradan gelir."
+  },
+  {
+   "soru": "Bu beklentiyle karşılaşan çoğu insan beklenen değerine eşit kesin bir kaybı mı yoksa kumarı mı tercih eder?",
+   "secenekler": [
+    "Kumarı; çünkü kayıplarda hep risk aranır",
+    "Kumarı; çünkü küçük olasılıklar yok sayılır",
+    "Kesin kaybı; temkinli davranır",
+    "Kayıtsız kalır; iki seçenek eşit görünür"
+   ],
+   "aciklama": "Sağ alt hücre: düşük olasılıklı büyük kayıpta büyük kayıp korkusu baskındır; olasılık etkisi küçük riski abarttırır ve insanlar riskten kaçınır. Sigorta bu hücrede alınır."
+  }
+ ]
+}

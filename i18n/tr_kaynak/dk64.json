@@ -1,0 +1,609 @@
+{
+ "id": "dk64",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Kötü Olaylar",
+ "alt": "Olumsuzluğun baskınlığı, hedefler, statüko ve adalet",
+ "ozet": "Kayıptan kaçınmanın, olumsuzun olumluyu bastırdığı daha geniş bir biyolojik ve psikolojik eğilimin parçası olduğunu anlatıyor. Korkmuş gözler deneyi, taksi şoförleri, golfte par ve birdie, müzakereler, reformlar, kar küreği fiyatı ve hukuktaki kayıp–kazanç ayrımı bu modülün konuları.",
+ "dersler": [
+  {
+   "baslik": "Büyükannelerin bildiği konu",
+   "metin": "Kahneman'a göre kayıptan kaçınma, psikolojinin davranışsal iktisada yaptığı en önemli katkıdır. Bu biraz tuhaftır, çünkü insanların pek çok sonucu kazanç ve kayıp olarak değerlendirdiği ve kayıpların daha büyük göründüğü fikri kimseyi şaşırtmaz. Tversky ile Kahneman, büyükannelerinin çok iyi bildiği bir konuyu incelediklerini söyleyip şakalaşırdı. Ama bugün büyükannelerden daha fazlasını biliyoruz: kayıptan kaçınmayı iki sistemli zihin modeline ve olumsuzluğun ile kaçınmanın olumluluğa ve yaklaşmaya baskın geldiği biyolojik ve psikolojik bir bakışa yerleştirebiliyoruz. Ayrıca sonuçlarını şaşırtıcı derecede farklı gözlemlerde izleyebiliyoruz: taşımada mal kaybolduğunda yalnızca cepten çıkan kayıplar tazmin edilir; büyük ölçekli reform girişimleri çok sık başarısız olur; profesyonel golfçüler par için birdie'den daha isabetli vuruş yapar. Kahneman, zeki büyükannesinin bile apaçık saydığı bir fikirden çıkan bu özgül tahminlere şaşıracağını söylüyor.",
+   "noktalar": [
+    "Kayıptan kaçınma = psikolojinin davranışsal iktisada en önemli katkısı",
+    "Olumsuzluk ve kaçınma, olumluluk ve yaklaşmaya baskın gelir",
+    "Taşımada yalnızca cepten çıkan kayıplar tazmin edilir",
+    "Büyük reformlar sık başarısız olur",
+    "Golfçüler par için daha isabetli vurur"
+   ]
+  },
+  {
+   "baslik": "Olumsuzluğun baskınlığı: korkmuş gözler ve kötü habere öncelik (negativity dominance)",
+   "metin": "Şekil 12'de iki çift göz vardır: soldakiler dehşete kapılmış birinin gözleri, sağdakiler gülümsemenin kaldırdığı yanaklarla daralmış mutlu gözler. Kahneman, soldaki resme bakınca neyin ürkütücü olduğunu adlandıramadan bile kalp atışınızın hızlandığını söylüyor. Bu resimler beyin tarayıcısındaki insanlara saniyenin 2/100'ünden kısa süre gösterilip hemen rastgele açık-koyu karelerden oluşan “görsel gürültüyle” maskelendi. Hiçbir gözlemci göz resmi gördüğünü bilinçli olarak fark etmedi, ama beynin “tehdit merkezi” olarak bilinen amigdalası tanımadığı tehditkâr resme yoğun tepki verdi. Bilginin muhtemelen, bilinçli görmeyi sağlayan görsel korteksi atlayıp duyguları işleyen bölgeye doğrudan bağlanan süper hızlı bir sinir kanalıyla gittiği düşünülüyor. Aynı devre şematik kızgın yüzlerin mutlu yüzlerden daha hızlı işlenmesini sağlar: kızgın bir yüz mutlu bir kalabalıktan “fırlar”, ama tek bir mutlu yüz kızgın kalabalıkta öne çıkmaz. İnsanların ve diğer hayvanların beyinlerinde kötü habere öncelik vermek üzere tasarlanmış bir mekanizma vardır. Bir yırtıcıyı fark etmek için gereken süreden saniyenin birkaç yüzde birini kısaltmak, hayvanın üreyecek kadar uzun yaşama şansını artırır. Sistem 1'in otomatik işlemleri bu evrimsel geçmişi yansıtır. İyi haberi tanımak için buna benzer hızlı bir mekanizma bulunamamıştır. Elbette biz ve hayvan akrabalarımız çiftleşme ya da beslenme fırsatlarının işaretlerine de çabucak dikkat ederiz; reklamcılar da ilan panolarını buna göre tasarlar. Yine de Kahneman'a göre tehditler fırsatlardan ayrıcalıklıdır ve öyle olması gerekir.",
+   "noktalar": [
+    "Korkmuş gözler 2/100 saniyeden kısa gösterildi; bilinçli fark yok",
+    "Amigdala tehditkâr resme yoğun tepki verdi",
+    "Görsel korteksi atlayan süper hızlı kanal",
+    "Kızgın yüz mutlu kalabalıkta fırlar, tersi olmaz",
+    "Yırtıcıyı birkaç yüzde bir saniye erken fark etmek hayatta tutar",
+    "İyi haber için benzer hızlı mekanizma bulunamadı"
+   ]
+  },
+  {
+   "baslik": "Sembolik tehditler: kelimeler ve görüşler",
+   "metin": "Beyin tamamen sembolik tehditlere bile hızlı tepki verir. Duygu yüklü kelimeler dikkati çabuk çeker ve kötü kelimeler (savaş, suç) mutlu kelimelerden (barış, aşk) daha hızlı dikkat çeker. Gerçek bir tehdit yoktur, ama kötü bir olayın yalnızca hatırlatılması Sistem 1'de tehdit gibi işlenir. Kitabın önceki bölümlerindeki “kusmuk” kelimesi örneğinde olduğu gibi sembolik temsil, gerçeğine verilen tepkilerin pek çoğunu zayıflamış biçimde çağrışımsal olarak uyandırır: fizyolojik duygu göstergeleri, hatta kaçınma ya da yaklaşma, geri çekilme ya da öne eğilme yönünde küçük eğilimler. Tehdide duyarlılık, şiddetle karşı olduğumuz görüşlerin işlenmesine de uzanır. Ötanaziye bakışınıza bağlı olarak, “Bence ötanazi kabul edilebilir/kabul edilemez…” diye başlayan bir cümledeki “tehdidi” beyniniz saniyenin dörtte birinden kısa sürede kaydeder.",
+   "noktalar": [
+    "Kötü kelimeler (savaş, suç) mutlu kelimelerden hızlı dikkat çeker",
+    "Kötü olayın hatırlatılması Sistem 1'de tehdit gibi işlenir",
+    "Sembolik temsil, gerçek tepkilerin zayıf hâlini uyandırır",
+    "Karşı olunan görüş saniyenin dörtte birinden kısa sürede “tehdit” olarak kaydedilir"
+   ]
+  },
+  {
+   "baslik": "Kötü iyiden güçlüdür (Bad Is Stronger Than Good)",
+   "metin": "Tiksinti uzmanı psikolog Paul Rozin, tek bir hamamböceğinin bir kâse kirazın çekiciliğini tamamen yok ettiğini, ama bir kirazın bir kâse hamamböceği için hiçbir şey yapmadığını gözlemledi. Rozin'e göre olumsuz pek çok açıdan olumluyu bastırır ve kayıptan kaçınma, geniş bir olumsuzluk baskınlığının pek çok görünümünden biridir. “Bad Is Stronger Than Good” başlıklı bir makalede başka araştırmacılar kanıtları şöyle özetledi: kötü duygular, kötü ebeveynler ve kötü geri bildirim iyilerinden daha çok etki yapar; kötü bilgi daha ayrıntılı işlenir; benlik, kötü tanımlardan kaçınmaya iyi tanımları aramaktan daha çok güdülenir; kötü izlenimler ve kötü kalıp yargılar daha hızlı oluşur ve çürütülmeye daha dirençlidir. Makale, evlilik ilişkileri uzmanı John Gottman'ı da aktarır: bir ilişkinin uzun vadeli başarısı olumluyu aramaktan çok olumsuzdan kaçınmaya bağlıdır. Gottman'a göre istikrarlı bir ilişki, iyi etkileşimlerin kötü etkileşimlerden en az 5'e 1 oranında fazla olmasını gerektirir. Sosyal alanda daha da çarpıcı asimetriler vardır: yıllarda kurulan bir dostluk tek bir davranışla yıkılabilir.",
+   "noktalar": [
+    "Rozin: tek hamamböceği kiraz kâsesini mahveder, tersi olmaz",
+    "Kayıptan kaçınma = olumsuzluk baskınlığının bir görünümü",
+    "Kötü duygu, ebeveyn, geri bildirim daha etkili; kötü izlenim daha hızlı ve dirençli",
+    "Gottman: iyi etkileşimler kötülerden en az 5'e 1 fazla olmalı",
+    "Yıllık dostluk tek davranışla yıkılabilir"
+   ]
+  },
+  {
+   "baslik": "İyi ile kötünün sınırı: sığınak kayası",
+   "metin": "İyi ile kötü arasındaki bazı ayrımlar biyolojimize yerleşiktir: bebekler dünyaya acıya kötü, tatlıya (bir yere kadar) iyi tepki vermeye hazır gelir. Ama pek çok durumda iyi ile kötü arasındaki sınır, zamanla değişen ve o anki koşullara bağlı bir referans noktasıdır. Soğuk bir gecede kırda, şiddetli yağmura uygun olmayan giysilerle, sırılsıklam dolaştığınızı düşünün; dondurucu rüzgâr sefaletinizi tamamlıyor. Sonra sizi doğanın öfkesinden biraz koruyan büyük bir kaya buluyorsunuz. Biyolog Michel Cabanac o anı yoğun biçimde hoş bir deneyim olarak tanımlardı, çünkü haz normalde olduğu gibi burada da biyolojik olarak önemli bir iyileşmenin yönünü gösterir. Bu hoş rahatlama elbette uzun sürmez; kısa süre sonra kayanın arkasında yeniden titrer, yenilenen acınızla daha iyi bir sığınak aramaya yönelirsiniz.",
+   "noktalar": [
+    "Acı = kötü, tatlı = iyi: biyolojik olarak yerleşik",
+    "Çoğu zaman iyi/kötü sınırı değişen bir referans noktasıdır",
+    "Yağmurda kaya sığınağı: yoğun haz",
+    "Cabanac: haz, biyolojik iyileşmenin yönünü gösterir",
+    "Rahatlama kısa sürer; yeni referans oluşur"
+   ]
+  },
+  {
+   "baslik": "Hedefler referans noktasıdır: New York taksi şoförleri",
+   "metin": "Kayıptan kaçınma iki güdünün göreli gücünü anlatır: kayıplardan kaçınmaya, kazanç elde etmekten daha güçlü itiliriz. Referans noktası bazen statükodur ama gelecekteki bir hedef de olabilir: hedefe ulaşamamak kayıp, hedefi aşmak kazançtır. Olumsuzluk baskınlığından beklenebileceği gibi hedefe ulaşamama başarısızlığından kaçınma, hedefi aşma arzusundan çok daha güçlüdür. İnsanlar çoğu zaman ulaşmaya çalıştıkları ama aşmayı amaçlamadıkları kısa vadeli hedefler benimser ve hedefe ulaşınca çabalarını azaltır; bunun sonuçları bazen iktisadi mantığa aykırıdır. New York taksi şoförlerinin aylık ya da yıllık bir gelir hedefi olabilir, ama çabayı yöneten genellikle günlük kazanç hedefidir. Yağmurlu günlerde taksi boş kalmaz, şoför hedefe çabuk ulaşır; güzel havada ise müşteri aramakla vakit kaybeder. İktisadi mantık yağmurlu günlerde uzun çalışıp boş zamanın “ucuz” olduğu ılıman günlerde dinlenmeyi söyler; kayıptan kaçınmanın mantığı tersini: sabit günlük hedefi olan şoförler kazancın az olduğu günlerde çok daha uzun çalışır, ıslak müşteriler taksi için yalvarırken eve erken gider.",
+   "noktalar": [
+    "Hedefe ulaşamamak kayıp, aşmak kazançtır",
+    "Başarısızlıktan kaçınma, aşma arzusundan güçlüdür",
+    "Hedefe ulaşınca çaba azalır",
+    "Taksi şoförleri: yavaş günlerde uzun, yağmurlu günlerde kısa çalışır",
+    "İktisadi mantık bunun tersini önerir"
+   ]
+  },
+  {
+   "baslik": "Golfte par ve birdie: 2,5 milyon vuruş",
+   "metin": "Pennsylvania Üniversitesi'nden iktisatçılar Devin Pope ve Maurice Schweitzer, golfün mükemmel bir referans noktası sunduğunu düşündü: par. Her deliğin bir par sayısı vardır; profesyonel golfçü için birdie (parın bir vuruş altı) kazanç, bogey (parın bir vuruş üstü) kayıptır. Araştırmacılar delik yakınındaki iki durumu karşılaştırdı: bogey'den kaçınmak için vuruş ve birdie elde etmek için vuruş. Beklenti teorisine göre bazı vuruşlar diğerlerinden önemlidir: parı kaçırmak kayıptır, birdie'yi kaçırmak ise kayıp değil vazgeçilmiş bir kazançtır. Kayıptan kaçınmadan yola çıkarak oyuncuların par için biraz daha fazla çabalayacağını öngördüler ve bunu 2,5 milyondan fazla vuruşu ayrıntılı inceleyerek sınadılar. Haklıydılar: vuruş kolay ya da zor, delikten her mesafede oyuncular par için birdie'den daha başarılıydı; aradaki fark %3,6 idi. Tiger Woods da çalışmanın “katılımcılarındandı”; en iyi yıllarında birdie vuruşlarında par vuruşlarındaki kadar iyi olsaydı ortalama turnuva skoru bir vuruş iyileşir, kazancı sezon başına yaklaşık 1 milyon dolar artardı. Bu rekabetçi sporcular birdie'de bilinçli olarak gevşemez; bogey'e duydukları yoğun hoşnutsuzluk ekstra konsantrasyona katkı yapar. Kahneman'a göre çalışma, teorik bir kavramın düşünmeye nasıl yardım ettiğini gösteriyor: herkesi, golfçüleri de şaşırtan bir bulgu.",
+   "noktalar": [
+    "Pope ve Schweitzer: referans noktası = par",
+    "Birdie kazanç, bogey kayıp",
+    "2,5 milyondan fazla vuruş incelendi",
+    "Par için başarı oranı birdie'den %3,6 yüksek",
+    "Tiger Woods: bir vuruş ve sezonda ~1 milyon dolar fark"
+   ]
+  },
+  {
+   "baslik": "Statükoyu savunmak: müzakereler ve pasta",
+   "metin": "Kayıplardan kaçınma ve kazanç elde etme güdüleri arasındaki asimetri, aramaya niyetliyseniz neredeyse her yerde görünür. Özellikle mevcut bir sözleşmenin yeniden müzakeresinde (işçi müzakerelerinde, ticaret ya da silah sınırlama görüşmelerinde) her zaman vardır. Mevcut koşullar referans noktalarını belirler ve anlaşmanın herhangi bir yönündeki değişiklik kaçınılmaz olarak bir tarafın diğerine verdiği taviz olarak görülür. Bana verdiğiniz tavizler benim kazancım, sizin kaybınızdır; size, bana verdikleri hazdan çok daha fazla acı verirler ve onlara benden daha yüksek değer biçersiniz. Aynısı benden istediğiniz çok acı tavizler için de geçerlidir. Küçülen bir pasta üzerine müzakere özellikle zordur, çünkü kayıpların paylaştırılmasını gerektirir; büyüyen bir pasta üzerinde pazarlık edilirken insanlar çok daha uzlaşmacıdır. Müzakerecilerin mesajlarının çoğu, karşı tarafa bir referans noktası iletme ve çapa sağlama girişimidir; her zaman samimi de değildir. Müzakereciler aslında pazarlık kozu saydıkları bir mala (ör. silah indirimi görüşmesinde belirli bir füze türü) yoğun bağlılık rol yapabilir; karşılıklılık normu yüzünden acı verici diye sunulan bir taviz, karşı taraftan eşit derecede acı (belki eşit derecede sahte) bir taviz ister.",
+   "noktalar": [
+    "Yeniden müzakerede mevcut koşullar referans noktasıdır",
+    "Senin tavizin: benim kazancım, senin (daha acı) kaybın",
+    "Küçülen pasta = kayıp paylaşımı, çok zor",
+    "Büyüyen pastada taraflar daha uzlaşmacı",
+    "Sahte bağlılık ve karşılıklılık normu: “acı” taviz, acı taviz ister"
+   ]
+  },
+  {
+   "baslik": "Bölge sahipleri ve reformlar",
+   "metin": "İnsanlar dahil hayvanlar kayıpları önlemek için kazanç elde etmekten daha sıkı savaşır. Bölgeci hayvanlar dünyasında bu ilke savunanların başarısını açıklar; bir biyoloğun gözlemine göre bölge sahibine bir rakip meydan okuduğunda sahip neredeyse her zaman, genellikle birkaç saniye içinde kazanır. İnsan işlerinde aynı basit kural, kurumların kendini reform etmeye çalıştığında olanların çoğunu açıklar: şirketlerin “yeniden yapılanmaları”, bürokrasiyi düzene sokma, vergi kanununu sadeleştirme ya da sağlık maliyetlerini düşürme çabaları. Reform planları başlangıçta neredeyse her zaman pek çok kazanan, bazı kaybedenler ve genel bir iyileşme üretir. Ama etkilenen tarafların siyasi etkisi varsa olası kaybedenler olası kazananlardan daha aktif ve kararlı olur; sonuç onların lehine kayar, planlanandan kaçınılmaz olarak daha pahalı ve daha az etkili olur. Reformlar genellikle mevcut paydaşları koruyan “kazanılmış hak” maddeleri (grandfather clauses) içerir: mevcut işgücünün işten çıkarmayla değil doğal ayrılmalarla azaltılması ya da maaş ve hak kesintilerinin yalnızca gelecekteki çalışanlara uygulanması gibi. Kayıptan kaçınma, kurumların ve bireylerin hayatında statükodan en az değişimi kayıran güçlü bir muhafazakâr kuvvettir; bizi mahallemizde, evliliğimizde ve işimizde istikrarlı tutar, hayatımızı referans noktası etrafında bir arada tutan çekim gücüdür.",
+   "noktalar": [
+    "Bölge sahibi rakibe karşı neredeyse her zaman, saniyeler içinde kazanır",
+    "Reformda olası kaybedenler kazananlardan daha kararlı savaşır",
+    "Sonuç: daha pahalı, daha az etkili reform",
+    "Kazanılmış hak maddeleri: doğal ayrılma, kesintiler yalnızca yeni çalışanlara",
+    "Kayıptan kaçınma = hayatı referans etrafında tutan muhafazakâr çekim gücü"
+   ]
+  },
+  {
+   "baslik": "Adalet algısı: kar küreği ve fotokopi dükkânı",
+   "metin": "Vancouver yılında Thaler, Knetsch ve Kahneman iktisadi işlemlerde adalet üzerine bir çalışmaya girişti. Kanada Balıkçılık ve Okyanuslar Bakanlığı'nın Toronto'daki işsiz profesyonellere telefon anketi yaptıran bir programı vardı; ekip her hafta dört renk kodlu versiyonla yeni bir anket üretmeyi kabul etti. Tek kısıt, ankette bakanlığın misyonuyla ilgili olsun diye en az bir kez balıktan söz edilmesiydi. Tüccarların, işverenlerin ve ev sahiplerinin hangi davranışlarının haksız sayıldığını incelediler. Temel ilke: mevcut ücret, fiyat ya da kira bir referans noktası belirler ve bu, ihlal edilmemesi gereken bir hak niteliği taşır. Bir hırdavatçı kar küreklerini 15 dolara satıyordu; büyük bir kar fırtınasının ertesi sabahı fiyatı 20 dolara çıkardı. Standart iktisat modeline göre bu uygun bir davranıştır, ama katılımcıların %82'si bunu haksız ya da çok haksız buldu. Bir fotokopi dükkânında altı aydır çalışan ve saati 9 dolar alan bir çalışan var; bölgede bir fabrika kapanınca işsizlik artmış, başka dükkânlar benzer işler için saati 7 dolara güvenilir işçi bulabiliyor; sahip çalışanın ücretini 7 dolara düşürüyor: %83 haksız ya da çok haksız dedi. Ama mevcut çalışan ayrılır ve sahip yerine geleni saati 7 dolara alırsa büyük çoğunluk (%73) bunu kabul edilebilir buldu. Hak kişiseldir: yeni çalışanın öncekinin referans ücretine hakkı yoktur. (Kahneman, 1984'te toplanan bu verilerde dolar değerlerinin yaklaşık %100 enflasyona göre düzeltilmesi gerektiğini not ediyor.)",
+   "noktalar": [
+    "Anketlerde en az bir kez balıktan söz etme şartı",
+    "Mevcut fiyat/ücret/kira = ihlal edilmemesi gereken hak",
+    "Kar küreği 15→20 dolar: %82 haksız",
+    "Mevcut çalışanın ücreti 9→7 dolar: %83 haksız",
+    "Yeni çalışana 7 dolar: %73 kabul edilebilir; hak kişiseldir"
+   ]
+  },
+  {
+   "baslik": "İkili haklar ve adaletsizliğin bedeli",
+   "metin": "Firmanın da bir hakkı vardır: mevcut kârını korumak. Kayıp tehdidiyle karşılaşırsa kaybı başkalarına aktarabilir; katılımcıların önemli bir çoğunluğu, kârlılığı düşen bir firmanın ücretleri düşürmesini haksız bulmadı. Araştırmacılar bunu firmaya ve onunla etkileşen bireylere tanınan ikili haklar (dual entitlements) olarak tanımladı. Firma kârını artırmak ya da kâr düşüşünden kaçınmak için farklı kurallara tabidir: üretim maliyetleri düşünce kazancı müşterileri veya çalışanlarıyla paylaşması gerekmez; cömert davranan firma daha çok sevilir ama paylaşmayan haksız sayılmaz. Öfke yalnızca firma gücünü işçilerle ya da müşterilerle gayriresmî sözleşmeleri bozmak ve kârını artırmak için başkalarına kayıp yüklemek amacıyla kullandığında ortaya çıkar. Makale American Economic Review'a gönderildi; editör onu en dostane iki iktisatçıya değerlendirtti ve makale zamanın sınavından geçti. Sonraki araştırmalar adaletin iktisadi olarak önemli olduğunu da gösterdi: adalet kurallarını ihlal eden işverenler düşük verimlilikle, haksız fiyat politikası izleyen tüccarlar satış kaybıyla cezalandırılır. Yeni katalogda yakın zamanda daha pahalıya aldıkları bir ürünün ucuzladığını gören müşteriler o tedarikçiden gelecekteki alımlarını %15 azalttı; müşteri başına ortalama 90 dolar kayıp. En sert tepkiyi daha çok ve daha pahalı ürün alanlar verdi; kayıplar, düşük fiyatların getirdiği ek satışları fazlasıyla aştı.",
+   "noktalar": [
+    "Firmanın hakkı: mevcut kârı korumak; tehdit altında kaybı aktarabilir",
+    "İkili haklar (dual entitlements)",
+    "Kazancı paylaşmamak haksız sayılmaz",
+    "Öfke: gücü kullanıp başkasına kayıp yükleyerek kâr artırmaya",
+    "Katalog örneği: alımlar %15 düştü, müşteri başına 90 dolar kayıp"
+   ]
+  },
+  {
+   "baslik": "Fedakâr cezalandırma ve hukukta kayıptan kaçınma",
+   "metin": "Mağdurlar misilleme yapabilecek konumdaysa insanlara haksız kayıp yüklemek risklidir. Deneyler, haksız davranışı gözleyen yabancıların da çoğu zaman cezalandırmaya katıldığını gösteriyor. Nöroiktisatçılar (iktisatla beyin araştırmasını birleştiren bilim insanları), bir yabancıyı başka bir yabancıya haksızlık ettiği için cezalandıran insanların beyinlerini MR ile inceledi. Fedakâr cezalandırmaya (altruistic punishment) beynin “haz merkezlerinde” artan etkinlik eşlik ediyor; toplumsal düzeni ve adalet kurallarını bu şekilde korumak kendi başına ödüllendirici görünüyor ve toplumları bir arada tutan yapıştırıcı olabilir. Ama beynimiz cömertliği, kabalığı cezalandırdığı kadar güvenilir biçimde ödüllendirmez; kayıp ve kazanç arasındaki asimetri burada da belirgindir. Kayıptan kaçınmanın ve hakların etkisi hukuka da uzanır. David Cohen ve Jack Knetsch hukuki kararlarda fiilî kayıplar ile vazgeçilmiş kazançlar arasında keskin bir ayrım buldu: taşıma sırasında malları kaybolan bir tüccar, fiilen yaptığı masraflar için tazmin edilebilir ama kaçırdığı kâr için büyük ihtimalle edilmez. “Zilyetlik hukukun onda dokuzudur” sözü referans noktasının ahlaki statüsünü doğrular. Eyal Zamir ise kaybedenler yalnızca kazanamayanlardan daha çok acı çekiyorsa hukuktan daha fazla korumayı da hak edebileceklerini öne sürer.",
+   "noktalar": [
+    "Haksızlığı gözleyen yabancılar da cezalandırmaya katılır",
+    "Fedakâr cezalandırma beynin haz merkezlerini harekete geçirir",
+    "Beyin cömertliği, kabalığı cezalandırdığı kadar ödüllendirmez",
+    "Cohen ve Knetsch: fiilî kayıp tazmin edilir, kaçırılan kâr çoğu zaman edilmez",
+    "Zamir: kaybedenler daha çok acı çekiyorsa daha çok korunmayı hak eder"
+   ]
+  }
+ ],
+ "puf": [
+  "Ekibe geri bildirim verirken bir eleştirinin etkisinin bir övgüden çok daha güçlü olduğunu unutma; olumluları bilinçli olarak çoğalt.",
+  "İlişkilerde Gottman ölçütünü hatırla: iyi etkileşimler kötülerden en az 5'e 1 fazla olmalı; tek bir kötü davranış yılların emeğini silebilir.",
+  "Kendine günlük hedef koyduğunda, hedefe ulaşınca gevşeme eğilimini fark et; verimli günlerde fazladan çalışmak çoğu zaman daha mantıklıdır.",
+  "Bir reform ya da değişim projesinde kaybedecek tarafların kazanacaklardan çok daha kararlı direneceğini baştan planla; kazanılmış hak düzenlemelerini düşün.",
+  "Müzakerede karşı tarafın vereceği tavizin ona senin sandığından çok daha acı geldiğini kabul et; mümkünse konuşmayı kayıp paylaşımından kazanç paylaşımına çevir.",
+  "Karşı tarafın bir maddeye “olmazsa olmaz” bağlılık göstermesi bir pazarlık kozu olabilir; acı diye sunulan tavize karşılık verirken bunu hesaba kat.",
+  "Fiyat artışını müşterilere maliyet artışıyla açıklayabiliyorsan bunu yap; insanlar firmanın kârını koruma hakkını kabul eder, fırsatçı artışı ise cezalandırır.",
+  "Kriz anında (kar fırtınası gibi) fiyatı yükseltmek kısa vadede kâr getirse de müşteri gözünde haksızlıktır ve uzun vadede satış kaybettirir.",
+  "Mevcut çalışanın ücretini piyasa düştü diye düşürmek haksız görülür; yeni gelen için farklı bir ücret ise çoğunlukla kabul edilir.",
+  "İndirim yapmadan önce yakın zamanda yüksek fiyattan almış sadık müşterilerin bunu kayıp olarak göreceğini düşün; onlara özel bir telafi sun.",
+  "Kötü haberler ve olumsuz kelimeler dikkatini daha hızlı çeker; haber akışında gördüğün tehditlerin büyüklüğünü bilinçli olarak tart.",
+  "Kira artışında kiracıların mevcut koşullara hak gibi baktığını bil; artışı gerekçelendirmek kabulü kolaylaştırır.",
+  "Bir hedefi kaçırmamak için gösterdiğin ekstra çabayı fark et (golfte par gibi); aynı odaklanmayı “fazladan kazanç” durumlarına da taşıyabilirsin."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yönetici yeni bir reform paketi hazırladı: çalışanların çoğu kazanacak, küçük bir grup bazı haklarını kaybedecek. Kaybedecek grubun güçlü bir sendikası var.",
+   "soru": "Kahneman'ın bakışıyla en olası sonuç nedir?",
+   "secenekler": [
+    "Kazananlar sayıca çok olduğu için reform kolayca ve planlandığı gibi geçer",
+    "Kaybedenler daha kararlı direnir; reform pahalılaşır ve sulanır",
+    "İki grup eşit güçte mücadele eder ve reform ortadan ikiye bölünür",
+    "Kaybedenler genel iyileşmeyi görünce hızla reformu destekler"
+   ],
+   "aciklama": "Kitaptaki cümle: “Bu reform geçmeyecek. Kaybedecek olanlar, kazanacak olanlardan daha sıkı savaşacak.” Sonuç genellikle daha pahalı ve daha az etkili olur."
+  },
+  {
+   "durum": "Bir taksi şoförü her gün belli bir kazanç hedefine ulaşınca eve dönüyor. Yağmurlu günlerde hedefe öğlen ulaşıyor ve eve gidiyor; güneşli, sakin günlerde ise gece yarısına kadar çalışıyor.",
+   "soru": "Bölüme göre bu davranış hakkında ne söylenebilir?",
+   "secenekler": [
+    "İktisadi mantığa tam uygundur; yağmurda çalışmak verimsizdir",
+    "Şoför uzun vadeli yıllık hedefi gözetiyordur",
+    "Günlük hedef referans oluyor; davranış mantığa aykırı",
+    "Bu davranış yalnızca yeni başlayan şoförlerde görülür"
+   ],
+   "aciklama": "Kayıptan kaçınmanın mantığına göre günlük hedefi olan şoför az kazandığı günlerde uzun, çok kazandığı günlerde kısa çalışır. İktisadi mantık ise tam tersini önerir."
+  },
+  {
+   "durum": "Bir kiralık daire sahibi, bölgedeki kiralar yükseldiği için kiracılarının kirasını da artırmak istiyor; kiracılar bunu haksız buluyor.",
+   "soru": "Kitaba göre kiracıların tepkisi neden beklenir?",
+   "secenekler": [
+    "Kiracılar piyasa fiyatlarını bilmedikleri için",
+    "Mevcut kira, hak gibi görülen bir referans noktasıdır",
+    "Kira artışları yasal olarak yasak olduğu için",
+    "Ev sahipleri her zaman ve her yerde kötü niyetli görüldüğü için"
+   ],
+   "aciklama": "Kitaptaki cümle: “Kiracılarımız kiralarını artırmamızı adil bulmuyor. Mevcut koşullarına hakları varmış gibi hissediyorlar.” Mevcut kira ihlal edilmemesi gereken bir referans noktasıdır."
+  },
+  {
+   "durum": "Bir danışman, hammadde maliyetleri arttığı için ücretlerine zam yaptı. Müşterilerinden hiçbiri itiraz etmedi.",
+   "soru": "Adalet araştırmasına göre bu kabulün nedeni nedir?",
+   "secenekler": [
+    "Müşteriler zammı fark etmemiştir",
+    "Müşteriler her zammı her koşulda sorgusuz kabul eder",
+    "Danışmanın kârını koruma hakkı kabul edilir",
+    "Danışman tekel konumunda olduğu için"
+   ],
+   "aciklama": "Kitaptaki cümle: “Müşterilerim zamma kızmıyor çünkü maliyetlerimin de arttığını biliyorlar. Kârlı kalma hakkımı kabul ediyorlar.” Bu, firmanın ikili haklar içindeki hakkıdır."
+  },
+  {
+   "durum": "İki şirket ortak girişimlerinin koşullarını yeniden müzakere ediyor. Her biri diğerinin isteyeceği tavizlerin aslında küçük ve acısız olduğunu düşünüyor.",
+   "soru": "Kahneman bu durumu nasıl yorumlar?",
+   "secenekler": [
+    "İkisi de haklıdır; karşı tarafın tavizleri gerçekten küçüktür",
+    "Yalnızca güçlü olan taraf haklıdır",
+    "İkisi de yanılıyor; bu kayıpların asimetrisidir",
+    "Tavizlerin değeri yalnızca piyasa fiyatıyla ölçülmelidir"
+   ],
+   "aciklama": "Kitaptaki cümle: “Her biri diğerinin tavizlerinin daha az acı verdiğini düşünüyor. İkisi de yanılıyor; bu yalnızca kayıpların asimetrisi.”"
+  },
+  {
+   "durum": "Bir sözleşme yeniden müzakere ediliyor ve taraflar kayıpları paylaştırdıklarını düşündükleri için kilitlenmiş durumda. Oysa pazar büyüyor ve toplam gelir artacak.",
+   "soru": "Bölüme göre müzakereyi kolaylaştıracak bakış açısı nedir?",
+   "secenekler": [
+    "Pastanın büyüdüğünü, kazanç paylaştırıldığını görmek",
+    "Taraflardan birinin tüm kayıpları üstlenmesi",
+    "Müzakereyi ertelemek ve pazar küçülene kadar beklemek",
+    "Mevcut sözleşmeyi referans noktası olarak güçlendirmek"
+   ],
+   "aciklama": "Kitaptaki cümle: “Pastanın aslında büyüdüğünü fark etseler yeniden müzakere etmeyi daha kolay bulurlardı. Kayıpları değil, kazançları paylaştırıyorlar.”"
+  },
+  {
+   "durum": "Bir hırdavatçı büyük bir kar fırtınasının ertesi sabahı kar küreğinin fiyatını 15 dolardan 20 dolara çıkarıyor.",
+   "soru": "Thaler, Knetsch ve Kahneman'ın anketinde katılımcılar bunu nasıl değerlendirdi?",
+   "secenekler": [
+    "Çoğunluk talep arttığı için tamamen adil buldu",
+    "%82'si haksız ya da çok haksız buldu",
+    "Yarısı adil, yarısı haksız buldu",
+    "%73'ü kabul edilebilir buldu"
+   ],
+   "aciklama": "Katılımcıların %82'si bunu haksız ya da çok haksız buldu: fırtına öncesi fiyat referans noktasıydı ve artış, mağazanın zorunlu olduğu için değil yapabildiği için müşterilere yüklediği bir kayıptı."
+  },
+  {
+   "durum": "Bir dükkân sahibi, saati 9 dolardan çalışan elemanı ayrılınca yerine gelen yeni çalışana bölgedeki diğer dükkânlar gibi saati 7 dolar ödüyor.",
+   "soru": "Ankete göre bu davranış nasıl görüldü?",
+   "secenekler": [
+    "Çoğunluk tarafından haksız bulundu",
+    "Yalnızca işverenler tarafından açıkça onaylandı",
+    "Büyük çoğunluk (%73) kabul edilebilir buldu",
+    "Katılımcılar karar veremedi"
+   ],
+   "aciklama": "Mevcut çalışanın ücretini düşürmek %83 oranında haksız bulunurken yeni çalışana 7 dolar ödemek %73 oranında kabul edilebilir bulundu; hak kişiseldir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre psikolojinin davranışsal iktisada en önemli katkısı nedir?",
+   "secenekler": [
+    "Çapalama etkisi",
+    "Kayıptan kaçınma",
+    "Aşırı güven yanlılığı",
+    "Çerçeveleme"
+   ],
+   "aciklama": "Kahneman kayıptan kaçınmayı psikolojinin davranışsal iktisada yaptığı en önemli katkı olarak niteliyor."
+  },
+  {
+   "soru": "Korkmuş gözler deneyinde resimler ne kadar süre gösterildi?",
+   "secenekler": [
+    "Yarım saniye",
+    "Bir saniye",
+    "Saniyenin 2/100'ünden kısa",
+    "Saniyenin yaklaşık 1/4'ü kadar"
+   ],
+   "aciklama": "Resimler saniyenin 2/100'ünden kısa süre gösterilip görsel gürültüyle maskelendi; katılımcılar göz gördüklerini fark etmedi."
+  },
+  {
+   "soru": "Korkmuş gözlere bilinçli olarak fark edilmeden yoğun tepki veren beyin bölgesi hangisidir?",
+   "secenekler": [
+    "Görsel korteks",
+    "Hipokampüs",
+    "Amigdala",
+    "Beyincik"
+   ],
+   "aciklama": "Beynin “tehdit merkezi” amigdala, tanınmayan tehditkâr resme yoğun tepki verdi."
+  },
+  {
+   "soru": "Kalabalık deneylerinde hangisi gözlenmiştir?",
+   "secenekler": [
+    "Kızgın yüz mutlu kalabalıkta fırlar, tersi olmaz",
+    "Mutlu yüz kızgın kalabalıkta fırlar, ama tersi olmaz",
+    "İki yüz türü de eşit hızla fark edilir",
+    "Yalnızca tanıdık yüzler kalabalıkta fırlar"
+   ],
+   "aciklama": "Kızgın bir yüz mutlu yüzler arasından “fırlar”, ama tek bir mutlu yüz kızgın kalabalıkta öne çıkmaz."
+  },
+  {
+   "soru": "Kitaba göre iyi haberi tanımak için kötü habere benzer hızlı bir mekanizma var mı?",
+   "secenekler": [
+    "Evet, ikisi aynı devreyi kullanır",
+    "Evet, iyi haber daha da hızlı işlenir",
+    "Yalnızca küçük çocuklarda böyle bir mekanizma var",
+    "Hayır, benzer hızlı bir mekanizma bulunamadı"
+   ],
+   "aciklama": "Kötü habere öncelik veren mekanizmaya karşılık iyi haber için benzer hızlı bir mekanizma saptanmamıştır."
+  },
+  {
+   "soru": "Karşı olduğunuz bir görüşü (ör. ötanazi hakkında) içeren cümleyi beyin ne kadar sürede “tehdit” olarak kaydeder?",
+   "secenekler": [
+    "Saniyenin dörtte birinden kısa",
+    "Yaklaşık iki saniye sonra",
+    "Cümle tamamen okunup bittikten sonra",
+    "Yaklaşık bir dakika içinde"
+   ],
+   "aciklama": "Ötanaziye bakışınıza bağlı olarak beyin “tehdidi” saniyenin dörtte birinden kısa sürede kaydeder."
+  },
+  {
+   "soru": "Paul Rozin'in hamamböceği–kiraz gözlemi neyi anlatır?",
+   "secenekler": [
+    "Tiksintinin öğrenilmiş olduğunu",
+    "Tatların zamanla değiştiğini",
+    "Kalabalığın tercihleri etkilediğini",
+    "Olumsuzun olumluyu bastırdığını"
+   ],
+   "aciklama": "Tek hamamböceği bir kâse kirazı mahveder ama bir kiraz bir kâse hamamböceğini kurtarmaz: olumsuzluk baskınlığı."
+  },
+  {
+   "soru": "Gottman'a göre istikrarlı bir ilişki için iyi ve kötü etkileşimlerin oranı en az ne olmalıdır?",
+   "secenekler": [
+    "2'ye 1",
+    "3'e 1",
+    "5'e 1",
+    "10'a 1"
+   ],
+   "aciklama": "Gottman, iyi etkileşimlerin kötülerden en az 5'e 1 oranında fazla olması gerektiğini tahmin etti."
+  },
+  {
+   "soru": "“Bad Is Stronger Than Good” makalesine göre aşağıdakilerden hangisi doğrudur?",
+   "secenekler": [
+    "İyi izlenimler daha hızlı oluşur",
+    "Kötü kalıp yargılar daha dirençlidir",
+    "İyi bilgi daha ayrıntılı işlenir",
+    "İyi geri bildirim daha çok etki yapar"
+   ],
+   "aciklama": "Makaleye göre kötü izlenimler ve kötü kalıp yargılar daha hızlı oluşur ve çürütülmeye daha dirençlidir."
+  },
+  {
+   "soru": "Michel Cabanac'a göre yağmurda sığınak kayası bulmanın hazzı neyi işaret eder?",
+   "secenekler": [
+    "Kalıcı bir mutluluk düzeyini",
+    "Biyolojik iyileşmenin yönünü",
+    "Kişinin karakter gücünü",
+    "Referans noktasının sabitliğini"
+   ],
+   "aciklama": "Haz, biyolojik olarak önemli bir iyileşmenin yönünü gösterir; rahatlama kısa sürer."
+  },
+  {
+   "soru": "Hedef bir referans noktası olduğunda hangi güdü daha güçlüdür?",
+   "secenekler": [
+    "Hedefi aşma arzusu",
+    "Hedefe ulaşamamaktan kaçınma",
+    "İki güdü eşit güçtedir",
+    "Hedefi tamamen unutup bırakma isteği"
+   ],
+   "aciklama": "Olumsuzluk baskınlığına uygun olarak hedefe ulaşamama başarısızlığından kaçınma, aşma arzusundan çok daha güçlüdür."
+  },
+  {
+   "soru": "Günlük hedefi olan New York taksi şoförleri yağmurlu günlerde ne yapar?",
+   "secenekler": [
+    "Daha uzun çalışır",
+    "Hiç çalışmaz",
+    "Normal saatini doldurur",
+    "Eve erken gider"
+   ],
+   "aciklama": "Yağmurda müşteri bol olduğu için hedefe çabuk ulaşırlar ve eve erken giderler; iktisadi mantık ise tersini önerir."
+  },
+  {
+   "soru": "Golfte birdie ve bogey beklenti teorisinde nasıl kodlanır?",
+   "secenekler": [
+    "Birdie kayıp, bogey ise kazanç",
+    "İkisi de kazanç",
+    "Birdie kazanç, bogey kayıp",
+    "İkisi de nötr"
+   ],
+   "aciklama": "Par referans noktasıdır: birdie (parın bir altı) kazanç, bogey (parın bir üstü) kayıptır."
+  },
+  {
+   "soru": "Pope ve Schweitzer kaç vuruşu inceledi ve par–birdie başarı farkı neydi?",
+   "secenekler": [
+    "25.000 vuruş, %1,2 fark",
+    "2,5 milyondan fazla vuruş, %3,6",
+    "250.000 vuruş, %10 fark",
+    "Yaklaşık 1 milyon vuruş, %0,5 fark"
+   ],
+   "aciklama": "2,5 milyondan fazla vuruş incelendi; par için başarı oranı birdie'den %3,6 yüksekti."
+  },
+  {
+   "soru": "Tiger Woods birdie'de par kadar iyi vursaydı kazancı ne kadar artardı?",
+   "secenekler": [
+    "Sezonda yaklaşık 100 bin dolar",
+    "Kariyeri boyunca 1 milyon dolar",
+    "Sezon başına yaklaşık 1 milyon dolar",
+    "Sezon başına yaklaşık 10 milyon dolar"
+   ],
+   "aciklama": "Ortalama turnuva skoru bir vuruş iyileşir, kazancı sezon başına yaklaşık 1 milyon dolar artardı."
+  },
+  {
+   "soru": "Kitaba göre hangi tür pasta üzerinde müzakere özellikle zordur?",
+   "secenekler": [
+    "Küçülen pasta",
+    "Büyüyen pasta",
+    "Sabit büyüklükte pasta",
+    "Paylaşılmamış pasta"
+   ],
+   "aciklama": "Küçülen pasta kayıpların paylaştırılmasını gerektirdiği için çok zordur; büyüyen pastada taraflar daha uzlaşmacıdır."
+  },
+  {
+   "soru": "Müzakerecilerin bir mala (ör. füze türü) yoğun bağlılık rol yapmasının amacı nedir?",
+   "secenekler": [
+    "Onu kesinlikle elde tutmak",
+    "Onu pazarlık kozu olarak kullanmak",
+    "Karşı tarafı müzakere masasından kaldırmak",
+    "Anlaşmayı ertelemek"
+   ],
+   "aciklama": "Aslında vazgeçmeyi planladıkları bir pazarlık kozuna bağlılık gösterirler; karşılıklılık normu acı tavize acı taviz ister."
+  },
+  {
+   "soru": "Bir biyoloğa göre bölge sahibine rakip meydan okuduğunda genellikle ne olur?",
+   "secenekler": [
+    "Rakip çoğunlukla kazanır",
+    "Uzun ve kanlı bir mücadele olur",
+    "Sahip neredeyse hep kazanır",
+    "İkisi de bölgeyi terk eder"
+   ],
+   "aciklama": "Bölge sahibi neredeyse her zaman, genellikle birkaç saniye içinde kazanır: kayıpları önlemek için daha sıkı savaşılır."
+  },
+  {
+   "soru": "Reformlardaki “kazanılmış hak” maddelerine (grandfather clauses) örnek hangisidir?",
+   "secenekler": [
+    "Tüm çalışanların maaşını aynı anda eşit oranda kesmek",
+    "Kesintileri yalnızca yeni çalışanlara uygulamak",
+    "Kaybedenlere hiçbir tazminat ödememek",
+    "Reformu tüm paydaşlara aynı anda uygulamak"
+   ],
+   "aciklama": "Kazanılmış hak maddeleri mevcut paydaşları korur: doğal ayrılmayla küçülme ya da kesintileri yalnızca yeni çalışanlara uygulamak."
+  },
+  {
+   "soru": "Adalet anketlerinde araştırmacıların uymak zorunda olduğu tek kısıt neydi?",
+   "secenekler": [
+    "Ankette en az bir kez balıktan söz etmek",
+    "Yalnızca fiyatlarla ilgili sorular sormak zorunluluğu",
+    "Her hafta aynı soruları tekrarlamak",
+    "Yalnızca işverenlere soru sormak"
+   ],
+   "aciklama": "Anketler Balıkçılık ve Okyanuslar Bakanlığı programıyla yapıldığı için en az bir kez balıktan söz edilmesi gerekiyordu."
+  },
+  {
+   "soru": "Fotokopi dükkânında mevcut çalışanın ücretinin 9'dan 7 dolara düşürülmesini katılımcıların yüzde kaçı haksız buldu?",
+   "secenekler": [
+    "%82",
+    "%73",
+    "%83",
+    "%50'den az"
+   ],
+   "aciklama": "%83'ü haksız ya da çok haksız buldu. Kar küreği için oran %82, yeni çalışana 7 dolar için kabul oranı %73'tü."
+  },
+  {
+   "soru": "Adalet araştırmasına göre maliyetleri düşen bir firma kazancı paylaşmazsa ne olur?",
+   "secenekler": [
+    "Haksız damgası yer",
+    "Yasal yaptırımla karşılaşır",
+    "Çalışanları greve gider",
+    "Haksız sayılmaz"
+   ],
+   "aciklama": "Cömert firma daha çok sevilir ama kazancı paylaşmayan firma haksız sayılmaz."
+  },
+  {
+   "soru": "Katalogda daha ucuz fiyat gören müşteriler o tedarikçiden alımlarını ne kadar azalttı?",
+   "secenekler": [
+    "%5; müşteri başına 20 dolar",
+    "%15; müşteri başına 90 dolar",
+    "%50; müşteri başına 500 dolar",
+    "Hiç azaltmadılar"
+   ],
+   "aciklama": "Alımlarını %15 azalttılar; müşteri başına ortalama 90 dolar kayıp. En sert tepkiyi en çok alan müşteriler verdi."
+  },
+  {
+   "soru": "Fedakâr cezalandırma beyinde hangi bölgelerde artan etkinlikle ilişkilidir?",
+   "secenekler": [
+    "Haz merkezleri",
+    "Acı merkezleri",
+    "Dil merkezleri",
+    "Motor korteks alanları"
+   ],
+   "aciklama": "Haksızlık yapan bir yabancıyı cezalandırmak beynin “haz merkezlerinde” artan etkinlikle birlikte görülür."
+  },
+  {
+   "soru": "Cohen ve Knetsch'e göre malları taşımada kaybolan tüccar genellikle neyi tazmin ettirebilir?",
+   "secenekler": [
+    "Kaçırdığı tüm kârı ve faizini",
+    "Fiilen yaptığı masrafları",
+    "Hem masrafları hem kârı",
+    "Hiçbir şeyi"
+   ],
+   "aciklama": "Hukuk fiilî kayıpları tazmin eder ama vazgeçilmiş kazançları (kaçırılan kâr) çoğu zaman tazmin etmez."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Olumsuzluk baskınlığı (negativity dominance)",
+   "arka": "Olumsuzun pek çok açıdan olumluyu bastırması; kayıptan kaçınma bunun bir görünümüdür."
+  },
+  {
+   "on": "Korkmuş gözler deneyi",
+   "arka": "2/100 saniyeden kısa gösterilen gözler fark edilmedi ama amigdala tehditkâr olana yoğun tepki verdi."
+  },
+  {
+   "on": "Amigdala",
+   "arka": "Beynin “tehdit merkezi”; görsel korteksi atlayan hızlı bir kanalla bilgi alır."
+  },
+  {
+   "on": "Kızgın ve mutlu yüzler",
+   "arka": "Kızgın yüz mutlu kalabalıktan fırlar, tek mutlu yüz kızgın kalabalıkta öne çıkmaz."
+  },
+  {
+   "on": "Sembolik tehditler",
+   "arka": "Kötü kelimeler (savaş, suç) mutlu kelimelerden (barış, aşk) daha hızlı dikkat çeker."
+  },
+  {
+   "on": "Rozin'in gözlemi",
+   "arka": "Tek hamamböceği bir kâse kirazı mahveder; bir kiraz bir kâse hamamböceği için hiçbir şey yapmaz."
+  },
+  {
+   "on": "Gottman oranı",
+   "arka": "İstikrarlı ilişki için iyi etkileşimler kötülerden en az 5'e 1 fazla olmalı."
+  },
+  {
+   "on": "Cabanac ve sığınak kayası",
+   "arka": "Haz, biyolojik iyileşmenin yönünü gösterir; rahatlama kısa sürer."
+  },
+  {
+   "on": "Hedefler referans noktasıdır",
+   "arka": "Hedefe ulaşamamak kayıp, aşmak kazanç; ulaşamamaktan kaçınma daha güçlüdür."
+  },
+  {
+   "on": "New York taksi şoförleri",
+   "arka": "Günlük hedef yüzünden yağmurlu (bol müşterili) günlerde erken, sakin günlerde geç bırakırlar."
+  },
+  {
+   "on": "Par ve birdie (Pope ve Schweitzer)",
+   "arka": "2,5 milyonu aşkın vuruş; par için başarı birdie'den %3,6 yüksek."
+  },
+  {
+   "on": "Tiger Woods hesabı",
+   "arka": "Birdie'de par kadar iyi vursaydı ortalama skor bir vuruş iyileşir, kazanç sezonda ~1 milyon dolar artardı."
+  },
+  {
+   "on": "Küçülen ve büyüyen pasta",
+   "arka": "Küçülen pasta = kayıp paylaşımı, zor; büyüyen pastada taraflar daha uzlaşmacıdır."
+  },
+  {
+   "on": "Karşılıklılık normu",
+   "arka": "Acı verici diye sunulan taviz, karşı taraftan eşit derecede acı (belki sahte) bir taviz ister."
+  },
+  {
+   "on": "Bölge sahibinin avantajı",
+   "arka": "Rakibe karşı neredeyse her zaman, genellikle saniyeler içinde kazanır."
+  },
+  {
+   "on": "Kazanılmış hak maddeleri (grandfather clauses)",
+   "arka": "Mevcut paydaşları korur: doğal ayrılmayla küçülme, kesintilerin yalnızca yeni çalışanlara uygulanması."
+  },
+  {
+   "on": "Kayıptan kaçınmanın muhafazakâr gücü",
+   "arka": "Hayatımızı (mahalle, evlilik, iş) referans noktası etrafında tutan çekim gücü."
+  },
+  {
+   "on": "Kar küreği anketi",
+   "arka": "15'ten 20 dolara artış; katılımcıların %82'si haksız ya da çok haksız buldu."
+  },
+  {
+   "on": "Fotokopi dükkânı anketi",
+   "arka": "Mevcut çalışana 9→7 dolar: %83 haksız; yeni çalışana 7 dolar: %73 kabul edilebilir."
+  },
+  {
+   "on": "İkili haklar (dual entitlements)",
+   "arka": "Müşteri/çalışanın referans işleme, firmanın da mevcut kârına hakkı vardır; tehdit altındaki firma kaybı aktarabilir."
+  },
+  {
+   "on": "Katalog fiyatı örneği",
+   "arka": "Daha ucuz fiyatı gören müşteriler alımlarını %15 azalttı; müşteri başına ortalama 90 dolar kayıp."
+  },
+  {
+   "on": "Fedakâr cezalandırma (altruistic punishment)",
+   "arka": "Haksızlık yapan yabancıyı cezalandırmak beynin haz merkezlerini harekete geçirir."
+  },
+  {
+   "on": "Hukukta kayıp–kazanç ayrımı",
+   "arka": "Fiilî kayıplar tazmin edilir, vazgeçilmiş kazançlar çoğu zaman edilmez (Cohen ve Knetsch)."
+  },
+  {
+   "on": "“Zilyetlik hukukun onda dokuzudur”",
+   "arka": "Referans noktasının ahlaki statüsünü doğrulayan söz."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu iki göz çifti beyin tarayıcısındaki kişilere saniyenin 2/100'ünden kısa süre gösterilip maskelendi. Hangisi amigdalada yoğun tepki yarattı ve neden?",
+   "secenekler": [
+    "Sağdaki; mutlu gözler beyni daha çok uyarır",
+    "Soldaki; dehşete kapılmış gözler tehdit sinyalidir",
+    "İkisi de; gözler her zaman aynı güçte tepki doğurur",
+    "Hiçbiri; bu kadar kısa gösterim tepki doğurmaz"
+   ],
+   "aciklama": "Soldaki dehşete kapılmış birinin gözleridir; katılımcılar bilinçli olarak fark etmese de amigdala bu tehditkâr resme yoğun tepki verdi. Sağdaki mutlu gözler o kadar uyarıcı değildir."
+  }
+ ]
+}

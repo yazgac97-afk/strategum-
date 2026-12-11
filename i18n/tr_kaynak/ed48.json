@@ -1,0 +1,553 @@
+{
+ "id": "ed48",
+ "kitap": "ekmanduygu",
+ "bolum": "Ek — Yüz Okuma Testi (Appendix: Reading Faces—The Test)",
+ "baslik": "Ek: Yüz Okuma Testi ve Cevapları",
+ "alt": "Hafif, kısmi ve mikro ifadeleri tanıma alıştırması",
+ "ozet": "Kitabın ekindeki testle hafif, kısmi ve mikro ifadeleri tanımayı çalışıyorsun. Bu modülde testin neden önemli olduğunu, nasıl uygulanacağını, on dört fotoğrafın cevaplarını ve ipuçlarını, tipik puanları ve ince bir ifadenin olası anlamlarını gösteren tabloyu öğreniyorsun. Kitaptaki fotoğraflar uygulamada yer almadığı için cevaplar ipuçlarıyla birlikte metin olarak veriliyor.",
+ "dersler": [
+  {
+   "baslik": "Testi neden yapmalı? Tanıma doğuştan mı?",
+   "metin": "Ekman bu testi kitabı okumadan ve 5–9. bölümlerdeki fotoğrafları görmeden önce, sonra da onları inceledikten sonra yapmayı öneriyor; ilk kez yapıyorsan giriş bölümünü okumadan fotoğraflara bakmamanı istiyor. Peki herkes zaten yüz ifadesi okumayı bilmiyor mu, araştırmaları bunun doğuştan bir yetenek olduğunu göstermiyor mu? Yazar duygusal yüz ifadelerini yapmayı öğrenmemiz gerekmediğine ikna olmuş durumda: bunlar evrimle önceden ayarlanmıştır ve bir duygu uyandığında kendiliğinden ortaya çıkar. Ama bu sinyalleri tanıma yeteneğinin de önceden ayarlanmış talimatlarla mı çalıştığı, yoksa hayatın erken döneminde mi öğrenildiği daha az kesindir. Arada bir yol da olabilir: önceden ayarlanmış talimatlar ağır biçimde bozulmuş erken deneyimlerle zarar görebilir ya da yok olabilir. Bu eksikliklerden tam olarak neyin sorumlu olduğu bilinmese de, ihmal edilmiş ve istismara uğramış çocukların farklı yüz ifadelerini tanımada iyi bakılan çocuklar kadar isabetli olmadığı biliniyor.",
+   "noktalar": [
+    "Testi kitaptan önce ve sonra yap",
+    "İfadeleri yapmak evrimle ayarlanmış ve kendiliğinden",
+    "Tanıma doğuştan mı öğrenilmiş mi daha az kesin",
+    "Ağır bozulmuş erken deneyim önceden ayarlı talimatlara zarar verebilir",
+    "İhmal/istismar görmüş çocuklar ifadeleri daha az isabetli tanıyor"
+   ]
+  },
+  {
+   "baslik": "İnce ifadeler neden önemli?",
+   "metin": "Neyse ki çoğu insan ihmal ya da istismar edilmediği bir çocukluk geçirmiştir ve ifadeler yoğunsa, ifadeyi gösteren kişi duygu işaretlerini azaltmaya ya da gizlemeye çalışmıyorsa, yüzdeki ve sesteki duygusal ifadeleri tanıyabilir. Ama çoğu zaman durum böyle değildir. Ekman’ın araştırması, insanların çoğunun bu kitapta gösterilen daha ince ifadelerdeki bilgiyi kullanmıyor göründüğünü ortaya koyuyor. Birçok konuşmada ince ifadeler tam ve yoğun ifadelerden çok daha sık görülür; ve ince olanlar çoğu zaman en önemlileridir, çünkü henüz sözle söylenmemiş ya da hiç söylenmeyecek olanı anlatabilirler.",
+   "noktalar": [
+    "Yoğun ve gizlenmeyen ifadeleri çoğu insan tanır",
+    "Ama çoğu insan ince ifadelerdeki bilgiyi kullanmıyor",
+    "Konuşmalarda ince ifadeler tam ifadelerden daha sık",
+    "İnce ifadeler henüz söylenmemiş ya da hiç söylenmeyecek olanı gösterir"
+   ]
+  },
+  {
+   "baslik": "Hafif ve kısmi ifadeler (slight, partial)",
+   "metin": "Bir duygu yeni yaşanmaya başladığında ve yoğun değilse, kasların pek kasılmadığı çok hafif (slight) bir ifade olarak görünebilir; ya da yüzün tamamına yayılan tam bir ifade yerine yalnızca bir bölgede beliren kısmi (partial) bir ifade olarak kaydedilebilir. Yazar, ilk yaşanmaya başladıklarında bütün duyguların düşük yoğunlukta olmadığını, bir duygunun en başından çok güçlü de olabileceğini not ediyor. İnsanlar ne olduğuna dair her işareti azaltmak için duygusal ifadelerini düzenlemeye (regulate) çalıştıklarında da sonuç hafif ya da kısmi bir ifade olabilir. Bu yüzden hafif ya da kısmi bir ifade gördüğümüzde, duygunun ya yeni başladığını ya da daha zayıf görünecek şekilde düzenlendiğini varsayabiliriz.",
+   "noktalar": [
+    "Hafif ifade: kaslar az kasılmış",
+    "Kısmi ifade: yüzün yalnızca bir bölgesinde",
+    "Her duygu düşük yoğunlukla başlamaz",
+    "Düzenleme (azaltma) çabası da hafif/kısmi ifade üretir",
+    "Yorum: duygu ya yeni başlıyor ya da zayıf gösterilmeye çalışılıyor"
+   ]
+  },
+  {
+   "baslik": "Mikro ifadeler (micro expressions)",
+   "metin": "Duygunun her işaretini ortadan kaldırmaya çalışıyorsak bu da bir mikro ifadeye yol açabilir: ifade çok kısa, tipik olarak saniyenin beşte biri ya da daha kısa sürede gösterilir. Mikro ifadeler kişi nasıl hissettiğine dair her işareti bilinçli olarak gizlemeye çalıştığında ortaya çıkar; kişi nasıl hissettiğini bilir ama senin bilmeni istemez. Mikro ifadeler, ifadenin bastırılması bilinç dışında gerçekleştiğinde, yani kişi nasıl hissettiğini bilinçli olarak bilmediğinde de ortaya çıkabilir. Mikro ifadeler çok kısa süren tam ifadeler de olabilir, çok kısa süren kısmi ve/veya hafif ifadeler de. Üçünün birleşimi, yani mikro (çok kısa), kısmi (yalnızca bir bölgede) ve hafif (az kas kasılması) olanlar tanınması en zor ifadelerdir. Ekman’a göre bunları tanımayı öğrenebilirsin.",
+   "noktalar": [
+    "Mikro ifade: tipik olarak 1/5 saniye ya da daha kısa",
+    "Bilinçli gizleme: kişi hissini bilir, senin bilmeni istemez",
+    "Bilinç dışı bastırma: kişi hissini bilinçli olarak bilmez",
+    "Mikro ifade tam ya da kısmi/hafif olabilir",
+    "En zoru: mikro + kısmi + hafif; ama öğrenilebilir"
+   ]
+  },
+  {
+   "baslik": "Test talimatları: birinci tur",
+   "metin": "Satırları 1’den 14’e kadar numaralanmış çizgili bir kâğıda ihtiyacın var. Kâğıdın üstüne şu kelimeleri yaz: öfke, korku, üzüntü, iğrenme, küçümseme, şaşkınlık, keyif. Bunlar sonraki sayfalardaki on dört fotoğrafın her biri için olası seçeneklerdir; bu kelimelerden hiçbiri gördüğüne uymuyorsa o fotoğrafın satırına başka bir kelime yazabilirsin. Ayraç olarak kullanacağın bir kâğıt parçası da gerekiyor. Her resme yalnızca saniyenin bir kesri kadar bakmalısın, böylece deneyim bir mikro ifadeye benzesin; daha sonra daha uzun bakıp daha iyi yapıp yapmadığını görme şansın olacak. Gördüğün yüz gerçek hayattaki boyutta, yani normal bir insan yüzü büyüklüğünde olmalı; resim daha küçük olduğu için kitabı kol mesafesinde tutmalısın ki retinandaki görüntü, karşında olağan sohbet mesafesinde oturan birininki kadar olsun. Bir seferde yalnızca bir resme bak, olabildiğince kısa bak ve kitabı hemen kapat (ayracı bırak ki yerini kolayca bulasın). Çoğu zaman resmin hangi duyguyu gösterdiğini bilemeyeceksin; ama ikinci kez bakma. Önseziyle hareket et, sezgini kullan, gerekirse tahmin et; çünkü ifadeler evrensel ve köklü olduğundan farkına varmadan tanımış olabilirsin. Listedeki ya da daha uygun bulduğun bir kelimeyi yaz ve on dört resmin hepsini bitirene kadar devam et.",
+   "noktalar": [
+    "1–14 numaralı çizgili kâğıt; üstte yedi kelime",
+    "Yedi seçenek: öfke, korku, üzüntü, iğrenme, küçümseme, şaşkınlık, keyif",
+    "Saniyenin bir kesri kadar bak (mikro ifade gibi)",
+    "Kitabı kol mesafesinde tut: gerçek yüz boyutu",
+    "Tek resim, tek bakış, kitabı kapat; ikinci kez bakma",
+    "Sezgine güven, gerekirse tahmin et"
+   ]
+  },
+  {
+   "baslik": "İkinci ve üçüncü tur; neden bir saniye?",
+   "metin": "Şimdi daha uzun bakacağın ikinci bir şansın var. Birkaç dakika ara vermek ve yeni bir kâğıt kullanmak daha iyidir; böylece her fotoğrafa dair ilk izlenimlerini hatırlama olasılığın azalır. Hazır olduğunda kitabı yine kol mesafesinde tut, her fotoğrafa tek tek, yalnızca bir saniye (içinden yavaşça “bin-bir” diyerek) bak ve yorumunu yaz. İfadeler çoğu zaman daha uzun sürdüğüne göre neden yalnızca bir saniye bakmanın istendiğini merak edebilirsin. Ekman’ın ekibi konuşma sırasında ifadelerin çoğunun yarım saniye ile iki buçuk saniye arasında sürdüğünü buldu. Birçoğu bir saniyeden uzun olsa da bu ifadeler senin dikkatin için karşındakinin sözleri, sesi ve beden hareketleriyle, onun söyledikleri ve yaptıkları hakkındaki kendi düşüncelerinle, başka dikkat dağıtıcılardan söz etmeye bile gerek yok, yarışır. Bunu iki kez yaptıktan sonra, sabrın varsa, ifadeleri yorumlamak için istediğin kadar zaman ayırarak testi bir kez daha yapabilirsin. Cevaplara bakmaya hazır olduğunda kaç tanesini sezgiyle, kaç tanesini pratikle doğru bildiğini ayrı ayrı say.",
+   "noktalar": [
+    "Ara ver ve yeni kâğıt kullan (ilk izlenimi unutmak için)",
+    "İkinci tur: her foto için bir saniye (“bin-bir”)",
+    "Konuşmada ifadelerin çoğu 0,5–2,5 saniye sürer",
+    "İfadeler sözler, ses, beden ve düşüncelerinle dikkat için yarışır",
+    "Üçüncü tur: istediğin kadar bak",
+    "Sezgiyle ve pratikle doğruları ayrı say"
+   ]
+  },
+  {
+   "baslik": "Cevaplar 1–4: üzüntü, iğrenme ve keyif",
+   "metin": "Fotoğraf 1: hafif üzüntü. “Hüzünlü”, “bitkin/kederli” ya da “çökkün” gibi ilişkili kelimeler de doğru sayılır. İfade düşen üst göz kapaklarında görülür. “Yorgun” ya da “uykulu” da doğru olabilir; ilişkili bir kelime olduğu için değil, düşen üst kapaklar üzüntüde olduğu kadar yorgunlukta da görülebildiği için. Ama yorgunlukta üst kapaklar düşmeye başlarken gözlerin odağını kaybettiğini, ara sıra esneme ya da baş sallama da görebilirsin. Fotoğraf 2: iğrenme. Yine ilişkili bir kelime kabul edilir, ama “sinirli” ya da “rahatsız” gibi öfke ailesinden bir kelime değil. İpucu, burnu kırıştıran ve gözleri daraltan kasın hafifçe kasılmasıdır; iğrenmeyi öfkeden ayırmayı 8. bölüm anlatıyor. Fotoğraf 3: yine hafif üzüntü, bu kez dudaklarda, dudak köşelerinin hafifçe aşağı çekilmesiyle ifade ediliyor; dudakların gevşek olduğu fotoğraf 1 ile karşılaştır. Üzüntü dudaklarla, göz kapaklarıyla ya da ikisiyle birden ifade edilebilir. Fotoğraf 4: hafif keyif; “memnun”, “iyi”, “hoşuna gitmiş” gibi o kümedeki her kelime doğru sayılır. Dudakları fotoğraf 1’deki gevşek dudaklarla karşılaştır.",
+   "noktalar": [
+    "Foto 1: hafif üzüntü — düşen üst kapaklar (yorgunluk da olabilir)",
+    "Yorgunluk ipuçları: odak kaybı, esneme, baş sallama",
+    "Foto 2: iğrenme — burnu kırıştıran, gözü daraltan kasın hafif kasılması",
+    "Foto 2’de öfke ailesi kelimeleri yanlış",
+    "Foto 3: hafif üzüntü — dudak köşeleri hafifçe aşağı",
+    "Foto 4: hafif keyif — memnun, iyi"
+   ]
+  },
+  {
+   "baslik": "Cevaplar 5–9: öfkenin ince yüzleri ve maskeli ifade",
+   "metin": "Fotoğraf 5: çok kontrollü ya da çok hafif öfke (sinirlilik) ya da kararlılık. Tek ipucu dudakların hafifçe bastırılıp daralması olduğunda emin olamazsın. Bu ipucu belirsiz olsa da onu kaçırmak istemezsin; çünkü gerçek hayatta yakalarsan, ne zaman gösterildiğine ya da o an senin ya da onun ne söylediğine bakarak bunun öfke mi kararlılık mı olduğunu muhtemelen çıkarabilirsin. Bu, öfkenin en erken işaretlerinden biri olabilir ve iş geri dönülmez hale gelmeden seni uyarır; bazen kişi öfkelenmekte olduğunu fark etmeden önce bile görülür. Fotoğraf 6: hafif ya da çok kontrollü korku. En sık hata bunu iğrenme sanmaktır; korkunun ipucu hafifçe gerilmiş dudaklardır. Bazen kişi korktuğu bir zamanı anlatırken ya da düşünürken, o an gerçekten korkmasa da bu ince korku ifadesini gösterir. Fotoğraf 7: yine iğrenme, bu kez gözlerde ya da burunda değil hafifçe kalkmış üst dudakta; “hor görme” (disdain) de bu ifadeyi anlatabilir. Fotoğraf 8: üzgün, mutsuz, perişan, şaşkın/kafası karışık; bunların hepsi olası ve hepsi öfkenin “amaç yolunda bir engel” temasına işaret ediyor. Çok kontrollü öfke bile olabilir; inik kaşlar ve gergin alt kapaklar öfke bildirir. Fotoğraf 9: maskelenmiş bir öfke ifadesi. Gülen dudaklar yüzünden kişi mutlu görünür ama kaşlar keyif veren bir duyguya uymaz. Bu, öfkeyi (kaşlarda görünen duygu) mutlu bir gülümsemeyle maskeleme girişimi, öfke ile keyfin bir karışımı ya da kafası karışmış/şaşırmış olmasına duyulan eğlenme olabilir. Kaşlar fotoğraf 8’dekiyle aynı, ama hareket biraz daha güçlü.",
+   "noktalar": [
+    "Foto 5: kontrollü/hafif öfke ya da kararlılık — bastırılıp daralmış dudaklar",
+    "Foto 5: öfkenin en erken işaretlerinden; kişi fark etmeden görülebilir",
+    "Foto 6: hafif/kontrollü korku — hafif gerilmiş dudaklar (iğrenmeyle karıştırılır)",
+    "Foto 7: iğrenme — hafif kalkık üst dudak (hor görme)",
+    "Foto 8: “engel” teması — inik kaşlar, gergin alt kapaklar",
+    "Foto 9: maskeli öfke — gülen dudaklar + uyumsuz kaşlar"
+   ]
+  },
+  {
+   "baslik": "Cevaplar 10–14: göz, kaş, çene ve dudak köşesi",
+   "metin": "Fotoğraf 10: korku ya da şaşkınlık, ya da yalnızca pür dikkat. İpucu yalnızca kalkık üst göz kapaklarıyla sınırlıysa emin olmak zordur. Korku ya da şaşkınlıksa, ya hafif hissediliyordur ya da daha güçlü bir his çok kontrol ediliyordur. Fotoğraf 11: kontrollü öfke, yeni başlayan çok hafif bir sinirlilik ya da bir şeye (gerçek ya da mecazi anlamda) odaklanmakta zorlanma. İpucu gergin göz kapakları olduğunda doğru yorumu bulmaya bağlam yardım edebilir. Fotoğraf 12: endişe, kaygılı bekleyiş ya da kontrollü korku. Kaşlardaki bu düzen bu duyguların en güvenilir işaretlerinden biridir; 7. bölüm bunun kaşlardaki şaşkınlıktan nasıl ayrıldığını gösteriyor. Fotoğraf 13: kontrollü öfke ya da sinirlilik. İpucu öne itilmiş çenedir; alt göz kapakları da hafifçe gergindir. Fotoğraf 14: küçümseme, kendini beğenmişlik ya da hor görme. Bu ilişkili duyguları bir dudak köşesinin gerilmesi bildirir; küçümsemenin iğrenmeden farkını 8. bölüm anlatıyor.",
+   "noktalar": [
+    "Foto 10: korku, şaşkınlık ya da pür dikkat — yalnız kalkık üst kapaklar",
+    "Foto 11: kontrollü öfke, başlayan sinirlilik ya da odaklanma güçlüğü — gergin kapaklar",
+    "Foto 12: endişe/kontrollü korku — en güvenilir kaş düzeni",
+    "Foto 13: kontrollü öfke — öne itilmiş çene, hafif gergin alt kapaklar",
+    "Foto 14: küçümseme — tek dudak köşesinin gerilmesi"
+   ]
+  },
+  {
+   "baslik": "Puanını yorumlamak ve olasılıklar tablosu",
+   "metin": "Kaç tane kaçırdığına üzülme. Ekman’a göre bu fotoğraflara kısa süre bakan çoğu insan beşten fazlasını doğru bilemez; daha uzun bakabildiklerinde bile çoğu ondan fazlasını bilemez. Bu fotoğraflar zordur, çünkü kısmi ve hafiftirler, bazen de iki duygunun birleştiği karışımlar içerirler. Her duygunun yüze nasıl kaydedildiğine dair açıklamaları okuyup ince ifadelerin daha birçok fotoğrafını gördükçe bu duyguları tanımak kolaylaşmalıdır. Yazar ince ifadelerin üç türünü hatırlatıyor: kısmi, hafif ve mikro ifadeler. Bunlardan birini yakalayabilsen bile ifadenin neden bu biçimde gösterildiğini bilemezsin; birkaç olasılık vardır. Kitaptaki tabloya göre hafif bir ifade; bir duygunun başlangıcı, zayıf bir duygu, azaltılmış bir duygu ya da bir duyguyu gizlemeye yönelik başarısız bir girişim olabilir. Kısmi bir ifade; zayıf bir duygu, azaltılmış bir duygu ya da başarısız bir gizleme girişimi olabilir. Mikro ifade ise bir duygunun bilinçli bastırılması ya da bilinç dışı bastırılmasıdır.",
+   "noktalar": [
+    "Kısa bakışta çoğu kişi en fazla 5, uzun bakışta en fazla 10 doğru bulur",
+    "Zorluk: kısmi, hafif ve bazen karışık ifadeler",
+    "Hafif: başlangıç, zayıf, azaltılmış ya da başarısız gizleme",
+    "Kısmi: zayıf, azaltılmış ya da başarısız gizleme",
+    "Mikro: bilinçli ya da bilinç dışı bastırma"
+   ]
+  },
+  {
+   "baslik": "Bilgiyi kullanmak: ilişkilerde ince ifadeler",
+   "metin": "Bu kadar çok olasılık varken bu bilgiyi etkili kullanamayacağını düşünebilirsin. Ama Ekman’a göre karşındakinin hangi duyguyu hissettiğini bilinçli olarak tanımak iletişimi iyileştirmede büyük bir adımdır. Bazı durumlarda bağlam ve kısmi ya da hafif bir ifadeye dayanarak karşındakinin duygusunun yeni başladığını anlayabilirsin; 3. bölümde anlatılan refrakter dönemde ona vereceğin tepki bir fark yaratabilir. Hatta bazen, özellikle sinyal bastırmadan kaynaklanan bir mikro ifadeyse, bir kişinin nasıl hissettiğini o kendisi bilmeden önce bilebilirsin. Kişinin ifadelerini azaltmaya ya da gizlemeye çalışıyor olabileceğini fark etmen de onun söylediklerine ya da yaptıklarına nasıl yanıt vereceğini etkileyebilir. 5–9. bölümlerde anlatılan her duygu ailesine aşina oldukça ve hafif ve kısmi ifadeleri tanımayı çalıştıkça, bu güçlü bilgiyi arkadaşlıklarına, iş yerine ve aile hayatına uygulayabileceğini göreceksin. Yazar, kitapta gösterilen tüm ince ifadeleri tanıma alıştırması ve çok kısa mikro ifadeleri tanımayı öğrenmek için kitabın web sitesinde ayrı eğitim materyalleri sunulduğunu da belirtiyor.",
+   "noktalar": [
+    "Duyguyu bilinçli olarak tanımak iletişimde büyük bir adım",
+    "Başlayan bir duyguya refrakter dönemde verdiğin tepki fark yaratır",
+    "Bastırmadan doğan mikro ifade kişinin kendisinden önce bilmeni sağlayabilir",
+    "Gizleme girişimini fark etmek yanıtını şekillendirir",
+    "Düzenli pratikle arkadaşlık, iş ve aile hayatında kullanılabilir"
+   ]
+  }
+ ],
+ "puf": [
+  "Testi bir kez kitabı/modülleri bitirmeden, bir kez de bitirdikten sonra yap; iki puanı karşılaştırarak gelişimini gör.",
+  "Fotoğrafa bakarken kol mesafesini koru; amaç yüzü gerçek sohbet mesafesindeki boyutta görmek.",
+  "İlk turda ikinci kez bakma; sezgine güven, ifadeler evrensel olduğu için farkında olmadan tanımış olabilirsin.",
+  "İkinci turda içinden yavaşça “bin-bir” diyerek tek saniye bak; gerçek konuşmadaki koşullara en yakın pratik budur.",
+  "Dudakların hafifçe bastırılıp daraldığını gördüğünde not al; öfkenin en erken işaretlerinden biri olabilir, karşındaki bile fark etmeden.",
+  "Hafif gerilmiş dudakları iğrenme sanma; kitapta en sık yapılan hatalardan biri bu ve ipucu korkuyu gösteriyor.",
+  "Düşen üst göz kapaklarını hemen üzüntü sayma; odak kaybı, esneme ya da baş sallama varsa yorgunluk olabilir.",
+  "Gülen dudaklarla uyumsuz kaşlar görürsen maskelenmiş bir duygu (örneğin öfke) ya da bir karışım olabileceğini düşün.",
+  "Yalnızca kalkık üst kapaklar görüyorsan aceleyle korku deme; şaşkınlık ya da pür dikkat de olabilir, bağlama bak.",
+  "Tek dudak köşesinin gerilmesi küçümsemenin işaretidir; konuşmada bunu fark ettiğinde ilişkinin seyrini dikkate al.",
+  "İnce bir ifade yakaladığında nedenini bildiğini varsayma: başlangıç, zayıf duygu, azaltma ya da başarısız gizleme olabilir.",
+  "Bir ifadeyi yakaladığında karşındakini suçlamak için değil, ona daha iyi yanıt vermek için kullan; özellikle duygusu yeni başlıyorsa nazik bir soru fark yaratır."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir toplantıda bir müşteri teklifini dinlerken bir an dudaklarını hafifçe bastırıp daraltıyor; başka hiçbir yüz hareketi yok.",
+   "soru": "Kitaptaki 5 numaralı fotoğraf açıklamasına göre en makul yorum hangisi?",
+   "secenekler": [
+    "Kesin bir öfke var; hemen tartışmayı bırakıp özür dilemek gerekir",
+    "Hafif öfke ya da kararlılık; bağlama göre anlamak gerekir",
+    "Bu ifade her durumda derin ve kalıcı bir iğrenmenin işaretidir",
+    "Bu ifadenin hiçbir anlamı yoktur, tümüyle görmezden gelinmelidir"
+   ],
+   "aciklama": "Dudakların hafif bastırılıp daralması belirsizdir: kontrollü/hafif öfke ya da kararlılık olabilir. Ne zaman ve hangi sözle gösterildiğine bakarak anlayabilirsin; öfkenin en erken işaretlerinden biri olabilir."
+  },
+  {
+   "durum": "Bir arkadaşın yıllar önce geçirdiği bir kazayı anlatırken yüzünde dudaklarının hafifçe gerildiğini fark ediyorsun; o an sakin konuşuyor.",
+   "soru": "Bu ince ifade kitaba göre nasıl açıklanabilir?",
+   "secenekler": [
+    "Arkadaşın sana karşı içten içe gizli bir iğrenme duyuyordur",
+    "Hikâyeyi baştan sona uydurduğunu ve yalan söylediğini gösterir",
+    "Geçmiş korkuyu anlatırken görülen ince bir korku ifadesi",
+    "Kazadan dolayı şu an bastırdığı yoğun bir öfke içindedir"
+   ],
+   "aciklama": "Kişi korktuğu bir zamanı anlatır ya da düşünürken, o an korkmasa da bu ince korku ifadesini gösterebilir (fotoğraf 6). En sık hata bunu iğrenme sanmaktır."
+  },
+  {
+   "durum": "Partnerin “Tamam, sorun yok” derken gülümsüyor; ama kaşları inik ve birbirine yaklaşmış.",
+   "soru": "Kitaptaki 9 numaralı fotoğraf açıklamasına göre bu ne olabilir?",
+   "secenekler": [
+    "Gülümseme sayesinde kesinlikle mutludur, endişe etmeye gerek yok",
+    "Kaşları sadece güneş yüzünden kısıyordur, hiçbir duygu yoktur",
+    "Bu, küçümseme ile iğrenmenin tipik ve bilinen bir karışımıdır",
+    "Maskeli öfke, öfke-keyif karışımı ya da şaşkınlığa eğlenme"
+   ],
+   "aciklama": "Gülen dudaklar mutluluk izlenimi verir ama kaşlar keyif veren bir duyguya uymaz. Suçlamadan, nazikçe gerçekten sorun olup olmadığını sormak saygılı bir adımdır."
+  },
+  {
+   "durum": "Tartışmanın başında karşındakinin yüzünde saniyenin beşte biri kadar bir küçümseme ifadesi beliriyor ve hemen kayboluyor.",
+   "soru": "Kitaba göre bu mikro ifade hakkında ne söylenebilir?",
+   "secenekler": [
+    "Bilinçli ya da bilinç dışı bir bastırmanın ürünü olabilir",
+    "Bu kadar kısa ifadeler hiçbir zaman gerçek bir duygu taşımaz",
+    "Kişi bu ifadeyi her zaman bilerek ve kasten göstermiştir",
+    "Mikro ifadeler yalnızca yoğun korku anlarında ortaya çıkar"
+   ],
+   "aciklama": "Mikro ifadeler kişi hissini bilinçli olarak gizlediğinde ya da bastırma bilinç dışında olduğunda görülür; bazen kişinin nasıl hissettiğini o bilmeden önce bilebilirsin."
+  },
+  {
+   "durum": "Testi ilk kez yaptın ve kısa bakışta 14 fotoğraftan yalnızca 4’ünü doğru bildin. Kendini “yüz okumada berbatım” diye eleştiriyorsun.",
+   "soru": "Ekman’ın değerlendirmesine göre bu sonuç nasıl görülmeli?",
+   "secenekler": [
+    "Ortalamanın çok altında; yüz okuma yeteneğin bozulmuş olmalı",
+    "Olağan bir sonuç; kısa bakışta çoğu kişi en fazla 5 doğru bulur",
+    "Kitap boyunca hiçbir gelişme beklenmemesi gerektiğini gösterir",
+    "Testin geçersiz olduğunu ve tekrar yapılmaması gerektiğini gösterir"
+   ],
+   "aciklama": "Kısa süre bakan çoğu insan beşten fazlasını bilemez; uzun bakışta bile çoğu ondan fazlasını bilemez. İfadeler kısmi, hafif ve bazen karışık olduğu için zordur; pratikle kolaylaşır."
+  },
+  {
+   "durum": "İş arkadaşının yüzünde çok hafif ve yalnızca ağız bölgesinde beliren bir üzüntü ifadesi görüyorsun.",
+   "soru": "Kitaptaki olasılıklar tablosuna göre bu kısmi ifade neyi gösteriyor olabilir?",
+   "secenekler": [
+    "Kesinlikle çok güçlü ama tamamen gizlenmiş bir duyguyu",
+    "Yalnızca bilinç dışı bir bastırmayı, başka hiçbir şeyi değil",
+    "Zayıf, azaltılmış ya da gizlenemeyen bir duyguyu",
+    "Her zaman sahte ve bilerek oynanan bir duyguyu"
+   ],
+   "aciklama": "Tabloya göre kısmi ifade zayıf bir duygu, azaltılmış bir duygu ya da başarısız bir gizleme girişimi olabilir; nedenini bilmeden varsayımda bulunmamak gerekir."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Ekman testin ne zaman yapılmasını öneriyor?",
+   "secenekler": [
+    "Yalnızca kitabın tamamı bitirildikten sonra bir kez",
+    "Kitaptan önce ve fotoğrafları inceledikten sonra",
+    "Yalnızca 5. bölümü okuduktan hemen sonra bir kez",
+    "Yalnızca bir uzmanın gözetimi ve rehberliğinde"
+   ],
+   "aciklama": "Yazar testi kitaptan ve 5–9. bölümlerdeki fotoğraflardan önce, sonra da onları inceledikten sonra yapmayı öneriyor."
+  },
+  {
+   "soru": "Ekman’a göre yüz ifadelerini YAPMAK hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Çocuklukta ebeveynleri taklit ederek öğrenilir",
+    "Kültürden kültüre tamamen ve köklü biçimde değişir",
+    "Evrimle ayarlıdır, kendiliğinden ortaya çıkar",
+    "Ancak yetişkinlikte tam ve eksiksiz olarak gelişir"
+   ],
+   "aciklama": "Yazar ifadeleri yapmayı öğrenmemiz gerekmediğine ikna; bunlar evrimle ayarlanmıştır. Tanımanın doğuştan mı olduğu ise daha az kesin."
+  },
+  {
+   "soru": "Hangi çocukların yüz ifadelerini daha az isabetli tanıdığı biliniyor?",
+   "secenekler": [
+    "İhmal edilmiş ve istismara uğramış çocukların",
+    "Kalabalık ve geniş ailelerde büyüyen çocukların",
+    "Çok erken yaşta okumayı öğrenen çocukların",
+    "Kardeşi olmadan tek çocuk olarak büyüyenlerin"
+   ],
+   "aciklama": "İhmal edilmiş ve istismara uğramış çocuklar iyi bakılan çocuklar kadar isabetli tanımıyor; neyin sorumlu olduğu tam bilinmiyor."
+  },
+  {
+   "soru": "Kitaba göre ince ifadeler neden çoğu zaman en önemli ifadelerdir?",
+   "secenekler": [
+    "Çünkü her durumda ve her zaman yalanı ele verirler",
+    "Söylenmemiş ya da söylenmeyecek olanı gösterebildikleri için",
+    "Çünkü yalnızca çok yakın ilişkilerde ortaya çıkarlar",
+    "Çünkü tam ifadelerden her zaman çok daha uzun sürerler"
+   ],
+   "aciklama": "İnce ifadeler konuşmalarda daha sıktır ve henüz sözle söylenmemiş ya da hiç söylenmeyecek olanı gösterebilir."
+  },
+  {
+   "soru": "Kısmi ifade (partial expression) nedir?",
+   "secenekler": [
+    "Kasların çok az kasıldığı zayıf ifade",
+    "Saniyenin beşte birinden kısa süren ifade",
+    "Yüzün yalnızca tek bölgesinde görülen ifade",
+    "İki ayrı duygunun birleştiği karışık ifade"
+   ],
+   "aciklama": "Kısmi ifade tüm yüze yayılmaz, yalnızca bir bölgede görülür; hafif ifadede ise kaslar az kasılmıştır."
+  },
+  {
+   "soru": "Hafif ya da kısmi bir ifade gördüğümüzde kitaba göre ne varsayabiliriz?",
+   "secenekler": [
+    "Duygu ya yeni başlıyor ya da zayıflatılıyor",
+    "Kişinin kesinlikle ve bilerek yalan söylediğini",
+    "Duygunun tamamen ve kalıcı olarak sona erdiğini",
+    "Kişinin ne hissettiğini hiçbir zaman bilmediğini"
+   ],
+   "aciklama": "Hafif ya da kısmi ifade, duygunun ya yeni başladığını ya da daha zayıf görünecek şekilde düzenlendiğini düşündürür."
+  },
+  {
+   "soru": "Kitaba göre her duygu başlangıçta düşük yoğunlukta mıdır?",
+   "secenekler": [
+    "Evet, istisnasız her duygu en hafif düzeyde başlar",
+    "Hayır; bir duygu en başından çok güçlü olabilir",
+    "Evet, ama bu yalnızca olumsuz duygular için geçerlidir",
+    "Hayır; duygular her zaman en yüksek düzeyden başlar"
+   ],
+   "aciklama": "Yazar ilk yaşanmaya başladıklarında bütün duyguların düşük yoğunlukta olmadığını, bazılarının en baştan çok güçlü olabileceğini not ediyor."
+  },
+  {
+   "soru": "Mikro ifade tipik olarak ne kadar sürer?",
+   "secenekler": [
+    "Aşağı yukarı iki buçuk saniye",
+    "Yaklaşık olarak tam bir saniye",
+    "Saniyenin beşte biri ya da daha az",
+    "Yarım saniye ile iki saniye arası"
+   ],
+   "aciklama": "Mikro ifade tipik olarak saniyenin beşte biri ya da daha kısa sürer."
+  },
+  {
+   "soru": "Mikro ifadeler hangi iki durumda ortaya çıkar?",
+   "secenekler": [
+    "Bilinçli gizlemede, bilinç dışı bastırmada",
+    "Yalnızca ağır yorgunlukta ve uykusuzlukta",
+    "Yalnızca çok yoğun sevinçte ve şaşkınlıkta",
+    "Yalnızca küçük çocuklarda ve yaşlılarda"
+   ],
+   "aciklama": "Kişi hissini bilerek gizlediğinde ya da bastırma bilinç dışında gerçekleştiğinde mikro ifade görülebilir."
+  },
+  {
+   "soru": "Kitaba göre tanınması en zor ifade türü hangisidir?",
+   "secenekler": [
+    "Çok kısa süren ama tam ve yüze yayılan ifadeler",
+    "Yavaş yavaş beliren ve çok yoğun olan ifadeler",
+    "Tüm yüze yayılan karışık ve iki duygulu ifadeler",
+    "Mikro, kısmi ve hafif özelliklerin birleşimi"
+   ],
+   "aciklama": "Mikro (çok kısa), kısmi (tek bölgede) ve hafif (az kasılma) özelliklerin üçü bir aradaysa tanımak en zordur; ama öğrenilebilir."
+  },
+  {
+   "soru": "Testteki yedi kelime arasında hangisi YOKTUR?",
+   "secenekler": [
+    "Küçümseme",
+    "Şaşkınlık",
+    "Utanç",
+    "Keyif"
+   ],
+   "aciklama": "Yedi seçenek: öfke, korku, üzüntü, iğrenme, küçümseme, şaşkınlık, keyif. Uygun değilse başka kelime yazılabilir."
+  },
+  {
+   "soru": "Testte kitabı neden kol mesafesinde tutman isteniyor?",
+   "secenekler": [
+    "Gözlerin uzun süre yorulmasını önlemek için",
+    "Yüz retinada sohbet mesafesindeki boyutta görünsün diye",
+    "Fotoğrafların renklerini ve gölgelerini daha iyi görmek için",
+    "Yan sayfadaki cevapları yanlışlıkla görmemek için"
+   ],
+   "aciklama": "Resim küçük olduğu için, kol mesafesinde normal bir yüzün sohbet mesafesindeki görüntü boyutu elde edilir."
+  },
+  {
+   "soru": "İlk turda bir fotoğrafın ne gösterdiğini bilemezsen ne yapmalısın?",
+   "secenekler": [
+    "Emin olmak için ikinci kez kısa bir bakış atmak",
+    "O satırı hiçbir şey yazmadan tamamen boş bırakmak",
+    "Arkadaki cevaplara bakıp doğrusunu yazmak",
+    "Sezgine güvenip önseziyle bir tahmin yazmak"
+   ],
+   "aciklama": "İkinci kez bakmamalı; önseziyle hareket edip gerekirse tahmin etmelisin, çünkü farkında olmadan tanımış olabilirsin."
+  },
+  {
+   "soru": "Ekman’ın ekibine göre konuşma sırasında ifadelerin çoğu ne kadar sürer?",
+   "secenekler": [
+    "Yarım ile iki buçuk saniye arası",
+    "Beş ile on saniye arasında bir süre",
+    "Saniyenin onda birinden bile daha az",
+    "Aşağı yukarı bir dakikaya yakın bir süre"
+   ],
+   "aciklama": "Konuşmada ifadelerin çoğu 0,5–2,5 saniye sürer; ayrıca sözler, ses ve beden hareketleriyle dikkat için yarışırlar."
+  },
+  {
+   "soru": "Fotoğraf 1’de “yorgun” yanıtı neden de doğru sayılabilir?",
+   "secenekler": [
+    "Çünkü yorgunluk aslında bir tür üzüntü duygusudur",
+    "Düşen üst kapaklar yorgunlukta da görüldüğü için",
+    "Çünkü fotoğraftaki kişi o gün gerçekten uykusuzdu",
+    "Çünkü dudak köşeleri belirgin biçimde aşağı çekilmiştir"
+   ],
+   "aciklama": "İlişkili kelime olduğu için değil; düşen üst kapaklar yorgunlukta da görülebildiği için. Yorgunlukta odak kaybı, esneme, baş sallama da olur."
+  },
+  {
+   "soru": "Fotoğraf 2 için hangi yanıt YANLIŞ sayılır?",
+   "secenekler": [
+    "İğrenme duygusu",
+    "Tiksinme hali",
+    "Sinirli, rahatsız",
+    "Hafif bir tiksinti"
+   ],
+   "aciklama": "İğrenmeyle ilişkili kelimeler kabul edilir, ama “sinirli” ya da “rahatsız” gibi öfke ailesinden kelimeler kabul edilmez."
+  },
+  {
+   "soru": "Fotoğraf 3’te üzüntü nerede görülür?",
+   "secenekler": [
+    "Belirgin biçimde düşen üst göz kapaklarında",
+    "Hafifçe aşağı doğru çekilen dudak köşelerinde",
+    "Yukarı kalkmış ve birbirine yaklaşmış kaşlarda",
+    "Kırışan burunda ve kalkan burun kanatlarında"
+   ],
+   "aciklama": "Fotoğraf 3’te üzüntü dudak köşelerinin hafifçe aşağı çekilmesiyle ifade edilir; fotoğraf 1’de ise üst kapaklarda."
+  },
+  {
+   "soru": "Fotoğraf 6’da en sık yapılan hata nedir?",
+   "secenekler": [
+    "Korkuyu basit bir şaşkınlık sanmak",
+    "Korkuyu bir iğrenme ifadesi sanmak",
+    "Korkuyu hafif bir keyif sanmak",
+    "Korkuyu derin bir üzüntü sanmak"
+   ],
+   "aciklama": "En sık hata hafif korkuyu iğrenme sanmaktır; ipucu hafifçe gerilmiş dudaklardır."
+  },
+  {
+   "soru": "Fotoğraf 8’deki yorumların ortak teması nedir?",
+   "secenekler": [
+    "Kaybedilen önemli bir şeye duyulan üzüntü",
+    "Kirletici ve bulaşıcı bir şeyden kaçınma",
+    "Amaç yolunda bir engel (öfke teması)",
+    "Yaklaşan ve kaçınılmaz görünen bir tehlike"
+   ],
+   "aciklama": "Üzgün, mutsuz, perişan, kafası karışık: hepsi öfkenin “amaç yolunda engel” temasına işaret ediyor; inik kaşlar ve gergin alt kapaklar."
+  },
+  {
+   "soru": "Fotoğraf 12’deki kaş düzeni neyin en güvenilir işaretlerinden biridir?",
+   "secenekler": [
+    "Endişe, kaygılı bekleyiş ya da kontrollü korkunun",
+    "Kontrollü öfkenin ya da yeni başlayan sinirliliğin",
+    "Hafif bir keyfin ya da sessiz bir memnuniyetin",
+    "Küçümsemenin ya da kendini beğenmiş hor görmenin"
+   ],
+   "aciklama": "Bu kaş düzeni endişe, kaygılı bekleyiş ve kontrollü korkunun en güvenilir işaretlerinden biridir; 7. bölüm şaşkınlık kaşından farkını gösterir."
+  },
+  {
+   "soru": "Fotoğraf 13’te kontrollü öfkenin ipucu nedir?",
+   "secenekler": [
+    "Tek bir dudak köşesinin gerilmesi",
+    "Hafifçe yukarı kalkmış üst dudak",
+    "Belirgin biçimde düşen üst kapaklar",
+    "Çenenin öne doğru itilmiş olması"
+   ],
+   "aciklama": "İpucu öne itilmiş çenedir; alt göz kapakları da hafifçe gergindir."
+  },
+  {
+   "soru": "Kitaptaki tabloya göre mikro ifade neyi gösterir?",
+   "secenekler": [
+    "Bir duygunun yeni başladığını",
+    "Zayıf ve hafif yaşanan bir duyguyu",
+    "Bilinçli ya da bilinç dışı bastırmayı",
+    "Bir duygunun tamamen yok olduğunu"
+   ],
+   "aciklama": "Tabloda mikro ifadenin karşılığı bir duygunun bilinçli (deliberate) ya da bilinç dışı (unconscious) bastırılmasıdır."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Testi ne zaman yapmalı?",
+   "arka": "Kitaptan/fotoğraflardan önce ve onları inceledikten sonra."
+  },
+  {
+   "on": "İfade yapmak vs tanımak",
+   "arka": "Yapmak evrimle ayarlı ve kendiliğinden; tanımanın doğuştan mı öğrenilmiş mi olduğu daha az kesin."
+  },
+  {
+   "on": "İhmal ve istismar",
+   "arka": "Bu çocuklar yüz ifadelerini iyi bakılan çocuklar kadar isabetli tanımıyor."
+  },
+  {
+   "on": "İnce ifadelerin değeri",
+   "arka": "Konuşmada daha sık; henüz söylenmemiş ya da söylenmeyecek olanı gösterir."
+  },
+  {
+   "on": "Hafif ifade (slight)",
+   "arka": "Kaslar az kasılmış; duygu başlıyor ya da zayıf gösterilmeye çalışılıyor."
+  },
+  {
+   "on": "Kısmi ifade (partial)",
+   "arka": "Yüzün yalnızca bir bölgesinde beliren ifade."
+  },
+  {
+   "on": "Mikro ifade (micro)",
+   "arka": "Tipik olarak 1/5 saniye ya da daha kısa; bilinçli gizleme ya da bilinç dışı bastırma."
+  },
+  {
+   "on": "En zor ifade",
+   "arka": "Mikro + kısmi + hafif aynı anda; yine de öğrenilebilir."
+  },
+  {
+   "on": "Testin yedi kelimesi",
+   "arka": "Öfke, korku, üzüntü, iğrenme, küçümseme, şaşkınlık, keyif."
+  },
+  {
+   "on": "Neden kol mesafesi?",
+   "arka": "Yüzün retinada gerçek sohbet mesafesindeki boyutta görünmesi için."
+  },
+  {
+   "on": "Üç tur",
+   "arka": "1) Saniyenin kesri; 2) bir saniye (“bin-bir”); 3) istediğin kadar."
+  },
+  {
+   "on": "Konuşmada ifade süresi",
+   "arka": "Çoğu 0,5–2,5 saniye; sözler, ses ve beden hareketleriyle dikkat için yarışır."
+  },
+  {
+   "on": "Foto 1",
+   "arka": "Hafif üzüntü — düşen üst kapaklar (yorgunluk da olabilir)."
+  },
+  {
+   "on": "Foto 2",
+   "arka": "İğrenme — burnu kırıştıran ve gözü daraltan kasın hafif kasılması."
+  },
+  {
+   "on": "Foto 3",
+   "arka": "Hafif üzüntü — dudak köşelerinin hafifçe aşağı çekilmesi."
+  },
+  {
+   "on": "Foto 4",
+   "arka": "Hafif keyif — memnun, iyi."
+  },
+  {
+   "on": "Foto 5",
+   "arka": "Kontrollü/hafif öfke ya da kararlılık — bastırılıp daralmış dudaklar; öfkenin erken işareti."
+  },
+  {
+   "on": "Foto 6",
+   "arka": "Hafif/kontrollü korku — hafif gerilmiş dudaklar; sık hata: iğrenme sanmak."
+  },
+  {
+   "on": "Foto 7",
+   "arka": "İğrenme (hor görme) — hafifçe kalkmış üst dudak."
+  },
+  {
+   "on": "Foto 8",
+   "arka": "Üzgün, mutsuz, kafası karışık; “engel” teması — inik kaşlar, gergin alt kapaklar."
+  },
+  {
+   "on": "Foto 9",
+   "arka": "Maskeli öfke — gülen dudaklar, keyfe uymayan kaşlar."
+  },
+  {
+   "on": "Foto 10",
+   "arka": "Korku, şaşkınlık ya da pür dikkat — yalnız kalkık üst kapaklar."
+  },
+  {
+   "on": "Foto 11",
+   "arka": "Kontrollü öfke, başlayan sinirlilik ya da odaklanma güçlüğü — gergin kapaklar."
+  },
+  {
+   "on": "Foto 12",
+   "arka": "Endişe, kaygılı bekleyiş, kontrollü korku — en güvenilir kaş düzeni."
+  },
+  {
+   "on": "Foto 13",
+   "arka": "Kontrollü öfke — öne itilmiş çene, hafif gergin alt kapaklar."
+  },
+  {
+   "on": "Foto 14",
+   "arka": "Küçümseme, kendini beğenmişlik, hor görme — tek dudak köşesi gerilmesi."
+  },
+  {
+   "on": "Tipik puan",
+   "arka": "Kısa bakışta çoğu kişi ≤5, uzun bakışta ≤10 doğru."
+  },
+  {
+   "on": "Olasılıklar tablosu",
+   "arka": "Hafif: başlangıç/zayıf/azaltılmış/başarısız gizleme. Kısmi: zayıf/azaltılmış/başarısız gizleme. Mikro: bilinçli ya da bilinç dışı bastırma."
+  }
+ ],
+ "gorsel_sorular": []
+}

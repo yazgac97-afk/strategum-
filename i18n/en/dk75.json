@@ -1,0 +1,634 @@
+{
+ "id": "dk75",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Frames and Reality",
+ "alt": "Why different sentences describing the same reality lead to different choices",
+ "ozet": "Two logically equivalent statements (“Italy won” / “France lost”) evoke different associations in System 1; this is why Humans are bound to the frame rather than to reality. Kahneman describes emotional framing, the KEEP/LOSE brain experiment, the surgery–radiation and Asian disease problems, Schelling’s tax example, and “good frames” (theater tickets, gallons per mile, the default in organ donation).",
+ "dersler": [
+  {
+   "baslik": "Are “Italy won” and “France lost” the same thing?",
+   "metin": "Italy and France met in the 2006 World Cup final. The sentences “Italy won” and “France lost” both describe the outcome; do they mean the same thing? The answer depends on what you mean by meaning. For logical reasoning, the two descriptions are interchangeable because they designate the same state of the world; as philosophers say, their truth conditions are identical. This is how Econs think: their beliefs and preferences are reality-bound, and the objects of their choices are states of the world that are not affected by the words chosen to describe them. But there is another kind of meaning: the meaning of a sentence is what happens in your associative machinery while you understand it. “Italy won” evokes thoughts of the Italian team and what it did to win; “France lost” evokes thoughts of the French team and what caused it to lose, including the memorable head butt of an Italian player by the French star Zidane. In terms of how System 1 reacts, the two sentences really “mean” different things; the fact that logically equivalent statements evoke different reactions makes it impossible for Humans to be as reliably rational as Econs.",
+   "noktalar": [
+    "Logical meaning: the truth conditions are identical",
+    "Econs’ preferences are reality-bound",
+    "Psychological meaning: what happens in the associative machinery",
+    "“France lost” calls up Zidane’s head butt",
+    "Different reactions to equivalent statements → Humans cannot be as rational as Econs"
+   ]
+  },
+  {
+   "baslik": "Emotional framing: not a loss, but the cost of a ticket",
+   "metin": "Kahneman and Tversky gave the name framing effects to the unjustified influences of formulation on beliefs and preferences. One of their examples: would you accept a gamble that offers a 10% chance to win $95 and a 90% chance to lose $5? And: would you pay $5 to take part in a lottery that offers a 10% chance to win $100 and a 90% chance to win nothing? The two problems are identical: in both, you decide whether to accept an uncertain prospect that will leave you either $95 richer or $5 poorer. Someone whose preferences are reality-bound would give the same answer to both questions, but such people are rare; the second version gets many more “yes” answers. A bad outcome is much more acceptable when it is framed as the cost of a lottery ticket that did not win than when it is simply described as losing a gamble. We should not be surprised: losses evoke stronger negative feelings than costs. Choices are not reality-bound because System 1 is not reality-bound.",
+   "noktalar": [
+    "Framing effect: the unjustified influence of formulation",
+    "10% → +$95 / 90% → −$5 and a $5 lottery ticket are the same",
+    "The lottery version is accepted far more often",
+    "A loss hurts more than a cost",
+    "System 1 is not reality-bound"
+   ]
+  },
+  {
+   "baslik": "Thaler: “costs are not losses,” the cash discount and the credit surcharge",
+   "metin": "This problem was influenced by what had been learned from Richard Thaler. As a graduate student, Thaler had pinned on his board a card that said costs are not losses. In his early essay on consumer behavior, he described the debate over whether gas stations would be allowed to charge different prices for purchases paid in cash and by credit card. The credit-card lobby pushed hard to make differential pricing illegal, but it also had a fallback position: if the difference were allowed, it should be labeled a cash discount, not a credit surcharge. Their psychology was sound: people will much more readily forgo a discount than pay a surcharge. The two may be economically equivalent, but they are not emotionally equivalent.",
+   "noktalar": [
+    "Thaler’s card: costs are not losses",
+    "Gas stations: the debate over a price difference for cash and credit",
+    "The lobby’s fallback position: the “cash discount” label",
+    "Forgoing a discount is easier than paying a surcharge",
+    "Economically equivalent ≠ emotionally equivalent"
+   ]
+  },
+  {
+   "baslik": "The brain experiment: KEEP £20 or LOSE £30?",
+   "metin": "A team of neuroscientists at University College London combined the framing effect with recordings of brain activity; for reliable measurement, the experiment consisted of many trials. In the first stage of each trial, the participant is asked to imagine that she has received an amount of money, for example £50. She then chooses between a sure outcome and a gamble on a wheel of chance: if the wheel stops on white she “receives” the entire amount; if it stops on black she gets nothing. The sure outcome is the gamble’s expected value, in this example a gain of £20. The same sure outcome can be framed in two different ways: KEEP £20 or LOSE £30. The objective outcomes are exactly the same, and a reality-bound Econ would respond to both frames in the same way; but the words evoke tendencies to approach or avoid, and System 1 is expected to favor the sure option when it is labeled KEEP and to avoid it when it is labeled LOSE. Each participant encountered many problems in both the KEEP and the LOSE frames. The trials were later separated into two groups: those in which the choice conformed to the frame (the sure thing under KEEP, the gamble under LOSE) and those in which it did not.",
+   "noktalar": [
+    "Start: imagine receiving £50",
+    "The gamble: white → everything, black → nothing",
+    "The sure option = the expected value = £20",
+    "The same option: KEEP £20 or LOSE £30",
+    "Conforming to the frame: the sure thing under KEEP, the gamble under LOSE"
+   ]
+  },
+  {
+   "baslik": "Three findings of neuroeconomics: the amygdala, the anterior cingulate and a frontal area",
+   "metin": "The results show the potential of the new discipline of neuroeconomics, the study of what a person’s brain does while making decisions. In thousands of experiments, neuroscientists have learned to expect particular brain regions to “light up” (increased oxygen flow, suggesting heightened neural activity) depending on the task; although they carefully avoid the language of “this part of the brain does such and such…,” they have learned a great deal about the “personalities” of the regions. First finding: a region associated with emotional arousal (the amygdala) was most likely to be active when the participants’ choices conformed to the frame; the amygdala is accessed very rapidly by emotional stimuli and is a likely part of System 1. Second finding: a region associated with conflict and self-control (the anterior cingulate) was more active when participants did not do what comes naturally, that is, when they chose the sure thing despite its being labeled LOSE; resisting System 1’s inclination involves conflict. Third finding: the most “rational” participants, those least susceptible to framing, showed enhanced activity in a frontal area that combines emotion and reasoning to guide decisions. Remarkably, these “rational” individuals were not those who showed the strongest evidence of conflict; these elite participants were (often, not always) reality-bound with little conflict. The study shows how the emotion evoked by a word can “leak” into the final choice.",
+   "noktalar": [
+    "Amygdala: most active when the choice conforms to the frame (a System 1 candidate)",
+    "Anterior cingulate: active when going against the frame (conflict, self-control)",
+    "Frontal area: enhanced activity in the most rational participants",
+    "The rational ones were not those with the most conflict",
+    "The emotion of a word leaks into the choice"
+   ]
+  },
+  {
+   "baslik": "Surgery or radiation: 90% survival, 10% mortality",
+   "metin": "An experiment that Amos carried out with colleagues at Harvard Medical School is the classic example of emotional framing. Physician participants were given statistics on the outcomes of two treatments for lung cancer: surgery and radiation. The five-year survival rates clearly favored surgery, but in the short term surgery was riskier than radiation. Half of the participants read survival rates, the other half the same information as mortality rates. The short-term outcome of surgery was described either as “The one-month survival rate is 90%” or as “There is 10% mortality in the first month.” Surgery was much more popular in the first frame (84% of physicians chose it); in the second frame, 50% favored radiation. The logical equivalence is transparent; but System 1 is rarely indifferent to emotional words: mortality is bad, survival is good; 90% survival sounds encouraging, 10% mortality is frightening. An important finding was that physicians were just as susceptible to the framing effect as medically unsophisticated people (hospital patients and graduate students in a business school); medical training is no defense against the power of framing.",
+   "noktalar": [
+    "Surgery is better in the long term, radiation in the short term",
+    "In the “90% survival” frame, 84% of physicians chose surgery",
+    "In the “10% mortality” frame, 50% chose radiation",
+    "Physicians were as affected as patients and business students",
+    "Medical training offers no protection against framing"
+   ]
+  },
+  {
+   "baslik": "Reframing is effortful",
+   "metin": "The KEEP–LOSE study and the survival–mortality experiment differed in one important respect. The participants in the brain-imaging study encountered the different frames in many trials. They had the opportunity to recognize the distracting effects of the frames and to simplify their task by adopting a common frame, for example by translating the LOSE amount into its KEEP equivalent. Learning to do this takes an intelligent person and an alert System 2; the few participants who managed it were probably among the “rational” agents the experimenters identified. By contrast, the physicians who read the statistics in the survival frame had no reason to suspect that they would have chosen differently had they heard the same figures in the mortality frame. Reframing is effortful, and System 2 is normally lazy. Unless there is an obvious reason to do otherwise, most of us passively accept decision problems as they are framed, and so we rarely have the opportunity to discover the extent to which our preferences are frame-bound rather than reality-bound.",
+   "noktalar": [
+    "In the many-trial experiment there was a chance to notice the frame",
+    "The solution: translating LOSE into its KEEP equivalent",
+    "In a one-time reading, the physicians had no reason to be suspicious",
+    "Reframing takes effort; System 2 is lazy",
+    "We usually accept problems in the frame in which they are given"
+   ]
+  },
+  {
+   "baslik": "The Asian disease problem and empty intuitions",
+   "metin": "Kahneman and Tversky introduced their discussion of framing with the example that has become known as the “Asian disease problem.” Imagine that the United States is preparing for the outbreak of an unusual Asian disease that is expected to kill 600 people. First version: if program A is adopted, 200 people will be saved; if program B is adopted, there is a one-third probability that 600 people will be saved and a two-thirds probability that no one will be saved. A substantial majority choose A, the sure option over the gamble. Second version: under program A', 400 people will die; under program B', there is a one-third probability that nobody will die and a two-thirds probability that 600 people will die. A and A', and B and B', are exactly the same; but in the second frame a large majority choose the gamble. This fits prospect theory: when the outcomes are good, the sure thing is preferred (risk aversion); when both outcomes are negative, the gamble is chosen (risk seeking); the disease problem shows that the rule applies to lives as well as to money. Amos also posed this problem to public-health professionals who make decisions about vaccines and other programs; they too were swayed by the frame. Even more troubling is what happens when people are confronted with their inconsistency: “You chose to save 200 lives for sure in one formulation and you chose to gamble rather than accept 400 deaths in the other. Now that you know these choices were inconsistent, how do you decide?” The answer is usually embarrassed silence: the intuitions came from System 1 and had no more moral basis than the preference for keeping £20; most people find that their System 2 has no moral intuitions of its own to answer the question.",
+   "noktalar": [
+    "600 people: A = 200 saved; B = 1/3 chance that 600 are saved",
+    "A' = 400 die; B' = 1/3 chance that nobody dies",
+    "The sure option in the saving frame, the gamble in the dying frame",
+    "Public-health professionals were swayed too",
+    "When confronted: embarrassed silence; System 2 has no moral intuitions of its own"
+   ]
+  },
+  {
+   "baslik": "Schelling’s child exemption: intuitions are attached to descriptions",
+   "metin": "Kahneman’s favorite example of a framing effect comes from the great economist Thomas Schelling’s book Choice and Consequence, which was written before the work on framing. Teaching about the child exemption in the tax code at the Kennedy School at Harvard, Schelling told his students that there is a standard exemption for each child, independent of income, and asked: should the child exemption be larger for the rich than for the poor? The students found the idea of favoring the rich in this way completely unacceptable. Schelling then showed that the tax law is arbitrary: it takes a childless family as the default case and reduces the tax for each child, but it could just as well be written with a two-child family as the default; families with fewer children would then pay a surcharge. The new question: should the childless poor pay as large a surcharge as the childless rich? The students rejected this with equal vehemence. But you cannot logically reject both: if in the first version you want the poor to receive the same (or a greater) benefit as the rich for having children, then in the second you must want the poor to pay at least the same penalty as the rich for being childless. System 1’s rule is simple: when in doubt, favor the poor; but this rule produces contradictory answers depending on the frame. For the real question, how much tax each family should pay, we have no compelling moral intuitions; our moral feelings are attached to descriptions, not to reality. Kahneman’s message is stark: framing should not be seen as an intervention that masks or distorts an underlying preference; at least in this example, in the Asian disease problem and in surgery versus radiation, there is no masked preference.",
+   "noktalar": [
+    "Question 1: should the exemption be larger for the rich? → no",
+    "Question 2: should the childless poor pay as large a surcharge as the childless rich? → no",
+    "You cannot logically reject both",
+    "System 1’s rule: when in doubt, favor the poor → contradictory results",
+    "Preferences and moral intuitions are attached to descriptions; there is no hidden preference underneath"
+   ]
+  },
+  {
+   "baslik": "Good frames: the lost theater tickets",
+   "metin": "Not all frames are equal; some are clearly better than other ways of describing or thinking about the same thing. A woman has bought two theater tickets at $80 each; when she arrives at the theater, she opens her wallet and discovers that the tickets are missing. Will she buy two more tickets? Second version: a woman goes to the theater intending to buy two tickets at $80 each; when she opens her wallet, she discovers that the $160 she set aside for them is missing; she could use her credit card. Will she buy the tickets? People who see only one version reach different conclusions depending on the frame: most think the woman who lost the tickets will go home without seeing the show, and the one who lost the money will charge the tickets. The explanation is mental accounting and sunk cost: the lost tickets are posted to the account for that play, the cost appears to have doubled and may exceed the value of the experience; the lost cash is posted to a “general revenue” account, and the woman feels only slightly poorer. The cash version leads to more reasonable decisions, because the loss, even of tickets, is sunk, and sunk costs should be ignored. Kahneman would tell the person who lost the tickets: “Would you have bought tickets if you had lost the equivalent amount of cash? If yes, go ahead and buy new ones.” Broader frames and inclusive accounts generally lead to more rational decisions.",
+   "noktalar": [
+    "Two tickets × $80 = $160",
+    "Lost tickets: most go home; lost cash: most charge the tickets",
+    "Lost tickets go to the play’s account, lost cash to the general revenue account",
+    "The loss is sunk either way: the cash frame is better",
+    "The question: “Would you still buy if you had lost the same amount in cash?”"
+   ]
+  },
+  {
+   "baslik": "The MPG illusion: gallons per mile instead of miles per gallon",
+   "metin": "Richard Larrick and Jack Soll’s article “The MPG Illusion,” published in Science in 2008, identified a case in which passively accepting a misleading frame has substantial costs and serious policy consequences. Most car buyers consider gas mileage an important criterion, but the frame traditionally used in the US, miles per gallon (mpg), gives very poor guidance to individuals and policy makers. Adam switches from a gas-guzzler of 12 mpg to a slightly less voracious one that runs at 14 mpg; the environmentally virtuous Beth switches from a 30 mpg car to one that runs at 40 mpg. If both drive equal distances over a year, who saves more gas? The widespread intuition is Beth: she improved mpg by 10 rather than 2, and by a third rather than a sixth. Working it out with System 2: if both drive 10,000 miles, Adam’s consumption drops from 833 gallons to 714, a saving of 119 gallons; Beth’s drops from 333 gallons to 250, a saving of only 83 gallons. The mpg frame is wrong and should be replaced by gallons per mile (or liters per 100 kilometers, as used in most other countries). Thanks to the influence of Cass Sunstein, who became administrator of the Office of Information and Regulatory Affairs under President Obama and who coauthored Nudge with Richard Thaler, the fuel economy and environment sticker to be displayed on every new car from 2013 will for the first time in the US include gallons-per-mile information; unfortunately the correct figure is in small print and mpg in large print, but the move is in the right direction. The five-year interval between the article and the partial correction is probably a speed record for a significant application of psychological science to public policy.",
+   "noktalar": [
+    "Adam: 12 → 14 mpg; Beth: 30 → 40 mpg",
+    "Over 10,000 miles, Adam 833 → 714 gallons (119 gallons saved)",
+    "Beth 333 → 250 gallons (83 gallons saved)",
+    "The right frame: gallons per mile or liters per 100 km",
+    "The 2013 sticker: gallons per mile for the first time, but in small print; 5 years = a speed record"
+   ]
+  },
+  {
+   "baslik": "Organ donation: the power of the default and the rational-agent theory",
+   "metin": "In many countries, the choice about organ donation in case of accidental death is noted on the driver’s license, and the formulation of that choice is another case in which one frame is clearly superior to the other. Few people would argue that organ donation is unimportant, but there is strong evidence that most people make this choice thoughtlessly. According to an article published in 2003, the donation rate was close to 100% in Austria but only 12% in Germany; 86% in Sweden but only 4% in Denmark. These huge differences are a framing effect caused by the format of the critical question: the high-donation countries have an opt-out form, in which those who do not wish to donate must check a box; the low-donation countries have an opt-in form, in which you must check a box to become a donor. The best single predictor of whether people will donate their organs is the default option that is adopted without checking a box. Unlike other framing effects traced to System 1, the organ donation effect is best explained by the laziness of System 2: people who have already decided check the box, while those who are unprepared must make the effort of thinking. Kahneman imagines a form in which one box contains the problem 2 + 2 = ? and the other 13 × 37 = ?; the donation rate would surely be swayed. The policy question is clear: if you believe a large supply of donated organs is good for society, you will not be neutral between a formulation that yields almost 100% donations and one that elicits donations from 4% of drivers. That an important choice is controlled by an utterly inconsequential feature is embarrassing, and it is a point against the rational-agent theory: a theory worthy of the name asserts that certain events are impossible, and when an “impossible” event is observed the theory is falsified; but theories can survive for a long time after being falsified. Believers in the rational model take it for granted that the formulation of a choice cannot determine preferences on significant problems and are not even interested in investigating the issue, so we are often left with inferior outcomes; skeptics, by contrast, are trained to be sensitive to the power of inconsequential factors, and the author hopes readers have acquired this sensitivity too.",
+   "noktalar": [
+    "Austria ~100% vs. Germany 12%; Sweden 86% vs. Denmark 4% (2003)",
+    "High donation: opt-out; low donation: opt-in",
+    "The best predictor: the default option",
+    "Explanation: the laziness of System 2 (2+2 vs. 13×37)",
+    "A point against the rational-agent theory; believers do not even investigate the issue"
+   ]
+  }
+ ],
+ "puf": [
+  "When reading an option presented to you, rewrite the same information in the opposite frame: “90% survival” → “10% mortality,” “KEEP 20” → “LOSE 30.”",
+  "Seeing a transaction cost or a premium payment as “the cost of a ticket” rather than a “loss” makes it easier to accept; decide knowing that this is a frame.",
+  "If you are designing pricing, remember that a “discount” frame is accepted far more easily than a “surcharge”; as a customer, notice this trap too.",
+  "Post a loss to the “general revenue” account rather than to a single spending item; the book’s advice: you will feel better and decide more sensibly.",
+  "When deciding whether to replace something you lost, ask: “Would I still buy it if I had lost the same amount in cash?”",
+  "When weighing the value of an asset, change the reference point: “If we did not own it, how much would we think it is worth?”",
+  "When comparing efficiency ratios, flip the numerator and denominator (gallons per mile instead of mpg, cost instead of return); intuition sometimes chooses the wrong scale.",
+  "Pay attention to the default option on important forms; the box you do not check may be deciding for you.",
+  "If you are asked to check a box to get off an e-mail list, the company is using the power of the default.",
+  "When making a decision as a team, present the problem in at least two frames (saved/lost, gain/loss); if an inconsistency appears, discuss it.",
+  "Expressing an outcome as “how much we kept” rather than “how much we lost” reduces the emotional burden; but make the decision on the objective numbers.",
+  "Remember that expertise offers no protection against framing; in the book, physicians were as affected as patients.",
+  "If a moral intuition of yours is strong in one frame and strong in the opposite direction in another (the Schelling example), accept that the intuition is attached to the description, not to reality."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A physician is explaining the surgery option to a patient. When the patient hears the surgery described as a “10% risk of death” in the first month, she is inclined to refuse. The same figure could also have been stated as “90% survival.”",
+   "soru": "According to the book, what is the most appropriate approach here?",
+   "secenekler": [
+    "Highlighting only the survival rate so as not to frighten the patient",
+    "Giving both frames and discussing the decision in terms of the objective outcomes",
+    "Emphasizing the mortality rate, because it is always the more honest frame",
+    "Giving no numbers at all and stating only the physician’s own recommendation"
+   ],
+   "aciklama": "In the Harvard experiment the same information produced an 84% preference for surgery in the survival frame and a 50% preference for radiation in the mortality frame. A single frame distorts the decision; seeing both together engages System 2."
+  },
+  {
+   "durum": "Your company wants to charge an extra fee for card payments. The marketing team has prepared two texts: “2% surcharge on card payments” and “2% discount on cash payments.” The prices are the same.",
+   "soru": "According to the book, which will be received better by customers, and why?",
+   "secenekler": [
+    "The surcharge text; people generally find transparent surcharges fairer",
+    "Both will be received the same, because they are completely economically equivalent",
+    "The surcharge text; the loss frame attracts more of the customer’s attention",
+    "The discount text; forgoing a discount is easier than paying a surcharge"
+   ],
+   "aciklama": "This was exactly the credit-card lobby’s fallback position: the “cash discount” label. Economically equivalent, but not emotionally equivalent."
+  },
+  {
+   "durum": "You have lost the two concert tickets you bought ($150 each). New tickets are on sale at the door. You think to yourself, “$300 is too much to see a concert.”",
+   "soru": "Which question does Kahneman recommend?",
+   "secenekler": [
+    "“Would I still buy tickets if I had lost the same amount in cash?”",
+    "“Can I get my money back for the tickets I lost?”",
+    "“If I don’t go to the concert, will the money for the tickets have been wasted?”",
+    "“Is this concert really a $300 experience?”"
+   ],
+   "aciklama": "The lost tickets are a sunk cost; posting them to the concert account makes the cost look doubled. The cash-loss frame is better: if yes, buy new ones."
+  },
+  {
+   "durum": "Two managers are renewing a company fleet. One moves 20 vehicles from 6 L/100 km to 5 L/100 km; the other moves 20 vehicles from 15 L/100 km to 12 L/100 km. The vehicles cover equal distances each year.",
+   "soru": "According to the logic of the MPG illusion in the book, which saves more fuel?",
+   "secenekler": [
+    "The first manager; he achieved a larger percentage improvement",
+    "Both equally; both renewed the same number of vehicles",
+    "The second manager; 3 liters saved per 100 km versus 1 liter",
+    "The first manager; he made already efficient vehicles even more efficient"
+   ],
+   "aciklama": "Liters per 100 km is the right frame: the saving can be read directly. In the book’s example, too, Adam, switching from 12 to 14 mpg (119 gallons), saved more than Beth, switching from 30 to 40 mpg (83 gallons)."
+  },
+  {
+   "durum": "An HR manager wants to increase employees’ participation in a private pension plan. Currently employees must check a box on a form to join, and participation is low.",
+   "soru": "According to the organ donation finding in the book, which change would be most effective?",
+   "secenekler": [
+    "Preparing a much more detailed brochure explaining the benefits of joining",
+    "Making participation the default and asking those who don’t want it to check a box",
+    "Making the form shorter and simpler and enlarging the box to be checked",
+    "Giving a small gift card to every employee who joins the plan"
+   ],
+   "aciklama": "In organ donation, the best single predictor was the default option: close to 100% in opt-out countries, 4–12% in opt-in countries."
+  },
+  {
+   "durum": "An investment committee is discussing two versions. Version 1: “With this hedge we protect 600 units of the 1,000-unit position for sure.” Version 2: “With this hedge we lose 400 units of the 1,000-unit position for sure.” In both versions, the alternative is the same risky strategy.",
+   "soru": "According to the Asian disease problem, what is to be expected?",
+   "secenekler": [
+    "In Version 1 the sure option is chosen, in Version 2 the risky strategy",
+    "In Version 1 the risky strategy is preferred, in Version 2 the sure option",
+    "Because the committee is expert, it makes the same decision in both versions",
+    "In both versions the risky strategy is mostly preferred"
+   ],
+   "aciklama": "In a gain (saving/protecting) frame there is risk aversion; in a loss (dying/losing) frame there is risk seeking; the public-health professionals were swayed too."
+  },
+  {
+   "durum": "You are setting a price for selling a stock you own, and the figure that comes to mind is far above the market value.",
+   "soru": "Which of the book’s “Speaking of” lines is the most useful reframing in this situation?",
+   "secenekler": [
+    "“How much would we regret it if we lost the stock?”",
+    "“Let’s remember how much we paid when we bought this stock.”",
+    "“Let’s post the loss to the general revenue account.”",
+    "“If we did not own it, how much would we think it is worth?”"
+   ],
+   "aciklama": "“Let’s reframe the problem by changing the reference point. Imagine we did not own it; how much would we think it is worth?”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In what sense are the sentences “Italy won” and “France lost” the same?",
+   "secenekler": [
+    "In terms of the associations they evoke",
+    "In terms of their truth conditions",
+    "In terms of their emotional impact",
+    "In terms of the players they bring to mind"
+   ],
+   "aciklama": "Logically, their truth conditions are identical; in terms of associations, they “mean” different things."
+  },
+  {
+   "soru": "In the book, what memorable moment does the sentence “France lost” bring to mind?",
+   "secenekler": [
+    "Zidane head-butting an Italian player",
+    "France missing a crucial penalty in extra time",
+    "The Italian goalkeeper’s last-minute save",
+    "The referee disallowing a controversial French goal"
+   ],
+   "aciklama": "The head butt of an Italian player by the French star Zidane."
+  },
+  {
+   "soru": "According to Kahneman and Tversky, what is the framing effect?",
+   "secenekler": [
+    "A lack of information delaying decisions",
+    "The miscalculation of probabilities",
+    "The unjustified influence of formulation on beliefs and preferences",
+    "Decisions becoming harder as the number of options grows"
+   ],
+   "aciklama": "The framing effect is the unjustified change in judgments when the same content is expressed differently."
+  },
+  {
+   "soru": "Comparing “10% chance to win $95, 90% chance to lose $5” with “pay $5 for a lottery with a 10% chance to win $100,” which is accepted more often?",
+   "secenekler": [
+    "The gamble version",
+    "Both are accepted equally",
+    "It depends on which is asked first",
+    "The lottery ticket version"
+   ],
+   "aciklama": "A bad outcome is more acceptable when framed as the cost of a lottery ticket; losses hurt more than costs."
+  },
+  {
+   "soru": "What did the card on Richard Thaler’s board say?",
+   "secenekler": [
+    "“Forget sunk costs.”",
+    "“Costs are not losses.”",
+    "“Money is money.”",
+    "“You win a few, you lose a few.”"
+   ],
+   "aciklama": "As a graduate student, Thaler pinned on his board a card that said “costs are not losses.”"
+  },
+  {
+   "soru": "If differential pricing were allowed, what did the credit-card lobby want the difference to be called?",
+   "secenekler": [
+    "A cash discount",
+    "A credit surcharge",
+    "A service charge",
+    "A transaction tax"
+   ],
+   "aciklama": "People accept forgoing a discount more readily than paying a surcharge."
+  },
+  {
+   "soru": "In the UCL brain experiment, what sure option was offered to a participant who imagined receiving £50?",
+   "secenekler": [
+    "KEEP £30 or LOSE £20",
+    "KEEP £50 or LOSE £0",
+    "KEEP £20 or LOSE £30",
+    "KEEP £25 or LOSE £25.5"
+   ],
+   "aciklama": "The sure option was £20, the gamble’s expected value: framed as KEEP £20 or LOSE £30."
+  },
+  {
+   "soru": "In the UCL experiment, which region was most active when choices conformed to the frame?",
+   "secenekler": [
+    "The anterior cingulate",
+    "The frontal area",
+    "The visual cortex",
+    "The amygdala"
+   ],
+   "aciklama": "The amygdala, associated with emotional arousal, was most active when the choice conformed to the frame; it is a likely part of System 1."
+  },
+  {
+   "soru": "When was the anterior cingulate more active?",
+   "secenekler": [
+    "When participants chose the sure option in the KEEP frame",
+    "When the sure option was chosen despite the LOSE label",
+    "When participants chose the wheel gamble and won",
+    "When participants refused to decide for a long time"
+   ],
+   "aciklama": "This region, associated with conflict and self-control, became active when System 1’s inclination was resisted."
+  },
+  {
+   "soru": "Which is true of the “rational” participants who were least susceptible to framing?",
+   "secenekler": [
+    "They showed the strongest neural evidence of conflict",
+    "Their amygdala was never activated during the experiment",
+    "They showed enhanced activity in a frontal area",
+    "They rejected the wheel gamble on every trial"
+   ],
+   "aciklama": "Activity increased in a frontal area that combines emotion and reasoning; they were not those with the most conflict but those who stayed reality-bound with little conflict."
+  },
+  {
+   "soru": "In the Harvard Medical School experiment, what percentage of physicians chose surgery in the “one-month survival rate is 90%” frame?",
+   "secenekler": [
+    "50%",
+    "84%",
+    "90.5%",
+    "10%"
+   ],
+   "aciklama": "84% chose surgery in the survival frame; in the mortality frame, 50% preferred radiation."
+  },
+  {
+   "soru": "What is one of the important findings of the surgery–radiation experiment?",
+   "secenekler": [
+    "Physicians were much less susceptible to framing than patients",
+    "Physicians were as affected as people without medical knowledge",
+    "Business students were not susceptible to framing at all",
+    "The mortality frame steered most physicians toward surgery"
+   ],
+   "aciklama": "Medical training was no defense against framing; physicians were as affected as patients and business students."
+  },
+  {
+   "soru": "According to Kahneman, why do people rarely discover that their preferences are frame-bound?",
+   "secenekler": [
+    "Reframing takes effort, and System 2 is lazy",
+    "Frames are always presented in a single correct way",
+    "System 1 automatically corrects different frames",
+    "The framing effect is seen only in laboratories"
+   ],
+   "aciklama": "Unless there is an obvious reason, we passively accept problems in the frame in which they are given."
+  },
+  {
+   "soru": "In the first version of the Asian disease problem, what did program A promise?",
+   "secenekler": [
+    "That 400 people would die",
+    "A one-third probability that 600 people would be saved",
+    "That all 600 people would be saved",
+    "That 200 people would be saved"
+   ],
+   "aciklama": "A: 200 people will be saved (for sure). A' describes the same outcome as “400 people will die.”"
+  },
+  {
+   "soru": "In the second (deaths) version of the Asian disease problem, what does the majority choose?",
+   "secenekler": [
+    "The sure option (A')",
+    "The gamble (B')",
+    "Both in equal proportion",
+    "Neither"
+   ],
+   "aciklama": "When both outcomes are framed negatively, people seek risk and choose the gamble."
+  },
+  {
+   "soru": "What is the typical reaction of people who are shown their inconsistencies in the Asian disease problem?",
+   "secenekler": [
+    "They immediately defend their first choice",
+    "They say the gamble is always right",
+    "Embarrassed silence",
+    "They prove the problem was badly constructed"
+   ],
+   "aciklama": "The intuitions came from System 1; most people find that their System 2 has no moral intuitions of its own to answer the question."
+  },
+  {
+   "soru": "In which school and on what topic does Schelling’s example take place?",
+   "secenekler": [
+    "At the Kennedy School, the child exemption",
+    "At the University of Chicago, the pension system",
+    "At Princeton, general health insurance",
+    "At Stanford, minimum wage regulation"
+   ],
+   "aciklama": "The child exemption in the tax code was being discussed at Harvard’s Kennedy School."
+  },
+  {
+   "soru": "Why could Schelling’s students not reject both propositions together?",
+   "secenekler": [
+    "Because the two propositions belonged to different tax years and laws",
+    "Because the second proposition concerned only rich families",
+    "Because the childless-family default cannot legally be changed",
+    "Because the same difference was presented once as a reduction and once as a surcharge"
+   ],
+   "aciklama": "The difference between a childless family and a two-child family is a tax reduction in the first version and a surcharge in the second; if one is rejected, the other must be accepted."
+  },
+  {
+   "soru": "According to Kahneman, what is the “stark message” of Schelling’s example?",
+   "secenekler": [
+    "The frame masks a real preference, but the hidden preference can be found",
+    "Moral intuitions are attached to descriptions; there is no masked preference",
+    "Tax laws favor the rich in every country and at all times",
+    "System 2 has strong moral intuitions that answer every question"
+   ],
+   "aciklama": "Framing is not an intervention that distorts an underlying preference; our preferences are about framed problems."
+  },
+  {
+   "soru": "In the theater ticket example, why is the cash loss the better frame?",
+   "secenekler": [
+    "Because losing cash hurts less than losing tickets",
+    "Because the loss is sunk either way and should be ignored",
+    "Because payment can be made again immediately by credit card",
+    "Because theater tickets are usually sold with insurance"
+   ],
+   "aciklama": "The lost tickets are also a sunk cost; what matters are the current options and their consequences. The cash frame makes this visible."
+  },
+  {
+   "soru": "In the MPG example, how many gallons does Adam (12 → 14 mpg), driving 10,000 miles, save?",
+   "secenekler": [
+    "83 gallons",
+    "119 gallons",
+    "250 gallons",
+    "1,547 gallons"
+   ],
+   "aciklama": "From 833 gallons to 714: 119 gallons. Beth (30 → 40 mpg) goes from 333 to 250: 83 gallons."
+  },
+  {
+   "soru": "In what year and in which journal was the article “The MPG Illusion” published?",
+   "secenekler": [
+    "2003, Nature",
+    "2013, Nudge",
+    "2008, Science",
+    "2006, Psychological Science"
+   ],
+   "aciklama": "Larrick and Soll, 2008, Science. The five years until the 2013 sticker count as a speed record."
+  },
+  {
+   "soru": "According to the 2003 article, which option gives the organ donation rates correctly?",
+   "secenekler": [
+    "Germany ~100%, Austria 12%",
+    "Denmark 86%, Sweden 4%",
+    "Austria 12%, Germany 86%",
+    "Sweden 86%, Denmark 4%"
+   ],
+   "aciklama": "Austria close to 100%, Germany 12%; Sweden 86%, Denmark 4%."
+  },
+  {
+   "soru": "How does Kahneman best explain the organ donation effect?",
+   "secenekler": [
+    "The laziness of System 2",
+    "System 1’s emotional reaction",
+    "Cultural differences",
+    "Religious beliefs"
+   ],
+   "aciklama": "Unlike other framing effects, it is explained by the unprepared person avoiding the effort of thinking, that is, by the laziness of System 2."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Reality-bound",
+   "arka": "Preferences being affected by states of the world, not by the words describing the options; a property of Econs."
+  },
+  {
+   "on": "Two kinds of meaning",
+   "arka": "Logical meaning: truth conditions. Psychological meaning: what happens in the associative machinery while understanding the sentence."
+  },
+  {
+   "on": "Framing effect",
+   "arka": "The unjustified influence of formulation on beliefs and preferences."
+  },
+  {
+   "on": "A gamble or a lottery ticket?",
+   "arka": "10% +$95 / 90% −$5 and a $5 lottery (10% → $100) are the same; the lottery frame is accepted far more often."
+  },
+  {
+   "on": "Costs are not losses",
+   "arka": "The card on Thaler’s board. Losses evoke stronger negative feelings than costs."
+  },
+  {
+   "on": "Cash discount vs. credit surcharge",
+   "arka": "Economically equivalent, emotionally not; people readily forgo a discount but resist a surcharge."
+  },
+  {
+   "on": "KEEP £20 / LOSE £30",
+   "arka": "A £50 start; the gamble’s expected value is £20. The same sure option; the sure thing is favored under KEEP, the gamble under LOSE."
+  },
+  {
+   "on": "Neuroeconomics",
+   "arka": "The discipline that studies what a person’s brain does while making decisions."
+  },
+  {
+   "on": "Amygdala",
+   "arka": "A region of emotional arousal; most active when the choice conforms to the frame. A likely part of System 1."
+  },
+  {
+   "on": "Anterior cingulate",
+   "arka": "A region of conflict and self-control; active when the sure option is chosen despite the LOSE label."
+  },
+  {
+   "on": "The most rational participants",
+   "arka": "Enhanced activity in a frontal area that combines emotion and reason; reality-bound with little conflict."
+  },
+  {
+   "on": "Surgery vs. radiation",
+   "arka": "“The one-month survival rate is 90%” → 84% surgery. “There is 10% mortality in the first month” → 50% radiation. Physicians were as affected as patients."
+  },
+  {
+   "on": "Reframing",
+   "arka": "For example, translating LOSE into its KEEP equivalent; it takes effort and, because System 2 is lazy, is rarely done."
+  },
+  {
+   "on": "The Asian disease problem",
+   "arka": "600 people. A: 200 saved / B: a 1/3 chance that 600 are saved → majority A. A': 400 die / B': a 1/3 chance that nobody dies → majority B'."
+  },
+  {
+   "on": "Empty intuitions",
+   "arka": "Embarrassed silence when the inconsistency is shown: System 2 has no moral intuitions of its own."
+  },
+  {
+   "on": "Schelling’s child exemption",
+   "arka": "“Should the child exemption be larger for the rich than for the poor?” → no. “Should the childless poor pay as large a surcharge as the childless rich?” → no. Both cannot be rejected together."
+  },
+  {
+   "on": "Moral intuition and the frame",
+   "arka": "Our moral feelings are attached to descriptions, not to reality; the frame does not mask a hidden preference."
+  },
+  {
+   "on": "Theater tickets (2 × $80)",
+   "arka": "If the tickets are lost, most go home; if $160 in cash is lost, most charge the tickets. The cash frame is better."
+  },
+  {
+   "on": "Kahneman’s ticket advice",
+   "arka": "“Would you have bought tickets if you had lost the equivalent amount of cash? If yes, go ahead and buy new ones.”"
+  },
+  {
+   "on": "The MPG illusion",
+   "arka": "Adam 12 → 14 mpg: 833 → 714 gallons (119). Beth 30 → 40 mpg: 333 → 250 gallons (83). The right frame: gallons per mile."
+  },
+  {
+   "on": "The 2013 fuel sticker",
+   "arka": "Gallons per mile for the first time in the US; but in small print, with mpg in large print. Five years after the article: a speed record."
+  },
+  {
+   "on": "Organ donation rates (2003)",
+   "arka": "Austria ~100% / Germany 12%; Sweden 86% / Denmark 4%."
+  },
+  {
+   "on": "Opt-out vs. opt-in",
+   "arka": "An opt-out form (those who don’t want to donate check a box) gives high donation; an opt-in form (those who want to check a box) gives low donation. The best predictor is the default."
+  },
+  {
+   "on": "2 + 2 and 13 × 37",
+   "arka": "Kahneman’s thought experiment: if problems of different difficulty were put in the boxes, the donation rate would change; the laziness of System 2."
+  },
+  {
+   "on": "A point against the rational-agent theory",
+   "arka": "A good theory declares certain events impossible; when an “impossible” event is observed the theory is falsified, yet theories live on long after being falsified."
+  },
+  {
+   "on": "Speaking of: general revenue",
+   "arka": "“Charge the loss to your mental account of ‘general revenue’—you will feel better!”"
+  },
+  {
+   "on": "Speaking of: the mailing list",
+   "arka": "“They ask you to check the box to opt out of their mailing list. Their list would shrink if they asked you to check a box to opt in!”"
+  },
+  {
+   "on": "Speaking of: kept or lost",
+   "arka": "“They will feel better about what happened if they manage to frame the outcome in terms of how much money they kept rather than how much they lost.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "The two lower boxes in the diagram show the sure option offered to a participant who imagines receiving £50. What do these two boxes represent objectively?",
+   "secenekler": [
+    "Two separate options, one £10 more profitable than the other",
+    "Two different frames of the same outcome",
+    "Two separate options, one sure and the other risky",
+    "Two separate gambles with different expected values"
+   ],
+   "aciklama": "Keeping £20 of £50 and losing £30 are exactly the same outcome; only the frame differs."
+  },
+  {
+   "soru": "In the experiment shown in the diagram, in which box is the participants’ tendency to choose the sure option stronger?",
+   "secenekler": [
+    "In the right-hand box, because loss aversion increases certainty",
+    "Equal in both boxes, because the outcome is objectively the same",
+    "In neither, because the wheel is always preferred",
+    "In the left-hand box, because the word evokes a tendency to approach"
+   ],
+   "aciklama": "The word KEEP evokes a tendency to approach the sure option, and the word LOSE a tendency to avoid it (turning toward the gamble)."
+  },
+  {
+   "soru": "In the wheel gamble in the diagram, white wins (£50) and black gives nothing. Given that the sure option equals the gamble’s expected value, roughly what share of the wheel is white?",
+   "secenekler": [
+    "20%",
+    "30%",
+    "40%",
+    "62.5%"
+   ],
+   "aciklama": "The sure option is £20 = £50 × the white share; the white share is 40%."
+  },
+  {
+   "soru": "If a participant chooses the sure option despite the label in the right-hand box, which region is expected to be more active in brain imaging?",
+   "secenekler": [
+    "The anterior cingulate",
+    "The amygdala (the emotion center)",
+    "The visual cortex",
+    "The cerebellum"
+   ],
+   "aciklama": "The anterior cingulate, associated with conflict and self-control, was more active when System 1’s inclination was resisted."
+  }
+ ]
+}

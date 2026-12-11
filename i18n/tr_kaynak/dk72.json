@@ -1,0 +1,589 @@
+{
+ "id": "dk72",
+ "kitap": "kahneman",
+ "bolum": "Kısım 4 — Seçimler",
+ "baslik": "Risk Politikaları (Risk Policies)",
+ "alt": "Dar çerçevenin bedeli ve “biraz kazanırsın, biraz kaybedersin” mantrası",
+ "ozet": "Kararları tek tek ve ayrı ayrı vermek (dar çerçeve), bir arada değerlendirmeye (geniş çerçeve) göre bizi sistematik olarak daha kötü seçimlere götürür. Kahneman, Samuelson'ın yazı-tura bahsiyle kayıptan kaçınmanın birleştirilmiş kumarlarda nasıl eridiğini gösterir; yatırımcılara portföyü seyrek kontrol etmeyi, karar vericilere de her seferinde yeniden tercih kurmak yerine bir risk politikası benimsemeyi önerir.",
+ "dersler": [
+  {
+   "baslik": "Eşzamanlı iki karar: kesin kazanç ve kesin kayıp",
+   "metin": "Okuyucudan iki kararı birlikte inceleyip seçim yapması istenir. Karar (i): A) kesin 240 dolar kazanç ya da B) %25 şansla 1.000 dolar kazanç, %75 şansla hiçbir şey. Karar (ii): C) kesin 750 dolar kayıp ya da D) %75 şansla 1.000 dolar kayıp, %25 şansla hiç kayıp yok. “Kesin kazanç” çekici, “kesin kayıp” itici gelir; bu duygusal değerlendirme Sistem 1'in otomatik tepkisidir ve beklenen değerlerin (B için +250 $, D için −750 $) zahmetli ve isteğe bağlı hesabından önce gelir. Orta ve yüksek olasılıklarda olduğu gibi insanlar kazanç alanında riskten kaçınır, kayıp alanında risk arar. Kahneman ve Tversky'nin özgün deneyinde katılımcıların %73'ü A ve D'yi seçti; B ve C bileşimini seçenler yalnızca %3'tü.",
+   "noktalar": [
+    "A: kesin +240 $ / B: %25 ile +1.000 $ (beklenen +250 $)",
+    "C: kesin −750 $ / D: %75 ile −1.000 $ (beklenen −750 $)",
+    "Kazançta riskten kaçınma, kayıpta risk arama",
+    "%73 A+D seçti, yalnızca %3 B+C"
+   ]
+  },
+  {
+   "baslik": "Baskın seçenek (dominance): AD ile BC",
+   "metin": "İki problemi birlikte okuduysanız bile yapmadığınız bir şey vardır: dört bileşimin (A-C, A-D, B-C, B-D) sonuçlarını hesaplayıp en iyisini seçmek. Her iki tercih de ayrı ayrı sezgisel olarak ikna edicidir ve birleştirmek kâğıt kalem isteyen zahmetli bir iştir. Şimdi bileşik seçeneklere bakın: AD = %25 şansla 240 dolar kazanmak, %75 şansla 760 dolar kaybetmek; BC = %25 şansla 250 dolar kazanmak, %75 şansla 750 dolar kaybetmek. Bu seçim kolaydır: BC, AD'ye açıkça baskındır (dominates), yani her durumda daha iyidir. Baskın olan BC, ilk iki problemde reddedilen iki seçeneğin birleşimidir ve özgün çalışmada yalnızca %3'ün tercihiydi; aşağıda kalan AD ise %73'ün seçtiği bileşimdi. Yani sezgisel olarak doğru gelen iki ayrı tercih, birlikte bakıldığında açıkça kötü bir pakete dönüşür.",
+   "noktalar": [
+    "Dört bileşimi kimse hesaplamaz: zahmetli ve gereksiz görünür",
+    "AD: %25 +240 $, %75 −760 $",
+    "BC: %25 +250 $, %75 −750 $ → BC her durumda daha iyi",
+    "Çoğunluğun ayrı ayrı tercihleri, aşağıda kalan bileşime götürdü"
+   ]
+  },
+  {
+   "baslik": "Dar çerçeve ve geniş çerçeve (narrow / broad framing)",
+   "metin": "Bu örnek insan tercihlerinin mantıksal tutarlılığının umutsuz bir serap olduğunu gösterir: kazanç ve kayıplarla kurulan her basit seçim, sayısız biçimde tutarsız tercihler doğuracak alt seçimlere ayrıştırılabilir. Ayrıca kazançta riskten kaçınıp kayıpta risk aramak pahalıdır: bir yandan kesin kazanç için prim ödersiniz, öte yandan kesin kayıptan kaçmak için beklenen değerden prim ödersiniz; iki ödeme de aynı cepten çıkar. Kahneman iki yorum yolunu adlandırır: dar çerçeve (iki basit kararı ayrı ayrı ele almak) ve geniş çerçeve (dört seçenekli tek kapsamlı karar). Birlikte düşünülecek birden çok karar varsa geniş çerçeve her zaman üstündür ya da en azından kötü değildir. Beş ikili karar aynı anda verilecekse geniş çerçeve 32 seçenekli tek bir seçimdir; dar çerçevenin ürettiği sıra bu 32'den biridir ve en iyisi olması pek olası değildir. Rasyonel bir ajan geniş çerçeve kullanır, ama insanlar doğası gereği dar çerçevecidir; WYSIATI'ye yatkınlık ve zihinsel çabadan kaçınma yüzünden problemleri, birlikte düşünmemiz söylense bile, ortaya çıktıkça çözeriz.",
+   "noktalar": [
+    "Tutarlılık idealine sınırlı zihnimiz ulaşamaz",
+    "İki ayrı prim aynı cepten çıkar",
+    "Dar çerçeve: kararları tek tek; geniş çerçeve: hepsi birden",
+    "5 ikili karar = 32 seçenekli tek seçim",
+    "İnsanlar doğası gereği dar çerçevecidir"
+   ]
+  },
+  {
+   "baslik": "Samuelson'ın problemi: bir bahis değil, yüz bahis",
+   "metin": "Büyük iktisatçı Paul Samuelson bir arkadaşına yazı-turada 100 dolar kaybedip 200 dolar kazanabileceği bir bahis önerdi. Arkadaşı, “100 dolarlık kaybı 200 dolarlık kazançtan daha çok hissederim, oynamam; ama 100 kez oynamama izin verirsen varım” dedi. Karar kuramcısı değilseniz büyük ihtimalle siz de, çok avantajlı ama riskli bir kumarı defalarca oynamanın öznel riski azalttığını düşünürsünüz. Samuelson bu cevabı inceledi ve çok özel koşullar altında tek bahsi reddeden bir fayda maksimize edicinin çoklu teklifi de reddetmesi gerektiğini kanıtladı. Matthew Rabin ve Richard Thaler ise yüz bahislik paketin beklenen getirisinin 5.000 dolar olduğunu, herhangi bir para kaybetme ihtimalinin yalnızca 1/2.300, 1.000 dolardan fazla kaybetme ihtimalinin ise 1/62.000 olduğunu hatırlattı. Onlara göre fayda kuramı böyle saçma bir tercihle herhangi bir koşulda uyuşabiliyorsa, rasyonel seçim modeli olarak bir yerde hata vardır; Samuelson'ın bu paketi reddetmenin rasyonel olabileceğini düşünmeye razı olması bile rasyonel modelin zihinler üzerindeki gücünü gösterir.",
+   "noktalar": [
+    "Bahis: yazı-turada −100 $ / +200 $",
+    "Arkadaş: tek bahse hayır, 100 bahse evet",
+    "100 bahsin beklenen getirisi 5.000 $",
+    "Para kaybetme ihtimali 1/2.300; 1.000 $'dan fazla kaybetme 1/62.000"
+   ]
+  },
+  {
+   "baslik": "Sam'in tablosu: kayıplar iki katı tartılınca",
+   "metin": "Samuelson'ın arkadaşına Sam diyelim ve basit bir değer fonksiyonu varsayalım: Sam kayıptan kaçındığı için bahsi yeniden yazarken her kaybı 2 ile çarpar, sonra beklenen değeri hesaplar. Tek atışta bahsin beklenen değeri 50 dolardır, ama kayıplar ikiye katlanınca (50% −200, 50% +200) değeri sıfırdır; Sam için tek atış hiçbir şey ifade etmez. İki atışta kaybetme şansı %25'e iner: uç sonuçlar (−200 ve +400) eşit olasılıklıdır ve kayıp iki kat tartıldığında birbirini götürür, ama ortadaki sonuç (bir kayıp, bir kazanç) pozitiftir. Ayrı ayrı sıfır değerli iki bahis, birleştirildiğinde Sam için 50 dolar eder; bu, dar çerçevenin bedeli ve kumarları toplamanın büyüsüdür. Üç atışta tek başına değersiz olan üçüncü atış pakete 62,50 dolar ekler (kayıp iki katıyla değer 112,5). Beş bahiste beklenen değer 250 dolar, herhangi bir şey kaybetme olasılığı %18,75 ve Sam'in nakit karşılığı 203,125 dolar olur. Önemli olan şu: Sam'in kayıptan kaçınması hiç değişmez; ama birleştirme kaybetme olasılığını hızla düşürür ve kayıptan kaçınmanın tercih üzerindeki etkisi azalır.",
+   "noktalar": [
+    "Tek atış: beklenen 50, kayıp ×2 ile değer 0",
+    "İki atış: beklenen 100, kayıp ×2 ile 50",
+    "Üç atış: beklenen 150, kayıp ×2 ile 112,5 (+62,50)",
+    "Beş atış: beklenen 250 $, kayıp olasılığı %18,75, nakit karşılık 203,125 $",
+    "Kayıptan kaçınma aynı kalır, etkisi birleştirmeyle erir"
+   ]
+  },
+  {
+   "baslik": "Ölüm döşeğinde misin? Mantra ve üç şartı",
+   "metin": "Kahneman, tek seferlik avantajlı bir kumarı reddeden Sam'e ve onunla aynı duyguyu paylaşan okura bir vaaz hazırlar: Her kumarı kaybetmekten hoşlanmamanı anlıyorum, ama bu sana çok para kaybettiriyor. Ölüm döşeğinde misin; bu, değerlendireceğin son küçük avantajlı kumar mı? Aynı bahis bir daha gelmeyebilir, ama servetine göre küçük tutarlı pek çok cazip kumar fırsatı çıkacak. Bunların her birini küçük kumarlardan oluşan bir paketin parçası gibi görür ve “biraz kazanırsın, biraz kaybedersin” (you win a few, you lose a few) mantrasını tekrarlarsan kendine büyük bir finansal iyilik yaparsın. Mantranın asıl amacı kaybettiğinde duygusal tepkini kontrol etmektir. Üç şartı vardır: kumarlar gerçekten birbirinden bağımsız olmalı (aynı sektördeki birden çok yatırım birlikte batabilir); olası kayıp toplam servetin için endişe yaratmamalı (kaybı ekonomik geleceğin için kötü haber sayacaksan dikkat); ve her bahiste kazanma olasılığının çok küçük olduğu uzak ihtimallere (long shots) uygulanmamalı.",
+   "noktalar": [
+    "Mantra: biraz kazanırsın, biraz kaybedersin",
+    "Amaç: kayıp anındaki duygusal tepkiyi kontrol etmek",
+    "Şart 1: bahisler gerçekten bağımsız olmalı (aynı sektör değil)",
+    "Şart 2: kayıp toplam serveti dert edecek boyutta olmamalı",
+    "Şart 3: uzak ihtimallere (long shots) uygulanmaz"
+   ]
+  },
+  {
+   "baslik": "Bir tüccar gibi düşün (think like a trader)",
+   "metin": "Bu tavsiyeye uymak imkânsız değildir: finans piyasalarındaki deneyimli tüccarlar her gün buna göre yaşar ve geniş çerçeveyle kendilerini kayıpların acısından korurlar. Deneklerin belirli bir bağlamda “tüccar gibi düşünmeleri” sağlanınca kayıptan kaçınmalarından neredeyse tamamen kurtulabildikleri biliniyor; tıpkı deneyimli beyzbol kartı takasçılarının bağış etkisine acemilerden daha az kapılması gibi. Bir deneyde öğrenciler kaybedebilecekleri kumarları kabul ya da ret etti. Dar çerçeve koşulunda “her kararı tek kararınmış gibi ver” ve duygularını kabul et dendi. Geniş çerçeve talimatında “kendini bir tüccar olarak düşün”, “bunu sürekli yapıyorsun” ve “bunu toplamı bir ‘portföy’ oluşturacak pek çok parasal karardan biri olarak gör” ifadeleri vardı. Kazanç ve kayıplara duygusal tepki, yalan makinelerinde de kullanılan deri iletkenliği değişimleri gibi fizyolojik ölçümlerle ölçüldü. Beklendiği gibi geniş çerçeve kayıplara duygusal tepkiyi köreltti ve risk alma isteğini artırdı.",
+   "noktalar": [
+    "Deneyimli tüccarlar geniş çerçeveyle kayıp acısından korunur",
+    "Dar talimat: her kararı tek kararmış gibi ver",
+    "Geniş talimat: tüccar ol, bunu sürekli yapıyorsun, portföy düşün",
+    "Deri iletkenliği ölçümü: geniş çerçeve kayıp tepkisini köreltti",
+    "Sonuç: daha fazla risk alma isteği"
+   ]
+  },
+  {
+   "baslik": "Portföyünüzü daha seyrek kontrol edin",
+   "metin": "Kayıptan kaçınma ile dar çerçevenin birleşimi pahalı bir lanettir. Bireysel yatırımcılar yatırımlarının ne durumda olduğunu daha seyrek kontrol ederek bu laneti atlatabilir; hem geniş çerçevenin duygusal faydasını alır hem de zaman ve ıstıraptan kurtulurlar. Günlük dalgalanmaları yakından izlemek kaybettiren bir iştir, çünkü sık gelen küçük kayıpların acısı, aynı sıklıkta gelen küçük kazançların zevkini aşar. Kahneman'a göre çeyrekte bir kontrol yeterlidir, bireysel yatırımcı için fazlası bile olabilir. Kısa vadeli sonuçlardan bilinçli olarak uzak durmak hem duygusal yaşam kalitesini hem de kararların ve sonuçların kalitesini artırır; kötü habere tipik kısa vadeli tepki kayıptan kaçınmanın artmasıdır. Toplu geri bildirim alan yatırımcılar kötü haberi çok daha seyrek alır, daha az riskten kaçınır ve daha zengin olmaya yatkındır. Her hissenin her gün (ya da her hafta, her ay) ne yaptığını bilmezseniz portföyü gereksiz yere çevirmeye (churning) daha az eğilimli olursunuz; birkaç dönem pozisyon değiştirmeme taahhüdü (yatırımı “kilitlemek”) de finansal performansı iyileştirir.",
+   "noktalar": [
+    "Küçük kayıpların acısı eşit sıklıktaki küçük kazançların zevkini aşar",
+    "Çeyrekte bir kontrol yeterli, belki fazlası",
+    "Kötü habere kısa vadeli tepki: daha çok kayıptan kaçınma",
+    "Toplu geri bildirim alanlar daha az riskten kaçınır, daha zengin olur",
+    "Pozisyonu birkaç dönem kilitlemek performansı artırır"
+   ]
+  },
+  {
+   "baslik": "Risk politikası: her seferinde yeniden tercih kurmayın",
+   "metin": "Dar çerçeveye yatkın karar vericiler her riskli seçimde yeni bir tercih kurar. İlgili bir problem çıktığında rutin olarak uyguladıkları bir risk politikası olsa daha iyi ederler. Tanıdık örnekler: “sigorta alırken her zaman mümkün olan en yüksek muafiyeti seç” ve “asla uzatılmış garanti satın alma.” Risk politikası bir geniş çerçevedir. Sigorta örneklerinde ara sıra muafiyetin tamamını kaybetmeyi ya da sigortasız bir ürünün bozulmasını beklersiniz. Asıl mesele, sizi bu kayba açık bırakan politikanın uzun vadede neredeyse kesinlikle kârlı olacağını düşünerek ara sıra yaşanan kaybın acısını azaltabilmek ya da yok edebilmektir. Kahneman, kararları toplayan bir risk politikasını planlama problemlerindeki dış bakışa (outside view) benzetir: dış bakış odağı mevcut durumun ayrıntılarından benzer durumların sonuç istatistiklerine kaydırır; risk politikası da belirli bir riskli seçimi benzer seçimler kümesinin içine yerleştirir.",
+   "noktalar": [
+    "Risk politikası = rutin uygulanan bir geniş çerçeve",
+    "Örnek: her zaman en yüksek muafiyet",
+    "Örnek: asla uzatılmış garanti",
+    "Ara sıra kayıp beklenir; politika uzun vadede kârlıdır",
+    "Dış bakış planlar için, risk politikası riskli seçimler için geniş çerçeve"
+   ]
+  },
+  {
+   "baslik": "İki yanlılık birbirini dengeler: iyimserlik ve kayıptan kaçınma",
+   "metin": "Dış bakış ve risk politikası iki farklı yanlılığa karşı çaredir: planlama yanılgısının abartılı iyimserliği ve kayıptan kaçınmanın yol açtığı abartılı temkin. Bu iki yanlılık birbirine zıt yönde çalışır. Abartılı iyimserlik bireyleri ve kurumları kayıptan kaçınmanın felç edici etkisinden korur; kayıptan kaçınma da onları aşırı güvenli iyimserliğin çılgınlıklarından korur. Sonuç karar verici için oldukça rahattır: iyimserler kararlarının gerçekte olduğundan daha ihtiyatlı olduğuna inanır, kayıptan kaçınanlar da aksi hâlde kabul edebilecekleri sınırdaki teklifleri doğru biçimde reddeder. Elbette yanlılıkların her durumda birbirini götüreceğinin garantisi yoktur. Kahneman'a göre hem aşırı iyimserliği hem aşırı kayıptan kaçınmayı ortadan kaldırabilen bir kurum bunu yapmalıdır; hedef dış bakışla risk politikasının birleşimi olmalıdır.",
+   "noktalar": [
+    "Dış bakış → planlama yanılgısına (aşırı iyimserlik) çare",
+    "Risk politikası → kayıptan kaçınmaya (aşırı temkin) çare",
+    "İki yanlılık zıt yönde çalışıp kısmen dengelenir",
+    "Dengelenme garanti değil: ikisini de gidermek hedef"
+   ]
+  },
+  {
+   "baslik": "Thaler, 25 bölüm müdürü ve CEO",
+   "metin": "Richard Thaler, büyük bir şirketin 25 bölümünün üst yöneticileriyle karar verme üzerine bir tartışma yaptığını anlatır. Onlardan, eşit olasılıkla yönettikleri sermayenin büyük bir kısmını kaybedebilecekleri ya da bunun iki katını kazanabilecekleri riskli bir seçeneği düşünmelerini istedi. Yöneticilerin hiçbiri böyle tehlikeli bir kumara girmek istemedi. Thaler sonra toplantıda bulunan CEO'ya döndü ve fikrini sordu. CEO tereddüt etmeden, “Hepsinin risklerini kabul etmesini isterim” dedi. O konuşma bağlamında CEO'nun 25 bahsin hepsini kapsayan geniş bir çerçeve benimsemesi doğaldı; 100 yazı-tura karşısındaki Sam gibi, toplam riski azaltmak için istatistiksel birleştirmeye güvenebilirdi. Kitaptaki konuşma cümlesi bunu özetler: yöneticilerin her biri kendi alanında kayıptan kaçınıyor; bu doğal, ama sonuçta kurum yeterince risk almıyor.",
+   "noktalar": [
+    "Teklif: eşit olasılıkla büyük kayıp ya da iki katı kazanç",
+    "25 yöneticinin hiçbiri kabul etmedi",
+    "CEO: hepsinin riski kabul etmesini isterim",
+    "CEO geniş çerçeveden bakıyor: 25 bahis birlikte",
+    "Bireysel kayıptan kaçınma → kurumun az risk alması"
+   ]
+  }
+ ],
+ "puf": [
+  "Aynı dönemde birden çok riskli karar veriyorsanız (ör. birkaç yatırım, birkaç teklif), bunları tek bir tabloya koyup bileşik sonuçlarına bakın.",
+  "Küçük ve avantajlı bir riski reddetmek üzereyken kendinize sorun: “Ölüm döşeğinde miyim; bu son fırsat mı?”",
+  "Kayıp yaşadığınızda “biraz kazanırsın, biraz kaybedersin” mantrasını hatırlayın; amaç duygusal tepkiyi yönetmek.",
+  "Mantrayı yalnızca bağımsız bahislerde kullanın; aynı sektörde birden çok pozisyon, birlikte batabilecek tek bir bahistir.",
+  "Kayıp ekonomik geleceğiniz için ciddi kötü haber sayılacaksa mantra işlemez; servete göre küçük bahislerde kullanın.",
+  "Kazanma olasılığı her seferinde çok küçük olan uzak ihtimallerde (piyango, aşırı OTM opsiyon serileri) “toplayınca kazanırım” mantığına güvenmeyin.",
+  "Portföyünüzü günlük değil, çeyrekte bir değerlendirin; fiyat ekranını sık açmak kayıptan kaçınmayı besler.",
+  "Pozisyonlarınız için önceden “şu süre boyunca değiştirmeyeceğim” diye bir kilit taahhüdü koyun; gereksiz işlem (churning) azalır.",
+  "Kendinize yazılı bir risk politikası belirleyin: ör. “sigortada en yüksek muafiyet”, “uzatılmış garanti yok”.",
+  "Politikanın sizi açık bıraktığı tek tek kayıplarda, politikanın uzun vadeli kârlılığını hatırlayarak acıyı azaltın.",
+  "Planlarda dış bakış (benzer projelerin istatistikleri), riskli seçimlerde risk politikası kullanın; hedef ikisinin birleşimi.",
+  "Ekip yöneticisiyseniz, her bölümün kendi alanında aşırı temkinli davranmasının kurum düzeyinde az risk almaya dönüşebileceğini unutmayın.",
+  "Tek bir karar verirken “ben bunu sürekli yapıyorum, bu bir portföyün parçası” diye düşünmek kayba duygusal tepkiyi köreltir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir portföy yöneticisi sabah açılıştan kapanışa kadar her pozisyonun anlık kâr-zararını izliyor; kırmızı rakam gördüğü her gün pozisyonları küçültüyor.",
+   "soru": "Kitaba göre bu yöneticiye en uygun öneri hangisidir?",
+   "secenekler": [
+    "Daha sık kontrol edip zarardaki pozisyonları daha erken kesmesi",
+    "Kontrol sıklığını azaltıp pozisyonu birkaç dönem kilitlemesi",
+    "Her pozisyon için ayrı ve ayrıntılı bir duygusal hesap tutması",
+    "Sadece zarardaki pozisyonları izleyip kârdakileri tamamen unutması"
+   ],
+   "aciklama": "Sık izleme, küçük kayıpların acısının küçük kazançların zevkini aşması yüzünden kayıptan kaçınmayı artırır. Toplu geri bildirim ve pozisyonu kilitleme taahhüdü performansı iyileştirir."
+  },
+  {
+   "durum": "Bir girişim sermayesi fonunda çalışıyorsunuz. Her biri servetinize göre küçük, birbirinden bağımsız ve beklenen değeri pozitif 20 girişim fırsatı önünüzde. Her birini tek tek değerlendirirken kaybetme ihtimali gözünüzü korkutuyor.",
+   "soru": "Kahneman'ın önerisine göre nasıl bakmalısınız?",
+   "secenekler": [
+    "Her fırsatı tek karar gibi ele alıp yalnızca kesin görünenleri seçmek",
+    "En riskli fırsatı reddedip geri kalanları tek tek ayrı ayrı tartmak",
+    "Hepsini bir paket olarak görüp “biraz kazanırım, biraz kaybederim” demek",
+    "Kaybetme ihtimali taşıyan bütün fırsatları daha baştan listeden elemek"
+   ],
+   "aciklama": "Bağımsız, küçük ve avantajlı kumarlar paket olarak görüldüğünde kaybetme olasılığı hızla düşer; mantra kayıp anındaki duyguyu yönetmeye yarar."
+  },
+  {
+   "durum": "Bir yatırımcı, mantraya güvenerek birbirine benzeyen beş banka hissesine birer küçük pozisyon açıyor ve “nasılsa biraz kazanırım biraz kaybederim” diyor.",
+   "soru": "Kitaba göre bu akıl yürütmedeki sorun nedir?",
+   "secenekler": [
+    "Pozisyonlar bağımsız değil; aynı sektör birlikte kötüye gidebilir",
+    "Beş pozisyon, mantranın sağlıklı işlemesi için fazla sayıda kalır",
+    "Mantra yalnızca kayıp alanındaki kumarlarda geçerli olan bir kuraldır",
+    "Banka hisseleri uzak ihtimal sayıldığı için mantra hiç işlemez"
+   ],
+   "aciklama": "Mantranın ilk şartı bahislerin gerçekten bağımsız olmasıdır; aynı sektördeki çoklu yatırımlar birlikte batabilir."
+  },
+  {
+   "durum": "Yeni bir buzdolabı alıyorsunuz. Kasada satış görevlisi üç yıllık uzatılmış garanti öneriyor ve “bozulursa çok pişman olursunuz” diyor.",
+   "soru": "Risk politikası yaklaşımına göre en tutarlı tavır hangisidir?",
+   "secenekler": [
+    "Ürün pahalıysa garantiyi alıp ucuzsa garantiyi reddetmek",
+    "O anki pişmanlık hissine ve sezgiye göre karar vermek",
+    "Satıcının anlattığı arıza hikâyesinin ne kadar canlı olduğuna bakmak",
+    "Önceden koyduğu “uzatılmış garanti almam” kuralını uygulamak"
+   ],
+   "aciklama": "Risk politikası, her seferinde yeni tercih kurmak yerine rutin uygulanan bir geniş çerçevedir; ara sıra bir ürün bozulsa da politika uzun vadede kârlıdır."
+  },
+  {
+   "durum": "Holding CEO'su, 12 iştirakin her birinin genel müdürünün beklenen değeri pozitif ama riskli projeleri sistematik biçimde reddettiğini fark ediyor.",
+   "soru": "Kitaba göre durumun en isabetli yorumu hangisidir?",
+   "secenekler": [
+    "Genel müdürler aşırı iyimser; projelerin getirisini abartıyorlar",
+    "Her müdür kendi alanında kayıptan kaçınıyor; kurum az risk alıyor",
+    "Projelerin beklenen değeri aslında negatif olmalı, hesap hatalı",
+    "Kurum zaten çok fazla risk aldığı için müdürler tamamen haklı"
+   ],
+   "aciklama": "Thaler'in 25 bölüm müdürü örneğindeki gibi: her yönetici kendi alanında kayıptan kaçınır; geniş çerçeveden bakan CEO ise risklerin hepsinin alınmasını ister."
+  },
+  {
+   "durum": "Bir arkadaşınız yazı-turada tek seferlik “kaybedersen 100, kazanırsan 200 lira” bahsini reddediyor ama “bunu 100 kez oynarsak varım” diyor.",
+   "soru": "Rabin ve Thaler'in hesabına göre 100 bahislik paket hakkında doğru olan hangisidir?",
+   "secenekler": [
+    "Beklenen getirisi 500, kaybetme ihtimali ise yaklaşık %10'dur",
+    "Beklenen getirisi 5.000, kaybetme ihtimali yaklaşık 1/2.300'dür",
+    "Beklenen getirisi 20.000, kaybetme ihtimali ise yaklaşık 1/62'dir",
+    "Beklenen getirisi sıfırdır, ama varyansı çok düşük kalmaktadır"
+   ],
+   "aciklama": "Kitaptaki rakamlar dolar cinsinden: beklenen getiri 5.000 $, herhangi bir para kaybetme ihtimali 1/2.300, 1.000 $'dan fazla kaybetme 1/62.000."
+  },
+  {
+   "durum": "Bir ekip arkadaşınız ilk büyük işlem zararını yaşadıktan sonra her yeni işlemi “bu da kaybettirirse?” diye tek başına tartıyor ve hiç pozisyon açamıyor.",
+   "soru": "Kitaptaki konuşma cümlelerinden hangisi ona söylenebilir?",
+   "secenekler": [
+    "“Her kararı tek kararınmış gibi ver ve duygularını kabul et.”",
+    "“Zararı kapatmadan yeni pozisyon açma, önce hesabı kapat.”",
+    "“Bir tüccar gibi düşün! Biraz kazanırsın, biraz kaybedersin.”",
+    "“Kayıpları iki kat tartmak tamamen rasyonel bir davranıştır.”"
+   ],
+   "aciklama": "“Tell her to think like a trader! You win a few, you lose a few.” Geniş çerçeve kayıplara duygusal tepkiyi köreltir ve risk alma isteğini artırır."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Karar (i)'de B seçeneğinin (25% şansla 1.000 $) beklenen değeri nedir?",
+   "secenekler": [
+    "240 $",
+    "250 $",
+    "750 $",
+    "1.000 $ (kesin)"
+   ],
+   "aciklama": "0,25 × 1.000 = 250 $; kesin seçenek A ise 240 $."
+  },
+  {
+   "soru": "Özgün deneyde katılımcıların yüzde kaçı A ve D bileşimini seçti?",
+   "secenekler": [
+    "%3",
+    "%27",
+    "%50,5",
+    "%73"
+   ],
+   "aciklama": "%73 A ve D'yi, yalnızca %3 B ve C'yi seçti."
+  },
+  {
+   "soru": "AD bileşik seçeneği nasıl tanımlanır?",
+   "secenekler": [
+    "%25 şansla 240 $ kazanç, %75 şansla 760 $ kayıp",
+    "%25 şansla 250 $ kazanç, %75 şansla 750 $ kayıp",
+    "%75 şansla 240 $ kazanç, %25 şansla 760 $ kayıp",
+    "%50 şansla 240 $ kazanç, %50 şansla 1.000 $ kayıp"
+   ],
+   "aciklama": "A (kesin +240) ile D'nin (%75 −1.000) birleşimi: %25 ihtimalle +240, %75 ihtimalle −760."
+  },
+  {
+   "soru": "“BC, AD'ye baskındır” ifadesi ne anlama gelir?",
+   "secenekler": [
+    "BC'nin beklenen değerinin tam olarak sıfır olması",
+    "BC'nin riskinin AD'ninkinden daha yüksek olması",
+    "BC'nin her olası durumda daha iyi sonuç vermesi",
+    "BC'yi seçenlerin deneyde çoğunlukta olması"
+   ],
+   "aciklama": "Baskınlık (dominance), bir seçeneğin diğerinden kesin biçimde üstün olmasıdır: BC'de kazanç 10 $ fazla, kayıp 10 $ azdır."
+  },
+  {
+   "soru": "Kahneman'a göre kazançta riskten kaçınıp kayıpta risk aramak neden pahalıdır?",
+   "secenekler": [
+    "Çünkü iki tutum da beklenen değeri artırır",
+    "Çünkü vergi avantajını ortadan kaldırır",
+    "Çünkü kayıp alanında prim ödemeyi engeller",
+    "Çünkü iki ayrı prim aynı cepten çıkar"
+   ],
+   "aciklama": "Kesin kazanç için de, kesin kayıptan kaçmak için de beklenen değerden prim ödersiniz; iki problem birlikte geldiğinde bu tutumlar optimal olmaz."
+  },
+  {
+   "soru": "Aynı anda verilecek 5 ikili karar geniş çerçevede kaç seçenekli tek bir seçim olur?",
+   "secenekler": [
+    "10",
+    "25",
+    "32",
+    "128"
+   ],
+   "aciklama": "2⁵ = 32; dar çerçevenin ürettiği sıra bu 32 seçenekten yalnızca biridir."
+  },
+  {
+   "soru": "Kitaba göre insanlar neden dar çerçeveye yatkındır?",
+   "secenekler": [
+    "WYSIATI'ye yatkınlık ve zihinsel çabadan kaçınma yüzünden",
+    "Geniş çerçevenin her zaman daha kötü sonuç vermesi yüzünden",
+    "Ekonomi eğitimi alanların dar çerçeve öğrenmesi yüzünden",
+    "Kararların genellikle tek başına gelmesi yüzünden"
+   ],
+   "aciklama": "Gördüğün her şeydir (WYSIATI) eğilimi ve zihinsel çaba isteksizliği yüzünden problemleri ortaya çıktıkça çözeriz."
+  },
+  {
+   "soru": "Samuelson'ın arkadaşına önerdiği bahis neydi?",
+   "secenekler": [
+    "Yazı-turada 200 $ kaybetme ya da 100 $ kazanma",
+    "Yazı-turada 100 $ kaybetme ya da 200 $ kazanma",
+    "Zar atışında 100 $ kaybetme ya da 300 $ kazanma",
+    "Rulette 50 $ kaybetme ya da 500 $ kazanma fırsatı"
+   ],
+   "aciklama": "Yazı-turada −100 $ / +200 $; arkadaş tek bahsi reddetti ama 100 bahse razı oldu."
+  },
+  {
+   "soru": "Rabin ve Thaler'e göre 100 bahislik paketin 1.000 dolardan fazla kaybettirme ihtimali nedir?",
+   "secenekler": [
+    "1/2.300",
+    "1/6.200",
+    "1/230.000",
+    "1/62.000"
+   ],
+   "aciklama": "Herhangi bir para kaybetme ihtimali 1/2.300, 1.000 $'dan fazla kaybetme ihtimali 1/62.000."
+  },
+  {
+   "soru": "Sam kayıpları 2 ile çarptığında tek atışlık bahsin değeri kaç olur?",
+   "secenekler": [
+    "0",
+    "25",
+    "50",
+    "−50"
+   ],
+   "aciklama": "%50 × (−200) + %50 × 200 = 0; bahsin gerçek beklenen değeri ise 50."
+  },
+  {
+   "soru": "İki atışta Sam için (kayıplar iki katı) paketin değeri ne olur?",
+   "secenekler": [
+    "0 $",
+    "25 $",
+    "50 $",
+    "100 $"
+   ],
+   "aciklama": "%25 × (−400) + %50 × 100 + %25 × 400 = 50 $; ayrı ayrı değersiz iki bahis birlikte 50 $ eder."
+  },
+  {
+   "soru": "Üçüncü atış, tek başına değersiz olduğu hâlde pakete ne kadar değer ekler?",
+   "secenekler": [
+    "12,50 $",
+    "50,00 $",
+    "62,50 $",
+    "112,50 $"
+   ],
+   "aciklama": "Değer iki atışta 50'den üç atışta 112,5'e çıkar: +62,50 $."
+  },
+  {
+   "soru": "Beş bahiste Sam'in herhangi bir şey kaybetme olasılığı kitaba göre nedir?",
+   "secenekler": [
+    "%6,25",
+    "%12,5",
+    "%18,75",
+    "%31,25"
+   ],
+   "aciklama": "Beş bahiste beklenen değer 250 $, kaybetme olasılığı %18,75, nakit karşılık 203,125 $."
+  },
+  {
+   "soru": "Kahneman'a göre “biraz kazanırsın, biraz kaybedersin” mantrasının asıl amacı nedir?",
+   "secenekler": [
+    "Bahsin beklenen değerini doğrudan artırmak",
+    "Kaybedince duygusal tepkiyi kontrol etmek",
+    "Uzak ihtimalleri daha cazip ve erişilebilir kılmak",
+    "Kayıpları vergi açısından avantajlı değerlendirmek"
+   ],
+   "aciklama": "Mantranın ana işlevi kayıp anındaki duygusal tepkiyi kontrol etmektir."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi mantranın kitaptaki üç şartından biri DEĞİLDİR?",
+   "secenekler": [
+    "Bahisler gerçekten birbirinden bağımsız olmalı",
+    "Olası kayıp toplam servet için endişe yaratmamalı",
+    "Bahislerin her biri aynı sektörden seçilmeli",
+    "Kazanma olasılığı çok küçük bahislere uygulanmamalı"
+   ],
+   "aciklama": "Tersine, aynı sektördeki yatırımlar birlikte batabileceği için bağımsız sayılmaz."
+  },
+  {
+   "soru": "“Tüccar gibi düşün” deneyinde duygusal tepki nasıl ölçüldü?",
+   "secenekler": [
+    "Ayrıntılı bir anketle öz bildirim alınarak",
+    "Göz hareketleri ve göz bebeği izlenerek",
+    "Beyin taramasıyla amigdala etkinliği ölçülerek",
+    "Deri iletkenliği gibi fizyolojik ölçümlerle"
+   ],
+   "aciklama": "Yalan makinelerinde de kullanılan deri iletkenliği değişimleri gibi fizyolojik ölçümler kullanıldı."
+  },
+  {
+   "soru": "Geniş çerçeve talimatı alan deneklerde ne gözlendi?",
+   "secenekler": [
+    "Kayba tepki köreldi, risk alma isteği arttı",
+    "Kayba tepki arttı, risk alma isteği azaldı",
+    "Kazanca tepki köreldi, kayba tepki değişmedi",
+    "Hiçbir fizyolojik fark gözlenmedi"
+   ],
+   "aciklama": "Geniş çerçeve kayıplara duygusal tepkiyi köreltti ve risk alma isteğini artırdı."
+  },
+  {
+   "soru": "Kahneman bireysel yatırımcıların portföyünü ne sıklıkla kontrol etmesini yeterli görüyor?",
+   "secenekler": [
+    "Her gün kapanışta",
+    "Her hafta sonu",
+    "Çeyrekte bir",
+    "Yılda bir, yalnızca aralıkta"
+   ],
+   "aciklama": "Çeyrekte bir yeterli, bireysel yatırımcı için fazlası bile olabilir."
+  },
+  {
+   "soru": "Günlük dalgalanmaları izlemek neden kaybettiren bir iştir?",
+   "secenekler": [
+    "İşlem maliyetleri her gün yeniden hesaplanıp portföyden düşüldüğü için",
+    "Küçük kayıpların acısı eşit sıklıktaki kazançların zevkini aştığı için",
+    "Günlük fiyat hareketleri uzun vadede her zaman aşağı yönlü olduğu için",
+    "Kazançlar kayıplara göre çok daha seyrek ve daha küçük geldiği için"
+   ],
+   "aciklama": "Sık gelen küçük kayıpların acısı, aynı sıklıktaki küçük kazançların zevkinden büyüktür; kötü haber kayıptan kaçınmayı artırır."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi kitapta verilen risk politikası örneklerinden biridir?",
+   "secenekler": [
+    "Her zaman en düşük muafiyetli sigortayı almak",
+    "Pahalı ürünlerde uzatılmış garanti almak",
+    "Kayıptaki hisseyi asla satmamak",
+    "Asla uzatılmış garanti satın almamak"
+   ],
+   "aciklama": "Kitaptaki örnekler: sigortada her zaman en yüksek muafiyet ve asla uzatılmış garanti almamak."
+  },
+  {
+   "soru": "Kahneman risk politikasını hangi kavrama benzetir?",
+   "secenekler": [
+    "Dış bakış (outside view)",
+    "Bağış etkisi (endowment effect)",
+    "Çapalama (anchoring)",
+    "Geri görüş yanlılığı (hindsight)"
+   ],
+   "aciklama": "Dış bakış planlar için, risk politikası riskli seçimler için bir geniş çerçevedir."
+  },
+  {
+   "soru": "Kitaba göre abartılı iyimserlik ve kayıptan kaçınma arasındaki ilişki nedir?",
+   "secenekler": [
+    "İkisi aynı yönde çalışıp birbirini güçlendirir",
+    "İkisi zıt yönde çalışır ve kısmen birbirini dengeler",
+    "Biri ortadan kalkınca diğeri de kendiliğinden kaybolur",
+    "İkisi yalnızca bireylerde görülür, kurumlarda görülmez"
+   ],
+   "aciklama": "İyimserlik kayıptan kaçınmanın felç edici etkisinden, kayıptan kaçınma da aşırı güvenin çılgınlıklarından korur; ama dengelenme garanti değildir."
+  },
+  {
+   "soru": "Thaler'in hikâyesinde CEO'nun cevabı neydi?",
+   "secenekler": [
+    "“Hiçbirinin bu riski almasını istemem.”",
+    "“Yalnızca en başarılı bölümler bunu kabul etsin.”",
+    "“Hepsinin risklerini kabul etmesini isterim.”",
+    "“Önce bir pilot bölümde deneyip görelim.”"
+   ],
+   "aciklama": "CEO 25 bahsi birlikte gören geniş çerçeveden baktığı için istatistiksel birleştirmeye güvenebiliyordu."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Karar (i) ve (ii)",
+   "arka": "A: kesin +240 $ / B: %25 +1.000 $. C: kesin −750 $ / D: %75 −1.000 $. Çoğunluk A ve D'yi seçer (%73); B+C yalnızca %3."
+  },
+  {
+   "on": "AD ve BC",
+   "arka": "AD: %25 +240 $, %75 −760 $. BC: %25 +250 $, %75 −750 $. BC baskındır; ama ayrı ayrı kararlarda çoğunluk AD'ye gider."
+  },
+  {
+   "on": "Baskınlık (dominance)",
+   "arka": "Bir seçeneğin diğerinden kesin biçimde, her durumda daha iyi olması."
+  },
+  {
+   "on": "Dar çerçeve (narrow framing)",
+   "arka": "Birlikte düşünülmesi gereken kararları tek tek ve ayrı ayrı ele almak."
+  },
+  {
+   "on": "Geniş çerçeve (broad framing)",
+   "arka": "Kararları tek bir kapsamlı seçim olarak ele almak; birden çok karar varken her zaman üstün ya da en azından eşit."
+  },
+  {
+   "on": "5 ikili karar",
+   "arka": "Geniş çerçevede 32 seçenekli tek seçim; dar çerçevenin sonucu bu 32'den biri ve en iyisi olması pek olası değil."
+  },
+  {
+   "on": "Samuelson'ın bahsi",
+   "arka": "Yazı-turada −100 $ / +200 $. Arkadaşı: tek bahse hayır, 100 bahse evet."
+  },
+  {
+   "on": "Rabin ve Thaler'in hesabı",
+   "arka": "100 bahis: beklenen getiri 5.000 $, para kaybetme ihtimali 1/2.300, 1.000 $'dan fazla kaybetme 1/62.000."
+  },
+  {
+   "on": "Sam: tek atış",
+   "arka": "Beklenen değer 50; kayıplar ×2 ile değer 0."
+  },
+  {
+   "on": "Sam: iki atış",
+   "arka": "Kayıp olasılığı %25; beklenen değer 100, kayıplar ×2 ile 50 $."
+  },
+  {
+   "on": "Sam: üç atış",
+   "arka": "Beklenen 150; kayıplar ×2 ile 112,5. Üçüncü atış pakete 62,50 $ ekler."
+  },
+  {
+   "on": "Sam: beş atış",
+   "arka": "Beklenen değer 250 $, kaybetme olasılığı %18,75, nakit karşılık 203,125 $."
+  },
+  {
+   "on": "Mantra",
+   "arka": "“Biraz kazanırsın, biraz kaybedersin” (you win a few, you lose a few) — kayıp anındaki duygusal tepkiyi kontrol etmek için."
+  },
+  {
+   "on": "Mantranın üç şartı",
+   "arka": "1) Bahisler gerçekten bağımsız; 2) kayıp toplam serveti dert ettirmeyecek kadar küçük; 3) uzak ihtimallere (long shots) uygulanmaz."
+  },
+  {
+   "on": "Ölüm döşeği sorusu",
+   "arka": "“Ölüm döşeğinde misin? Bu, değerlendireceğin son küçük avantajlı kumar mı?”"
+  },
+  {
+   "on": "Tüccar gibi düşün deneyi",
+   "arka": "Geniş çerçeve talimatı (tüccar ol, bunu sürekli yapıyorsun, portföy düşün) deri iletkenliğiyle ölçülen kayıp tepkisini köreltti, risk almayı artırdı."
+  },
+  {
+   "on": "Portföy kontrol sıklığı",
+   "arka": "Çeyrekte bir yeterli; sık kontrol küçük kayıpların acısıyla kayıptan kaçınmayı ve gereksiz işlemi (churning) artırır."
+  },
+  {
+   "on": "Pozisyonu kilitlemek",
+   "arka": "Birkaç dönem pozisyon değiştirmeme taahhüdü finansal performansı iyileştirir."
+  },
+  {
+   "on": "Risk politikası",
+   "arka": "İlgili her problemde rutin uygulanan geniş çerçeve. Örnek: en yüksek muafiyet; asla uzatılmış garanti."
+  },
+  {
+   "on": "Dış bakış ve risk politikası",
+   "arka": "Dış bakış aşırı iyimserliğe (planlama yanılgısı), risk politikası aşırı temkine (kayıptan kaçınma) karşı çare; hedef ikisinin birleşimi."
+  },
+  {
+   "on": "Thaler'in 25 bölüm müdürü",
+   "arka": "Hiçbiri eşit olasılıklı büyük kayıp / iki katı kazanç kumarını kabul etmedi; CEO hepsinin kabul etmesini istedi."
+  },
+  {
+   "on": "Speaking of: portföy",
+   "arka": "“Portföyümü yalnızca çeyrekte bir değerlendirmeye karar verdim. Günlük dalgalanmalar karşısında mantıklı karar veremeyecek kadar kayıptan kaçınıyorum.”"
+  },
+  {
+   "on": "Speaking of: garanti",
+   "arka": "“Asla uzatılmış garanti almıyorlar. Bu onların risk politikası.”"
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Tablodaki ikinci satırda Sam her kaybı iki katına çıkararak tek atışlık bahsi yeniden yazıyor (%50 −200; %50 +200). Bu satırın beklenen değeri kaçtır?",
+   "secenekler": [
+    "0",
+    "50",
+    "100",
+    "−50"
+   ],
+   "aciklama": "0,5 × (−200) + 0,5 × 200 = 0. Bahsin gerçek beklenen değeri 50 olduğu hâlde Sam için tek atış değersizdir."
+  },
+  {
+   "soru": "Tablodaki iki atışlık dağılımda (%25 −400; %50 +100; %25 +400) kayıplar iki kat tartılmış. Bu satırın beklenen değeri kaçtır?",
+   "secenekler": [
+    "0",
+    "25",
+    "100",
+    "50"
+   ],
+   "aciklama": "−100 + 50 + 100 = 50. Ayrı ayrı sıfır değerli iki bahis birleşince Sam için 50 eder."
+  },
+  {
+   "soru": "Tablonun son satırı (üç atış, kayıplar iki katı) için beklenen değer kaçtır?",
+   "secenekler": [
+    "75",
+    "112,5",
+    "150",
+    "56,25"
+   ],
+   "aciklama": "0,125 × (−600) + 0,375 × 0 + 0,375 × 300 + 0,125 × 600 = −75 + 112,5 + 75 = 112,5."
+  },
+  {
+   "soru": "Tablo bir bütün olarak hangi fikri gösteriyor?",
+   "secenekler": [
+    "Sam'in kayıptan kaçınması atış sayısı arttıkça azalıyor",
+    "Atış sayısı arttıkça kaybetme olasılığı da yükseliyor",
+    "Kayıp katsayısı sabitken birleştirme paketin değerini artırıyor",
+    "Kayıpları iki katına çıkarmak beklenen değeri hiç değiştirmiyor"
+   ],
+   "aciklama": "Sam'in kayıp katsayısı hep 2'dir; değişen, birleştirmenin kaybetme olasılığını düşürmesi ve paketin değerinin artmasıdır."
+  }
+ ]
+}

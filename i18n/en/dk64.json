@@ -1,0 +1,609 @@
+{
+ "id": "dk64",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Bad Events",
+ "alt": "Negativity dominance, goals, the status quo and fairness",
+ "ozet": "Explains that loss aversion is part of a broader biological and psychological tendency in which the negative overwhelms the positive. The topics of this module are the terrified-eyes experiment, taxi drivers, par and birdie in golf, negotiations, reforms, the price of snow shovels, and the distinction between losses and gains in the law.",
+ "dersler": [
+  {
+   "baslik": "A subject our grandmothers knew about",
+   "metin": "According to Kahneman, loss aversion is the most significant contribution of psychology to behavioral economics. This is a little odd, because the idea that people evaluate many outcomes as gains and losses, and that losses loom larger, surprises no one. Tversky and Kahneman used to joke that they were studying a subject their grandmothers knew a great deal about. But today we know more than our grandmothers: we can embed loss aversion in the two-systems model of the mind and in a biological and psychological view in which negativity and escape dominate positivity and approach. We can also trace its consequences in surprisingly diverse observations: when goods are lost in transport, only out-of-pocket losses are compensated; attempts at large-scale reform very often fail; professional golfers putt more accurately for par than for a birdie. Kahneman says even his clever grandmother would have been surprised by these specific predictions drawn from an idea she considered obvious.",
+   "noktalar": [
+    "Loss aversion = psychology’s most important contribution to behavioral economics",
+    "Negativity and escape dominate positivity and approach",
+    "In transport, only out-of-pocket losses are compensated",
+    "Large reforms often fail",
+    "Golfers putt more accurately for par"
+   ]
+  },
+  {
+   "baslik": "Negativity dominance: terrified eyes and priority for bad news",
+   "metin": "Figure 12 shows two pairs of eyes: on the left, the eyes of a terrified person; on the right, happy eyes narrowed by the raised cheeks of a smile. Kahneman says your heartbeat accelerates when you look at the left-hand picture, even before you can name what is eerie about it. These pictures were shown to people in a brain scanner for less than 2/100 of a second and immediately masked by “visual noise,” a random display of dark and bright squares. No observer consciously noticed seeing a picture of eyes, but the amygdala, known as the brain’s “threat center,” responded intensely to the threatening picture it did not recognize. The information is thought to have traveled via a superfast neural channel that bypasses the visual cortex, which supports conscious seeing, and feeds directly into the region that processes emotions. The same circuit causes schematic angry faces to be processed faster than happy ones: an angry face “pops out” of a happy crowd, but a single happy face does not stand out in an angry crowd. The brains of humans and other animals contain a mechanism designed to give priority to bad news. Shaving a few hundredths of a second from the time needed to detect a predator improves an animal’s odds of living long enough to reproduce. The automatic operations of System 1 reflect this evolutionary history. No comparably rapid mechanism for recognizing good news has been found. Of course, we and our animal cousins are also quickly alerted to signs of opportunities to mate or to feed, and advertisers design billboards accordingly. Still, according to Kahneman, threats are privileged above opportunities, as they should be.",
+   "noktalar": [
+    "Terrified eyes shown for less than 2/100 of a second; no conscious awareness",
+    "The amygdala responded intensely to the threatening picture",
+    "A superfast channel that bypasses the visual cortex",
+    "An angry face pops out of a happy crowd, not the reverse",
+    "Detecting a predator a few hundredths of a second earlier keeps you alive",
+    "No comparably rapid mechanism has been found for good news"
+   ]
+  },
+  {
+   "baslik": "Symbolic threats: words and opinions",
+   "metin": "The brain responds quickly even to purely symbolic threats. Emotionally loaded words quickly attract attention, and bad words (war, crime) attract attention faster than happy words (peace, love). There is no real threat, but the mere reminder of a bad event is treated in System 1 as threatening. As in the example of the word “vomit” in earlier chapters, the symbolic representation associatively evokes, in attenuated form, many of the reactions to the real thing: physiological indices of emotion, and even fractional tendencies to avoid or approach, to recoil or lean forward. Sensitivity to threats extends to the processing of opinions we strongly disagree with. Depending on your attitude to euthanasia, your brain registers the “threat” in a sentence that starts with “I think euthanasia is an acceptable/unacceptable…” in less than a quarter of a second.",
+   "noktalar": [
+    "Bad words (war, crime) attract attention faster than happy words",
+    "A reminder of a bad event is treated in System 1 as a threat",
+    "A symbolic representation evokes a weakened version of real reactions",
+    "An opinion one opposes is registered as a “threat” in less than a quarter of a second"
+   ]
+  },
+  {
+   "baslik": "Bad Is Stronger Than Good",
+   "metin": "The psychologist Paul Rozin, an expert on disgust, observed that a single cockroach completely wrecks the appeal of a bowl of cherries, but a cherry does nothing at all for a bowl of cockroaches. According to Rozin, the negative trumps the positive in many ways, and loss aversion is one of many manifestations of a broad negativity dominance. In a paper titled “Bad Is Stronger Than Good,” other researchers summarized the evidence: bad emotions, bad parents and bad feedback have more impact than good ones; bad information is processed more thoroughly; the self is more motivated to avoid bad self-definitions than to pursue good ones; bad impressions and bad stereotypes are quicker to form and more resistant to disconfirmation. The paper also cites John Gottman, the expert on marital relations: the long-term success of a relationship depends far more on avoiding the negative than on seeking the positive. According to Gottman, a stable relationship requires that good interactions outnumber bad ones by at least 5 to 1. Other asymmetries in the social domain are even more striking: a friendship built over years can be ruined by a single action.",
+   "noktalar": [
+    "Rozin: a single cockroach wrecks a bowl of cherries, not the reverse",
+    "Loss aversion = one manifestation of negativity dominance",
+    "Bad emotions, parents, feedback have more impact; bad impressions form faster and resist change",
+    "Gottman: good interactions must outnumber bad ones by at least 5 to 1",
+    "A friendship of years can be ruined by a single action"
+   ]
+  },
+  {
+   "baslik": "The boundary between good and bad: the sheltering rock",
+   "metin": "Some distinctions between good and bad are hardwired into our biology: infants come into the world ready to respond to pain as bad and to sweetness (up to a point) as good. But in many situations the boundary between good and bad is a reference point that changes over time and depends on immediate circumstances. Imagine you are out in the country on a cold night, inadequately dressed for torrential rain, soaked through; a stinging cold wind completes your misery. Then you find a large rock that gives you some shelter from the fury of the elements. The biologist Michel Cabanac would call that moment intensely pleasurable, because here, as pleasure normally does, it indicates the direction of a biologically significant improvement. This pleasant relief will not last long, of course; soon you will be shivering behind the rock again, driven by your renewed suffering to seek better shelter.",
+   "noktalar": [
+    "Pain = bad, sweet = good: biologically hardwired",
+    "Often the good/bad boundary is a changing reference point",
+    "A rock for shelter in the rain: intense pleasure",
+    "Cabanac: pleasure indicates the direction of biological improvement",
+    "The relief is short-lived; a new reference forms"
+   ]
+  },
+  {
+   "baslik": "Goals are reference points: New York cabdrivers",
+   "metin": "Loss aversion describes the relative strength of two motives: we are driven more strongly to avoid losses than to achieve gains. A reference point is sometimes the status quo, but it can also be a future goal: not reaching the goal is a loss, exceeding it is a gain. As negativity dominance would lead us to expect, the aversion to the failure of not reaching the goal is much stronger than the desire to exceed it. People often adopt short-term goals that they strive to reach but not necessarily to exceed, and reduce their efforts once the goal is reached; the results sometimes violate economic logic. New York cabdrivers may have a monthly or yearly income target, but the goal that controls their effort is typically a daily target of earnings. On rainy days a cab never stays empty and the driver reaches the target quickly; in pleasant weather he wastes time cruising for fares. Economic logic says to work long hours on rainy days and rest on mild days, when leisure is “cheap”; the logic of loss aversion suggests the opposite: drivers with a fixed daily target work many more hours on days when earnings are slim, and go home early when rain-drenched customers are begging for a cab.",
+   "noktalar": [
+    "Not reaching a goal is a loss, exceeding it is a gain",
+    "The aversion to failure is stronger than the desire to exceed",
+    "Effort drops once the goal is reached",
+    "Cabdrivers: long hours on slow days, short hours on rainy days",
+    "Economic logic suggests the opposite"
+   ]
+  },
+  {
+   "baslik": "Par and birdie in golf: 2.5 million putts",
+   "metin": "The economists Devin Pope and Maurice Schweitzer of the University of Pennsylvania reasoned that golf provides a perfect reference point: par. Every hole has a par number; for a professional golfer, a birdie (one stroke under par) is a gain and a bogey (one stroke over par) is a loss. The researchers compared two situations near the hole: a putt to avoid a bogey and a putt to achieve a birdie. According to prospect theory, some strokes count more than others: failing to make par is a loss, while missing a birdie is not a loss but a foregone gain. Reasoning from loss aversion, they predicted that players would try a little harder for par, and they tested this by analyzing more than 2.5 million putts in detail. They were right: whether the putt was easy or hard, at every distance from the hole, players were more successful putting for par than for a birdie; the difference was 3.6%. Tiger Woods was one of the study’s “participants”; if in his best years he had putted as well for birdies as for par, his average tournament score would have improved by one stroke and his earnings by almost $1 million per season. These fierce competitors do not consciously slack off on birdie putts; their intense aversion to a bogey contributes to extra concentration. According to Kahneman, the study shows how a theoretical concept aids thinking: a finding that surprised everyone, golfers included.",
+   "noktalar": [
+    "Pope and Schweitzer: reference point = par",
+    "Birdie is a gain, bogey a loss",
+    "More than 2.5 million putts were analyzed",
+    "The success rate for par was 3.6% higher than for birdie",
+    "Tiger Woods: one stroke and ~$1 million a season"
+   ]
+  },
+  {
+   "baslik": "Defending the status quo: negotiations and the pie",
+   "metin": "The asymmetry between the motives to avoid losses and to achieve gains shows up almost everywhere if you are set to look for it. It is ever-present in negotiations, especially in the renegotiation of an existing contract (in labor negotiations, and in talks on trade or arms limitation). The existing terms define the reference points, and a change in any aspect of the agreement is inevitably viewed as a concession one side makes to the other. The concessions you make to me are my gains and your losses; they cause you much more pain than they give me pleasure, and you value them more highly than I do. The same holds for the very painful concessions you demand from me. Negotiations over a shrinking pie are especially difficult because they require an allocation of losses; people are much more easygoing when they bargain over an expanding pie. Many of the messages negotiators exchange are attempts to communicate a reference point and provide an anchor to the other side, and they are not always sincere. Negotiators may pretend intense attachment to a good they actually see as a bargaining chip (for example, a particular type of missile in arms-reduction talks); because of the norm of reciprocity, a concession presented as painful calls for an equally painful (and perhaps equally inauthentic) concession from the other side.",
+   "noktalar": [
+    "In renegotiation, the existing terms are the reference point",
+    "Your concession: my gain, your (more painful) loss",
+    "A shrinking pie = allocating losses, very difficult",
+    "With an expanding pie, the parties are more easygoing",
+    "Pretended attachment and the norm of reciprocity: a “painful” concession calls for a painful concession"
+   ]
+  },
+  {
+   "baslik": "Territory holders and reforms",
+   "metin": "Animals, including humans, fight harder to prevent losses than to achieve gains. In the world of territorial animals, this principle explains the success of defenders; as one biologist observed, when a territory holder is challenged by a rival, the owner almost always wins, usually within a matter of seconds. In human affairs, the same simple rule explains much of what happens when institutions try to reform themselves: the “reorganizations” of companies, and efforts to rationalize a bureaucracy, simplify the tax code or reduce medical costs. As initially conceived, reform plans almost always produce many winners, some losers, and an overall improvement. But if the affected parties have political influence, the potential losers will be more active and determined than the potential winners; the outcome is biased in their favor and inevitably more expensive and less effective than planned. Reforms commonly include grandfather clauses that protect current stakeholders, such as reducing the existing workforce through attrition rather than dismissals, or applying cuts in salaries and benefits only to future workers. Loss aversion is a powerful conservative force that favors minimal changes from the status quo in the lives of institutions and individuals; it keeps us stable in our neighborhood, our marriage and our job, and it is the gravitational force that holds our life together near the reference point.",
+   "noktalar": [
+    "A territory holder almost always beats a rival, within seconds",
+    "In reforms, potential losers fight more determinedly than winners",
+    "Result: a more expensive, less effective reform",
+    "Grandfather clauses: attrition, cuts only for new workers",
+    "Loss aversion = a conservative gravitational force that holds life near the reference"
+   ]
+  },
+  {
+   "baslik": "Perceptions of fairness: the snow shovel and the photocopy shop",
+   "metin": "During the Vancouver year, Thaler, Knetsch and Kahneman undertook a study of fairness in economic transactions. The Canadian Department of Fisheries and Oceans had a program in which unemployed professionals in Toronto conducted telephone surveys; the team agreed to produce a new questionnaire every week in four color-labeled versions. The only constraint was that each questionnaire should mention fish at least once, to make it pertinent to the department’s mission. They studied which behaviors of merchants, employers and landlords are considered unfair. The basic principle: the existing wage, price or rent sets a reference point, which has the nature of an entitlement that must not be infringed. A hardware store had been selling snow shovels for $15; the morning after a large snowstorm, it raised the price to $20. According to the standard economic model this is appropriate behavior, but 82% of participants rated it Unfair or Very Unfair. A photocopy shop has an employee who has worked there for six months and earns $9 an hour; a factory in the area has closed, unemployment has risen, and other shops can find reliable workers for similar jobs at $7 an hour; the owner cuts the employee’s wage to $7: 83% said Unfair or Very Unfair. But if the current employee leaves and the owner hires a replacement at $7 an hour, a large majority (73%) considered it acceptable. The entitlement is personal: the new worker has no entitlement to the previous worker’s reference wage. (Kahneman notes that the dollar values in these data, collected in 1984, should be adjusted for about 100% inflation.)",
+   "noktalar": [
+    "The questionnaires had to mention fish at least once",
+    "Existing price/wage/rent = an entitlement that must not be infringed",
+    "Snow shovel $15→$20: 82% unfair",
+    "Current employee’s wage $9→$7: 83% unfair",
+    "$7 for a new employee: 73% acceptable; the entitlement is personal"
+   ]
+  },
+  {
+   "baslik": "Dual entitlements and the price of unfairness",
+   "metin": "The firm has its own entitlement too: to retain its current profit. If it faces a threat of loss, it may pass the loss on to others; a substantial majority of participants did not consider it unfair for a firm whose profitability is falling to cut wages. The researchers described this as dual entitlements of the firm and of the individuals it interacts with. Different rules govern what the firm may do to increase profits or avoid reduced profits: when production costs fall, it does not have to share the gain with customers or workers; a generous firm is liked more, but one that does not share is not considered unfair. Indignation arises only when a firm uses its power to break informal contracts with workers or customers and to impose a loss on others in order to increase its profit. The paper was submitted to the American Economic Review; the editor sent it to the two friendliest economists he could find, and the paper has stood the test of time. Later research also showed that fairness is economically significant: employers who violate fairness rules are punished with reduced productivity, and merchants who follow unfair pricing policies with lost sales. Customers who learned from a new catalog that a product they had recently bought at a higher price was now cheaper reduced their future purchases from that supplier by 15%, an average loss of $90 per customer. Those who reacted most strongly were the ones who bought more items and at higher prices; the losses far exceeded the extra sales brought by the lower prices.",
+   "noktalar": [
+    "The firm’s entitlement: to retain its current profit; under threat it may pass on the loss",
+    "Dual entitlements",
+    "Not sharing a gain is not considered unfair",
+    "Indignation: at using power to impose losses on others to increase profit",
+    "The catalog example: purchases fell 15%, a loss of $90 per customer"
+   ]
+  },
+  {
+   "baslik": "Altruistic punishment and loss aversion in the law",
+   "metin": "Unfairly imposing losses on people is risky if the victims are in a position to retaliate. Experiments show that strangers who observe unfair behavior often join in the punishment. Neuroeconomists (scientists who combine economics with brain research) used MRI to examine the brains of people punishing one stranger for behaving unfairly to another. Altruistic punishment is accompanied by increased activity in the brain’s “pleasure centers”; maintaining the social order and the rules of fairness in this way appears to be its own reward, and could be the glue that holds societies together. But our brains do not reward generosity as reliably as they punish meanness; here too, the asymmetry between losses and gains is marked. The influence of loss aversion and entitlements extends to the law. David Cohen and Jack Knetsch found a sharp distinction in legal decisions between actual losses and foregone gains: a merchant whose goods were lost in transit may be compensated for the costs he actually incurred, but is unlikely to be compensated for lost profits. The saying “possession is nine-tenths of the law” confirms the moral status of the reference point. Eyal Zamir argues that if people who lose suffer more than people who merely fail to gain, they may also deserve more protection from the law.",
+   "noktalar": [
+    "Strangers who observe unfairness also join in punishing it",
+    "Altruistic punishment activates the brain’s pleasure centers",
+    "The brain does not reward generosity as much as it punishes meanness",
+    "Cohen and Knetsch: actual losses are compensated, lost profits often are not",
+    "Zamir: if losers suffer more, they deserve more protection"
+   ]
+  }
+ ],
+ "puf": [
+  "When giving feedback to a team, remember that the impact of one criticism is much stronger than that of one compliment; consciously multiply the positives.",
+  "In relationships, remember Gottman’s standard: good interactions should outnumber bad ones by at least 5 to 1; a single bad act can erase years of effort.",
+  "When you set yourself a daily goal, notice the tendency to slack off once you reach it; working extra on productive days is often more sensible.",
+  "In a reform or change project, plan from the start for the parties who will lose to resist far more determinedly than those who will gain; consider grandfather arrangements.",
+  "In a negotiation, accept that the concession the other side makes feels far more painful to them than you think; if possible, turn the conversation from allocating losses to allocating gains.",
+  "The other side’s “non-negotiable” attachment to a clause may be a bargaining chip; take this into account when responding to a concession presented as painful.",
+  "If you can explain a price increase to customers by rising costs, do so; people accept a firm’s right to protect its profit, but they punish opportunistic increases.",
+  "Raising prices in a crisis (such as a snowstorm) may bring short-term profit, but customers see it as unfair, and in the long run it costs sales.",
+  "Cutting a current employee’s wage because the market has fallen is seen as unfair; a different wage for a new hire, however, is usually accepted.",
+  "Before offering a discount, consider that loyal customers who recently bought at a high price will see it as a loss; offer them special compensation.",
+  "Bad news and negative words catch your attention faster; consciously weigh the size of the threats you see in your news feed.",
+  "When raising rent, know that tenants view their current terms as an entitlement; justifying the increase makes acceptance easier.",
+  "Notice the extra effort you put in to avoid missing a goal (like par in golf); you can carry the same focus into “extra gain” situations."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A manager has prepared a new reform package: most employees will gain, while a small group will lose some of its benefits. The group that will lose has a strong union.",
+   "soru": "From Kahneman’s perspective, what is the most likely outcome?",
+   "secenekler": [
+    "Because the winners are more numerous, the reform passes easily and as planned",
+    "The losers resist more determinedly; the reform becomes costlier and watered down",
+    "The two groups fight with equal strength and the reform is split down the middle",
+    "Once the losers see the overall improvement, they quickly support the reform"
+   ],
+   "aciklama": "The line from the book: “This reform will not pass. Those who stand to lose will fight harder than those who stand to gain.” The outcome is usually more expensive and less effective."
+  },
+  {
+   "durum": "A cabdriver goes home every day once he reaches a certain earnings target. On rainy days he reaches the target by noon and goes home; on sunny, quiet days he works until midnight.",
+   "soru": "According to the chapter, what can be said about this behavior?",
+   "secenekler": [
+    "It fully fits economic logic; working in the rain is inefficient",
+    "The driver is keeping his long-term annual target in mind",
+    "The daily target acts as a reference; the behavior defies economic logic",
+    "This behavior is seen only among novice drivers"
+   ],
+   "aciklama": "According to the logic of loss aversion, a driver with a daily target works long hours on days when he earns little and short hours on days when he earns a lot. Economic logic suggests exactly the opposite."
+  },
+  {
+   "durum": "A landlord wants to raise his tenants’ rent because rents in the area have gone up; the tenants find this unfair.",
+   "soru": "According to the book, why is the tenants’ reaction to be expected?",
+   "secenekler": [
+    "Because the tenants do not know market prices",
+    "The current rent is a reference point seen as an entitlement",
+    "Because rent increases are legally prohibited",
+    "Because landlords are always and everywhere seen as ill-intentioned"
+   ],
+   "aciklama": "The line from the book: “Rental prices around here have gone up recently, but our tenants don’t think it’s fair that we should raise their rent, too. They feel entitled to their current terms.” The current rent is a reference point that must not be infringed."
+  },
+  {
+   "durum": "A consultant raised his fees because his raw material costs went up. None of his clients objected.",
+   "soru": "According to the fairness research, why was this accepted?",
+   "secenekler": [
+    "The clients did not notice the increase",
+    "Clients accept every increase under all conditions without question",
+    "The consultant’s right to protect his profit is accepted",
+    "Because the consultant is in a monopoly position"
+   ],
+   "aciklama": "The line from the book: “My clients don’t resent the price hike because they know my costs have gone up, too. They accept my right to stay profitable.” This is the firm’s entitlement within the dual entitlements."
+  },
+  {
+   "durum": "Two companies are renegotiating the terms of their joint venture. Each thinks the concessions the other will ask for are actually small and painless.",
+   "soru": "How does Kahneman interpret this situation?",
+   "secenekler": [
+    "Both are right; the other side’s concessions really are small",
+    "Only the stronger party is right",
+    "Both are wrong; this is the asymmetry of losses",
+    "The value of concessions should be measured only by market price"
+   ],
+   "aciklama": "The line from the book: “Each of them thinks the other’s concessions are less painful. They are both wrong, of course. It’s just the asymmetry of losses.”"
+  },
+  {
+   "durum": "A contract is being renegotiated, and the parties are deadlocked because they think they are allocating losses. In fact the market is growing and total revenue will increase.",
+   "soru": "According to the chapter, what perspective would make the negotiation easier?",
+   "secenekler": [
+    "Seeing that the pie is growing and that gains are being allocated",
+    "Having one party absorb all the losses",
+    "Postponing the negotiation and waiting until the market shrinks",
+    "Strengthening the existing contract as the reference point"
+   ],
+   "aciklama": "The line from the book: “They would find it easier to renegotiate the agreement if they realized the pie was actually expanding. They’re not allocating losses; they are allocating gains.”"
+  },
+  {
+   "durum": "The morning after a large snowstorm, a hardware store raises the price of snow shovels from $15 to $20.",
+   "soru": "How did participants in Thaler, Knetsch and Kahneman’s survey rate this?",
+   "secenekler": [
+    "The majority found it completely fair because demand had risen",
+    "82% rated it Unfair or Very Unfair",
+    "Half found it fair, half unfair",
+    "73% found it acceptable"
+   ],
+   "aciklama": "82% of participants rated it Unfair or Very Unfair: the pre-storm price was the reference point, and the increase was a loss the store imposed on customers not because it had to but because it could."
+  },
+  {
+   "durum": "When an employee earning $9 an hour leaves, a shop owner pays the new employee who replaces him $7 an hour, like other shops in the area.",
+   "soru": "According to the survey, how was this behavior viewed?",
+   "secenekler": [
+    "It was considered unfair by the majority",
+    "It was explicitly approved only by employers",
+    "A large majority (73%) considered it acceptable",
+    "Participants could not decide"
+   ],
+   "aciklama": "Cutting the current employee’s wage was considered unfair by 83%, while paying a new employee $7 was considered acceptable by 73%; the entitlement is personal."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, what is psychology’s most important contribution to behavioral economics?",
+   "secenekler": [
+    "The anchoring effect",
+    "Loss aversion",
+    "Overconfidence bias",
+    "Framing"
+   ],
+   "aciklama": "Kahneman describes loss aversion as the most significant contribution of psychology to behavioral economics."
+  },
+  {
+   "soru": "In the terrified-eyes experiment, for how long were the pictures shown?",
+   "secenekler": [
+    "Half a second",
+    "One second",
+    "Less than 2/100 of a second",
+    "About 1/4 of a second"
+   ],
+   "aciklama": "The pictures were shown for less than 2/100 of a second and masked with visual noise; participants did not notice they had seen eyes."
+  },
+  {
+   "soru": "Which brain region responded intensely to the terrified eyes without conscious awareness?",
+   "secenekler": [
+    "The visual cortex",
+    "The hippocampus",
+    "The amygdala",
+    "The cerebellum"
+   ],
+   "aciklama": "The amygdala, the brain’s “threat center,” responded intensely to the unrecognized threatening picture."
+  },
+  {
+   "soru": "Which of these has been observed in crowd experiments?",
+   "secenekler": [
+    "An angry face pops out of a happy crowd, not the reverse",
+    "A happy face pops out of an angry crowd, but not the reverse",
+    "Both types of face are detected equally fast",
+    "Only familiar faces pop out of a crowd"
+   ],
+   "aciklama": "An angry face “pops out” among happy faces, but a single happy face does not stand out in an angry crowd."
+  },
+  {
+   "soru": "According to the book, is there a rapid mechanism for recognizing good news similar to the one for bad news?",
+   "secenekler": [
+    "Yes, both use the same circuit",
+    "Yes, good news is processed even faster",
+    "Such a mechanism exists only in young children",
+    "No, no comparably rapid mechanism has been found"
+   ],
+   "aciklama": "In contrast to the mechanism that gives priority to bad news, no comparably rapid mechanism has been detected for good news."
+  },
+  {
+   "soru": "How long does the brain take to register as a “threat” a sentence containing an opinion you oppose (e.g., about euthanasia)?",
+   "secenekler": [
+    "Less than a quarter of a second",
+    "About two seconds later",
+    "Only after the whole sentence has been read",
+    "Within about a minute"
+   ],
+   "aciklama": "Depending on your attitude to euthanasia, the brain registers the “threat” in less than a quarter of a second."
+  },
+  {
+   "soru": "What does Paul Rozin’s cockroach-and-cherries observation illustrate?",
+   "secenekler": [
+    "That disgust is learned",
+    "That tastes change over time",
+    "That crowds influence preferences",
+    "That the negative overwhelms the positive"
+   ],
+   "aciklama": "A single cockroach wrecks a bowl of cherries, but a cherry does not save a bowl of cockroaches: negativity dominance."
+  },
+  {
+   "soru": "According to Gottman, what must the minimum ratio of good to bad interactions be for a stable relationship?",
+   "secenekler": [
+    "2 to 1",
+    "3 to 1",
+    "5 to 1",
+    "10 to 1"
+   ],
+   "aciklama": "Gottman estimated that good interactions must outnumber bad ones by at least 5 to 1."
+  },
+  {
+   "soru": "According to the paper “Bad Is Stronger Than Good,” which of the following is correct?",
+   "secenekler": [
+    "Good impressions form faster",
+    "Bad stereotypes are more resistant",
+    "Good information is processed more thoroughly",
+    "Good feedback has more impact"
+   ],
+   "aciklama": "According to the paper, bad impressions and bad stereotypes are quicker to form and more resistant to disconfirmation."
+  },
+  {
+   "soru": "According to Michel Cabanac, what does the pleasure of finding a sheltering rock in the rain signal?",
+   "secenekler": [
+    "A lasting level of happiness",
+    "The direction of a biological improvement",
+    "The person’s strength of character",
+    "The stability of the reference point"
+   ],
+   "aciklama": "Pleasure indicates the direction of a biologically significant improvement; the relief is short-lived."
+  },
+  {
+   "soru": "When a goal is a reference point, which motive is stronger?",
+   "secenekler": [
+    "The desire to exceed the goal",
+    "The aversion to not reaching the goal",
+    "The two motives are equally strong",
+    "The wish to forget the goal entirely and give up"
+   ],
+   "aciklama": "In line with negativity dominance, the aversion to the failure of not reaching the goal is much stronger than the desire to exceed it."
+  },
+  {
+   "soru": "What do New York cabdrivers with a daily target do on rainy days?",
+   "secenekler": [
+    "Work longer",
+    "Do not work at all",
+    "Work their normal hours",
+    "Go home early"
+   ],
+   "aciklama": "Because fares are plentiful in the rain, they reach the target quickly and go home early; economic logic suggests the opposite."
+  },
+  {
+   "soru": "How are birdie and bogey coded in prospect theory?",
+   "secenekler": [
+    "Birdie as a loss, bogey as a gain",
+    "Both as gains",
+    "Birdie as a gain, bogey as a loss",
+    "Both as neutral"
+   ],
+   "aciklama": "Par is the reference point: a birdie (one under par) is a gain, a bogey (one over par) is a loss."
+  },
+  {
+   "soru": "How many putts did Pope and Schweitzer analyze, and what was the difference in success between par and birdie?",
+   "secenekler": [
+    "25,000 putts, a 1.2% difference",
+    "More than 2.5 million putts, 3.6%",
+    "250,000 putts, a 10% difference",
+    "About 1 million putts, a 0.5% difference"
+   ],
+   "aciklama": "More than 2.5 million putts were analyzed; the success rate for par was 3.6% higher than for birdie."
+  },
+  {
+   "soru": "If Tiger Woods had putted as well for birdies as for par, how much would his earnings have increased?",
+   "secenekler": [
+    "About $100,000 a season",
+    "$1 million over his whole career",
+    "Almost $1 million per season",
+    "About $10 million per season"
+   ],
+   "aciklama": "His average tournament score would have improved by one stroke, and his earnings by almost $1 million per season."
+  },
+  {
+   "soru": "According to the book, over what kind of pie is negotiation especially difficult?",
+   "secenekler": [
+    "A shrinking pie",
+    "An expanding pie",
+    "A pie of fixed size",
+    "An undivided pie"
+   ],
+   "aciklama": "A shrinking pie is very difficult because it requires an allocation of losses; with an expanding pie, the parties are more easygoing."
+  },
+  {
+   "soru": "What is the purpose of negotiators pretending intense attachment to a good (e.g., a type of missile)?",
+   "secenekler": [
+    "To keep it at all costs",
+    "To use it as a bargaining chip",
+    "To drive the other side from the negotiating table",
+    "To postpone the agreement"
+   ],
+   "aciklama": "They show attachment to a bargaining chip they actually plan to give up; the norm of reciprocity calls for a painful concession in return for a painful one."
+  },
+  {
+   "soru": "According to a biologist, what usually happens when a rival challenges a territory holder?",
+   "secenekler": [
+    "The rival usually wins",
+    "A long and bloody struggle follows",
+    "The owner almost always wins",
+    "Both leave the territory"
+   ],
+   "aciklama": "The territory holder almost always wins, usually within a few seconds: animals fight harder to prevent losses."
+  },
+  {
+   "soru": "Which of these is an example of a grandfather clause in reforms?",
+   "secenekler": [
+    "Cutting all employees’ salaries at the same time by the same percentage",
+    "Applying cuts only to new employees",
+    "Paying no compensation at all to those who lose",
+    "Applying the reform to all stakeholders at the same time"
+   ],
+   "aciklama": "Grandfather clauses protect current stakeholders: shrinking through attrition, or applying cuts only to new employees."
+  },
+  {
+   "soru": "What was the only constraint the researchers had to respect in the fairness surveys?",
+   "secenekler": [
+    "Mentioning fish at least once in the questionnaire",
+    "An obligation to ask only questions about prices",
+    "Repeating the same questions every week",
+    "Asking questions only of employers"
+   ],
+   "aciklama": "Because the surveys were conducted through a Department of Fisheries and Oceans program, fish had to be mentioned at least once."
+  },
+  {
+   "soru": "What percentage of participants found it unfair to cut the current employee’s wage from $9 to $7 in the photocopy shop?",
+   "secenekler": [
+    "82%",
+    "73%",
+    "83%",
+    "Less than 50%"
+   ],
+   "aciklama": "83% rated it Unfair or Very Unfair. The figure for the snow shovel was 82%, and the acceptance rate for paying a new employee $7 was 73%."
+  },
+  {
+   "soru": "According to the fairness research, what happens if a firm whose costs fall does not share the gain?",
+   "secenekler": [
+    "It is branded unfair",
+    "It faces legal sanctions",
+    "Its employees go on strike",
+    "It is not considered unfair"
+   ],
+   "aciklama": "A generous firm is liked more, but a firm that does not share the gain is not considered unfair."
+  },
+  {
+   "soru": "By how much did customers who saw a cheaper price in the catalog reduce their purchases from that supplier?",
+   "secenekler": [
+    "5%; $20 per customer",
+    "15%; $90 per customer",
+    "50%; $500 per customer",
+    "They did not reduce them at all"
+   ],
+   "aciklama": "They reduced their purchases by 15%, an average loss of $90 per customer. The customers who bought the most reacted most strongly."
+  },
+  {
+   "soru": "Altruistic punishment is associated with increased activity in which brain regions?",
+   "secenekler": [
+    "The pleasure centers",
+    "The pain centers",
+    "The language centers",
+    "The motor cortex areas"
+   ],
+   "aciklama": "Punishing a stranger who behaved unfairly is accompanied by increased activity in the brain’s “pleasure centers.”"
+  },
+  {
+   "soru": "According to Cohen and Knetsch, what can a merchant whose goods were lost in transit usually be compensated for?",
+   "secenekler": [
+    "All of the profit he missed, plus interest",
+    "The costs he actually incurred",
+    "Both the costs and the profit",
+    "Nothing"
+   ],
+   "aciklama": "The law compensates actual losses but often does not compensate foregone gains (lost profit)."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Negativity dominance",
+   "arka": "The negative overwhelms the positive in many ways; loss aversion is one manifestation of it."
+  },
+  {
+   "on": "The terrified-eyes experiment",
+   "arka": "Eyes shown for less than 2/100 of a second were not noticed, but the amygdala responded intensely to the threatening ones."
+  },
+  {
+   "on": "Amygdala",
+   "arka": "The brain’s “threat center”; it receives information through a fast channel that bypasses the visual cortex."
+  },
+  {
+   "on": "Angry and happy faces",
+   "arka": "An angry face pops out of a happy crowd; a single happy face does not stand out in an angry crowd."
+  },
+  {
+   "on": "Symbolic threats",
+   "arka": "Bad words (war, crime) attract attention faster than happy words (peace, love)."
+  },
+  {
+   "on": "Rozin’s observation",
+   "arka": "A single cockroach wrecks a bowl of cherries; a cherry does nothing at all for a bowl of cockroaches."
+  },
+  {
+   "on": "Gottman’s ratio",
+   "arka": "For a stable relationship, good interactions should outnumber bad ones by at least 5 to 1."
+  },
+  {
+   "on": "Cabanac and the sheltering rock",
+   "arka": "Pleasure indicates the direction of a biological improvement; the relief is short-lived."
+  },
+  {
+   "on": "Goals are reference points",
+   "arka": "Not reaching a goal is a loss, exceeding it a gain; the aversion to falling short is stronger."
+  },
+  {
+   "on": "New York cabdrivers",
+   "arka": "Because of a daily target, they quit early on rainy (busy) days and late on quiet days."
+  },
+  {
+   "on": "Par and birdie (Pope and Schweitzer)",
+   "arka": "More than 2.5 million putts; success for par was 3.6% higher than for birdie."
+  },
+  {
+   "on": "The Tiger Woods calculation",
+   "arka": "Had he putted as well for birdie as for par, his average score would improve by one stroke and his earnings by ~$1 million a season."
+  },
+  {
+   "on": "Shrinking and expanding pie",
+   "arka": "Shrinking pie = allocating losses, difficult; with an expanding pie the parties are more easygoing."
+  },
+  {
+   "on": "Norm of reciprocity",
+   "arka": "A concession presented as painful calls for an equally painful (perhaps inauthentic) concession from the other side."
+  },
+  {
+   "on": "The territory holder’s advantage",
+   "arka": "It almost always beats a rival, usually within seconds."
+  },
+  {
+   "on": "Grandfather clauses",
+   "arka": "They protect current stakeholders: shrinking through attrition, applying cuts only to new employees."
+  },
+  {
+   "on": "The conservative force of loss aversion",
+   "arka": "The gravitational force that holds our life (neighborhood, marriage, job) near the reference point."
+  },
+  {
+   "on": "The snow shovel survey",
+   "arka": "An increase from $15 to $20; 82% of participants rated it Unfair or Very Unfair."
+  },
+  {
+   "on": "The photocopy shop survey",
+   "arka": "$9→$7 for the current employee: 83% unfair; $7 for a new employee: 73% acceptable."
+  },
+  {
+   "on": "Dual entitlements",
+   "arka": "Customers/workers are entitled to the reference transaction, and the firm to its current profit; a firm under threat may pass on the loss."
+  },
+  {
+   "on": "The catalog price example",
+   "arka": "Customers who saw the cheaper price cut their purchases by 15%; an average loss of $90 per customer."
+  },
+  {
+   "on": "Altruistic punishment",
+   "arka": "Punishing a stranger who behaved unfairly activates the brain’s pleasure centers."
+  },
+  {
+   "on": "The loss–gain distinction in law",
+   "arka": "Actual losses are compensated, foregone gains often are not (Cohen and Knetsch)."
+  },
+  {
+   "on": "“Possession is nine-tenths of the law”",
+   "arka": "A saying that confirms the moral status of the reference point."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "These two pairs of eyes were shown to people in a brain scanner for less than 2/100 of a second and then masked. Which one produced an intense response in the amygdala, and why?",
+   "secenekler": [
+    "The right one; happy eyes stimulate the brain more",
+    "The left one; terrified eyes are a threat signal",
+    "Both; eyes always produce an equally strong response",
+    "Neither; such a brief display produces no response"
+   ],
+   "aciklama": "The left pair are the eyes of a terrified person; although participants did not consciously notice it, the amygdala responded intensely to this threatening picture. The happy eyes on the right are not nearly as arousing."
+  }
+ ]
+}

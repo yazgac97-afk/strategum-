@@ -1,0 +1,529 @@
+{
+ "id": "bd01",
+ "kitap": "beden",
+ "bolum": "Beden Dilinin Temelleri",
+ "baslik": "Sözlerin Ötesindeki Dil",
+ "alt": "Giriş ve Bölüm 1'in ilk yarısı: beden dili neden bu kadar güçlü?",
+ "ozet": "Allan Pease'in satıcılık yıllarından gelen gözlemleriyle başlayan bu modül, çoğumuzun gördüğünü sandığı şeyi gördüğünü ve kendi bedenini bile tanımadığını gösteriyor. Ardından Mehrabian ve Birdwhistell'in rakamları, sözcüklerle beden dilinin farklı işleri, kadınların sezgisi ve falcıların kullandığı soğuk okuma (cold reading) ele alınıyor.",
+ "dersler": [
+  {
+   "baslik": "Kapı kapı satıştan beden diline: Pease'in hikâyesi",
+   "metin": "Allan Pease on bir yaşında okul sonrası kapı kapı sünger satarak satıcılığa başlar ve kısa sürede kimin alıp kimin almayacağını sezmeyi öğrenir. Kapıyı açan kişi “git buradan” dese bile elleri açık ve avuçları görünüyorsa, sert konuşsa da saldırgan olmadığını anlar ve sunumuna devam eder. Buna karşılık yumuşak bir sesle ama parmağını uzatarak ya da eli kapalıyken reddeden kişiyi görünce oradan ayrılmanın zamanı geldiğini bilir. Gençliğinde tencere-tava satarken de aynı beceri ona ilk mülkünü alacak parayı kazandırır; yazar diskotekte kimin dans teklifini kabul edeceğini bile çoğu zaman önceden tahmin edebildiğini anlatır. Yirmi yaşında hayat sigortasına geçer, ilk yılında bir milyon doların üzerinde satış yapan en genç kişi olur ve Million Dollar Round Table üyeliğine hak kazanır. Ana fikir şu: insanları okumayı bir alanda öğrenirsen, insanların olduğu her alana taşıyabilirsin.",
+   "noktalar": [
+    "Söz “hayır” derken açık avuç = saldırgan değil, devam edilebilir",
+    "Yumuşak ses + uzatılmış parmak/kapalı el = ayrılma vakti",
+    "Söz ile beden çelişince bedene bak",
+    "Okuma becerisi satıştan sosyal hayata her alana taşınır"
+   ]
+  },
+  {
+   "baslik": "Her şey göründüğü gibi değildir: keçi hikâyesi",
+   "metin": "Yazara göre birinin içinde gerçekte ne olup bittiğini anlamak basittir ama kolay değildir: gördüğünü ve duyduğunu, olayın geçtiği ortamla birlikte eşleştirip olası sonuçlar çıkarırsın. Oysa çoğu insan yalnızca görmeyi beklediği şeyi görür. Bunu anlatmak için kitap bir fıkra kullanır: iki adam derin bir çukura taş, kaya, sonunda da ağır bir demiryolu traversi atar ama hiç ses gelmez. O sırada ormandan fırlayan bir keçi aralarından geçip çukura atlar. Ardından gelen çiftçi keçisini sorar ve adamların anlattığını duyunca “O benim keçim olamaz, benimki traverse bağlıydı” der. Adamlar olayların bağlantısını kuramamış, gördüklerini kendi beklentilerine göre yorumlamıştır.",
+   "noktalar": [
+    "Okuma = görüleni + duyulanı + ortamı birlikte eşleştirmek",
+    "Basit ama kolay değil",
+    "İnsanlar görmeyi beklediklerini görür",
+    "Sonuçlar kesin değil, “olası” sonuçlardır"
+   ]
+  },
+  {
+   "baslik": "Kendimizi bile tanımıyoruz: ayna ve turizm bürosu deneyleri",
+   "metin": "Bir şeyi “avucumuzun içi gibi” bildiğimizi söyleriz; ama kitaba göre insanların yüzde 5'inden azı kendi elinin tersini fotoğraftan tanıyabiliyor. Yazarların bir televizyon programı için yaptığı deneyde otel lobisinin sonuna büyük bir ayna konmuş, yüzleri saksılarla gizlenmişti; içeri giren her misafir karşıdan “başka bir misafir” geliyormuş gibi kendi yansımasını görüyordu. Erkeklerin yüzde 85'i o kişiyi tanımadığını söyledi; biri “O şişko, çirkin adamı mı diyorsunuz?” diye sordu. Kadınların yüzde 58'i bunun bir ayna olduğunu fark etti, yüzde 30'u da kişinin “tanıdık” geldiğini söyledi. İkinci deneyde bir turizm bürosunda görevli tezgâhın altına eğildi ve yerine bambaşka görünümlü biri kalkıp konuşmayı kaldığı yerden sürdürdü: turistlerin yaklaşık yarısı değişikliği fark etmedi, erkeklerin fark etmeme ihtimali kadınlarınkinin iki katıydı. Kitabın mesajı açık: öğrenmediysen beden dilinin büyük kısmını kaçırıyorsun.",
+   "noktalar": [
+    "Elinin tersini fotoğraftan tanıyan: %5'ten az",
+    "Ayna deneyi: erkeklerin %85'i kendini tanımadı",
+    "Kadınların %58'i aynayı fark etti, %30'una tanıdık geldi",
+    "Turizm bürosu: yaklaşık yarısı kişi değişimini görmedi",
+    "Erkekler değişikliği kaçırmaya iki kat daha yatkın"
+   ]
+  },
+  {
+   "baslik": "Kitabın yaklaşımı: bir “beden dili sözlüğü”",
+   "metin": "Barbara ve Allan Pease bu kitabı 1978 tarihli ilk kitap Body Language'ı temel alarak, evrimsel biyoloji, evrimsel psikoloji ve beyindeki olayları gösteren MR (Manyetik Rezonans Görüntüleme) gibi yeni alanların bulgularıyla genişlettiler. Kitap herhangi bir sayfadan açılıp okunabilecek şekilde yazıldı ve odağını bedenin hareketleri, yüz ifadeleri ve jestler üzerinde tutuyor. Yazarlar her bileşeni tek tek inceliyor ama jestlerin nadiren tek başına geldiğini hatırlatıp aşırı basitleştirmekten kaçındıklarını söylüyor. Beden dili bilgisinin başkalarını sömürmek için kullanılacağı eleştirisine, kuş gözlemcisinin kuşları vurmak için değil anlamak için izlediği benzetmesiyle karşılık veriyorlar. İlk kitap satıcılar, yöneticiler ve müzakereciler için bir el kitabıydı; bu kitap ise evde, randevuda ya da işte her alanda kullanılabilecek temel bir “kelime hazinesi” sunmayı amaçlıyor. Yazara göre etkisi, karanlık bir odada yıllarca el yordamıyla dolaştıktan sonra ışığı yakmaya benzer.",
+   "noktalar": [
+    "Temel: 1978 tarihli Body Language kitabı",
+    "Yeni kaynaklar: evrimsel biyoloji/psikoloji ve MR",
+    "Odak: hareket, yüz ifadesi ve jest",
+    "Kuş gözlemcisi benzetmesi: amaç anlamak, avlamak değil",
+    "Her ortamda kullanılacak bir beden dili sözlüğü"
+   ]
+  },
+  {
+   "baslik": "İnsanın ilk iletişim dili",
+   "metin": "Bölüm, aynı hareketin kültüre göre bambaşka anlamlar taşıyabildiğini gösteren bir fotoğrafla açılır: yukarı kalkmış başparmak Batılılar için “iyi”, İtalyanlar için “bir”, Japonlar için “beş”, Yunanlar için ise ağır bir hakarettir. Ardından yazarlar, bir odaya girip birkaç dakikada insanlar arasındaki ilişkileri okuyabilen kişileri hatırlatır; insanın davranışlardan tutum ve düşünce okuma becerisi, konuşma dilinden önceki asıl iletişim sistemidir. Radyodan önce iletişim büyük ölçüde yazıyla yapıldığı için Abraham Lincoln gibi iyi yazan ama görüntüsü ve konuşması zayıf siyasetçiler başarılı olabiliyordu; radyo çağı ise Winston Churchill gibi sözü güçlü olanlara kapı açtı. Bugünün görsel çağında siyasetçiler imajın önemini bildikleri için çoğu zaman beden dili danışmanı tutuyor. Kitaba göre beden dili ancak 1960'lardan beri ciddi biçimde inceleniyor; konuşma ise evrimsel açıdan yeni (iki milyon ile beş yüz bin yıl önce ortaya çıktığı düşünülüyor) ve esas olarak bilgi aktarmak için kullanılıyor. Dilimizdeki “içini dökmek”, “mesafeyi korumak”, “yüzleşmek” gibi deyimler bile beden dilinin önemini kabul ediyor.",
+   "noktalar": [
+    "Başparmak yukarı: Batı “iyi”, İtalya “bir”, Japonya “beş”, Yunanistan hakaret",
+    "Davranıştan okuma, konuşmadan önceki ilk iletişim sistemi",
+    "Yazı çağı Lincoln'e, radyo çağı Churchill'e yaradı",
+    "Bilimsel inceleme 1960'lardan beri",
+    "Konuşma esas olarak bilgi taşır; duyguyu beden taşır"
+   ]
+  },
+  {
+   "baslik": "Rakamlarla sözsüz iletişim: Mehrabian ve Birdwhistell",
+   "metin": "Sessiz sinema oyuncuları, örneğin Charlie Chaplin, yalnızca jest ve bedenle anlatmak zorunda oldukları için beden dilinin öncüleriydi; sesli filmler gelince yalnızca hem sözlü hem sözsüz becerisi iyi olanlar ayakta kaldı. Akademik tarafta Charles Darwin'in 1872 tarihli “İnsanda ve Hayvanlarda Duyguların İfadesi” kitabı, yüz ifadeleri ve beden dili çalışmalarının çıkış noktası oldu; o günden bu yana araştırmacılar neredeyse bir milyon sözsüz işaret kaydetti. Kitaba göre Albert Mehrabian bir mesajın toplam etkisinin yaklaşık yüzde 7'sinin sözcüklerden, yüzde 38'inin sesten (ton, vurgu, diğer sesler) ve yüzde 55'inin sözsüz unsurlardan geldiğini buldu. Antropolog Ray Birdwhistell bu alana “kinesik” (kinesics) adını verdi; ortalama bir insanın günde yalnızca 10-11 dakika konuştuğunu, ortalama bir cümlenin 2,5 saniye sürdüğünü ve yaklaşık 250.000 yüz ifadesi üretip tanıyabildiğimizi tahmin etti. Birdwhistell'e göre yüz yüze konuşmada sözlü kısım yüzde 35'in altında, sözsüz kısım yüzde 65'in üstündedir. Pease'lerin 1970'ler ve 80'lerdeki satış görüşmesi analizlerine göre de müzakere masasındaki etkinin yüzde 60-80'i beden dilinden gelir ve insanlar yeni biri hakkındaki ilk kanaatlerinin yüzde 60-80'ini dört dakikadan kısa sürede oluşturur. Telefonda genellikle argümanı güçlü olan kazanırken yüz yüze bu o kadar geçerli değildir, çünkü kararlarımızı duyduğumuzdan çok gördüğümüze göre veririz.",
+   "noktalar": [
+    "Mehrabian: %7 söz, %38 ses, %55 sözsüz",
+    "Birdwhistell: kinesik; günde 10-11 dk konuşma, cümle 2,5 sn",
+    "Yaklaşık 250.000 yüz ifadesi",
+    "Sözlü < %35, sözsüz > %65",
+    "İlk kanaatin %60-80'i 4 dakikadan kısa sürede",
+    "Telefonda argüman, yüz yüze görüntü ağır basar"
+   ]
+  },
+  {
+   "baslik": "Sözcükler bilgi taşır, beden tutum",
+   "metin": "Yazarlara göre biriyle ilk karşılaştığımızda onun ne kadar dost canlısı, baskın ve potansiyel bir partner olabileceği hakkında hızla hüküm veririz ve ilk baktığımız yer gözler değildir. Araştırmacıların çoğu, sözcüklerin esas olarak bilgi aktardığı, beden dilinin ise kişiler arası tutumları “pazarlık etmek” için kullanıldığı ve bazen sözün yerine geçtiği konusunda hemfikirdir. Örneğin bir kadın ağzını açmadan, öldürücü bir bakışla (“look to kill”) bir erkeğe çok net bir mesaj verebilir. Birdwhistell, söz ve hareketin o kadar düzenli birlikte geldiğini söyler ki iyi eğitilmiş birinin yalnızca sesi dinleyerek kişinin hangi hareketi yaptığını anlayabileceğini iddia eder; kendisi jestlere bakarak kişinin hangi dili konuştuğunu söyleyebiliyormuş. Kitap ayrıca insanın biyolojik olarak hâlâ bir primat olduğunu, bu yüzden duruş ve jestlerimizin biyolojik kurallarla yönetildiğini ve sesimiz bir şey anlatırken bedenimizin başka bir hikâye anlatabildiğini vurgular.",
+   "noktalar": [
+    "Söz = bilgi; beden dili = kişiler arası tutum",
+    "Beden dili bazen sözün yerine geçer (öldürücü bakış)",
+    "İlk izlenimde dostluk, baskınlık ve çekicilik tartılır",
+    "Söz ve hareket öngörülebilir biçimde birlikte gelir",
+    "İnsan bir primattır; bedeni sözünden farklı anlatabilir"
+   ]
+  },
+  {
+   "baslik": "Beden, duyguların dışa yansımasıdır",
+   "metin": "Kitaba göre beden dili, kişinin duygusal durumunun dışarıya yansımasıdır ve her jest o anki bir duygunun anahtarı olabilir. Kilo aldığından rahatsız olan bir adam çenesinin altındaki deriyi çekiştirebilir, basenlerinden çekinen bir kadın eteğini düzeltip durabilir, kendini korkmuş ya da savunmada hisseden biri kollarını veya bacaklarını çaprazlayabilir. Okumanın anahtarı, kişinin duygusal durumunu anlamaya çalışırken aynı anda ne söylediğini dinlemek ve bunu hangi koşullarda söylediğini not etmektir. Yazarlar ellerle bir konunun büyüklüğünü gösterme örneğini verir: Avustralya Başbakanı Bob Hawke, siyasetçi maaş zammını savunurken siyasetçi gelirlerinden söz ettiği her seferde ellerini yaklaşık bir metre, yönetici maaşlarından söz ederken ise yalnızca otuz santim kadar açıyordu. Elleri, siyasetçilerin aslında itiraf etmek istediğinden çok daha iyi bir anlaşma yaptığını düşündüğünü ele veriyordu. Chirac ve Reagan da konuların zihinlerindeki büyüklüğünü elleriyle gösteren liderler arasında sayılır.",
+   "noktalar": [
+    "Her jest bir duygunun anahtarı olabilir",
+    "Oku: duygu durumu + söylenen + koşullar",
+    "Savunmadaki kişi kol/bacak çaprazlayabilir",
+    "Eller arasındaki mesafe konunun zihindeki büyüklüğünü gösterir",
+    "Hawke örneği: söz “küçük zam”, eller “büyük”"
+   ]
+  },
+  {
+   "baslik": "Kadınlar neden daha sezgisel? Harvard araştırması ve beyin taramaları",
+   "metin": "Birine “sezgili” dediğimizde aslında onun beden dilini okuyup sözle karşılaştırabildiğini kastederiz; “içimden bir ses yalan söylüyor diyor” hissi çoğu zaman söz ile bedenin uyuşmamasından doğar. Konuşmacılar buna “dinleyici farkındalığı” (audience awareness) der: kolları göğsünde, çenesi aşağıda, arkasına yaslanmış bir salonu gören sezgili konuşmacı yaklaşımını değiştirir; sezgisiz olan ise aynı şekilde devam eder. Kitaba göre Harvard'daki bir araştırmada sessiz filmlerdeki çiftin ne yaşadığını çözmeleri istenen katılımcılardan kadınlar yüzde 87, erkekler yüzde 42 oranında doğru okudu; bakım odaklı mesleklerdeki erkekler ve eşcinsel erkekler de iyi sonuç aldı. Yazarlar bunu, çocuk büyüten kadınların ilk yıllarda neredeyse yalnızca sözsüz kanalla iletişim kurmasına bağlar. MR taramalarına dayanarak kadınların başkalarının davranışını değerlendirmek için 14-16 beyin alanı, erkeklerin ise 4-6 alan kullandığını, kadınların 2-4 konuyu aynı anda takip edebildiğini ve beş ses tonu kullandığı hâlde erkeklerin bunların yalnızca üçünü ayırt edebildiğini öne sürerler. Bu cinsiyet genellemeleri yazarlarındır; kitabın asıl umut verici mesajı ise şudur: görsel kanıta dayanan kişi yalnızca içgüdüsüne güvenenden daha isabetli yargıya varır ve herkes sinyalleri bilinçli olarak okumayı öğrenebilir.",
+   "noktalar": [
+    "Sezgi = söz ile beden arasındaki çelişkiyi yakalamak",
+    "Dinleyici farkındalığı: salonun bedenine göre yaklaşımı değiştir",
+    "Harvard: kadınlar %87, erkekler %42 doğru (kitaba göre)",
+    "Yazarlara göre kadın 14-16, erkek 4-6 beyin alanı kullanır",
+    "Görsel kanıta dayanan, içgüdüye dayanandan isabetli",
+    "Okuma bilinçli olarak öğrenilebilir"
+   ]
+  },
+  {
+   "baslik": "Falcıların sırrı: soğuk okuma (cold reading)",
+   "metin": "Falcıdan çıkıp “bunu nereden bildi?” diye şaşıranlar için kitabın cevabı “soğuk okuma”dır (cold reading): hiç tanımadığın birini yaklaşık yüzde 80 isabetle “okuyabilen” bir tekniktir. Medyumlar, tarot ve el falı bakanlar ile astrologlar bunu kullanır; teknik beden dili sinyallerini dikkatle gözlemlemeye, insan doğasını bilmeye ve olasılık hesabına dayanır. Okuyucu, söylediği cümlelere ve sorduğu sorulara kişinin verdiği tepkileri çözer, kişinin dış görünüşünden de bilgi toplar; loş ışık, kristal küre ve biraz tiyatro, olumlu beklentiyle gelen müşteriyi ikna eder. Bu kişilerin birçoğu sinyal okuduklarının farkında bile değildir, bu yüzden kendilerinin de “medyum” olduğuna inanır. Kitap okura örnek bir “fal” sunar: hem sosyal hem içine kapanık olduğun, bağımsız düşündüğün, rutinden sıkıldığın, dışarıdan disiplinli görünüp içten endişelendiğin gibi cümleler. Araştırmalara göre bu tür genel cümleler okuyan herkes için yüzde 80'in üzerinde isabetli gelir.",
+   "noktalar": [
+    "Soğuk okuma: tanımadığın birini ~%80 isabetle okumak",
+    "Malzemesi: beden dili + insan doğası + olasılık",
+    "Kişinin cümlelere ve sorulara tepkisi okunur",
+    "Genel cümleler herkese “tam bana göre” gelir",
+    "Ortam (loş ışık, tiyatro) ve olumlu beklenti etkiyi artırır"
+   ]
+  }
+ ],
+ "puf": [
+  "Biri sözle reddederken avuçları açıksa, hemen pes etme: büyük ihtimalle düşmanca değil, sadece temkinli.",
+  "Yumuşak bir ses tonuna rağmen parmak uzatılıyor ya da eller yumruk hâlindeyse, nazikçe geri çekil.",
+  "Bir yorum yapmadan önce kendine sor: gördüğümü ortamla eşleştirdim mi, yoksa görmek istediğimi mi görüyorum?",
+  "Kendi bedenini tanı: bir arkadaşından seni konuşurken videoya çekmesini iste ve sesi kapatıp izle.",
+  "Önemli bir yüz yüze görüşmede ilk dört dakikayı ciddiye al; kanaatin büyük kısmı o sürede oluşuyor.",
+  "Telefonda güçlü argümana yaslan; yüz yüze görüşmede ise duruşun ve jestlerin argümanın kadar önemli.",
+  "Biri bir konuyu “küçük” diye anlatırken ellerini kocaman açıyorsa, ellerine inan ve konuyu biraz daha kurcala.",
+  "Bir sunumda salonu oku: kollar göğüste, çeneler aşağıdaysa yaklaşımını değiştir, aynı şekilde devam etme.",
+  "İçgüdüne tek başına güvenme; somut görsel ipuçlarını not et, yargını onlara dayandır.",
+  "Biri sana “çok isabetli” genel tespitler yapıyorsa, bunun soğuk okuma olabileceğini hatırla ve kendi tepkilerini izle.",
+  "Bir jestin kültürden kültüre değiştiğini unutma; yurt dışında başparmak gibi basit hareketleri bile dikkatli kullan.",
+  "Söz ile beden çeliştiğinde karar verirken bedenin verdiği mesajı daha ağır tart."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Kapı kapı bağış topluyorsun. Kapıyı açan adam “İlgilenmiyorum” diyor ama elleri iki yanda, avuçları sana dönük ve açık.",
+   "soru": "Pease'in deneyimine göre en mantıklı yorum hangisi?",
+   "secenekler": [
+    "Sesi sert olduğu için hemen özür dileyip kapıyı kapatmasını beklemek",
+    "Saldırgan değil; nazikçe kısa bir açıklama yapmayı deneyebilirsin",
+    "Avuçlarını göstermesi alay ettiğini gösterir, oradan uzaklaşmalısın",
+    "Sözlerine bakılmalı; beden dili kapı önünde bir şey anlatmaz"
+   ],
+   "aciklama": "Pease, sert sözlere rağmen açık avuç gösteren kişinin saldırgan olmadığını ve sunuma devam etmenin güvenli olduğunu fark etmişti. Yine de karşındakinin net bir hayırını tekrar tekrar zorlamamak gerekir."
+  },
+  {
+   "durum": "Bir müşteri yumuşacık bir sesle “Şimdi pek uygun değil” diyor, bu sırada işaret parmağını sana doğru tutuyor ve diğer eli yumruk.",
+   "soru": "Bu tabloya göre ne yapmalısın?",
+   "secenekler": [
+    "Ses tonu yumuşak olduğu için sunumu ısrarla sürdürmek",
+    "Parmağını ilgisinin işareti sayıp fiyat konuşmaya geçmek",
+    "Nazikçe teşekkür edip görüşmeyi orada bitirmek",
+    "Sözüne bakıp aynı gün tekrar uğrayacağını söylemek"
+   ],
+   "aciklama": "Pease'e göre yumuşak sese eşlik eden uzatılmış parmak ya da kapalı el, ayrılma zamanının geldiğini gösterir. Söz ve beden çeliştiğinde bedene bakılır."
+  },
+  {
+   "durum": "Yeni bir iş görüşmesine gidiyorsun ve masanın karşısındaki yöneticinin seni yaklaşık dört dakika içinde değerlendirdiğini biliyorsun.",
+   "soru": "Kitaptaki bulgulara göre hangisine öncelik vermelisin?",
+   "secenekler": [
+    "Duruşuna ve jestlerine en az sözlerin kadar özen göstermeye",
+    "Yalnızca en güçlü argümanlarını ezberleyip sıralamaya",
+    "Konuşmayı uzatıp ilk dakikaların etkisini silmeye",
+    "Yüzünü ifadesiz tutup sadece cevap vermeye odaklanmaya"
+   ],
+   "aciklama": "Pease'lerin analizine göre insanlar yeni biri hakkındaki ilk kanaatin %60-80'ini dört dakikadan kısa sürede oluşturur ve yüz yüze görüşmede görüntü, duyulandan daha belirleyicidir."
+  },
+  {
+   "durum": "Bir sunum yapıyorsun. Ön sıralardaki dinleyiciler arkalarına yaslanmış, kolları göğüslerinde, çeneleri aşağıda.",
+   "soru": "Kitabın “dinleyici farkındalığı” kavramına göre doğru hamle hangisi?",
+   "secenekler": [
+    "Sunumun sonuna kadar planladığın akışla aynen devam etmek",
+    "Sesini yükseltip aynı slaytları daha hızlı geçmek",
+    "Salonda soğuk olduğunu varsayıp bu sinyalleri yok saymak",
+    "Yaklaşımını değiştirip dinleyiciyi sürece katmak"
+   ],
+   "aciklama": "Kitaba göre sezgili konuşmacı bu kümeyi görünce sunumun iyi gitmediğini fark eder ve dinleyiciyi katmak için farklı bir yol dener; sezgisiz olan körü körüne devam eder."
+  },
+  {
+   "durum": "Bir arkadaşın yaptığı zammı “ufak bir düzeltme” diye anlatıyor; ama her “zam” dediğinde ellerini iki yana kocaman açıyor.",
+   "soru": "Bob Hawke örneğine göre bu çelişki ne düşündürür?",
+   "secenekler": [
+    "Ellerin abartıyı değil konuyu sevmediğini gösterdiğini",
+    "Zammın aslında kendi gözünde büyük olduğunu",
+    "Söylediği sözün tamamen doğru olduğunu",
+    "Ellerin sadece anlatımı süslemek için oynadığını"
+   ],
+   "aciklama": "Hawke siyasetçi maaşlarından söz ederken ellerini çok açıyor, yönetici maaşlarında daraltıyordu; eller konunun zihnindeki gerçek büyüklüğünü ele veriyordu."
+  },
+  {
+   "durum": "Bir “medyum” sana önce genel cümleler kuruyor, sen başını sallayınca o konuyu açıyor, kaşlarını çatınca konuyu değiştiriyor.",
+   "soru": "Kitaba göre burada olan büyük ihtimalle nedir?",
+   "secenekler": [
+    "Kişinin gerçekten olağanüstü bir algısı olduğu",
+    "Sadece rastgele tahminlerin şans eseri tutması",
+    "Tepkilerinin okunduğu bir soğuk okuma tekniği",
+    "Önceden araştırılmış kişisel bilgilerin okunması"
+   ],
+   "aciklama": "Soğuk okuma, kişinin söylenenlere ve sorulara verdiği tepkileri çözmeye, dış görünüş gözlemine ve olasılık bilgisine dayanır; kitaba göre yaklaşık %80 isabet sağlar."
+  },
+  {
+   "durum": "Bir otel lobisinde karşıdan gelen “yabancıyı” süzüyorsun ve birkaç saniye sonra bunun büyük bir ayna olduğunu fark ediyorsun.",
+   "soru": "Kitaptaki ayna deneyi bu tür bir durumla ilgili ne gösteriyor?",
+   "secenekler": [
+    "Kadınların yarıdan fazlasının aynayı hiçbir şekilde fark etmediğini",
+    "İnsanların kendilerini en çok yürüyüşlerinden tanıdığını",
+    "Erkeklerin çoğunun aynadakini hemen tanıdığını",
+    "Çoğu insanın boyundan aşağı nasıl göründüğünü bilmediğini"
+   ],
+   "aciklama": "Erkeklerin %85'i yansımasını tanımadı; kadınların %58'i ayna olduğunu fark etti. Yazarlara göre erkeklerin çoğu ve kadınların yarıya yakını boyundan aşağı nasıl göründüğünü bilmiyor."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kitaba göre Mehrabian'ın bulgusunda bir mesajın etkisinin ne kadarı yalnızca sözcüklerden gelir?",
+   "secenekler": [
+    "Yaklaşık %38",
+    "Yaklaşık %7",
+    "Yaklaşık %55",
+    "Yaklaşık %35"
+   ],
+   "aciklama": "Mehrabian: %7 sözcük, %38 ses (ton, vurgu), %55 sözsüz."
+  },
+  {
+   "soru": "Ray Birdwhistell'in sözsüz iletişim çalışmasına verdiği ad nedir?",
+   "secenekler": [
+    "Proksemik",
+    "Fizyonomi",
+    "Kinesik",
+    "Semiyotik"
+   ],
+   "aciklama": "Birdwhistell sözsüz iletişimin özgün çalışmasına “kinesics” (kinesik) adını verdi."
+  },
+  {
+   "soru": "Birdwhistell'in tahminine göre ortalama bir insan günde toplam kaç dakika kelimelerle konuşur?",
+   "secenekler": [
+    "Yaklaşık 10-11 dakika",
+    "Yaklaşık yarım saat kadar",
+    "Yalnızca 4-5 dakika kadar",
+    "Ortalama 60 dakika kadar"
+   ],
+   "aciklama": "Birdwhistell günde yaklaşık 10-11 dakika konuştuğumuzu ve ortalama cümlenin 2,5 saniye sürdüğünü tahmin etti."
+  },
+  {
+   "soru": "Birdwhistell'e göre insan yaklaşık kaç farklı yüz ifadesi üretip tanıyabilir?",
+   "secenekler": [
+    "Yaklaşık 25.000",
+    "Yalnızca 2.500 kadar",
+    "1.000.000'dan fazla",
+    "Yaklaşık 250.000"
+   ],
+   "aciklama": "Yaklaşık 250.000 yüz ifadesi. Bir milyon rakamı, Darwin'den bu yana kaydedilen sözsüz işaret sayısıdır."
+  },
+  {
+   "soru": "Pease'lerin satış görüşmesi analizlerine göre insanlar yeni biri hakkındaki ilk kanaatlerinin %60-80'ini ne kadar sürede oluşturur?",
+   "secenekler": [
+    "Otuz saniyeden bile kısa sürede",
+    "Dört dakikadan kısa sürede",
+    "On beş dakika içinde",
+    "İlk bir saatin sonunda"
+   ],
+   "aciklama": "Kitaba göre ilk kanaatin %60-80'i dört dakikadan kısa sürede oluşur."
+  },
+  {
+   "soru": "Kitaba göre telefonda yapılan müzakerelerde genellikle kim kazanır?",
+   "secenekler": [
+    "Daha yüksek sesle konuşan taraf",
+    "Daha uzun konuşan taraf",
+    "Argümanı daha güçlü olan taraf",
+    "Görüşmeyi ilk başlatan taraf"
+   ],
+   "aciklama": "Telefonda güçlü argüman genelde kazanır; yüz yüze ise gördüklerimiz kararımızı daha çok belirler."
+  },
+  {
+   "soru": "Yazarlara göre sözcükler esas olarak ne için kullanılır?",
+   "secenekler": [
+    "Bilgi aktarmak için",
+    "Tutum pazarlığı için",
+    "Duygu gizlemek için",
+    "Baskınlık kurmak için"
+   ],
+   "aciklama": "Sözcükler bilgi aktarır; beden dili kişiler arası tutumları müzakere eder ve bazen sözün yerine geçer."
+  },
+  {
+   "soru": "Kitaba göre Harvard araştırmasında sessiz filmdeki çifti doğru okuma oranları nasıldı?",
+   "secenekler": [
+    "Kadınlar %42, erkekler %87",
+    "Kadınlar %65, erkekler %55 civarı",
+    "Kadınlar %87, erkekler %42",
+    "Kadınlar %58, erkekler %30"
+   ],
+   "aciklama": "Kadınlar %87, erkekler %42 doğruluk gösterdi; bakım mesleklerindeki erkekler ve eşcinsel erkekler de iyi sonuç aldı."
+  },
+  {
+   "soru": "Yazarların MR taramalarına dayanan iddiasına göre bir erkek başkalarının davranışını değerlendirmek için kaç beyin alanı kullanır?",
+   "secenekler": [
+    "14-16 alan",
+    "8-10 alan",
+    "2-3 alan",
+    "4-6 alan"
+   ],
+   "aciklama": "Yazarlara göre kadınlar 14-16, erkekler 4-6 alan kullanır."
+  },
+  {
+   "soru": "Kitaba göre kadınlar konuşmada beş ses tonu kullanırken erkekler bunların kaçını ayırt edebilir?",
+   "secenekler": [
+    "Üçünü",
+    "Birini",
+    "Dördünü",
+    "Beşini de"
+   ],
+   "aciklama": "Yazarlara göre erkekler beş tonun yalnızca üçünü ayırt eder; bu yüzden kadınların anlattıklarında bazen ipin ucunu kaçırırlar."
+  },
+  {
+   "soru": "Soğuk okuma (cold reading) kitaba göre yaklaşık hangi isabet oranına ulaşabilir?",
+   "secenekler": [
+    "Yaklaşık %50",
+    "Yaklaşık %80",
+    "Yaklaşık %95 ve üzeri",
+    "Yalnızca %30 civarı"
+   ],
+   "aciklama": "Kitaba göre soğuk okuma tanımadığın birinde yaklaşık %80 isabet sağlayabilir."
+  },
+  {
+   "soru": "Soğuk okumanın kitapta sayılan üç dayanağı hangisinde doğru verilmiştir?",
+   "secenekler": [
+    "Ses tonu, astroloji ve şans faktörü",
+    "Gözlem, insan doğası, olasılık",
+    "Hipnoz, telkin, sezgi",
+    "Kristal küre, ışık, müzik"
+   ],
+   "aciklama": "Soğuk okuma; beden dili gözlemi, insan doğasını anlama ve olasılık istatistiği bilgisine dayanır. Loş ışık ve müzik yalnızca dekordur."
+  },
+  {
+   "soru": "Ayna deneyinde erkeklerin yüzde kaçı yansımasındaki kişiyi tanımadığını söyledi?",
+   "secenekler": [
+    "%58",
+    "%30",
+    "%85",
+    "%50 civarı"
+   ],
+   "aciklama": "Erkeklerin %85'i tanımadı; kadınların %58'i ayna olduğunu fark etti, %30'u “tanıdık” buldu."
+  },
+  {
+   "soru": "Turizm bürosu deneyinde görevli değiştiğinde ne oldu?",
+   "secenekler": [
+    "Turistlerin neredeyse hepsi hemen fark etti",
+    "Kadınlar erkeklerden iki kat fazla kaçırdı",
+    "Yalnızca çocuklar değişikliği gördü",
+    "Turistlerin yaklaşık yarısı fark etmedi"
+   ],
+   "aciklama": "Yaklaşık yarısı değişimi görmedi ve erkeklerin kaçırma ihtimali kadınlarınkinin iki katıydı."
+  },
+  {
+   "soru": "Kitaba göre yukarı kalkmış başparmak Japonya'da ne anlama gelir?",
+   "secenekler": [
+    "Beş",
+    "Bir",
+    "İyi",
+    "Hakaret"
+   ],
+   "aciklama": "Batı'da “iyi”, İtalya'da “bir”, Japonya'da “beş”, Yunanistan'da hakaret."
+  },
+  {
+   "soru": "Yazarlara göre beden dilinin bilimsel olarak geniş ölçekte incelenmesi ne zamandan beri sürüyor?",
+   "secenekler": [
+    "1870'lerden bu yana",
+    "1920'lerden beri",
+    "1960'lardan beri",
+    "1990'lardan bu yana"
+   ],
+   "aciklama": "Kitaba göre ciddi ölçekte inceleme 1960'larda başladı; Darwin'in kitabı 1872'de yayımlanmıştı ama esas olarak akademisyenlerce okundu."
+  },
+  {
+   "soru": "Kitaba göre sessiz sinemanın beden dili açısından önemi nedir?",
+   "secenekler": [
+    "Oyuncular sesle iletişimi geliştirdi",
+    "Sesli filmlere geçişi hızlandırdı",
+    "Jestleri yasaklayıp sadeleştirdi",
+    "Anlatabilecekleri tek araç jest ve bedendi"
+   ],
+   "aciklama": "Chaplin gibi sessiz sinema oyuncuları tek iletişim yolları jest ve beden olduğu için bu alanın öncüleri oldu."
+  },
+  {
+   "soru": "Pease'e göre birini doğru okumanın formülü hangisidir?",
+   "secenekler": [
+    "Yalnızca yüz ifadesine odaklanmak",
+    "Görüleni, duyulanı ve ortamı eşleştirmek",
+    "İlk hissedilen içgüdüye güvenmek",
+    "Kişinin sözlerini kelime kelime çözmek"
+   ],
+   "aciklama": "Yazara göre okuma, görülen ve duyulanı olayın geçtiği ortamla eşleştirip olası sonuçlar çıkarmaktır: basit ama kolay değil."
+  },
+  {
+   "soru": "Kitaba göre konuşma dilinin ortaya çıktığı dönemde beyin büyüklüğünde ne oldu?",
+   "secenekler": [
+    "Yarı yarıya küçüldü",
+    "Hiç değişmedi",
+    "Üç katına çıktı",
+    "İki katına çıktı"
+   ],
+   "aciklama": "Konuşmanın iki milyon ile beş yüz bin yıl önce geliştiği ve bu dönemde beynin üç katına çıktığı belirtiliyor."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Mehrabian oranları",
+   "arka": "%7 sözcük, %38 ses (ton, vurgu), %55 sözsüz unsurlar (kitaba göre)."
+  },
+  {
+   "on": "Kinesik (kinesics)",
+   "arka": "Ray Birdwhistell'in sözsüz iletişim çalışmasına verdiği ad."
+  },
+  {
+   "on": "Birdwhistell: günlük konuşma süresi",
+   "arka": "Günde yaklaşık 10-11 dakika; ortalama cümle 2,5 saniye."
+  },
+  {
+   "on": "Kaç yüz ifadesi?",
+   "arka": "Birdwhistell'e göre yaklaşık 250.000 yüz ifadesi üretip tanıyabiliriz."
+  },
+  {
+   "on": "Sözlü / sözsüz pay (Birdwhistell)",
+   "arka": "Sözlü kısım %35'in altında, sözsüz kısım %65'in üstünde."
+  },
+  {
+   "on": "İlk kanaat süresi",
+   "arka": "İnsanlar yeni biri hakkındaki ilk kanaatin %60-80'ini 4 dakikadan kısa sürede oluşturur."
+  },
+  {
+   "on": "Telefon vs. yüz yüze",
+   "arka": "Telefonda güçlü argüman kazanır; yüz yüze kararları daha çok gördüklerimiz belirler."
+  },
+  {
+   "on": "Darwin'in kitabı",
+   "arka": "“İnsanda ve Hayvanlarda Duyguların İfadesi”, 1872; modern yüz ifadesi ve beden dili çalışmalarının kaynağı."
+  },
+  {
+   "on": "Söz neyi, beden neyi taşır?",
+   "arka": "Söz bilgiyi; beden dili kişiler arası tutumu taşır ve bazen sözün yerine geçer."
+  },
+  {
+   "on": "Okumanın üç bileşeni",
+   "arka": "Duygusal durum + söylenen söz + söylendiği koşullar."
+  },
+  {
+   "on": "Bob Hawke'ın elleri",
+   "arka": "Siyasetçi maaşlarında eller ~1 metre, yönetici maaşlarında ~30 cm açık: gerçek düşüncesini ele verdi."
+  },
+  {
+   "on": "Sezgi (intuition) nedir?",
+   "arka": "Kişinin sözleriyle beden dili arasındaki çelişkiyi fark edebilme becerisi."
+  },
+  {
+   "on": "Dinleyici farkındalığı (audience awareness)",
+   "arka": "Konuşmacının salonun beden dilini okuyup yaklaşımını buna göre değiştirmesi."
+  },
+  {
+   "on": "Harvard sessiz film testi",
+   "arka": "Kadınlar %87, erkekler %42 doğru okudu (kitaba göre)."
+  },
+  {
+   "on": "Beyin alanları iddiası",
+   "arka": "Yazarlara göre kadın 14-16, erkek 4-6 alanla başkalarının davranışını değerlendirir."
+  },
+  {
+   "on": "Soğuk okuma (cold reading)",
+   "arka": "Tanımadığın birini gözlem, insan doğası ve olasılıkla ~%80 isabetle “okuma” tekniği."
+  },
+  {
+   "on": "Elinin tersini tanıma",
+   "arka": "İnsanların %5'inden azı kendi elinin tersini fotoğraftan tanıyabiliyor."
+  },
+  {
+   "on": "Ayna deneyi sonuçları",
+   "arka": "Erkeklerin %85'i kendini tanımadı; kadınların %58'i aynayı fark etti, %30'u “tanıdık” buldu."
+  },
+  {
+   "on": "Başparmak yukarı: dört anlam",
+   "arka": "Batı: iyi · İtalya: bir · Japonya: beş · Yunanistan: hakaret."
+  },
+  {
+   "on": "Kuş gözlemcisi benzetmesi",
+   "arka": "Beden dili öğrenmenin amacı insanları avlamak değil, anlamak; tıpkı kuşları vurmak için değil izlemek için gözlemlemek gibi."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Kitaba göre fotoğraftaki bu el hareketi Yunanistan'da nasıl algılanır?",
+   "secenekler": [
+    "“Bir” sayısı olarak",
+    "Kaba bir hakaret olarak",
+    "“Her şey yolunda” olarak",
+    "“Beş” sayısı olarak"
+   ],
+   "aciklama": "Yukarı kalkmış başparmak Batı'da “iyi”, İtalya'da “bir”, Japonya'da “beş”, Yunanistan'da ise hakarettir."
+  },
+  {
+   "soru": "Bu hareket bir İtalyan'a gösterildiğinde kitaba göre hangi anlamı taşır?",
+   "secenekler": [
+    "“Beş” sayısı",
+    "Onay ve beğeni",
+    "“Bir” sayısı",
+    "Selamlama"
+   ],
+   "aciklama": "İtalya'da başparmak “bir” sayısını ifade eder; aynı jestin anlamı kültürden kültüre değişir."
+  },
+  {
+   "soru": "Kitaba göre konuşurken ellerin bu şekilde açılması genellikle neyi yansıtır?",
+   "secenekler": [
+    "Konuşmacının yorulduğunu",
+    "Dinleyiciyi sahneye davet ettiğini",
+    "Konunun zihindeki büyüklüğünü",
+    "Konuşmanın bittiğini"
+   ],
+   "aciklama": "Chirac, Reagan ve Hawke gibi liderler bir konunun zihinlerindeki büyüklüğünü ellerinin arasındaki mesafeyle gösteriyordu."
+  },
+  {
+   "soru": "Kitap bu fotoğrafı hangi fikri örneklemek için kullanır?",
+   "secenekler": [
+    "Bastırılan düşüncenin ellere yansımasını",
+    "Tokalaşmada baskınlık kurmanın farklı yollarını",
+    "Kültürel selamlaşma farklarını",
+    "Sahte gülümsemenin belirtilerini"
+   ],
+   "aciklama": "Kitaba göre göğüslerine bakmamaya özen gösteren bir adam bile bilinçdışı olarak elleriyle kavrama hareketleri yapabilir; beden, bastırılan düşünceyi ele verir."
+  }
+ ]
+}

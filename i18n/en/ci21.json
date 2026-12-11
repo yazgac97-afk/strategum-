@@ -1,0 +1,441 @@
+{
+"id": "ci21",
+"kitap": "cialdini",
+"bolum": "Chapter 3 — Commitment and Consistency: Hobgoblins of the Mind",
+"baslik": "The Consistency Principle: Why Do We Stand by Our Word?",
+"alt": "From the racetrack to the toy trap: the hidden power of the desire to appear consistent",
+"ozet": "According to Cialdini, the moment we make a choice or take a stand, we feel strong personal and interpersonal pressure to behave consistently with that step. In this module you will learn why consistency is valued, why it turns into an automatic shortcut, and how compliance professionals exploit it. You will see that commitment is the trigger for this process, and that even an innocent question like “How are you feeling?” can create a commitment.",
+"dersler": [
+{
+"baslik": "The horse gets faster once the ticket is bought (the racetrack study)",
+"metin": "In a study by two Canadian psychologists, people betting at the racetrack turned out to be far more confident that their horse would win just after buying the ticket than they had been just before. Nothing about the horse's chances had changed: the same horse, the same track, the same field. The only thing that had changed was that the person had now made a decision. People who were tentative and uncertain thirty seconds before placing the bet were noticeably more optimistic thirty seconds afterward. Cialdini traces this to our nearly obsessive desire to be (and to appear) consistent with what we have already done. Once we take a stand, we bring our feelings and beliefs into line with it, and so convince ourselves that we made the right choice.",
+"noktalar": [
+"The moment of decision changes how the decision is judged",
+"The horse's chances stay the same; the person's confidence rises",
+"The desire for consistency: to be consistent and to appear consistent",
+"After a decision, people justify themselves"
+]
+},
+{
+"baslik": "Sara and Tim: commitment after a hard choice",
+"metin": "Cialdini's neighbor Sara breaks up with her boyfriend Tim after he refuses to marry her and to give up his heavy drinking. Meanwhile a former boyfriend returns to town, and the two decide to marry; a date is set and the invitations are even sent out. Tim comes back, offering first to marry her and then to stop drinking; Sara cancels the wedding and takes Tim back into her home. A month later Tim says he doesn't need to give up drinking after all, and a month after that he says they should “wait and see” about marriage. Two years later everything is just as it was before, yet Sara is more devoted to Tim than ever, and she says that being forced to choose taught her that Tim really is number one in her heart. According to the author, the racetrack logic is at work here too: once a hard choice has been made, people are eager to believe it was the right one.",
+"noktalar": [
+"The conditions of the choice were never met",
+"Even so, Sara's commitment grew",
+"All of us fool ourselves from time to time to stay consistent with a decision",
+"This story will return at the end of the chapter as “lowballing”"
+]
+},
+{
+"baslik": "The beach theft experiment: “Watch my things?”",
+"metin": "Theorists such as Festinger, Heider and Newcomb regarded the desire for consistency as one of the central motivators of behavior. Cialdini shows that this desire is strong enough to make us do things we normally would not do, using Thomas Moriarty's experiment on a New York City beach. A research accomplice puts a beach blanket down about five feet from a randomly chosen person, listens to a portable radio, then gets up for a stroll. A second researcher, playing a thief, then grabs the radio and hurries away. Under normal conditions, only four people in twenty stagings challenged the thief. But when the accomplice simply asked, before the stroll, “watch my things?”, nineteen of twenty people went after the thief, stopped him, demanded an explanation, and often even took the radio back.",
+"noktalar": [
+"Intervention under normal conditions: 4 out of 20",
+"Intervention after a prior “yes”: 19 out of 20",
+"A small promise can make people willing to risk harm",
+"Consistency can trigger behavior that even runs against our own interest"
+]
+},
+{
+"baslik": "Why is consistency so valued? (the Faraday anecdote)",
+"metin": "In society, inconsistency is considered an undesirable trait: a person whose beliefs, words and deeds don't match may be seen as indecisive, confused, two-faced, or even mentally ill. A high degree of consistency, on the other hand, is associated with personal and intellectual strength, logic, stability and honesty. Cialdini relates an anecdote attributed to the British chemist Michael Faraday: when asked after a lecture whether he meant to imply that a hated rival was always wrong, Faraday replied, “He's not that consistent.” The anecdote shows that consistency is sometimes approved of even more than being right. According to the author, this value is not misplaced: without consistency our lives would be scattered and unpredictable.",
+"noktalar": [
+"The inconsistent person is seen as indecisive and two-faced",
+"The consistent person is seen as strong, logical and honest",
+"Faraday: “He's not that consistent.”",
+"Consistency usually does serve us well"
+]
+},
+{
+"baslik": "The first attraction of automatic consistency: escaping the effort of thought",
+"metin": "Because consistency is usually useful, we easily fall into the habit of making it automatic; but when it runs mindlessly it can be disastrous. The first attraction of blind consistency is that it offers a shortcut through the density of modern life. Once we have made up our minds about an issue, we no longer have to sift through the blizzard of information, weigh the pros and cons, or make further tough decisions. In Cialdini's words, we simply turn on our “consistency tape” and know just what to believe and what to say. The author recalls Sir Joshua Reynolds's remark: “There is no expedient to which a man will not resort to avoid the real labor of thinking.”",
+"noktalar": [
+"Consistency saves mental energy",
+"Once a decision is made, there is no need to rethink it",
+"The “consistency tape” — click, whirr",
+"The shortcut is handy, but disastrous in the wrong place"
+]
+},
+{
+"baslik": "The second attraction: a fortress to hide from thought (the TM meeting)",
+"metin": "Sometimes what makes us avoid thinking is not the effort but the unpleasant conclusions that thinking would bring. Cialdini attends an introductory Transcendental Meditation (TM) lecture with a friend, a professor whose specialties are statistics and symbolic logic. The program promises everything from inner peace to the ability to fly and pass through walls. In the question period, in less than two minutes, his friend shows that the presentation is contradictory and unsupportable; the lecturers flounder. Yet at the end of the meeting people crowd forward to hand over seventy-five-dollar down payments. Three of those who paid say they understood the argument perfectly well: one explains that he paid at once because he knew that if he went home and thought about it, he would never sign up. According to the author, these people, desperately searching for a solution, made the decision and hid behind consistency before logic could destroy their hopes.",
+"noktalar": [
+"Stubborn consistency can be a fortress against uncomfortable truths",
+"The participants rushed precisely because they understood the objection",
+"Paying = no longer having to think",
+"Pressing need and hope speed up the flight from thought"
+]
+},
+{
+"baslik": "A gold mine for exploiters: the toy companies' January trap",
+"metin": "Since automatic consistency is a shield against thought, those who would prefer that we not think can easily exploit it; Cialdini calls this “social jujitsu.” Toy sales slump after Christmas because parents' budgets are spent; extra advertising and price cuts haven't worked. In January, while buying his son an expensive electric road-race set, the author runs into a former neighbor whom he last saw a year earlier in the same store, doing the same thing. A friend who had worked in the toy business explains the game: before Christmas, attractive ads run for certain toys and children extract promises, but the stores are undersupplied with those toys. Parents buy other toys of equal value; after Christmas the ads start again, and when children insist “You promised!”, parents go back to the store to keep their word. The author considers returning the toy, but because his wish to teach his son that promises are to be kept still holds, he admits he is trapped by his own words.",
+"noktalar": [
+"First get the promise, then deliberately undersupply the product",
+"The substitute toys bring extra sales",
+"The January ads call the promise back up",
+"Knowing the trick does not remove the wish to keep the promise"
+]
+},
+{
+"baslik": "Commitment is the key: the Sherman and Greenwald studies",
+"metin": "What is the “click” that starts the consistency tape? According to social psychologists, the answer is commitment: taking a stand, going on record. Steven J. Sherman called residents of Bloomington, Indiana, as part of a survey and asked them to predict what they would say if asked to spend three hours collecting money for the American Cancer Society. Not wanting to seem uncharitable, many said they would volunteer. When the society actually called a few days later asking for volunteers, the number of volunteers rose by 700 percent. A team led by Anthony Greenwald likewise had residents of Columbus, Ohio, predict whether they would vote on Election Day, and significantly increased turnout in a U.S. presidential election among those called.",
+"noktalar": [
+"Commitment = taking a stand, going on record",
+"Sherman: a prediction question → a 700% increase in volunteering",
+"Greenwald: a voting prediction → turnout rose",
+"Even a “What would you do?” question can create a commitment"
+]
+},
+{
+"baslik": "The “How are you feeling this evening?” technique (Daniel Howard)",
+"metin": "Some telephone solicitors for charity open the conversation with “How are you feeling this evening?” The goal is not merely to seem polite; it is to get a superficial but publicly stated declaration such as “Just fine, thanks.” Someone who has just said that all is well finds it awkward to appear stingy when asked to help those for whom all is not well. Consumer researcher Daniel Howard tested this in Dallas: a request to let a representative of the Hunger Relief Committee come to people's homes to sell cookies drew 18 percent agreement on its own. When the caller first asked “How are you feeling?”, 108 of the 120 people called gave a favorable reply, agreement rose to 32 percent, and 89 percent of those who agreed to the visit bought cookies at the door. In a second study, opening with “I hope you are feeling well this evening” stayed at 15 percent, while the “How are you feeling?” question produced 33 percent agreement, because only the question drew a public statement from the other person.",
+"noktalar": [
+"Standard request: 18%; with “How are you feeling?”: 32%",
+"108 of 120 people gave a favorable reply",
+"89% of those who accepted the visit made a purchase",
+"“I hope you are feeling well” 15%, “How are you feeling?” 33%",
+"The difference comes not from courtesy but from the statement obtained"
+]
+}
+],
+"puf": [
+"Don't treat the extra confidence you feel right after making an important decision as proof that the decision was correct; that confidence may come from the decision itself.",
+"When someone asks you “What would you do if you were asked for something like this?”, remember that your answer may be a rehearsal for what will later be asked of you.",
+"In phone calls that open with “How are you feeling?” and move straight on to a request, tell yourself that saying “fine” does not put you in debt to anyone.",
+"Before making a promise to your child or anyone else, think about what keeping it might cost you and who benefits from that promise.",
+"If you see ads for the same product again right after a big shopping season, ask whether they are designed to trigger an old promise.",
+"If you are about to make a hurried payment at a meeting with the feeling “if I go home and think about it, I'll back out,” read that feeling as a warning sign instead.",
+"Asking a teammate for a small responsibility (“Could you take a look at this?”) increases the chance they will take ownership of the matter; use this for honest purposes.",
+"For ethical persuasion: when asking someone for support, it helps to have them first state a view about their own values; but don't use that statement as a trap.",
+"You don't need to abandon consistency altogether; the goal is to notice the moments when automatic consistency leads you to the wrong place.",
+"When defending yourself, ask “Does it suit me not to think about this?”; mindless consistency is sometimes chosen to avoid seeing an uncomfortable truth.",
+"If a salesperson or acquaintance tries to bind you to an old promise, review the conditions under which that promise was made and whether they still hold.",
+"When recruiting volunteers, first asking people “Would you help?” can increase participation; use this technique only for genuinely worthwhile causes."
+],
+"senaryolar": [
+{
+"durum": "The phone rings in the evening. The caller asks in a warm voice, “How are you feeling this evening?” and you say, “Fine, thanks.” Then you are asked for a donation to a charity campaign and told, “It would be nice to support others while you're doing well.”",
+"soru": "Based on what Cialdini describes, which response is the healthiest?",
+"secenekler": [
+"Accepting that I must donate because I said “fine”",
+"Being rude to the caller and hanging up on them at once",
+"Knowing my statement is no obligation and deciding on the cause itself",
+"First pledging a small amount so as to appear consistent"
+],
+"aciklama": "In Howard's study, the “How are you feeling?” question nearly doubled compliance because it obtained a public statement. The way to protect yourself is to recognize that the superficial answer does not bind you and to decide based on the cause itself; rudeness is not needed."
+},
+{
+"durum": "A corporate training salesperson asks you during a meeting, “Do you care about your team's development?” and you say, “Of course.” A few sentences later they propose their expensive package and say, “You told me you care about development.”",
+"soru": "What is the smartest move at this point?",
+"secenekler": [
+"Signing for the package at once because I said I care",
+"Evaluating my value and this package separately",
+"Taking back what I said and stating I don't care about development",
+"Choosing the cheapest package so as not to seem inconsistent"
+],
+"aciklama": "The salesperson is trying to tie a general statement of values to a specific purchase. The value itself may be genuine, but buying this product does not follow from it. Separating the two lets you remain both consistent and smart."
+},
+{
+"durum": "You are organizing a weekend litter cleanup for your neighborhood association and want to increase the number of volunteers. You have a few days to reach your neighbors.",
+"soru": "According to the findings in the book, which method is honest and effective?",
+"secenekler": [
+"Saying that people who don't come will be talked about badly",
+"Announcing that no-shows' names will go on the building notice board",
+"Promising everyone big rewards one by one to buy participation",
+"First asking “Would you take part?” and then making the real invitation"
+],
+"aciklama": "In Sherman's study, having people first predict what they would do increased volunteering by 700 percent when the real request came. As long as the cause is worthwhile and the invitation honest, this is an ethical method that involves no pressure or threat."
+},
+{
+"durum": "You are at a personal development seminar. Someone in the audience openly points out the contradictions in the program's claims. The speakers can't answer, but you think to yourself, “If I don't sign up tonight, I'll think it over at home and back out.”",
+"soru": "According to Cialdini's TM observation, what does this feeling point to?",
+"secenekler": [
+"A tendency to lock in a decision hastily to escape uncomfortable thought",
+"An intuitive inner voice saying the program will really work",
+"A natural and healthy sense of loyalty toward the speakers",
+"Confusion from not fully understanding the logical objections"
+],
+"aciklama": "Those who paid at the TM meeting had understood the objection very well; that is exactly why they decided before they had a chance to think and hid behind consistency. The feeling “if I think about it, I'll back out” is a sign that you should stop and think."
+},
+{
+"durum": "At the beach, the person next to you asks, before going into the water, “Would you watch my bag?” and you agree. A little later you see someone grab the bag and walk away quickly.",
+"soru": "According to Moriarty's experiment, what would be expected in this situation?",
+"secenekler": [
+"The great majority of people still would not intervene at all",
+"The likelihood of intervening rises sharply because of the promise",
+"The promise only slightly increases the chance of calling the police",
+"Those who promised feel guilty and leave the area at once"
+],
+"aciklama": "In the twenty stagings without a promise, only four people intervened; when people said yes to “watch my things?”, nineteen of twenty went after the thief. A small promise makes people willing to take risks."
+},
+{
+"durum": "In November your child wants a toy they saw on TV for the holidays, and you promise it. When you can't find it in the stores, you buy other presents. In January the ads start again and your child says, “You promised!”",
+"soru": "What is the most realistic lesson from Cialdini's story?",
+"secenekler": [
+"This is pure coincidence and not worth thinking about",
+"Buying the toy and then returning it to the store is the right response",
+"Knowing before you promise that this cycle may be a sales strategy",
+"You should never promise children anything at all"
+],
+"aciklama": "Even after learning the trick, the author felt obliged to keep his promise because he wanted to teach his son that promises are to be kept. The real protection is knowing about the undersupply-and-readvertise cycle before you make the promise."
+},
+{
+"durum": "A colleague tells you they are undecided about joining a new project. As the project lead, you want them to volunteer.",
+"soru": "Which approach uses the consistency principle ethically?",
+"secenekler": [
+"Offering a small task that truly benefits them and waiting for them to accept willingly",
+"Cornering them in a meeting in front of everyone: “You're in too, right?”",
+"Hinting that their promotion could suffer if they don't join",
+"Complaining to their manager and asking for an official assignment"
+],
+"aciklama": "A small, voluntary and genuinely valuable step lets the person feel that they belong to the project. Group pressure, threats or coercion produce short-term compliance instead of inner commitment."
+}
+],
+"sorular": [
+{
+"soru": "In the Canadian psychologists' racetrack study, when did bettors' confidence rise?",
+"secenekler": [
+"After examining the horse up close",
+"Right after buying the ticket",
+"After the race began and the horse took the lead",
+"After listening to the experts' opinions"
+],
+"aciklama": "Although the horse's chances had not changed, thirty seconds after buying the ticket bettors were noticeably more optimistic than thirty seconds before."
+},
+{
+"soru": "In Moriarty's beach experiment, when the accomplice asked for nothing beforehand, in how many of the twenty stagings did someone challenge the thief?",
+"secenekler": [
+"In nineteen of the twenty",
+"In twelve of the twenty",
+"In four of the twenty",
+"In none of the twenty"
+],
+"aciklama": "Under normal conditions only four people intervened; when people said yes to “watch my things?”, the number rose to nineteen."
+},
+{
+"soru": "According to Cialdini, what is the “click” that starts the consistency tape?",
+"secenekler": [
+"An order given by an authority",
+"Sympathy felt for the other person",
+"The product being in short supply",
+"Taking a stand, that is, commitment"
+],
+"aciklama": "According to social psychologists, the trigger is commitment: taking a stand, going on record. The tendency to behave consistently with that stand follows."
+},
+{
+"soru": "In Steven J. Sherman's Bloomington study, by how much did volunteering increase?",
+"secenekler": [
+"700 percent",
+"70 percent",
+"170 percent",
+"400 percent"
+],
+"aciklama": "Having people first predict what they would say if asked to spend three hours collecting donations produced a 700 percent increase in volunteers when the real request came."
+},
+{
+"soru": "In Daniel Howard's first study, what was the agreement rate when the standard request was made on its own?",
+"secenekler": [
+"32 percent",
+"18 percent",
+"89 percent",
+"50 percent"
+],
+"aciklama": "The standard request drew 18 percent agreement; when callers first asked “How are you feeling this evening?”, the rate rose to 32 percent."
+},
+{
+"soru": "In Howard's study, what percentage of those who accepted the visit actually bought cookies at the door?",
+"secenekler": [
+"33 percent",
+"52 percent",
+"89 percent",
+"108 percent"
+],
+"aciklama": "True to the consistency principle, almost all of those who agreed to the visit, 89 percent, bought cookies."
+},
+{
+"soru": "Why did Howard conduct a second study?",
+"secenekler": [
+"To measure the effect of cookie prices on sales",
+"To replicate and confirm the result in a different city",
+"To see the role of the caller's gender",
+"To show that the effect did not come from courtesy"
+],
+"aciklama": "“I hope you are feeling well” was also a warm opening, but it stayed at 15 percent; “How are you feeling?” produced 33 percent. The difference was simply that the question drew a public statement."
+},
+{
+"soru": "What does the remark attributed to Faraday, “He's not that consistent,” show?",
+"secenekler": [
+"That consistency is sometimes valued more than being right",
+"That scientists always treat their rivals with respect",
+"That consistency is considered an unimportant trait in science",
+"That Faraday's rival was actually always right"
+],
+"aciklama": "Asked whether he meant to imply that his rival was always wrong, Faraday said the man was not even that consistent; the anecdote shows how highly consistency is valued."
+},
+{
+"soru": "According to the book, what is the first attraction of automatic consistency?",
+"secenekler": [
+"It makes us look attractive in others' eyes",
+"It removes the effort of rethinking",
+"It forms a protective shield against salespeople",
+"It brings material gain in the short term"
+],
+"aciklama": "Once a decision is made, there is no need to sift information or weigh pros and cons; one simply plays the consistency tape."
+},
+{
+"soru": "What did the participants who made down payments at the TM meeting say about the logician professor's objections?",
+"secenekler": [
+"That they had not grasped what the objections meant at all",
+"That they thought the professor was deliberately lying",
+"That they rushed because they understood the objections",
+"That they found the speakers' answers sufficient"
+],
+"aciklama": "The spokesman explained that he gave the money at once because he knew that if he went home and thought about what the professor said, he would never sign up."
+},
+{
+"soru": "According to Cialdini's account, what was the problem of the college student who signed up for TM?",
+"secenekler": [
+"He wanted to sleep less so he could study",
+"He wanted to gain self-control as an actor",
+"He could not fall asleep easily at night",
+"He wanted to overcome exam anxiety"
+],
+"aciklama": "The student wanted to sleep less and study more; the insomniac woman had been told that TM would solve exactly the opposite problem."
+},
+{
+"soru": "What is the key step in the toy companies' strategy for boosting January sales?",
+"secenekler": [
+"Holding big in-store discounts in January",
+"Stopping the ads completely during the Christmas season",
+"Sending parents free trial samples",
+"Undersupplying the toys that were promised"
+],
+"aciklama": "When parents can't find the toy they promised, they buy other toys; when the ads start again in January, they go back to the store to keep their word."
+},
+{
+"soru": "Why didn't Cialdini return the road-race set?",
+"secenekler": [
+"Because the store would not accept returns",
+"Because his wish to teach promise-keeping still held",
+"Because the set's price had dropped sharply that week",
+"Because his friend said a return was not legal"
+],
+"aciklama": "His friend reminded him that if he took the toy back, his son would only understand that his father had broken a promise; the author admitted he was trapped by his own words."
+},
+{
+"soru": "By having people predict what did Anthony Greenwald's team influence an outcome?",
+"secenekler": [
+"Whether they would donate to a cancer society",
+"Whether they would vote on Election Day",
+"Whether they would go to give blood",
+"Whether they would save energy"
+],
+"aciklama": "In Columbus, turnout in a U.S. presidential election rose significantly among people who had been asked to predict whether they would vote."
+},
+{
+"soru": "What does Cialdini mean by “social jujitsu”?",
+"secenekler": [
+"Using a person's need for consistency against them",
+"Intimidating the other side in an argument with harsh outbursts",
+"Always being the last one to speak in a negotiation",
+"Constantly praising the other side to lower their guard"
+],
+"aciklama": "Exploiters structure the interaction so that our own need to be consistent leads directly to their benefit."
+},
+{
+"soru": "In the story of Sara and Tim, which statement about Sara's commitment to Tim is true?",
+"secenekler": [
+"It grew because Tim kept all his promises",
+"It grew even though the conditions were not met",
+"It gradually came to an end within two years",
+"It decreased when her former boyfriend returned"
+],
+"aciklama": "Tim didn't stop drinking and there was no marriage; even so, after making her choice, Sara became more devoted to him than ever."
+},
+{
+"soru": "According to Cialdini, what is the second, more insidious attraction of automatic consistency?",
+"secenekler": [
+"It makes us dependent on others' approval",
+"It lets us hide from unpleasant truths",
+"It hands decision-making entirely over to others",
+"It encourages us to gather more information"
+],
+"aciklama": "Sometimes we avoid thinking not because of the effort but because of the unpleasant truths thinking would reveal; stubborn consistency becomes a fortress against them."
+}
+],
+"kartlar": [
+{
+"on": "The consistency principle",
+"arka": "The personal and interpersonal pressure we feel, after making a choice or taking a stand, to behave consistently with that step and to appear to do so."
+},
+{
+"on": "The racetrack study",
+"arka": "After buying the ticket, bettors were much more confident their horse would win than before; the horse was the same, the decision was what changed."
+},
+{
+"on": "Moriarty beach experiment — the numbers",
+"arka": "Without a promise: 4 interventions in 20 stagings. After “watch my things?”: 19 interventions in 20."
+},
+{
+"on": "How is an inconsistent person seen?",
+"arka": "Indecisive, confused, two-faced, even mentally unstable."
+},
+{
+"on": "How is a consistent person seen?",
+"arka": "Strong, logical, stable, honest."
+},
+{
+"on": "The Faraday anecdote",
+"arka": "Asked whether he meant his rival was always wrong: “He's not that consistent.” Consistency is sometimes valued more than being right."
+},
+{
+"on": "Blind consistency, attraction no. 1",
+"arka": "It spares us the effort of thought: the decision has been made, so now the “consistency tape” is played."
+},
+{
+"on": "Blind consistency, attraction no. 2",
+"arka": "It offers a fortress in which to hide from the uncomfortable truths that thinking would reveal."
+},
+{
+"on": "The lesson of the TM meeting",
+"arka": "Because they understood the objection, participants paid immediately, before they could think it over and back out."
+},
+{
+"on": "Joshua Reynolds's remark (gist)",
+"arka": "People will resort to any expedient to avoid the real labor of thinking."
+},
+{
+"on": "The toy companies' tactic",
+"arka": "Pre-Christmas ads → children extract promises → product undersupplied → substitute toys bought → ads again in January → “You promised!”"
+},
+{
+"on": "Commitment",
+"arka": "Taking a stand, going on record; the “click” that starts the consistency tape."
+},
+{
+"on": "The Sherman study",
+"arka": "Bloomington: first a prediction (“would you spend three hours collecting donations?”) → a 700% increase in volunteering when the real request came."
+},
+{
+"on": "The Greenwald study",
+"arka": "Columbus: among people who predicted whether they would vote, turnout in the presidential election rose significantly."
+},
+{
+"on": "Howard — first study numbers",
+"arka": "Standard request 18%; with “How are you feeling?” 32% (108 of 120 gave a favorable reply); 89% of those who accepted the visit made a purchase."
+},
+{
+"on": "Howard — second study",
+"arka": "“I hope you are feeling well” 15%, “How are you feeling this evening?” 33%. The difference comes from the public statement."
+},
+{
+"on": "Social jujitsu",
+"arka": "Structuring an interaction so that the other person's own need for consistency works to the practitioner's benefit."
+},
+{
+"on": "Sara and Tim (first lesson)",
+"arka": "Although the conditions were never met, Sara's commitment to Tim grew after a hard choice."
+}
+],
+"gorsel_sorular": []
+}

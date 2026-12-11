@@ -1,0 +1,488 @@
+{
+ "id": "nv24",
+ "kitap": "voss",
+ "bolum": "Bölüm 8 — Uygulamayı Garanti Et (Guarantee Execution)",
+ "baslik": "“Evet”, “Nasıl” Olmadan Hiçbir Şeydir",
+ "alt": "Anlaşmayı uygulanabilir kılmak, kibarca “hayır” demek ve masanın arkasındakileri etkilemek",
+ "ozet": "Bir anlaşma, uygulanmadıkça değersizdir. Bu modülde cezaevi kuşatmasındaki telsiz hikâyesini, Ekvador'da kaçırılan José'nin ailesinin sadece sorularla fidyeyi nasıl erittiğini, “Bunu nasıl yapabilirim?” sorusunun kibar bir “hayır” olarak gücünü, sahte onay işaretlerini ve anlaşmayı bozabilecek “masanın arkasındaki” oyuncuları öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Cezaevi kuşatması ve kaybolan telsiz",
+   "metin": "Louisiana'nın St. Martin Parish bölgesindeki bir cezaevinde el yapımı bıçaklarla silahlanmış mahkûmlar müdürü ve bazı personeli rehin aldı. Müzakereciler mahkûmların aslında kimseye zarar vermek istemediğini, köşeye sıkışmış hissettiklerini ve en çok bu işin bitmesini istediklerini sezdi. Tek engel, teslim olanların fena hâlde dövüleceği korkusuydu. Bu yüzden zarif bir teslim ritüeli tasarlandı: bir mahkûm elinde telsizle üç güvenlik çemberinden geçecek, cezaevi aracına binip tutukevine götürülecek ve oradan içeridekileri arayıp “Beni dövmediler” diyecekti; sonra diğerleri tek tek çıkacaktı. İlk mahkûm federal bölgeyi, SWAT bölgesini ve dış çemberi geçti; ama araca binerken biri telsizi görüp el koydu. İçeridekiler arkadaşlarından haber alamayınca panikledi ve bir rehinenin parmağını kesmekten söz etmeye başladı. On beş dakika sonra bir SWAT görevlisi gururla telsizi getirdi: “Bir aptal bu adama telsiz vermiş.” Kriz kıl payı atlatıldı. Ders şudur: müzakerecinin işi sadece anlaşmaya varmak değil, uygulanabilir bir anlaşmaya varmak ve uygulanmasını sağlamaktır. Voss'a göre müzakereciler, hem rıza hem de uygulama için sözlü ve sözsüz öğeleri dinamik biçimde tasarlayan karar mimarları (decision architects) olmalıdır.",
+   "noktalar": [
+    "Teslim planı: telsizle “Beni dövmediler” araması",
+    "Plana dahil olmayan tek bir görevli krizi neredeyse patlattı",
+    "Amaç anlaşma değil, uygulanan anlaşmadır",
+    "Müzakereci bir karar mimarıdır (decision architect)",
+    "Rıza ve uygulama birlikte tasarlanır"
+   ]
+  },
+  {
+   "baslik": "“Evet”, “Nasıl” olmadan hiçbir şeydir (“Yes” is nothing without “How”)",
+   "metin": "Voss'a göre anlaşma güzeldir, sözleşme daha iyidir, imzalı çek ise en iyisidir. Kâr anlaşmayla değil, uygulamayla gelir. Başarı, rehineyi tutanın “Evet, anlaştık” demesi değildir; başarı, serbest kalan rehinenin sonra yüzüne bakıp “Teşekkür ederim” demesidir. Bu bölüm üç şeyi gösterir: hem masadakilerle hem de masanın “altındaki” görünmez güçlerle rızaya nasıl ulaşılır; gerçek benimsemeyi sahte boyun eğmeden nasıl ayırırsın; ve Üç Kuralı (Rule of Three) ile uygulamayı nasıl garanti edersin.",
+   "noktalar": [
+    "Anlaşma iyi, sözleşme daha iyi, imzalı çek en iyi",
+    "Kâr uygulamayla gelir",
+    "Başarı = serbest kalan rehinenin “Teşekkür ederim”i",
+    "Gerçek benimsemeyi sahte onaydan ayırt et"
+   ]
+  },
+  {
+   "baslik": "José'nin kaçırılması: sadece sorular",
+   "metin": "Dos Palmas'tan yaklaşık bir yıl sonra Ekvador ormanında bir Amerikalı, Kolombiya merkezli bir isyancı grup tarafından kaçırıldı. Ekvador doğumlu, New York'ta sağlık görevlisi olarak çalışmış José ve eşi Julie, ülkede ekoturizm işi kurmuştu. 20 Ağustos 2003'te on bir kişilik bir rafting turundan dönerken silahlı adamlar yolu kesti ve José'yi ormana götürdü. Julie son anda “Ne olursa olsun seni seviyorum” dedi; José “Merak etme, iyi olacağım” diye cevap verdi. Kaçıranlar 5 milyon dolar istiyordu; FBI ise zaman kazanmak istiyordu. Voss ekibine yeni stratejiyi anlattı: “Tek söyleyeceğimiz şu: José'nin iyi olduğunu nereden bileceğiz? Bunu bilmeden nasıl ödeyeceğiz?” Yerel polis öfkeliydi ama Julie yüzde yüz destekledi, çünkü sorular zaman kazandıracak, kocası da yeterli zamanla eve dönmenin bir yolunu bulacaktı. Julie her talebe bir soruyla cevap verdi: “José'nin yaşadığını nereden bileceğim?”, “O kadar paramız yok. O kadarını nasıl bulabiliriz?”, “Satmam gereken arabalarım varken bunu nasıl yapabilirim?” Kaçıranların müzakerecisi şaşkındı ve sürekli düşünmek için zaman istiyordu ama hiç öfkelenmedi; soruları cevaplamak ona kontrolün kendisinde olduğu yanılsamasını veriyordu. Sorular ve çok küçük tekliflerle fidye 16.500 dolara indi. Sonra gece bir telefon geldi: gecikmeler yüzünden bazı gerillalar ayrılmış, geceleri José'yi tek bir genç bekler olmuştu; sağanak yağmurun sesinden yararlanan José pencereden kaçtı ve kızının ilk doğum gününden birkaç gün önce ailesine kavuştu.",
+   "noktalar": [
+    "Talep: 5 milyon dolar; hedef: zaman kazanmak",
+    "Her talebe bir “nasıl” sorusuyla cevap",
+    "Soruları cevaplamak kaçırana kontrol yanılsaması verdi",
+    "Sorular ve küçük tekliflerle 16.500 dolara inildi",
+    "Uzayan süreç gardiyanları azalttı; José kaçtı"
+   ]
+  },
+  {
+   "baslik": "Kibar bir “hayır”: “Bunu nasıl yapabilirim?” ve zorunlu empati",
+   "metin": "Kalibre “nasıl” soruları müzakereyi sürdürmenin kesin bir yoludur: baskıyı cevap bulması gereken karşı tarafa yükler ve talep ederken senin sorunlarını da düşünmeye zorlar. Doğru sorularla müzakere ortamını okuyup biçimlendirir, sonunda duymak istediğin cevaba ulaşırsın; yeter ki soruları tasarlarken konuşmanın nereye gitmesini istediğini bil. Doğru kullanılan “nasıl” soruları, “hayır” demenin nazik ve zarif bir yoludur; karşı tarafı daha iyi bir çözüm, yani senin çözümün, geliştirmeye yönlendirir. Julie, “O kadarını nasıl bulabiliriz?” diye sorarak “hayır” kelimesini kullanmadan 5 milyon dolarlık talebi reddetmişti. En yaygın “hayır” sorusu, “Bunu nasıl yapabilirim?” biçimlerinden biridir. Burada ses tonu kritiktir: aynı cümle bir suçlama da olabilir, yardım isteği de. Bu soru karşı tarafı senin durumuna iyice bakmaya iter; Voss buna zorunlu empati (forced empathy) der. Öncesinde sen de karşı tarafa empati göstermişsen etkisi özellikle büyüktür ve karşılıklılık dinamiğini harekete geçirir. José vakasından sonra bu soru, fidye isteyen kaçıranlara FBI'ın birincil cevabı oldu ve Voss'a göre hiç geri tepmedi.",
+   "noktalar": [
+    "“Nasıl” soruları baskıyı karşı tarafa yükler",
+    "“Hayır” kelimesini kullanmadan reddetmenin zarif yolu",
+    "Ton kritik: suçlama değil yardım isteği gibi söyle",
+    "Zorunlu empati (forced empathy): karşı taraf senin durumuna bakar",
+    "Önce sen empati gösterirsen karşılıklılık devreye girer",
+    "FBI'ın fidye taleplerine birincil cevabı oldu"
+   ]
+  },
+  {
+   "baslik": "Kelly'nin tahsilatı: zamanlama ve tek soru",
+   "metin": "Muhasebe danışmanı Kelly'nin kurumsal bir müşteriden yüklü bir alacağı vardı. Yararlı bir bağlantı kurduğuna ve gelecekteki kazancın iyi niyetle devam etmeyi haklı çıkardığına inandığı için çalışmayı sürdürüyordu. Ama bir noktada kendi faturalarını ödeyemez hâle geldi: ne zaman ödeneceğini bilmeden çalışamazdı, ama fazla bastırırsa hiç alamamaktan korkuyordu. Voss ona müşteri yeni bir iş isteyene kadar beklemesini söyledi; çünkü hemen kesin bir ödeme talebinde bulunursa ret durumunda savunmasız kalırdı. Kısa süre sonra müşteri yeni iş için aradı. Talebini bitirince Kelly sakince sordu: “Yardım etmeyi çok isterim ama bunu nasıl yapabilirim?” Çalışmaya istekli olduğunu ama bunun bir yolunu bulmak için yardım istediğini göstermesi, borçlu müşteriye onun ihtiyaçlarını her şeyin önüne koymaktan başka seçenek bırakmadı. Ve Kelly parasını aldı.",
+   "noktalar": [
+    "Kesin talebi hemen yapma; ret seni savunmasız bırakır",
+    "En iyi an: karşı taraf senden yeni bir şey istediğinde",
+    "“Yardım etmeyi isterim ama bunu nasıl yapabilirim?”",
+    "İsteklilik + yardım isteği = karşı taraf senin ihtiyacını önceler"
+   ]
+  },
+  {
+   "baslik": "“Nasıl” uygulamayı tanımlatır: başarıyı onlara anlattır",
+   "metin": "“Hayır” demenin yanında “nasıl” sormanın diğer büyük faydası, karşı tarafı bir anlaşmanın nasıl uygulanacağını düşünmeye ve açıklamaya zorlamasıdır. Yazara göre iyi uygulanmayan anlaşma hiçbir şeydir; kötü uygulama kârını yiyen bir kanserdir. Karşı tarafa uygulamayı kendi sözleriyle anlattırdığında, dikkatle kalibre ettiğin sorular onları nihai çözümün kendi fikirleri olduğuna ikna eder. İnsanlar kendilerine ait olduğunu düşündükleri bir çözümü uygulamak için her zaman daha çok çaba harcar; bu yüzden müzakereye sıklıkla “başkasının senin istediğini yapmasına izin verme sanatı” denir. Karşı tarafın başarıyı kendi biçiminde tanımladığını hissetmesi için iki anahtar soru vardır: “Yolda olduğumuzu nasıl anlayacağız?” ve “Yoldan çıktığımızı görürsek bunu nasıl ele alacağız?” Cevap verdiklerinde, bir “Bu doğru” (That's right) alana kadar söylediklerini özetle; o zaman gerçekten benimsediklerini bilirsin. Egonu geri plana at, zaferi onların hissetmesine izin ver.",
+   "noktalar": [
+    "Kötü uygulama kârı yiyen bir kanserdir",
+    "Çözümü kendi fikri sanan kişi uygulamaya daha çok çaba harcar",
+    "Müzakere: başkasının senin istediğini yapmasına izin verme sanatı",
+    "“Yolda olduğumuzu nasıl anlayacağız?”",
+    "“Yoldan çıkarsak bunu nasıl ele alacağız?”",
+    "Özetle, “Bu doğru”yu (That's right) duy"
+   ]
+  },
+  {
+   "baslik": "Sahte onayın iki işareti: “Haklısın” ve “Deneyeceğim”",
+   "metin": "Öte yandan karşı tarafın fikri kendisine ait görmediğini gösteren iki işarete karşı dikkatli ol. Birincisi, “Haklısın” (You're right) demesidir; Voss'a göre bu çoğu zaman konuşulan şeye gerçekten yatırım yapmadığının iyi bir göstergesidir. İkincisi daha da tehlikelidir: uygulama için bastırdığında “Deneyeceğim” (I'll try) cevabını alıyorsan midende bir kasılma hissetmelisin, çünkü bu aslında “Başarısız olmayı planlıyorum” demektir. Bu cümlelerden birini duyduğunda, başarılı uygulamanın şartlarını kendi sesleriyle tanımlayana kadar kalibre “nasıl” sorularıyla yeniden konuya dal. Ardından söylediklerini özetleyip bir “Bu doğru” al. Unutma: “Evet”, “Nasıl” olmadan hiçbir şeydir; o yüzden “Nasıl?” diye sormaya devam et.",
+   "noktalar": [
+    "“Haklısın” = çoğu zaman gerçek benimseme yok",
+    "“Deneyeceğim” = “Başarısız olmayı planlıyorum”",
+    "Bu sinyallerde yeniden “nasıl” sorularına dön",
+    "Uygulama şartlarını onların sesiyle tanımlat",
+    "Son adım: özet ve “Bu doğru”"
+   ]
+  },
+  {
+   "baslik": "Masanın arkasındakileri etkilemek: José'nin ağzından",
+   "metin": "José döndükten birkaç hafta sonra Voss onun ailesinin New York'taki evine gitti. Sevinçliydi ama içini kemiren bir soru vardı: José müzakereyle değil kaçarak kurtulmuştu; strateji başarısız mı olmuştu, yoksa sadece şans mı? Kriz Müzakere Birimi'nin rehine hayatta kalma görüşmesi denen bir sohbetin sonunda José şunu anlattı: kaçıranların müzakerecisinin kasabada kalıp pazarlığı yürütmesi gerekiyordu, ama Julie ona nasıl cevaplayacağını bilmediği sorular sordukça sürekli ormana geliyordu. Hepsi toplanıp nasıl cevap vereceklerini uzun uzun tartışıyor, hatta Julie “José'nin iyi olduğunu nereden bileceğim?” diye ısrar ettiği için onu kasabaya götürüp telefona çıkarmayı bile düşünüyorlardı. Voss o an doğru aracı bulduklarını anladı. Bu, müzakerecinin tek bir kişiyle anlaşıp ötekilerin 300.000 doları alıp reddettiği Burnham vakasının tam tersiydi: sorular karşı tarafı bu kadar çok çalışmaya ve kendi içinde koordine olmaya zorlamıştı. Strateji sadece kaçışa uygun ortamı yarattığı için değil, kaçıranların hepsinin aynı sayfada olmasını sağladığı için işe yaramıştı. Çok az rehineci ya da iş insanı tek başına uçar; neredeyse her zaman anlaşma yapıcı ya da anlaşma bozucu olabilecek başka oyuncular vardır.",
+   "noktalar": [
+    "Sorular kaçıranların müzakerecisini sürekli ormana gönderdi",
+    "Kaçıranlar kendi aralarında toplanıp koordine olmak zorunda kaldı",
+    "Burnham vakasının tersi: herkes aynı sayfadaydı",
+    "Neredeyse her zaman başka oyuncular vardır",
+    "Onlar anlaşma yapıcı da bozucu da olabilir"
+   ]
+  },
+  {
+   "baslik": "Müzakere alanının tamamı: Düzey II oyuncular ve Florida dersi",
+   "metin": "Uygulama bir komiteye bağlıysa komitenin desteği belirleyicidir; her üyesini tanımasan bile onların motivasyonlarını ortaya çıkarmalısın. Bu birkaç kalibre soru kadar basit olabilir: “Bu, ekibinizin geri kalanını nasıl etkiliyor?”, “Bu görüşmede olmayanlar ne kadar ikna olmuş durumda?” ya da “Meslektaşlarınız bu alandaki asıl zorluklarını ne olarak görüyor?” Daha büyük ilke şudur: her müzakerede müzakere alanının tamamını analiz etmelisin. Başkalarını etkileyecek ve ileride haklarını ya da güçlerini kullanabilecek kişiler varken yalnızca masadakilerin çıkarlarını düşünmek akılsızlıktır. Doğrudan dahil olmayan ama sevdikleri anlaşmaları uygulamaya yardım edip sevmediklerini engelleyebilen “masanın arkasındaki” ya da Düzey II (Level II) oyunculara dikkat et; bir CEO ile konuşurken bile birileri onun kulağına fısıldıyor olabilir. Yazara göre günün sonunda anlaşma bozucular çoğu zaman anlaşma yapıcılardan daha önemlidir; cezaevi kuşatmasında da tek bir figüran neredeyse her şeyi mahvetmişti. Voss özel sektörde bunu bedeliyle öğrendi: Florida'da büyük bir şirketin bir bölümüne eğitim anlaşması kapanmak üzereydi; CEO ve İK başkanı tamamen ikna olmuştu. Ama küçük ayrıntılar konuşulurken anlaşma düştü: eğitimi alacak bölümün başkanı anlaşmayı öldürmüştü; belki kendini tehdit altında ya da küçümsenmiş hissetmişti. Yazar, şaşırtıcı oranda müzakerenin para dışı şeylere, öz saygıya ve statüye bağlı olduğunu not eder. “Bu herkesi nasıl etkiler? Ekibinizin geri kalanı ne kadar hazır? Doğru içeriği doğru kişilere nasıl ulaştırırız? Eğiteceğimiz kişilerin yöneticilerinin tamamen hazır olmasını nasıl sağlarız?” gibi sorular bu acıyı önleyebilirdi.",
+   "noktalar": [
+    "Komite varsa motivasyonlarını kalibre sorularla ortaya çıkar",
+    "Müzakere alanının tamamını analiz et",
+    "Düzey II (Level II) oyuncular: masada yok ama uygulayabilir ya da engelleyebilir",
+    "Anlaşma bozucular çoğu zaman yapıcılardan önemlidir",
+    "Florida: CEO ve İK evet dedi, bölüm başkanı anlaşmayı öldürdü",
+    "Pek çok müzakere öz saygı ve statüye bağlıdır"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir anlaşmaya “evet” denince işin bittiğini sanma; hemen “Bunu nasıl hayata geçireceğiz?” sorusuna geç.",
+  "Teslim, ödeme ya da taşınma planı yaparken plandan haberi olmayan tek bir kişinin bile her şeyi bozabileceğini düşün.",
+  "Fazla yüksek bir talebe “Hayır” demek yerine “Bunu nasıl yapabilirim?” diye sor; sesinin suçlama değil yardım isteği gibi çıkmasına dikkat et.",
+  "Alacağın varsa kesin talebini, karşı taraf senden yeni bir şey istediği ana sakla.",
+  "Toplantı sonunda “Yolda olduğumuzu nasıl anlayacağız?” ve “Yoldan çıkarsak ne yapacağız?” sorularını mutlaka sor.",
+  "Karşı tarafın cevaplarını özetle ve onun ağzından “Evet, aynen öyle” cümlesini duyana kadar devam et.",
+  "Birinden “Deneyeceğim” duyarsan bunu bir uyarı say; somut adımları onun tanımlamasını iste.",
+  "“Haklısın” cevabıyla yetinme; bu çoğu zaman konuşmayı bitirmek için söylenir.",
+  "Karşındaki kişi tek başına karar veriyormuş gibi görünse bile “Bu ekibinizdeki diğerlerini nasıl etkiler?” diye sor.",
+  "Bir projede eğitim, değişiklik ya da yeni süreç getiriyorsan bundan doğrudan etkilenecek yöneticiyi baştan sürece dahil et.",
+  "Karşı tarafın statü ve öz saygı kaygılarını göz ardı etme; birçok anlaşma paradan değil bundan bozulur.",
+  "Uzun süren zor bir pazarlıkta sorular sorarak zaman kazanmak bazen en güçlü taktiktir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Ev arkadaşınla ev işlerini paylaşmak konusunda anlaştınız ve o “Tamam, haklısın” dedi.",
+   "soru": "Bölüme göre bir sonraki en iyi adım hangisi?",
+   "secenekler": [
+    "Anlaşmayı kutlayıp konuyu kapatmak, artık her şey yolunda",
+    "“Hangi işi kimin yapacağını nasıl takip edeceğiz?” diye sormak",
+    "Yaptığı ve yapmadığı her şeyi listeleyen bir tablo hazırlayıp duvara asmak",
+    "Bir hafta bekleyip uyup uymadığını sessizce gözlemlemek"
+   ],
+   "aciklama": "“Haklısın” çoğu zaman gerçek benimseme değildir. Uygulamayı onun kendi sözleriyle tanımlatan bir “nasıl” sorusu gerekir."
+  },
+  {
+   "durum": "Satın alma müdürü, istediğin teslim tarihinin çok erken olduğunu söyleyip daha uygun bir tarih için sana baskı yapıyor; sen de kendi talebinin aşırı olduğunu düşünüyorsun.",
+   "soru": "“Hayır” demeden reddetmek için hangisi en uygun?",
+   "secenekler": [
+    "“Bu tarihle bunu nasıl yapabilirim?”",
+    "“Hayır, bu kesinlikle mümkün değil.”",
+    "“Size zaten çok iyi bir fiyat verdim, şimdi bir de bunu mu istiyorsunuz?”",
+    "“Peki, ne yapalım, ben bir şekilde hallederim.”"
+   ],
+   "aciklama": "Yardım isteyen bir tonla sorulan “Bunu nasıl yapabilirim?” zarif bir “hayır”dır ve karşı tarafı senin durumuna bakmaya zorlar (zorunlu empati)."
+  },
+  {
+   "durum": "Bir ekip arkadaşına raporu cumaya yetiştirmesi gerektiğini söyledin; o da “Deneyeceğim” dedi.",
+   "soru": "Bu cevabı nasıl yorumlamalı ve ne yapmalısın?",
+   "secenekler": [
+    "İyi niyet göstergesidir, cuma gününü beklerim",
+    "İşi elinden alıp kendim yaparım, güvenmek riskli",
+    "Ciddiye almadığını düşünüp konuyu yöneticimize derhal, ayrıntılı ve yazılı olarak bildiririm",
+    "Başarısızlık sinyalidir; “Cumaya yetişmesi için neye ihtiyacın var?” diye sorarım"
+   ],
+   "aciklama": "Voss'a göre “Deneyeceğim” aslında “Başarısız olmayı planlıyorum” demektir. Uygulama şartlarını onun sesiyle tanımlatan kalibre sorular sormak gerekir."
+  },
+  {
+   "durum": "Bir şirketin CEO'su ve İK müdürü yazılım ürününü almaya çok istekli. Ürünü kullanacak bölümün müdürüyle hiç konuşmadın.",
+   "soru": "Florida dersine göre ne yapmalısın?",
+   "secenekler": [
+    "CEO evet dediği için bölüm müdürünü hiç dert etmem, karar onda",
+    "Sözleşmeyi hemen imzalatıp bölüm müdürüne sonradan bilgi veririm",
+    "“Bu, ürünü kullanacak ekibi nasıl etkiler?” diye sorarım",
+    "Bölüm müdürünün itirazını engellemek için fiyatı biraz düşürürüm"
+   ],
+   "aciklama": "Florida'da CEO ve İK onaylamasına rağmen eğitim alacak bölümün başkanı anlaşmayı öldürmüştü. Masanın arkasındakileri ortaya çıkaran sorular bunu önler."
+  },
+  {
+   "durum": "Bir arkadaşın sana borcunu bir türlü ödemiyor ama yine senden araba ödünç istiyor.",
+   "soru": "Kelly örneğine en uygun cevap hangisi?",
+   "secenekler": [
+    "“Önce borcunu öde, sonra konuşuruz; bu kadar basit.”",
+    "“Tabii ki, al; borç meselesini zaten sonra hallederiz nasılsa.”",
+    "“Seve seve yardım etmek isterim ama bunu şu an nasıl yapabilirim?”",
+    "“Arabam serviste” deyip konuyu tamamen geçiştirmek"
+   ],
+   "aciklama": "Karşı taraf senden yeni bir şey istediğinde sakin bir “nasıl” sorusu, isteklilik gösterirken onun senin ihtiyacını önceliklendirmesini sağlar."
+  },
+  {
+   "durum": "Ev sahibiyle kiracı arasındaki tadilat anlaşmasında ev sahibi “Tamam, ustayı ayarlarım” dedi.",
+   "soru": "Uygulamayı garanti altına almak için hangi soru bölümün tavsiyesine en uygun?",
+   "secenekler": [
+    "“Bunu bana yazılı olarak verebilir misiniz?”",
+    "“Ustanın geldiğini ve işin gerçekten bittiğini nasıl anlayacağız?”",
+    "“Söz veriyor musunuz, bu kez gerçekten yapacak mısınız?”",
+    "“Geçen sefer de böyle demiştiniz, hatırlıyor musunuz acaba?”"
+   ],
+   "aciklama": "Kitap “Yolda olduğumuzu nasıl anlayacağız?” türünden soruların karşı tarafı başarıyı kendi biçiminde tanımlamaya ittiğini söyler. Evet-hayır soruları gerçek benimseme sağlamaz."
+  },
+  {
+   "durum": "Uzun süren bir müzakerede karşı taraf sürekli yeni ve yüksek taleplerle geliyor; sen ise zaman kazanmak istiyorsun.",
+   "soru": "Julie'nin taktiğine en yakın tutum hangisi?",
+   "secenekler": [
+    "Her talebe sakin bir “nasıl” sorusuyla cevap vermek",
+    "Her talebe hemen karşı teklifle cevap verip hızlı bir sonuca gitmek",
+    "Taleplerin hepsini yazılı olarak isteyip bir ay boyunca cevap vermemek",
+    "Karşı tarafı başka bir alıcı bulmakla açıkça tehdit etmek"
+   ],
+   "aciklama": "Julie her talebe bir soruyla cevap verdi; karşı taraf düşünmek için zaman istedi, öfkelenmedi ve kontrol yanılsaması yaşadı."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Cezaevi kuşatması hikâyesinin ana dersi nedir?",
+   "secenekler": [
+    "Mahkûmlarla asla pazarlık yapılmaması gerektiği",
+    "Anlaşmanın uygulanabilir olması ve gerçekten uygulanmasının sağlanması",
+    "Telsiz yerine her zaman cep telefonu kullanılması gerektiği",
+    "Teslim planının yalnızca SWAT tarafından yürütülmesi gerektiği"
+   ],
+   "aciklama": "Müzakerecinin işi sadece anlaşmaya varmak değil; uygulanabilir bir anlaşmaya varmak ve uygulanmasını sağlamaktır."
+  },
+  {
+   "soru": "Voss müzakerecilerin ne olması gerektiğini söyler?",
+   "secenekler": [
+    "Duygusal arabulucular",
+    "Tarafsız hakemler",
+    "Sert pazarlıkçılar",
+    "Karar mimarları"
+   ],
+   "aciklama": "Müzakereciler rıza ve uygulama için sözlü ve sözsüz öğeleri dinamik biçimde tasarlayan karar mimarları (decision architects) olmalıdır."
+  },
+  {
+   "soru": "Voss'un sıralamasında en iyisi hangisidir?",
+   "secenekler": [
+    "Sözlü anlaşma",
+    "İmzalı çek",
+    "Yazılı sözleşme",
+    "Niyet mektubu"
+   ],
+   "aciklama": "Anlaşma güzeldir, sözleşme daha iyidir, imzalı çek en iyisidir; kâr uygulamayla gelir."
+  },
+  {
+   "soru": "José'yi kaçıranlar başlangıçta ne kadar fidye istemişti?",
+   "secenekler": [
+    "500.000 dolar",
+    "5 milyon dolar",
+    "16.500 dolar",
+    "Yaklaşık 1 milyon dolar"
+   ],
+   "aciklama": "Talep 5 milyon dolardı; Julie'nin soruları ve küçük teklifleriyle 16.500 dolara inildi."
+  },
+  {
+   "soru": "Julie'nin sorularının kaçıranların müzakerecisi üzerindeki etkisi neydi?",
+   "secenekler": [
+    "Öfkelenip görüşmeleri bir daha açmamak üzere kesti",
+    "José'yi hemen telefona çıkardı",
+    "Fidyeyi hemen ikiye katladı",
+    "Düşünmek için sürekli zaman istedi ama hiç öfkelenmedi"
+   ],
+   "aciklama": "Müzakereci şaşırdı ve düşünmek için zaman istedi ama öfkelenmedi; soruları cevaplamak ona kontrol yanılsaması veriyordu."
+  },
+  {
+   "soru": "José sonunda nasıl kurtuldu?",
+   "secenekler": [
+    "Fidye ödendikten sonra serbest bırakıldı",
+    "Kolombiya ordusunun düzenlediği bir operasyonla kurtarıldı",
+    "Yağmurlu bir gecede tek gardiyan uyurken kaçtı",
+    "Kaçıranlardan biri onu gizlice bıraktı"
+   ],
+   "aciklama": "Gecikmeler yüzünden bazı gerillalar ayrıldı; geceleri tek bir genç bekçi kaldı ve José sağanak yağmurda pencereden kaçtı."
+  },
+  {
+   "soru": "“Bunu nasıl yapabilirim?” sorusunun karşı tarafı senin durumuna bakmaya itmesine Voss ne ad verir?",
+   "secenekler": [
+    "Zorunlu empati",
+    "Taktiksel empati",
+    "Duygusal çapa",
+    "Kontrol yanılsaması"
+   ],
+   "aciklama": "Voss bu olumlu dinamiğe zorunlu empati (forced empathy) der; öncesinde empati göstermişsen daha da etkilidir."
+  },
+  {
+   "soru": "“Bunu nasıl yapabilirim?” sorusunda en kritik unsur nedir?",
+   "secenekler": [
+    "Ses tonu: suçlama değil, yardım isteği",
+    "Sorunun yazılı olarak sorulması",
+    "Sorunun en başta sorulması",
+    "Sorunun ardından hemen somut bir rakam verilmesi"
+   ],
+   "aciklama": "Aynı cümle hem suçlama hem yardım isteği olarak söylenebilir; ton belirleyicidir."
+  },
+  {
+   "soru": "Voss Kelly'ye ödeme talebini ne zaman yapmasını önerdi?",
+   "secenekler": [
+    "Ayın ilk iş gününde",
+    "Müşteri ondan yeni bir iş istediğinde",
+    "Faturanın vadesi geçer geçmez",
+    "Avukatıyla görüşüp ihtarname hazırladıktan sonra"
+   ],
+   "aciklama": "Hemen kesin bir talepte bulunursa ret durumunda savunmasız kalırdı; müşteri yeni iş isteyince sakin bir “nasıl” sorusu sordu."
+  },
+  {
+   "soru": "Kitaba göre kötü uygulama neye benzetilir?",
+   "secenekler": [
+    "Yanlış ayarlanmış bir pusulaya",
+    "Sızdıran bir gemiye",
+    "Çürük bir temele",
+    "Kârını yiyen bir kansere"
+   ],
+   "aciklama": "Voss: “Kötü uygulama kârlarını yiyen kanserdir.”"
+  },
+  {
+   "soru": "Müzakereye sıklıkla verilen ad hangisidir?",
+   "secenekler": [
+    "Kazan-kazan bulma bilimi",
+    "Karşı tarafı adım adım ve kesin biçimde ikna etmenin matematiği",
+    "Başkasının senin istediğini yapmasına izin verme sanatı",
+    "Ortak paydada buluşma becerisi"
+   ],
+   "aciklama": "İnsanlar kendi fikirleri sandıkları çözümü daha çok çabayla uyguladığı için müzakere “başkasının senin yolunu seçmesine izin verme sanatı”dır."
+  },
+  {
+   "soru": "Karşı tarafın başarıyı kendi biçiminde tanımladığını hissettiren iki soru hangileridir?",
+   "secenekler": [
+    "“Yolda olduğumuzu nasıl anlarız?” ve “Sapınca nasıl düzeltiriz?”",
+    "“Ne zaman başlarız?” ve “Kim sorumlu olacak?”",
+    "“Anlaştık mı?” ve “İmzalayabilir miyiz?”",
+    "“Neden tam olarak bu yolu seçtik?” ve “Masada başka hangi seçenekler var?”"
+   ],
+   "aciklama": "Bu iki “nasıl” sorusuna verilen cevaplar özetlenip “Bu doğru” alındığında karşı tarafın benimsediği anlaşılır."
+  },
+  {
+   "soru": "Voss'a göre uygulama için bastırdığında “Deneyeceğim” cevabı ne anlama gelir?",
+   "secenekler": [
+    "Kişinin elinden geleni yapacağı",
+    "Kişinin daha fazla bilgiye ihtiyacı olduğu",
+    "Kişinin başarısız olmayı planladığı",
+    "Kişinin yetkisinin sınırlı olduğu"
+   ],
+   "aciklama": "“I'll try” aslında “I plan to fail”, yani başarısız olmayı planlıyorum demektir."
+  },
+  {
+   "soru": "Kitaba göre “Haklısın” (You're right) cevabı çoğu zaman neyin göstergesidir?",
+   "secenekler": [
+    "Tam ve gerçek bir benimsemenin",
+    "Karşı tarafın büyük bir taviz vermeye hazır olduğunun",
+    "Konuşulana gerçekten yatırım yapılmadığının",
+    "Anlaşmanın yazılıya dökülebileceğinin"
+   ],
+   "aciklama": "“Haklısın” genellikle kişinin konuyu sahiplenmediğini gösterir; asıl hedef “Bu doğru” (That's right) cevabıdır."
+  },
+  {
+   "soru": "José'nin anlattıklarına göre Julie'nin soruları kaçıranlar arasında ne yarattı?",
+   "secenekler": [
+    "Uzun iç tartışmalara ve koordinasyon ihtiyacına",
+    "Ekibin dağılmasına ve José'nin serbest bırakılmasına",
+    "Müzakerecinin görevden alınmasına",
+    "Fidyenin artırılmasına karar verilmesine"
+   ],
+   "aciklama": "Müzakereci cevaplarını bilemediği sorular yüzünden sürekli ormana geliyor, hepsi toplanıp nasıl cevap vereceklerini tartışıyordu."
+  },
+  {
+   "soru": "Ekvador vakası hangi açıdan Burnham vakasının tersiydi?",
+   "secenekler": [
+    "Bu kez fidye çok daha yüksek ödendi",
+    "Sorular karşı tarafı aynı sayfaya getirdi",
+    "Askerî kurtarma operasyonu bu kez başarılı oldu",
+    "Kaçıranlar tek bir kişiden oluşuyordu"
+   ],
+   "aciklama": "Burnham'da tek kişiyle yapılan anlaşmayı diğerleri reddetmişti; Ekvador'da sorular kaçıranları kendi içlerinde koordine olmaya zorladı."
+  },
+  {
+   "soru": "Düzey II (Level II) oyuncular kimlerdir?",
+   "secenekler": [
+    "Masada doğrudan pazarlık eden ve imza yetkisi taşıyan kıdemli yöneticiler",
+    "Pazarlığı yürüten ikinci kademe müzakereciler",
+    "Müzakereyi kayda alan hukuk danışmanları",
+    "Masada olmayan ama anlaşmayı uygulatabilen ya da engelleyebilenler"
+   ],
+   "aciklama": "Doğrudan dahil olmayan ama sevdikleri anlaşmaları uygulamaya yardım edip sevmediklerini engelleyebilen “masanın arkasındaki” kişilerdir."
+  },
+  {
+   "soru": "Voss'a göre günün sonunda kim çoğu zaman daha önemlidir?",
+   "secenekler": [
+    "Anlaşma yapıcılar",
+    "Hukuk danışmanları",
+    "Anlaşma bozucu olanlar",
+    "Arabulucular"
+   ],
+   "aciklama": "Yazara göre anlaşmayı bozabilecek kişiler çoğu zaman anlaşmayı yapanlardan daha önemlidir."
+  },
+  {
+   "soru": "Florida'daki eğitim anlaşmasını kim bozdu?",
+   "secenekler": [
+    "Şirketin CEO'su",
+    "İnsan kaynakları başkanı",
+    "Şirketin dışarıdan çalıştığı hukuk müşaviri",
+    "Eğitimi alacak bölümün başkanı"
+   ],
+   "aciklama": "CEO ve İK başkanı ikna olmuştu; ama eğitimi alacak bölümün başkanı, belki kendini tehdit altında ya da küçümsenmiş hissettiği için anlaşmayı öldürdü."
+  },
+  {
+   "soru": "Komiteye bağlı bir uygulamada motivasyonları ortaya çıkarmak için önerilen soru hangisidir?",
+   "secenekler": [
+    "“Bu görüşmede olmayanlar ne kadar hazır?”",
+    "“Kararı kim verecek?”",
+    "“Komiteniz bir sonraki toplantıyı ne zaman yapıyor?”",
+    "“İmza yetkisi kimde?”"
+   ],
+   "aciklama": "Kitap “Bu, ekibinizin geri kalanını nasıl etkiliyor?”, “Görüşmede olmayanlar ne kadar ikna olmuş?” gibi kalibre soruları önerir; olgusal kapalı sorular yerine."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Cezaevi telsizi hikâyesi",
+   "arka": "Teslim planını bilmeyen tek bir görevli telsize el koydu; kriz kıl payı atlatıldı."
+  },
+  {
+   "on": "Karar mimarı (decision architect)",
+   "arka": "Rıza ve uygulama için sözlü ve sözsüz öğeleri tasarlayan müzakereci."
+  },
+  {
+   "on": "“Yes” is nothing without “How”",
+   "arka": "“Evet”, “Nasıl” olmadan hiçbir şeydir: kâr anlaşmayla değil uygulamayla gelir."
+  },
+  {
+   "on": "Anlaşma - sözleşme - çek",
+   "arka": "Anlaşma güzeldir, sözleşme daha iyidir, imzalı çek en iyisidir."
+  },
+  {
+   "on": "Gerçek başarı",
+   "arka": "Rehineyi tutanın “Evet” demesi değil, serbest kalan rehinenin “Teşekkür ederim” demesi."
+  },
+  {
+   "on": "José vakası, 2003",
+   "arka": "5 milyon dolarlık talep; Julie'nin “nasıl” sorularıyla 16.500 dolara inildi; José kaçtı."
+  },
+  {
+   "on": "Julie'nin soruları",
+   "arka": "“José'nin yaşadığını nereden bileceğim?”, “O kadarını nasıl bulabiliriz?”"
+  },
+  {
+   "on": "Kibar “hayır” (How/No)",
+   "arka": "“Bunu nasıl yapabilirim?” — “hayır” demeden reddeder, karşı tarafı çözüme iter."
+  },
+  {
+   "on": "Zorunlu empati (forced empathy)",
+   "arka": "“Nasıl” sorusu karşı tarafı senin durumuna bakmaya zorlar."
+  },
+  {
+   "on": "Kelly'nin cümlesi",
+   "arka": "“Yardım etmeyi çok isterim ama bunu nasıl yapabilirim?” — ve parasını aldı."
+  },
+  {
+   "on": "Kötü uygulama",
+   "arka": "Kârını yiyen bir kanser."
+  },
+  {
+   "on": "Müzakerenin tanımı",
+   "arka": "Başkasının senin istediğini yapmasına izin verme sanatı."
+  },
+  {
+   "on": "Uygulama soruları",
+   "arka": "“Yolda olduğumuzu nasıl anlayacağız?” / “Yoldan çıkarsak nasıl ele alacağız?”"
+  },
+  {
+   "on": "“Haklısın” (You're right)",
+   "arka": "Çoğu zaman gerçek benimseme yoktur; hedef “Bu doğru” (That's right)."
+  },
+  {
+   "on": "“Deneyeceğim” (I'll try)",
+   "arka": "Gerçek anlamı: “Başarısız olmayı planlıyorum.”"
+  },
+  {
+   "on": "Ekvador ile Burnham farkı",
+   "arka": "Sorular kaçıranları kendi içinde koordine olmaya zorladı; herkes aynı sayfadaydı."
+  },
+  {
+   "on": "Düzey II oyuncular (Level II)",
+   "arka": "Masanın arkasındakiler: uygulamaya yardım edebilir ya da engelleyebilirler."
+  },
+  {
+   "on": "Anlaşma bozucular",
+   "arka": "Günün sonunda çoğu zaman anlaşma yapıcılardan daha önemlidir."
+  },
+  {
+   "on": "Florida dersi",
+   "arka": "CEO ve İK evet dedi; eğitimi alacak bölümün başkanı anlaşmayı öldürdü."
+  },
+  {
+   "on": "Masanın arkasını yoklayan sorular",
+   "arka": "“Bu herkesi nasıl etkiler?”, “Ekibinizin geri kalanı ne kadar hazır?”"
+  }
+ ],
+ "gorsel_sorular": []
+}

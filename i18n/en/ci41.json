@@ -1,0 +1,522 @@
+{
+ "id": "ci41",
+ "kitap": "cialdini",
+ "bolum": "Chapter 5 — Liking",
+ "baslik": "Liking I: The Power of Friends, Physical Attractiveness, Similarity and Cooperation",
+ "alt": "Why do we say “yes” to people we like, and how do strangers exploit that rule?",
+ "ozet": "According to Cialdini, we find it hard to turn down a request from someone we know and like, and sales professionals use this rule both through our friends and by first getting us to like them. This module covers the factors that produce liking, from the Tupperware party to Joe Girard, through physical attractiveness, similarity, compliments, familiarity and cooperation, to Sherif's summer camp, the jigsaw classroom and the Good Cop/Bad Cop tactic. For each factor you learn both how to use it honestly and how to protect yourself against it.",
+ "dersler": [
+  {
+   "baslik": "The Tupperware party: The real salesperson is your friend",
+   "metin": "According to the book, the rule is simple: we prefer to say “yes” to the requests of someone we know and like. What is surprising is the way this rule is used in hundreds of ways by total strangers. Cialdini points to the Tupperware home party as the clearest example. At the party, reciprocation (games and a gift for everyone), commitment (participants describing in front of everyone how they use the products they already own) and social proof (each purchase influences the others) are all at work. But the real power lies in the fact that the request to buy comes not from the unknown demonstrator but from the hostess, a friend who gets a percentage of every sale. According to consumer researchers Frenzer and Davis, the social bond with the hostess is twice as likely to determine a purchase as preference for the product itself. The book reports that Tupperware sales exceed $2.5 million a day and that a Tupperware party starts somewhere every 2.7 seconds. One woman describes going even though she didn't need any containers, simply because a friend invited her, and then feeling she had to buy something once she was there.",
+   "noktalar": [
+    "The rule: we tend to say “yes” to people we know and like",
+    "Reciprocation, commitment and social proof also operate at the party",
+    "The real requester: the hostess friend who takes a cut of the sales",
+    "The social bond is twice as decisive as product preference (Frenzer and Davis)",
+    "Guests are aware of the pressure but don't know how to escape it"
+   ]
+  },
+  {
+   "baslik": "A friend's name is enough: Fund-raising and the “endless chain”",
+   "metin": "Charities ask volunteers to collect donations near their own homes, because it is much harder to say no to a neighbor or a friend. According to the book, the friend doesn't even have to be present; often, just the mention of the friend's name is enough. The Shaklee Corporation, which sells home-related products door to door, teaches its salespeople the “endless chain” method. A customer who admits to liking a product is asked for the names of friends who might also like it; those people are approached, and new names are collected from them in turn. The salesperson arrives at the door saying a friend suggested the visit, and turning him away feels almost like rejecting the friend. The company's manual likens this method to having half the sale made before you even walk through the door.",
+   "noktalar": [
+    "Fund-raisers are assigned to their own neighborhoods",
+    "Even the mere name of a friend creates pressure",
+    "Endless chain: asking a satisfied customer for a list of friends",
+    "“Your friend suggested I call on you” turns a refusal into rejecting the friend",
+    "Shaklee manual: as if half the sale were made in advance"
+   ]
+  },
+  {
+   "baslik": "Joe Girard's formula: A fair price + a salesperson you like",
+   "metin": "When there is no existing friendship to draw on, the professionals' strategy is direct: first get us to like them. Joe Girard, who sold Chevrolets in Detroit, earned more than $200,000 a year not as an executive or a dealership owner but as a salesman on the showroom floor. For twelve years straight he won the title of “number one car salesman,” he averaged more than five cars and trucks sold every day he worked, and the Guinness Book of World Records called him the world's “greatest car salesman.” His formula consisted of two things: a fair price and someone people liked to buy from. According to Cialdini, this formula leaves an important question open: What causes one person to like another? The rest of the chapter examines the factors social scientists have found to be reliable: physical attractiveness, similarity, compliments, contact and cooperation, and conditioning and association.",
+   "noktalar": [
+    "Without an existing friendship, they first get us to like them",
+    "Girard: number one for 12 years straight, more than 5 vehicles a day",
+    "Formula: a fair price + a salesperson you like",
+    "The real question: what produces liking?",
+    "Factors: attractiveness, similarity, compliments, contact/cooperation, association"
+   ]
+  },
+  {
+   "baslik": "Physical attractiveness and the halo effect",
+   "metin": "According to the book, there seems to be an automatic click, whirr response to attractive people, and it is a halo effect: one positive characteristic dominates the way the whole person is viewed. Without realizing it, we assign talent, kindness, honesty and intelligence to good-looking people. In Canadian federal elections, attractive candidates received more than two and a half times as many votes as unattractive ones; yet 73 percent of voters denied in the strongest possible terms that appearance had influenced them, and only 14 percent even allowed for the possibility. In a simulated job interview, the applicants' good grooming accounted for more favorable hiring decisions than their job qualifications did. In a Pennsylvania study of 74 male defendants, the handsome ones received significantly lighter sentences and were twice as likely to avoid jail. In a staged negligence trial, when the defendant was better looking than the victim the average award was $5,623, but when the victim was more attractive it was $10,051; female and male jurors showed the same bias. Attractive people get more help and are more persuasive with audiences; in a helping study, good-looking men and women received more help even from members of their own sex. According to studies in elementary schools, adults view aggressive acts as less naughty when an attractive child commits them, and teachers presume good-looking children to be more intelligent. That is why sales training programs include grooming hints, and, according to the book, con artists tend to be handsome and pretty.",
+   "noktalar": [
+    "Halo effect: one positive trait colors the entire perception",
+    "Canada: attractive candidates got over 2.5 times the votes; 73% of voters deny the effect",
+    "Job interview: grooming mattered more than qualifications",
+    "Court: attractive defendants twice as likely to avoid jail; awards of $5,623 vs. $10,051",
+    "Exception: when the attractive person is seen as a direct rival, especially a romantic rival"
+   ]
+  },
+  {
+   "baslik": "Similarity: We like people who are like us",
+   "metin": "Most people are average-looking; another of the most effective ways to produce liking is similarity. We like people who are similar to us in opinions, personality traits, background or lifestyle. In the early 1970s, researchers dressed in either “hippie” or “straight” clothing asked students for a dime to make a phone call: when their clothes matched the student's style, the request was granted more than two-thirds of the time; when they differed, less than half the time. At an antiwar march, people were more likely to sign the petition of someone dressed like themselves, and to do so without reading it. Car salespeople look for clues while examining a trade-in: if there is camping gear in the trunk, they mention how they love to get away from the city; if there are golf balls on the back seat, they talk about hoping to play golf; if the car was bought in another state, they say they or their spouse were born there. A researcher who examined insurance sales records found that customers were more likely to buy a policy from a salesperson who was like them in age, religion, politics and smoking habits. Sales training programs now urge trainees to “mirror and match” the customer's body posture, mood and verbal style. Cialdini advises special caution in the presence of people who claim, or simply seem, to be “just like you.”",
+   "noktalar": [
+    "Similarity in opinions, personality, background and lifestyle produces liking",
+    "Similar clothing: two-thirds complied; dissimilar clothing: less than half",
+    "The petition of a similarly dressed person was signed without being read",
+    "Insurance: similarity in age, religion, politics and smoking increased sales",
+    "Mirror and match: posture, mood, verbal style"
+   ]
+  },
+  {
+   "baslik": "Compliments: Our weakness for praise",
+   "metin": "Actor McLean Stevenson once joked about how his wife “tricked” him into marriage: “She said she liked me.” According to the book, the information that someone likes us produces liking and willing compliance in return. Joe Girard sent each of his more than thirteen thousand former customers a greeting card every month; the holiday greeting changed, but the message printed on the face of the card never varied: “I like you.” Printing and mailing more than 150,000 such impersonal cards a year looks foolish at first glance, but according to Cialdini we have an incredible weakness for flattery. In an experiment with men in North Carolina, participants received only positive, only negative, or mixed comments from someone who needed a favor from them. Three findings emerged: the person who offered only praise was liked best; this held even though the participants knew he stood to gain from their liking; and the praise produced just as much liking whether or not it was accurate. The limit is this: our gullibility declines when we are sure the flatterer is trying to manipulate us.",
+   "noktalar": [
+    "Learning that someone likes us produces liking in return",
+    "Girard sent an “I like you” card to 13,000+ customers every month",
+    "Experiment: the person who only praised was liked best",
+    "The effect persisted even though the flatterer's motive was known",
+    "Inaccurate praise produced just as much liking"
+   ]
+  },
+  {
+   "baslik": "Familiarity: The more we see, the more we like",
+   "metin": "According to the book, we generally like things that are familiar to us. Cialdini proposes an experiment: have two prints made of a photograph of your face, one normal and one with left and right reversed. In a study with women in Milwaukee, the women's friends preferred the true print, while the women themselves preferred the mirror image, because everyone liked the face they saw most often. Familiarity even affects election results: in Ohio, an attorney general candidate given little chance of winning changed his last name shortly before the election to Brown, a name with a long political tradition in the state, and won. In one experiment, faces were flashed on a screen so quickly that participants believed they had never seen them; yet the more often a face had been shown, the more participants later liked that person and the more persuasive they found his views. In other words, the effect of familiarity on liking often operates outside conscious awareness.",
+   "noktalar": [
+    "We like what is familiar",
+    "Mirror experiment: friends chose the true face, the person chose the mirror image",
+    "Ohio: the candidate who changed his name to Brown won",
+    "Even unnoticed repetition increased liking and persuasiveness",
+    "The effect is largely unconscious"
+   ]
+  },
+  {
+   "baslik": "Contact is not always enough: The competitive classroom and school desegregation",
+   "metin": "Some people proposed improving race relations simply by providing more “contact.” According to the book, research on school desegregation showed the opposite picture: desegregation tended to increase prejudice rather than reduce it. There are two reasons. Students still cluster with their own ethnic groups at school; and repeated contact under unpleasant conditions such as frustration, conflict or competition decreases liking. Psychologist Elliot Aronson, who consulted for the Austin schools, describes the classroom in which the teacher asks a question, a few children wave their hands and the rest try to make themselves invisible as a high-stakes competitive game for the teacher's approval. In this system, children who fail envy the successful ones and put them down as “teacher's pets,” while the successful children hold the others in contempt, calling them “dumb” or “stupid.” Even so, Cialdini does not recommend abandoning desegregation: the academic performance of minority students is ten times more likely to increase significantly than to decline significantly, and the achievement of white students stays stable. In the book's words, we must be careful not to throw out the baby because it is sitting in some dirty bath water.",
+   "noktalar": [
+    "Mere contact did not reduce prejudice; it often increased it",
+    "At school, groups still cluster among themselves",
+    "Contact amid competition and conflict reduces liking",
+    "Aronson: the classroom as a competitive game for the teacher's approval",
+    "An increase in minority achievement is 10 times more likely than a decline"
+   ]
+  },
+  {
+   "baslik": "Sherif's summer camp: Shared goals that turn rivals into friends",
+   "metin": "Turkish-born social scientist Muzafer Sherif studied intergroup conflict at summer camps for boys; the boys did not know they were part of an experiment. Simply separating them into two residence cabins was enough to stimulate a “we vs. they” feeling, and assigning names to the groups (the Eagles and the Rattlers) accelerated the rivalry. Tugs-of-war, treasure hunts and sports competitions led to name-calling, cabin raids, flag burning and food fights in the mess hall. The researchers first tried bringing the groups together more often; even in pleasant settings such as movies and social events the result was a disaster: picnics turned into food fights and lines into shoving matches. The solution was to create situations in which competition would harm everyone and cooperation was necessary: pushing and pulling together to free the single camp truck that had gotten stuck, finding and repairing together the damage to the camp's water supply line, and pooling their money to rent a movie the camp couldn't afford. Over time the taunting stopped, the boys sat mixed together at the tables, names from the other group appeared on best-friend lists, and some boys thanked the researchers for the chance to re-rate their friends because their opinions had changed. This time the boys themselves asked to ride home together on a single bus, something that would once have caused chaos, and one group even used its last five dollars to buy milkshakes for its former rivals. The decisive factors were shared goals imposed from outside and success achieved together.",
+   "noktalar": [
+    "Separate cabins and group names alone create “we vs. they”",
+    "Competitive games inflamed the hostility",
+    "Contact in pleasant settings did not resolve it either",
+    "Solution: shared goals that require cooperation (truck, water, movie)",
+    "After shared success, hostility becomes hard to maintain"
+   ]
+  },
+  {
+   "baslik": "The jigsaw classroom and the story of Carlos",
+   "metin": "In the jigsaw classroom developed by Elliot Aronson and his colleagues, students are divided into teams and each student is given only one piece of the information needed for an upcoming test; everyone takes turns teaching, and everyone depends on everyone else. In newly desegregated classes, this method produced significantly more friendship and less prejudice than traditional classrooms in the same schools; minority students' self-esteem, liking for school and test scores improved, and white students' self-esteem and liking for school also rose, with scores at least as good as in traditional classes. Carlos, a Mexican-American boy with weak English, had learned over the years to keep quiet because he was ridiculed; the teacher never called on him either, which sent the class the message “Carlos is stupid.” When he struggled while reporting on Joseph Pulitzer's middle years in his jigsaw group, Mary made fun of him; the observer pointed out that teasing might be fun but would not help them on the test an hour later. The children realized that the only way to learn Carlos's section was to listen to him, and they turned into good questioners who drew him out; Carlos relaxed and began to see his classmates not as tormentors but as friends. Cialdini nonetheless warns against becoming overly enthusiastic about a single, simple solution, and says research is needed on how often, in what doses, at what ages and with which groups the method works. He adds that it may meet resistance because it can diminish the teacher's role, and that competition is also a valuable motivator; the goal is not to eliminate competition but to break its monopoly.",
+   "noktalar": [
+    "Each student carries one piece of the information; everyone depends on everyone",
+    "Result: more friendship, less prejudice, better self-esteem",
+    "Carlos: a silenced student and the teacher's “conspiracy of silence”",
+    "Once the reward conditions changed, ridicule stopped paying off",
+    "The goal is not to eliminate competition but to break its monopoly"
+   ]
+  },
+  {
+   "baslik": "Cooperation at the sales table and Good Cop/Bad Cop",
+   "metin": "Cialdini puts the claim that cooperation produces liking through what he calls the acid test: Do compliance professionals point out cooperation, amplify it, or even manufacture it? The answer is yes: they try to show that they are working for the same goals as we are, that they are in essence our teammates. The most familiar example is the car salesman who takes our side and “does battle” with his boss to secure us a better price. A more spectacular example comes from police interrogation: the courts have banned many methods of extracting confessions but have found nothing illegal in subtle psychology, which is why ploys like Good Cop/Bad Cop have become common. Bad Cop curses, kicks the chair and says he will use his friends in the district attorney's office to ensure the maximum sentence. Good Cop first calms him down, then addresses the suspect by name, points out details in his favor, pays for a coffee out of his own pocket and, once they are alone, says: “If we work together on this, we can cut that five years down to two, maybe one.” According to the book, the tactic works for four reasons: fear of a long prison term; the contrast principle, which makes Good Cop look exceptionally reasonable next to the angry officer; the reciprocity pressure created by Good Cop's favors; and, most important, giving the suspect the feeling that someone is on his side, working for him. For a suspect in deep trouble, that person takes on the character of a savior, and from there becomes a trusted father confessor.",
+   "noktalar": [
+    "Acid test: professionals point out, amplify and manufacture cooperation",
+    "The salesperson who “does battle” with the boss = a fake teammate",
+    "Good Cop/Bad Cop: fear + contrast + reciprocity + the “I'm on your side” feeling",
+    "The strongest reason: the sense that someone is on your side",
+    "For a person in trouble, the helper becomes a savior"
+   ]
+  }
+ ],
+ "puf": [
+  "When a sales offer comes through a friend, ask yourself: “Would I buy this product from a stranger?”",
+  "Saying no to a friend is not rejecting the friendship; keep a sentence ready such as “I support you, but I don't need this product.”",
+  "If you are visiting a new client on a referral, use the referrer's name only if you have permission and it is true.",
+  "According to the book, looking well groomed increases your impact in sales, presentations and job interviews; people often don't realize they are influenced by it.",
+  "When hiring, choosing a partner or making an investment, score the criteria in writing; the halo effect works best when it goes unnoticed.",
+  "Find and mention genuine common ground with the other person (hometown, hobby, experience); fabricated similarity destroys trust once it comes out.",
+  "If someone's posture, tone of voice and hobbies match yours a little too perfectly, pause for a moment: it may be the mirror-and-match technique.",
+  "Make compliments specific and sincere; according to the book, praise is powerful, but its effect fades when manipulation becomes obvious.",
+  "Separate the praise showered on you from your decision: according to the experiment, even inaccurate praise can produce liking.",
+  "Build regular, pleasant contact with a new client or acquaintance; familiarity increases liking.",
+  "In teams locked in competition and conflict, increasing contact is not the answer; set shared goals and interdependent tasks.",
+  "Bring a quiet person into the meeting with a task where their contribution benefits everyone (the Carlos lesson).",
+  "When a salesperson says “I fought the boss for you,” separate the feeling of being teammates from the value of the price.",
+  "If you are negotiating with two people, one harsh and one gentle, evaluate the gentle one's offer on its own; contrast makes it look better than it is."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Your close friend Selin is hosting a cosmetics party at her home and gets a cut of every sale. You don't need these products, but you want to go.",
+   "soru": "As someone who knows the book's liking rule, what is the healthiest approach?",
+   "secenekler": [
+    "Go, keep the friendship separate from the product, and politely decline to buy if you don't need anything",
+    "Skip the party and offer your friend no explanation at all",
+    "Buy a few of the cheapest products so the friendship isn't damaged",
+    "Openly criticize the demonstrator's sales method in front of everyone at the party"
+   ],
+   "aciklama": "In the Tupperware example, the pressure comes from the friendship. Maintaining the friendship and buying the product are separate decisions; keeping them apart protects both the relationship and your budget."
+  },
+  {
+   "durum": "An insurance agent says on the phone, “Your cousin Ahmet suggested I call you.” You have never discussed this with Ahmet.",
+   "soru": "What is the most sensible first step in this situation?",
+   "secenekler": [
+    "Accept the meeting immediately and unconditionally so as not to offend Ahmet",
+    "Be rude to the agent and hang up without saying anything",
+    "First ask the agent for the details of Ahmet's own policy",
+    "Check with Ahmet and weigh the offer against your own needs"
+   ],
+   "aciklama": "In the endless chain method, the friend's name makes refusal harder. Verifying the name and basing the decision on whether the product suits you takes the friendship pressure out of the equation."
+  },
+  {
+   "durum": "At a car dealership, the salesperson notices the camping gear in your trunk, and ten minutes later says that he goes camping on weekends too, and was even born in your city.",
+   "soru": "According to the book, what should you watch out for here?",
+   "secenekler": [
+    "Similarity produces liking; the “just like me” feeling may be a tactic",
+    "Claims of similarity are always lies; you should leave at once for another dealer",
+    "A salesperson with a shared hobby gives better prices; no need to negotiate",
+    "A claim of a shared hometown triggers the rule of reciprocation"
+   ],
+   "aciklama": "The book describes how car salespeople are trained to gather clues from the trade-in and build similarity. The similarity may well be true, but you should base your decision not on it but on the value of the car and the deal."
+  },
+  {
+   "durum": "Two sub-teams on your team (sales and operations) constantly blame each other. Your manager says, “Let's do more joint activities; have them go out to lunch together.”",
+   "soru": "According to Sherif's camp experiment, which step would be most effective?",
+   "secenekler": [
+    "Pit the two teams against each other in a monthly performance contest with a leaderboard",
+    "Set a shared goal that the two teams can only achieve together",
+    "Organize more frequent joint lunches and social events",
+    "Separate the teams completely and cut off contact"
+   ],
+   "aciklama": "In Sherif's camp, even contact in pleasant settings did not resolve the hostility, and competition increased it. Lasting change came from shared goals that made cooperation necessary."
+  },
+  {
+   "durum": "In a training group, one participant never speaks because of their accent; the others don't even listen to them. You are leading the group.",
+   "soru": "Following the logic of the jigsaw classroom, what is the best move?",
+   "secenekler": [
+    "Never push them to speak and leave them entirely comfortable in their silence",
+    "Encourage them by giving them extra speaking time in front of the group",
+    "Give everyone a separate piece of information and make the presentation interdependent",
+    "Scold the other participants for not listening to them"
+   ],
+   "aciklama": "In the Carlos example, the teacher's never calling on him sent the message that he didn't matter. Having him carry a piece of the information made listening to him serve the others' own interests."
+  },
+  {
+   "durum": "At a meeting about buying a house, there are two people from the real estate company. One is harsh and shouts, “We won't go below this price”; the other takes you aside and says, “I'm on your side; if you sign now, I'll talk him into it.”",
+   "soru": "What is the right response to this setup?",
+   "secenekler": [
+    "Trust the gentle one and sign his offer immediately",
+    "Launch into a direct and tough negotiation with the harsh one",
+    "Accuse both of lying and end the meeting on the spot",
+    "Weigh the gentle one's offer independently of the contrast"
+   ],
+   "aciklama": "In the Good Cop/Bad Cop structure, contrast, reciprocity and the “I'm on your side” feeling work together. You need to evaluate the offer independently of the relief you feel in the face of harshness."
+  },
+  {
+   "durum": "You are going to your first meeting with a new client. You have read the book's chapter on liking and want to stay ethical.",
+   "soru": "Which preparation is both effective and honest?",
+   "secenekler": [
+    "Find out the client's hobbies and pretend to share them",
+    "Show up well groomed and find and mention genuine common ground",
+    "Lavishly praise everything the client says",
+    "Use a mutual acquaintance's name without their permission"
+   ],
+   "aciklama": "According to the book, good grooming and genuine similarities increase liking, and they are honest. A fabricated hobby, an unauthorized name or fake praise destroys trust once it comes out."
+  },
+  {
+   "durum": "A friend keeps pitching you an investment opportunity, saying, “You're so smart; someone like you would definitely get into this.”",
+   "soru": "What does the North Carolina compliments experiment say about this situation?",
+   "secenekler": [
+    "Praise only has an effect when it is accurate",
+    "If you know the flatterer has something to gain, the effect disappears completely",
+    "Praise can produce liking even when it is inaccurate or self-serving",
+    "The person who gives mixed comments is the one liked best"
+   ],
+   "aciklama": "In the experiment, the person who only praised was liked best; the effect held even though the participants knew his motive and the praise was not accurate. You should separate the investment from the praise and evaluate it on your own data."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Cialdini, where does the real power of the Tupperware party come from?",
+   "secenekler": [
+    "From the demonstrator's entertaining presentation",
+    "From the request coming from a friend who gets a cut",
+    "From the products being cheaper than store competitors",
+    "From the gift raffle held at the party"
+   ],
+   "aciklama": "Reciprocation, commitment and social proof are present too, but the real power is the presence of the hostess friend who gets a percentage of every sale."
+  },
+  {
+   "soru": "According to Frenzer and Davis, how likely is the social bond with the hostess to determine a purchase at home parties, compared with product preference?",
+   "secenekler": [
+    "Twice as likely",
+    "About equally likely",
+    "Three times as likely",
+    "Half as likely"
+   ],
+   "aciklama": "According to the research, the strength of the social bond is twice as decisive as liking the product."
+  },
+  {
+   "soru": "At a Tupperware party, guests describe in front of everyone how they use the products they already own. Which principle is this based on?",
+   "secenekler": [
+    "Reciprocation and a sense of obligation",
+    "Commitment and consistency",
+    "Scarcity and urgency",
+    "Authority and expertise"
+   ],
+   "aciklama": "A public account creates a commitment; this is the consistency principle. The gifts engage reciprocation, and the chain of purchases engages social proof."
+  },
+  {
+   "soru": "In Shaklee's “endless chain” method, what makes refusal difficult?",
+   "secenekler": [
+    "The salesperson offering a discount",
+    "The product being available in limited numbers",
+    "The salesperson holding an expert title",
+    "A friend's name being mentioned at the door"
+   ],
+   "aciklama": "When the salesperson says your friend suggested the visit, turning him away feels almost like rejecting the friend."
+  },
+  {
+   "soru": "How did Joe Girard sum up the formula for his success?",
+   "secenekler": [
+    "Limited stock and a deadline",
+    "A low price and fast delivery",
+    "A long warranty and free servicing",
+    "A fair price and a salesperson people like"
+   ],
+   "aciklama": "According to Girard, two things are enough: a fair price and someone people like to buy from."
+  },
+  {
+   "soru": "Which definition best describes the halo effect?",
+   "secenekler": [
+    "A person seeing their own abilities as much better than they are",
+    "One positive characteristic dominating the whole perception of a person",
+    "A crowd making an individual seem more valuable",
+    "A celebrity transferring their own image to a product"
+   ],
+   "aciklama": "In the halo effect, a single positive trait such as physical attractiveness also colors the perception of other traits such as intelligence, honesty and talent."
+  },
+  {
+   "soru": "In the Canadian election research, what percentage of voters flatly denied that appearance had influenced them?",
+   "secenekler": [
+    "14 percent",
+    "About half",
+    "73 percent",
+    "95 percent"
+   ],
+   "aciklama": "Although attractive candidates received more than 2.5 times as many votes, 73% of voters denied the effect; only 14% allowed for the possibility."
+  },
+  {
+   "soru": "In the Pennsylvania defendant study, how likely were attractive defendants to avoid jail?",
+   "secenekler": [
+    "Just as likely as the others",
+    "Half as likely",
+    "Three times as likely",
+    "Twice as likely"
+   ],
+   "aciklama": "Among 74 male defendants, the handsome ones received significantly lighter sentences and were twice as likely to avoid jail."
+  },
+  {
+   "soru": "According to the book, what is an important exception to the advantage that attractiveness provides?",
+   "secenekler": [
+    "When the person is of the opposite sex",
+    "When the person is older",
+    "When the person is seen as a direct rival",
+    "When the person comes from a foreign country"
+   ],
+   "aciklama": "Cialdini says an exception to the rule can be expected when the attractive person is seen as a direct rival, especially a romantic rival."
+  },
+  {
+   "soru": "In the 1970s “hippie/straight” clothing experiment, when was the request granted more than two-thirds of the time?",
+   "secenekler": [
+    "When the requester was dressed more smartly in a suit",
+    "When the requester was a woman",
+    "When the requester offered a reasonable justification",
+    "When both parties' clothing styles were the same"
+   ],
+   "aciklama": "When the clothes were similar, the request for a dime was granted more than two-thirds of the time; when they differed, less than half the time."
+  },
+  {
+   "soru": "What striking result about similarity did the antiwar march experiment show?",
+   "secenekler": [
+    "Marchers grew more suspicious of a similarly dressed person",
+    "A similarly dressed person's petition was signed without being read",
+    "Only the leaders of the march agreed to sign the petition",
+    "Similarity of clothing had no effect at all on signing"
+   ],
+   "aciklama": "Marchers were more likely to sign the petition of someone dressed like them, and to do so without reading it: a perfect click, whirr response."
+  },
+  {
+   "soru": "In the research on insurance sales records, which similarities increased sales?",
+   "secenekler": [
+    "Age, religion, politics and smoking habits",
+    "Education level, income and occupation",
+    "Height, weight, hair color and clothing style",
+    "City, neighborhood and school attended"
+   ],
+   "aciklama": "Customers were more likely to buy a policy from a salesperson who was similar to them in age, religion, politics and cigarette-smoking habits."
+  },
+  {
+   "soru": "What was the message that never changed on the card Joe Girard sent his former customers every month?",
+   "secenekler": [
+    "“Your special discount for this month”",
+    "“Thank you”",
+    "“I like you”",
+    "“The new models are in”"
+   ],
+   "aciklama": "Although the holiday greeting changed, the face of the card carried only “I like you” and Girard's name."
+  },
+  {
+   "soru": "Which of the following is NOT one of the findings of the North Carolina compliments experiment?",
+   "secenekler": [
+    "The person who gave mixed comments was found most trustworthy",
+    "Praise produced liking even when it was inaccurate",
+    "Knowing the flatterer's motive did not eliminate the effect",
+    "The person who made only positive comments was liked best"
+   ],
+   "aciklama": "The standout in the experiment was not the person who gave mixed comments but the one who only praised. The other three statements are findings of the experiment."
+  },
+  {
+   "soru": "In the mirror-photograph experiment, why does a person prefer the reversed image of their own face?",
+   "secenekler": [
+    "The reversed image makes the face look more symmetrical and even",
+    "The reversed image shows fewer flaws",
+    "It is more familiar because they see it in the mirror every day",
+    "They want to look different from their friends"
+   ],
+   "aciklama": "Everyone likes the most familiar face: friends choose the face the world sees, while the person chooses the face they see in the mirror."
+  },
+  {
+   "soru": "What does the example of the Ohio attorney general election show?",
+   "secenekler": [
+    "That celebrity endorsement is decisive",
+    "That voters read candidates' platforms carefully",
+    "That a familiar-sounding name can win votes",
+    "That aggressive campaigns win"
+   ],
+   "aciklama": "The underdog won after changing his last name to Brown, a long-established political family name; familiarity produces liking and preference."
+  },
+  {
+   "soru": "According to the book, why did mere contact often increase prejudice under school desegregation?",
+   "secenekler": [
+    "Because most teachers openly opposed desegregation",
+    "Because the contact took place under competitive, unpleasant conditions",
+    "Because the students never encountered each other",
+    "Because parents pulled their children out of school"
+   ],
+   "aciklama": "Repeated contact amid frustration, conflict and competition reduces liking, and the typical classroom produces exactly these conditions."
+  },
+  {
+   "soru": "What finally resolved the hostility at Sherif's camp?",
+   "secenekler": [
+    "Taking the groups to joint movies more often",
+    "Separating the leaders from each other",
+    "Increasing the prizes for the competitions",
+    "Shared goals that made cooperation necessary"
+   ],
+   "aciklama": "Shared goals such as the stuck truck, the broken water supply and the jointly paid movie gradually ended the hostility."
+  },
+  {
+   "soru": "In the jigsaw classroom, why did Carlos's group stop making fun of him?",
+   "secenekler": [
+    "Because they needed his information to prepare for the test",
+    "Because Carlos quickly improved his English",
+    "Because the teacher punished those who teased",
+    "Because the observer said outright that he would lower the teasers' grades"
+   ],
+   "aciklama": "The observer changed the reward conditions: teasing gained them nothing, while learning Carlos's section was necessary for the test."
+  },
+  {
+   "soru": "According to Cialdini, what is the greatest source of the Good Cop/Bad Cop tactic's effect?",
+   "secenekler": [
+    "Making the suspect feel he has an ally on his side",
+    "The threats voiced by Bad Cop being entirely real",
+    "Good Cop's legal knowledge and interrogation experience",
+    "The interrogation lasting for hours and physically exhausting the suspect"
+   ],
+   "aciklama": "Fear, contrast and reciprocity play a role too, but the main reason is giving the suspect the feeling that someone is working with him and for him."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The liking rule",
+   "arka": "The tendency to say yes to requests from people we know and like; strangers use it in hundreds of ways."
+  },
+  {
+   "on": "The real power of the Tupperware party",
+   "arka": "The request comes from the hostess friend, who gets a cut of every sale."
+  },
+  {
+   "on": "Frenzer and Davis finding",
+   "arka": "The social bond with the hostess is twice as likely to determine a purchase as product preference."
+  },
+  {
+   "on": "Endless chain",
+   "arka": "Getting friends' names from a satisfied customer and approaching them with “your friend suggested I call on you.”"
+  },
+  {
+   "on": "Joe Girard's formula",
+   "arka": "A fair price + a salesperson people like to buy from."
+  },
+  {
+   "on": "Halo effect",
+   "arka": "One positive characteristic (e.g., attractiveness) dominating the whole perception of a person."
+  },
+  {
+   "on": "Canadian elections",
+   "arka": "Attractive candidates got more than 2.5 times as many votes; 73% of voters flatly denied the effect, and only 14% allowed for the possibility."
+  },
+  {
+   "on": "Negligence trial damages",
+   "arka": "Average of $5,623 when the defendant was more attractive, $10,051 when the victim was more attractive."
+  },
+  {
+   "on": "Similarity",
+   "arka": "We like people who resemble us in opinions, personality, background and lifestyle; even small similarities work."
+  },
+  {
+   "on": "Mirror and match",
+   "arka": "A sales-training technique of reflecting the customer's body posture, mood and verbal style."
+  },
+  {
+   "on": "The “I like you” cards",
+   "arka": "Cards Girard sent every month to 13,000+ former customers, more than 150,000 a year."
+  },
+  {
+   "on": "North Carolina compliments experiment",
+   "arka": "The person who only praised was liked best, even when his motive was known and the praise was inaccurate."
+  },
+  {
+   "on": "Mirror-photograph experiment",
+   "arka": "Friends chose the true image, the person chose the mirror image: everyone likes what is familiar."
+  },
+  {
+   "on": "Contact under unpleasant conditions",
+   "arka": "Repeated contact amid frustration, conflict or competition reduces liking."
+  },
+  {
+   "on": "Sherif's summer camp",
+   "arka": "The Eagles and the Rattlers: competition produced hostility, shared goals resolved it."
+  },
+  {
+   "on": "Jigsaw classroom",
+   "arka": "Each student is given one piece of the information; everyone must teach one another."
+  },
+  {
+   "on": "The Carlos lesson",
+   "arka": "A silenced student was listened to and liked once his information became necessary."
+  },
+  {
+   "on": "The cooperation acid test",
+   "arka": "Professionals point out, amplify or manufacture cooperation: “We're on the same team.”"
+  },
+  {
+   "on": "Good Cop/Bad Cop",
+   "arka": "Fear + contrast + reciprocity + the “I'm on your side” feeling; the last is the strongest."
+  },
+  {
+   "on": "Desegregation and minority achievement",
+   "arka": "A significant increase in minority students' achievement is 10 times more likely than a significant decline."
+  }
+ ],
+ "gorsel_sorular": []
+}

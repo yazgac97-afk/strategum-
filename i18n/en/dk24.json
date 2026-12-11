@@ -1,0 +1,575 @@
+{
+ "id": "dk24",
+ "kitap": "kahneman",
+ "bolum": "Part 2 — Heuristics and Biases",
+ "baslik": "Availability, Emotion, and Risk",
+ "alt": "Causes of death, the affect heuristic, the experts-versus-public debate, and availability cascades",
+ "ozet": "Availability deeply distorts the perception of risk: causes of death that get heavy media coverage are thought to be more frequent than they are, and quiet ones rarer. Slovic’s affect heuristic shows how the question “Do I like it?” substitutes for “What do I think about it?” Kahneman describes the debate between Slovic and Sunstein over risk policy, availability cascades, and probability neglect.",
+ "dersler": [
+  {
+   "baslik": "The cycle of disaster, concern and complacency: Kunreuther’s observation",
+   "metin": "The economist Howard Kunreuther noticed that availability effects explain the pattern of insurance purchase and protective action after disasters. Victims and near victims are very concerned after a disaster. After each significant earthquake, Californians are for a while diligent in buying insurance and taking precautions: they tie down their boilers, seal their basement doors against floods, and keep emergency supplies in good order. But the memory of the disaster dims over time, and worry and diligence fade with it. This dynamic of memory explains the recurrent cycles of disaster, concern and growing complacency familiar to students of large-scale emergencies. Kunreuther also observed that protective actions by individuals or governments are usually designed to be adequate to the worst disaster actually experienced. Since pharaonic Egypt, societies have tracked the high-water mark of rivers that periodically flood and prepared accordingly, assuming that floods will not rise higher. Images of a worse disaster do not come easily to mind.",
+   "noktalar": [
+    "After a disaster, insurance and precautions rise; as the memory fades, they decline",
+    "The cycle: disaster → concern → growing complacency",
+    "Precautions are designed for the worst disaster actually experienced",
+    "Pharaonic Egypt: preparing for the high-water mark",
+    "Images of something worse do not come easily to mind"
+   ]
+  },
+  {
+   "baslik": "The causes-of-death study: how the media distort perception",
+   "metin": "In Eugene, Paul Slovic, his longtime collaborator Sarah Lichtenstein and their former student Baruch Fischhoff carried out groundbreaking research on public perceptions of risk. Participants were given pairs of causes of death, such as diabetes and asthma or stroke and accidents: which is more frequent, and what is the ratio? Their judgments were compared with the health statistics of the time. Although strokes cause almost twice as many deaths as all accidents combined, 80% of respondents judged accidental death to be more likely. Tornadoes were seen as more frequent killers than asthma, although asthma caused 20 times more deaths. Death by lightning was judged less likely than death from botulism, although it was 52 times more frequent. Death by disease was 18 times as likely as accidental death, but the two were judged about equally likely. Death by accidents was judged to be more than 300 times more likely than death by diabetes, but the true ratio was 1:4.",
+   "noktalar": [
+    "Stroke ≈ twice all accidents; yet 80% judged accidents more likely",
+    "Asthma 20 times deadlier than tornadoes; tornadoes judged more frequent",
+    "Lightning 52 times more frequent than botulism; judged less likely",
+    "Disease 18 times as likely as accidents; judged equal",
+    "Accidents judged 300+ times diabetes; the true ratio is 1:4"
+   ]
+  },
+  {
+   "baslik": "The world in our heads is not a replica of reality",
+   "metin": "The lesson is clear: estimates of causes of death are warped by the way the media cover them. Coverage is itself biased toward novelty and poignancy. The media do not just shape what the public is interested in; they are also shaped by the public — editors cannot ignore the public’s demand that certain topics and viewpoints receive extensive coverage. Unusual events such as botulism attract disproportionate attention and are consequently perceived as less unusual than they really are. According to the author, the world in our heads is not a precise replica of reality; our expectations about the frequency of events are distorted by the prevalence and emotional intensity of the messages we are exposed to. Estimates of causes of death are an almost direct representation of the activation of ideas in associative memory, and a good example of substitution.",
+   "noktalar": [
+    "Media coverage is biased toward novelty and poignancy",
+    "The media shape the public, and the public shapes the media",
+    "Unusual events (botulism) are perceived as less unusual",
+    "Expected frequency = prevalence + emotional intensity of messages"
+   ]
+  },
+  {
+   "baslik": "The affect heuristic and Damasio",
+   "metin": "Slovic and his team saw something deeper: the ease with which ideas of various risks come to mind and the emotional reactions to those risks are inextricably linked. Frightening thoughts and images come to mind with particular ease, and fluent, vivid thoughts of danger amplify fear. Slovic eventually developed the notion of the affect heuristic: people make judgments and decisions by consulting their emotions — Do I like it? Do I hate it? How strongly do I feel about it? In many domains of life people form opinions and make choices that directly express their feelings and their tendency to approach or avoid, often without knowing it. The affect heuristic is an instance of substitution: the answer to an easy question (“How do I feel about it?”) serves as the answer to a much harder question (“What do I think about it?”). Slovic related his views to the work of the neuroscientist Antonio Damasio, according to whom emotional evaluations of outcomes and the bodily states that accompany them play a central role in decision making. People who do not display the appropriate emotions before they decide, for example because of brain damage, also have an impaired ability to make good decisions. An inability to be guided by a “healthy fear” of bad consequences is a disastrous flaw.",
+   "noktalar": [
+    "Ease of coming to mind and emotional reaction are intertwined",
+    "The affect heuristic: “Do I like it, or do I hate it?”",
+    "Substitution: “How do I feel?” in place of “What do I think?”",
+    "Damasio: emotions and bodily states guide decisions",
+    "Without the appropriate emotions, decision quality suffers (“healthy fear”)"
+   ]
+  },
+  {
+   "baslik": "The emotional tail wags the rational dog: the technology experiment",
+   "metin": "Slovic’s team surveyed opinions about technologies such as water fluoridation, chemical plants, food preservatives and cars, and asked respondents to assess their benefits and their risks. The best part of the experiment came next: participants read brief passages in favor of various technologies. Some passages stressed a technology’s many benefits; others stressed its low risks. The messages changed the emotional appeal of the technologies. The striking finding was that those who read a message extolling the benefits also changed their beliefs about the risks, although they had received no new evidence about risk; the technology they now liked more also seemed less risky. Similarly, those told only that the risks were mild developed a more favorable view of the benefits. As the psychologist Jonathan Haidt said in another context, “The emotional tail wags the rational dog.” The affect heuristic creates a world much tidier than reality: good technologies have few costs, bad technologies have no benefits, and all decisions are easy. In the real world, we often face painful tradeoffs between benefits and costs.",
+   "noktalar": [
+    "Technologies: water fluoridation, chemical plants, food preservatives, cars",
+    "A benefits message → perceived risk fell too (without new evidence)",
+    "A low-risk message → perceived benefits rose too",
+    "Haidt: “The emotional tail wags the rational dog”",
+    "In the real world there are tradeoffs between benefits and costs"
+   ]
+  },
+  {
+   "baslik": "The public and the experts: Slovic’s view",
+   "metin": "The portrait of “Mr. and Ms. Citizen” that Slovic paints is far from flattering: guided by emotion rather than by reason, easily swayed by trivial details, and inadequately sensitive to the difference between low and negligibly low probabilities. Experts are far better with numbers and show the same biases in attenuated form, but their risk judgments often diverge from the public’s. Slovic stresses that some of this difference reflects a genuine conflict of values. Experts often measure risk by the number of lives (or life-years) lost, while the public distinguishes between “good deaths” and “bad deaths,” or between random accidental fatalities and deaths that occur in voluntary activities such as skiing. Statistics that merely count cases ignore these legitimate distinctions. According to Slovic, the public has a richer conception of risk than the experts, which is why he strongly resists the idea that experts should rule and that their opinions should be accepted without question: “Each side must respect the insights and intelligence of the other.”",
+   "noktalar": [
+    "The public: guided by emotion, swayed by detail, cannot distinguish low probabilities",
+    "Experts: superior with numbers, with milder biases",
+    "A conflict of values: experts count lives, the public distinguishes “good/bad deaths”",
+    "Voluntary (skiing) and random deaths are perceived differently",
+    "“Each side must respect the insights and intelligence of the other”"
+   ]
+  },
+  {
+   "baslik": "“Risk” is not objective: defining it is an exercise in power",
+   "metin": "To keep risk policy from being left solely to experts, Slovic also challenged the foundation of their expertise: the idea that risk is objective. In his view, “risk” is not something that exists “out there,” independent of our minds and culture, waiting to be measured. Human beings invented the concept of risk to help them cope with the dangers and uncertainties of life; the dangers are real, but there is no such thing as “real risk” or “objective risk.” To illustrate this, he lists nine ways of defining the mortality risk associated with the release of a toxic material into the air, ranging from “death per million people” to “death per million dollars of product produced.” The evaluation of risk depends on the choice of measure, and that choice may have been guided by a preference for one outcome. Slovic’s conclusion: “defining risk is thus an exercise in power.” Although the author finds it surprising that one can get to such thorny policy questions from experiments in the psychology of judgment, he reminds us that policy is ultimately about people — what they want and what is best for them.",
+   "noktalar": [
+    "Slovic: there is no “real risk” or “objective risk”",
+    "Risk is a concept invented to cope with danger",
+    "Nine different definitions of the risk of a toxic release",
+    "The choice of measure may be made to suit the desired outcome",
+    "“Defining risk is an exercise in power”"
+   ]
+  },
+  {
+   "baslik": "Sunstein’s opposing view: experts as a bulwark against populism",
+   "metin": "Another friend Kahneman greatly admires, Cass Sunstein, one of the foremost legal scholars in the United States, disagrees sharply with Slovic on the expert–citizen question and defends experts as a bulwark against “populist” excesses. In Sunstein’s view, the U.S. system of regulation sets its priorities very poorly, reflecting reaction to public pressure more than careful objective analysis. Risk regulation and government intervention to reduce risks should be guided by rational weighing of costs and benefits; the natural units for this are the number of lives saved (or life-years saved, which gives more weight to saving the young) and the dollar cost to the economy. Poor regulation wastes both lives and money, both of which can be measured objectively. Sunstein has not been persuaded by the argument that risk is subjective; he has faith in the objectivity that science, expertise and careful deliberation can achieve. In his view, biased reactions to risks are an important source of erratic and misplaced priorities in public policy; lawmakers may be overly responsive to citizens’ irrational concerns, both out of political sensitivity and because they share the same cognitive biases.",
+   "noktalar": [
+    "Sunstein sees experts as a bulwark against populist excesses",
+    "U.S. regulation sets priorities poorly (public pressure)",
+    "Measures: lives / life-years saved and dollar cost",
+    "Risk can be measured objectively: science, expertise, deliberation",
+    "Lawmakers share the same biases and are open to pressure"
+   ]
+  },
+  {
+   "baslik": "The availability cascade",
+   "metin": "Sunstein and the jurist Timur Kuran gave a name to the mechanism through which biases flow into policy: the availability cascade. In their words, in the social context “all heuristics are equal, but availability is more equal than the others.” Here availability is used for judgments other than frequency as well: the importance of an idea is often judged by the fluency (and emotional charge) with which it comes to mind. A cascade is a self-sustaining chain of events that may start with media reports of a relatively minor event and lead up to public panic and large-scale government action. A story about a risk catches the attention of part of the public, people become worried; this emotional reaction becomes a story in itself, leading to more coverage and more concern. The cycle is sometimes sped along deliberately by “availability entrepreneurs” who work to ensure a continuous flow of worrying news. As the media compete for attention-grabbing headlines, the danger is exaggerated. Scientists who try to dampen the fear attract little attention, most of it hostile; anyone who claims the danger is overstated is suspected of association with a “heinous cover-up.” The issue becomes politically important because it is on everyone’s mind, and the political response is guided by the intensity of public sentiment. The cascade has reset priorities; other risks and other ways resources could serve the public good fade into the background.",
+   "noktalar": [
+    "Kuran and Sunstein: “availability is more equal than the others”",
+    "The importance of an idea is judged by its fluency and emotional charge",
+    "The chain: story → concern → more stories → panic → government action",
+    "“Availability entrepreneurs” deliberately feed the flow",
+    "Scientists trying to calm things are cast as part of a “cover-up”"
+   ]
+  },
+  {
+   "baslik": "Love Canal and Alar: two controversial cascades",
+   "metin": "At Love Canal, buried toxic waste was exposed during the rainy season of 1979; the water was contaminated well beyond standard limits and a foul smell spread. Among the angry and frightened residents, Lois Gibbs was particularly active in keeping interest alive. The cascade unfolded according to the standard script: at its peak there were daily stories about Love Canal, scientists who said the dangers were overstated were ignored or shouted down, ABC News aired a program titled “The Killing Ground,” and empty baby-size coffins were paraded in front of the legislature. Many residents were relocated at government expense, and the control of toxic waste became the major environmental issue of the 1980s. The CERCLA legislation that mandated cleanup established a Superfund and is considered a significant achievement; but it was expensive, and some claim the same money could have saved many more lives if directed to other priorities. Claims of actual damage to health appear not to have been substantiated; Kuran and Sunstein wrote up the affair almost as a pseudo-event, while environmentalists still speak of the “Love Canal disaster.” Opinions are also divided on the Alar incident of 1989. Alar was a chemical sprayed on apples to regulate their growth and improve their appearance. The scare began with stories that, when consumed in gigantic doses, it caused cancerous tumors in rats and mice. The topic dominated the news; the actress Meryl Streep testified before Congress. The apple industry sustained large losses; one citizen called in to ask whether it was safer to pour apple juice down the drain or to take it to a toxic waste dump. The manufacturer withdrew the product and the FDA banned it. Later research confirmed that the substance might pose a very small risk as a possible carcinogen, but the incident was an enormous overreaction to a minor problem. Because fewer good apples were eaten, its net effect on public health was probably detrimental.",
+   "noktalar": [
+    "Love Canal (1979): buried waste, Lois Gibbs, “The Killing Ground,” baby coffins",
+    "Outcome: relocation, CERCLA and the Superfund; health damage appears unsubstantiated",
+    "Alar (1989): a chemical sprayed on apples; tumors in rodents at gigantic doses",
+    "Meryl Streep before Congress; the manufacturer withdrew it, the FDA banned it",
+    "Net effect probably detrimental: fewer apples were eaten"
+   ]
+  },
+  {
+   "baslik": "Probability neglect and terrorism",
+   "metin": "The Alar story shows a basic limitation in our mind’s ability to deal with small risks: we either ignore them altogether or give them far too much weight — nothing in between. Every parent who has stayed up waiting for a teenage daughter who is late from a party knows the feeling: you know there is really (almost) nothing to worry about, but you cannot keep images of disaster from coming to mind. As Slovic has argued, the amount of concern is not adequately sensitive to the probability of harm; you imagine the numerator — the tragic story you saw on the news — and do not think about the denominator. Sunstein coined the phrase “probability neglect” for this pattern. The combination of probability neglect with the social mechanisms of cascades inevitably leads to gross exaggeration of minor threats. According to the author, terrorists are today’s most significant practitioners of the art of inducing availability cascades. With a few horrible exceptions such as 9/11, the number of casualties from terror attacks is very small relative to other causes of death. Even in countries that have been targets of intensive terror campaigns, such as Israel, the weekly number of casualties almost never came close to the number of traffic deaths. The difference lies in the availability of the two risks; gruesome images endlessly repeated in the media keep everyone on edge. The author says from experience that it is hard to reason oneself into complete calm: terrorism speaks directly to System 1.",
+   "noktalar": [
+    "Small risks: either ignored completely or given far too much weight",
+    "The daughter who is late: we see the numerator (the tragic story), not the denominator",
+    "Sunstein: probability neglect",
+    "In Israel, weekly terror casualties almost never approached traffic deaths",
+    "Terrorism speaks directly to System 1"
+   ]
+  },
+  {
+   "baslik": "Kahneman’s synthesis and “Speaking of Availability Cascades”",
+   "metin": "Where does Kahneman come down in the debate between his two friends? Availability cascades are real, and they undoubtedly distort priorities in the allocation of public resources. Sunstein would seek mechanisms that insulate decision makers from public pressure, letting resources be allocated by impartial experts with a broad view of all risks and resources. Slovic trusts experts less and the public somewhat more, and points out that insulating experts from the public’s emotions produces policies the public will reject — an impossible situation in a democracy. The author agrees with both. Like Sunstein, he is uncomfortable with the influence of irrational fears and cascades on risk policy; but like Slovic, he believes that widespread fears, even unreasonable ones, should not be ignored by policy makers. Rational or not, fear is painful and debilitating, and policy makers must try to protect the public not only from real dangers but from fear as well. Cascades may also have a long-term benefit: they can call attention to classes of risks and increase the risk-reduction budget; Love Canal may have caused excessive resources to go to toxic waste, but it also raised the priority of environmental concerns. Democracy is inevitably messy; psychology should inform the design of risk policies that combine the experts’ knowledge with the public’s emotions and intuitions. The chapter’s closing sentences: when someone raves about an innovation with large benefits and no costs, suspect the affect heuristic; a “nonevent” inflated by the media and the public until it fills our screens is an availability cascade.",
+   "noktalar": [
+    "Sunstein: insulate decision makers from public pressure",
+    "Slovic: policy the public rejects is impossible in a democracy",
+    "Kahneman agrees with both: fear is a matter for policy too",
+    "Cascades can have benefits: they increase the risk budget and attention",
+    "Enthusiasm over “large benefits, no costs” → suspect the affect heuristic",
+    "“A nonevent inflated by the media” → an availability cascade"
+   ]
+  }
+ ],
+ "puf": [
+  "When thinking about the size of a risk, ask not about the tragic story you saw in the news (the numerator) but about how many out of how many people it actually happens to (the denominator).",
+  "Know that you tend to drop the precautions you took right after a disaster as the memory fades; tie insurance and emergency preparation to a calendar.",
+  "Plan your precautions not just for “the worst that has happened so far,” but on the assumption that something worse could happen.",
+  "When you love an investment or a product, remember that you tend to see its risks as lower than they are; write out benefits and risks separately.",
+  "When you hear the sentence “it has huge benefits and no costs at all” (even from yourself), suspect the affect heuristic.",
+  "If you have read very positive news about a company, check whether your view of its risks has also changed without any new evidence.",
+  "When you see a fear story dominating the agenda, distinguish whether the news is the event itself or people’s reaction to it.",
+  "Do not automatically treat experts who try to calm a risk as part of a “cover-up”; look at their evidence.",
+  "When comparing risks, ask not “which is talked about more?” but “which kills more people?” (e.g., traffic vs terrorism).",
+  "When evaluating a risk measure, pay attention to which definition (per person, per year, per product) was chosen and why.",
+  "Take fear seriously even if you find it irrational; according to the author, fear is real suffering and needs to be managed.",
+  "Regularly compare the quiet risks that get little media coverage (such as stroke, diabetes and asthma) with the real statistics."
+ ],
+ "senaryolar": [
+  {
+   "durum": "There was a major flood in your area. Your neighbors immediately took out flood insurance. Three years later most did not renew their policies; “that won’t happen again,” they say.",
+   "soru": "According to the chapter, what best explains this pattern?",
+   "secenekler": [
+    "As the memory of the flood fades, worry and diligence fade too",
+    "The flood risk in the area really has disappeared",
+    "Insurance companies have deliberately raised premiums",
+    "The neighbors have calculated that the flood won’t recur"
+   ],
+   "aciklama": "Kunreuther’s observation: precautions are taken after a disaster, and as the memory fades, worry and diligence decline. The disaster–concern–complacency cycle is explained by the dynamics of memory."
+  },
+  {
+   "durum": "After news of a cable-car accident that left people stranded in midair, a friend cancels his ski holiday, yet he drives every day without wearing a seat belt.",
+   "soru": "What best explains this inconsistency in terms of the chapter?",
+   "secenekler": [
+    "Skiing really is a far more dangerous activity than driving",
+    "Dramatic, newsworthy risks are judged more frequent than quiet ones",
+    "Seat belts give no protection on short journeys anyway",
+    "Your friend is carefully weighing the risks against statistics"
+   ],
+   "aciklama": "As in the causes-of-death study, dramatic deaths that get heavy media coverage are perceived as more frequent than they are, and quiet risks as rarer."
+  },
+  {
+   "durum": "An investor watched a presentation by a new technology company that he is very excited about. The presentation covered only the benefits, but the investor now also thinks the company’s risks are “very low.”",
+   "soru": "According to Slovic’s experiment, what happened?",
+   "secenekler": [
+    "The presentation contained hidden but strong evidence about the risks",
+    "The investor analyzed the risks and found them low",
+    "The benefits message lowered perceived risk too, without evidence",
+    "Technology companies generally have low risk"
+   ],
+   "aciklama": "Those who read a message praising the benefits also changed their beliefs about the risks without receiving new evidence. “The emotional tail wags the rational dog.”"
+  },
+  {
+   "durum": "A city council is debating how to report the risk associated with air pollution: one group advocates a “deaths per person” measure, the other a “deaths per unit of production” measure.",
+   "soru": "According to Slovic’s view, what is going on in this debate?",
+   "secenekler": [
+    "Because the choice of measure affects the outcome, it is a power struggle",
+    "Only one is the correct, objective measure; the other is entirely wrong",
+    "Which measure is chosen does not affect the outcome in any way",
+    "Technical debates like this are of no interest to the public"
+   ],
+   "aciklama": "According to Slovic, the evaluation of risk depends on the choice of measure, and the choice may be made to suit the desired outcome: “defining risk is thus an exercise in power.”"
+  },
+  {
+   "durum": "A single news story about a food additive went viral on social media; celebrities posted about it, and news channels cover it every day. A toxicologist who defends the substance is attacked with “who paid you?”, and the legislature is debating an emergency ban.",
+   "soru": "Which concept from the chapter does this process correspond to?",
+   "secenekler": [
+    "Anchoring and insufficient adjustment",
+    "An availability cascade",
+    "Regression toward the mean",
+    "The hot-hand fallacy"
+   ],
+   "aciklama": "A self-sustaining chain that starts with a small story and continues with concern, more coverage, those trying to calm things being cast as part of a “cover-up,” and political intervention is an availability cascade."
+  },
+  {
+   "durum": "Your daughter has not come home by midnight and her phone is off. You know she is most likely at a friend’s house, but horrible events you have seen in the news keep coming to mind.",
+   "soru": "According to the chapter, what mechanism is at work here?",
+   "secenekler": [
+    "The mind calculates the probability correctly and finds the risk really high",
+    "The worry is tied to the tragic story more than to the probability of harm",
+    "The news reflects the real risk accurately and in a balanced way",
+    "Parents always ignore small risks"
+   ],
+   "aciklama": "According to Slovic, the amount of concern is not adequately sensitive to probability: we imagine the numerator (the tragic story) and do not think about the denominator. Sunstein calls this probability neglect."
+  },
+  {
+   "durum": "A friend enthusiastically tells you that his company’s new product “has fantastic benefits and no drawbacks at all.”",
+   "soru": "According to the sentence at the end of the chapter, what should you think?",
+   "secenekler": [
+    "The product really is flawless, because your friend knows from inside",
+    "An enthusiastic description shows that the product will fail",
+    "The affect heuristic may be at work; ask separately about the costs",
+    "If he exaggerates the benefits, he is surely exaggerating the risks too"
+   ],
+   "aciklama": "“She’s raving about an innovation that has large benefits and no costs. I suspect the affect heuristic.” In the real world there are tradeoffs between benefits and costs."
+  },
+  {
+   "durum": "Because of fear of terrorism, a country sharply increases security spending and cuts the road-safety budget. Yet traffic accidents kill far more people every week than terrorism.",
+   "soru": "According to Kahneman’s synthesis, which is correct in this situation?",
+   "secenekler": [
+    "If the fear is irrational, policy makers should ignore it completely",
+    "The cascade distorts priorities; but fear must be managed too",
+    "Fear of terrorism is the best indicator of the correct risk measure",
+    "Traffic deaths are actually unimportant because they are not news"
+   ],
+   "aciklama": "Cascades distort priorities (Sunstein); but according to the author, fear is painful, and policy makers should protect the public not only from real dangers but also from fear (Slovic)."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kunreuther, protective actions are usually designed to be adequate to what?",
+   "secenekler": [
+    "The worst scenario forecast by science",
+    "The level demanded by insurance companies",
+    "The standards applied by neighboring countries",
+    "The worst disaster actually experienced"
+   ],
+   "aciklama": "Precautions are usually designed to be adequate to the worst disaster actually experienced; images of a worse one do not come easily to mind."
+  },
+  {
+   "soru": "What does the example of pharaonic Egypt show?",
+   "secenekler": [
+    "That preparation was based on the highest water mark seen",
+    "That ancient societies did not care about flood risk at all",
+    "That river floods stayed at almost the same level every year",
+    "That flood records were kept unreliably and incompletely"
+   ],
+   "aciklama": "Societies recorded the high-water mark and prepared on the assumption that floods would not rise above it."
+  },
+  {
+   "soru": "In the research by Slovic and his colleagues, which statement about strokes and accidents is true?",
+   "secenekler": [
+    "Accidents caused twice as many deaths as strokes",
+    "The two actually caused about the same number of deaths",
+    "Strokes caused almost twice as many deaths as all accidents",
+    "80% of participants judged death by stroke more likely than accidents"
+   ],
+   "aciklama": "Strokes caused almost twice as many deaths as all accidents combined, but 80% of respondents judged accidental death to be more likely."
+  },
+  {
+   "soru": "How many times more deaths did asthma cause than tornadoes?",
+   "secenekler": [
+    "5 times",
+    "300 times",
+    "52 times",
+    "20 times"
+   ],
+   "aciklama": "Tornadoes were seen as more frequent killers, but asthma caused 20 times more deaths."
+  },
+  {
+   "soru": "What was the finding about lightning and botulism?",
+   "secenekler": [
+    "Botulism was 52 times more frequent than lightning, but judged rarer",
+    "Lightning was 18 times more frequent and correctly estimated",
+    "The two were actually equally frequent and judged equal",
+    "Lightning was 52 times more frequent than botulism, but judged rarer"
+   ],
+   "aciklama": "Death by lightning was judged less likely than death from botulism, even though it was 52 times more frequent."
+  },
+  {
+   "soru": "What was the true ratio between deaths by accidents and deaths by diabetes?",
+   "secenekler": [
+    "More than 300 to 1 (in favor of accidents)",
+    "1 to 1 (about equal)",
+    "1 to 4 (in favor of diabetes)",
+    "18 to 1 (in favor of accidents)"
+   ],
+   "aciklama": "Death by accidents was judged more than 300 times as likely as death by diabetes; the true ratio was 1 to 4."
+  },
+  {
+   "soru": "According to the book, media coverage is biased toward what?",
+   "secenekler": [
+    "Novelty and poignant stories",
+    "Statistics and numerical precision",
+    "Long-term trends and data",
+    "The views of experts and academics"
+   ],
+   "aciklama": "Media coverage is biased toward novelty and poignancy; the media both shape the public and are shaped by it."
+  },
+  {
+   "soru": "In the affect heuristic, which question substitutes for which?",
+   "secenekler": [
+    "“How do I feel?” substitutes for “What do I think?”",
+    "“What do I think?” substitutes for “How do I feel?”",
+    "“How often?” substitutes for “How likely?”",
+    "“Who said it?” substitutes for “What was said?”"
+   ],
+   "aciklama": "The easy question (How do I feel about it?) is used as the answer to the hard question (What do I think about it?)."
+  },
+  {
+   "soru": "According to Damasio’s observation, what is seen in people who cannot display the appropriate emotions before a decision?",
+   "secenekler": [
+    "More rational and accurate decisions",
+    "Faster agreement in decisions",
+    "More accurate estimation of risks",
+    "An impaired ability to make good decisions"
+   ],
+   "aciklama": "People who do not display the appropriate emotions (e.g., because of brain damage) also have an impaired ability to make good decisions; lacking a “healthy fear” is a disastrous flaw."
+  },
+  {
+   "soru": "In Slovic’s technology experiment, what happened to participants who were told only that the risks were mild?",
+   "secenekler": [
+    "They also began to think more favorably about the benefits",
+    "They rated the benefits lower than before",
+    "Their perceptions of risk and benefit stayed unchanged",
+    "Their suspicion and worry about the technology rose markedly"
+   ],
+   "aciklama": "The low-risk message increased the technology’s emotional appeal, and perceived benefits also changed in a favorable direction."
+  },
+  {
+   "soru": "Who said “The emotional tail wags the rational dog”?",
+   "secenekler": [
+    "Paul Slovic",
+    "Cass Sunstein",
+    "Jonathan Haidt",
+    "Antonio Damasio"
+   ],
+   "aciklama": "Kahneman attributes this remark to the psychologist Jonathan Haidt (who said it in another context)."
+  },
+  {
+   "soru": "According to Slovic, part of the difference between experts and the public reflects what?",
+   "secenekler": [
+    "The public’s lack of statistical training",
+    "A genuine conflict of values",
+    "The experts’ conflicts of interest",
+    "Inaccurate reporting by the media"
+   ],
+   "aciklama": "While experts count lives, the public makes legitimate distinctions between “good and bad deaths” and between voluntary and random deaths; this is a conflict of values."
+  },
+  {
+   "soru": "Which of the following is NOT part of Slovic’s portrait of “Mr. and Ms. Citizen”?",
+   "secenekler": [
+    "Being guided by emotion rather than reason",
+    "Being easily swayed by trivial details",
+    "Being unable to distinguish low from negligible probabilities",
+    "Being better with numbers than the experts"
+   ],
+   "aciklama": "Experts are clearly superior in dealing with numbers and amounts; the other three traits are in Slovic’s portrait of the public."
+  },
+  {
+   "soru": "In how many different ways does Slovic define the mortality risk associated with the release of a toxic material?",
+   "secenekler": [
+    "Three",
+    "Five",
+    "Nine",
+    "Twelve"
+   ],
+   "aciklama": "Nine ways, ranging from “death per million people” to “death per million dollars of product produced.”"
+  },
+  {
+   "soru": "According to Sunstein, what are the natural units for risk regulation?",
+   "secenekler": [
+    "Lives / life-years saved and dollar cost",
+    "Public opinion polls and the level of media attention",
+    "The public’s level of fear and the intensity of its anger",
+    "The number of experts and their average years of experience"
+   ],
+   "aciklama": "In cost–benefit analysis, Sunstein sees the number of lives (or life-years) saved and the dollar cost to the economy as the natural units."
+  },
+  {
+   "soru": "Which is Kuran and Sunstein’s famous sentence?",
+   "secenekler": [
+    "“All risks are equal, but terrorism is more equal than the others.”",
+    "“All experts are equal, but some are more expert.”",
+    "“All heuristics are equal, but availability is more equal than the others.”",
+    "“All news is equal, but bad news is more equal.”"
+   ],
+   "aciklama": "In the social context, “all heuristics are equal, but availability is more equal than the others.”"
+  },
+  {
+   "soru": "What do “availability entrepreneurs” do in an availability cascade?",
+   "secenekler": [
+    "They measure risks independently and scientifically",
+    "They ensure a continuous flow of worrying news",
+    "They make statements to calm the public",
+    "They independently audit the government’s risk budget"
+   ],
+   "aciklama": "Individuals or organizations deliberately speed up the cycle by ensuring a continuous flow of worrying news."
+  },
+  {
+   "soru": "Which of the following was one of the outcomes of the Love Canal affair?",
+   "secenekler": [
+    "The FDA’s ban on Alar",
+    "Large losses for the apple industry",
+    "The closure of nuclear power plants in the region",
+    "The CERCLA legislation and the creation of the Superfund"
+   ],
+   "aciklama": "The CERCLA legislation mandating the cleanup of toxic sites established a Superfund; it was expensive, and it has been argued that the money could have saved more lives elsewhere."
+  },
+  {
+   "soru": "According to the author, what was the net effect of the Alar incident on public health?",
+   "secenekler": [
+    "Probably detrimental; fewer healthy apples were eaten",
+    "Very positive, because it eliminated the cancer risk in apples",
+    "It had no measurable effect at all on public health",
+    "Generally positive, because it increased apple consumption"
+   ],
+   "aciklama": "The incident was an enormous overreaction to a minor problem; because fewer good apples were consumed, the net effect was probably detrimental."
+  },
+  {
+   "soru": "What does Sunstein’s concept of “probability neglect” describe?",
+   "secenekler": [
+    "The tendency to systematically exaggerate probabilities in every case",
+    "Concern not being adequately sensitive to the probability of harm",
+    "The technical errors experts make in probability calculations",
+    "The public never trusting official statistics"
+   ],
+   "aciklama": "The amount of concern is insensitive to the probability of harm; we think of the numerator (the tragic story) and forget the denominator."
+  },
+  {
+   "soru": "According to Kahneman, why are terrorists effective at creating availability cascades?",
+   "secenekler": [
+    "Because their casualties exceed traffic deaths every week",
+    "Because the media mostly do not publish terrorism news",
+    "Because experts cannot calculate the risk of terrorism in any way",
+    "Because repeated horrific images speak to System 1"
+   ],
+   "aciklama": "Casualties are small compared with traffic deaths; the difference lies in availability. Repeated images keep everyone on edge; terrorism speaks directly to System 1."
+  },
+  {
+   "soru": "Which position does Kahneman take in the Slovic–Sunstein debate?",
+   "secenekler": [
+    "Only Sunstein’s: decisions should be left entirely to experts",
+    "Only Slovic’s: experts should not be listened to at all",
+    "He agrees with both: fear is a matter for policy too",
+    "He agrees with neither: risk policy is unnecessary"
+   ],
+   "aciklama": "The author finds both sensible; cascades distort priorities, but irrational fears should not be ignored either, because fear is painful."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Kunreuther’s cycle",
+   "arka": "Disaster → concern and precautions (insurance, tying down the boiler) → growing complacency as the memory fades."
+  },
+  {
+   "on": "The worst disaster experienced",
+   "arka": "Precautions are usually designed for the worst disaster actually experienced (the high-water mark in Egypt)."
+  },
+  {
+   "on": "Slovic, Lichtenstein, Fischhoff",
+   "arka": "The Eugene team that studied public perception of risk; the causes-of-death pairs study."
+  },
+  {
+   "on": "Stroke vs accidents",
+   "arka": "Stroke ≈ twice as many deaths as all accidents; yet 80% of respondents judged accidents more likely."
+  },
+  {
+   "on": "Asthma vs tornadoes",
+   "arka": "Asthma is 20 times deadlier; tornadoes were judged the more frequent killer."
+  },
+  {
+   "on": "Lightning vs botulism",
+   "arka": "Lightning is 52 times more frequent; it was judged less likely."
+  },
+  {
+   "on": "Disease vs accidents",
+   "arka": "Death by disease is 18 times as likely; the two were judged about equal."
+  },
+  {
+   "on": "Accidents vs diabetes",
+   "arka": "Accidents were judged more than 300 times as likely; the true ratio is 1:4 (in favor of diabetes)."
+  },
+  {
+   "on": "Media and perception",
+   "arka": "Coverage is biased toward novelty and poignancy; the world in our heads is not a replica of reality."
+  },
+  {
+   "on": "Affect heuristic",
+   "arka": "Judging by consulting emotions: “Do I like it?” The easy question (“How do I feel?”) substitutes for the hard one (“What do I think?”)."
+  },
+  {
+   "on": "Damasio",
+   "arka": "Emotional evaluations are central to decisions; those who cannot display the appropriate emotions have impaired decision ability."
+  },
+  {
+   "on": "The technology experiment",
+   "arka": "A benefits message changed perceived risk, and a low-risk message changed perceived benefits — with no new evidence."
+  },
+  {
+   "on": "Haidt’s remark",
+   "arka": "“The emotional tail wags the rational dog.”"
+  },
+  {
+   "on": "Public vs experts",
+   "arka": "Experts count lives/life-years; the public distinguishes “good/bad deaths” and voluntary/random deaths. Slovic: the public’s conception is richer."
+  },
+  {
+   "on": "Slovic: risk is not objective",
+   "arka": "There is no “real risk”; nine definitions of the risk of a toxic release. “Defining risk is thus an exercise in power.”"
+  },
+  {
+   "on": "Sunstein’s view",
+   "arka": "Experts as a bulwark against populism; cost–benefit (lives saved, dollar cost); risk can be measured objectively."
+  },
+  {
+   "on": "Availability cascade",
+   "arka": "A self-sustaining chain running from a minor news story to public panic and government action (Kuran and Sunstein)."
+  },
+  {
+   "on": "Availability entrepreneurs",
+   "arka": "Individuals/organizations that ensure a continuous flow of worrying news."
+  },
+  {
+   "on": "Love Canal (1979)",
+   "arka": "Buried waste, Lois Gibbs, ABC’s “The Killing Ground,” baby coffins; relocation, CERCLA/Superfund; health damage appears unsubstantiated."
+  },
+  {
+   "on": "Alar (1989)",
+   "arka": "A chemical sprayed on apples; tumors in rodents at gigantic doses; Meryl Streep before Congress; the FDA banned it; an overreaction."
+  },
+  {
+   "on": "Probability neglect",
+   "arka": "Sunstein: concern is insensitive to probability; we see the numerator (the tragic story), not the denominator."
+  },
+  {
+   "on": "Small risks",
+   "arka": "Either ignored altogether or given far too much weight; nothing in between."
+  },
+  {
+   "on": "Terrorism",
+   "arka": "Casualties are far fewer than traffic deaths (the Israel example), but the images are endlessly repeated; it speaks directly to System 1."
+  },
+  {
+   "on": "Kahneman’s synthesis",
+   "arka": "Cascades distort priorities; but fear is painful and must be managed. Experts’ knowledge + the public’s emotions together."
+  },
+  {
+   "on": "Speaking of: the affect heuristic",
+   "arka": "“She’s raving about an innovation that has large benefits and no costs. I suspect the affect heuristic.”"
+  },
+  {
+   "on": "Speaking of: a cascade",
+   "arka": "“This is an availability cascade: a nonevent that is inflated by the media and the public until it fills our TV screens and becomes all anyone is talking about.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

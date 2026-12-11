@@ -1,0 +1,565 @@
+{
+ "id": "dk74",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Reversals",
+ "alt": "Why evaluating options alone and side by side gives different results",
+ "ozet": "When we see options one at a time (single evaluation), System 1’s emotional reactions and category norms decide; when we see them side by side (joint evaluation), System 2’s comparison decides; this is why preferences can reverse. Kahneman describes this inconsistency through crime-victim compensation, the Lichtenstein–Slovic bets, dolphins and farmworkers, Hsee’s dictionaries, mock juries, and the fines of government agencies.",
+ "dersler": [
+  {
+   "baslik": "Victim compensation: joint evaluation",
+   "metin": "You have the task of setting compensation for victims of violent crimes. You are considering the case of a man who lost the use of his right arm after being shot when he walked in on a robbery at a convenience store in his neighborhood. There are two stores near his home, and he goes to one of them more regularly than the other. Two scenarios: (i) the robbery happened in the man’s regular store; (ii) his regular store was closed for a funeral, so he went to the other store and was shot there. Should the store in which he was shot make a difference to his compensation? You made this judgment in joint evaluation: you considered the two scenarios at the same time, compared them, and were able to apply a rule. Almost everyone agrees that the compensation should be the same in both cases; it is for the crippling injury, and the location does not matter. As in other situations that require an explicit comparison, thinking was slow and System 2 was involved.",
+   "noktalar": [
+    "Scenario (i): shot in his regular store",
+    "Scenario (ii): the regular store closed for a funeral, shot in the other one",
+    "In joint evaluation, almost everyone: the compensation should be the same",
+    "Comparison calls on slow thinking, on System 2"
+   ]
+  },
+  {
+   "baslik": "Single evaluation and poignancy",
+   "metin": "The psychologists Dale Miller and Cathy McFarland, who designed the scenarios, presented them to different people for single evaluation: in a between-subjects experiment, each participant saw only one scenario and assigned a dollar value to it. As you would guess, the victim was awarded a much larger sum when he was shot in a store he rarely visited than when he was shot in his regular store. Poignancy, a close cousin of regret, is a counterfactual feeling; the thought “if only he had shopped at his regular store…” comes readily to mind. The familiar System 1 mechanisms of substitution and intensity matching translate the strength of the emotional reaction to the story onto a monetary scale, creating a large difference in dollar awards. Almost everyone who sees both scenarios together agrees that poignancy is not a legitimate consideration; unfortunately, this principle comes into play only when the two scenarios are seen together. We normally live in between-subjects mode: the contrasting alternatives that might change our mind are absent, and WYSIATI applies. As a result, the principles we endorse when we reflect on morality do not necessarily govern our emotional reactions, and the moral intuitions that come to mind in different situations are not consistent with one another.",
+   "noktalar": [
+    "Miller and McFarland: between subjects, a single scenario",
+    "Much higher compensation for the victim shot in the rarely visited store",
+    "Poignancy: the “if only…” counterfactual",
+    "Substitution + intensity matching: emotion → dollars",
+    "Life is mostly lived in between-subjects mode (WYSIATI)"
+   ]
+  },
+  {
+   "baslik": "Lichtenstein and Slovic: a preference reversal between choice and price",
+   "metin": "The inconsistency between single and joint evaluation belongs to a broad family of reversals of judgment and choice; the first preference reversals were discovered in the early 1970s. The reversals that caught economists’ attention were reported by Sarah Lichtenstein and Paul Slovic, two psychologists who did their graduate work at the University of Michigan at the same time as Amos. Consider two bets to be played on a roulette wheel with 36 sectors. Bet A: an 11/36 chance to win $160 and a 25/36 chance to lose $15. Bet B: a 35/36 chance to win $40 and a 1/36 chance to lose $10. When choosing between them, safety prevails, and B is clearly more popular. Now consider each bet separately: if you owned it, what is the lowest price at which you would sell it? In this task the prize that can be won becomes salient, and the evaluation is anchored on that value; as a result, the selling price of A comes out higher than that of B. People choose B, but when they own only one of them, they set a higher value on A: this is a preference reversal.",
+   "noktalar": [
+    "Bet A: 11/36 → +$160, 25/36 → −$15",
+    "Bet B: 35/36 → +$40, 1/36 → −$10",
+    "In choice, B (the safe one) wins",
+    "In selling price, A comes out higher: anchoring on the prize",
+    "Preference reversal: the option chosen differs from the one priced higher"
+   ]
+  },
+  {
+   "baslik": "The logic of the reversal and the 1968 interview",
+   "metin": "As in the robbery scenarios, the preference reversal occurs because joint evaluation draws attention to an aspect that is less salient in single evaluation: here, the fact that bet A is much less safe than bet B. The features that created the difference in single evaluation (the poignancy of the victim being in the “wrong” store, anchoring on the prize) are suppressed or become irrelevant when the options are evaluated together. The emotional reactions of System 1 are much more likely to determine single evaluation; the comparison in joint evaluation always involves a more careful and effortful assessment that calls on System 2. The preference reversal can also be confirmed in a within-subject experiment: participants set prices on both bets as part of a long list and also choose between them. Participants are unaware of the inconsistency, and their reactions when confronted with it can be entertaining. Sarah Lichtenstein’s 1968 interview with a participant is a classic of the field: the bewildered participant chooses one bet over another, then is willing to pay money to exchange the bet he just chose for the one he just rejected, and goes through this cycle again and again.",
+   "noktalar": [
+    "Joint evaluation makes the difference in safety salient",
+    "In single evaluation, anchoring on the prize and poignancy dominate",
+    "System 1 governs single evaluation, System 2 joint evaluation",
+    "The reversal also appears in a within-subject experiment",
+    "The 1968 interview: the participant cycles and pays again and again"
+   ]
+  },
+  {
+   "baslik": "Challenging economics: Grether and Plott",
+   "metin": "Rational Econs would not be susceptible to preference reversals; the phenomenon was therefore a challenge to the rational-agent model and to the economic theory built on it. The challenge could have been ignored, but it was not. A few years later, two respected economists, David Grether and Charles Plott, published their own studies in the prestigious American Economic Review; this was probably the first finding by experimental psychologists that ever attracted the attention of economists. The introduction of their article was unusually dramatic: they said openly that the data from psychology were simply inconsistent with preference theory and that their study was “designed to discredit the psychologists’ works as applied to economics.” Grether and Plott listed thirteen theories that could explain the original findings and tested each with carefully designed experiments. One of the hypotheses, which psychologists found patronizing, was that the results were due to the experiment being carried out by psychologists! In the end, only one hypothesis was left standing: the psychologists were right. Grether and Plott acknowledged that this was the least satisfactory hypothesis from the point of view of standard preference theory, because it allows individual choice to depend on the context in which the choices are made; a clear violation of the coherence doctrine. According to Kahneman, this outcome did not cause much soul-searching among economists, because theoretical beliefs are robust and it takes much more than one embarrassing finding for established theories to be seriously questioned; still, the report increased economists’ willingness to take psychological research seriously and greatly advanced the conversation across disciplines.",
+   "noktalar": [
+    "The preference reversal challenged the rational-agent model",
+    "Grether and Plott, American Economic Review",
+    "13 alternative explanations were tested",
+    "The patronizing hypothesis: psychologists ran the experiment",
+    "The only hypothesis left: the psychologists were right; choice depends on context",
+    "Its effect: beliefs changed little, but the cross-disciplinary dialogue grew"
+   ]
+  },
+  {
+   "baslik": "Categories and norms: John, Jim, apples and steak",
+   "metin": "“How tall is John?” If John is 5 feet tall (about 1.52 m), the answer depends on his age: he is very tall if he is 6, very short if he is 16. System 1 automatically retrieves the relevant norm, and the meaning of the scale of tallness adjusts itself. You can also match intensities across categories: the answer to “How expensive is a restaurant meal that matches John’s height?” also depends on his age. But when John is 6 and 5 feet tall and Jim is 16 and 5 feet 1 inch tall, in single evaluation everyone says John is very tall and Jim is not; asked directly, “Is John as tall as Jim?”, you will say no. There is nothing surprising here, but objects recruiting their own context of comparison can lead to incoherent choices on serious matters. Kahneman asks us not to get the impression that single and joint evaluations are always inconsistent or that judgments are completely chaotic: our world is divided into categories for which we have norms, and judgments are coherent within categories but potentially incoherent between objects from different categories. You answer immediately whether you like apples or peaches, steak or stew, and you would get the same ranking in single evaluation; but there is no stable answer for apples versus steak, because they are not natural substitutes and do not fill the same need.",
+   "noktalar": [
+    "The norm comes automatically: 5 feet is very tall at 6, very short at 16",
+    "In single evaluation John is tall and Jim is not; in direct comparison John is shorter",
+    "Judgments are coherent within a category",
+    "Inconsistency is possible across different categories",
+    "Apples–peaches is stable; apples–steak is unstable (they fill different needs)"
+   ]
+  },
+  {
+   "baslik": "Dolphins and farmworkers",
+   "metin": "Imagine receiving an e-mail asking for a contribution from an organization you generally trust: dolphins in many breeding locations are threatened by pollution, and a decline in the population is expected; a fund supported by private contributions has been set up to provide pollution-free breeding locations. Whether or not you are aware of it, related causes come to mind, especially projects to preserve endangered species. Evaluation on the GOOD–BAD dimension is an automatic operation of System 1; the dolphin is very charming and ranks high among the species it is spontaneously compared with (ferrets, snails, carp). What you are actually asked for is a dollar value; this difficult question is solved by substitution and intensity matching: because you like dolphins, you feel saving them is a good cause, and you translate the intensity of your liking onto your scale of contributions to environmental causes (very large, large, modest, small). On another day, a different appeal arrives: farmworkers exposed to the sun for many hours have a higher rate of skin cancer than the general population; frequent medical check-ups can reduce the risk, and a fund will be set up for this. If you automatically place this in the public-health category, skin cancer among farmworkers does not rank very high there (almost certainly lower than the dolphin’s rank among species), and a smaller contribution results. In experiments, the dolphins attracted somewhat larger contributions than the farmworkers in single evaluation. In joint evaluation, however, a feature that was not noticed in single evaluation but is recognized as decisive once seen comes to the fore: farmworkers are human, dolphins are not. In joint evaluation people show a clear preference for the farmworkers and a willingness to contribute substantially more to them.",
+   "noktalar": [
+    "The dolphin ranks high in the category of species → high intensity",
+    "Skin cancer in farmworkers ranks low in the public-health category",
+    "In single evaluation the dolphins got somewhat larger contributions",
+    "In joint evaluation the “human vs. animal” feature becomes salient",
+    "In joint evaluation the farmworkers were clearly preferred"
+   ]
+  },
+  {
+   "baslik": "Hsee’s dictionaries and the evaluability hypothesis",
+   "metin": "Christopher Hsee of the University of Chicago offers, among many examples of preference reversal, one with secondhand music dictionaries. Dictionary A: published in 1993, 10,000 entries, like new. Dictionary B: published in 1993, 20,000 entries, cover torn, otherwise like new. When the dictionaries are presented in single evaluation, A is valued more highly; in joint evaluation, the preference of course changes. The result illustrates Hsee’s evaluability hypothesis: the number of entries gets no weight in single evaluation, because the numbers are not “evaluable” on their own; you cannot tell whether 10,000 entries is a lot or a little. In joint evaluation, it is immediately obvious that B is superior on this attribute, and also that the number of entries is far more important than the condition of the cover. The book’s “Speaking of” line makes the same point with an everyday example: the BTU ratings of air conditioners meant nothing until one saw how much the models vary; joint evaluation was essential.",
+   "noktalar": [
+    "A: 10,000 entries, like new; B: 20,000 entries, torn cover",
+    "In single evaluation A is preferred, in joint evaluation B",
+    "A number on its own is not “evaluable”",
+    "In joint evaluation the importance of the number of entries becomes visible",
+    "The BTU example: it gains meaning once you see a comparison"
+   ]
+  },
+  {
+   "baslik": "Unjust reversals: the burned child and the defrauded bank",
+   "metin": "Kahneman says there is good reason to believe that the administration of justice is “infected” by predictable incoherence in several domains; the evidence comes partly from mock-jury experiments and partly from patterns in legislation, regulation and litigation. In one experiment, mock jurors recruited from jury rolls in Texas were asked to assess punitive damages in several civil cases. The cases came in pairs: one for physical injury, one for financial loss. Case 1: a child suffered moderate burns when his pajamas caught fire as he was playing with matches; the manufacturer had not made the pajamas adequately fire resistant. Case 2: the unscrupulous dealings of a bank caused another bank a loss of $10 million. Half of the participants first judged case 1 in single evaluation and then the two in joint evaluation; for the other half the order was reversed. In single evaluation the jurors awarded higher punitive damages to the defrauded bank than to the burned child, presumably because the size of the financial loss provided a high anchor. When the cases were considered together, however, sympathy for the individual victim prevailed over the anchoring effect, and the jurors increased the award to the child until it surpassed the award to the bank. Averaging over several pairs of cases, awards to victims of personal injury were more than twice as large in joint as in single evaluation; the award to the bank remained anchored on its loss.",
+   "noktalar": [
+    "Mock jurors from Texas, paired cases",
+    "In single evaluation the bank ($10 million anchor) got more",
+    "In joint evaluation the child’s award surpassed the bank’s",
+    "Personal-injury awards more than doubled in joint evaluation",
+    "The bank’s award stayed anchored on the loss"
+   ]
+  },
+  {
+   "baslik": "The value of a broad frame, and beware of the salesperson",
+   "metin": "According to Kahneman, rationality is generally served by broader and more comprehensive frames, and joint evaluation is clearly broader than single evaluation. But you should be wary of joint evaluation when someone who controls what you see has a vested interest in what you choose: salespeople quickly learn that manipulating the context in which a customer sees a product can profoundly influence preferences. Apart from such deliberate manipulation, there is a presumption that the comparative judgment, which necessarily involves System 2, is more stable than single evaluations, which often reflect the intensity of System 1’s emotional reactions. You would expect an institution that wants thoughtful judgments to give its judges a broad context for assessing individual cases. The author says he was surprised to learn from Cass Sunstein that jurors who assess punitive damages are explicitly prohibited from considering other cases: the legal system, contrary to psychological common sense, favors single evaluation.",
+   "noktalar": [
+    "Rationality is served by a broad frame",
+    "Joint evaluation is broader than single evaluation",
+    "Exception: when whoever controls the context has an interest (salespeople)",
+    "Comparative judgment is presumed to be more stable",
+    "Jurors may not consider other cases: the system favors single evaluation"
+   ]
+  },
+  {
+   "baslik": "Penalties across agencies: $7,000 versus $25,000",
+   "metin": "In another study of incoherence in the legal system, Sunstein compared the administrative penalties that different US government agencies can impose, such as the Occupational Safety and Health Administration (OSHA) and the Environmental Protection Agency (EPA). His conclusion: within categories, penalties seem extremely sensible, at least in the sense that more serious harms are punished more severely. For occupational safety violations, the largest penalties are for repeated violations, the next largest for violations that are both willful and serious, and the least serious for failures to keep the required records. But the size of penalties varied greatly across agencies, in a way that reflected politics and history more than any global concern for fairness. The fine for a “serious violation” of the regulations on worker safety is capped at $7,000, while a violation of the Wild Bird Conservation Act can result in a fine of up to $25,000. The fines are sensible in the context of each agency’s other penalties but odd when compared with each other; you can see the absurdity only when the two cases are viewed together in a broad frame. The system of administrative penalties is coherent within agencies but incoherent globally.",
+   "noktalar": [
+    "Sunstein: the penalties of agencies such as OSHA and EPA",
+    "Within an agency the ranking makes sense (repeated > willful-and-serious > record-keeping failures)",
+    "Worker safety “serious violation” cap: $7,000",
+    "Violation of the Wild Bird Conservation Act: up to $25,000",
+    "Coherent within agencies, incoherent globally"
+   ]
+  }
+ ],
+ "puf": [
+  "When evaluating a product on its own (e.g., an air conditioner, a house, a candidate), put it side by side with at least one alternative; numbers on their own can remain meaningless.",
+  "If a number means nothing to you (BTU, number of entries, processing capacity), you may be giving it zero weight in the decision until you see a comparison.",
+  "If a story evokes an “if only…” feeling (poignancy), check that the money or score you give has not been inflated by that feeling.",
+  "Write down your own moral principles in joint evaluation; when you face a single case, use them as a checklist.",
+  "When pricing a bet or an investment by asking “what would I sell it for,” remember that you may anchor on the size of the prize; ask the choice question separately as well.",
+  "Evaluate a speech or a performance not only against the person’s own past but also against the alternatives (the speech example in the book).",
+  "When comparing options from different categories (e.g., a donation to animal protection versus public health), notice the feature that stands out when you put them side by side.",
+  "If a salesperson shows you products side by side in a particular arrangement, he may have set up the context in his own interest; choose the alternatives yourself.",
+  "In a team, make budget, bonus or penalty decisions not one by one but by seeing all the cases in a single table; only then will you see internal inconsistencies.",
+  "If you notice that a figure seemed large when you first heard it (such as $10 million), ask whether it is acting as an anchor.",
+  "Test your emotional reaction not on a single case but by comparing similar cases; single evaluation belongs to System 1.",
+  "Remember the line from the book: when you broaden the frame, you often reach more reasonable decisions."
+ ],
+ "senaryolar": [
+  {
+   "durum": "You are choosing between two projectors for an office. In the first store you saw only model A: it says “3,000 lumens” and its box is flawless. Another store has model B: “6,000 lumens,” the box is dented but the device is intact.",
+   "soru": "According to Hsee’s evaluability hypothesis, what is expected to happen?",
+   "secenekler": [
+    "Because the lumen value is meaningful on its own too, B is always chosen in both cases",
+    "Seen alone, the box stands out; seen side by side, the lumens become decisive",
+    "Seen side by side, the condition of the box becomes much more important",
+    "Because no price is given, no preference forms in either case"
+   ],
+   "aciklama": "As in the dictionary example: numbers are not evaluable on their own; in joint evaluation the truly important attribute (lumens, number of entries) becomes salient."
+  },
+  {
+   "durum": "You are a claims adjuster at an insurance company. In front of you is a single file: the customer had an accident on a day he took a route he does not normally use. The story moves you a great deal, and you want to set the compensation high.",
+   "soru": "According to the book, what is the most appropriate correction in this situation?",
+   "secenekler": [
+    "Adjusting the compensation according to the customer’s general character and history",
+    "Reflecting the emotional impact of the story in the compensation amount as it is",
+    "Leaving the decision entirely to intuition and closing the file as quickly as possible",
+    "Considering the file side by side with a similar accident on the usual route"
+   ],
+   "aciklama": "Poignancy (“if only he had taken his usual route”) inflates compensation in single evaluation; joint evaluation shows that this is not a legitimate consideration."
+  },
+  {
+   "durum": "An investor is offered two structured notes. Note A promises a very high return with low probability, Note B a modest return with high probability. Looking at them side by side, she chooses B; the next day she is asked only what she would sell A for, and she names a high price.",
+   "soru": "This situation is an example of which phenomenon in the book?",
+   "secenekler": [
+    "The sunk-cost fallacy",
+    "The endowment effect",
+    "A preference reversal",
+    "The disposition effect"
+   ],
+   "aciklama": "The Lichtenstein–Slovic bets: in choice the safe bet wins; in pricing alone, anchoring on the prize gives the risky bet a high value."
+  },
+  {
+   "durum": "A friend praises a CEO’s annual-meeting speech as “outstanding.” His reason: it was much better than the CEO’s speeches in previous years.",
+   "soru": "According to the book’s “Speaking of” line, which objection is most apt?",
+   "secenekler": [
+    "“Speeches should always be measured by the same norm, that is, the CEO’s own past.”",
+    "“The earlier speeches should be forgotten; only this year’s should be considered.”",
+    "“It is good compared with her own past; compared with other speakers it is still weak.”",
+    "“Whether a speech is good cannot be measured; it is purely a matter of taste.”"
+   ],
+   "aciklama": "The line from the book: “You say this was an outstanding speech because you compared it to her other speeches. Compared to others, she was still inferior.” The choice of norm changes the judgment."
+  },
+  {
+   "durum": "A foundation’s board is allocating its grant budget. Applications are discussed one at a time, separately, at each meeting; at the end of the year it turns out that more money went to a cute animal project than to a child health project.",
+   "soru": "According to the book, what is the most likely explanation of this outcome?",
+   "secenekler": [
+    "Board members consciously ranking animals above humans",
+    "Each project was priced alone, by its rank within its own category",
+    "Child health projects being generally less effective",
+    "Animal projects costing much less in budget terms"
+   ],
+   "aciklama": "The dolphin–farmworker example: in single evaluation the dolphin is ranked among species and the farmworkers among health problems; the “human vs. animal” feature becomes salient only in joint evaluation."
+  },
+  {
+   "durum": "A car dealer first shows you a very expensive model with few features, then the slightly cheaper but well-equipped model he actually wants to sell.",
+   "soru": "According to the book, what should be kept in mind about joint evaluation in this situation?",
+   "secenekler": [
+    "Joint evaluation is more reliable than single evaluation in every case",
+    "The comparisons a salesperson shows are always neutral and honest",
+    "If whoever sets up the context has an interest, side-by-side comparison deserves caution",
+    "Seeing options side by side is always misleading, because it engages System 1"
+   ],
+   "aciklama": "Kahneman advises being wary of joint evaluation when whoever controls what you see has an interest in your choice; salespeople quickly learn to manipulate the context."
+  },
+  {
+   "durum": "In your company, different departments have written their own tables of disciplinary penalties. In one department, late submission of a report is punished more severely than a workplace safety violation in another.",
+   "soru": "According to Sunstein’s analysis in the book, what is this situation called and what is the remedy?",
+   "secenekler": [
+    "Coherent within departments, incoherent globally; look at the tables together",
+    "There is inconsistency within departments; each department must be audited separately",
+    "There is complete coherence; no change is needed and it should stay this way",
+    "Single evaluation is superior; departments should continue to be kept separate"
+   ],
+   "aciklama": "Like OSHA’s $7,000 cap and the Wild Bird Conservation Act’s $25,000 fine: sensible within an agency, absurd when compared; the absurdity is visible only in a broad frame."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "What do almost all people who see the victim compensation scenarios in joint evaluation think?",
+   "secenekler": [
+    "The man shot in the rarely visited store should get more",
+    "The man shot in his regular store should get more",
+    "The compensation should be the same in both cases",
+    "The compensation should depend on the store’s insurance"
+   ],
+   "aciklama": "The compensation is for the crippling injury; the location does not matter. This is a rule System 2 applies in joint evaluation."
+  },
+  {
+   "soru": "Who are the psychologists who designed the victim scenarios?",
+   "secenekler": [
+    "Dale Miller and Cathy McFarland",
+    "Sarah Lichtenstein and Paul Slovic",
+    "David Grether and Charles Plott",
+    "Richard Larrick and Jack Soll"
+   ],
+   "aciklama": "Miller and McFarland presented the scenarios for single evaluation in a between-subjects experiment."
+  },
+  {
+   "soru": "In single evaluation, what is the emotional reason that the victim shot in the rarely visited store is given more compensation?",
+   "secenekler": [
+    "The tendency toward loss aversion",
+    "Poignancy",
+    "The endowment effect",
+    "Denominator neglect"
+   ],
+   "aciklama": "Poignancy, a close cousin of regret, is triggered by the counterfactual “if only he had shopped at his regular store.”"
+  },
+  {
+   "soru": "Which System 1 mechanisms play a role in translating the emotional reaction into a dollar amount?",
+   "secenekler": [
+    "Anchoring and hindsight",
+    "Framing and loss aversion",
+    "Base rates and regression",
+    "Substitution and intensity matching"
+   ],
+   "aciklama": "Substitution and intensity matching translate the strength of the reaction to the story onto a monetary scale."
+  },
+  {
+   "soru": "According to Kahneman, in which mode do we usually live our lives?",
+   "secenekler": [
+    "Within subjects, with alternatives always side by side",
+    "Between subjects, without contrasting alternatives",
+    "In joint evaluation mode, comparing",
+    "Always under the tight control of System 2"
+   ],
+   "aciklama": "Life is usually lived in between-subjects mode: the alternatives that might change our mind are absent, and WYSIATI applies."
+  },
+  {
+   "soru": "What was Bet A in the Lichtenstein–Slovic experiment?",
+   "secenekler": [
+    "A 35/36 chance to win $40, a 1/36 chance to lose $10",
+    "A 25/36 chance to win $160, an 11/36 chance to lose $15",
+    "A 1/36 chance to win $40, a 35/36 chance to lose $10",
+    "An 11/36 chance to win $160, a 25/36 chance to lose $15"
+   ],
+   "aciklama": "Bet A was the risky one: 11/36 → +$160, 25/36 → −$15. Bet B was the safe one: 35/36 → +$40, 1/36 → −$10."
+  },
+  {
+   "soru": "In the Lichtenstein–Slovic experiment, how many sectors did the roulette wheel have?",
+   "secenekler": [
+    "12",
+    "24",
+    "36",
+    "100"
+   ],
+   "aciklama": "The bets were played on a roulette wheel with 36 sectors; the probabilities were given as fractions of 36."
+  },
+  {
+   "soru": "When selling prices are set for the bets, why is A thought to be valued more highly?",
+   "secenekler": [
+    "Because the safety feature becomes more salient in this task",
+    "Because the value is anchored on the prize that can be won",
+    "Because its probability of losing is lower than B’s",
+    "Because participants carefully compute the expected value"
+   ],
+   "aciklama": "In the pricing task the prize becomes salient and the value is anchored on that figure; in choice, by contrast, A’s lack of safety stands out."
+  },
+  {
+   "soru": "What was the participant doing in Sarah Lichtenstein’s 1968 interview?",
+   "secenekler": [
+    "Noticing his inconsistency and correcting it immediately in front of the experimenter",
+    "Refusing entirely to play the bets or set prices",
+    "Paying again and again to exchange what he chose for what he rejected",
+    "Proving that the experimenter had miscalculated the probabilities"
+   ],
+   "aciklama": "The bewildered participant chose one bet and then paid to exchange it for the one he had rejected, repeating the cycle."
+  },
+  {
+   "soru": "In which journal did Grether and Plott publish their article?",
+   "secenekler": [
+    "Science (US)",
+    "Psychological Review",
+    "Journal of Finance",
+    "American Economic Review"
+   ],
+   "aciklama": "In the prestigious American Economic Review; this was probably the first finding of experimental psychology to attract economists’ attention."
+  },
+  {
+   "soru": "How many theories that could explain the original finding did Grether and Plott test?",
+   "secenekler": [
+    "Three",
+    "Seven",
+    "Thirteen",
+    "Forty-two"
+   ],
+   "aciklama": "They listed thirteen theories; in the end only the hypothesis that “the psychologists were right” was left standing."
+  },
+  {
+   "soru": "According to Grether and Plott, why was the surviving hypothesis the least satisfactory from the standpoint of standard preference theory?",
+   "secenekler": [
+    "Because it allows individual choice to depend on context",
+    "Because it showed the experiment was run by psychologists",
+    "Because it showed participants did not care about the cash prize",
+    "Because it showed the roulette probabilities were miscalculated"
+   ],
+   "aciklama": "Choice depending on context is a clear violation of the coherence doctrine."
+  },
+  {
+   "soru": "If John is 6 and 5 feet tall and Jim is 16 and 5 feet 1 inch tall, what is the answer to the direct question “Is John as tall as Jim?”",
+   "secenekler": [
+    "Yes, John is taller",
+    "No, John is not as tall as Jim",
+    "It cannot be answered, because it depends on age",
+    "They are exactly the same height"
+   ],
+   "aciklama": "In single evaluation John is very tall and Jim is not; but in direct comparison John is shorter."
+  },
+  {
+   "soru": "According to Kahneman, when are judgments coherent?",
+   "secenekler": [
+    "Always, regardless of the category of the objects",
+    "Only when money and prices are involved",
+    "When compared within the same category",
+    "Only when System 1 decides on its own"
+   ],
+   "aciklama": "Judgments and preferences are coherent within categories; they may be incoherent between objects from different categories."
+  },
+  {
+   "soru": "Why is there no stable preference between apples and steak?",
+   "secenekler": [
+    "Because their market prices are very different",
+    "They are not natural substitutes and do not fill the same need",
+    "Because both belong to the same food category",
+    "Because people like both about equally"
+   ],
+   "aciklama": "Apples and peaches are compared to the same norm; apples and steak serve different needs."
+  },
+  {
+   "soru": "How is the dollar value produced in the dolphin appeal?",
+   "secenekler": [
+    "By carefully calculating the size of the dolphin population",
+    "By researching the past budgets of similar funds",
+    "By translating the intensity of liking onto a contribution scale",
+    "By accepting the amount recommended by an environmental expert"
+   ],
+   "aciklama": "The difficult dollar question is solved by translating the intensity of liking dolphins onto the scale of environmental contributions (substitution + intensity matching)."
+  },
+  {
+   "soru": "In joint evaluation, what feature changes the preference between dolphins and farmworkers?",
+   "secenekler": [
+    "That farmworkers are human",
+    "That dolphins are cuter",
+    "That skin cancer is treatable",
+    "That the funds belong to different organizations"
+   ],
+   "aciklama": "The “human vs. animal” feature becomes salient only when the two are seen together; in single evaluation each category shares the same feature within itself."
+  },
+  {
+   "soru": "In Hsee’s dictionary example, which dictionary is valued more highly in single evaluation?",
+   "secenekler": [
+    "B, with 20,000 entries and a torn cover",
+    "A, with 10,000 entries, like new",
+    "Both are valued equally",
+    "The one with the more recent publication year"
+   ],
+   "aciklama": "Because the number of entries is not evaluable on its own, the condition of the cover stands out in single evaluation, and A wins."
+  },
+  {
+   "soru": "According to the evaluability hypothesis, why does the number of entries get no weight in single evaluation?",
+   "secenekler": [
+    "Because numbers are misleading and unreliable in every case",
+    "Because people generally do not care about secondhand dictionaries",
+    "Because the condition of the cover is always more important than the content",
+    "Because on its own one cannot tell whether the number is good or bad"
+   ],
+   "aciklama": "On its own you cannot know whether 10,000 entries is a lot or a little; in joint evaluation the difference and its importance are seen at once."
+  },
+  {
+   "soru": "In the Texas mock-jury experiment, why was the bank awarded higher damages in single evaluation?",
+   "secenekler": [
+    "Because the $10 million loss provided a high anchor",
+    "Because the jurors felt special sympathy for bankers",
+    "Because the child’s burns were too mild to matter",
+    "Because the law explicitly gives priority to financial losses"
+   ],
+   "aciklama": "The size of the financial loss provided a high anchor; in joint evaluation, sympathy for the child prevailed over the anchor."
+  },
+  {
+   "soru": "Averaging over several pairs of cases, how did the awards to personal-injury victims change in joint evaluation?",
+   "secenekler": [
+    "They fell by about half",
+    "They did not change at all",
+    "They rose by only about 10%",
+    "They more than doubled"
+   ],
+   "aciklama": "In joint evaluation, personal-injury awards were more than twice as large as in single evaluation."
+  },
+  {
+   "soru": "What was Kahneman surprised to learn from Cass Sunstein about juries?",
+   "secenekler": [
+    "That juries systematically award too much in damages",
+    "That jurors are prohibited from considering other cases",
+    "That juries never listen to expert witnesses",
+    "That juries justify their decisions in detailed written reasons"
+   ],
+   "aciklama": "Contrary to psychological common sense, the legal system favors single evaluation."
+  },
+  {
+   "soru": "In Sunstein’s analysis, what are the penalty cap for a “serious violation” of worker safety and the fine for violating the Wild Bird Conservation Act?",
+   "secenekler": [
+    "$25,000 and $7,000",
+    "$7,000 and $25,000",
+    "$70,000 and $2,500",
+    "$7,000 and $7,000 (equal)"
+   ],
+   "aciklama": "The cap for a serious worker-safety violation is $7,000; a violation of the Wild Bird Conservation Act can cost up to $25,000."
+  },
+  {
+   "soru": "According to the book’s “Speaking of” line, when did the BTU ratings become meaningful?",
+   "secenekler": [
+    "When the salesperson explained the technical term in detail",
+    "When the user manual was read from cover to cover",
+    "When one saw how much the models vary",
+    "When the first summer electricity bill arrived"
+   ],
+   "aciklama": "“The BTU units meant nothing to me until I saw how much air-conditioning units vary. Joint evaluation was essential.”"
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Joint evaluation",
+   "arka": "Seeing options at the same time and comparing them; it calls on System 2 and makes it possible to apply a rule."
+  },
+  {
+   "on": "Single evaluation",
+   "arka": "Evaluating each option on its own; System 1’s emotional reactions and category norms decide."
+  },
+  {
+   "on": "The victim compensation scenario",
+   "arka": "A victim who lost the use of his right arm; was he shot in his regular store, or in the other one because his was closed? Jointly, the same compensation; in single evaluation, more for the rarely visited store."
+  },
+  {
+   "on": "Poignancy",
+   "arka": "A close cousin of regret, a counterfactual feeling: “if only he had shopped at his regular store…”"
+  },
+  {
+   "on": "Between-subjects mode",
+   "arka": "This is how we usually live: the alternatives that would change our mind are absent (WYSIATI)."
+  },
+  {
+   "on": "Preference reversal",
+   "arka": "Preferring B in choice but setting a higher value on A when pricing it alone."
+  },
+  {
+   "on": "The Lichtenstein–Slovic bets",
+   "arka": "Roulette with 36 sectors. A: 11/36 → +$160, 25/36 → −$15. B: 35/36 → +$40, 1/36 → −$10."
+  },
+  {
+   "on": "The anchor in pricing",
+   "arka": "When setting a bet’s lowest selling price, the prize that can be won becomes salient and the value is anchored on it."
+  },
+  {
+   "on": "The 1968 interview",
+   "arka": "Sarah Lichtenstein’s participant paid again and again to exchange the bet he chose for the one he rejected."
+  },
+  {
+   "on": "Grether and Plott",
+   "arka": "American Economic Review; they tested 13 explanations, including the hypothesis that “psychologists ran the experiment”; the only one left: the psychologists were right."
+  },
+  {
+   "on": "Violation of the coherence doctrine",
+   "arka": "Individual choice depending on the context in which the choice is made."
+  },
+  {
+   "on": "John and Jim",
+   "arka": "John is 6 and 5 feet tall, Jim is 16 and 5 feet 1 inch. Single: John is tall, Jim is not. Direct comparison: John is shorter."
+  },
+  {
+   "on": "Coherence within categories",
+   "arka": "Judgments are coherent within categories for which we have norms; they may be incoherent across categories (apples–peaches vs. apples–steak)."
+  },
+  {
+   "on": "Dolphins vs. farmworkers",
+   "arka": "Single: dolphins get somewhat larger contributions. Joint: “human vs. animal” stands out, and the farmworkers are clearly preferred."
+  },
+  {
+   "on": "Hsee’s dictionaries",
+   "arka": "A: 10,000 entries, like new. B: 20,000 entries, torn cover. Single: A; joint: B."
+  },
+  {
+   "on": "Evaluability hypothesis",
+   "arka": "Attributes that cannot be evaluated on their own (number of entries, BTU) get no weight in single evaluation."
+  },
+  {
+   "on": "The burned child and the bank",
+   "arka": "Texas mock juries: in single evaluation the bank that lost $10 million got more damages; in joint evaluation the child’s award surpassed the bank’s."
+  },
+  {
+   "on": "Personal-injury awards",
+   "arka": "More than twice as large in joint evaluation as in single evaluation."
+  },
+  {
+   "on": "The broad frame and salespeople",
+   "arka": "Joint evaluation is generally more stable; but be cautious if whoever controls the context has an interest."
+  },
+  {
+   "on": "The jury rule",
+   "arka": "Jurors who set punitive damages are prohibited from considering other cases; the law favors single evaluation."
+  },
+  {
+   "on": "OSHA and wild birds",
+   "arka": "Worker safety “serious violation” cap: $7,000; a violation of the Wild Bird Conservation Act: up to $25,000. Coherent within agencies, incoherent globally."
+  },
+  {
+   "on": "Speaking of: the speech",
+   "arka": "“You say this was an outstanding speech because you compared it to her other speeches. Compared to others, she was still inferior.”"
+  },
+  {
+   "on": "Speaking of: the frame",
+   "arka": "“It is often the case that when you broaden the frame, you reach more reasonable decisions.”"
+  },
+  {
+   "on": "Speaking of: a single case",
+   "arka": "“When you see cases in isolation, you are likely to be guided by an emotional reaction of System 1.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

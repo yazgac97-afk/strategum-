@@ -1,0 +1,560 @@
+{
+ "id": "dk10",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Daha Kolay Bir Soruyu Yanıtlamak",
+ "alt": "İkame, hedef ve sezgisel soru, 3-B sezgisi, ruh hali ve duygu sezgileri, Sistem 1'in özellikleri",
+ "ozet": "Zihnimiz nadiren çaresiz kalır, çünkü zor bir soruya hızlı cevap bulamayınca Sistem 1 onun yerine daha kolay bir soruyu cevaplar. Bu modülde ikamenin (substitution) nasıl işlediğini, hedef ve sezgisel soru ayrımını, Tablo 1'deki soru çiftlerini, 3-B sezgisini, mutluluk sorusundaki ruh hali sezgisini, Slovic'in duygu sezgisini ve Kısım 1'i özetleyen “Sistem 1'in Özellikleri” listesini öğreniyorsun.",
+ "dersler": [
+  {
+   "baslik": "Nadiren çaresiz kalırız: her şeye bir fikrimiz var",
+   "metin": "Zihinsel yaşamımızın dikkat çekici bir yanı nadiren çaresiz kalmamızdır. Evet, ara sıra 17 × 24 = ? gibi hemen cevabı gelmeyen bir soruyla karşılaşırsın, ama bu dilsiz kaldığın anlar seyrektir. Zihninin normal hâli, karşına çıkan neredeyse her şey hakkında sezgisel duygu ve görüşlere sahip olmaktır. İnsanları onlar hakkında çok şey bilmeden çok önce sever ya da sevmezsin; yabancılara nedenini bilmeden güvenir ya da güvenmezsin; bir girişimin analiz etmeden başarılı olacağını hissedersin. Söylesen de söylemesen de, tam olarak anlamadığın sorulara, ne açıklayabileceğin ne de savunabileceğin kanıtlara dayanarak çoğu zaman cevapların vardır.",
+   "noktalar": [
+    "Dilsiz kaldığımız anlar (17 × 24 gibi) seyrektir",
+    "İnsanları tanımadan sever ya da sevmeyiz",
+    "Yabancılara nedenini bilmeden güvenir ya da güvenmeyiz",
+    "Anlamadığımız sorulara açıklayamadığımız kanıtlarla cevap veririz"
+   ]
+  },
+  {
+   "baslik": "İkame (substitution): hedef soru ve sezgisel soru",
+   "metin": "Kahneman karmaşık konularda sezgisel görüşleri nasıl ürettiğimize dair basit bir açıklama öneriyor: Zor bir soruya tatmin edici bir cevap hızla bulunamazsa, Sistem 1 ilgili ve daha kolay bir soru bulur ve onu cevaplar. Bir soruyu başkasının yerine cevaplama işlemine ikame (substitution) diyor ve şu terimleri benimsiyor: Hedef soru (target question), üretmeyi amaçladığın değerlendirmedir. Sezgisel soru (heuristic question), onun yerine cevapladığın daha basit sorudur. Sezgisel kestirmenin (heuristic) teknik tanımı, zor sorulara yeterli ama çoğu zaman kusurlu cevaplar bulmaya yardım eden basit bir yöntemdir. Kelime, “eureka” ile aynı kökten gelir.",
+   "noktalar": [
+    "İkame: zor soru yerine ilgili ve daha kolay bir soruyu cevaplamak",
+    "Hedef soru: üretmek istediğin değerlendirme",
+    "Sezgisel soru: onun yerine cevapladığın basit soru",
+    "Heuristic: yeterli ama çoğu zaman kusurlu cevap bulduran basit yöntem",
+    "“Heuristic” ve “eureka” aynı kökten gelir"
+   ]
+  },
+  {
+   "baslik": "Kestirmeler ve önyargılar yaklaşımının özü; Pólya'dan farkı",
+   "metin": "İkame fikri Kahneman'ın Amos'la çalışmalarının başında ortaya çıktı ve sezgisel kestirmeler ve önyargılar yaklaşımının özü haline geldi. Kendilerine şunu sordular: İnsanlar olasılığın tam olarak ne olduğunu bilmeden olasılık yargılarını nasıl yapıyor? Vardıkları sonuç, insanların bu imkânsız görevi bir şekilde basitleştirmesi gerektiğiydi ve bunu nasıl yaptıklarını bulmaya koyuldular. Cevapları şuydu: Olasılık yargılamaları istendiğinde insanlar aslında başka bir şeyi yargılar ve olasılığı yargıladıklarına inanırlar. Sistem 1, ilgili ve daha kolay bir sezgisel sorunun cevabı hazır olduğunda, zor hedef sorularla karşılaşınca bu hamleyi sık sık yapar. Bir soruyu başkasıyla değiştirmek zor problemleri çözmek için iyi bir strateji de olabilir: George Pólya klasik “Nasıl Çözmeli” (How to Solve It) kitabında ikameyi şöyle önerir: “Bir problemi çözemiyorsan, çözebileceğin daha kolay bir problem vardır: onu bul.” Ama Pólya'nın kestirmeleri Sistem 2'nin bilinçli olarak uyguladığı stratejik yöntemlerdir. Kahneman'ın bu bölümde ele aldığı kestirmeler ise seçilmez; zihinsel saçmanın, yani cevaplarımızı sorulara nişanlamadaki kesin olmayan kontrolümüzün bir sonucudur.",
+   "noktalar": [
+    "Olasılık sorulunca insanlar başka bir şeyi yargılar ama olasılığı yargıladıklarını sanır",
+    "İkame, kestirmeler ve önyargılar yaklaşımının özüdür",
+    "Pólya: “Çözemiyorsan daha kolay bir problem vardır: onu bul”",
+    "Pólya'nın kestirmeleri bilinçli Sistem 2 stratejileridir",
+    "Kahneman'ın kestirmeleri seçilmez; zihinsel saçmanın sonucudur"
+   ]
+  },
+  {
+   "baslik": "Tablo 1: beş hedef soru ve beş sezgisel soru",
+   "metin": "Kitaptaki Tablo 1'in sol sütununda zor sorular, sağ sütununda onların yerine kolayca cevaplanan sezgisel sorular var: “Nesli tükenmekte olan bir türü kurtarmak için ne kadar bağış yaparsın?” yerine “Ölmekte olan yunusları düşününce ne kadar duygulanıyorum?” “Bu aralar hayatından ne kadar mutlusun?” yerine “Şu an ruh halim nasıl?” “Başkan altı ay sonra ne kadar popüler olacak?” yerine “Başkan şu an ne kadar popüler?” “Yaşlıları dolandıran mali danışmanlar nasıl cezalandırılmalı?” yerine “Mali yağmacıları düşününce ne kadar öfke duyuyorum?” “Bu kadın ön seçime aday. Siyasette ne kadar ilerler?” yerine “Bu kadın siyasi bir kazanana benziyor mu?” Soldaki sorulara gerekçeli bir cevap verebilmek için başka zor sorularla uğraşman gerekir: Mutluluğun anlamı nedir? Önümüzdeki altı aydaki olası siyasi gelişmeler neler? Diğer mali suçların standart cezaları neler? Adayın rakipleri ne kadar güçlü? Hangi başka çevresel ya da diğer nedenler dikkate alınmalı? Bunlarla ciddi biçimde uğraşmak tamamen pratik değildir. Ama mükemmel gerekçeli cevaplarla sınırlı değilsin: Dikkatli akıl yürütmenin sezgisel bir alternatifi vardır; bazen oldukça iyi işler, bazen de ciddi hatalara yol açar. Zihinsel saçma, tembel Sistem 2'ye çok iş yüklemeden zor sorulara hızlı cevaplar üretmeyi kolaylaştırır: Yunuslara ve mali dolandırıcılara dair duyguların, şu anki ruh halin, adayın siyasi becerisine dair izlenimlerin ya da başkanın şu anki durumu kolayca akla gelir.",
+   "noktalar": [
+    "Tür kurtarma bağışı → ölen yunuslara duyulan duygu",
+    "Hayattan mutluluk → şu anki ruh hali",
+    "Başkanın 6 ay sonraki popülerliği → şu anki popülerliği",
+    "Dolandırıcı danışmana ceza → duyulan öfke",
+    "Adayın siyasi geleceği → “kazanana benziyor mu?”"
+   ]
+  },
+  {
+   "baslik": "Cevabı hedef soruya uydurmak: yoğunluk eşleştirme ve tembel onay",
+   "metin": "Hikâyede hâlâ bir eksik var: Cevapların asıl sorulara uydurulması gerekir. Örneğin ölen yunuslara dair duygularımın dolar cinsinden ifade edilmesi gerekir. Sistem 1'in başka bir yeteneği, yoğunluk eşleştirme, bu sorunu çözmek için hazırdır. Hem duygular hem bağış miktarları yoğunluk ölçekleridir: Yunuslar için az ya da çok güçlü hissedebilirim ve duygularımın yoğunluğuna uyan bir bağış miktarı vardır; aklıma gelen dolar miktarı eşleşen miktardır. Benzer yoğunluk eşleştirmeleri bütün sorular için mümkündür: Bir adayın siyasi becerisi “acınası”dan “olağanüstü etkileyici”ye uzanabilir; siyasi başarı ölçeği de “ön seçimde elenecek”ten “bir gün ABD başkanı olacak”a uzanır. Zihinsel saçmanın ve yoğunluk eşleştirmenin otomatik süreçleri, hedef soruya eşlenebilecek kolay sorulara bir ya da daha fazla cevabı çoğu zaman hazır hale getirir. Bazı durumlarda ikame gerçekleşir ve Sistem 2 sezgisel cevabı onaylar. Elbette Sistem 2'nin bu sezgisel cevabı reddetme ya da başka bilgileri katarak değiştirme fırsatı vardır. Ama tembel bir Sistem 2 çoğu zaman en az çaba yolunu izler ve sezgisel bir cevabın gerçekten uygun olup olmadığını pek incelemeden onaylar. Çaresiz kalmazsın, çok çalışman gerekmez ve sorulan soruyu cevaplamadığını fark etmeyebilirsin bile. Üstelik hedef sorunun zor olduğunu da fark etmeyebilirsin, çünkü ona dair sezgisel bir cevap kolayca aklına gelmiştir.",
+   "noktalar": [
+    "Sezgisel cevap, yoğunluk eşleştirmeyle hedef sorunun ölçeğine çevrilir",
+    "Yunuslara duygu yoğunluğu → eşleşen bağış miktarı",
+    "Sistem 2 sezgisel cevabı reddedebilir ya da düzeltebilir",
+    "Tembel Sistem 2 çoğu zaman pek incelemeden onaylar",
+    "Sorulan soruyu cevaplamadığımızı, hatta sorunun zor olduğunu fark etmeyiz"
+   ]
+  },
+  {
+   "baslik": "3-B sezgisi: koridordaki üç adam",
+   "metin": "Kitaptaki Şekil 9'da perspektifle çizilmiş bir koridorda yürüyen üç adam var. Soru: Sayfada basıldığı haliyle sağdaki figür soldakinden büyük mü? Bariz cevap hemen akla gelir: Sağdaki figür daha büyüktür. Ama iki figürü cetvelle ölçersen aslında tamamen aynı boyutta olduklarını görürsün. Göreli boyut izlenimine güçlü bir yanılsama hâkimdir ve bu, ikame sürecini güzelce gösterir. Figürlerin göründüğü koridor perspektifle çizilmiştir ve derinliğe uzanıyor gibi görünür. Algı sistemin resmi otomatik olarak düz bir kâğıda basılmış bir görüntü değil, üç boyutlu bir sahne olarak yorumlar. 3-B yorumda sağdaki kişi hem çok daha uzaktadır hem de çok daha büyüktür. Çoğumuz için bu 3-B boyut izlenimi karşı konulmazdır. Yalnızca görsel sanatçılar ve deneyimli fotoğrafçılar çizimi sayfadaki bir nesne olarak görme becerisini geliştirmiştir. Geri kalanımızda ikame gerçekleşir: Baskın 3-B boyut izlenimi 2-B boyut yargısını belirler. Yanılsama bir 3-B sezgisinden kaynaklanır. Burada olan gerçek bir yanılsamadır, sorunun yanlış anlaşılması değil. Sorunun sayfada basılı figürlerin boyutuyla ilgili olduğunu biliyordun; figürlerin boyutunu tahmin etmen istenseydi, deneylerden bildiğimiz kadarıyla cevabın fit değil inç cinsinden olurdu. Sorunun kafanı karıştırmadı; ama sorulmayan bir sorunun cevabından etkilendin: “Üç kişi ne kadar uzun?” Kestirmenin temel adımı, üç boyutlu boyutun iki boyutlu boyutun yerine konması, otomatik olarak gerçekleşti. Resim 3-B yorumu düşündüren ipuçları içerir. Bu ipuçları eldeki görevle, yani sayfadaki figürün boyutunu yargılamakla ilgisizdir ve onları yok sayman gerekirdi, ama yapamadın. Kestirmeyle ilişkili önyargı, daha uzak görünen nesnelerin sayfada da daha büyük görünmesidir. İkameye dayanan bir yargı öngörülebilir biçimde kaçınılmaz olarak yanlı olur; bu örnekte algı sisteminin o kadar derininde olur ki önüne geçemezsin.",
+   "noktalar": [
+    "Sağdaki figür daha büyük görünür ama ölçülünce figürler aynı boydadır",
+    "Algı sistemi çizimi otomatik olarak 3 boyutlu sahne olarak yorumlar",
+    "Ancak sanatçılar ve fotoğrafçılar çizimi düz nesne olarak görebilir",
+    "Soru yanlış anlaşılmaz; sorulmayan soru (“kişiler ne kadar uzun?”) etkiler",
+    "Önyargı: uzak görünen nesneler sayfada da büyük görünür"
+   ]
+  },
+  {
+   "baslik": "Mutluluk için ruh hali sezgisi: kaç flört?",
+   "metin": "Alman öğrencilerle yapılan bir anket ikamenin en iyi örneklerinden biridir. Gençlerin doldurduğu ankette şu iki soru vardı: “Bu aralar ne kadar mutlusun?” ve “Geçen ay kaç kez flört ettin (date)?” Araştırmacılar iki cevap arasındaki korelasyonla ilgileniyordu: Çok flört eden öğrenciler daha az flört edenlerden daha mutlu olduklarını söyleyecek miydi? Şaşırtıcı biçimde hayır: Cevaplar arasındaki korelasyon yaklaşık sıfırdı. Belli ki öğrencilere mutlulukları sorulduğunda akıllarına ilk gelen şey flörtleri değildi. Başka bir öğrenci grubu aynı iki soruyu ters sırayla gördü: önce “Geçen ay kaç kez flört ettin?”, sonra “Bu aralar ne kadar mutlusun?” Bu kez sonuçlar tamamen farklıydı: Flört sayısı ile bildirilen mutluluk arasındaki korelasyon, psikolojik ölçümler arasında görülebilecek en yüksek düzeylere yakındı. Açıklama basit ve ikamenin iyi bir örneği: Flört bu öğrencilerin hayatının merkezi değildi (ilk ankette mutluluk ve flört ilişkisizdi), ama romantik hayatlarını düşünmeleri istendiğinde kesinlikle duygusal bir tepki verdiler. Çok flört edenler hayatlarının mutlu bir yanını hatırladı; hiç flört etmeyenler yalnızlığı ve reddedilmeyi. Flört sorusunun uyandırdığı duygu, genel mutluluk sorusu geldiğinde hâlâ herkesin aklındaydı. Bunun psikolojisi Şekil 9'daki boyut yanılsamasının psikolojisine tam olarak benzer: “Bu aralar mutluluk” doğal ya da kolay bir değerlendirme değildir; iyi bir cevap epey düşünmeyi gerektirir. Ama flört sorusu sorulan öğrencilerin çok düşünmesine gerek yoktu, çünkü ilgili bir sorunun cevabı zaten akıllarındaydı: aşk hayatlarından ne kadar mutlu oldukları. Hazır cevabı olan soruyu sorulan sorunun yerine koydular.",
+   "noktalar": [
+    "Önce mutluluk sonra flört sorulunca korelasyon ~sıfır",
+    "Önce flört sonra mutluluk sorulunca korelasyon çok yüksek",
+    "Flört sorusu bir duygu uyandırır ve bu duygu mutluluk sorusuna taşınır",
+    "“Bu aralar mutluluk” zor bir değerlendirmedir",
+    "Hazır cevabı olan soru (aşk hayatı) sorulan sorunun yerine geçer"
+   ]
+  },
+  {
+   "baslik": "Öğrencilerin kafası karışık mı? WYSIATI ve şimdiki ruh hali",
+   "metin": "Yine boyut yanılsamasında olduğu gibi sorabiliriz: Öğrencilerin kafası mı karışık? Sordukları soru ile cevapladıkları sorunun eşanlamlı olduğunu gerçekten düşünüyorlar mı? Elbette hayır. Öğrenciler romantik hayatı hayatın bütününden ayırt etme yeteneğini geçici olarak kaybetmez. İki kavram sorulsa farklı olduklarını söylerler. Ama onlara kavramların farklı olup olmadığı sorulmadı; ne kadar mutlu oldukları soruldu ve Sistem 1'in hazır bir cevabı vardı. Flört tek örnek değildir. Genel mutluluk sorusundan hemen önce öğrencilerin ebeveynleriyle ilişkileri ya da maddi durumları hakkında bir soru sorulursa aynı örüntü görülür. Her iki durumda da o alandaki memnuniyet mutluluk bildirimlerine hâkim olur. Bir kişinin ruh halini değiştiren duygusal açıdan önemli herhangi bir soru aynı etkiyi yapar. WYSIATI: İnsanlar mutluluklarını değerlendirirken şimdiki ruh halleri çok büyük yer kaplar.",
+   "noktalar": [
+    "Öğrenciler iki kavramı karıştırmıyor; sorulan soru farklıydı",
+    "Sistem 1'in hazır bir cevabı vardı",
+    "Ebeveyn ilişkisi ya da maddi durum sorusu da aynı etkiyi yapar",
+    "Ruh halini değiştiren her duygusal soru mutluluk cevabını etkiler",
+    "WYSIATI: Mutluluk değerlendirmesinde şimdiki ruh hali çok büyük yer kaplar"
+   ]
+  },
+  {
+   "baslik": "Duygu sezgisi (affect heuristic): Slovic",
+   "metin": "Sonuçların argümanlara üstünlüğü en çok duyguların işin içinde olduğu yerde belirgindir. Psikolog Paul Slovic, insanların sevdikleri ve sevmedikleri şeylerin dünyaya dair inançlarını belirlediği bir duygu sezgisi (affect heuristic) önerdi. Siyasi tercihin ikna edici bulduğun argümanları belirler. Mevcut sağlık politikasını seviyorsan faydalarının büyük, maliyetlerinin alternatiflerinkinden daha yönetilebilir olduğuna inanırsın. Diğer ülkelere karşı tutumunda şahinsen muhtemelen onların görece zayıf olduğunu ve ülkenin iradesine boyun eğeceklerini düşünürsün; güvercinsen muhtemelen güçlü olduklarını ve kolayca zorlanamayacaklarını düşünürsün. Işınlanmış gıda, kırmızı et, nükleer enerji, dövmeler ya da motosikletler gibi şeylere karşı duygusal tutumun, onların faydaları ve riskleri hakkındaki inançlarını yönlendirir. Bunlardan herhangi birini sevmiyorsan muhtemelen risklerinin yüksek, faydalarının önemsiz olduğuna inanırsın. Sonuçların önceliği, zihninin tamamen kapalı ve görüşlerinin bilgiye ve makul akıl yürütmeye tamamen kapalı olduğu anlamına gelmez. Sevmediğin bir faaliyetin riskinin düşündüğünden küçük olduğunu öğrenince inançların, hatta duygusal tutumun (en azından biraz) değişebilir. Ama düşük risk bilgisi, aldığın bilgide faydalar hakkında hiçbir şey söylenmemiş olsa bile faydalara bakışını da (olumlu yönde) değiştirir.",
+   "noktalar": [
+    "Slovic: hoşlandığımız ve hoşlanmadığımız şeyler inançlarımızı belirler",
+    "Sevdiğin politikanın faydasını büyük, maliyetini küçük görürsün",
+    "Şahin karşı tarafı zayıf, güvercin güçlü görür",
+    "Sevmediğin şeyin (nükleer, dövme, motosiklet) riskini yüksek, faydasını düşük görürsün",
+    "Düşük risk bilgisi, hiç söz edilmeyen faydaları da daha olumlu gösterir"
+   ]
+  },
+  {
+   "baslik": "Sistem 2'nin başka bir yüzü: eleştirmen değil savunucu",
+   "metin": "Burada Sistem 2'nin “kişiliğinin” yeni bir yanını görüyoruz. Kahneman şimdiye kadar onu çoğunlukla Sistem 1'e epey serbestlik tanıyan, az ya da çok uysal bir denetçi olarak anlattı. Sistem 2'yi bilinçli bellek aramasında, karmaşık hesaplamalarda, karşılaştırmalarda, planlamada ve seçimde etkin olarak da sundu. Sopa-top probleminde ve iki sistemin etkileşimine dair başka pek çok örnekte Sistem 2 sonunda kontrolü elinde tutuyor, Sistem 1'in önerilerine direnebiliyor, işleri yavaşlatabiliyor ve mantıksal analiz dayatabiliyor gibi görünüyordu. Öz eleştiri de Sistem 2'nin işlevlerinden biridir. Ama tutumlar söz konusu olduğunda Sistem 2, Sistem 1'in duygularının eleştirmeni olmaktan çok savunucusudur (apologist): bir uygulayıcıdan (enforcer) çok bir onaylayıcıdır (endorser). Bilgi ve argüman araması çoğunlukla, mevcut inançları sınama niyetiyle değil, onlarla tutarlı bilgilerle sınırlıdır. Etkin, tutarlılık arayan bir Sistem 1, talepkâr olmayan bir Sistem 2'ye çözümler önerir.",
+   "noktalar": [
+    "Sistem 2 normalde denetçi: hesaplama, karşılaştırma, planlama, öz eleştiri",
+    "Tutumlar söz konusu olunca Sistem 2 duyguların savunucusu olur",
+    "Uygulayıcı (enforcer) değil onaylayıcı (endorser)",
+    "Bilgi araması mevcut inançları sınamak için değil, desteklemek için yapılır",
+    "Tutarlılık arayan Sistem 1 öneri sunar, talepsiz Sistem 2 kabul eder"
+   ]
+  },
+  {
+   "baslik": "Sistem 1'in özellikleri (1): izlenimden önyargıya",
+   "metin": "Kahneman Kısım 1'i Sistem 1'e atfedilen özellik ve etkinliklerin bir listesiyle bitiriyor. Her etkin cümle, teknik olarak daha doğru ama anlaşılması daha zor olan “bir zihinsel olay otomatik ve hızlı gerçekleşir” ifadesinin yerine geçiyor. Amaç, kurgusal Sistem 1'in “kişiliği” hakkında sezgisel bir his geliştirmen; tanıdığın diğer karakterler gibi farklı koşullarda ne yapacağına dair önseziler geliştireceksin ve çoğu doğru olacak. Listenin ilk kısmına göre Sistem 1: izlenimler, duygular ve eğilimler üretir; Sistem 2 bunları onaylarsa inançlara, tutumlara ve niyetlere dönüşürler. Otomatik ve hızlı çalışır; çok az ya da hiç çaba gerektirmez ve gönüllü kontrol hissi vermez. Belirli bir örüntü tespit edildiğinde dikkati seferber etmek üzere Sistem 2 tarafından programlanabilir (arama). Yeterli eğitimden sonra becerili tepkiler verir ve becerili sezgiler üretir. Çağrışımsal bellekte tutarlı bir aktif fikirler örüntüsü oluşturur. Bilişsel rahatlık hissini hakikat yanılsamalarına, hoş duygulara ve azalmış tetikteliğe bağlar. Şaşırtıcı olanı normalden ayırır. Nedenler ve niyetler çıkarır ve uydurur. Belirsizliği ihmal eder ve şüpheyi bastırır. İnanmaya ve doğrulamaya yatkındır. Duygusal tutarlılığı abartır (hale etkisi). Mevcut kanıtlara odaklanır ve eksik kanıtları yok sayar (WYSIATI).",
+   "noktalar": [
+    "İzlenim, duygu, eğilim üretir; Sistem 2 onaylarsa inanç, tutum, niyet olur",
+    "Otomatik, hızlı, zahmetsiz; Sistem 2 tarafından aramaya programlanabilir",
+    "Eğitimle becerili tepkiler ve sezgiler üretir",
+    "Rahatlığı hakikat yanılsamasına, hoş duyguya, düşük tetikteliğe bağlar",
+    "Sürprizi ayırır; neden ve niyet uydurur; belirsizliği ihmal eder",
+    "İnanmaya yatkın, hale etkisi, WYSIATI"
+   ]
+  },
+  {
+   "baslik": "Sistem 1'in özellikleri (2): yargıdan Beklenti Teorisi'ne",
+   "metin": "Listenin devamına göre Sistem 1: sınırlı sayıda temel değerlendirme üretir. Kümeleri normlar ve prototiplerle temsil eder, bütünleştirmez (toplamaz). Ölçekler arasında yoğunlukları eşleştirir (ör. boyutu ses yüksekliğine). Amaçlanandan fazlasını hesaplar (zihinsel saçma). Bazen zor bir soru yerine daha kolay bir soruyu koyar (sezgisel kestirmeler). Listenin son beş maddesi yıldızla işaretlenmiş; bunlar kitabın ilerleyen kısımlarında, özellikle Beklenti Teorisi bağlamında ele alınacak özellikler: Durumlardan çok değişimlere duyarlıdır (beklenti teorisi). Düşük olasılıklara fazla ağırlık verir. Miktara karşı azalan duyarlılık gösterir (psikofizik). Kayıplara kazançlardan daha güçlü tepki verir (kayıptan kaçınma). Karar problemlerini dar biçimde, birbirinden yalıtılmış olarak çerçeveler. Bölümün “Speaking of” cümleleri de ikameyi yakalamak için pratik sorular sunuyor: “Hâlâ cevaplamaya çalıştığımız soruyu hatırlıyor muyuz, yoksa daha kolay birini mi koyduk?” ve “Karşımızdaki soru bu adayın başarılı olup olamayacağı; cevapladığımız soru ise mülakatta iyi olup olmadığı. İkame yapmayalım.”",
+   "noktalar": [
+    "Sınırlı sayıda temel değerlendirme; kümeleri norm ve prototiple temsil eder",
+    "Yoğunlukları ölçekler arasında eşleştirir; amaçlanandan fazlasını hesaplar",
+    "Zor soru yerine kolay olanı koyar (sezgisel kestirmeler)",
+    "Yıldızlı maddeler: değişime duyarlılık, düşük olasılıklara fazla ağırlık, azalan duyarlılık",
+    "Yıldızlı maddeler: kayıptan kaçınma, dar çerçeveleme"
+   ]
+  }
+ ],
+ "puf": [
+  "Önemli bir kararda soruyu kâğıda yaz ve cevabın gerçekten o soruya mı, yoksa daha kolay bir soruya mı ait olduğunu kontrol et.",
+  "Bir adayı değerlendirirken “mülakatta iyi miydi?” ile “bu işte başarılı olur mu?” sorularını ayrı ayrı cevapla.",
+  "Bir şirketin gelecekteki değerini tahmin ederken geçen yılın performansını tek dayanak yapma; “Bu kestirme yeterli mi, başka hangi bilgi lazım?” diye sor.",
+  "Kendine “Hayatımdan memnun muyum?” diye sorduğunda, cevabının o anki ruh halinden etkilendiğini hatırla; önemli kararları kötü bir günün ardından verme.",
+  "Anket ya da müşteri araştırması tasarlarken soru sırasının cevapları değiştirebileceğini unutma (flört–mutluluk deneyi).",
+  "Bir projeyi çok sevdiğinde maliyetlerini düşük, faydalarını yüksek görme eğilimini fark et; bağımsız birinden maliyet tahmini iste.",
+  "Sevmediğin bir şeyin (ör. bir teknoloji, bir yatırım aracı) riskini değerlendirirken, risk ve fayda bilgisini ayrı kaynaklardan kontrol et.",
+  "Bağış ya da cezayla ilgili hızlı rakamların, konuya dair duygunun yoğunluğundan geldiğini bil; rakamı bir de gerekçelerle hesapla.",
+  "Kendi görüşünü desteklemek için araştırma yaparken, aynı çabayla karşı görüşün en güçlü argümanlarını da ara; Sistem 2 aksi halde yalnızca savunucu olur.",
+  "Zor bir soruya hemen cevabın varsa, bu cevabın kolay gelmesinin sorunun kolay olduğu anlamına gelmediğini hatırla.",
+  "Bir grafikte ya da sunumda perspektif ve derinlik ipuçlarının boyut algısını çarpıtabileceğini unutma; gerekirse ölç."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir işe alım kurulu, bir adayın işte başarılı olup olmayacağını tartışıyor. Konuşmanın çoğu adayın mülakatta ne kadar akıcı ve sempatik olduğu üzerine.",
+   "soru": "Bölümdeki “Speaking of” cümlelerine göre hangi uyarı yerinde olur?",
+   "secenekler": [
+    "“Mülakatta iyi olan aday işte de mutlaka başarılı olur, devam edelim.”",
+    "“Soru işteki başarısı; biz mülakat performansını cevaplıyoruz.”",
+    "“Adayın sempatik olması tek başına yeterli bir kanıttır.”",
+    "“Mülakat performansı ile iş başarısı aynı sorunun iki adıdır.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Karşımızdaki soru bu adayın başarılı olup olamayacağı. Cevapladığımız soru ise mülakatta iyi olup olmadığı. İkame yapmayalım.”"
+  },
+  {
+   "durum": "Bir analist, bir şirketin beş yıl sonraki değerini tahmin ederken yalnızca geçen yılın çok güçlü kârına bakıyor ve yüksek bir değer biçiyor.",
+   "soru": "Kahneman'ın önerdiği eleştirel soru hangisidir?",
+   "secenekler": [
+    "“Geçen yılki kâr gelecekteki değerin kesin göstergesi olduğuna göre tahmin doğrudur.”",
+    "“Kâr yüksekse şirketi sevmemiz doğaldır, bu da değeri artırır.”",
+    "“Geçen yılı kestirme olarak kullanıyoruz; yeterli mi, başka ne lazım?”",
+    "“Beş yıllık tahmin imkânsız olduğu için hiç tahmin yapmamalıyız.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Firmanın birkaç yıl sonraki değerini tahmin etmek için geçen yılın performansını bir kestirme olarak kullanıyoruz. Bu kestirme yeterince iyi mi? Başka hangi bilgilere ihtiyacımız var?”"
+  },
+  {
+   "durum": "Bir müşteri memnuniyet anketi önce “Son siparişinizde teslimat gecikti mi?” diye soruyor, hemen ardından “Markamızdan genel olarak ne kadar memnunsunuz?” sorusu geliyor. Genel memnuniyet puanları beklenmedik biçimde düşük çıkıyor.",
+   "soru": "Alman öğrenciler deneyine göre en olası açıklama nedir?",
+   "secenekler": [
+    "Müşteriler markadan gerçekten ve genel olarak hiç memnun değildir",
+    "Müşteriler soruları dikkatle okumamıştır",
+    "Uzun anketler her zaman düşük puan üretir",
+    "İlk sorunun uyandırdığı duygu genel soruya taşındı"
+   ],
+   "aciklama": "Önce flört sonra mutluluk sorulduğunda korelasyon çok yükselmişti. İlk soru belirli bir alana dair duygu uyandırır; genel değerlendirme zor olduğu için o hazır duygu cevabın yerine geçer."
+  },
+  {
+   "durum": "Bir arkadaşın nükleer enerjiden hiç hoşlanmıyor. Ona yeni bir raporda nükleer santrallerin riskinin düşündüğünden çok daha düşük olduğu söyleniyor. Rapor faydalardan hiç söz etmediği halde arkadaşın artık faydaları da daha büyük görmeye başlıyor.",
+   "soru": "Bu değişim hangi kavramla açıklanır?",
+   "secenekler": [
+    "Duygu sezgisi: risk ve fayda birlikte duyguya bağlı",
+    "Salt maruz kalma: rapor defalarca tekrarlandığı için sevildi",
+    "Hale etkisi: raporu yazan kişi sempatikti",
+    "Taban oranı ihmali: istatistikler göz ardı edildi"
+   ],
+   "aciklama": "Slovic'in duygu sezgisine göre beğeniler risk ve fayda inançlarını birlikte belirler. Düşük risk bilgisi, hakkında hiçbir şey söylenmese bile faydalara bakışı da olumlu yönde değiştirir."
+  },
+  {
+   "durum": "Bir dernek, bağışçılara “Nesli tükenen deniz kaplumbağalarını kurtarmak için ne kadar bağış yaparsınız?” diye soruyor. Bağışçılar hiç hesap yapmadan hemen bir rakam söylüyor.",
+   "soru": "Kitaba göre bu hızlı rakam nasıl oluşur?",
+   "secenekler": [
+    "Kaplumbağa nüfusu ve kurtarma maliyeti bilinçli olarak hesaplanır",
+    "Duygunun yoğunluğu, eşleşen bir bağış miktarına çevrilir",
+    "Rakam rastgele seçilir ve hiçbir şeye dayanmaz",
+    "Bağışçılar önce diğer türlere yapılan bağışları araştırır"
+   ],
+   "aciklama": "Tablo 1'deki gibi hedef soru (ne kadar bağış?) yerine sezgisel soru (ne kadar duygulanıyorum?) cevaplanır; yoğunluk eşleştirmesi bu duyguyu bir para miktarına çevirir."
+  },
+  {
+   "durum": "Bir politika danışmanı, bir ülkeye karşı çok sert (şahin) bir tutuma sahip. O ülkenin askeri gücüne dair her yeni raporu “aslında zayıflar” şeklinde yorumluyor.",
+   "soru": "Bölüme göre bu durum Sistem 2'nin hangi rolünü gösterir?",
+   "secenekler": [
+    "Sistem 2'nin tarafsız bir eleştirmen olarak çalışması",
+    "Sistem 2'nin tamamen devre dışı kalması",
+    "Sistem 2'nin duyguların savunucusu, onaylayıcısı olması",
+    "Sistem 2'nin her zaman Sistem 1'in önerilerini reddetmesi"
+   ],
+   "aciklama": "Tutumlar söz konusu olduğunda Sistem 2, Sistem 1'in duygularının eleştirmeni değil savunucusudur; bilgi araması mevcut inançları sınamak için değil, onlarla tutarlı bilgi bulmak için yapılır."
+  },
+  {
+   "durum": "Bir sunumda perspektifli 3 boyutlu bir sütun grafiği kullanılıyor. Arka plandaki sütun, aslında öndekiyle aynı değerde olduğu halde izleyicilere çok daha büyük görünüyor.",
+   "soru": "Bu yanılsama hangi kavramla açıklanır?",
+   "secenekler": [
+    "Hale etkisi: sunumu yapan kişinin güvenilirliği",
+    "Yoğunluk eşleştirmesi: rengin koyuluğu algılanan boyuta çevrilir",
+    "Salt maruz kalma: arka plan daha uzun süre görülür",
+    "3-B sezgisi: üç boyutlu izlenim düz yargının yerine geçer"
+   ],
+   "aciklama": "Şekil 9'daki gibi derinlik ipuçları görevle ilgisizdir ama algı sistemi resmi 3-B yorumlar; uzak görünen nesneler sayfada da daha büyük görünür."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Kahneman'a göre zihnimizin normal hâli nedir?",
+   "secenekler": [
+    "Çoğu soruda ne diyeceğini bilemeyip çaresiz kalmak",
+    "Neredeyse her şeye dair sezgisel bir görüşe sahip olmak",
+    "Her soruyu bilinçli olarak analiz etmek",
+    "Yalnızca uzman olduğu konularda fikir sahibi olmak"
+   ],
+   "aciklama": "Dilsiz kaldığımız anlar (17 × 24 gibi) seyrektir; normalde karşımıza çıkan neredeyse her şey hakkında sezgisel görüşlerimiz vardır."
+  },
+  {
+   "soru": "“Hedef soru” (target question) nedir?",
+   "secenekler": [
+    "Onun yerine cevaplanan daha kolay soru",
+    "Başkasının sana sorduğu herhangi bir soru",
+    "Üretmeyi amaçladığın değerlendirme",
+    "Cevabı bilinen bir test sorusu"
+   ],
+   "aciklama": "Hedef soru üretmek istediğin değerlendirmedir; sezgisel soru ise onun yerine cevapladığın daha basit sorudur."
+  },
+  {
+   "soru": "Kitaba göre “heuristic” kelimesi hangi kelimeyle aynı kökten gelir?",
+   "secenekler": [
+    "Hero",
+    "Euphoria",
+    "Hermeneutic",
+    "Eureka"
+   ],
+   "aciklama": "Heuristic, “eureka” (buldum) ile aynı kökten gelir; zor sorulara yeterli ama kusurlu cevaplar bulduran basit yöntem demektir."
+  },
+  {
+   "soru": "Kahneman ve Tversky'ye göre olasılık yargılamaları istendiğinde insanlar ne yapar?",
+   "secenekler": [
+    "Başka şeyi yargılayıp olasılığı yargıladığını sanır",
+    "Olasılığı matematiksel formüllerle dikkatle hesaplar",
+    "Yargı vermeyi reddeder",
+    "Uzmanlara danışır"
+   ],
+   "aciklama": "Olasılığın ne olduğunu tam bilmeden bu imkânsız görevi basitleştirirler: aslında başka bir şeyi yargılar ve olasılığı yargıladıklarına inanırlar."
+  },
+  {
+   "soru": "Pólya'nın kestirmeleri ile Kahneman'ın ele aldığı kestirmeler arasındaki fark nedir?",
+   "secenekler": [
+    "İkisi de tamamen bilinçsiz ve otomatik işler",
+    "Pólya'nınki bilinçli strateji; Kahneman'ınki seçilmez",
+    "Pólya'nınkiler yalnızca istatistikte kullanılır",
+    "Kahneman'ınkiler okullarda bilinçli olarak öğretilir"
+   ],
+   "aciklama": "Pólya'nın “daha kolay bir problem bul” önerisi bilinçli bir stratejidir; Kahneman'ın kestirmeleri ise zihinsel saçmanın, yani kesin olmayan kontrolün sonucudur."
+  },
+  {
+   "soru": "Tablo 1'de “Bu aralar hayatından ne kadar mutlusun?” sorusunun yerine geçen sezgisel soru hangisidir?",
+   "secenekler": [
+    "Geçen yıl ne kadar mutluydum?",
+    "Arkadaşlarım ne kadar mutlu?",
+    "Şu an ruh halim nasıl?",
+    "Ne kadar param var?"
+   ],
+   "aciklama": "Tablo 1'e göre hayattan mutluluk sorusunun yerine “Şu an ruh halim nasıl?” sorusu cevaplanır."
+  },
+  {
+   "soru": "Tablo 1'de “Başkan altı ay sonra ne kadar popüler olacak?” sorusunun yerine hangi soru cevaplanır?",
+   "secenekler": [
+    "Ekonomi altı ay sonra nasıl olacak?",
+    "Başkanı ne kadar seviyorum?",
+    "Başkanın rakipleri ne kadar güçlü?",
+    "Başkan şu an ne kadar popüler?"
+   ],
+   "aciklama": "Gelecekteki popülerlik yerine başkanın şu anki durumu kolayca akla gelir ve cevap olarak kullanılır."
+  },
+  {
+   "soru": "Tablo 1'de “Yaşlıları dolandıran mali danışmanlar nasıl cezalandırılmalı?” sorusunun yerine geçen sezgisel soru nedir?",
+   "secenekler": [
+    "Mali yağmacılara ne kadar öfkeliyim?",
+    "Benzer suçlara verilen standart cezalar neler?",
+    "Bu danışmanlar kaç kişiyi dolandırdı?",
+    "Yasa bu suç için ne öngörüyor?"
+   ],
+   "aciklama": "Ceza sorusu yerine duyulan öfkenin yoğunluğu cevaplanır; sonra yoğunluk eşleştirmesiyle bir ceza ağırlığına çevrilir."
+  },
+  {
+   "soru": "Ölen yunuslara duyulan duygu bir bağış miktarına nasıl çevrilir?",
+   "secenekler": [
+    "Bilinçli bir maliyet hesabıyla",
+    "Yoğunluk eşleştirme yoluyla",
+    "Başkalarının yaptığı bağışları taklit ederek",
+    "Kullanılabilirlik sezgisiyle"
+   ],
+   "aciklama": "Duygular da bağış miktarları da yoğunluk ölçekleridir; aklıma gelen dolar miktarı duygumun yoğunluğuyla eşleşen miktardır."
+  },
+  {
+   "soru": "Şekil 9'da sayfadaki üç figürün boyutu hakkında doğru olan nedir?",
+   "secenekler": [
+    "Sağdaki figür sayfada en büyüktür",
+    "Soldaki figür sayfada en büyüktür",
+    "Sağdaki ve soldaki figür sayfada aynı boydadır",
+    "Ortadaki figür diğerlerinin iki katıdır"
+   ],
+   "aciklama": "Cetvelle ölçülünce figürler tamamen aynı boyuttadır; perspektif yüzünden sağdaki daha büyük görünür."
+  },
+  {
+   "soru": "Kahneman'a göre 3-B yanılsamasında sorunun anlaşılmasıyla ilgili hangisi doğrudur?",
+   "secenekler": [
+    "İnsanlar sorunun gerçek boyutlarla ilgili olduğunu sanır",
+    "Yanılsama yalnızca soru yanlış anlaşıldığında ortaya çıkar",
+    "İnsanlar figürlerin boyutunu fit cinsinden tahmin eder",
+    "Soru anlaşılır ama sorulmayan bir sorunun cevabı etkiler"
+   ],
+   "aciklama": "Gerçek bir yanılsamadır: Soruyu anlarsın (tahminin inç cinsinden olur) ama sorulmayan “üç kişi ne kadar uzun?” sorusunun cevabından etkilenirsin."
+  },
+  {
+   "soru": "Kitaba göre kimler çizimi sayfadaki düz bir nesne olarak görme becerisini geliştirmiştir?",
+   "secenekler": [
+    "Sanatçılar ve fotoğrafçılar",
+    "Matematikçiler ve inşaat mühendisleri",
+    "Psikologlar ve nörologlar",
+    "Mimarlar ve şehir planlamacılar"
+   ],
+   "aciklama": "Yalnızca görsel sanatçılar ve deneyimli fotoğrafçılar bu beceriyi geliştirmiştir; geri kalanımızda 3-B izlenim 2-B yargının yerine geçer."
+  },
+  {
+   "soru": "Alman öğrenci anketinde mutluluk sorusu flört sorusundan önce sorulduğunda iki cevap arasındaki korelasyon neydi?",
+   "secenekler": [
+    "Çok yüksek",
+    "Yaklaşık sıfır",
+    "Orta düzeyde pozitif",
+    "Güçlü biçimde negatif"
+   ],
+   "aciklama": "Önce mutluluk sorulunca korelasyon yaklaşık sıfırdı; sıra ters çevrilince psikolojik ölçümlerde görülebilecek en yüksek düzeylere yaklaştı."
+  },
+  {
+   "soru": "Flört sorusu önce sorulunca mutluluk cevaplarını ne etkiledi?",
+   "secenekler": [
+    "Öğrencilerin flört ile mutluluğu tamamen aynı kavram sanması",
+    "Öğrencilerin anketi yanlış doldurması",
+    "Flört sorusunun uyandırdığı duygunun akılda kalması",
+    "Mutluluk sorusunun daha net yazılmış olması"
+   ],
+   "aciklama": "Öğrenciler kavramları karıştırmıyordu; flört sorusunun uyandırdığı duygu akıldaydı ve zor mutluluk sorusunun yerine hazır cevap olarak kullanıldı."
+  },
+  {
+   "soru": "Genel mutluluk sorusundan önce hangi sorular sorulduğunda da aynı etki görülür?",
+   "secenekler": [
+    "Hava durumu ve trafik yoğunluğu",
+    "Son ay okunan kitap sayısı",
+    "Favori yemek ve renk",
+    "Ebeveyn ilişkisi ya da para"
+   ],
+   "aciklama": "Ebeveyn ilişkisi ya da maddi durum sorusu da o alandaki memnuniyetin mutluluk bildirimine hâkim olmasına yol açar; ruh halini değiştiren her duygusal soru aynı etkiyi yapar."
+  },
+  {
+   "soru": "Paul Slovic'in duygu sezgisine göre bir şeyden hoşlanmıyorsan muhtemelen neye inanırsın?",
+   "secenekler": [
+    "Riskinin yüksek, faydasının önemsiz olduğuna",
+    "Riskinin düşük, faydasının yüksek olduğuna",
+    "Riskinin ve faydasının ikisinin de yüksek olduğuna",
+    "Riskinin ve faydasının ölçülemeyeceğine"
+   ],
+   "aciklama": "Işınlanmış gıda, nükleer enerji, dövme ya da motosiklet gibi şeylere karşı duygu, risk ve fayda inançlarını birlikte yönlendirir."
+  },
+  {
+   "soru": "Kitaba göre şahin bir tutuma sahip biri diğer ülkeler hakkında ne düşünmeye yatkındır?",
+   "secenekler": [
+    "Güçlü olduklarını ve kolayca zorlanamayacaklarını",
+    "Görece zayıf olduklarını, boyun eğeceklerini",
+    "Tamamen tarafsız olduklarını",
+    "Ekonomik olarak daha gelişmiş olduklarını"
+   ],
+   "aciklama": "Şahinler karşı tarafı zayıf ve boyun eğecek, güvercinler güçlü ve kolay zorlanamayacak görür; duygusal tutum inancı belirler."
+  },
+  {
+   "soru": "Tutumlar söz konusu olduğunda Sistem 2 nasıl davranır?",
+   "secenekler": [
+    "Duyguların sert bir eleştirmeni olarak",
+    "Tamamen tarafsız bir hakem olarak",
+    "Duyguların savunucusu ve onaylayıcısı olarak",
+    "Sistem 1'i her zaman geçersiz kılan bir uygulayıcı olarak"
+   ],
+   "aciklama": "Sistem 2 burada eleştirmen değil savunucudur (apologist); uygulayıcı (enforcer) değil onaylayıcıdır (endorser)."
+  },
+  {
+   "soru": "“Sistem 1'in Özellikleri” listesinde yıldızla işaretlenen maddeler neyle ilgilidir?",
+   "secenekler": [
+    "Sistem 2'ye ait özelliklerle",
+    "Kahneman'ın artık geçersiz saydığı eski özelliklerle",
+    "Yalnızca uzmanlarda görülen özelliklerle",
+    "Sonraki kısımlarda işlenecek Beklenti Teorisi özellikleriyle"
+   ],
+   "aciklama": "Yıldızlı maddeler (değişime duyarlılık, düşük olasılıklara fazla ağırlık, azalan duyarlılık, kayıptan kaçınma, dar çerçeveleme) kitabın sonraki kısımlarında işlenir."
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi “Sistem 1'in Özellikleri” listesinde yer alır?",
+   "secenekler": [
+    "Kümeleri prototiplerle temsil eder, toplamaz",
+    "Kurallara uyarak karmaşık ve çok adımlı hesaplar yapar",
+    "Birden çok konuyu aynı anda karşılaştırır",
+    "Şüpheyi ve belirsizliği bilinçli olarak sürdürür"
+   ],
+   "aciklama": "Listede Sistem 1'in kümeleri norm ve prototiplerle temsil ettiği ve bütünleştirmediği yazar; kural izleme, çoklu karşılaştırma ve şüphe Sistem 2'nin işidir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "İkame (substitution)",
+   "arka": "Zor bir soruya hızlı cevap bulunamazsa Sistem 1'in ilgili ve daha kolay bir soruyu cevaplaması."
+  },
+  {
+   "on": "Hedef soru ve sezgisel soru",
+   "arka": "Hedef soru: üretmek istediğin değerlendirme. Sezgisel soru: onun yerine cevapladığın daha basit soru."
+  },
+  {
+   "on": "Heuristic (teknik tanım)",
+   "arka": "Zor sorulara yeterli ama çoğu zaman kusurlu cevaplar bulduran basit yöntem; “eureka” ile aynı kökten."
+  },
+  {
+   "on": "Olasılık nasıl yargılanır?",
+   "arka": "İnsanlar olasılık yerine başka bir şeyi yargılar ve olasılığı yargıladıklarına inanır (kestirmeler ve önyargılar yaklaşımının özü)."
+  },
+  {
+   "on": "Pólya'nın kestirmesi",
+   "arka": "“Bir problemi çözemiyorsan, çözebileceğin daha kolay bir problem vardır: onu bul.” Bilinçli bir Sistem 2 stratejisi."
+  },
+  {
+   "on": "Tablo 1: tür kurtarma",
+   "arka": "“Ne kadar bağış yaparsın?” yerine “Ölen yunusları düşününce ne kadar duygulanıyorum?”"
+  },
+  {
+   "on": "Tablo 1: mutluluk",
+   "arka": "“Bu aralar hayatından ne kadar mutlusun?” yerine “Şu an ruh halim nasıl?”"
+  },
+  {
+   "on": "Tablo 1: başkan",
+   "arka": "“Başkan altı ay sonra ne kadar popüler olacak?” yerine “Başkan şu an ne kadar popüler?”"
+  },
+  {
+   "on": "Tablo 1: mali dolandırıcılar",
+   "arka": "“Nasıl cezalandırılmalı?” yerine “Mali yağmacıları düşününce ne kadar öfke duyuyorum?”"
+  },
+  {
+   "on": "Tablo 1: aday",
+   "arka": "“Siyasette ne kadar ilerler?” yerine “Siyasi bir kazanana benziyor mu?”"
+  },
+  {
+   "on": "Cevabı uydurmak",
+   "arka": "Sezgisel cevap yoğunluk eşleştirmesiyle hedef sorunun ölçeğine (dolar, ceza, başarı) çevrilir."
+  },
+  {
+   "on": "3-B sezgisi (Şekil 9)",
+   "arka": "Koridordaki figürler sayfada aynı boydadır ama sağdaki büyük görünür; 3-B boyut izlenimi 2-B yargının yerine geçer."
+  },
+  {
+   "on": "Gerçek yanılsama, yanlış anlama değil",
+   "arka": "Soru anlaşılır (tahmin inç cinsinden olur) ama sorulmayan “kişiler ne kadar uzun?” sorusunun cevabı etkiler."
+  },
+  {
+   "on": "Flört–mutluluk deneyi",
+   "arka": "Önce mutluluk sorulunca korelasyon ~0; önce flört sorulunca çok yüksek. Uyanan duygu mutluluk cevabının yerine geçer."
+  },
+  {
+   "on": "WYSIATI ve mutluluk",
+   "arka": "İnsanlar mutluluklarını değerlendirirken şimdiki ruh halleri çok büyük yer kaplar."
+  },
+  {
+   "on": "Duygu sezgisi (Slovic)",
+   "arka": "Sevdiğimiz ve sevmediğimiz şeyler dünyaya dair inançlarımızı, özellikle risk ve fayda yargılarını belirler."
+  },
+  {
+   "on": "Şahin ve güvercin",
+   "arka": "Şahin karşı ülkeleri zayıf ve boyun eğecek, güvercin güçlü ve zorlanamaz görür."
+  },
+  {
+   "on": "Düşük risk bilgisinin yan etkisi",
+   "arka": "Bir faaliyetin riskinin düşük olduğunu öğrenmek, hiç söz edilmeyen faydalarını da daha olumlu gösterir."
+  },
+  {
+   "on": "Savunucu Sistem 2",
+   "arka": "Tutumlarda Sistem 2 eleştirmen değil savunucudur (apologist); uygulayıcı değil onaylayıcıdır (endorser)."
+  },
+  {
+   "on": "Sistem 1'in özellikleri (seçme)",
+   "arka": "İzlenim üretir, otomatik çalışır, tutarlılık kurar, sürprizi ayırır, neden uydurur, şüpheyi bastırır, hale etkisi, WYSIATI, prototiple temsil, yoğunluk eşleştirme, zihinsel saçma, ikame."
+  },
+  {
+   "on": "Yıldızlı özellikler",
+   "arka": "Değişimlere duyarlılık, düşük olasılıklara fazla ağırlık, miktara azalan duyarlılık, kayıptan kaçınma, dar çerçeveleme (sonraki kısımlarda)."
+  },
+  {
+   "on": "Söz: “Hâlâ cevaplamaya çalıştığımız soruyu hatırlıyor muyuz? Yoksa daha kolay bir soru mu koyduk?”",
+   "arka": "İkameyi yakalamak için temel kontrol sorusu."
+  },
+  {
+   "on": "Söz: “Soru bu adayın başarılı olup olamayacağı. Cevapladığımız soru mülakatta iyi olup olmadığı. İkame yapmayalım.”",
+   "arka": "Mülakat performansı ile iş başarısı farklı sorulardır."
+  },
+  {
+   "on": "Söz: “Projeyi seviyor, bu yüzden maliyetlerini düşük, faydalarını yüksek sanıyor. Güzel bir duygu sezgisi örneği.”",
+   "arka": "Beğeni, risk ve fayda yargılarını birlikte çarpıtır."
+  },
+  {
+   "on": "Söz: “Firmanın birkaç yıl sonraki değerini tahmin etmek için geçen yılın performansını kestirme olarak kullanıyoruz. Yeterli mi?”",
+   "arka": "Kestirmeyi fark et ve başka hangi bilgiye ihtiyaç olduğunu sor."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Sayfada basıldığı haliyle sağdaki figür soldakine göre nasıldır?",
+   "secenekler": [
+    "Tamamen aynı boydadır",
+    "Biraz daha büyüktür",
+    "Yaklaşık iki kat daha büyüktür",
+    "Biraz daha küçüktür"
+   ],
+   "aciklama": "Cetvelle ölçülünce figürler aynı boydadır. Algı sistemi çizimi 3 boyutlu yorumlar; uzakta görünen sağdaki figür daha büyük algılanır. Bu bir 3-B sezgisi, yani ikame örneğidir."
+  },
+  {
+   "soru": "Bu çizimde sağdaki figürün daha büyük görünmesine yol açan şey nedir?",
+   "secenekler": [
+    "Figürün daha koyu renkte çizilmiş olması",
+    "Koridorun perspektifi ve derinlik ipuçları",
+    "Figürün sırtındaki çantanın diğerlerinden büyük olması",
+    "Figürün diğerlerinden daha önde durması"
+   ],
+   "aciklama": "Perspektifle çizilmiş koridor derinlik ipuçları verir; 3-B yorumda sağdaki kişi hem daha uzakta hem daha büyüktür. Bu ipuçları göreve ilgisizdir ama yok sayılamaz."
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "id": "dk27",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Sebepler İstatistiği Yener",
+ "alt": "Taksi problemi, istatistiksel ve nedensel taban oranları, stereotipler ve psikoloji öğretmenin zorluğu",
+ "ozet": "Matematiksel olarak aynı bilgi, nedensel bir hikâyeye oturduğunda kullanılır, salt istatistik olarak sunulduğunda ihmal edilir. Kahneman taksi problemi ve Ajzen’in sınav deneyiyle iki tür taban oranını ayırıyor; stereotiplerin bilişsel rolünü ve toplumsal normla çatışmasını tartışıyor. Nisbett ve Borgida’nın deneyi ise insanların genelden özele çıkarım yapmayıp özelden genele hemen atladığını gösteriyor.",
+ "dersler": [
+  {
+   "baslik": "Taksi problemi: taban oranı ve kusurlu tanık",
+   "metin": "Gece bir taksi çarpıp kaçmıştır. Şehirde Yeşil ve Mavi olmak üzere iki taksi şirketi çalışır. Veriler: şehirdeki taksilerin %85’i Yeşil, %15’i Mavi. Bir tanık taksiyi Mavi olarak tanımladı. Mahkeme tanığın güvenilirliğini o gecenin koşullarında test etti ve tanığın iki rengi %80 oranında doğru, %20 oranında yanlış tanıdığı sonucuna vardı. Kazaya karışan taksinin Yeşil değil Mavi olma olasılığı nedir? Bu standart bir Bayesçi çıkarım problemidir: bir taban oranı ve kusurlu güvenilirlikte bir tanık ifadesi. Tanık olmasaydı suçlu taksinin Mavi olma olasılığı, o sonucun taban oranı olan %15 olurdu. İki şirket eşit büyüklükte olsaydı taban oranı bilgi vermezdi ve yalnızca tanığın güvenilirliğine bakardınız. Kitaba göre bu iki versiyon matematiksel olarak ayırt edilemez ve Bayesçi tahmin %41’dir; yani tanığın %80’lik güvenilirliğine rağmen taksinin Yeşil olma ihtimali hâlâ daha yüksektir. İlk versiyonu okuyan insanlar taban oranını nasıl kullanacaklarını bilmez ve çoğu zaman onu yok sayar.",
+   "noktalar": [
+    "Taksilerin %85’i Yeşil, %15’i Mavi",
+    "Tanık “Mavi” dedi; güvenilirliği %80",
+    "Tanık olmasa olasılık = taban oranı = %15",
+    "Bayesçi cevap: %41 Mavi",
+    "İstatistiksel taban oranı çoğu zaman yok sayılır"
+   ]
+  },
+  {
+   "baslik": "Nedensel versiyon: “Yeşil şoförler deli gibi sürüyor”",
+   "metin": "Aynı hikâyenin sadece taban oranının sunuluşu değiştirilmiş bir versiyonu: İki şirket aynı sayıda taksi işletiyor, ama kazaların %85’ine Yeşil taksiler karışıyor. Tanık bilgisi aynı. İki versiyon matematiksel olarak ayırt edilemez ama psikolojik olarak çok farklıdır. İkinci versiyonu görenler taban oranına ciddi ağırlık verir ve ortalama yargıları Bayesçi çözümden pek uzak değildir. Neden? İlk versiyonda Mavi taksilerin taban oranı, şehirdeki taksiler hakkında istatistiksel bir gerçektir; nedensel hikâye arayan zihin çiğneyecek bir şey bulamaz: şehirdeki Yeşil ve Mavi taksi sayısı bu şoförün çarpıp kaçmasına nasıl sebep olabilir ki? İkinci versiyonda ise Yeşil taksi şoförleri Mavilerden 5 kattan fazla kazaya sebep olmaktadır. Sonuç anında çıkar: Yeşil şoförler bir grup pervasız deli olmalı! Böylece Yeşil pervasızlığına dair bir stereotip oluşturursunuz ve onu şirketin bilinmeyen şoförlerine uygularsınız. Pervasızlık tek tek şoförler hakkında nedensel olarak ilgili bir gerçek olduğu için stereotip kolayca nedensel bir hikâyeye oturur. Artık uzlaştırılması gereken iki nedensel hikâye vardır: çarpıp kaçma, pervasız bir Yeşil şoförü çağrıştırır; tanık ifadesi ise taksinin Mavi olduğunu güçlü biçimde düşündürür. İki hikâyenin renk hakkındaki çıkarımları çelişir ve yaklaşık birbirini götürür; iki rengin şansı aşağı yukarı eşittir. Bayesçi tahmin %41’dir; bu, Yeşil taksilerin taban oranının tanığın güvenilirliğinden biraz daha uç olmasını yansıtır.",
+   "noktalar": [
+    "Eşit sayıda taksi ama kazaların %85’i Yeşil",
+    "Matematiksel olarak aynı, psikolojik olarak farklı",
+    "Yeşil şoförler 5 kattan fazla kazaya sebep oluyor → “pervasız” stereotipi",
+    "İki nedensel hikâye birbirini yaklaşık götürür",
+    "Bu versiyonda yargılar Bayesçi çözüme (%41) yakın"
+   ]
+  },
+  {
+   "baslik": "İki tür taban oranı: istatistiksel ve nedensel",
+   "metin": "Taksi örneği iki tür taban oranını gösterir. İstatistiksel taban oranları, bir vakanın ait olduğu topluluk hakkındaki gerçeklerdir ama tekil vakayla doğrudan ilgili görünmezler. Nedensel taban oranları ise tekil vakanın nasıl ortaya çıktığına dair görüşünüzü değiştirir. İki tür bilgi farklı işlenir. İstatistiksel taban oranlarına, eldeki vakaya dair özel bilgi varken genellikle olması gerekenden az ağırlık verilir, bazen tamamen ihmal edilirler. Nedensel taban oranları ise tekil vaka hakkında bilgi gibi ele alınır ve vakaya özgü diğer bilgilerle kolayca birleştirilir.",
+   "noktalar": [
+    "İstatistiksel taban oranı: topluluk hakkında gerçek",
+    "Nedensel taban oranı: vakanın nasıl oluştuğuna dair görüşü değiştirir",
+    "İstatistiksel olan az ağırlıklandırılır veya ihmal edilir",
+    "Nedensel olan vakaya özgü bilgiyle kolayca birleşir"
+   ]
+  },
+  {
+   "baslik": "Stereotipler: kategorilerin normları",
+   "metin": "Taksi probleminin nedensel versiyonu bir stereotip biçimindeydi: Yeşil şoförler tehlikelidir. Stereotipler, bir grup hakkında olup (en azından geçici olarak) her üyesi hakkında gerçek gibi kabul edilen ifadelerdir. İki örnek: “Bu şehir içi okulun mezunlarının çoğu üniversiteye gider.” “Fransa’da bisiklete ilgi yaygındır.” Bu ifadeler grubun tek tek üyelerinde bir eğilim kuruyormuş gibi yorumlanır ve nedensel bir hikâyeye oturur: o okulda hayatın bazı faydalı özellikleri yüzünden birçok mezun üniversiteye istekli ve yeteneklidir; Fransız kültüründe birçok Fransız’ın bisiklete ilgi duymasına yol açan güçler vardır. Belirli bir mezunun üniversiteye gitme ihtimalini düşünürken ya da yeni tanıştığınız bir Fransız’la Tour de France’tan söz etmeyi düşünürken bu gerçekler aklınıza gelir. Kültürümüzde stereotipleme kötü bir kelimedir ama yazar onu tarafsız anlamda kullanıyor. Sistem 1’in temel özelliklerinden biri kategorileri normlar ve prototipik örneklerle temsil etmesidir: atları, buzdolaplarını, New York polislerini böyle düşünürüz; hafızamızda her kategorinin bir ya da birkaç “normal” üyesinin temsili vardır. Kategoriler sosyal olduğunda bu temsillere stereotip denir. Bazı stereotipler zararlı biçimde yanlıştır ve düşmanca stereotipleme korkunç sonuçlar doğurabilir; ama psikolojik gerçekten kaçılamaz: doğru ya da yanlış stereotipler kategorileri düşünme biçimimizdir.",
+   "noktalar": [
+    "Stereotip: grup hakkında, her üyeye uygulanan ifade",
+    "Örnekler: şehir içi okul mezunları, Fransa’da bisiklet ilgisi",
+    "Yazar “stereotip”i tarafsız anlamda kullanıyor",
+    "Sistem 1 kategorileri normlar ve prototiplerle temsil eder",
+    "Bazı stereotipler zararlı biçimde yanlıştır"
+   ]
+  },
+  {
+   "baslik": "İroni: stereotip doğruluğu artırabilir ama toplumsal norm ona karşıdır",
+   "metin": "Yazar ironiye dikkat çekiyor. Taksi probleminde taban oranı bilgisini ihmal etmek bilişsel bir kusurdur, Bayesçi akıl yürütmenin başarısızlığıdır; nedensel taban oranlarına dayanmak ise istenen şeydir. Yeşil şoförleri stereotiplemek yargının doğruluğunu artırır. Ama işe alım ya da profilleme gibi başka bağlamlarda stereotiplemeye karşı güçlü, yasalara da yerleşmiş bir toplumsal norm vardır ve yazara göre olması gereken de budur. Hassas sosyal bağlamlarda grubun istatistiğinden birey hakkında muhtemelen hatalı sonuçlar çıkarmak istemeyiz; taban oranlarının birey hakkında varsayılan gerçekler olarak değil, grup hakkında istatistiksel gerçekler olarak ele alınmasını ahlaken istenir buluruz. Yani nedensel taban oranlarını reddederiz. Stereotiplemeye ve profillemeye karşı toplumsal norm daha uygar ve eşit bir toplum yaratmakta çok faydalı olmuştur. Ama geçerli stereotipleri ihmal etmenin kaçınılmaz olarak optimal olmayan yargılara yol açtığını hatırlamakta fayda var. Stereotiplemeye direnmek takdire değer bir ahlaki tutumdur, fakat direnmenin bedelsiz olduğu fikri yanlıştır. Bu bedeller daha iyi bir toplum için ödenmeye değer; ama bedellerin varlığını inkâr etmek, ruhu tatmin etse ve politik olarak doğru olsa da bilimsel olarak savunulamaz. Politik olarak yüklü tartışmalarda duygu sezgisine dayanmak yaygındır: savunduğumuz pozisyonların hiç bedeli, karşı çıktıklarımızın hiç faydası yoktur. Yazara göre bundan daha iyisini yapabilmeliyiz.",
+   "noktalar": [
+    "Taksi probleminde nedensel taban oranı doğruluğu artırır",
+    "İşe alım ve profillemede stereotiplemeye karşı norm var; olması gereken bu",
+    "Taban oranları grup hakkında istatistik olarak ele alınmalı",
+    "Direnmek değerli ama bedelsiz değil; bedeli inkâr etmek bilimsel değil",
+    "Politik tartışmada duygu sezgisi: bizim görüşün bedeli yok sanılır"
+   ]
+  },
+  {
+   "baslik": "Ajzen’in Yale sınavı: nedensel ve nedensel olmayan taban oranları",
+   "metin": "Nedensel taban oranı kavramını Kahneman ve Amos icat etmedi; psikolog Icek Ajzen’den ödünç aldılar. Ajzen katılımcılara Yale’de sınava girmiş bazı öğrencileri anlatan kısa vinyetler gösterdi ve her öğrencinin sınavı geçme olasılığını sordu. Nedensel taban oranı manipülasyonu basitti: bir gruba öğrencilerin %75’inin geçtiği bir sınıftan, diğer gruba sadece %25’inin geçtiği bir sınıftan geldikleri söylendi. Bu güçlü bir manipülasyondur, çünkü yalnızca %25’in geçtiği bir sınavın son derece zor olduğu çıkarımı anında yapılır ve sınavın zorluğu her öğrencinin sonucunu belirleyen nedensel etkenlerden biridir. Beklendiği gibi katılımcılar nedensel taban oranlarına çok duyarlıydı. Ajzen nedensel olmayan bir taban oranını da ustaca önerdi: öğrencilerin, sınavı geçen ya da kalanlar seçilerek oluşturulmuş bir örneklemden alındığını söyledi; örneğin “Araştırmacı esas olarak başarısızlığın nedenleriyle ilgileniyordu ve %75’inin sınavda kaldığı bir örneklem oluşturdu.” Bu taban oranı, vakaların çekildiği küme hakkında salt istatistiksel bir gerçektir. Açıkça verilen bu oranların yargıya bir miktar etkisi oldu ama istatistiksel olarak eşdeğer nedensel taban oranlarından çok daha az. Sistem 1 öğelerin nedensel olarak bağlı olduğu hikâyelerle başa çıkabilir, istatistiksel akıl yürütmede ise zayıftır.",
+   "noktalar": [
+    "Kavram Icek Ajzen’den",
+    "Nedensel: sınıfın %75’i ya da %25’i geçti → “sınav zordu” çıkarımı",
+    "Katılımcılar nedensel taban oranına çok duyarlı",
+    "Nedensel olmayan: “örneklem %75 kalanlardan oluşturuldu”",
+    "Nedensel olmayan oranın etkisi çok daha az"
+   ]
+  },
+  {
+   "baslik": "Yardım deneyi: 15 kişiden yalnızca 4’ü hemen yardım etti",
+   "metin": "Bir sonraki çalışma yazarın tüm zamanların favorilerinden biri ve durumun daha karmaşık olduğunu gösteriyor. Sosyal psikolog Richard Nisbett ve öğrencisi Eugene Borgida, Michigan Üniversitesi’nde öğrencilere birkaç yıl önce New York Üniversitesi’nde yapılmış ünlü “yardım deneyini” anlattılar. O deneyde katılımcılar ayrı kabinlere alındı ve interkomdan kişisel hayatları ve sorunları hakkında sırayla yaklaşık iki dakika konuşmaları istendi; bir anda tek mikrofon açıktı. Her grupta altı katılımcı vardı ve biri gizli işbirlikçiydi. İşbirlikçi ilk konuştu: New York’a uyum sorunlarını anlattı ve utanarak, özellikle stresliyken nöbet geçirmeye yatkın olduğunu itiraf etti. Sonra herkes konuştu. Mikrofon tekrar ona geçince ajite ve tutarsız hâle geldi, nöbetin geldiğini söyleyip yardım istedi; boğulma sesleriyle “öleceğim” diyerek sustu. Bu noktada sıradaki katılımcının mikrofonu otomatik açıldı ve muhtemelen ölmekte olan kişiden bir daha ses gelmedi. Katılımcıların bildiği kadarıyla biri nöbet geçiriyor ve yardım istiyordu, ama yardım edebilecek başkaları da vardı. Sonuçlar: on beş katılımcının sadece dördü çağrıya hemen karşılık verdi. Altısı kabininden hiç çıkmadı, beşi ise “nöbet geçiren” kişi boğulduktan çok sonra çıktı. Deney, başkalarının da aynı yardım çağrısını duyduğunu bilen bireylerin kendilerini sorumluluktan kurtulmuş hissettiğini gösterir (sorumluluğun dağılması).",
+   "noktalar": [
+    "Nisbett ve Borgida, Michigan; NYU’daki yardım deneyini anlattılar",
+    "6 kişilik grup, biri işbirlikçi; interkomda nöbet senaryosu",
+    "15 katılımcının 4’ü hemen yardım etti",
+    "6’sı kabinden hiç çıkmadı; 5’i çok sonra çıktı",
+    "Başkaları da duyunca sorumluluk hissi azalır"
+   ]
+  },
+  {
+   "baslik": "“Ve bu sen de demek”: dersin hedefi",
+   "metin": "Sonuçlar sizi şaşırttı mı? Büyük ihtimalle. Çoğumuz kendimizi böyle bir durumda yardıma koşacak dürüst insanlar olarak görür ve diğer dürüst insanlardan da aynısını bekleriz. Deneyin amacı bu beklentinin yanlış olduğunu göstermekti: normal, dürüst insanlar bile nöbetle uğraşmanın tatsızlığını başkalarının üstleneceğini beklediklerinde yardıma koşmaz; yazarın deyişiyle “bu sen de demek.” Bir psikoloji hocasının öğrencilerinin şu cümleyi benimsemesini umduğunu söylüyor: “Yardım deneyinin yöntemini okuduğumda yabancıya hemen yardım edeceğimi düşündüm; nöbet geçiren biriyle yalnız kalsam muhtemelen ederdim de. Muhtemelen yanılıyordum. Başkalarının da yardım edebileceği bir durumda öne çıkmayabilirim. Başkalarının varlığı kişisel sorumluluk hissimi sandığımdan fazla azaltır.” Hoca, düşük taban oranının Yale sınavındaki gibi nedensel görülmesini ister: şaşırtıcı derecede yüksek başarısızlık oranı çok zor bir sınava işaret ettiği gibi, burada da sorumluluğun dağılması gibi güçlü bir durumsal özelliğin normal ve dürüst insanları şaşırtıcı derecede yardımsız davranmaya ittiği sonucu çıkarılmalıdır.",
+   "noktalar": [
+    "Çoğumuz yardıma koşacağımızı sanırız",
+    "Normal, dürüst insanlar da başkaları varken yardım etmeyebilir",
+    "Hedef: “Ben de öne çıkmayabilirim” diyebilmek",
+    "Düşük taban oranı durumsal bir sebebe (sorumluluğun dağılması) işaret eder"
+   ]
+  },
+  {
+   "baslik": "Öğrenciler hiçbir şey öğrenmedi: “sessizce kendilerini muaf tutmak”",
+   "metin": "İnsan doğası hakkında fikir değiştirmek zor iştir, kendin hakkında kötüye doğru fikir değiştirmek daha da zordur. Öğrenciler yardım deneyinin ayrıntılarını sınavda yazabilir, “resmî” yorumu bile tekrarlayabilirdi; ama insan doğasına dair inançları gerçekten değişmiş miydi? Nisbett ve Borgida bunu bulmak için öğrencilere NYU çalışmasına katıldığı iddia edilen iki kişiyle yapılmış kısa görüşme videoları gösterdi. Görüşmeler kısa ve sıradandı; görüşülenler hoş, normal, dürüst insanlar gibi görünüyordu; hobilerini, boş zamanlarını ve tamamen alışılmış gelecek planlarını anlattılar. Öğrenciler her videodan sonra o kişinin nöbet geçirene ne kadar çabuk yardıma gittiğini tahmin etti. Bayesçi mantıkla önce videoyu görmeden ne tahmin edeceğinizi sormalısınız; cevap taban oranıdır: 15 katılımcıdan sadece 4’ü ilk çağrıda koştu, yani belirsiz bir katılımcının hemen yardım etmiş olma olasılığı %27’dir. Videolar bilinçli olarak bilgisiz tasarlanmıştı; Bayesçi çözüm taban oranında kalmaktır. İlk gruba sadece deneyin yöntemi anlatıldı; beklendiği gibi her iki kişinin de hemen yardıma koşacağını tahmin ettiler. İkinci grup hem yöntemi hem sonuçları biliyordu. Cevap net: hiçbir şey öğrenmemişlerdi. Tahminleri ilk grubunkinden ayırt edilemezdi; taban oranını bildikleri hâlde videodaki kişilerin hızla yardım ettiğine inanmaya devam ettiler. Nisbett ve Borgida, hafif sosyal baskının insanları beklenenden çok daha acı verici elektrik şoklarını kabul etmeye ittiği başka bir çalışmayı öğretirken de benzer sonuçlar buldu. Kendi deyişleriyle öğrenciler, kendilerini (ve arkadaşlarını, tanıdıklarını) şaşırtıcı deneylerin sonuçlarından “sessizce muaf tutuyor.”",
+   "noktalar": [
+    "Videolar: hoş, normal, bilgi vermeyen iki görüşme",
+    "Taban oranı: 4/15 = %27 hemen yardım",
+    "Sonuçları bilen ve bilmeyen grupların tahminleri aynıydı",
+    "Elektrik şoku çalışmasında da benzer sonuç",
+    "Öğrenciler kendilerini “sessizce muaf tutar”"
+   ]
+  },
+  {
+   "baslik": "Özelden genele atlamak: bireysel sürprizin gücü",
+   "metin": "Psikoloji hocaları umutsuzluğa kapılmamalı; Nisbett ve Borgida yardım deneyinin anlamını kavratmanın bir yolunu buldular. Yeni bir öğrenci grubuna deneyin yöntemini anlattılar ama grup sonuçlarını söylemediler. İki videoyu gösterip sadece bu iki kişinin yabancıya yardım etmediğini söylediler ve genel sonuçları tahmin etmelerini istediler. Sonuç çarpıcıydı: öğrencilerin tahminleri son derece isabetliydi. Psikoloji öğretmek için öğrenciyi şaşırtmanız gerekir; ama hangi sürpriz? Şaşırtıcı bir istatistik sunulduğunda öğrenciler hiçbir şey öğrenmedi; bireysel vakalarla, yardım etmeyen iki hoş insanla şaşırtıldıklarında ise hemen genelleme yapıp yardım etmenin sandıklarından zor olduğu sonucuna vardılar. Nisbett ve Borgida bunu akılda kalıcı bir cümleyle özetler: “Katılımcıların genelden özeli çıkarmaya isteksizliği, ancak özelden geneli çıkarmaya istekli olmalarıyla eşleşiyordu.” Yazara göre bu derin bir sonuçtur. İnsan davranışına dair şaşırtıcı istatistikler öğretilen insanlar arkadaşlarına anlatacak kadar etkilenebilir, ama bu dünyayı anlayışlarının değiştiği anlamına gelmez. Psikoloji öğrenmenin testi yeni bir bilgi edinmeniz değil, karşılaştığınız durumları anlayışınızın değişip değişmediğidir. İstatistiklerle düşünmemiz ile bireysel vakalarla düşünmemiz arasında derin bir uçurum vardır. Nedensel yorumu olan istatistik sonuçları nedensel olmayan bilgiden daha güçlü etki yapar; ama ikna edici nedensel istatistikler bile uzun süredir taşınan ya da kişisel deneyime dayanan inançları değiştirmez. Şaşırtıcı bireysel vakalar ise güçlüdür, çünkü uyumsuzluğun çözülüp nedensel bir hikâyeye yerleştirilmesi gerekir. Kitapta okura doğrudan sorular sorulmasının sebebi de budur: kendi davranışınızda sürpriz bulmak, genel olarak insanlar hakkında şaşırtıcı gerçekler duymaktan daha öğreticidir.",
+   "noktalar": [
+    "Yeni grup: yöntem + “bu ikisi yardım etmedi” → genel sonucu isabetle tahmin ettiler",
+    "İstatistiksel sürpriz öğretmedi, bireysel sürpriz öğretti",
+    "“Genelden özele isteksiz, özelden genele istekli”",
+    "Öğrenmenin testi: durumları anlayışın değişti mi?",
+    "Kendi davranışında sürpriz bulmak en öğretici yol"
+   ]
+  },
+  {
+   "baslik": "“Sebepler ve istatistik üzerine konuşurken”",
+   "metin": "Bölüm iki örnek cümleyle bitiyor. Birincisi bir sunum ya da eğitim stratejisi: “Sadece istatistiklerden gerçekten bir şey öğreneceklerini varsayamayız. Sistem 1’lerini etkilemek için onlara bir iki temsilî bireysel vaka gösterelim.” İkincisi nedensel taban oranlarının tehlikeli yüzüne işaret eder: “Bu istatistiksel bilginin göz ardı edilmesinden endişelenmeye gerek yok. Tam tersine, hemen bir stereotipi beslemek için kullanılacak.” Yani bir grup hakkında nedensel yorumlanabilecek bir istatistik paylaştığınızda, insanlar onu tek tek bireylere uygulanacak bir özellik gibi alabilir.",
+   "noktalar": [
+    "İstatistik tek başına öğretmez; temsilî bireysel vaka göster",
+    "Nedensel yorumlanabilen istatistik hemen stereotipe dönüşebilir",
+    "Mesaj tasarlarken bu iki etkiyi hesaba kat"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir ekibe ya da müşteriye önemli bir risk anlatırken sadece istatistik verme; bir iki gerçek ve temsilî vaka hikâyesi ekle.",
+  "Bir grup hakkında istatistik paylaşırken, bunun bireylere yönelik bir stereotipe dönüşebileceğini düşün ve çerçeveyi buna göre kur.",
+  "Bir olasılık hesabında taban oranı “sadece istatistik” gibi göründüğünde, onu bilinçli olarak hesaba kat; zihnin nedensel olmayan bilgiyi ihmal etme eğiliminde.",
+  "Tanık, analist ya da uzman ifadesi %80 güvenilir olsa bile, taban oranı çok tek yanlıysa sonuç yine de taban oranının tarafında olabilir; ikisini birlikte tart.",
+  "İşe alım ve değerlendirmede grup istatistiklerini bireye uygulamaktan kaçın; bu hem yasal hem ahlaki bir normdur ve yazar da bunu destekliyor.",
+  "Bir pozisyonu savunurken “hiç bedeli yok” diye düşündüğünü fark edersen duygu sezgisinden şüphelen; bedelleri dürüstçe yaz.",
+  "Bir başarısızlık oranı çok yüksekse önce durumsal bir sebep (zor sınav, kötü koşul) olup olmadığını sor.",
+  "Kalabalık bir ortamda acil bir durum görürsen “başkası yardım eder” düşüncesini yakala; sorumluluğun dağıldığını bilerek öne çık.",
+  "Bir psikoloji ya da davranış finansı bulgusunu öğrendiğinde “ben istisnayım” deme; kendini sessizce muaf tutma eğilimini sorgula.",
+  "Bir şeyi gerçekten öğrenip öğrenmediğini, yeni durumlarda farklı davranıp davranmadığına bakarak ölç.",
+  "Kendi davranışlarında seni şaşırtan anları not et; yazara göre kendi sürprizlerin genel istatistiklerden daha öğreticidir.",
+  "Birkaç çarpıcı bireysel vakadan hemen genel bir sonuca atladığını fark ettiğinde dur; bu güçlü ama yanıltıcı olabilir."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yatırım bankasında uyum birimi, işlemlerin %2’sinin şüpheli çıktığını biliyor. Yeni bir yazılım şüpheli işlemleri %80 doğrulukla işaretliyor. Bir işlem işaretlendi ve ekip “%80 ihtimalle şüpheli” diyor.",
+   "soru": "Taksi probleminden çıkan derse göre doğru düşünce hangisi?",
+   "secenekler": [
+    "İşaretlenen işlem %80 ihtimalle kesinlikle şüpheli kabul edilmelidir",
+    "Yazılım işaretlediyse taban oranının önemi kalmamıştır",
+    "Çok düşük taban oranı hesaba katılmalı; olasılık çok daha düşük",
+    "Taban oranı yalnızca nedensel yorumlanırsa kullanılmalıdır"
+   ],
+   "aciklama": "Taksi problemindeki gibi kusurlu bir tanık (burada yazılım) ile taban oranı birleştirilmelidir. Taban oranı çok tek yanlıysa, %80’lik güvenilirliğe rağmen sonuç taban oranının tarafında kalabilir."
+  },
+  {
+   "durum": "Bir sigorta şirketi iki farklı sunumu test ediyor: A) “Poliçe sahiplerimizin %15’i genç sürücü.” B) “Kazaların %85’i genç sürücülerden kaynaklanıyor.” Müşteriler B sunumunu çok daha güçlü biçimde dikkate alıyor.",
+   "soru": "Bu fark bölümdeki hangi ayrımla açıklanır?",
+   "secenekler": [
+    "Nedensel taban oranı, istatistiksel olandan daha çok kullanılır",
+    "A sunumu daha az sayı içerdiği için hiç anlaşılmaz",
+    "B sunumu güçlü bir çapalama etkisi yarattığı için çok daha akılda kalır",
+    "Müşteriler genç sürücülere karşı önceden önyargılıdır"
+   ],
+   "aciklama": "B sunumu, Yeşil şoförlerin kazaların %85’ine karıştığı versiyon gibi nedensel bir hikâye kurar (“bu grup pervasız”). Nedensel taban oranları vakaya özgü bilgiyle kolayca birleşir."
+  },
+  {
+   "durum": "Bir şirket, çalışanlarına iş güvenliği eğitimi veriyor. Eğitmen sadece “Kazaların %70’i dikkatsizlikten kaynaklanır” istatistiğini gösteriyor; çalışanlar başını sallıyor ama davranışları değişmiyor.",
+   "soru": "Bölümün “konuşurken” cümlesine göre ne önerilir?",
+   "secenekler": [
+    "İstatistiği daha büyük puntoyla ve renkli biçimde tekrar göstermek",
+    "Eğitimi tamamen iptal edip herkese yazılı kurallar dağıtmak",
+    "Daha fazla ve daha ayrıntılı istatistik tablosu eklemek",
+    "Sistem 1’i etkileyecek bir iki gerçek vaka hikâyesi anlatmak"
+   ],
+   "aciklama": "“Sadece istatistiklerden gerçekten bir şey öğreneceklerini varsayamayız. Sistem 1’lerini etkilemek için bir iki temsilî bireysel vaka gösterelim.”"
+  },
+  {
+   "durum": "Bir sınıfta öğretmen, sınavı geçenlerin yalnızca %25 olduğunu açıklıyor. Velilerden biri hemen “Demek ki sınav çok zordu” diyor.",
+   "soru": "Bu çıkarım Ajzen’in deneyine göre hangi tür taban oranına örnektir?",
+   "secenekler": [
+    "İstatistiksel taban oranı; bu yüzden velilerce tamamen göz ardı edilir",
+    "Nedensel taban oranı; sonucun sebebine dair çıkarım doğurur",
+    "Örnekleme taban oranı; sadece araştırmacıyı ilgilendirir",
+    "Rastgele taban oranı; sonuç hakkında hiçbir bilgi taşımaz"
+   ],
+   "aciklama": "Sınıfın %25’inin geçmesi “sınav zordu” çıkarımına yol açar; sınavın zorluğu her öğrencinin sonucunu etkileyen nedensel bir etkendir. Ajzen’in katılımcıları bu tür taban oranlarına çok duyarlıydı."
+  },
+  {
+   "durum": "Bir araştırmacı, “iflas eden şirketlerin nedenlerini incelemek için %75’i iflas etmiş şirketlerden oluşan bir örneklem kurduk” diyor. Okuyucular bu örneklemden rastgele seçilen bir şirketin iflas etmiş olma olasılığını tahmin ediyor.",
+   "soru": "Ajzen’in bulgusuna göre okuyucular bu taban oranını nasıl kullanır?",
+   "secenekler": [
+    "Nedensel bir taban oranı gibi tam olarak kullanırlar",
+    "Biraz kullanırlar ama nedensel eşdeğerinden çok daha az",
+    "Hiçbir okuyucu bu bilgiyi fark etmez bile",
+    "Bilgiyi tersine çevirip şirketlerin sağlam olduğunu düşünürler"
+   ],
+   "aciklama": "Örneklemin nasıl kurulduğuna dair bilgi salt istatistikseldir. Ajzen’in deneyinde bu tür oranların bir miktar etkisi oldu ama istatistiksel olarak eşdeğer nedensel taban oranlarından çok daha az."
+  },
+  {
+   "durum": "Bir AVM’de biri yere yığılıyor; etrafta onlarca kişi var ve herkes birbirine bakıyor. Sen de “Nasılsa biri ambulans çağırmıştır” diye düşünüyorsun.",
+   "soru": "Bölümdeki yardım deneyine göre en doğru davranış hangisi?",
+   "secenekler": [
+    "Kalabalıkta biri mutlaka ilgilendiği için beklemek",
+    "Başkalarının ne yapacağını izleyip onları taklit etmek",
+    "Uzaklaşıp yetkililerin işine karışmamak",
+    "Sorumluluğun dağıldığını bilip bizzat harekete geçmek"
+   ],
+   "aciklama": "Yardım deneyi, başkalarının da duyduğunu bilen insanların sorumluluk hissinin azaldığını gösterir; 15 kişiden sadece 4’ü hemen yardım etti. Bunu bilmek, öne çıkmak için bir sebeptir."
+  },
+  {
+   "durum": "Davranışsal finans kursu alan bir arkadaşın, yatırımcıların çoğunun kayıptaki hisseleri fazla uzun tuttuğunu öğreniyor ve “Evet, insanlar böyle, ama ben öyle yapmam” diyor. Portföyünde aylardır kayıpta tuttuğu üç hisse var.",
+   "soru": "Nisbett ve Borgida’nın bulgusuna göre bu ne gösteriyor?",
+   "secenekler": [
+    "Arkadaşının kuralı gerçekten içselleştirdiğini",
+    "İstatistiğin yanlış olduğunu",
+    "Kendini sonuçtan sessizce muaf tuttuğunu",
+    "Kayıptaki hisselerin mutlaka yükseleceğini"
+   ],
+   "aciklama": "Öğrenciler şaşırtıcı istatistikleri öğrenip tekrar edebilir ama kendilerini “sessizce muaf tutar.” Öğrenmenin testi bilgiyi söyleyebilmek değil, kendi durumunu farklı görmektir."
+  },
+  {
+   "durum": "Bir yönetici, ekibine şunu söylüyor: “Geçen ay iki çalışanımız hiç uyarı almadan ayrıldı ve ikisi de aynı sorunu yaşadığını söyledi.” Ekip bundan hemen şirket çapında genel bir sorun olduğu sonucunu çıkarıyor.",
+   "soru": "Bu tepki Nisbett ve Borgida’nın hangi gözlemine uyar?",
+   "secenekler": [
+    "İnsanlar özelden genele hemen atlamaya isteklidir",
+    "İnsanlar genelden özele kolayca çıkarım yapar",
+    "İnsanlar bireysel vakalardan hiç etkilenmez",
+    "İnsanlar her zaman istatistiği bireysel vakaya tercih eder"
+   ],
+   "aciklama": "“Katılımcıların genelden özeli çıkarmaya isteksizliği, ancak özelden geneli çıkarmaya istekli olmalarıyla eşleşiyordu.” Bireysel vakalar güçlüdür; ama iki vakadan genelleme yapmanın riskini de unutma."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Taksi probleminin ilk versiyonunda şehirdeki taksilerin dağılımı neydi?",
+   "secenekler": [
+    "Yarı yarıya: %50 Yeşil, %50 Mavi",
+    "%85 Mavi, %15 Yeşil",
+    "%85 Yeşil, %15 Mavi",
+    "%80 Yeşil, %20 Mavi"
+   ],
+   "aciklama": "Taksilerin %85’i Yeşil, %15’i Mavi idi; tanık taksiyi Mavi olarak tanımladı."
+  },
+  {
+   "soru": "Tanığın güvenilirliği nasıl belirlenmişti?",
+   "secenekler": [
+    "Her iki rengi %80 doğru, %20 yanlış tanıyordu",
+    "Mavi taksileri %85 doğru, Yeşilleri %15 hatayla tanıyordu",
+    "Gece görüşü testlerde %50 doğru çıkmıştı",
+    "Yeşil taksileri her zaman doğru tanıyordu"
+   ],
+   "aciklama": "Mahkeme, o gecenin koşullarında tanığın iki rengi %80 doğru, %20 yanlış tanıdığını tespit etti."
+  },
+  {
+   "soru": "Tanık hiç olmasaydı taksinin Mavi olma olasılığı ne olurdu?",
+   "secenekler": [
+    "%50",
+    "%80",
+    "%41",
+    "%15"
+   ],
+   "aciklama": "Tanık yoksa olasılık, Mavi taksilerin taban oranı olan %15’tir."
+  },
+  {
+   "soru": "Kitaba göre taksi probleminin Bayesçi cevabı (taksinin Mavi olma olasılığı) kaçtır?",
+   "secenekler": [
+    "%15",
+    "%41",
+    "%59",
+    "%80"
+   ],
+   "aciklama": "Bayesçi tahmin %41’dir; Yeşil taksilerin taban oranı tanığın güvenilirliğinden biraz daha uç olduğu için."
+  },
+  {
+   "soru": "Taksi probleminin nedensel versiyonunda taban oranı nasıl sunuldu?",
+   "secenekler": [
+    "Eşit sayıda taksi var ama kazaların %85’i Yeşil",
+    "Şehirdeki taksilerin %85’i Yeşil, %15’i Mavi",
+    "Mavi şoförlerin %85’i ehliyetini yeni almış",
+    "Tanıkların %85’i Yeşil taksileri daha kolay fark ediyor"
+   ],
+   "aciklama": "İki şirket aynı sayıda taksi işletiyor ama kazaların %85’ine Yeşil taksiler karışıyor; bu “pervasız Yeşil şoför” stereotipini doğurur."
+  },
+  {
+   "soru": "Nedensel versiyonda insanların yargısı nasıl değişti?",
+   "secenekler": [
+    "Taban oranını eskisinden de fazla, tamamen yok saydılar",
+    "Taban oranını bırakıp sadece tanığın ifadesine güvendiler",
+    "Taban oranını dikkate alıp Bayesçi cevaba yaklaştılar",
+    "Taksinin Yeşil olma olasılığını kesin olarak %100 verdiler"
+   ],
+   "aciklama": "İkinci versiyonu görenler taban oranına ciddi ağırlık verdi; ortalama yargıları Bayesçi çözümden pek uzak değildi."
+  },
+  {
+   "soru": "Nedensel versiyonda Yeşil şoförler Mavilere göre kaç kattan fazla kazaya sebep oluyordu?",
+   "secenekler": [
+    "2 kat",
+    "3 kat",
+    "5 kat",
+    "10 kat"
+   ],
+   "aciklama": "Kitaba göre Yeşil taksi şoförleri Mavilerden 5 kattan fazla kazaya sebep oluyordu (85’e 15)."
+  },
+  {
+   "soru": "Kitaba göre istatistiksel taban oranları nasıl işlenir?",
+   "secenekler": [
+    "Vakaya özgü bilgiyle kolayca ve eksiksiz birleştirilir",
+    "Yalnızca konunun uzmanları tarafından fark edilir",
+    "Her zaman nedensel bilgiden daha fazla ağırlık alır",
+    "Özel bilgi varken az ağırlık alır, bazen ihmal edilir"
+   ],
+   "aciklama": "İstatistiksel taban oranları vakaya özgü bilgi varken genellikle az ağırlıklandırılır, bazen tamamen ihmal edilir."
+  },
+  {
+   "soru": "Nedensel taban oranları nasıl ele alınır?",
+   "secenekler": [
+    "Vakaya dair bilgi gibi görülüp kolayca birleştirilir",
+    "Vakaya özgü bilgi varken neredeyse tamamen ihmal edilir",
+    "Yalnızca uzmanların matematiksel hesaplarında kullanılır",
+    "İstatistiksel taban oranlarından daha az etkili olur"
+   ],
+   "aciklama": "Nedensel taban oranları tekil vaka hakkında bilgi gibi görülür ve vakaya özgü diğer bilgilerle kolayca birleştirilir."
+  },
+  {
+   "soru": "Kahneman stereotip kavramını nasıl kullanıyor?",
+   "secenekler": [
+    "Her zaman olumsuz ve suçlayıcı bir anlamda",
+    "Yalnızca etnik ve dinî gruplar için kullanılan bir terim",
+    "Tarafsız anlamda: sosyal kategorilerin normları",
+    "Sadece kanıtlanmış yanlış inançları anlatmak için"
+   ],
+   "aciklama": "Yazar terimi tarafsız kullanır: Sistem 1 kategorileri normlar ve prototiplerle temsil eder; sosyal kategoriler söz konusu olduğunda bunlara stereotip denir."
+  },
+  {
+   "soru": "Kitapta kategorilerin “normal üye” temsiline örnek olarak hangileri verilir?",
+   "secenekler": [
+    "Kediler, spor arabalar ve hastane doktorları",
+    "Çam ağaçları, evler ve itfaiyeciler",
+    "Kuşlar, telefonlar ve öğretmenler",
+    "Atlar, buzdolapları ve New York polisleri"
+   ],
+   "aciklama": "Atları, buzdolaplarını ve New York polislerini hafızamızdaki “normal” üyelerle düşünürüz."
+  },
+  {
+   "soru": "Yazara göre işe alım ve profillemede stereotiplemeye karşı norm hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Gereksizdir, çünkü stereotipler yargının doğruluğunu her zaman artırır",
+    "Olması gereken budur; ama bedelsiz olduğunu söylemek yanlıştır",
+    "Bilimsel olarak tamamen savunulabilir ve hiçbir bedeli yoktur",
+    "Sadece yasalar istediği için uygulanır, ahlaki değeri yoktur"
+   ],
+   "aciklama": "Norm daha uygar ve eşit bir toplum yaratmıştır ve olması gereken budur; ama geçerli stereotipleri ihmal etmenin bir bedeli vardır ve bunu inkâr etmek bilimsel olarak savunulamaz."
+  },
+  {
+   "soru": "Nedensel taban oranı kavramını Kahneman ve Amos kimden ödünç aldı?",
+   "secenekler": [
+    "Icek Ajzen",
+    "Richard Nisbett",
+    "Eugene Borgida",
+    "Paul Slovic"
+   ],
+   "aciklama": "Kavram psikolog Icek Ajzen’e aittir."
+  },
+  {
+   "soru": "Ajzen’in deneyinde nedensel taban oranı nasıl verildi?",
+   "secenekler": [
+    "Sınıfın %75’inin ya da %25’inin geçtiği söylenerek",
+    "Öğrencilerin zekâ testi puanları tek tek açıklanarak",
+    "Öğretmenlerin önceki yıllardaki not dağılımı gösterilerek",
+    "Örneklemin başarısızlar seçilerek kurulduğu söylenerek"
+   ],
+   "aciklama": "Sınıfın %75’inin ya da %25’inin geçtiği söylendi; %25 “sınav çok zordu” çıkarımını doğurur. Örneklemin seçilerek kurulması ise nedensel olmayan versiyondu."
+  },
+  {
+   "soru": "NYU’daki yardım deneyinde her grupta kaç kişi vardı?",
+   "secenekler": [
+    "Dört, biri işbirlikçi",
+    "On beş, üçü işbirlikçi",
+    "Altı, biri işbirlikçi",
+    "İki, biri işbirlikçi"
+   ],
+   "aciklama": "Her grupta altı katılımcı vardı ve biri gizli işbirlikçiydi (nöbet geçiren kişiyi oynuyordu)."
+  },
+  {
+   "soru": "Yardım deneyinde 15 katılımcının kaçı çağrıya hemen karşılık verdi?",
+   "secenekler": [
+    "2",
+    "11",
+    "6",
+    "4"
+   ],
+   "aciklama": "Sadece 4 kişi hemen karşılık verdi; 6’sı kabinden hiç çıkmadı, 5’i çok sonra çıktı."
+  },
+  {
+   "soru": "Yardım deneyinin gösterdiği temel psikolojik etki nedir?",
+   "secenekler": [
+    "Başkaları da duyduğunda sorumluluk hissinin azalması",
+    "Bilinmeyen kişilere karşı duyulan doğal ve köklü güvensizlik",
+    "Nöbet geçirenlere karşı tıbbi bilgi eksikliği",
+    "İnterkom teknolojisine duyulan güvensizlik"
+   ],
+   "aciklama": "Bireyler başkalarının da aynı yardım çağrısını duyduğunu bildiklerinde kendilerini sorumluluktan kurtulmuş hisseder."
+  },
+  {
+   "soru": "Nisbett-Borgida çalışmasında bir katılımcının hemen yardım etmiş olma taban oranı yüzde kaçtı?",
+   "secenekler": [
+    "%15",
+    "%27",
+    "%41",
+    "%40"
+   ],
+   "aciklama": "15 katılımcıdan 4’ü ilk çağrıda koştu: yaklaşık %27."
+  },
+  {
+   "soru": "Deneyin sonuçlarını bilen öğrencilerin videodaki iki kişiye dair tahminleri nasıldı?",
+   "secenekler": [
+    "Taban oranına uygun biçimde oldukça düşük",
+    "Tamamen rastgele ve birbiriyle tutarsız",
+    "Sonuçları bilmeyenlerinkinden ayırt edilemez",
+    "İki kişinin de hiç yardım etmediği yönünde birleşti"
+   ],
+   "aciklama": "Hiçbir şey öğrenmemişlerdi: tahminleri sonuçları bilmeyen grubunkiyle aynıydı; videodaki kişilerin hızla yardım ettiğine inandılar."
+  },
+  {
+   "soru": "Nisbett ve Borgida öğrencilere yardım deneyinin anlamını nasıl kavratabildi?",
+   "secenekler": [
+    "Sonuçları çok daha ayrıntılı istatistik tablolarıyla anlatarak",
+    "Deneyin tüm ayrıntılarını tekrar tekrar ezberleterek",
+    "Öğrencileri benzer bir deneye bizzat katılmaya zorlayarak",
+    "İki kişinin yardım etmediğini söyleyip geneli tahmin ettirerek"
+   ],
+   "aciklama": "Yöntemi anlatıp grup sonuçlarını söylemediler; iki videodaki kişinin yardım etmediğini söylediler. Öğrencilerin genel sonuç tahminleri son derece isabetliydi."
+  },
+  {
+   "soru": "Nisbett ve Borgida’nın akılda kalıcı özet cümlesi hangisidir?",
+   "secenekler": [
+    "“Genelden özele isteksizlik, ancak özelden genele isteklilikle eşleşir.”",
+    "“İnsanlar istatistiği bireysel vakalara her zaman ve her koşulda tercih eder.”",
+    "“Sürpriz ne kadar büyükse öğrenme o kadar az ve yüzeysel olur.”",
+    "“Psikoloji öğretmek ne yapılırsa yapılsın tamamen imkânsızdır.”"
+   ],
+   "aciklama": "“Katılımcıların genelden özeli çıkarmaya isteksizliği, ancak özelden geneli çıkarmaya istekli olmalarıyla eşleşiyordu.”"
+  },
+  {
+   "soru": "Yazara göre psikoloji öğrenmenin gerçek testi nedir?",
+   "secenekler": [
+    "Deneylerin bütün ayrıntılarını sınavda eksiksiz yazabilmek",
+    "Şaşırtıcı bulguları arkadaşlara anlatabilmek",
+    "Karşılaşılan durumları anlayışın değişip değişmediği",
+    "İstatistik formüllerini ezberleyebilmek"
+   ],
+   "aciklama": "Test yeni bir bilgi öğrenmek değil, karşılaştığınız durumları anlayışınızın değişip değişmediğidir."
+  },
+  {
+   "soru": "Hangisi uzun süredir taşınan ya da kişisel deneyime dayanan inançları değiştirmekte yazara göre YETERSİZ kalır?",
+   "secenekler": [
+    "Şaşırtıcı ve beklenmedik bireysel vakalar",
+    "Uyumsuzluğu çözen nedensel hikâyeler",
+    "Kendi davranışında bulunan sürprizler",
+    "İkna edici nedensel istatistikler bile"
+   ],
+   "aciklama": "Nedensel istatistikler nedensel olmayanlardan güçlüdür; ama ikna edici olanlar bile uzun süreli ya da kişisel deneyime dayalı inançları değiştirmez."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Taksi problemi verileri",
+   "arka": "%85 Yeşil, %15 Mavi; tanık “Mavi” dedi; tanık %80 doğru, %20 yanlış."
+  },
+  {
+   "on": "Taksi probleminin Bayesçi cevabı",
+   "arka": "%41 Mavi; taban oranı (%85 Yeşil) tanığın güvenilirliğinden (%80) biraz daha uç."
+  },
+  {
+   "on": "Tanık olmasaydı",
+   "arka": "Olasılık = Mavi taksilerin taban oranı = %15."
+  },
+  {
+   "on": "Nedensel taksi versiyonu",
+   "arka": "Eşit sayıda taksi, ama kazaların %85’i Yeşil → “Yeşil şoförler pervasız” stereotipi; yargılar Bayesçi çözüme yaklaşır."
+  },
+  {
+   "on": "İki hikâye birbirini götürür",
+   "arka": "Çarpıp kaçma → pervasız Yeşil şoför; tanık → Mavi. Çelişen çıkarımlar şansı yaklaşık eşitler."
+  },
+  {
+   "on": "İstatistiksel taban oranı",
+   "arka": "Topluluk hakkında gerçek; vakaya özgü bilgi varken az ağırlıklandırılır ya da ihmal edilir."
+  },
+  {
+   "on": "Nedensel taban oranı",
+   "arka": "Vakanın nasıl oluştuğuna dair görüşü değiştirir; tekil vaka bilgisi gibi işlenip kolayca birleştirilir."
+  },
+  {
+   "on": "Stereotip (yazarın tarafsız anlamı)",
+   "arka": "Grup hakkında olup her üyesine uygulanan ifade; sosyal kategorilerin normları ve prototipleri."
+  },
+  {
+   "on": "Stereotip örnekleri",
+   "arka": "“Bu şehir içi okulun mezunlarının çoğu üniversiteye gider.” “Fransa’da bisiklete ilgi yaygındır.”"
+  },
+  {
+   "on": "Kategorilerin normları",
+   "arka": "Atları, buzdolaplarını, New York polislerini “normal” üyelerle düşünürüz."
+  },
+  {
+   "on": "İroni",
+   "arka": "Taksi probleminde stereotip doğruluğu artırır; işe alım ve profillemede ise ona karşı (yazara göre haklı) bir norm vardır."
+  },
+  {
+   "on": "Direnmenin bedeli",
+   "arka": "Geçerli stereotipleri ihmal etmek optimal olmayan yargı doğurur; bedel ödenmeye değer ama inkârı bilimsel değil."
+  },
+  {
+   "on": "Politik tartışmada duygu sezgisi",
+   "arka": "Savunduğumuz pozisyonun bedeli yok, karşı çıktığımızın faydası yok sanılır."
+  },
+  {
+   "on": "Ajzen’in Yale sınavı (nedensel)",
+   "arka": "Sınıfın %75’i ya da %25’i geçti → “sınav zordu” çıkarımı; katılımcılar çok duyarlı."
+  },
+  {
+   "on": "Ajzen (nedensel olmayan)",
+   "arka": "“Araştırmacı %75’inin kaldığı bir örneklem kurdu” → etkisi çok daha az."
+  },
+  {
+   "on": "Yardım deneyi (NYU)",
+   "arka": "6 kişilik grup, biri işbirlikçi; interkomda nöbet. 15 kişiden 4’ü hemen, 5’i çok sonra yardım etti, 6’sı hiç çıkmadı."
+  },
+  {
+   "on": "Sorumluluğun dağılması",
+   "arka": "Başkaları da çağrıyı duyduğunda bireyler kendini sorumluluktan kurtulmuş hisseder."
+  },
+  {
+   "on": "“Ve bu sen de demek”",
+   "arka": "Normal, dürüst insanlar da başkaları varken yardıma koşmayabilir; ders bunu kendine uygulamaktır."
+  },
+  {
+   "on": "Nisbett ve Borgida’nın videoları",
+   "arka": "Sonuçları bilen ve bilmeyen öğrencilerin tahminleri aynıydı; taban oranı %27 olsa da “hemen yardım etti” dediler."
+  },
+  {
+   "on": "Sessizce muaf tutmak",
+   "arka": "Öğrenciler kendilerini ve tanıdıklarını şaşırtıcı deney sonuçlarından sessizce muaf tutar (elektrik şoku çalışmasında da)."
+  },
+  {
+   "on": "İşe yarayan öğretim",
+   "arka": "Yöntem + “bu iki kişi yardım etmedi” → öğrenciler genel sonucu son derece isabetli tahmin etti."
+  },
+  {
+   "on": "Nisbett-Borgida cümlesi",
+   "arka": "“Genelden özeli çıkarmaya isteksizlik, ancak özelden geneli çıkarmaya isteklilikle eşleşiyordu.”"
+  },
+  {
+   "on": "Öğrenmenin testi",
+   "arka": "Yeni bilgi edinmek değil, karşılaşılan durumları anlayışın değişmesi."
+  },
+  {
+   "on": "Bireysel sürprizin gücü",
+   "arka": "Şaşırtıcı bireysel vakalar uyumsuzluğu çözmeye ve nedensel hikâye kurmaya zorlar; istatistikten daha öğreticidir."
+  },
+  {
+   "on": "Konuşurken: vaka göster",
+   "arka": "“Sadece istatistikten öğreneceklerini varsayamayız. Sistem 1’lerini etkilemek için bir iki temsilî vaka gösterelim.”"
+  },
+  {
+   "on": "Konuşurken: stereotipi besler",
+   "arka": "“Bu istatistiğin göz ardı edileceğinden korkma; tersine, hemen bir stereotipi beslemek için kullanılacak.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

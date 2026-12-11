@@ -1,0 +1,611 @@
+{
+ "id": "dk73",
+ "kitap": "kahneman",
+ "bolum": "Part 4 — Choices",
+ "baslik": "Keeping Score",
+ "alt": "Mental accounts, sunk costs, regret and responsibility",
+ "ozet": "Money is often a scorecard; the mental accounts we keep in our heads determine whether we cut our losses, whether we take steps that could lead to regret, and how we distinguish between doing and not doing. Kahneman describes mental accounting, the disposition effect, the sunk-cost fallacy, the link between regret and the default option, and how the fear of responsibility distorts safety decisions; at the end he suggests practical precautions against regret.",
+ "dersler": [
+  {
+   "baslik": "Money is a scorecard; mental accounts",
+   "metin": "Except for the very poor, for whom income coincides with survival, the main motivators of money-seeking may not be economic: for the billionaire looking for the extra billion, and for the experimental participant looking for the extra dollar, money is a proxy for points on a scale of self-regard and achievement. These rewards and punishments are in our heads, and we carefully keep score of them. As a result, we refuse to cut losses when doing so would admit failure, we are biased against actions that could lead to regret, and, because the sense of responsibility differs, we draw an illusory but sharp distinction between omission (not doing) and commission (doing). The ultimate currency of reward or punishment is often emotional; when an individual acts on behalf of an organization, this inevitably creates a conflict of interest. Richard Thaler has long been fascinated by the analogies between accounting and the mental accounts we use to organize our lives: we have spending money, general savings, and savings earmarked for a child’s education or for medical emergencies, and there is a clear hierarchy in our willingness to draw on them. We also use accounts for self-control (a household budget, a limit on daily espressos, time spent exercising), and we sometimes pay for self-control: for instance, by putting money in a savings account while carrying credit card debt at the same time. The Econs of the rational model do not use mental accounting; for Humans, mental accounts are a form of narrow framing that keeps things under control for a finite mind.",
+   "noktalar": [
+    "For most people, money is points of self-regard and achievement",
+    "Keeping score: not cutting losses, avoiding regret, the doing/not-doing distinction",
+    "Types of account: spending money, general savings, earmarked savings",
+    "Paying for self-control: savings + credit card debt",
+    "Mental accounts are a form of narrow framing"
+   ]
+  },
+  {
+   "baslik": "Golfers and the game ticket in the blizzard",
+   "metin": "Mental accounts are used extensively to keep score. Recall that professional golfers putt more successfully when trying to avoid a bogey than when trying to make a birdie; this suggests that the best golfers keep a separate account for each hole, not just a single account for their overall success. Thaler’s classic example: two avid fans plan to travel 40 miles to see a basketball game. One paid for his ticket; the other was on his way to buy one when he got a free ticket from a friend. A blizzard is announced for the night of the game; which of the two is more likely to brave the storm? The answer comes immediately: the one who paid. Both have opened an account for the game, and missing it closes the account with a negative balance; but because the one who bought the ticket will be out of pocket as well as deprived of the game, his closing balance is more negative. An Econ, by contrast, knows that the cost of the ticket is sunk and does not care how he got it. To implement this, System 2 would have to raise the counterfactual question: “Would I still drive into this snowstorm if I had gotten the ticket free from a friend?” It takes an active and disciplined mind to ask such a difficult question.",
+   "noktalar": [
+    "Golfers keep a separate account for each hole (avoiding the bogey)",
+    "40 miles for a ticket, a blizzard: the one who paid is more likely to go",
+    "Why: missing the game closes the account more negatively",
+    "For an Econ the ticket price is sunk; how he got it is irrelevant",
+    "The System 2 question: “Would I still go if it had been free?”"
+   ]
+  },
+  {
+   "baslik": "The disposition effect: selling the winner",
+   "metin": "You need to sell some stock to pay for your daughter’s wedding. You remember the price at which you bought each stock: Blueberry Tiles is a winner, and selling it today gives you a gain of $5,000; Tiffany Motors, in which you have an equal investment, is worth $5,000 less than you paid. The value of both stocks has been stable in recent weeks. Which do you sell? A plausible formulation is: I could close the Blueberry account and add a success to my record as an investor, or close the Tiffany account and add a failure. If the problem is framed as a choice between giving yourself pleasure and causing yourself pain, you will certainly sell Blueberry and enjoy your investment prowess. Finance research has documented a massive preference for selling winners; this bias is called the disposition effect. It is an example of narrow framing: the investor has opened a separate account for each share she bought and wants to close every account as a gain. Amos’s conversation with a financial adviser is an example: the adviser asked for a complete list of his stocks, including the price at which each was bought; when Amos asked, “Isn’t it supposed not to matter?”, the adviser was astonished.",
+   "noktalar": [
+    "Blueberry Tiles: +$5,000; Tiffany Motors: −$5,000",
+    "Most people sell the winner and add a success to their record",
+    "Disposition effect: a strong preference for selling winners",
+    "A separate account for each share: narrow framing",
+    "A rational agent sells the stock least likely to do well in the future"
+   ]
+  },
+  {
+   "baslik": "Why sell the loser: taxes, momentum and 3.4%",
+   "metin": "Amos’s guess about the adviser’s beliefs was probably right, but he was wrong to dismiss the buying price as irrelevant: the purchase price matters even for Econs and should be considered. The disposition effect is a costly bias because the question of whether to sell winners or losers has a clear answer, and the answer is not “it makes no difference.” If you care about your wealth more than your immediate emotions, you will sell the loser Tiffany Motors and keep the winner Blueberry Tiles. At least in the United States, taxes provide a strong incentive: realizing losses reduces your taxes, while selling winners exposes you to taxes. This is known to all American investors and determines their decisions in one month of the year: they sell more losers in December, when taxes are on their mind; in the other 11 months, mental accounting prevails over financial common sense. Another argument is the well-documented market anomaly that stocks that recently gained in value tend to go on gaining, at least for a short while. The net effect is large: the expected after-tax extra return of selling Tiffany rather than Blueberry is 3.4% over the next year. Closing a mental account with a gain is a pleasure, but it is a pleasure you pay for; experienced investors, who use their System 2, are less susceptible to this mistake than novices.",
+   "noktalar": [
+    "The purchase price matters, but in terms of taxes and the future",
+    "In the US, realizing a loss reduces taxes",
+    "Investors sell losers mostly in December",
+    "The momentum anomaly: recent winners keep gaining for a short while",
+    "The after-tax extra return of selling Tiffany: 3.4%"
+   ]
+  },
+  {
+   "baslik": "The sunk-cost fallacy, the agency problem and its place in life",
+   "metin": "A rational decision maker is interested only in the future consequences of current investments; justifying earlier mistakes is not among the Econ’s concerns. The decision to invest additional resources in a losing account when better investments are available is called the sunk-cost fallacy; driving into the blizzard because of the ticket is a sunk-cost error too. A company has spent $50 million on a project; the project is behind schedule and the forecasts of its returns are worse than in the initial plan. Another $60 million is needed to give the project a chance; the alternative is to invest the same amount in a new project that promises higher returns. A company afflicted by sunk costs all too often drives into the blizzard, throwing good money after bad rather than accepting the humiliation of closing the account of a costly failure. This situation is in the top-right cell of the fourfold pattern: a choice between a sure loss and an unfavorable gamble, and the gamble is often unwisely preferred. The escalation of commitment is a mistake from the company’s perspective but not necessarily from that of the executive who “owns” the project: canceling it leaves a permanent stain on his record, and gambling further with the organization’s resources, in the hope of recouping the original investment or to postpone the day of reckoning, may serve his personal interests better. This is a familiar type of agency problem; boards of directors often replace a CEO who is encumbered by prior decisions and reluctant to cut losses. They need not believe the new CEO is more competent; they know that, since she does not carry the same mental accounts, it is easier for her to ignore the sunk costs. The fallacy also keeps people too long in poor jobs, unhappy marriages and unpromising research projects; Kahneman says he has often seen young scientists struggling to salvage doomed projects instead of dropping them and starting new ones. The good news: being taught as a mistake in economics and business courses seems to work; there is evidence that graduate students in these fields are more willing to walk away from a failing project.",
+   "noktalar": [
+    "A rational decision: only future consequences",
+    "$50 million spent, another $60 million requested",
+    "The top-right cell of the fourfold pattern: a sure loss vs. an unfavorable gamble",
+    "Agency problem: the executive’s interest and the company’s interest diverge",
+    "A new CEO does not carry the old mental accounts",
+    "Staying too long in a poor job, an unhappy marriage, a hopeless project",
+    "Economics/business students walk away from failing projects more easily"
+   ]
+  },
+  {
+   "baslik": "Regret: a counterfactual emotion",
+   "metin": "Regret is an emotion, and it is also a punishment we administer to ourselves. The fear of regret plays a role in many decisions (“Don’t do this, you will regret it” is a common warning). Two Dutch psychologists described regret as the feeling that one should have known better, a sinking feeling, thoughts about the mistake one has made and the opportunities lost, a tendency to kick oneself and to correct the mistake, and a wish to undo the event and get a second chance. Intense regret is what you experience when you can most easily imagine yourself doing something other than what you did. Regret is one of the counterfactual emotions triggered by the availability of alternatives to reality. After every plane crash there are stories about passengers who “should not” have been on the plane: they got a seat at the last moment, they were transferred from another airline, they were supposed to fly a day earlier but had postponed. The common feature of these stories is that they involve unusual events; unusual events are easier than normal events to undo in imagination. Associative memory contains a representation of the normal world and its rules; an abnormal event attracts attention and also activates the idea of the event that would have been normal under the same circumstances.",
+   "noktalar": [
+    "Regret is both an emotion and a self-administered punishment",
+    "The Dutch psychologists: a sinking feeling, kicking oneself, wanting a second chance",
+    "The most intense regret: when the alternative is easiest to imagine",
+    "Plane crash stories: an unusual event is easy to undo"
+   ]
+  },
+  {
+   "baslik": "Mr. Brown and Mr. Smith: regret is not the same as blame",
+   "metin": "To see the link between regret and normality, consider this scenario: Mr. Brown almost never picks up hitchhikers; yesterday he gave a man a ride and was robbed. Mr. Smith frequently picks up hitchhikers; yesterday he gave a man a ride and was robbed. Which of the two will experience greater regret? The result is not surprising: 88% of respondents said Mr. Brown, 12% Mr. Smith. But regret is not the same as blame. Other participants were asked, “Who will be criticized most severely by others?”: Mr. Brown 23%, Mr. Smith 77%. Both arise from a comparison with a norm, but the norms differ. The men’s emotions are determined by what each usually does about hitchhikers: picking one up is abnormal for Mr. Brown, so more intense regret is expected. A judgmental observer, however, compares both with conventional norms of reasonable behavior and blames Mr. Smith for habitually taking unreasonable risks. We are tempted to say Mr. Smith deserved his fate and Mr. Brown was unlucky; but Mr. Brown, who acted out of character in this one instance, is the one who will kick himself more.",
+   "noktalar": [
+    "Regret: 88% Mr. Brown, 12% Mr. Smith",
+    "Criticism: 23% Mr. Brown, 77% Mr. Smith",
+    "Regret is measured against the person’s own habit",
+    "Blame is measured against society’s norm of reasonable behavior"
+   ]
+  },
+  {
+   "baslik": "Paul and George: action, inaction and the default option",
+   "metin": "Paul owns shares in company A; during the past year he considered switching to company B but decided against it. He now learns that he would have been better off by $1,200 if he had switched to B. George owned shares in company B; during the past year he switched to A, and he now learns that he would have been better off by $1,200 if he had kept B. Who feels greater regret? The result is clear-cut: 8% Paul, 92% George. The two situations are objectively identical: both now own A, and both would be better off by the same amount if they owned B; the only difference is that George got there by acting and Paul by failing to act. People expect stronger emotional reactions (including regret) to an outcome produced by action than to the same outcome produced by inaction; they expect to be happier if they gamble and win than if they refrain from gambling and get the same amount. The asymmetry is at least as strong for losses, and it applies to blame as well. The real distinction is not between doing and not doing but between the default option and actions that deviate from the default: when you own a stock, the default is not to sell it, but when you meet a colleague in the morning, the default is to greet him. Selling the stock and failing to greet your coworker are both departures from the default and natural candidates for regret or blame.",
+   "noktalar": [
+    "Paul (inaction) 8%, George (action) 92%",
+    "The objective situation is the same: both are $1,200 behind",
+    "A stronger reaction is expected to an outcome produced by action",
+    "The real distinction: deviating from the default",
+    "For a stock the default is not selling; for a colleague the default is greeting"
+   ]
+  },
+  {
+   "baslik": "Blackjack, the coach and the drift toward conventional choices",
+   "metin": "In an experiment demonstrating the power of the default, participants played blackjack on a computer. Some were asked, “Do you wish to hit?”, others, “Do you wish to stand?” Whatever the question, when the outcome was bad, saying “yes” was associated with much more regret than saying “no”; the question suggests a default answer: “I don’t have a strong wish to do it.” It is the departure from the default that produces regret. A situation in which action is the default is that of a coach whose team lost badly in its last game: he is expected to change personnel or strategy, and failing to do so brings blame and regret. The asymmetry in the risk of regret favors conventional and risk-averse choices. Consumers who are reminded that their choices may lead to regret show an increased preference for brand names over generics. As the year approaches its end, fund managers clean up their portfolios of unconventional and questionable stocks. For a physician with a gravely ill patient, choosing between the standard treatment and an unusual one that may improve the patient’s chances although the evidence is inconclusive, the unusual treatment carries a substantial risk of regret, blame and perhaps litigation; although a good outcome would add to the reputation of the physician who dared, the potential benefit is smaller than the potential cost, because success is a more normal outcome than failure.",
+   "noktalar": [
+    "Blackjack: whichever question is asked, “yes” produces more regret after a bad outcome",
+    "For the coach of a badly beaten team, the default is to make a change",
+    "Consumers reminded of regret drift toward brand-name products",
+    "Fund managers clean up their portfolios at year end",
+    "Physician: the unusual treatment carries a large risk of regret/litigation"
+   ]
+  },
+  {
+   "baslik": "Responsibility and the taboo tradeoff",
+   "metin": "Losses are weighted about twice as much as gains in choices between gambles, in the endowment effect and in reactions to price changes; but in some situations the coefficient is much higher, especially for aspects of life more important than money, such as health. Your reluctance to “sell” an important endowment increases dramatically when doing so might make you responsible for an awful outcome. Thaler’s example: you have been exposed to a disease that leads to a quick and painless death; the probability that you have it is 1/1,000, and there is a vaccine that is effective only before symptoms appear; what is the most you would pay? Most people are willing to pay a significant but limited amount. The variation: volunteers are needed for research on this disease, and you would be exposed to a 1/1,000 chance of contracting it (without access to the vaccine); what is the minimum you would ask to volunteer? The fee volunteers set is far higher than what they would pay for the vaccine; Thaler reported informally that a typical ratio is about 50:1. The reasons: selling your health is not considered a legitimate transaction, and, most important, you would be responsible for a bad outcome; the counterfactual that you could have stayed with the default and done nothing would haunt you for the rest of your life. When parents were asked about a cheaper insecticide whose risk of inhalation and child poisoning rose from 15 to 16 per 10,000 bottles, more than two-thirds said they would not buy it at any price; the minority who found an acceptable discount demanded significantly more than they had been willing to pay for a far larger improvement in safety.",
+   "noktalar": [
+    "Loss coefficient ~2; much higher in areas such as health",
+    "A 1/1,000 risk: paying for the vaccine vs. being paid to volunteer ≈ 1:50",
+    "Reasons for the high selling price: an illegitimate transaction and responsibility",
+    "Insecticide 15 → 16 per 10,000: more than two-thirds would not buy at any price",
+    "Taboo tradeoff: revulsion at trading a child’s safety for money"
+   ]
+  },
+  {
+   "baslik": "The safety budget and the precautionary principle",
+   "metin": "Everyone can understand a parent who will not trade even a minute increase in risk to their child for money; but Kahneman says this attitude is incoherent and can harm the safety of those we wish to protect. Even the most loving parents have finite time and money to protect their child (the “keeping-my-child-safe” account has a limited budget), and it is reasonable to deploy these resources in the best way. The money saved by accepting a minute increase in insecticide risk could be spent on reducing other hazards, such as a safer car seat or covers for electric sockets. According to the author, this resistance may stem less from a wish to optimize the child’s safety than from a selfish fear of regret. The intense aversion to trading increased risk for some other advantage also plays out on a grand scale in laws and regulations on risk; especially in Europe, the precautionary principle, which prohibits any action that might cause harm, is widely accepted and puts the entire burden of proving safety on whoever undertakes the action. The jurist Cass Sunstein says the precautionary principle is costly and can be paralyzing when interpreted strictly, and he lists innovations that would not have passed the test: airplanes, air conditioning, antibiotics, automobiles, chlorine, the measles vaccine, open-heart surgery, radio, refrigeration, smallpox vaccine and X-rays. The strong version of the principle is untenable; yet enhanced loss aversion is embedded in a strong and widely shared moral intuition that originates in System 1, and the dilemma between this moral attitude and efficient risk management has no simple solution.",
+   "noktalar": [
+    "The “keeping-my-child-safe” account has a limited budget",
+    "The savings could buy a safer car seat or socket covers",
+    "The resistance may come from a selfish fear of regret",
+    "Precautionary principle: the entire burden of proof is on the actor",
+    "Sunstein: airplanes, antibiotics, vaccines, X-rays would not have passed this test"
+   ]
+  },
+  {
+   "baslik": "Living with regret: precautions and the psychological immune system",
+   "metin": "We spend much of our day anticipating, and trying to avoid, the emotional pains we inflict on ourselves. These intangible outcomes, which Econs do not have, are costly to Humans: they lead to actions that are detrimental to the wealth of individuals, the soundness of policy and the welfare of society. But the emotions of regret and moral responsibility are real; the fact that Econs do not have them may be irrelevant. According to Kahneman, susceptibility to regret, like susceptibility to fainting spells, is a fact of life to which one must adjust; if you are an investor who is sufficiently rich and cautious at heart, you can afford the luxury of a portfolio that minimizes the expectation of regret even if it does not maximize wealth. You can also take precautions that inoculate you against regret; the most useful is to be explicit about the anticipation of regret: if, when things go badly, you can remember that you considered the possibility of regret carefully before deciding, you will experience less of it. Regret and hindsight bias come together, so anything that precludes hindsight helps. The author’s personal policy is to be either very thorough or completely casual when making decisions with long-term consequences; hindsight hurts most when you think a little, just enough to tell yourself later, “I almost made a better choice.” Daniel Gilbert and his colleagues argue that people generally anticipate more regret than they will actually experience, because they underestimate the efficacy of the psychological defenses they will deploy (the “psychological immune system”); their recommendation is not to put too much weight on regret, because even if you have some, it will hurt less than you now think.",
+   "noktalar": [
+    "Regret is a real emotion, but it is costly to wealth and policy",
+    "A rich and cautious investor can choose a portfolio that minimizes regret",
+    "The most useful precaution: considering the possibility of regret explicitly when deciding",
+    "Rule: decide either very thoroughly or completely casually",
+    "Gilbert: the psychological immune system makes regret hurt less than expected"
+   ]
+  }
+ ],
+ "puf": [
+  "When you are about to continue with something only because you have already paid for it, ask: “Would I still do this if I had gotten it free?”",
+  "When you need to sell a stock, look not at the “winner/loser” label based on the purchase price but at which one is expected to perform worse in the future, and at the tax effect.",
+  "If you notice that you are holding a losing position just to avoid closing the account at a loss, call it by its name: the disposition effect.",
+  "When asking for more resources for a project, take the phrase “what we have spent so far” off the table; compare only future costs and returns.",
+  "The executive who owns a project has a weak personal incentive to cut losses; for critical cancellation decisions, also consult someone who does not carry the old accounts.",
+  "In a poor job, relationship or research project, recognize the thought “I’ve put in so much effort” as a sunk cost.",
+  "Notice whether a decision is a departure from the default or staying with it; fear of regret pushes you toward the default, which is not always right.",
+  "If you lean toward the brand-name, conventional option only so that “I won’t regret it,” consider that this may have a cost.",
+  "Think of safety spending not as a single item “at any price” but as the best use of a limited budget (the car seat and socket cover example).",
+  "Before an important decision, write down the possible regret explicitly; if things go badly, remembering that you considered it reduces the regret.",
+  "In decisions with long-term consequences, do not think halfway: either be very thorough or be deliberately casual.",
+  "Remember that you most likely exaggerate your future regret; your psychological immune system is stronger than you think.",
+  "Do not treat cash and credit card spending as separate accounts; in the book’s words: money is money.",
+  "Always ordering the one dish you love so as not to regret it is also an everyday form of regret avoidance; allow yourself to try something new now and then."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Three months ago you bought a conference ticket for $400. On the day of the conference, an important client offers you a far more valuable meeting on the same day.",
+   "soru": "According to the book, what is the right way to think?",
+   "secenekler": [
+    "Go to the conference so that the $400 is not wasted",
+    "Ask what you would do if you had gotten the ticket for free",
+    "Ask the client to reimburse what you paid for the ticket",
+    "Leave the conference halfway and try to make it to the meeting"
+   ],
+   "aciklama": "The ticket price is a sunk cost. The counterfactual question Kahneman recommends is whether you would still go if you had gotten the ticket for free."
+  },
+  {
+   "durum": "Your portfolio has two stocks, one up 30% and the other down 30%. You need to sell one for a down payment on a house; you have no particular expectation about the future of either, and the loss is tax-deductible.",
+   "soru": "According to the book, what does an investor who cares about wealth do?",
+   "secenekler": [
+    "Sells the winner and records the success",
+    "Sells half of each to balance things out",
+    "Sells the loser and keeps the winner",
+    "Thinks it makes no difference which one is sold"
+   ],
+   "aciklama": "Because of the tax advantage and short-term momentum, selling the loser is more profitable; in the book’s example the after-tax extra return is 3.4%."
+  },
+  {
+   "durum": "$50 million has been invested in a factory; the project is behind schedule and expected returns have fallen. The project director asks for another $60 million; the same money could also be invested in a new project with higher returns.",
+   "soru": "According to Kahneman, what best explains the director’s insistence?",
+   "secenekler": [
+    "Correctly and appropriately overweighting the risk of the new project",
+    "Gambling with the organization’s resources to protect his personal record",
+    "Rationally focusing only on future returns",
+    "The board having asked him to finish this project no matter what"
+   ],
+   "aciklama": "Sunk cost and the agency problem: canceling the project would stain the director’s record; his personal interest differs from the company’s."
+  },
+  {
+   "durum": "Two of your friends lost the same amount on the same stock. One had held the stock for years and did nothing. The other sold a solid stock last month and switched to this one.",
+   "soru": "According to the book, which one is expected to feel more regret, and why?",
+   "secenekler": [
+    "The one who did nothing; he ignored the warning signs",
+    "Both equally; the objective loss is the same amount",
+    "The one who did nothing; he waited too long and missed an opportunity",
+    "The one who switched; he deviated from the default and took action"
+   ],
+   "aciklama": "The Paul–George example: 92% say George, who acted, will feel more regret. An action that deviates from the default is more easily undone."
+  },
+  {
+   "durum": "A physician is considering a new treatment whose evidence is promising but inconclusive, instead of the standard treatment. Colleagues tell her, “If it goes badly, everyone will blame you.”",
+   "soru": "According to the book, what is the mechanism behind this pressure?",
+   "secenekler": [
+    "An unusual choice is easily undone after a bad outcome; regret and blame grow",
+    "It has been scientifically proven beyond doubt that new treatments are riskier in every case",
+    "Doctors are always blamed much more harshly when the standard treatment goes badly",
+    "Patients themselves generally ask more for unusual and experimental treatments"
+   ],
+   "aciklama": "The asymmetry of regret favors conventional choices. In hindsight the normal choice is easy to imagine; because success is the more normal outcome, the potential benefit of daring looks smaller than its potential cost."
+  },
+  {
+   "durum": "A salesperson shows you the most expensive baby car seat and says, “This is the safest one.” You just cannot bring yourself to buy the cheaper model.",
+   "soru": "According to the book’s “Speaking of” line, this feeling is an example of what?",
+   "secenekler": [
+    "The endowment effect",
+    "The disposition effect",
+    "A taboo tradeoff",
+    "The planning fallacy"
+   ],
+   "aciklama": "“The salesperson showed me the most expensive car seat and said it was the safest, and I could not bring myself to buy the cheaper model. It felt like a taboo tradeoff.” Revulsion at trading a child’s safety for money."
+  },
+  {
+   "durum": "A friend is choosing a long-term retirement plan. She looks for half an hour and says, “I guess this one is fine,” but then briefly reads two more options and goes back to the first.",
+   "soru": "According to Kahneman’s personal hindsight policy, what is the risk of this approach?",
+   "secenekler": [
+    "Falling into long decision paralysis from being too thorough",
+    "Having thought a little, later saying “I almost made a better choice”",
+    "Being casual, so that regret disappears entirely and no problem ever arises",
+    "Reading too many options, so that the tendency toward loss aversion clearly increases"
+   ],
+   "aciklama": "The author is either very thorough or completely casual in long-term decisions; hindsight hurts most when you have thought a little, just enough to say “I almost made a better choice.”"
+  },
+  {
+   "durum": "Every Friday you go to the same restaurant and order the same dish. When a friend suggests a new dish on the menu, you refuse, thinking “what if I don’t like it.”",
+   "soru": "According to the book, what is this behavior called?",
+   "secenekler": [
+    "The sunk-cost fallacy",
+    "Denominator neglect",
+    "The disposition effect",
+    "Regret avoidance"
+   ],
+   "aciklama": "The book’s “Speaking of” line: “We discovered an excellent dish at that restaurant and we never try anything else, to avoid regret.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, apart from the very poor, what is often the main motivation for seeking money?",
+   "secenekler": [
+    "Basic needs and survival",
+    "Points on a scale of self-regard and achievement",
+    "Tax advantages and preserving wealth",
+    "The wish for protection against risk and security"
+   ],
+   "aciklama": "For the billionaire and for the experimental participant alike, money is a proxy for points on a scale of self-regard and achievement."
+  },
+  {
+   "soru": "In the book, putting money into a savings account while carrying credit card debt at the same time is an example of what?",
+   "secenekler": [
+    "A kind of sunk-cost fallacy",
+    "A kind of disposition effect",
+    "Paying for self-control",
+    "A consequence of using broad framing"
+   ],
+   "aciklama": "We use mental accounts for self-control and sometimes pay a price for it."
+  },
+  {
+   "soru": "From the standpoint of mental accounting, what does it show that golfers are more successful when avoiding a bogey?",
+   "secenekler": [
+    "That they keep a separate account for each hole",
+    "That they focus only on their total tournament score",
+    "That they deliberately seek more risk in the domain of gains",
+    "That they stick to the default option"
+   ],
+   "aciklama": "The best golfers keep a separate account for each hole, not just one for their overall success."
+  },
+  {
+   "soru": "In the blizzard example, which fan is more likely to set out for the game?",
+   "secenekler": [
+    "The one who got the ticket free",
+    "The one who lives closer to the game",
+    "The one who paid for the ticket",
+    "Both equally"
+   ],
+   "aciklama": "For the one who paid, missing the game closes the mental account more negatively."
+  },
+  {
+   "soru": "What does the disposition effect describe?",
+   "secenekler": [
+    "A strong preference for selling losers",
+    "A strong preference for selling winners",
+    "A tendency never to sell stocks",
+    "Selling all stocks at year end"
+   ],
+   "aciklama": "Finance research has documented a massive preference for selling winners."
+  },
+  {
+   "soru": "In the example, what was the situation of Blueberry Tiles and Tiffany Motors?",
+   "secenekler": [
+    "Blueberry +$5,000, Tiffany −$5,000",
+    "Blueberry −$5,000, Tiffany +$5,000",
+    "Both up by the same amount, +$5,000",
+    "Blueberry +$3,400, Tiffany −$3,400"
+   ],
+   "aciklama": "Blueberry Tiles was the winner (+$5,000), and Tiffany Motors, an equal investment, was the loser (−$5,000)."
+  },
+  {
+   "soru": "According to the book, in which month do American investors sell the most losing stocks?",
+   "secenekler": [
+    "January",
+    "April",
+    "June",
+    "December"
+   ],
+   "aciklama": "They sell more losers in December, when taxes are on their mind; in the other 11 months mental accounting prevails."
+  },
+  {
+   "soru": "What is the expected after-tax extra return over the next year of selling Tiffany rather than Blueberry?",
+   "secenekler": [
+    "1.25%",
+    "3.4%",
+    "5.05%",
+    "12.5%"
+   ],
+   "aciklama": "Combining the tax effect and momentum, the net extra return is 3.4%."
+  },
+  {
+   "soru": "According to the book, what was Amos’s mistake in his conversation with the financial adviser?",
+   "secenekler": [
+    "Dismissing the purchase price as entirely irrelevant",
+    "Never giving the adviser a full list of his portfolio",
+    "Recommending selling the winning stocks immediately",
+    "Greatly exaggerating the effect of the tax advantage"
+   ],
+   "aciklama": "The purchase price matters even for Econs (e.g., for taxes); the mistake is making the state of the mental account the decision criterion."
+  },
+  {
+   "soru": "Which cell of the fourfold pattern does the $50 million project example belong to?",
+   "secenekler": [
+    "Top left: between a sure gain and a favorable gamble",
+    "Bottom left: a low-probability large gain",
+    "Bottom right: a low-probability large loss",
+    "Top right: a sure loss vs. an unfavorable gamble"
+   ],
+   "aciklama": "The choice is between a sure loss and an unfavorable gamble, and the gamble is often unwisely preferred."
+  },
+  {
+   "soru": "When boards replace a CEO stuck on sunk costs, what are they counting on?",
+   "secenekler": [
+    "That the new CEO will certainly be more competent",
+    "That the new CEO does not carry the old mental accounts",
+    "That the new CEO likes risk more",
+    "That the new CEO has already promised to finish the project"
+   ],
+   "aciklama": "The board may not believe the new CEO is more competent; but it knows that, not carrying the same mental accounts, she can ignore the sunk costs."
+  },
+  {
+   "soru": "What evidence does the book give that the sunk-cost fallacy can be overcome?",
+   "secenekler": [
+    "Older people generally walk away from failing projects more easily",
+    "Graduate students in economics and business walk away more easily",
+    "Scientists often abandon hopeless projects early",
+    "Women executives are measurably less prone to this fallacy"
+   ],
+   "aciklama": "The fallacy is taught as a mistake in these courses, and these students are more willing to walk away from a failing project."
+  },
+  {
+   "soru": "According to the book, when is the most intense regret experienced?",
+   "secenekler": [
+    "When the amount of money lost is largest",
+    "When others criticize you most harshly in public",
+    "When you can most easily imagine having acted differently",
+    "When the outcome stays uncertain for the longest time"
+   ],
+   "aciklama": "Regret is a counterfactual emotion; the more easily the alternative is imagined, the more intense it is."
+  },
+  {
+   "soru": "After a plane crash, what do stories of passengers who “should not” have been on the plane have in common?",
+   "secenekler": [
+    "They involve unusual events",
+    "They are all about business trips",
+    "The passengers were afraid of flying",
+    "The crash was predictable"
+   ],
+   "aciklama": "Unusual events are easier than normal ones to undo in imagination."
+  },
+  {
+   "soru": "In the hitchhiker scenario, how were the regret and criticism answers distributed?",
+   "secenekler": [
+    "Regret: Smith 88%; criticism: Brown 77%",
+    "Regret: Brown 88%; criticism: Smith 77%",
+    "Regret: Brown 77%; criticism: Smith 88%",
+    "Regret: Brown 50.5%; criticism: Smith 50.5%"
+   ],
+   "aciklama": "Regret: Brown 88% / Smith 12%. Criticism: Brown 23% / Smith 77%."
+  },
+  {
+   "soru": "What is the basic difference between regret and blame?",
+   "secenekler": [
+    "Regret arises only with losses, blame only with gains",
+    "Blame is an internal judgment, regret an entirely external one",
+    "Regret is measured against one’s own habit, blame against the general norm",
+    "Both are measured against the same norm; they differ only in intensity"
+   ],
+   "aciklama": "Picking up a hitchhiker is abnormal for Brown (regret); an observer compares both with the norm of reasonable behavior and blames Smith."
+  },
+  {
+   "soru": "In the Paul–George example, what percentage of respondents said George would feel more regret?",
+   "secenekler": [
+    "8%",
+    "50%",
+    "77.5%",
+    "92%"
+   ],
+   "aciklama": "92% said George (who acted), 8% Paul (who did not act)."
+  },
+  {
+   "soru": "According to Kahneman, what is the real distinction in regret?",
+   "secenekler": [
+    "The distinction between gain and loss",
+    "The default option versus an action that deviates from it",
+    "The distinction between short term and long term",
+    "The distinction between individual and organizational decisions"
+   ],
+   "aciklama": "The distinction is not doing versus not doing, but deviating from the default: failing to greet a colleague is also a deviation."
+  },
+  {
+   "soru": "What does the blackjack experiment show?",
+   "secenekler": [
+    "Saying “hit” produces more regret under all conditions and outcomes",
+    "Saying “stand” produces more regret under all conditions and outcomes",
+    "The form of the question does not affect regret at all; only the outcome matters",
+    "Whatever the question, “yes” hurts more after a bad outcome"
+   ],
+   "aciklama": "The question suggests the default “I don’t have a strong wish to do it”; it is the departure from the default that produces regret."
+  },
+  {
+   "soru": "What do consumers do when reminded that their choices may lead to regret?",
+   "secenekler": [
+    "They prefer brand names over generics more",
+    "They prefer generics over brand names more",
+    "They give up buying anything so as not to regret it",
+    "They turn to the cheapest option on the shelf and to discounts"
+   ],
+   "aciklama": "The asymmetry of regret favors conventional choices: brand names are preferred over generics."
+  },
+  {
+   "soru": "In Thaler’s disease example, what is the typical ratio between the fee demanded to volunteer and the amount paid for the vaccine?",
+   "secenekler": [
+    "About 2:1",
+    "About 10:1",
+    "About 50:1",
+    "About 1,000:1"
+   ],
+   "aciklama": "Thaler reported informally that the typical ratio is about 50:1."
+  },
+  {
+   "soru": "In the insecticide survey, the risk per 10,000 bottles rose from what to what?",
+   "secenekler": [
+    "From 1 to 2",
+    "From 15 to 16",
+    "From 10 to 15",
+    "From 16 to 20.5"
+   ],
+   "aciklama": "The risk rose from 15 to 16 per 10,000 bottles; more than two-thirds of the parents said they would not buy at any price."
+  },
+  {
+   "soru": "Why does Kahneman find the parents’ taboo-tradeoff attitude problematic?",
+   "secenekler": [
+    "Because child safety is actually an unimportant, secondary matter",
+    "Because insecticides are actually completely harmless products",
+    "Because the safety budget is limited and resources could go to other risks",
+    "Because cheaper products are always safer than expensive ones"
+   ],
+   "aciklama": "The money saved could be used for a safer car seat or socket covers; the resistance may come from a selfish fear of regret."
+  },
+  {
+   "soru": "According to Cass Sunstein’s list, which of these innovations would not have passed a strict precautionary principle?",
+   "secenekler": [
+    "The internet",
+    "X-rays",
+    "Nuclear power plants",
+    "Smartphones"
+   ],
+   "aciklama": "The list includes airplanes, air conditioning, antibiotics, automobiles, chlorine, the measles vaccine, open-heart surgery, radio, refrigeration, smallpox vaccine and X-rays."
+  },
+  {
+   "soru": "According to Daniel Gilbert and his colleagues, why do people anticipate more regret than they will experience?",
+   "secenekler": [
+    "Because they underestimate the efficacy of their psychological defenses",
+    "Because they have never really experienced regret before",
+    "Because they systematically weight losses less than gains",
+    "Because they dislike default options and always want to deviate"
+   ],
+   "aciklama": "We underestimate the strength of the “psychological immune system”; the recommendation is not to put too much weight on regret."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Money = score",
+   "arka": "Except for the very poor, money is often points of self-regard and achievement; rewards and punishments are in our heads."
+  },
+  {
+   "on": "Three consequences of keeping score",
+   "arka": "Not cutting losses when it would mean admitting failure, a bias against actions that could bring regret, and a sharp distinction between not doing and doing."
+  },
+  {
+   "on": "Mental accounts",
+   "arka": "Spending money, general savings, earmarked savings; tools of self-control (a budget, an espresso limit). A narrow frame for a finite mind."
+  },
+  {
+   "on": "Paying for self-control",
+   "arka": "Putting money into a savings account while carrying credit card debt at the same time."
+  },
+  {
+   "on": "Golfers and accounts",
+   "arka": "They putt better when avoiding a bogey than when going for a birdie; they keep a separate account for each hole."
+  },
+  {
+   "on": "The blizzard and the ticket",
+   "arka": "A game 40 miles away; the fan who paid is more likely to brave the storm. The System 2 question: “Would I go if it had been free?”"
+  },
+  {
+   "on": "Sunk cost",
+   "arka": "A cost spent in the past that cannot be recovered; it should be ignored in a rational decision."
+  },
+  {
+   "on": "Disposition effect",
+   "arka": "The tendency to sell winners and keep losers; a narrow frame that opens a separate account for each share."
+  },
+  {
+   "on": "Blueberry Tiles / Tiffany Motors",
+   "arka": "Selling for a daughter’s wedding: Blueberry +$5,000, Tiffany −$5,000. The right choice: sell Tiffany (an after-tax extra return of 3.4%)."
+  },
+  {
+   "on": "The December effect",
+   "arka": "US investors sell losers mostly in December for the tax advantage; in the other 11 months mental accounting prevails."
+  },
+  {
+   "on": "Sunk-cost fallacy",
+   "arka": "Investing additional resources in a losing account when better options exist; e.g., another $60 million in a project that has already cost $50 million."
+  },
+  {
+   "on": "Agency problem",
+   "arka": "The personal interest (record) of the executive who owns the project diverges from the company’s interest; boards replace the CEO."
+  },
+  {
+   "on": "The description of regret (the Dutch psychologists)",
+   "arka": "The feeling that one should have known better, a sinking feeling, kicking oneself, wanting to correct the mistake and get a second chance."
+  },
+  {
+   "on": "Counterfactual emotion",
+   "arka": "An emotion triggered by how easily alternatives to reality can be imagined; regret and poignancy are among them."
+  },
+  {
+   "on": "Brown and Smith",
+   "arka": "Regret: Brown 88% / Smith 12%. Criticism: Brown 23% / Smith 77%."
+  },
+  {
+   "on": "Paul and George",
+   "arka": "The same objective situation ($1,200 behind); regret: Paul 8%, George 92%. An outcome produced by action hurts more."
+  },
+  {
+   "on": "Default option",
+   "arka": "The source of regret is deviating from the default: for a stock the default is not selling, for a colleague it is greeting."
+  },
+  {
+   "on": "The blackjack experiment",
+   "arka": "“Do you wish to hit?” or “Do you wish to stand?” — whichever is asked, “yes” produces more regret after a bad outcome."
+  },
+  {
+   "on": "Consequences of the asymmetry of regret",
+   "arka": "A drift toward brand-name products, fund managers’ year-end clean-ups, physicians choosing the standard treatment."
+  },
+  {
+   "on": "Vaccine and volunteering (1/1,000)",
+   "arka": "The fee demanded to sell the risk is about 50 times what one would pay to escape it (Thaler)."
+  },
+  {
+   "on": "Taboo tradeoff",
+   "arka": "Insecticide risk 15 → 16 per 10,000: more than two-thirds of parents would not buy at any price."
+  },
+  {
+   "on": "The safety budget",
+   "arka": "The “keeping-my-child-safe” account is limited; the savings could go to a safer car seat or socket covers."
+  },
+  {
+   "on": "Precautionary principle",
+   "arka": "It prohibits any action that might cause harm and puts the burden of proof on the actor; according to Sunstein it is costly, and its strict form is paralyzing."
+  },
+  {
+   "on": "Kahneman’s hindsight policy",
+   "arka": "In long-term decisions be either very thorough or completely casual; thinking halfway produces the regret of “I almost made a better choice.”"
+  },
+  {
+   "on": "Psychological immune system (Gilbert)",
+   "arka": "Because people underestimate their psychological defenses, they exaggerate future regret."
+  },
+  {
+   "on": "Speaking of: cash and credit",
+   "arka": "“He has separate mental accounts for cash and credit purchases. I constantly remind him that money is money.”"
+  },
+  {
+   "on": "Speaking of: the stock",
+   "arka": "“We are hanging on to that stock just to avoid closing our mental account at a loss. It’s the disposition effect.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

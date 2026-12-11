@@ -1,0 +1,533 @@
+{
+ "id": "dk02",
+ "kitap": "kahneman",
+ "bolum": "Part 1 — Two Systems",
+ "baslik": "The Characters of the Story: System 1 and System 2",
+ "alt": "The angry face and 17 × 24, the invisible gorilla, conflict, Müller-Lyer and useful fictions",
+ "ozet": "Kahneman describes the mind as a psychodrama with two characters: the fast, automatic and effortless System 1 and the slow, attentive and effortful System 2. In this module you learn sample activities of the two systems, the limited budget of attention, the invisible gorilla experiment, conflict between the systems, visual and cognitive illusions, and why these “fictitious characters” are useful.",
+ "dersler": [
+  {
+   "baslik": "The angry woman's face: an example of fast thinking",
+   "metin": "The chapter opens with a photograph: the face of a young woman. As soon as you see that her hair is dark, you also know, with the same speed and certainty, that she is angry. What you see extends into the future as well: you sense that she is about to say some very unkind words, probably in a loud and strident voice. This intuition comes automatically and effortlessly. You did not intend to assess her mood or to anticipate what she might do; your reaction did not feel like something you did, but like something that happened to you. According to Kahneman, this is an instance of fast thinking, in which vision and intuitive thinking merge seamlessly.",
+   "noktalar": [
+    "Seeing and intuitive thinking merge seamlessly",
+    "You know she is angry as quickly as you see her hair color",
+    "The intuition extends into the future: a premonition of what will happen",
+    "It happens without intention; it is something that happens to you, not something you do"
+   ]
+  },
+  {
+   "baslik": "17 × 24: an example of slow thinking",
+   "metin": "Next comes a multiplication problem: 17 × 24. You know immediately that it is a multiplication problem and that you could solve it with paper and pencil; you also have a vague intuitive sense of the range of the answer. You quickly see that 12,609 or 123 is implausible, but without some effort you cannot be sure the answer is not 568. A precise answer does not come to mind on its own, and whether to undertake the computation is your choice. As you compute, you retrieve from memory the multiplication program you learned at school and carry it out step by step. Keeping track of where you are, where you are going and the intermediate result all at once feels like a burden. The process is deliberate, effortful and orderly: a prototype of slow thinking. The body is involved too: your muscles tense, your blood pressure and heart rate rise, and your pupils dilate. When you find the answer (408), or when you give up, your pupils return to their normal size at once.",
+   "noktalar": [
+    "You sense the range of the answer but do not know the exact result",
+    "Undertaking the computation is a voluntary choice",
+    "Step by step, effortful and orderly: a prototype of slow thinking",
+    "Bodily signs: muscle tension, rising heart rate and blood pressure, dilated pupils",
+    "17 × 24 = 408"
+   ]
+  },
+  {
+   "baslik": "Defining the two systems, and the psychodrama",
+   "metin": "Kahneman adopts terms originally proposed by the psychologists Keith Stanovich and Richard West: System 1 and System 2. System 1 operates automatically and quickly, with little or no effort and no sense of voluntary control. System 2 allocates attention to the effortful mental activities that demand it, including complex computations; its operations are often associated with the subjective experience of agency, choice and concentration. When we think of ourselves, we identify with System 2, the conscious, reasoning self that has beliefs, makes choices and decides what to think about. Yet the hero of the book is System 1: it effortlessly generates impressions and feelings that are the main sources of the explicit beliefs and deliberate choices of System 2. System 1 can produce surprisingly complex patterns of ideas, but only the slower System 2 can construct thoughts in an orderly series of steps. You can read the book as a psychodrama with two characters.",
+   "noktalar": [
+    "The terms come from Stanovich and West",
+    "System 1: automatic, fast, effortless, no sense of voluntary control",
+    "System 2: allocates attention to effortful activities; agency, choice, concentration",
+    "We identify with System 2, but the hero is System 1",
+    "Only System 2 can construct a step-by-step chain of thought"
+   ]
+  },
+  {
+   "baslik": "The automatic activities of System 1",
+   "metin": "Kahneman lists activities attributed to System 1, roughly in order of complexity: detecting that one object is more distant than another; orienting to the source of a sudden sound; completing the phrase “bread and…”; making a “disgust face” when shown a horrible picture; detecting hostility in a voice; answering 2 + 2; reading words on large billboards; driving a car on an empty road; finding a strong move in chess (if you are a chess master); understanding simple sentences; recognizing that a “meek and tidy soul with a passion for detail” resembles an occupational stereotype. Some of these are innate skills that we share with other animals: we are born prepared to perceive the world around us, recognize objects, orient attention, avoid losses and fear spiders. Others become fast and automatic through prolonged practice: learned associations between ideas (the capital of France?), reading, and understanding the nuances of social situations. Some skills, such as finding strong chess moves, are found only in specialized experts. Some operations are completely involuntary: you cannot refrain from understanding simple sentences in your own language, from orienting to a loud sound, or from knowing that 2 + 2 = 4. Others, such as chewing, are susceptible to voluntary control but normally run on automatic pilot. The control of attention is shared by the two systems: a loud sound triggers the involuntary orienting of System 1, which immediately mobilizes the voluntary attention of System 2. At a crowded party you may resist turning toward the source of an offensive comment, but your attention will go there for a while; the way to move attention away from an unwanted target is to focus intently on another target.",
+   "noktalar": [
+    "Examples: perceiving distance, orienting to a sound, “bread and…”, 2 + 2, driving on an empty road",
+    "Some skills are innate: fearing spiders, avoiding losses",
+    "Some become automatic through long practice: reading, social nuances, chess mastery",
+    "Some operations are completely involuntary (understanding a simple sentence)",
+    "The control of attention is shared by the two systems"
+   ]
+  },
+  {
+   "baslik": "The activities of System 2, and programming the mind",
+   "metin": "The highly diverse operations of System 2 have one feature in common: they require attention and are disrupted when attention is drawn away. Examples from the book: bracing for the starter gun in a race; focusing attention on the clowns in the circus; focusing on the voice of a particular person in a crowded and noisy room; looking for a woman with white hair; searching memory to identify a surprising sound; maintaining a faster walking speed than is natural for you; monitoring the appropriateness of your behavior in a social situation; counting the occurrences of the letter “a” on a page; telling someone your phone number; parking in a narrow space (for most people except garage attendants); comparing two washing machines for overall value; filling out a tax form; checking the validity of a complex logical argument. In all of these you must pay attention, and you perform less well, or not at all, if you are not ready or if your attention is directed inappropriately. System 2 has some ability to change the way System 1 works by programming the normally automatic functions of attention and memory. While waiting for a relative at a busy train station, you can set yourself to look for a white-haired woman or a bearded man, and so increase the likelihood of spotting the relative from a distance. You can set your memory to search for capital cities that start with N or for French existentialist novels. And when you rent a car at London's Heathrow Airport, the attendant will probably remind you that “we drive on the left side of the road over here.” In all these cases you are asked to do something that does not come naturally, and the consistent maintenance of a set requires continuous exertion of at least some effort.",
+   "noktalar": [
+    "Common feature: they require attention and are disrupted when attention is drawn away",
+    "Examples: focusing on one voice in noise, parking in a narrow space, a tax form, checking logic",
+    "System 2 can program attention and memory (looking for a white-haired woman at the station)",
+    "Maintaining an unnatural set requires continuous effort (driving on the left at Heathrow)"
+   ]
+  },
+  {
+   "baslik": "A limited budget of attention: “pay attention”",
+   "metin": "The phrase “pay attention” is apt: you dispose of a limited budget of attention that you can allocate to activities, and if you try to go beyond your budget, you will fail. It is the mark of effortful activities that they interfere with each other, which is why it is difficult or impossible to carry out several at once. You could not compute 17 × 24 while making a left turn into dense traffic, and you certainly should not try. You can do several things at once, but only if they are easy and undemanding: you are probably safe carrying on a conversation with a passenger while driving on an empty highway, and many parents have discovered, perhaps with some guilt, that they can read a story to a child while thinking of something else. Our social behavior takes this limit into account as well: when the driver is overtaking a truck on a narrow road, adult passengers quite sensibly stop talking. They know that distracting the driver is not a good idea, and they suspect that he is temporarily “deaf” and will not hear what they say.",
+   "noktalar": [
+    "Attention is a limited budget; exceed it and you fail",
+    "Effortful activities interfere with each other",
+    "Only easy tasks can be done at the same time",
+    "Passengers falling silent during an overtaking maneuver: the limit is known socially"
+   ]
+  },
+  {
+   "baslik": "The invisible gorilla experiment (The Invisible Gorilla)",
+   "metin": "Intense focus on a task can make people effectively blind, even to stimuli that normally attract attention. The most dramatic demonstration was described by Christopher Chabris and Daniel Simons in their book The Invisible Gorilla. In a short film, two teams pass basketballs, one team wearing white shirts and the other wearing black. Viewers are asked to count the number of passes made by the white team, ignoring the black players; the task is difficult and completely absorbing. Halfway through the video a woman wearing a gorilla suit appears, crosses the court, thumps her chest and moves on; the gorilla is in view for 9 seconds. Of the many thousands of people who have seen the video, about half do not notice anything unusual. It is the counting task, and especially the instruction to ignore one of the teams, that causes the blindness; no one who watches the video without that task misses the gorilla. Seeing and orienting are automatic functions of System 1, but they depend on the allocation of some attention to the relevant stimulus. According to the authors, the most remarkable observation is that people find the results very surprising: viewers who fail to see the gorilla are initially sure that it was not there. The experiment shows two facts: we can be blind to the obvious, and we are also blind to our blindness.",
+   "noktalar": [
+    "The task: count the white team's passes and ignore the black team",
+    "The gorilla is visible for 9 seconds; about half of viewers do not notice it",
+    "The blindness is caused by the counting task and the instruction to ignore one team",
+    "Seeing is automatic, but it requires some allocation of attention",
+    "We can be blind to the obvious, and we are blind to our blindness"
+   ]
+  },
+  {
+   "baslik": "Plot synopsis: the division of labor between the two systems",
+   "metin": "Both systems are active whenever we are awake. System 1 runs automatically; System 2 is normally in a comfortable low-effort mode in which only a fraction of its capacity is engaged. System 1 continuously generates suggestions for System 2: impressions, intuitions, intentions and feelings. If endorsed by System 2, impressions and intuitions turn into beliefs, and impulses turn into voluntary actions. When all goes smoothly, which is most of the time, System 2 adopts the suggestions with little or no modification. When System 1 runs into difficulty, it calls on System 2 for more detailed processing: when a question arises for which System 1 has no answer (such as 17 × 24), or when an event is detected that violates System 1's model of the world (a lamp that jumps, a cat that barks, a gorilla crossing a basketball court). Surprise activates attention: you stare, and you search your memory for a story that makes sense of the event. System 2 is also in charge of continuously monitoring your own behavior: it keeps you polite when you are angry and alert when you are driving at night, and it increases its effort when it detects an error about to be made. This division of labor is highly efficient; it minimizes effort and optimizes performance. System 1 is generally very good at what it does: its models of familiar situations and its short-term predictions are accurate, and its initial reactions are swift and generally appropriate. But it has biases: it sometimes answers easier questions than the one it was asked, and it has little understanding of logic and statistics. It has one further limitation: it cannot be turned off. If you are shown a word in a language you know, you will read it, unless your attention is totally focused elsewhere.",
+   "noktalar": [
+    "System 1 generates suggestions: impressions, intuitions, intentions, feelings",
+    "If System 2 endorses them, impressions become beliefs and impulses become actions",
+    "What calls System 2 in: an unanswered question, a surprise, a possible error",
+    "System 2 monitors your behavior and usually has the last word",
+    "System 1's weaknesses: biases, poor grasp of logic and statistics, cannot be turned off"
+   ]
+  },
+  {
+   "baslik": "Conflict: intention versus automatic response",
+   "metin": "Figure 2 in the book is a variant of a classic experiment: there are two columns of words. You are asked first to say whether each word is printed in lowercase or uppercase, and then to say whether each word is printed to the left or to the right of center. In the case task, the left column (the words LEFT/right) is easy and the right column (the words upper/lower) slows you down and may make you stammer. In the position task it is the reverse: the left column is difficult and the right column easy. These tasks engage System 2, because saying “upper/lower” or “right/left” while looking at a column of words is not something you routinely do. You program your memory for the task, and the relevant words are “on the tip of your tongue.” But the other column contains exactly the words you are set for, and you cannot ignore them. You mostly answer correctly, but suppressing the competing response is a strain and slows you down: you experience a conflict between a task you intend to carry out and an automatic response that interferes with it. Such conflict is common in life: trying not to stare at the oddly dressed couple at the next table in a restaurant, forcing your attention onto a boring book, doing the opposite of your natural response when your car skids on ice (“Steer into the skid, and whatever you do, do not touch the brakes!”), not telling someone to go to hell. One of the tasks of System 2 is to overcome the impulses of System 1; in other words, System 2 is in charge of self-control.",
+   "noktalar": [
+    "Figure 2: you slow down when the meaning of the word clashes with the required answer",
+    "Memory is programmed for the task; the relevant words are on the tip of your tongue",
+    "Suppressing a competing automatic response creates strain",
+    "Everyday examples: not staring at an odd couple, not braking on ice, not insulting someone",
+    "Self-control is the job of System 2"
+   ]
+  },
+  {
+   "baslik": "Illusions: Müller-Lyer and the distinction between impression and belief",
+   "metin": "Figure 3 shows two horizontal lines with fins appended, pointing in different directions. The bottom line is obviously longer than the one above it; that is what we all see, and we naturally believe what we see. But this is the famous Müller-Lyer illusion: if you measure the lines with a ruler, you will find that the horizontal lines are in fact identical in length. Once you have measured them, System 2, the conscious being you call “I,” has a new belief: the lines are equally long. If asked, you will say that you know it. But you still see the bottom line as longer. You have chosen to believe the measurement, but you cannot prevent System 1 from doing its thing; you cannot decide to see the lines as equal. The only thing you can do to resist the illusion is to learn to mistrust your impressions of the length of lines when fins are attached to them. To do that, you must recognize the pattern and recall what you know about it. If you can do this, you will never again be fooled; but you will still see one line as longer than the other.",
+   "noktalar": [
+    "Müller-Lyer: equal lines look different because of the fins",
+    "Impression (System 1) and belief (System 2) can come apart",
+    "Knowing the measurement does not change perception",
+    "The only remedy: recognize the pattern and learn to mistrust the impression"
+   ]
+  },
+  {
+   "baslik": "Cognitive illusions: “Do not even think of taking on this patient!”",
+   "metin": "Not all illusions are visual; there are illusions of thought, which we call cognitive illusions. Kahneman recounts a warning from a psychotherapy course he attended as a graduate student. The teacher told the class that they would sometimes meet a patient who recounts a long list of errors in his earlier treatment. He has gone to several clinicians and every one of them let him down. He explains clearly how each therapist misread him, yet he has sensed right away that you are not like them. You feel the same way, believe you understand him and that you can help him. Then the teacher raised his voice: “Do not even think of taking on this patient! Throw him out of the office! He is most likely a psychopath and you will not be able to help him.” Many years later Kahneman learned that the teacher had been warning against psychopathic charm, and a leading authority on psychopathy confirmed that the advice was sound. The analogy to the Müller-Lyer illusion is close: the sympathy you feel arises from System 1 and cannot be controlled. What was being taught was not to distrust feelings in general, but to recognize that a strong attraction to a patient with a repeated history of failed treatment is a danger sign, like the fins on the lines. Can cognitive illusions be overcome? The message is not encouraging: because System 1 cannot be turned off, errors of intuitive thought are difficult to prevent, and System 2 may have no clue to the error; even when cues are available, errors can be prevented only by enhanced monitoring and effortful activity. Constantly questioning our own thinking would be impossibly tedious and impractical, and System 2 is much too slow to substitute for System 1 in routine decisions. The best we can do is a compromise: learn to recognize situations in which mistakes are likely and try harder to avoid significant mistakes when the stakes are high.",
+   "noktalar": [
+    "Cognitive illusion = an illusion of thought",
+    "A repeated history of failed treatment + the “you are different” charm = a danger sign",
+    "The feeling cannot be controlled; what you learn is to recognize the sign and not act on it",
+    "Constant vigilance is impossible and exhausting",
+    "Compromise: recognize situations where errors are likely and try harder when stakes are high",
+    "It is easier to see someone else's mistakes than your own"
+   ]
+  },
+  {
+   "baslik": "Useful fictions: why “System 1” and “System 2”?",
+   "metin": "Kahneman says he will write sentences in which the systems are the subjects, such as “System 2 calculates products.” To his colleagues this is a sin, because it seems to explain a person's thoughts by the thoughts of little people inside the person's head; grammatically it resembles the sentence “The butler steals the petty cash.” But whereas the butler's action really does explain the disappearance of the cash, the System 2 sentence does not explain how multiplication is done. The author's answer: the sentence is meant as description, not explanation; it is shorthand for saying that mental arithmetic is a voluntary activity that requires effort, should not be performed while making a left turn, and is associated with dilated pupils and an accelerated heart rate. Similarly, saying that routine highway driving is left to System 1 means that steering around a bend is automatic and that an experienced driver can hold a conversation on an empty highway. “System 2 prevented James from reacting foolishly to the insult” means that he would have been more aggressive if his capacity for effortful control had been disrupted (for example, if he had been drunk). The systems are fictitious characters: they are not systems in the standard sense of entities with interacting parts, and there is no one part of the brain that either system would call home. So why use them? Because a sentence is understood more easily if it describes what an agent does than if it describes what something is; the mind, especially System 1, appears to have a special aptitude for constructing and interpreting stories about active agents who have personalities and habits. You quickly formed a bad opinion of the thieving butler, and you will remember it for a while. Why not “automatic system” and “effortful system”? Because those take longer to say and take more space in working memory, and anything that occupies working memory reduces your ability to think. Think of “System 1” and “System 2” as nicknames, like Bob and Joe.",
+   "noktalar": [
+    "System sentences are shorthand for description, not explanation",
+    "The systems are fictitious; no single part of the brain belongs to them",
+    "The mind understands and remembers stories about active agents more easily (the butler example)",
+    "Short names take up less space in working memory",
+    "Think of System 1 and System 2 as nicknames, like Bob and Joe"
+   ]
+  }
+ ],
+ "puf": [
+  "In a moment of decision, ask “Is this an impression, or a belief I have checked?” As with Müller-Lyer, the two can differ.",
+  "Do not do two effortful things at once in heavy traffic, during an important phone call or in a complex calculation; your attention budget is limited.",
+  "Falling silent while the driver makes a difficult maneuver is not mere politeness but attention economics; do not split the attention of someone doing hard work either.",
+  "Remember that when you are intensely focused you can miss the “gorillas”; ask for a second pair of eyes on critical tasks.",
+  "If you need to find someone in a crowd, set yourself for one of their distinctive features (hair color, clothing); System 2 can program attention.",
+  "When getting used to a new rule (e.g., driving on the left, a new software shortcut), accept that the first days will take extra effort, and reduce distractions.",
+  "If a strong feeling of attraction such as “They saw right away that I'm different” comes together with a repeated history of failure, treat it as a warning sign.",
+  "Do not try to question every thought; that is impossible and exhausting. Pick the situations where the stakes are high and errors are likely.",
+  "When you are angry, wait before sending an email: give System 2's monitoring function, which keeps you polite, time to work.",
+  "Accept that you have blind spots: the people who did not see the gorilla were sure it was not there.",
+  "Use the language of the two systems as a shared shorthand in your team: saying “That's a System 1 reaction, let's look at it slowly” softens a discussion."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A friend of yours is trying to negotiate a complex contract on the phone while driving fast on the highway.",
+   "soru": "Based on the chapter's idea of an attention budget, which assessment is most accurate?",
+   "secenekler": [
+    "For an experienced driver, driving is automatic, so there is no risk",
+    "Negotiating is effortful work; when traffic gets harder, both can suffer",
+    "Talking on the phone is no problem because it only occupies System 1",
+    "During the negotiation, System 2 automatically supervises the driving better"
+   ],
+   "aciklama": "Driving on an empty road can be left to System 1, but effortful activities interfere with each other. When traffic becomes difficult, driving also demands attention and the budget is exceeded; the book's example is that you should not try to compute 17 × 24 while making a left turn into dense traffic."
+  },
+  {
+   "durum": "A security guard searching camera footage for a particular red bag fails to notice a fight happening in the same footage. Later, the manager watching the recording is astonished: “How did you miss that?”",
+   "soru": "How does the invisible gorilla experiment explain this?",
+   "secenekler": [
+    "The guard ignored the fight out of laziness",
+    "The fight cannot be seen because it is not conspicuous enough",
+    "An intense search task can consume attention and blind you to the obvious",
+    "Because seeing is automatic, the guard must actually have seen the fight"
+   ],
+   "aciklama": "The blindness of those who missed the gorilla was caused by the counting task. Seeing is automatic but requires some allocation of attention to the stimulus; a person entirely focused on a task can miss the obvious."
+  },
+  {
+   "durum": "In a sales meeting, a very rude remark is made to an account representative. She feels an urge to reply harshly but pulls the conversation together in a calm voice.",
+   "soru": "According to the chapter, what keeps the representative polite?",
+   "secenekler": [
+    "System 2 monitoring her behavior and suppressing the impulse",
+    "System 1 automatically switching off the feeling of anger at that moment",
+    "Selective attention that keeps her from hearing the rude remark",
+    "Anger only appearing in noisy environments"
+   ],
+   "aciklama": "System 2 continuously monitors your own behavior; it is what keeps you polite when you are angry. Everyone has had the experience of not telling someone to go to hell: self-control is the job of System 2."
+  },
+  {
+   "durum": "An investment adviser meets a client who has worked with four different advisers in the past and was dissatisfied with all of them. The client says, “You're different from the others, you understood me right away,” and the adviser does indeed feel a strong closeness.",
+   "soru": "Which lesson from the warning of Kahneman's psychotherapy teacher can be applied here?",
+   "secenekler": [
+    "The closeness felt is strong evidence that the client is honest",
+    "Feelings toward all clients should, in general, be viewed with suspicion",
+    "All the previous advisers were most likely incompetent",
+    "A strong attraction that comes with a repeated history of failure is a warning"
+   ],
+   "aciklama": "The lesson is not to distrust feelings in general, but to recognize a specific pattern (a repeated history of failure + strong attraction) as a danger sign, like the fins on the lines."
+  },
+  {
+   "durum": "A design team is torn between two logo options. One team member measures them and shows that the two icons are the same width, but the team still sees one as wider.",
+   "soru": "According to the Müller-Lyer lesson, what is the most reasonable thing for the team to do?",
+   "secenekler": [
+    "Ignore the measurement and trust perception; after all, users will see it that way too",
+    "Look at the icons longer in order to change the perception",
+    "Know that the perception will not change, and trust the measurement where a measurement is needed",
+    "Remeasure the icons several times and wait for the perception to correct itself"
+   ],
+   "aciklama": "Knowing the measurement does not change System 1's perception. What you can do is recognize the misleading pattern and not trust the impression. (User perception may matter separately from a design standpoint, but a question of measurement is not settled by perception.)"
+  },
+  {
+   "durum": "A team leader says that while reviewing a complex budget file, she lost track of her calculations because a teammate kept asking questions, and she had to start over.",
+   "soru": "Which idea from the chapter does this best illustrate?",
+   "secenekler": [
+    "That System 1 cannot be turned off",
+    "That effortful activities interfere with each other",
+    "That intuitions are usually right in most situations",
+    "That strong emotions corrupt thought"
+   ],
+   "aciklama": "Effortful activities interfere with each other; when the attention budget is exceeded, performance breaks down. That is why it is difficult to devote attention to another effortful task while doing a hard calculation."
+  },
+  {
+   "durum": "A driver without winter tires starts to skid on ice. He struggles to apply the rule he learned in training: “steer into the skid and don't brake.”",
+   "soru": "Which concept explains this difficulty?",
+   "secenekler": [
+    "Conflict between intention and automatic response",
+    "The availability heuristic kicking in",
+    "The halo effect spreading to the decision",
+    "System 2 being constantly on alert"
+   ],
+   "aciklama": "The book gives this example as the struggle to apply a learned instruction that runs against one's natural response: System 2 tries to overcome the impulse of System 1."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to the book, what is the defining characteristic of System 1?",
+   "secenekler": [
+    "It works slowly, in an orderly way, always proceeding step by step",
+    "It operates automatically and quickly, with no sense of voluntary control",
+    "It only comes into play in situations that require expertise",
+    "It directly forms beliefs and makes deliberate choices"
+   ],
+   "aciklama": "System 1 operates automatically and quickly, with little effort and no sense of voluntary control."
+  },
+  {
+   "soru": "From whom does Kahneman say he took the terms System 1 and System 2?",
+   "secenekler": [
+    "Amos Tversky and Shane Frederick",
+    "Christopher Chabris and Daniel Simons",
+    "Herbert Simon and Gary Klein",
+    "Keith Stanovich and Richard West"
+   ],
+   "aciklama": "The terms were originally proposed by the psychologists Keith Stanovich and Richard West."
+  },
+  {
+   "soru": "What happens in the body while you work on the 17 × 24 problem?",
+   "secenekler": [
+    "Heart rate slows and muscles relax",
+    "Pupils contract, and blood pressure and heart rate drop markedly",
+    "Muscles tense, heart rate rises, pupils dilate",
+    "No measurable change occurs in the body"
+   ],
+   "aciklama": "Mental effort affects the body too: muscle tension, increased heart rate and blood pressure, dilated pupils. When the work is done, the pupils return to normal."
+  },
+  {
+   "soru": "Which of the following is listed in the book among the activities of System 1?",
+   "secenekler": [
+    "Detecting hostility in a voice",
+    "Filling out a tax form",
+    "Comparing two washing machines",
+    "Counting the letter “a” on a page"
+   ],
+   "aciklama": "Detecting hostility in a voice is automatic. The other three appear in the book as examples of System 2."
+  },
+  {
+   "soru": "Which of the following is given in the book as an example of System 2?",
+   "secenekler": [
+    "Completing the phrase “bread and…”",
+    "Orienting to the source of a sudden sound",
+    "Reading the words on large roadside billboards",
+    "Maintaining a faster walking speed than is natural"
+   ],
+   "aciklama": "Maintaining a faster walking speed than is natural requires attention and effort; the others are automatic operations of System 1."
+  },
+  {
+   "soru": "Under what condition is finding a strong move in chess a System 1 activity?",
+   "secenekler": [
+    "Always, for everyone",
+    "If the person is a chess master",
+    "If the game is under time pressure",
+    "If the move has been memorized in advance"
+   ],
+   "aciklama": "The book includes it in the System 1 list with the qualification “if you are a chess master”; some skills become automatic only in experts."
+  },
+  {
+   "soru": "In the invisible gorilla experiment, what task were viewers given?",
+   "secenekler": [
+    "Counting the passes made by the team in black shirts one by one",
+    "Counting how many times the ball touched the floor",
+    "Counting the white team's passes and ignoring the black team",
+    "Estimating the number of players on the court"
+   ],
+   "aciklama": "Viewers were to count the passes of the team in white shirts and ignore the black team; this task caused the blindness."
+  },
+  {
+   "soru": "Roughly what proportion of people who watch the invisible gorilla video notice nothing unusual?",
+   "secenekler": [
+    "About one in ten",
+    "About half",
+    "Almost all",
+    "About a quarter"
+   ],
+   "aciklama": "About half of the many thousands of viewers fail to notice the gorilla, which is in view for 9 seconds."
+  },
+  {
+   "soru": "According to the author, which two facts does the gorilla experiment reveal?",
+   "secenekler": [
+    "Attention is unlimited and vision is flawless",
+    "System 1 can be turned off and System 2 never tires",
+    "Memory is unreliable and strong emotions systematically distort perception",
+    "We can be blind to the obvious, and we are blind to our blindness"
+   ],
+   "aciklama": "Those who miss the gorilla are sure it was not there: we are blind both to the obvious and to that blindness."
+  },
+  {
+   "soru": "According to the book, which of the following does NOT mobilize System 2?",
+   "secenekler": [
+    "A question System 1 cannot answer",
+    "A surprising event that violates the model of the world",
+    "Driving a familiar route on an empty road",
+    "Detecting an error that is about to be made"
+   ],
+   "aciklama": "Routine driving on an empty road is left to System 1. Unanswered questions, surprises and possible errors bring System 2 into play."
+  },
+  {
+   "soru": "In the uppercase/lowercase task in Figure 2, which column slows people down?",
+   "secenekler": [
+    "The right column, because the words say “upper/lower”",
+    "The left column, because the words are in different positions",
+    "Both columns are read at the same speed",
+    "The left column, because those words mean “left/right”"
+   ],
+   "aciklama": "When you are naming the case, the words “upper/lower” in the right column clash with the answers you are set for and slow you down."
+  },
+  {
+   "soru": "In the Müller-Lyer illusion, what happens after you measure the lines?",
+   "secenekler": [
+    "After a while the lines start to look equal",
+    "You know they are equal but still see the bottom one as longer",
+    "The illusion disappears completely for a while",
+    "Now the top line starts to look longer"
+   ],
+   "aciklama": "System 2 acquires a new belief, but System 1's perception does not change; you cannot decide to see the lines as equal."
+  },
+  {
+   "soru": "What was the main thing the psychotherapy teacher's warning taught the students?",
+   "secenekler": [
+    "Always to distrust their feelings toward every patient",
+    "To learn to suppress the sympathy they feel for a patient",
+    "To investigate the mistakes of previous therapists",
+    "To treat a strong attraction in a particular pattern as a warning"
+   ],
+   "aciklama": "Sympathy comes from System 1 and cannot be controlled; what was taught was to recognize a strong attraction to a patient with a repeated history of failed treatment as a warning sign."
+  },
+  {
+   "soru": "According to Kahneman, what is the best way to deal with cognitive illusions?",
+   "secenekler": [
+    "Questioning every thought constantly and systematically all day long",
+    "Learning to switch System 1 off completely",
+    "Recognizing error-prone situations and trying harder when stakes are high",
+    "Deliberately handing all routine decisions over to System 2"
+   ],
+   "aciklama": "Constant vigilance is impossible and exhausting, and System 2 is too slow for routine work. The best we can do is a compromise."
+  },
+  {
+   "soru": "How does the author defend the sentence “System 2 calculates products”?",
+   "secenekler": [
+    "The sentence is not an explanation but a short description of known properties",
+    "The specific region of the brain that does multiplication really is System 2",
+    "Like the butler example, the sentence fully explains the cause of the event",
+    "The sentence is exaggerated only to catch the reader's attention"
+   ],
+   "aciklama": "The sentence is shorthand for saying that mental arithmetic is a voluntary, effortful activity that should not be done while turning left and is associated with dilated pupils."
+  },
+  {
+   "soru": "Why say “System 1” instead of “automatic system”?",
+   "secenekler": [
+    "Because there is no other term in the scientific literature",
+    "Because it is short and takes up little space in working memory",
+    "Because System 1 really is the region of the brain that evolved first",
+    "Because System 1 always operates before System 2"
+   ],
+   "aciklama": "Long terms take up more space in working memory, and this reduces the ability to think. The names are nicknames, like Bob and Joe."
+  },
+  {
+   "soru": "According to the book, which of the following is an innate skill we share with other animals?",
+   "secenekler": [
+    "Reading",
+    "Knowing the capital of France",
+    "Understanding social nuances",
+    "Fearing spiders"
+   ],
+   "aciklama": "We are born prepared to perceive the world around us, recognize objects, orient attention, avoid losses and fear spiders. Reading and associations are learned through practice."
+  },
+  {
+   "soru": "What does it show when passengers fall silent while the driver overtakes a truck on a narrow road?",
+   "secenekler": [
+    "That the passengers themselves are very frightened at that moment",
+    "That the limits of attention are understood",
+    "That the driver's System 1 has shut down",
+    "That talking has no effect at all on driving"
+   ],
+   "aciklama": "The passengers sense that they should not distract the driver and that he is temporarily “deaf” at that moment; social behavior adjusts to the limits of attention."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "System 1",
+   "arka": "Operates automatically and quickly, with little or no effort and no sense of voluntary control."
+  },
+  {
+   "on": "System 2",
+   "arka": "Allocates attention to effortful mental activities; associated with the experience of agency, choice and concentration."
+  },
+  {
+   "on": "Who is the hero of the book?",
+   "arka": "System 1. System 2 believes it is the hero, but the source of its beliefs and choices is often the impressions of System 1."
+  },
+  {
+   "on": "17 × 24",
+   "arka": "The prototype of slow thinking; the answer is 408. During the calculation, the pupils dilate and heart rate and blood pressure rise."
+  },
+  {
+   "on": "The photograph of the angry woman",
+   "arka": "An example of fast thinking: you automatically and effortlessly sense her anger and that she is about to say harsh words."
+  },
+  {
+   "on": "Attention budget",
+   "arka": "You have a limited budget of attention; effortful activities interfere with each other, and if you exceed the budget you fail."
+  },
+  {
+   "on": "The invisible gorilla",
+   "arka": "About half of the viewers counting the white team's passes fail to notice the gorilla, which is visible for 9 seconds."
+  },
+  {
+   "on": "We are blind to our blindness",
+   "arka": "Those who miss the gorilla are sure it was not there; we do not even notice that we have missed the obvious."
+  },
+  {
+   "on": "What mobilizes System 2?",
+   "arka": "A question System 1 cannot answer, a surprise that violates the model of the world, and an error about to be made."
+  },
+  {
+   "on": "System 1 cannot be turned off",
+   "arka": "If you see a word in a language you know, you will read it, unless your attention is totally focused elsewhere."
+  },
+  {
+   "on": "Figure 2 (the conflict experiment)",
+   "arka": "You slow down when a word's meaning clashes with the required answer: a conflict between the intended task and an automatic response."
+  },
+  {
+   "on": "Self-control",
+   "arka": "Overcoming the impulses of System 1; this is the job of System 2 (not telling someone to go to hell)."
+  },
+  {
+   "on": "The Müller-Lyer illusion",
+   "arka": "Two equal lines with fins attached to their ends look different in length; even after measuring, the perception does not change."
+  },
+  {
+   "on": "Cognitive illusion",
+   "arka": "An illusion of thought; example: the strong attraction felt toward a patient with a repeated history of failed treatment (psychopathic charm)."
+  },
+  {
+   "on": "Useful fiction",
+   "arka": "Systems 1 and 2 are not real systems and have no region of the brain of their own; they are used because stories about agents are easier for the mind to understand."
+  },
+  {
+   "on": "The butler sentence",
+   "arka": "Agent sentences such as “The butler steals the petty cash” are easy to understand and remember; that is why the author chooses the language of systems."
+  },
+  {
+   "on": "Saying: “He had an impression, but some of his impressions are illusions.”",
+   "arka": "An impression (System 1) and a correct belief can differ; an everyday use of the Müller-Lyer lesson."
+  },
+  {
+   "on": "Saying: “This was a pure System 1 response. She reacted to the threat before she recognized it.”",
+   "arka": "Automatic responses can come before conscious awareness; System 1 kicks in quickly in emergencies."
+  },
+  {
+   "on": "Saying: “This is your System 1 talking. Slow down and let your System 2 take control.”",
+   "arka": "A call to stop the first impression at a risky moment and switch to deliberate evaluation."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "When you look at this photograph, what does System 1 spontaneously tell you?",
+   "secenekler": [
+    "That the woman is calm and attentive",
+    "That she is angry and about to say something harsh",
+    "That she is very surprised and about to burst out laughing",
+    "That she is tired and wants to sleep"
+   ],
+   "aciklama": "According to Kahneman, you know she is angry as quickly as you see that her hair is dark, and you sense that she is about to say unkind words in a loud voice. This is an example of fast thinking."
+  },
+  {
+   "soru": "You have to say whether each word is printed in uppercase or lowercase. Which column slows you down?",
+   "secenekler": [
+    "The left column",
+    "The right column",
+    "Both columns are the same",
+    "Only the bottom rows"
+   ],
+   "aciklama": "The words in the right column mean “upper/lower” and clash with the words you are set for when answering about case; suppressing the competing response slows you down."
+  },
+  {
+   "soru": "This time you say whether each word is to the left or right of center. Which column is harder?",
+   "secenekler": [
+    "The right column",
+    "Both columns are equally hard",
+    "The left column",
+    "Only the uppercase words"
+   ],
+   "aciklama": "The words in the left column mean “left/right”; when you name the position, the word's meaning clashes with the answer. In this task the right column is much easier."
+  },
+  {
+   "soru": "Which statement about the length of the two horizontal lines in this figure is correct?",
+   "secenekler": [
+    "The bottom line is clearly longer",
+    "The top line is slightly longer",
+    "The two horizontal lines are exactly the same length",
+    "The length changes depending on the viewing angle"
+   ],
+   "aciklama": "This is the Müller-Lyer illusion: measured with a ruler, the lines are equal. Even when you know this, System 1 continues to see the bottom one as longer."
+  }
+ ]
+}

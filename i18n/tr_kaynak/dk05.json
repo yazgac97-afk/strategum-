@@ -1,0 +1,549 @@
+{
+ "id": "dk05",
+ "kitap": "kahneman",
+ "bolum": "Kısım 1 — İki Sistem",
+ "baslik": "Çağrışım Makinesi",
+ "alt": "Muz–kusmuk, çağrışımsal aktivasyon, hazırlama (priming), Florida etkisi, para ve Lady Macbeth etkisi, dürüstlük kutusu",
+ "ozet": "Sistem 1'in özü, bir fikrin başka pek çok fikri tetiklediği çağrışımsal bellektir. Bu modülde çağrışımsal tutarlılığı, bedenle düşünmeyi, hazırlama (priming) etkilerini, ideomotor etkiyi, oy verme ve para hazırlamalarını, Lady Macbeth etkisini ve dürüstlük kutusu deneyini öğreniyorsun. Kahneman bu sonuçların bizim için de geçerli olduğunu çok iddialı biçimde savunuyor; bunu yazarın görüşü olarak okumak gerekir.",
+ "dersler": [
+  {
+   "baslik": "Muz – Kusmuk: bir iki saniyede olan her şey",
+   "metin": "Bölüm iki kelimeyle açılıyor: Muz, Kusmuk. Son bir iki saniyede sana çok şey oldu: Hoş olmayan imgeler ve anılar canlandı, yüzün hafifçe tiksintiyle büzüştü, belki kitabı fark etmeden biraz uzağa ittin. Nabzın arttı, kollarındaki tüyler hafifçe kalktı, ter bezlerin çalıştı. Kısacası tiksindirici kelimeye, gerçek olaya vereceğin tepkinin hafifletilmiş bir versiyonuyla karşılık verdin; hepsi tamamen otomatik ve kontrolün dışındaydı. Bunun için bir neden yokken zihnin iki kelime arasında otomatik olarak bir zaman sırası ve nedensel bağ varsaydı: Muzun hastalığa yol açtığı taslak bir senaryo kurdu. Sonuç olarak geçici bir muz tiksintisi yaşıyorsun (merak etme, geçecek). Belleğinin durumu başka açılardan da değişti: “Kusmuk”la ilgili hasta, koku, mide bulantısı gibi kavramları; “muz”la ilgili sarı, meyve, belki elma ve böğürtlen gibi kelimeleri tanımaya ve onlara tepki vermeye alışılmadık derecede hazırsın. Kusma normalde akşamdan kalmalık ya da hazımsızlık gibi bağlamlarda olur; aynı talihsiz sonucun diğer nedenleriyle ilgili kelimeleri tanımaya da hazırsın. Ayrıca Sistem 1'in iki kelimenin yan yana gelişinin alışılmadık olduğunu fark etti; muhtemelen bunu daha önce hiç görmemiştin ve hafif bir şaşkınlık yaşadın.",
+   "noktalar": [
+    "Kelimeye gerçek olaya verilecek tepkinin hafifletilmiş haliyle tepki verdin",
+    "Zihin kelimeler arasında otomatik bir nedensel hikâye kurdu",
+    "Geçici bir muz tiksintisi oluştu",
+    "İlgili kavramları (bulantı, sarı, meyve) tanımaya hazırlandın",
+    "Alışılmadık eşleşmeyi fark edip hafif şaşkınlık yaşadın"
+   ]
+  },
+  {
+   "baslik": "Çağrışımsal aktivasyon, tutarlılık ve bedenle düşünmek",
+   "metin": "Bu karmaşık tepkiler topluluğu hızla, otomatik olarak ve zahmetsizce oldu; sen istemedin ve durduramazdın. Bu Sistem 1'in bir işlemiydi. Kelimeleri görmenin sonucunda olanlar çağrışımsal aktivasyon (associative activation) denen bir süreçle gerçekleşti: Uyandırılan fikirler pek çok başka fikri tetikler, beyinde yayılan bir faaliyet çağlayanı oluşur. Bu olaylar bütününün temel özelliği tutarlılığıdır: Her öğe bağlantılıdır ve diğerlerini destekleyip güçlendirir. Kelime anıları, anılar duyguları, duygular da yüz ifadelerini ve genel bir gerilme ile kaçınma eğilimi gibi tepkileri uyandırır; yüz ifadesi ve kaçınma hareketi bağlı oldukları duyguları yoğunlaştırır, duygular da uyumlu fikirleri pekiştirir. Bu kendini güçlendiren, hem çeşitli hem bütünleşik bilişsel, duygusal ve fiziksel tepki örüntüsüne çağrışımsal olarak tutarlı (associatively coherent) denir. Bir saniye kadar sürede Sistem 1 beklenmedik bir olaydan, yani tuhaf biçimde yan yana gelmiş iki kelimeden olabildiğince anlam çıkardı: Kelimeleri nedensel bir hikâyeye bağladı, olası tehdidi (hafif-orta) değerlendirdi, daha olası hale gelen olaylara seni hazırlayarak geleceğe bir bağlam yarattı ve ne kadar şaşırtıcı olduğunu değerlendirerek şimdiki olaya da bir bağlam yarattı. Tuhaf olan, Sistem 1'in iki kelimenin yan yana gelişini gerçekliğin temsili gibi ele almasıydı: Bedenin gerçek şeye verilecek tepkinin hafifletilmiş bir kopyasıyla tepki verdi ve duygusal tepki ile fiziksel geri çekilme olayın yorumunun parçasıydı. Bilişsel bilimcilerin son yıllarda vurguladığı gibi biliş bedenleşmiştir (embodied): Yalnızca beyninle değil, bedeninle de düşünürsün.",
+   "noktalar": [
+    "Çağrışımsal aktivasyon: uyanan fikirler başka fikirleri tetikler",
+    "Bilişsel, duygusal ve fiziksel tepkiler birbirini güçlendirir",
+    "Çağrışımsal tutarlılık: çeşitli ama bütünleşik tepki örüntüsü",
+    "Sistem 1 geçmişe ve geleceğe dair bağlam kurar",
+    "Biliş bedenleşmiştir: bedenle de düşünürüz"
+   ]
+  },
+  {
+   "baslik": "Fikirlerin çağrışımı: Hume'dan çağrışımsal belleğe",
+   "metin": "Bu zihinsel olaylara yol açan mekanizma uzun zamandır biliniyor: fikirlerin çağrışımı. Fikirlerin bilinçli zihnimizde oldukça düzenli bir biçimde birbirini izlediğini deneyimden biliriz. 17. ve 18. yüzyıl İngiliz filozofları bu sıraları açıklayan kuralları aradı. İskoç filozof David Hume, 1748'de yayımlanan “İnsan Anlığı Üzerine Bir Soruşturma” kitabında çağrışım ilkelerini üçe indirdi: benzerlik, zamanda ve mekânda yakınlık (bitişiklik) ve nedensellik. Çağrışım kavramımız Hume'dan bu yana kökten değişti ama üç ilkesi hâlâ iyi bir başlangıçtır. Kahneman “fikir”i geniş anlamda kullanıyor: somut ya da soyut olabilir; fiil, isim, sıfat ya da sıkılmış bir yumruk olarak ifade edilebilir. Psikologlar fikirleri, çağrışımsal bellek denen geniş bir ağdaki düğümler olarak düşünür; her fikir başka pek çok fikre bağlıdır. Farklı bağ türleri vardır: nedenler sonuçlarına (virüs → soğuk algınlığı), şeyler özelliklerine (misket limonu → yeşil), şeyler ait oldukları kategorilere (muz → meyve) bağlanır. Hume'un ötesine geçtiğimiz bir nokta, zihnin bilinçli fikirleri teker teker işlediğini artık düşünmememizdir: Aynı anda çok şey olur; aktive olan bir fikir pek çok fikri, onlar da başkalarını aktive eder. Ve aktive olan fikirlerin yalnızca birkaçı bilince kaydedilir; çağrışımsal düşünmenin çoğu sessizdir. Zihnimizin işleyişine erişimimizin sınırlı olduğu fikrini kabul etmek zordur, çünkü deneyimimize yabancıdır; ama doğrudur: Kendin hakkında sandığından çok daha az şey bilirsin.",
+   "noktalar": [
+    "Hume'un üç çağrışım ilkesi: benzerlik, zaman-mekân yakınlığı, nedensellik",
+    "Fikirler çağrışımsal bellek ağındaki düğümlerdir",
+    "Bağ türleri: neden→sonuç, şey→özellik, şey→kategori",
+    "Aynı anda çok sayıda fikir aktive olur; çoğu bilince ulaşmaz",
+    "Kendin hakkında sandığından çok daha az şey bilirsin"
+   ]
+  },
+  {
+   "baslik": "Hazırlamanın harikaları (priming)",
+   "metin": "Bilimde sık görüldüğü gibi, çağrışım mekanizmasını anlamadaki ilk büyük atılım bir ölçüm yönteminin gelişmesiyle geldi. Birkaç on yıl öncesine kadar çağrışımları incelemenin tek yolu insanlara “GÜN kelimesini duyunca aklına ilk gelen kelime ne?” gibi sorular sorup “gece”, “güneşli”, “uzun” gibi cevapların sıklığını saymaktı. 1980'lerde psikologlar bir kelimeye maruz kalmanın, ilgili pek çok kelimenin akla gelme kolaylığında anında ve ölçülebilir değişikliklere yol açtığını keşfetti. Yakın zamanda YEMEK (EAT) kelimesini gördüysen ya da duyduysan, SO_P kelime parçasını SOAP (sabun) yerine SOUP (çorba) olarak tamamlama olasılığın geçici olarak artar; az önce YIKAMAK (WASH) gördüysen tersi olur. Buna hazırlama etkisi (priming effect) denir: YEMEK fikri ÇORBA'yı, YIKAMAK fikri SABUN'u hazırlar. Hazırlama pek çok biçimde görülür: YEMEK fikri aklındaysa (bilinçli olsan da olmasan da), ÇORBA kelimesini fısıltıyla söylendiğinde ya da bulanık yazıldığında daha çabuk tanırsın. Yalnızca çorbaya değil; çatal, aç, şişman, diyet, kurabiye gibi yemekle ilgili pek çok fikre hazırlanırsın. Son yemeğinde sallanan bir restoran masasında oturduysan, “sallanan” kelimesine de hazırlanırsın. Üstelik hazırlanan fikirler daha zayıf da olsa başka fikirleri hazırlar. Göldeki halkalar gibi aktivasyon geniş fikir ağının küçük bir kısmına yayılır; bu halkaların haritasını çıkarmak bugün psikolojik araştırmanın en heyecan verici uğraşlarından biridir.",
+   "noktalar": [
+    "Eski yöntem: “Aklına ilk gelen kelime ne?” sorusu",
+    "EAT gören SO_P'u SOUP, WASH gören SOAP diye tamamlar",
+    "Hazırlanan kavram fısıltıda ya da bulanık yazıda daha çabuk tanınır",
+    "Hazırlama bir kavram ailesine (çatal, aç, diyet...) yayılır",
+    "Aktivasyon göldeki halkalar gibi zayıflayarak yayılır"
+   ]
+  },
+  {
+   "baslik": "Florida etkisi ve ideomotor etki",
+   "metin": "Belleğe dair bir başka büyük ilerleme, hazırlamanın kavram ve kelimelerle sınırlı olmadığının keşfiydi. Kitaba göre eylemlerin ve duyguların, farkında bile olmadığın olaylarla hazırlanabildiği yabancı fikri kabul etmen gerekir. Hemen klasikleşen bir deneyde psikolog John Bargh ve ekibi, çoğu 18-22 yaşındaki New York Üniversitesi öğrencilerinden beş kelimelik setlerden dört kelimelik cümleler kurmalarını istedi. Bir grup için karışık cümlelerin yarısında yaşlılıkla ilişkili kelimeler vardı: Florida, unutkan, kel, gri, kırışık. Görevi bitiren gençler koridorun sonundaki bir ofiste başka bir deneye gönderildi; asıl deney o kısa yürüyüştü. Araştırmacılar koridorun bir ucundan diğerine yürüme süresini fark ettirmeden ölçtü. Bargh'ın öngördüğü gibi, yaşlılık temalı kelimelerle cümle kuranlar koridorda belirgin şekilde daha yavaş yürüdü. “Florida etkisi” iki aşamalı bir hazırlamadır: Önce kelimeler, “yaşlı” kelimesi hiç geçmeden yaşlılık düşüncelerini hazırlar; sonra bu düşünceler yaşlılıkla ilişkili bir davranışı, yavaş yürümeyi hazırlar. Hepsi farkındalık olmadan olur: Sonradan sorulduğunda hiçbir öğrenci kelimelerin ortak bir teması olduğunu fark etmediğini söyledi ve hepsi yaptıkları hiçbir şeyin kelimelerden etkilenmiş olamayacağında ısrar etti. Bir eylemin bir fikirle etkilenmesi olan bu olguya ideomotor etki (ideomotor effect) denir. Kahneman bu paragrafı okumanın seni de hazırladığını söylüyor: Su almak için kalkman gerekseydi normalden biraz yavaş kalkardın; meğer ki yaşlılardan hoşlanmıyor ol, o durumda araştırmalara göre biraz daha hızlı kalkabilirdin.",
+   "noktalar": [
+    "Bargh: yaşlılık kelimeleriyle (Florida, unutkan, kel, gri, kırışık) cümle kurmak",
+    "Bu öğrenciler koridorda daha yavaş yürüdü",
+    "İki aşama: kelimeler yaşlılık fikrini, fikir yavaş yürümeyi hazırlar",
+    "Katılımcılar hiçbir etkinin farkında değildi",
+    "İdeomotor etki: bir fikrin bir eylemi etkilemesi"
+   ]
+  },
+  {
+   "baslik": "Ters yöndeki bağ: yavaş yürümek yaşlılığı hazırlar",
+   "metin": "İdeomotor bağ tersine de çalışır. Bir Alman üniversitesinde yapılan çalışma, Bargh'ın New York'taki deneyinin ayna görüntüsüydü. Öğrencilerden 5 dakika boyunca dakikada 30 adımla, yani normal hızlarının yaklaşık üçte biriyle bir odada dolaşmaları istendi. Bu kısa deneyimden sonra katılımcılar unutkan, yaşlı, yalnız gibi yaşlılıkla ilgili kelimeleri çok daha hızlı tanıdı. Karşılıklı hazırlama etkileri tutarlı bir tepki üretme eğilimindedir: Yaşlılığı düşünmeye hazırlanırsan yaşlı gibi davranma eğilimi gösterirsin, yaşlı gibi davranmak da yaşlılık düşüncesini güçlendirir.",
+   "noktalar": [
+    "Dakikada 30 adım (normal hızın ~üçte biri), 5 dakika",
+    "Sonrasında yaşlılık kelimeleri daha hızlı tanındı",
+    "Hazırlama iki yönlüdür: fikir ↔ davranış",
+    "Karşılıklı bağlar tutarlı bir tepki üretir"
+   ]
+  },
+  {
+   "baslik": "Kalem, kaş ve baş sallama: beden duyguyu hazırlar",
+   "metin": "Çağrışım ağında karşılıklı bağlar yaygındır: Eğlenmek gülümsetir, gülümsemek de eğlendiğini hissettirir. Kahneman bir deneme öneriyor: Bir kalemi silgi ucu sağa, sivri ucu sola gelecek şekilde birkaç saniye dişlerinin arasında tut; sonra sivri ucu tam karşıya bakacak şekilde dudaklarını silgi ucunun etrafında büz. Farkında olmadan birinde yüzün gülümsemeye, diğerinde kaş çatmaya zorlandı. Üniversite öğrencilerinden ağızlarında kalemle Gary Larson'ın “The Far Side” karikatürlerinin ne kadar komik olduğunu puanlamaları istendi. Farkında olmadan “gülümseyenler” karikatürleri “kaş çatanlardan” daha komik buldu. Başka bir deneyde yüzleri (kaşlarını birbirine yaklaştırarak) kaş çatmaya getirilenler, aç çocuklar, tartışan insanlar, sakatlanmış kaza kurbanları gibi üzücü resimlere daha güçlü duygusal tepki verdi. Basit, yaygın jestler de düşünce ve duyguları bilinçsizce etkileyebilir. Bir gösterimde katılımcılardan yeni kulaklıklarla mesajlar dinlemeleri istendi; amacın ses ekipmanının kalitesini test etmek olduğu söylendi ve bozulmaları kontrol etmek için başlarını tekrar tekrar hareket ettirmeleri istendi. Yarısı başını aşağı yukarı salladı, diğerleri iki yana. Dinledikleri mesajlar radyo başyazılarıydı. Başını sallayanlar (bir “evet” jesti) duydukları mesajı kabul etme, başını iki yana sallayanlar ise reddetme eğilimindeydi. Yine farkındalık yoktu; yalnızca reddetme ya da kabul tutumu ile yaygın fiziksel ifadesi arasında alışılmış bir bağ vardı. Bu yüzden “nasıl hissedersen hisset, sakin ve nazik davran” öğüdü çok iyi bir tavsiyedir: Kitaba göre büyük olasılıkla gerçekten sakin ve nazik hissederek ödüllendirilirsin.",
+   "noktalar": [
+    "Gülümsemek eğlendirir, eğlenmek gülümsetir: karşılıklı bağ",
+    "Kalemle “gülümseyenler” Far Side karikatürlerini daha komik buldu",
+    "Kaş çatanlar üzücü resimlere daha güçlü tepki verdi",
+    "Başını “evet” diye sallayanlar mesajı kabule, “hayır” diye sallayanlar reddetmeye yatkın",
+    "“Sakin ve nazik davran” öğüdü gerçekten sakin ve nazik hissettirebilir"
+   ]
+  },
+  {
+   "baslik": "Bizi yönlendiren hazırlamalar: okulda sandık",
+   "metin": "Hazırlama çalışmaları, kendimizi yargı ve seçimlerimizin bilinçli ve özerk yazarları olarak gördüğümüz imajı tehdit eden keşifler yaptı. Çoğumuz oy vermeyi değerlerimizi ve politikalara dair değerlendirmelerimizi yansıtan, ilgisiz etkenlerden etkilenmeyen bilinçli bir eylem olarak düşünürüz. Oyumuz sandığın yerinden etkilenmemelidir; ama etkilenir. Arizona'da 2000 yılındaki oy verme örüntüleri üzerine bir çalışma, okullara daha fazla fon ayrılmasına dair önergelere desteğin, sandık bir okuldayken yakındaki başka bir yerde olmasına göre belirgin şekilde daha yüksek olduğunu gösterdi. Ayrı bir deney, insanlara sınıf ve okul dolabı resimleri göstermenin de bir okul girişimini destekleme eğilimini artırdığını gösterdi. Kitaba göre resimlerin etkisi, ebeveynlerle diğer seçmenler arasındaki farktan bile büyüktü. Kahneman, hazırlama çalışmalarının yaşlılığı hatırlatmanın insanları yavaşlattığı ilk gösterimlerden çok yol katettiğini ve etkilerin hayatımızın her köşesine uzanabildiğini söylüyor.",
+   "noktalar": [
+    "Arizona 2000: sandık okuldayken okul fonuna destek daha yüksek",
+    "Sınıf ve dolap resimleri okul girişimine desteği artırdı",
+    "Resimlerin etkisi ebeveyn/diğer seçmen farkından büyüktü (kitaba göre)",
+    "Bilinçli ve özerk karar verdiğimiz imajı sarsılıyor"
+   ]
+  },
+  {
+   "baslik": "Para hazırlaması: bireycilik (Kathleen Vohs)",
+   "metin": "Parayı hatırlatmak rahatsız edici etkiler yaratır. Bir deneyde katılımcılara beş kelimelik bir liste gösterildi ve para temalı dört kelimelik bir ifade kurmaları istendi (“yüksek bir maaş masa ödeyen” → “yüksek ödeyen bir maaş”). Diğer hazırlamalar çok daha inceydi: masada bir deste Monopoly parası ya da ekran koruyucusunda suda yüzen dolar banknotları olan bir bilgisayar gibi arka plandaki ilgisiz bir parayla ilgili nesne. Parayla hazırlanan insanlar daha bağımsız hale geldi: Çok zor bir problemi çözmeye çalışırken deneyciden yardım istemeden önce neredeyse iki kat uzun süre sebat ettiler. Daha bencil de oldular: Deneysel görevi anlamamış gibi yapan başka bir öğrenciye yardım etmek için zaman ayırmaya çok daha az istekliydiler. Deneyci beceriksizce bir avuç kalemi yere düşürdüğünde, bilinçsizce aklında para olanlar daha az kalem topladı. Dizinin bir başka deneyinde katılımcılara birazdan biriyle tanışma sohbeti yapacakları söylendi ve deneyci o kişiyi getirmeye giderken iki sandalye yerleştirmeleri istendi. Parayla hazırlananlar sandalyeleri çok daha uzağa koydu: 118 santimetreye karşı 80 santimetre. Parayla hazırlanan öğrenciler yalnız kalmayı da daha çok tercih etti. Bulguların genel teması, para fikrinin bireyciliği hazırladığıdır: başkalarıyla ilgilenmeye, başkalarına bağımlı olmaya ya da başkalarının taleplerini kabul etmeye isteksizlik. Araştırmayı yapan psikolog Kathleen Vohs çıkarımlar konusunda takdire değer biçimde ölçülü davrandı. Kahneman ise daha ileri gidiyor: Bizi parayla çevreleyen bir kültürde yaşamak davranış ve tutumlarımızı bilmediğimiz ve gurur duymayabileceğimiz biçimlerde şekillendirebilir. Bazı kültürler saygıyı, bazıları Tanrı'yı sürekli hatırlatır, bazıları da Sevgili Lider'in dev resimleriyle itaati hazırlar; yazar diktatörlüklerdeki her yerdeki lider portrelerinin yalnızca “Büyük Birader seni izliyor” duygusu vermekle kalmayıp kendiliğinden düşünceyi ve bağımsız eylemi de azaltıp azaltmadığını soruyor.",
+   "noktalar": [
+    "Para hazırlaması: daha bağımsız (zor problemde ~2 kat uzun sebat)",
+    "Daha bencil: yardım etmeye daha az istekli, daha az kalem toplama",
+    "Sandalye mesafesi 118 cm'ye karşı 80 cm; yalnız kalma tercihi",
+    "Para fikri bireyciliği hazırlar",
+    "Kültürün sürekli hatırlatmaları (lider portreleri) davranışı şekillendirebilir"
+   ]
+  },
+  {
+   "baslik": "Ölümlülük, Lady Macbeth etkisi ve yalanın organı",
+   "metin": "Kitaba göre hazırlama çalışmaları, insanlara ölümlü olduklarını hatırlatmanın otoriter fikirlerin çekiciliğini artırdığını gösteriyor; ölüm korkusu bağlamında bu fikirler güven verici gelebilir. Başka deneyler, sembollerin ve metaforların bilinçsiz çağrışımlardaki rolüne dair Freudcu sezgileri doğruladı. W_ _ H ve S_ _ P gibi belirsiz kelime parçalarını düşün: Yakın zamanda utandıkları bir eylemi düşünmeleri istenen kişiler bu parçaları WISH (dilek) ve SOUP (çorba) yerine WASH (yıkamak) ve SOAP (sabun) olarak tamamlamaya daha yatkındır. Dahası, bir iş arkadaşını sırtından bıçaklamayı sadece düşünmek bile insanları pil, meyve suyu ya da çikolata yerine sabun, dezenfektan ya da deterjan almaya daha yatkın hale getirir. Ruhunun lekelendiğini hissetmek bedenini temizleme arzusunu tetikliyor gibi görünür; bu dürtüye “Lady Macbeth etkisi” adı verilmiştir. Temizlenme, günaha karışan beden bölümüne çok özgüdür. Bir deneyde katılımcılar hayali birine telefonda ya da e-postayla “yalan söylemeye” yönlendirildi. Sonraki ürün tercih testinde telefonda yalan söyleyenler gargarayı sabuna, e-postayla yalan söyleyenler sabunu gargaraya tercih etti.",
+   "noktalar": [
+    "Ölümlülüğü hatırlatmak otoriter fikirleri çekici kılar (kitaba göre)",
+    "Utanç → W_ _ H ve S_ _ P parçalarını WASH ve SOAP diye tamamlama",
+    "Arkadaşını sırtından bıçaklamayı düşünmek → sabun ve dezenfektana ilgi",
+    "Lady Macbeth etkisi: lekelenmiş ruh bedeni temizleme isteği doğurur",
+    "Telefonda yalan → gargara; e-postada yalan → sabun"
+   ]
+  },
+  {
+   "baslik": "“İnanmamak bir seçenek değil” mi? Yazarın iddialı tutumu",
+   "metin": "Kahneman, hazırlama çalışmalarını anlattığında dinleyicilerin tepkisinin çoğu zaman inanmamak olduğunu söylüyor. Bu şaşırtıcı değil: Sistem 2 kontrolün kendisinde olduğuna ve seçimlerinin nedenlerini bildiğine inanır. Akla şu sorular gelir: Bağlamdaki bu kadar önemsiz değişiklikler nasıl bu kadar büyük etkiler yaratabilir? Ortamın sunduğu her hazırlamanın insafına mı kalmışız? Yazarın cevabı: Elbette hayır. Hazırlamanın etkileri ona göre sağlamdır ama mutlaka büyük değildir. Yüz seçmenden yalnızca başlangıçta kararsız olan birkaçı, sandığı kilise yerine okulda diye okul konusunda farklı oy verir; ama birkaç yüzde bir seçimi değiştirebilir. Ardından kitabın en iddialı cümlelerinden biri geliyor: Yazara göre inanmamak bir seçenek değildir; sonuçlar uydurma ya da istatistiksel tesadüf değildir, bu çalışmaların ana sonuçlarını ve senin için de geçerli olduklarını kabul etmek zorundasın. Dolar banknotlu ekran koruyucusuna maruz kalsan sen de beceriksiz bir yabancıya yardım ederken daha az kalem toplardın. Kahneman bu sonuçlara neden inanmadığımızı şöyle açıklıyor: Öznel deneyimimizde hiçbir şeye karşılık gelmezler. Öznel deneyimimiz büyük ölçüde Sistem 2'nin olup bitene dair kendine anlattığı hikâyeden oluşur; hazırlama olguları ise Sistem 1'de ortaya çıkar ve onlara bilinçli erişimimiz yoktur. Bu ders kitabın kendi aktarımıdır: Yazarın bu bölümdeki kesin ve tartışmaya kapalı üslubunu “kitaba göre” diye okumak, kitabın da önerdiği eleştirel düşünmeye uygundur.",
+   "noktalar": [
+    "Sistem 2 kontrolün kendisinde olduğuna inandığı için hazırlamaya inanmak zordur",
+    "Yazara göre etkiler sağlam ama mutlaka büyük değil",
+    "Birkaç yüzdelik etki bile bir seçimi değiştirebilir",
+    "Kahneman: “İnanmamak bir seçenek değil” (yazarın iddialı tutumu)",
+    "Hazırlama Sistem 1'de olur; bilinçli erişimimiz yoktur"
+   ]
+  },
+  {
+   "baslik": "Dürüstlük kutusu: gözler mi, çiçekler mi?",
+   "metin": "Kahneman bölümü bir İngiliz üniversitesinin ofis mutfağında yapılan bir deneyle kapatıyor. Ofis çalışanları yıllardır gün içinde aldıkları çay ya da kahvenin parasını bir “dürüstlük kutusuna” bırakıyordu; önerilen fiyatların listesi asılıydı. Bir gün fiyat listesinin hemen üstüne hiçbir uyarı ya da açıklama olmadan bir afiş asıldı. On hafta boyunca her hafta yeni bir resim gösterildi: ya çiçekler ya da doğrudan izleyiciye bakıyormuş gibi görünen gözler. Kimse yeni süslemeler hakkında yorum yapmadı ama kutuya yapılan katkılar belirgin şekilde değişti. Deneyin ilk haftasında iki iri açık göz çay ve kahve içenlere bakıyordu ve ortalama katkı litre süt başına 70 pens oldu. İkinci hafta afiş çiçek gösteriyordu ve katkılar yaklaşık 15 pense düştü. Eğilim sürdü: Ortalamada mutfak kullanıcıları “göz haftalarında” “çiçek haftalarına” göre neredeyse üç kat fazla katkı yaptı. Görünüşe göre izlendiğini hatırlatan tamamen sembolik bir uyarı insanları daha iyi davranmaya itti; ve beklendiği gibi etki farkındalık olmadan ortaya çıktı. Psikolog Timothy Wilson'ın kitabının adı “Kendimize Yabancılar”dı (Strangers to Ourselves). Kahneman'a göre artık içindeki o yabancıyla tanıştın: Sistem 1 çoğu zaman inanca dönüşen izlenimleri ve seçime, eyleme dönüşen dürtüleri sağlar. Olanları zımnen yorumlar, şimdiyi yakın geçmişe ve yakın geleceğe dair beklentilere bağlar; olayları anında normal ya da şaşırtıcı olarak değerlendiren dünya modelini taşır; hızlı ve çoğu zaman isabetli sezgilerin kaynağıdır ve bunların çoğunu bilincin farkında olmadan yapar. Aynı zamanda sezgilerimizdeki pek çok sistematik hatanın da kaynağıdır.",
+   "noktalar": [
+    "Dürüstlük kutusu: 10 hafta, dönüşümlü göz ve çiçek afişleri",
+    "1. hafta (gözler): litre süt başına 70 pens; 2. hafta (çiçekler): ~15 pens",
+    "Göz haftalarında ortalama katkı neredeyse 3 kat",
+    "Sembolik bir izlenme hatırlatması davranışı farkındalık olmadan değiştirdi",
+    "Sistem 1: içimizdeki yabancı (Timothy Wilson)"
+   ]
+  },
+  {
+   "baslik": "Güncel not: hazırlama araştırmaları ve tekrarlama krizi (kitap dışı, kaynaklı)",
+   "metin": "Bu bölümdeki sosyal hazırlama (priming) bulguları kitap yazıldıktan sonra yoğun tartışıldı. Şubat 2017'de Schimmack, Heene ve Kesavan, kitabın hazırlama bölümünde atıf yapılan 12 makaleyi istatistiksel güç açısından inceledi ve 12 makalenin 11'inde tekrarlanabilirlik endeksinin (R-Index) 50'nin altında kaldığını raporladı. Kahneman da yanıtında bu bölümde “yetersiz güçlü çalışmalara fazla güvendiğini” ve kanıtların kitabı yazarken sandığından belirgin şekilde zayıf olduğunu kabul etti; bunu “basitçe bir hata” diye niteledi. Yine de atıf yaptığı çalışmaların büyük örneklemlerle tekrarlanmasını görmek istediğini söyledi. Pratik ders: bu bölümdeki çarpıcı hazırlama etkilerini (Florida etkisi, para hazırlaması, Lady Macbeth etkisi gibi) kesin bulgu değil, tartışmalı iddia olarak oku. Sistem 1'in çağrışımsal işleyişine dair genel fikir ise kitabın diğer bölümlerinde başka kanıtlarla da destekleniyor.",
+   "noktalar": [
+    "2017: hazırlama bölümündeki 12 makalenin 11'i düşük tekrarlanabilirlik endeksi aldı",
+    "Kahneman: “yetersiz güçlü çalışmalara fazla güvendim”",
+    "Çarpıcı sosyal hazırlama etkileri = tartışmalı, kesin değil",
+    "Kaynak: Retraction Watch, 20 Şubat 2017"
+   ]
+  }
+ ],
+ "puf": [
+  "Kendine ve ekibine iyi davranışı hatırlatan ortamlar kur: Dürüstlük kutusundaki gözler gibi küçük işaretler davranışı değiştirebilir (kitaba göre).",
+  "Zor bir konuşmaya girmeden önce bilinçli olarak sakin ve nazik davran; kitaba göre beden duyguyu da hazırlar.",
+  "Moralin bozukken bir an gülümsemeyi dene; kalem deneyine göre yüz ifadesi duyguyu etkileyebilir.",
+  "Bir ürün ya da yatırım sunumunda arka plandaki semboller (para, lüks, aciliyet) senin farkında olmadığın biçimde kararını etkileyebilir; önemli kararları nötr bir ortamda tekrar gözden geçir.",
+  "Bir ekibin “hata bulmaya” hazırlandığını fark edersen, bulacakları şeyin bu hazırlıktan etkileneceğini hesaba kat.",
+  "Toplantıdan önce okunan bir metin, gösterilen bir video ya da masadaki nesneler tartışmanın yönünü etkileyebilir; gündemi bilinçli kur.",
+  "Bir seçimi “tamamen kendi değerlerimle yaptım” diye düşündüğünde, ortamın ince etkilerinin de olabileceğini hatırla.",
+  "Dünya düşündüğünden daha az anlamlıdır: Kurduğun tutarlı hikâyenin bir kısmının zihninin çalışma biçiminden geldiğini unutma.",
+  "Baş sallama gibi küçük jestlerin karşı tarafı kabul yönüne itebileceğini bil; önemli kararlarda kendi jestlerinin seni de etkileyebileceğini fark et.",
+  "Kitap hazırlama etkilerini çok kesin bir dille anlatıyor; bu bulguları kendi kararlarında kullanırken “kitaba göre” ihtiyatını koru."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir şirketin ortak mutfağındaki atıştırmalıklar için konan para kutusuna yapılan katkılar çok düşük. Yönetim kimseyi suçlamadan bir çözüm arıyor.",
+   "soru": "Kitaptaki dürüstlük kutusu deneyine göre hangi müdahale denenebilir?",
+   "secenekler": [
+    "Kutunun yanına güzel bir çiçek fotoğrafı asmak",
+    "Kutunun üstüne izleyiciye bakan bir çift göz resmi asmak",
+    "Fiyat listesini tamamen kaldırarak kararı çalışanlara bırakmak",
+    "Kutuyu kimsenin göremeyeceği daha kuytu bir köşeye taşımak"
+   ],
+   "aciklama": "Deneyde göz haftalarında katkılar çiçek haftalarına göre neredeyse üç kat yüksekti. Sembolik bir izlenme hatırlatması davranışı farkındalık olmadan değiştirdi."
+  },
+  {
+   "durum": "Bir arkadaşın, kötü geçen bir günün ardından önemli bir görüşmeye girecek ve “Nasıl hissediyorsam öyle davranacağım, rol yapamam” diyor.",
+   "soru": "Bölümdeki karşılıklı bağlar fikrine göre ona ne önerilebilir?",
+   "secenekler": [
+    "Duygularını bastırmak zararlı olduğu için onları olduğu gibi yansıtması",
+    "Görüşmeyi iptal edip kendini iyi hissettiği bir güne ertelemesi",
+    "Sakin ve nazik davranmayı denemesi; bu, duyguyu da etkileyebilir",
+    "Görüşme boyunca başını iki yana sallayarak karşı tarafı dinlemesi"
+   ],
+   "aciklama": "Kitaba göre ideomotor bağlar iki yönlüdür: Gülümsemek eğlendirir; “sakin ve nazik davran” öğüdü büyük olasılıkla gerçekten sakin ve nazik hissettirir."
+  },
+  {
+   "durum": "Bir denetim ekibine, incelemeye başlamadan önce “Bu şirkette mutlaka usulsüzlük var, bulun” deniyor. Ekip de raporda pek çok sorun buluyor.",
+   "soru": "Bölüm sonundaki örnek cümlelerden hangisi bu durumu en iyi özetler?",
+   "secenekler": [
+    "“Kusur bulmaya hazırlanmışlardı ve tam olarak bunu buldular.”",
+    "“Üniformalı insanları görmek yaratıcılığı hazırlamaz.”",
+    "“Kendimi gülümsemeye zorladım ve gerçekten daha iyi hissediyorum!”",
+    "“Dünya düşündüğünden çok daha az anlamlıdır.”"
+   ],
+   "aciklama": "Kitaptaki cümle: “Kusur bulmaya hazırlanmışlardı ve tam olarak bunu buldular.” Bir beklentiyle hazırlanan kişiler ona uyan şeyleri daha kolay görür."
+  },
+  {
+   "durum": "Bir belediye, okul bütçesini artırma referandumu için sandıkları okul binalarına koymayı planlıyor. Bir muhalif, “Sandığın yeri oy verenleri etkilemez” diyor.",
+   "soru": "Kitapta aktarılan Arizona çalışmasına göre bu iddia hakkında ne söylenebilir?",
+   "secenekler": [
+    "Doğrudur; oy verme tamamen bilinçli ve değerlere dayalı bir eylemdir",
+    "Yalnızca ebeveynlerin oyları etkilenir, diğer seçmenler etkilenmez",
+    "Sandığın yeri etkiler ama bu etki seçim sonucunu asla değiştiremez",
+    "Sandık okuldayken okul fonuna destek daha yüksek çıkmıştır"
+   ],
+   "aciklama": "Arizona 2000 verilerinde sandık okuldayken okul fonlama önergelerine destek belirgin şekilde yüksekti. Kahneman etkinin küçük olduğunu ama birkaç yüzdenin seçimi değiştirebileceğini söyler."
+  },
+  {
+   "durum": "Bir ofiste duvarlar para, borsa ekranları ve ödül tablolarıyla dolu. Yönetici çalışanların birbirine yardım etmediğinden ve herkesin tek başına çalışmak istediğinden yakınıyor.",
+   "soru": "Kathleen Vohs'un araştırmalarına göre bu ortam hakkında hangi soru sorulabilir?",
+   "secenekler": [
+    "Para hatırlatmaları bireyciliği artırıyor olabilir mi?",
+    "Para görüntüleri insanları daha işbirlikçi ve yardımsever yapar mı?",
+    "Ekranlar çalışanların görme yeteneğini bozarak iletişimi zorlaştırıyor mu?",
+    "Ödül tabloları çalışanları daha bağımlı ve yardım arayan hale getirir mi?"
+   ],
+   "aciklama": "Kitaba göre parayla hazırlanan insanlar daha bağımsız, daha bencil, yardıma daha az istekli olur ve yalnız kalmayı tercih eder: para fikri bireyciliği hazırlar."
+  },
+  {
+   "durum": "Bir arkadaşın, iş yerinde bir meslektaşı hakkında haksız bir dedikodu yaydıktan sonra eve gidip uzun bir duş aldığını ve kendini “arınmış” hissettiğini anlatıyor.",
+   "soru": "Bu durum kitapta hangi etkiyle ilişkilendirilir?",
+   "secenekler": [
+    "Florida etkisi",
+    "Lady Macbeth etkisi",
+    "Salt maruz kalma etkisi",
+    "Hale etkisi"
+   ],
+   "aciklama": "Ruhunun lekelendiğini hissetmek bedeni temizleme isteğini tetikler; buna Lady Macbeth etkisi denir. Bir iş arkadaşını sırtından bıçaklamayı düşünmek bile sabun ve dezenfektana ilgiyi artırır."
+  },
+  {
+   "durum": "Bir katılımcıya deneyden sonra, yürüme hızının okuduğu kelimelerden etkilendiği söyleniyor. Katılımcı “Saçmalık, ben kendi kararımla yürüdüm” diye itiraz ediyor.",
+   "soru": "Kahneman bu itirazı nasıl açıklar?",
+   "secenekler": [
+    "Katılımcı haklıdır; hazırlama yalnızca kelime tanımayı etkiler",
+    "Hazırlama Sistem 1'de olur; Sistem 2'nin hikâyesi onu içermez",
+    "Katılımcı deneyin amacını anladığı için yalan söylemektedir",
+    "Etki yalnızca yaşlılardan hoşlanmayan kişilerde ortaya çıkar"
+   ],
+   "aciklama": "Öznel deneyim büyük ölçüde Sistem 2'nin kendine anlattığı hikâyedir; hazırlama ise Sistem 1'de ortaya çıkar ve bilinçli erişimimiz yoktur. Bargh'ın katılımcıları da hiçbir etki fark etmediklerinde ısrar etmişti."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "“Muz” ve “kusmuk” kelimelerini okuyunca zihin kendiliğinden ne yapar?",
+   "secenekler": [
+    "İki kelimeyi birbirinden bağımsız olarak, ayrı ayrı değerlendirir",
+    "Kelimeler arasında nedensel bir hikâye kurar",
+    "Kelimeleri yalnızca anlamlarına göre bilinçli olarak sınıflandırır",
+    "Herhangi bir bedensel tepki göstermeden kelimeleri okuyup geçer"
+   ],
+   "aciklama": "Zihin otomatik olarak bir zaman sırası ve nedensel bağ varsayar: Muzun hastalığa yol açtığı taslak bir senaryo kurar."
+  },
+  {
+   "soru": "“Biliş bedenleşmiştir” (embodied cognition) ifadesi ne anlama gelir?",
+   "secenekler": [
+    "Yalnızca beyinle değil, bedenle de düşünürüz",
+    "Beden ile zihin birbirinden tamamen bağımsız çalışır",
+    "Düşünce yalnızca kas hareketlerinden ibarettir",
+    "Bedensel tepkiler düşünceyi hiçbir zaman etkilemez"
+   ],
+   "aciklama": "Bedenin kelimelere gerçek olaya verilecek tepkinin hafif bir kopyasıyla tepki verir; duygusal ve fiziksel tepki yorumun parçasıdır."
+  },
+  {
+   "soru": "David Hume'un çağrışım ilkeleri hangileridir?",
+   "secenekler": [
+    "Duygu, bellek ve seçici dikkat",
+    "Sıklık, yenilik ve duyusal canlılık",
+    "Benzerlik, yakınlık ve nedensellik",
+    "Algı, düşünce ve bilinçli eylem"
+   ],
+   "aciklama": "Hume 1748'de çağrışım ilkelerini benzerlik, zamanda ve mekânda yakınlık ve nedensellik olarak üçe indirdi."
+  },
+  {
+   "soru": "Çağrışımsal bellekte “muz → meyve” bağı hangi bağ türüne örnektir?",
+   "secenekler": [
+    "Nedenin sonucuna bağlanması",
+    "Bir şeyin özelliğine bağlanması",
+    "Zaman içinde art arda gelip bağlanma",
+    "Şeyin kategorisine bağlanması"
+   ],
+   "aciklama": "Kitaptaki örnekler: virüs → soğuk algınlığı (neden-sonuç), misket limonu → yeşil (özellik), muz → meyve (kategori)."
+  },
+  {
+   "soru": "Yakın zamanda EAT (yemek) kelimesini gören biri SO_P parçasını nasıl tamamlamaya yatkındır?",
+   "secenekler": [
+    "SOAP (sabun)",
+    "SOUP (çorba)",
+    "SHOP (dükkân)",
+    "STOP (dur)"
+   ],
+   "aciklama": "EAT, SOUP'u hazırlar; WASH ise SOAP'ı. Buna hazırlama etkisi denir."
+  },
+  {
+   "soru": "Bargh'ın “Florida etkisi” deneyinde yaşlılık kelimeleriyle cümle kuran öğrenciler ne yaptı?",
+   "secenekler": [
+    "Koridorda daha hızlı yürüdüler",
+    "Kelimelerin ortak temasını hemen fark ettiler",
+    "Koridorda daha yavaş yürüdüler",
+    "Bir sonraki görevi yapmayı reddettiler"
+   ],
+   "aciklama": "Yaşlılık temalı kelimelerle (Florida, unutkan, kel, gri, kırışık) cümle kuranlar koridorda belirgin şekilde daha yavaş yürüdü ve hiçbiri etkiyi fark etmedi."
+  },
+  {
+   "soru": "Bir fikrin bir eylemi etkilemesine ne ad verilir?",
+   "secenekler": [
+    "Salt maruz kalma etkisi",
+    "Hale etkisi",
+    "Çerçeveleme etkisi",
+    "İdeomotor etki"
+   ],
+   "aciklama": "Florida etkisinde yaşlılık fikri yavaş yürüme davranışını etkiledi; bu olguya ideomotor etki denir."
+  },
+  {
+   "soru": "Alman üniversitesindeki “ters yön” deneyinde katılımcılar ne yaptı?",
+   "secenekler": [
+    "Yaşlılık kelimeleriyle cümle kurup hızlı yürüdüler",
+    "5 dakika dakikada 30 adımla yürüdüler",
+    "Yaşlı insanların fotoğraflarını uzun süre izlediler",
+    "Yürürken zihinden çarpma problemleri çözdüler"
+   ],
+   "aciklama": "Normal hızın yaklaşık üçte biriyle (dakikada 30 adım) 5 dakika yürüyenler, sonra yaşlılıkla ilgili kelimeleri çok daha hızlı tanıdı."
+  },
+  {
+   "soru": "Ağızlarındaki kalemle farkında olmadan “gülümseyen” öğrenciler Far Side karikatürlerini nasıl buldu?",
+   "secenekler": [
+    "Daha komik",
+    "Daha az komik",
+    "Kaş çatanlarla aynı",
+    "Daha anlaşılmaz"
+   ],
+   "aciklama": "Gülümseyen yüz ifadesine zorlananlar karikatürleri kaş çatanlardan daha komik buldu: beden duyguyu hazırlar."
+  },
+  {
+   "soru": "Kulaklık deneyinde başını aşağı yukarı sallayan katılımcılar radyo başyazılarına nasıl tepki verdi?",
+   "secenekler": [
+    "Mesajları reddetme eğilimi gösterdiler",
+    "Mesajları kabul etme eğilimi gösterdiler",
+    "Mesajları daha iyi hatırladılar ama tutum değişmedi",
+    "Ses kalitesinden şikâyet ettiler"
+   ],
+   "aciklama": "Baş sallama (evet jesti) yapanlar mesajı kabul etme, başını iki yana sallayanlar reddetme eğilimindeydi; farkındalık yoktu."
+  },
+  {
+   "soru": "Arizona 2000 çalışmasına göre okul fonuna destek ne zaman daha yüksekti?",
+   "secenekler": [
+    "Sandık bir kilisedeyken",
+    "Seçmenler çocuk sahibiyken",
+    "Oylar postayla verildiğinde",
+    "Sandık bir okuldayken"
+   ],
+   "aciklama": "Sandık okuldayken okul fonlama önergelerine destek, yakındaki başka bir yerde olmasına göre belirgin şekilde daha yüksekti."
+  },
+  {
+   "soru": "Para ile hazırlanan katılımcılar sandalyeleri ne kadar uzağa yerleştirdi?",
+   "secenekler": [
+    "80 cm'ye karşı 50 cm",
+    "118 cm'ye karşı 80 cm",
+    "150 cm'ye karşı 118 cm",
+    "Fark yoktu"
+   ],
+   "aciklama": "Parayla hazırlananlar sandalyeleri 118 cm, diğerleri 80 cm aralıkla yerleştirdi; yalnız kalmayı da daha çok tercih ettiler."
+  },
+  {
+   "soru": "Kathleen Vohs'un bulgularının genel teması nedir?",
+   "secenekler": [
+    "Para fikri cömertliği ve paylaşımı hazırlar",
+    "Para fikri yaratıcılığı ve esnekliği artırır",
+    "Para fikri bireyciliği hazırlar",
+    "Para fikri yalnızca harcama kararlarını etkiler"
+   ],
+   "aciklama": "Para hatırlatmaları başkalarıyla ilgilenmeye, onlara bağımlı olmaya ya da taleplerini kabul etmeye isteksizlik, yani bireycilik yaratır."
+  },
+  {
+   "soru": "Utandıkları bir eylemi düşünen kişiler W_ _ H ve S_ _ P parçalarını nasıl tamamlamaya yatkındır?",
+   "secenekler": [
+    "WISH ve SOUP",
+    "WISH ve SOAP",
+    "WASH ve SOUP",
+    "WASH ve SOAP"
+   ],
+   "aciklama": "Utanç temizlenme fikrini hazırlar: WASH (yıkamak) ve SOAP (sabun). Buna bağlı dürtü Lady Macbeth etkisi olarak adlandırılır."
+  },
+  {
+   "soru": "Telefonda “yalan söyleyen” katılımcılar hangi ürünü tercih etti?",
+   "secenekler": [
+    "Gargarayı",
+    "Sabunu",
+    "Bulaşık deterjanını",
+    "Pili"
+   ],
+   "aciklama": "Temizlenme günaha karışan beden bölümüne özgüdür: telefonda yalan → ağız → gargara; e-postada yalan → el → sabun."
+  },
+  {
+   "soru": "Kahneman'a göre hazırlama etkilerinin büyüklüğü hakkında doğru olan hangisi?",
+   "secenekler": [
+    "Etkiler hem çok sağlam hem de çok büyüktür",
+    "Sağlamdır ama mutlaka büyük değildir",
+    "Etkiler büyüktür ama hiç tekrarlanamaz",
+    "Etkiler yalnızca laboratuvarda ortaya çıkar"
+   ],
+   "aciklama": "Yazara göre etkiler sağlam ama mutlaka büyük değil: Yüz seçmenden yalnızca birkaç kararsızın oyu değişir; yine de birkaç yüzde bir seçimi değiştirebilir."
+  },
+  {
+   "soru": "Kahneman, hazırlama sonuçlarının kendimiz için geçerli olduğuna neden inanmakta zorlandığımızı nasıl açıklar?",
+   "secenekler": [
+    "Çünkü deneylerin katılımcıları yalnızca üniversite öğrencileriydi",
+    "Çünkü öznel deneyimimizde hiçbir şeye karşılık gelmezler",
+    "Çünkü sonuçlar istatistiksel tesadüflerden ibarettir",
+    "Çünkü hazırlama yalnızca Sistem 2'yi etkiler"
+   ],
+   "aciklama": "Öznel deneyim Sistem 2'nin kendine anlattığı hikâyedir; hazırlama Sistem 1'de olur ve ona bilinçli erişimimiz yoktur."
+  },
+  {
+   "soru": "Dürüstlük kutusu deneyinde ilk haftanın (gözler) ortalama katkısı litre süt başına ne kadardı?",
+   "secenekler": [
+    "15 pens",
+    "35 pens",
+    "50 pens",
+    "70 pens"
+   ],
+   "aciklama": "İlk hafta gözler varken 70 pens; ikinci hafta çiçeklerle yaklaşık 15 pense düştü."
+  },
+  {
+   "soru": "Timothy Wilson'ın kitabının adı ve Kahneman'ın ona göndermesi neyi anlatır?",
+   "secenekler": [
+    "“Kendimize Yabancılar”: içimizdeki yabancıyı nadiren görürüz",
+    "“Görünmez Goril”: dikkatin ve algının sınırlarını anlatır",
+    "“Kara Kuğu”: beklenmedik olayların etkisini anlatır",
+    "“Akış”: zahmetsiz konsantrasyonu anlatır"
+   ],
+   "aciklama": "Kahneman, Wilson'ın “Strangers to Ourselves” kitabına atıfla, davranışımızın çoğunu yönlendirebilen ama nadiren fark ettiğimiz yabancının Sistem 1 olduğunu söyler."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Muz – Kusmuk",
+   "arka": "İki kelime otomatik bir tiksinti tepkisi, nedensel bir hikâye, ilgili kavramlara hazırlık ve hafif şaşkınlık yaratır."
+  },
+  {
+   "on": "Çağrışımsal aktivasyon",
+   "arka": "Uyanan fikirlerin başka pek çok fikri tetiklemesi; beyinde yayılan bir faaliyet çağlayanı."
+  },
+  {
+   "on": "Çağrışımsal tutarlılık",
+   "arka": "Bilişsel, duygusal ve fiziksel tepkilerin birbirini güçlendirdiği, çeşitli ama bütünleşik örüntü."
+  },
+  {
+   "on": "Bedenleşmiş biliş (embodied)",
+   "arka": "Yalnızca beyinle değil bedenle de düşünürüz; bedensel tepki yorumun parçasıdır."
+  },
+  {
+   "on": "Hume'un üç ilkesi",
+   "arka": "Benzerlik, zamanda ve mekânda yakınlık, nedensellik (1748)."
+  },
+  {
+   "on": "Çağrışım bağ türleri",
+   "arka": "Neden→sonuç (virüs→soğuk algınlığı), şey→özellik (misket limonu→yeşil), şey→kategori (muz→meyve)."
+  },
+  {
+   "on": "Hazırlama etkisi (priming)",
+   "arka": "Bir kelimeye maruz kalmanın ilgili kelimelerin akla gelme kolaylığını değiştirmesi (EAT→SOUP, WASH→SOAP)."
+  },
+  {
+   "on": "Florida etkisi",
+   "arka": "Yaşlılık kelimeleriyle cümle kuran öğrenciler koridorda daha yavaş yürüdü ve etkiyi fark etmedi (Bargh)."
+  },
+  {
+   "on": "İdeomotor etki",
+   "arka": "Bir fikrin bir eylemi etkilemesi; ters yönde de çalışır (yavaş yürümek yaşlılık kelimelerini hazırlar)."
+  },
+  {
+   "on": "Kalem deneyi",
+   "arka": "Kalemle farkında olmadan gülümseyenler Far Side karikatürlerini kaş çatanlardan daha komik buldu."
+  },
+  {
+   "on": "Baş sallama deneyi",
+   "arka": "Başını evet diye sallayanlar radyo başyazılarını kabule, hayır diye sallayanlar reddetmeye yatkındı."
+  },
+  {
+   "on": "“Sakin ve nazik davran”",
+   "arka": "Kitaba göre çok iyi bir öğüt: Davranış duyguyu hazırlar, gerçekten sakin ve nazik hissedebilirsin."
+  },
+  {
+   "on": "Arizona 2000",
+   "arka": "Sandık okuldayken okul fonuna destek daha yüksekti; sınıf resimleri de desteği artırdı."
+  },
+  {
+   "on": "Para hazırlaması (Vohs)",
+   "arka": "Daha bağımsız, daha bencil, yardıma isteksiz, yalnızlığı tercih eden davranış; sandalyeler 118 cm'ye karşı 80 cm."
+  },
+  {
+   "on": "Lady Macbeth etkisi",
+   "arka": "Ruhun lekelendiği hissi bedeni temizleme isteğini tetikler (utanç → WASH, SOAP; sırtından bıçaklamak → sabun, dezenfektan)."
+  },
+  {
+   "on": "Yalanın organı",
+   "arka": "Telefonda yalan söyleyenler gargarayı, e-postada yalan söyleyenler sabunu tercih etti."
+  },
+  {
+   "on": "Dürüstlük kutusu",
+   "arka": "Göz afişli haftalarda katkılar çiçekli haftalara göre neredeyse üç kat yüksekti (ilk hafta 70 pens, ikinci hafta ~15 pens)."
+  },
+  {
+   "on": "Kendimize yabancılar",
+   "arka": "Timothy Wilson'ın kitabı; Kahneman'a göre o yabancı, davranışımızın çoğunu yönlendiren Sistem 1'dir."
+  },
+  {
+   "on": "Söz: “Üniformalı bütün bu insanları görmek yaratıcılığı hazırlamaz.”",
+   "arka": "Ortamdaki semboller davranışı ve düşünceyi hazırlayabilir."
+  },
+  {
+   "on": "Söz: “Dünya düşündüğünden çok daha az anlamlıdır. Tutarlılık çoğunlukla zihninin çalışma biçiminden gelir.”",
+   "arka": "Çağrışımsal tutarlılık, dünyayı olduğundan daha anlamlı gösterir."
+  },
+  {
+   "on": "Söz: “Kusur bulmaya hazırlanmışlardı ve tam olarak bunu buldular.”",
+   "arka": "Hazırlanan beklenti, neyin görüleceğini etkiler."
+  },
+  {
+   "on": "Söz: “Sistem 1'i bir hikâye kurdu, Sistem 2'si de inandı. Hepimizin başına gelir.”",
+   "arka": "İzlenimler Sistem 2'nin onayıyla inanca dönüşür."
+  },
+  {
+   "on": "Söz: “Kendimi gülümsemeye zorladım ve gerçekten daha iyi hissediyorum!”",
+   "arka": "Yüz ifadesi ile duygu arasındaki karşılıklı bağ."
+  }
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "Bu grafikte dürüstlük kutusuna yapılan katkılar hakkında hangi örüntü görülüyor?",
+   "secenekler": [
+    "Çiçek haftalarında katkılar sürekli olarak daha yüksektir",
+    "Göz haftalarında katkılar çiçek haftalarından yüksektir",
+    "Katkılar haftadan haftaya düzenli olarak artmaktadır",
+    "Afişin türü ile katkılar arasında hiçbir anlamlı ilişki görülmüyor"
+   ],
+   "aciklama": "Göz haftalarında (siyah noktalar) katkılar çiçek haftalarından (beyaz noktalar) sürekli yüksektir; ortalamada neredeyse üç kat. Sembolik bir izlenme hatırlatması davranışı değiştirdi."
+  },
+  {
+   "soru": "Grafiğe göre ilk hafta (gözler) ile ikinci hafta (çiçekler) arasındaki fark yaklaşık nedir?",
+   "secenekler": [
+    "0,70 sterlinden yaklaşık 0,15 sterline düşüş",
+    "0,15 sterlinden yaklaşık 0,70 sterline çıkış",
+    "İki hafta arasında neredeyse hiçbir fark yok",
+    "0,40 sterlinden yaklaşık 0,35 sterline hafif düşüş"
+   ],
+   "aciklama": "Kitaba göre ilk hafta litre süt başına ortalama 70 pens ödendi; ikinci hafta çiçek afişiyle katkılar yaklaşık 15 pense düştü."
+  }
+ ]
+}

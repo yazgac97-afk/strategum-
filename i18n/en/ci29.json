@@ -1,0 +1,459 @@
+{
+"id": "ci29",
+"kitap": "cialdini",
+"bolum": "Chapter 4 — Social Proof: Truths Are Us",
+"baslik": "Similarity and the Werther Effect: We Imitate Those Like Us",
+"alt": "From lost wallets to Tommy in the pool to the copycat behavior that follows the news",
+"ozet": "The second condition under which social proof works is similarity: we are most influenced by the behavior of people most like ourselves. In this module you will learn about the lost-wallet experiment, the power of same-age models over children, and three-year-old Tommy, who persuaded Cialdini's son to swim. Then we examine sociologist David Phillips's studies of the “Werther effect,” which show that imitative behavior increases among similar people after widely publicized suicide stories, and how violence in the news spreads to similar victims.",
+"dersler": [
+{
+"baslik": "The second condition: similarity",
+"metin": "Besides uncertainty, social proof has another important operating condition: similarity. According to Cialdini, the principle operates most powerfully when we are observing the behavior of people just like us; their conduct gives us the greatest insight into what constitutes correct behavior for ourselves. So we are more inclined to follow the lead of a similar person than a dissimilar one. The author links this to the growing number of average-person-on-the-street testimonials on television: advertisers know that one successful way to sell a product to ordinary viewers, the largest market, is to show that other “ordinary” people like and use it. Soft drinks, pain relievers or detergents, it makes no difference; we keep hearing praise from people who look like “just anybody.”",
+"noktalar": [
+"Social proof is strongest when we watch people like us",
+"We are more inclined to follow a similar person",
+"That is why man-on-the-street ads are common",
+"The largest market is the ordinary viewer"
+]
+},
+{
+"baslik": "The lost-wallet experiment: 33 percent versus 70 percent",
+"metin": "Psychologists at Columbia University placed wallets in various locations around midtown Manhattan. Each wallet contained $2.00 in cash, a $26.30 check, and the owner's name and address. It also contained a letter showing that the wallet had actually been lost twice: a man who had found it earlier wrote that he intended to return it to its owner and that helping made him feel good; the wallet was inside an envelope addressed to the owner, so the first finder appeared to have dropped it on his way to the mailbox. The researchers varied a single feature of the letter: some letters were written in standard English by an ordinary American, others in broken English by someone who said he was a recently arrived foreigner. When the first finder was seen as dissimilar, only 33 percent of the wallets were returned; when he was seen as similar, the figure rose to 70 percent.",
+"noktalar": [
+"In the wallet: $2, a $26.30 check, identification",
+"The letter: the previous finder had meant to return it",
+"The variable: standard English or broken English",
+"Dissimilar finder: 33% returned; similar finder: 70% returned"
+]
+},
+{
+"baslik": "Similarity in children: same-age peer leaders and the dentist film",
+"metin": "This tendency appears not only in adults but in children too. Health researchers found that a school-based antismoking program had lasting effects only when it used same-age peer leaders as teachers. In another study, children who watched a film of a child's positive visit to the dentist lowered their own dental anxiety principally when they were the same age as the child in the film. Cialdini says he wishes he had known about this second study a few years earlier, when he was trying to reduce a different kind of anxiety in his son, Chris.",
+"noktalar": [
+"Antismoking program: lasting effects only with same-age peer leaders",
+"Dentist film: anxiety fell most among children of the same age",
+"Children, too, model themselves on similar others",
+"Age similarity matters when choosing a model"
+]
+},
+{
+"baslik": "Chris and Tommy: “I'm three years old, and Tommy is three years old”",
+"metin": "Because Cialdini lived in Arizona, where backyard pools are plentiful and several small children drown every year, he was determined to teach his son Chris to swim at an early age. Chris was not afraid of the water; he loved it, but he refused to go into the pool without his inflatable ring. For two months, coaxing, talking and shaming failed; a hulking graduate student he hired to help, a former lifeguard and swimming instructor, failed too. Soon afterward, when the author went to pick Chris up early from the day camp he attended, he saw him run off the diving board and jump into the deepest part of the pool; as the author frantically pulled off his shoes, Chris surfaced and paddled to the side. Asked how he could swim without his ring, Chris explained: “Well, I'm three years old, and Tommy is three years old. And Tommy can swim without a ring, so that means I can too.” The author could have kicked himself for not realizing beforehand that Chris would look for the most relevant information about what he could do to little Tommy, not to a six-foot-two-inch graduate student; had he arranged a weekend swimming afternoon with Tommy's parents, he might have saved himself two months.",
+"noktalar": [
+"Two months of coaxing and an expert teacher: no result",
+"Peer Tommy's example: success the same day",
+"Chris's logic: “Tommy can swim without a ring, so that means I can too”",
+"To persuade a child, find a similar peer model"
+]
+},
+{
+"baslik": "An unbelievable statistic: crashes after suicide stories",
+"metin": "According to Cialdini, the most telling illustration of the impact of similar others starts with a seemingly nonsensical statistic: after a suicide has made front-page news, private planes, corporate jets and airliners begin falling out of the sky at an alarming rate. For example, it has been shown that immediately after certain kinds of highly publicized suicide stories, the number of people who die in commercial-airline crashes increases by 1,000 percent. Even more alarming, the increase is not limited to airplane deaths; automobile fatalities shoot up as well. What could possibly cause this?",
+"noktalar": [
+"Plane crashes increase after front-page suicide stories",
+"In some cases a 1,000% increase in commercial-airline crash deaths",
+"Traffic fatalities increase too",
+"The question: What causes this?"
+]
+},
+{
+"baslik": "Why is the “social conditions” explanation wrong?",
+"metin": "The first explanation that comes to mind is this: the same social conditions that drive some people to suicide (economic crisis, rising crime, international tension) make others angry, impatient, tense or distracted; if these people are driving, flying or maintaining cars and planes, crashes increase. But another statistic shows this is not so: fatal crashes increase dramatically only in the regions where the suicide was highly publicized. In places with similar social conditions whose newspapers did not carry the story, no comparable increase appears. Moreover, within the regions where the story spread, the more publicity the suicide received, the larger the subsequent increase in crashes. So it is not shared social events that produce the crashes, but the published story itself.",
+"noktalar": [
+"The claim: the same social stress raises both suicides and crashes",
+"But the increase occurs only where the story spread",
+"Wider publicity → a larger increase",
+"The cause is the story itself"
+]
+},
+{
+"baslik": "The “bereavement” explanation doesn't work either: one death, many deaths",
+"metin": "Another proposal was the “bereavement” explanation: because front-page suicides often involve well-known and respected people, their deaths shock and sadden many people; distracted and preoccupied, they become less careful around cars and planes. This explanation could account for the link between the amount of publicity and the crashes: the more people hear the story, the more sad and careless people there are. But it cannot explain a startling fact: stories of people who die alone by suicide increase only single-fatality crashes, while stories involving suicide plus murder increase only multiple-fatality crashes. Simple grief could not produce such a specific pattern.",
+"noktalar": [
+"The bereavement explanation: grief causes carelessness",
+"It could explain the publicity–crash link",
+"But a single-death story → single-death crashes",
+"A multiple-death story → multiple-death crashes; grief can't explain this"
+]
+},
+{
+"baslik": "The Werther effect: from Goethe to David Phillips",
+"metin": "Sociologist David Phillips of the University of California at San Diego believes the answer is the “Werther effect.” More than two centuries ago, the great man of German literature, Goethe, published the novel The Sorrows of Young Werther, in which the hero, Werther, commits suicide. The book brought Goethe immediate fame but also sparked a wave of emulative suicides across Europe; the effect was so powerful that authorities in several countries banned the novel. Phillips showed that the effect continues today: immediately after a front-page suicide story, the suicide rate rose dramatically in the regions where the story was highly publicized. In U.S. statistics from 1947 to 1968, he found that within two months after every front-page suicide story, an average of fifty-eight more people than usual killed themselves. The increase occurred mainly where the story was widely publicized, and the wider the publicity, the greater the increase. According to Phillips, certain troubled people were deciding how to act on the basis of what another troubled person had done.",
+"noktalar": [
+"Goethe's novel led to copycat suicides in Europe and was banned in several countries",
+"Phillips: U.S. data, 1947–1968",
+"After each front-page story, an average of 58 extra suicides within two months",
+"Wider publicity → more imitation",
+"The darkest example of social proof"
+]
+},
+{
+"baslik": "Imitation disguised as an accident: the idea that explains all the data",
+"metin": "Phillips argues that all the excess deaths following front-page suicide stories can be explained as the same thing: copycat suicides. Some people do it openly, and the suicide rate rises. Others, for reasons such as protecting their reputations, sparing their families shame and hurt, or allowing their dependents to collect on insurance policies, do not want to appear to have killed themselves; they would rather seem to have died accidentally, and they furtively cause the wreck of a car or plane they are operating or riding in. Cialdini finds this idea brilliant because it explains all the data: that crashes increase after the stories, that they increase most after the most widely publicized stories, that they increase only in regions where the story spread, and that single-victim stories lead to single-victim crashes while multiple-victim stories lead to multiple-victim crashes. The key is imitation.",
+"noktalar": [
+"All the excess deaths may be copycat suicides",
+"Some are hidden in the guise of accidents",
+"Reasons for hiding: reputation, family, insurance",
+"The idea explains the whole pattern of data: the key is imitation"
+]
+},
+{
+"baslik": "Phillips's confirmed predictions: lethality and age similarity",
+"metin": "A second valuable feature of Phillips's idea is that it predicts new facts not previously known. If the crashes really are copycat suicides, they should be more deadly. Looking at the records, he found that the average number of people killed in a commercial-airliner crash was more than three times greater if the crash happened one week after a front-page suicide story than if it happened one week before. Traffic statistics showed something similar: victims of fatal car wrecks that followed front-page suicide stories died four times more quickly than normal. The second prediction concerned similarity: if social proof is involved, imitators should imitate those like themselves. Examining single-car, single-driver crashes, Phillips compared the age of the person in the story with the age of drivers killed in such crashes right afterward: when the story described a young person's suicide, the drivers who died were young; when it described an older person's suicide, older drivers died.",
+"noktalar": [
+"Airliner crash deaths: a week after the story, more than 3 times those a week before",
+"Traffic crash victims die 4 times more quickly than normal",
+"In single-car crashes, driver age matches the age of the person in the story",
+"The similarity principle operates even in the gravest decisions"
+]
+},
+{
+"baslik": "Cialdini's precautions and the prize fights: violence spreading to similar victims",
+"metin": "Cialdini says the age-matching finding leaves him wholly convinced and at the same time wholly amazed: social proof is wide-ranging and powerful enough to influence even the fundamental decision of life or death, and many innocent people die in the process. He has been affected enough by these statistics that he takes note of front-page suicide stories and changes his behavior in the period afterward: he is especially cautious when driving, avoids extended trips requiring a lot of air travel, and if he must fly, buys substantially more flight insurance than usual. Phillips's subsequent research shows a similar copycat pattern in homicides: after heavyweight championship prize fights covered on network evening news between 1973 and 1978, the U.S. homicide rate rose measurably. When a black fighter lost, homicides of young black male victims rose over the next ten days; when a white fighter lost, homicides of young white male victims rose. According to the author, widely publicized aggression, whether directed at oneself or at others, tends to spread to similar victims.",
+"noktalar": [
+"Cialdini: more careful driving after such stories, less flying, more insurance",
+"Increase in the homicide rate after prize fights (1973–1978)",
+"The losing fighter's race matched the victims over the next 10 days",
+"Aggression spreads to similar victims"
+]
+}
+],
+"puf": [
+"If you want to persuade someone to adopt a behavior, show that the people most like them do the same; similarity in age, occupation and circumstances matters.",
+"If you want your child to overcome a fear, use the example of a same-age peer rather than experts; it was Tommy who got Chris swimming.",
+"Remember that “someone like you” testimonials in ads may be selected or staged.",
+"Introducing a newcomer to a colleague with a similar background who has succeeded speeds up their integration.",
+"When designing a training or information program, have the message delivered by people similar to the target audience; same-age peer leaders leave a lasting effect.",
+"To protect yourself: when you feel the urge to do something because someone very like you did it, consider separately whether it is right for you too.",
+"When giving examples from different people in a campaign, feature faces in which the target audience can see itself; similarity increases persuasive power.",
+"The power of social proof works not only in shopping decisions but even in very grave decisions; don't underestimate the effect of behavior examples that spread.",
+"Choose the models in your life consciously: whichever “similar others” you watch, you may drift toward their behavior without realizing it.",
+"When working on your social anxiety, seeing someone like you take a brave step is a powerful motivator; seek out such examples deliberately.",
+"The wallet experiment in the book shows that you follow even a good example less if you think the person setting it is unlike you; notice this effect of prejudice."
+],
+"senaryolar": [
+{
+"durum": "Your twelve-year-old daughter is afraid of math and says, “I can't do it.” You have her watch videos of a professor explaining the beauty of mathematics, but it doesn't help.",
+"soru": "According to the findings in this chapter, which approach is most effective?",
+"secenekler": [
+"Showing peers her age who struggled with math and succeeded",
+"Explaining the importance of math to her at length every day",
+"Finding a video by an even more famous professor",
+"Promising her a big reward for success in math"
+],
+"aciklama": "As in the dentist film and the Chris–Tommy example, children are most influenced by peers their own age. A similar model is more persuasive than an expert."
+},
+{
+"durum": "A city council is designing a school program to reduce smoking among teenagers. The options include lectures by doctors, videos of famous athletes, and peer leaders chosen from among the students' own age group.",
+"soru": "According to the book, which is most suitable for a lasting effect?",
+"secenekler": [
+"A program run by same-age peer leaders",
+"Lectures given only by doctors",
+"One-off videos of famous athletes",
+"Brochures describing the harms of smoking"
+],
+"aciklama": "Health researchers found that the school-based antismoking program had lasting effects only when it used same-age peer leaders."
+},
+{
+"durum": "In a product ad, “ordinary” people who seem to have been picked off the street praise the product. You feel similar to these people and are inclined to buy it.",
+"soru": "In light of this chapter, which thought is wisest?",
+"secenekler": [
+"These people are like me, so the product is surely good for me too",
+"Ordinary people's praise is more reliable than experts' opinions",
+"Everyone who appears in ads is always a real user anyway",
+"Recognizing the similarity effect and weighing the product by my own criteria"
+],
+"aciklama": "Advertisers know that ordinary-person testimonials persuade through similarity. Recognizing the effect lets you decide according to your own needs."
+},
+{
+"durum": "You've started a new job and are undecided about joining the company's volunteer program. One day you see that a colleague from your department, also newly hired like you, has joined the program, and you suddenly feel the urge to join.",
+"soru": "Which principle best explains this urge?",
+"secenekler": [
+"Fear of missing out because of scarcity",
+"Respect for authority is determining your decision",
+"The behavior of a similar person is the strongest social proof",
+"The need to stay consistent with a promise you made earlier"
+],
+"aciklama": "According to Cialdini, social proof works most powerfully when we watch the behavior of people like us. Here the effect is working in a positive direction, but recognizing the principle is important."
+},
+{
+"durum": "You work at a charity and are running a campaign to return lost items to their owners. You want to use an example story on the poster.",
+"soru": "According to the lost-wallet experiment, which story would be more effective?",
+"secenekler": [
+"A story of a very famous person returning an item",
+"The story of someone similar to the target audience",
+"An official statement from a police officer",
+"A chart showing statistics on lost items"
+],
+"aciklama": "When the first finder of the wallet was seen as similar, the return rate rose from 33 percent to 70 percent. People follow the example of those like themselves more."
+},
+{
+"durum": "A friend with social anxiety can't find the courage to speak up in a group. You had them watch videos of a charismatic speaker, but they say, “I'm not that person.”",
+"soru": "According to the similarity principle, how can you help them?",
+"secenekler": [
+"Having them watch videos of even more charismatic speakers",
+"Telling them the story of someone like them who overcame their anxiety",
+"Telling them over and over that their fear is meaningless",
+"Forcing them onto a stage unprepared"
+],
+"aciklama": "People follow not models unlike themselves but those who are similar. For two months an expert couldn't persuade Chris; same-age Tommy did."
+}
+],
+"sorular": [
+{
+"soru": "According to Cialdini, besides uncertainty, what is the important operating condition of social proof?",
+"secenekler": [
+"Respect for authority",
+"Reciprocity",
+"Perceived scarcity",
+"Similarity"
+],
+"aciklama": "Social proof works most powerfully when we are watching the behavior of people like us."
+},
+{
+"soru": "What was inside the wallets in the lost-wallet experiment?",
+"secenekler": [
+"$20 and a credit card",
+"$2, a check and identification",
+"Only a letter and a photograph",
+"$100 and a bus ticket"
+],
+"aciklama": "Each wallet contained $2.00 in cash, a $26.30 check, the owner's name and address, and the previous finder's letter."
+},
+{
+"soru": "In the lost-wallet experiment, which feature of the letter did the researchers vary?",
+"secenekler": [
+"The first finder's similarity to the reader",
+"How many pages the letter had",
+"Whether the letter was handwritten or typed",
+"The wallet owner's name and address"
+],
+"aciklama": "Some letters came in standard English from an ordinary American, others in broken English from a recently arrived foreigner."
+},
+{
+"soru": "When the first finder was seen as similar, what percentage of the wallets were returned?",
+"secenekler": [
+"About 33 percent",
+"50 percent",
+"70 percent",
+"90 percent"
+],
+"aciklama": "Similar finder: 70 percent returned; dissimilar finder: only 33 percent."
+},
+{
+"soru": "Under what condition did the school-based antismoking program have a lasting effect?",
+"secenekler": [
+"When doctors taught the lessons",
+"When parents joined the program",
+"When same-age peer leaders taught",
+"When the program lasted a year"
+],
+"aciklama": "The program had lasting effects only when it used same-age peer leaders as teachers."
+},
+{
+"soru": "Under what condition did the dentist film principally reduce children's anxiety?",
+"secenekler": [
+"When they watched the film several times",
+"When they watched the film with their parents",
+"When the film was animated",
+"When they were the same age as the child in the film"
+],
+"aciklama": "Anxiety fell principally when the viewing children were the same age as the child in the film."
+},
+{
+"soru": "What was Chris's swimming problem?",
+"secenekler": [
+"He was very afraid of water",
+"He wouldn't go in without his ring",
+"He was allergic to pool water",
+"He didn't like his swimming teacher"
+],
+"aciklama": "Chris loved the water but refused to go into the pool without his inflatable ring."
+},
+{
+"soru": "How did Chris decide to swim without his ring?",
+"secenekler": [
+"His father promised him a big reward",
+"He followed the example of his peer Tommy",
+"The former-lifeguard student persuaded him",
+"The camp instructor forced him into the water"
+],
+"aciklama": "Chris's logic was simple: he and Tommy were both three years old; if Tommy could swim without a ring, so could he."
+},
+{
+"soru": "According to the book, by how much did commercial-airline crash deaths increase after certain highly publicized suicide stories?",
+"secenekler": [
+"10 percent",
+"100 percent",
+"1,000 percent",
+"58 percent"
+],
+"aciklama": "Immediately after certain kinds of highly publicized suicide stories, the number of people dying in commercial-airline crashes increased by 1,000 percent."
+},
+{
+"soru": "Which finding refutes the “social conditions” explanation?",
+"secenekler": [
+"Crashes increasing only in winter",
+"Economic crises never occurring",
+"Crashes increasing only among young drivers",
+"The increase being limited to the story's region"
+],
+"aciklama": "In places with similar social conditions where the story did not spread, no increase appeared; the more the story spread, the more crashes increased."
+},
+{
+"soru": "Which finding can the “bereavement” explanation not explain?",
+"secenekler": [
+"Single-death story → single-death crashes",
+"Crashes increasing as the story spreads",
+"Celebrities' suicides being widely discussed",
+"People being careless when sad"
+],
+"aciklama": "Stories of a person dying alone increased only single-fatality crashes, and suicide-plus-murder stories only multiple-fatality crashes; grief cannot explain this specificity."
+},
+{
+"soru": "Where does the “Werther effect” get its name?",
+"secenekler": [
+"From Goethe's novel about suicide",
+"From the surname of a German sociologist",
+"From the city where a plane crash occurred",
+"From the code name of a psychology experiment"
+],
+"aciklama": "Goethe's novel The Sorrows of Young Werther led to copycat suicides in Europe and was banned in several countries."
+},
+{
+"soru": "According to Phillips's 1947–1968 U.S. data, on average how many more people than usual killed themselves in the two months after each front-page suicide story?",
+"secenekler": [
+"Five",
+"Fifty-eight",
+"Twelve",
+"One hundred twenty people"
+],
+"aciklama": "Phillips found an average of fifty-eight more suicides than usual within two months after every front-page suicide story."
+},
+{
+"soru": "According to Phillips, why do some people want their copycat suicide to look like an accident?",
+"secenekler": [
+"In order to become famous",
+"For reputation, family and insurance",
+"In order to harm others",
+"So as never to appear in the news"
+],
+"aciklama": "According to the book, to protect their reputations, to spare their families shame and hurt, or to allow their dependents to collect on insurance."
+},
+{
+"soru": "According to Phillips, how did the death toll in airliner crashes one week after a front-page suicide story compare with one week before?",
+"secenekler": [
+"It was more than 3 times greater",
+"It was half as large",
+"It was about the same",
+"It was ten times greater"
+],
+"aciklama": "The average number killed in crashes a week after the story was more than three times that of a week before; copycat crashes were more lethal."
+},
+{
+"soru": "How did similarity show up in Phillips's single-car crash data?",
+"secenekler": [
+"The drivers' gender matched the person in the story",
+"Crashes concentrated in the city of the person in the story",
+"The drivers' age matched the person in the story",
+"The drivers' occupation was the same as in the story"
+],
+"aciklama": "When a young person's suicide was reported, young drivers died in single-car crashes; when an older person's was reported, older drivers did."
+},
+{
+"soru": "How does Cialdini say he changes his behavior after front-page suicide stories?",
+"secenekler": [
+"He drives more carefully and flies less",
+"He stops reading newspapers entirely",
+"He prefers public transport",
+"He doesn't leave the house for a few days"
+],
+"aciklama": "He is more careful when driving, avoids long trips requiring air travel, and if he must fly, buys more flight insurance."
+},
+{
+"soru": "According to Phillips's analysis of prize fights, what happened in the ten days after a black fighter lost?",
+"secenekler": [
+"The overall homicide rate fell",
+"Nothing changed",
+"Homicides of young white men increased",
+"Young black male victims increased"
+],
+"aciklama": "When a black fighter lost, homicides of young black male victims increased; when a white fighter lost, homicides of young white male victims increased."
+}
+],
+"kartlar": [
+{
+"on": "Social proof, condition no. 2",
+"arka": "Similarity: we are most influenced by the behavior of those like us."
+},
+{
+"on": "Ordinary-person ads",
+"arka": "Showing ordinary viewers, the largest market, that “ordinary” people like the product."
+},
+{
+"on": "Lost-wallet experiment — contents",
+"arka": "Manhattan: $2, a $26.30 check, identification details and the previous finder's letter."
+},
+{
+"on": "Lost-wallet experiment — result",
+"arka": "Dissimilar finder (broken English): 33% returned. Similar finder (standard English): 70% returned."
+},
+{
+"on": "The school antismoking program",
+"arka": "Lasting effects only with same-age peer leaders."
+},
+{
+"on": "The dentist film",
+"arka": "Anxiety fell principally among children the same age as the child in the film."
+},
+{
+"on": "Chris and Tommy",
+"arka": "Two months of coaxing and a former-lifeguard teacher failed; same-age Tommy's example got him swimming in a day."
+},
+{
+"on": "Chris's words",
+"arka": "“Well, I'm three years old, and Tommy is three years old. And Tommy can swim without a ring, so that means I can too.”"
+},
+{
+"on": "Suicide stories and crashes",
+"arka": "After certain highly publicized stories, a 1,000% increase in commercial-airline crash deaths; traffic deaths rise too."
+},
+{
+"on": "The collapse of the “social conditions” explanation",
+"arka": "The increase occurs only where the story spread, in proportion to the publicity."
+},
+{
+"on": "The collapse of the “bereavement” explanation",
+"arka": "Single-death story → single-death crashes; multiple-death story → multiple-death crashes."
+},
+{
+"on": "The Werther effect",
+"arka": "Copycat suicides in Europe after Goethe's novel; today too, suicides increase after front-page stories."
+},
+{
+"on": "Phillips — the 1947–1968 finding",
+"arka": "An average of 58 extra suicides in the two months after each front-page suicide story."
+},
+{
+"on": "Hidden imitation",
+"arka": "Some disguise the imitation as an accident for reasons of reputation, family or insurance."
+},
+{
+"on": "Phillips's lethality prediction",
+"arka": "Plane crash deaths a week after the story were more than 3 times those a week before; traffic victims die 4 times more quickly."
+},
+{
+"on": "Phillips's similarity prediction",
+"arka": "The age of drivers killed in single-car crashes matches the age of the person in the story."
+},
+{
+"on": "Prize fights (1973–1978)",
+"arka": "Homicides rose after heavyweight fights covered on the news; young men of the losing fighter's race were more often victims within 10 days."
+},
+{
+"on": "Cialdini's precautions",
+"arka": "After such stories: more careful driving, less flying, more flight insurance if needed."
+}
+],
+"gorsel_sorular": []
+}

@@ -1,0 +1,1 @@
+gorsel_sorular[4] and [6]: the question calls the subject a "Fore man"; the book text only says "the Southeast Highlands of New Guinea" and never names the Fore, so this label is not supported by the source text.

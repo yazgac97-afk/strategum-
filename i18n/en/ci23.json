@@ -1,0 +1,464 @@
+{
+"id": "ci23",
+"kitap": "cialdini",
+"bolum": "Chapter 3 — Commitment and Consistency: Hobgoblins of the Mind",
+"baslik": "Public and Effortful Commitment: In Front of Everyone and the Hard Way",
+"alt": "Why do we cling more tightly to what we say openly and what we pay a price for?",
+"ozet": "According to Cialdini, commitment becomes far more lasting when it is made in front of others and when it requires effort. In this module you will learn about Deutsch and Gerard's line-estimation experiment, jury voting, the story of the woman who handed out cards to quit smoking, and why initiation ceremonies are so harsh. Aronson and Mills's classic study explains why we value more highly what we have struggled to get.",
+"dersler": [
+{
+"baslik": "Public commitments are lasting commitments",
+"metin": "One reason written statements genuinely change people is that they can so easily be made public. The Chinese in Korea knew well that public commitments tend to be lasting commitments. A prisoner who wrote a political essay they liked might find it posted around camp, be asked to read it in a discussion group, or even read it on the camp radio broadcast. As far as they were concerned, the more public the better. The reason: whenever we take a stand that is visible to others, a drive arises to maintain that stand in order to look like a consistent person. An inconsistent person is seen as fickle, uncertain or unstable, while a consistent person is seen as trustworthy and sound; so the more public a stand, the more reluctant we are to change it.",
+"noktalar": [
+"Public stands are harder to change",
+"The Chinese posted, had read aloud and broadcast the essays",
+"The reason: the need to look consistent",
+"The more visible, the more rigid"
+]
+},
+{
+"baslik": "Deutsch and Gerard's line experiment",
+"metin": "Social psychologists Morton Deutsch and Harold Gerard asked college students to estimate the length of lines they were shown. One group wrote down their estimates, signed them and handed them to the experimenter: a public commitment. A second group wrote their estimates on a Magic Writing Pad and erased them by lifting the plastic cover before anyone could see: a private commitment. A third group simply kept their estimates in mind. Then all of them were given new information suggesting their first estimates were wrong, and a chance to change them. Those who had never written anything down were the least loyal to their first estimates. Even those who wrote and erased them for a moment were significantly more resistant. The most stubborn of all were those who had recorded their estimates publicly.",
+"noktalar": [
+"Three groups: public, private (Magic Pad), never written",
+"Those who never wrote changed their minds most easily",
+"Even anonymous writing increased resistance",
+"Public commitment produced the most stubborn stance"
+]
+},
+{
+"baslik": "Show of hands or secret ballot in juries?",
+"metin": "This stubbornness appears even in situations where accuracy should matter more than consistency. In one study of six- or twelve-person experimental juries deciding a close case, hung juries (juries unable to reach a verdict) were significantly more frequent when jurors expressed their opinions with a visible show of hands rather than by secret ballot. Jurors who had stated their initial views publicly were reluctant to change them publicly as well. Cialdini's practical advice: if you ever find yourself the foreperson of such a jury, you can reduce the risk of deadlock by choosing a secret rather than a public ballot.",
+"noktalar": [
+"Show of hands → more hung juries",
+"A public view makes a public change of mind harder",
+"A secret ballot preserves flexibility",
+"Consistency can win out even when accuracy matters"
+]
+},
+{
+"baslik": "Weight-loss clinics: show your goal to everyone",
+"metin": "Deutsch and Gerard's finding can be put to good use for getting rid of bad habits. Many weight-reduction clinics know that a person's private decision to lose weight may be too weak to withstand bakery windows, wafting cooking scents and late-night dessert commercials. So they buttress the decision with public commitment: they require clients to write down an immediate weight-loss goal and show it to as many friends, relatives and neighbors as possible. Clinic operators report that this simple technique frequently works where all else has failed.",
+"noktalar": [
+"A private decision is weak against temptation",
+"Write the goal and show it to everyone",
+"Public commitment supports willpower",
+"Simple but often effective"
+]
+},
+{
+"baslik": "The San Diego woman who quit smoking: a promise made with cards",
+"metin": "You don't need a clinic to make public commitment your ally. A San Diego woman describes how, every time a new study came out showing that smoking causes cancer, she decided to quit and never could. Because she was a proud person and it bothered her to look bad in others' eyes, she decided to use that pride. She made a list of the people whose respect she wanted, wrote on the back of blank business cards, “I promise you that I will never smoke another cigarette,” and within a week gave a signed card to her father, her brother, her boss, her best friend and her ex-husband. Last of all, she handed a card to the man she was dating, whom she was crazy about and who worked in the same building, and walked away without saying anything. Whenever she craved a cigarette, which happened a thousand times, she pictured how the people on her list would think of her, and she never took another puff. She later realized the man was not worth much at all, but in a way she is grateful to him because he saved her life.",
+"noktalar": [
+"Make a written, signed promise to people you respect",
+"Pride combined with public commitment becomes a powerful ally",
+"When the craving comes, remember the promise and those people",
+"Not the man himself but the promise made to him did the work"
+]
+},
+{
+"baslik": "Effort strengthens commitment: the Thonga initiation",
+"metin": "Another reason written commitments are effective is that they require more work than verbal ones; the evidence shows that the more effort goes into a commitment, the more it influences the attitudes of the person who made it. Among the Thonga tribe of southern Africa, every boy must go through an elaborate initiation ceremony before he can be counted a man of the tribe. As described by anthropologists Whiting, Kluckhohn and Anthony, boys between 10 and 16 are sent to a “circumcision school” held every 4 or 5 years and are secluded for about three months in the “yard of mysteries.” During this time they undergo six major trials: beatings, exposure to cold, thirst, eating of unsavory foods, punishment, and the threat of death.",
+"noktalar": [
+"More effort → stronger attitude change",
+"Thonga: ages 10–16, a ceremony of about three months",
+"Six trials: beatings, cold, thirst, unsavory food, punishment, threat of death",
+"The goal: full membership in the tribe"
+]
+},
+{
+"baslik": "Hell Week: the same six trials",
+"metin": "Cialdini says these tribal rites are remarkably similar, in principle and even in detail, to the traditional “Hell Week” of college fraternities. Pledges go through activities designed to test the limits of physical exertion, psychological strain and social embarrassment; those who endure are accepted as full members. Drawing on newspaper reports, the author shows that each of the Thonga's six trials has its counterpart in these rituals: a high-school student hospitalized with internal injuries from a beating, a student left in the hills in thin clothing who died of exposure, pledges kept for days with only salty food and nothing to drink, a young man who choked to death after being forced to swallow oil-soaked raw liver, a pledge whose feet were broken for forgetting part of a ritual incantation, and another who was told to dig his “own grave” and suffocated when the sides collapsed. These examples show that although the rituals usually end in mere exhaustion, they can sometimes have very serious consequences.",
+"noktalar": [
+"Fraternities and tribal ceremonies share the same structure",
+"Each of the six trials has a counterpart in newspaper reports",
+"Some rituals ended in death",
+"The pledge who endures becomes a full member"
+]
+},
+{
+"baslik": "These rites will not die: resistance to bans and to “Help Week”",
+"metin": "Tribal and fraternity rites share another feature: they simply will not die. Colonial governments and university administrations have tried threats, social pressure, legal action, banishment, bribes and bans; none succeeded. Even when change is seen while authorities watch closely, it is mostly for show; the harsh trials continue secretly until the pressure passes. On some campuses, attempts to replace dangerous hazing with a “Help Week” of civic service, or to take direct control of initiations, were either slyly circumvented or met with outright resistance. After the death at the University of Southern California, when the president required that all pledging activities be approved in advance and that adult advisers be present at initiations, one national magazine reported that the resulting riot was so violent that city police and fire detachments were afraid to enter campus. Some administrators gave up, saying that hazing, like sex or alcohol, cannot be banned, and that if forbidden it will go underground.",
+"noktalar": [
+"Bans, punishment, bribes — none worked",
+"Change for show under supervision, then it continues secretly",
+"The “Help Week” substitute was rejected",
+"The new rules at USC triggered a riot"
+]
+},
+{
+"baslik": "The problem lies not in the people but in the ceremony",
+"metin": "Some have argued that these groups are made up of twisted individuals who enjoy harming others, but the evidence does not support this. Studies of fraternity members' personality traits show them to be, if anything, slightly healthier than other college students in their psychological adjustment. Fraternities are also willing to take part in beneficial community projects, but they are not willing to substitute those projects for their initiation ceremonies. A survey at the University of Washington found that most of the chapters examined had some type of Help Week tradition, but it was held in addition to Hell Week; in only one case was the service directly related to initiation. The resulting picture: normal, well-adjusted, socially concerned people become abnormally harsh as a group only right before admitting new members. So the culprit is the ceremony itself; its severity must serve some vital function for the group.",
+"noktalar": [
+"Members are psychologically slightly healthier than average",
+"Service projects exist but do not replace the ceremony",
+"The harshness appears only just before new members are admitted",
+"The harshness serves a function for the group"
+]
+},
+{
+"baslik": "Aronson and Mills (1959): what is hard-won is valued more",
+"metin": "According to Cialdini, the answer lies in a 1959 study by Elliot Aronson and Judson Mills. The researchers wanted to test whether people who go through a great deal of trouble or pain to attain something value it more than those who attain the same thing with minimal effort, and they chose the initiation ceremony as the best place to examine it. College women who endured a severely embarrassing initiation to gain access to a sex discussion group convinced themselves that their new group and its discussions were extremely valuable, even though the other group members had been rehearsed in advance to be as “worthless and uninteresting” as possible. Those who went through a mild initiation or none at all rated the group decidedly less positively. Additional research using pain instead of embarrassment found the same result: the more electric shock a woman received during the initiation, the more interesting, intelligent and desirable she found her group. In addition, a study of fifty-four tribal cultures found that those with the most stringent initiation ceremonies had the greatest group solidarity.",
+"noktalar": [
+"A tough initiation → the group rises in value in one's eyes",
+"Even a boring group was judged valuable",
+"More shock → a more attractive group",
+"54 cultures: harshest ceremony = strongest solidarity",
+"The harshness is not sadism but a tool for group survival"
+]
+},
+{
+"baslik": "Military training: Styron's account and the cadet expelled from West Point",
+"metin": "Military organizations are by no means exempt from these processes. The novelist William Styron, a former Marine, describes in bitter terms the hours of drill under the burning sun, the humiliations and the harshness of the drill sergeants; yet he says that no ex-Marine of his acquaintance fails to view the training as a crucible out of which he emerged more resilient and braver. Why should we believe a writer, one might ask. Cialdini gives a real case: West Point cadet John Edwards was expelled from the academy in 1988. Edwards ranked academically near the top of his eleven-hundred-member class; he had not been unable to bear the ritual, nor had he been aberrantly cruel to new cadets. His offense was that he refused to subject newcomers to what he felt was “absurd and dehumanizing” treatment. According to the author, groups that want to create a lasting sense of solidarity and distinction will not easily give up the advantage of demanding initiations, neither for those who don't want to receive it nor for those who don't want to give it.",
+"noktalar": [
+"Boot camp: harsh but a crucible that creates solidarity",
+"Styron: sees the training as an experience that left people more resilient",
+"John Edwards (1988): expelled for refusing to inflict the harshness",
+"Groups do not easily give up demanding initiations"
+]
+}
+],
+"puf": [
+"If you want to quit a habit or reach a goal, write down your decision and show it to a few people you respect; public commitment supports your willpower.",
+"Before stating an opinion in front of everyone at a meeting, take into account that changing your mind will be harder if new information arrives later.",
+"To prevent deadlock in group decisions, use a secret ballot or collect written, anonymous opinions in the first round.",
+"In a negotiation, don't push the other side into a firm public stance; you corner them where they cannot back down.",
+"If you are finding it hard to change your own view, ask, “Am I defending this only because I told everyone earlier?”",
+"If you have put a great deal of effort into a club, program or relationship, keep in mind that you may be overestimating its value; effort inflates value.",
+"A hiring process or membership that is harder than necessary may lead you to see that organization as better than it really is.",
+"When building a team culture, use meaningful effort rather than hardship: shared, voluntary and valuable effort creates commitment; humiliation does harm.",
+"If someone asks you for an open promise (“Say it in front of everyone”), know that it will bind you more tightly, and decide accordingly.",
+"For your own benefit: send the promise you make for a hard change, in writing, to people whose opinion you value; in tough moments, think of how they see you.",
+"If you are asked to pay heavy costs to join a group, recognize that this may be aimed at artificially increasing group loyalty.",
+"Don't assume difficulty proves value; in Aronson and Mills's experiment, even an extremely boring group was judged valuable after a tough initiation."
+],
+"senaryolar": [
+{
+"durum": "At a team meeting, your manager says about a new project proposal, “Everyone state your view with a show of hands.” You think the proposal carries some risks, but most of the team seems to support it. New data will come in later.",
+"soru": "Based on Deutsch–Gerard and the jury studies, what could you suggest for a healthier decision process?",
+"secenekler": [
+"Everyone raising hands right away so the decision is settled quickly",
+"Collecting views secretly and revisiting them when the data arrive",
+"The manager deciding alone and informing the team",
+"Writing the views down with signatures and filing them away"
+],
+"aciklama": "Public and signed stands lock people into their first views. A secret ballot makes it easier to change one's mind when new data arrive and reduces deadlock."
+},
+{
+"durum": "A friend has been trying to quit smoking for months but starts again after a few days every time. They ask you for a concrete suggestion.",
+"soru": "According to the example in this chapter, which suggestion is most effective?",
+"secenekler": [
+"Continuing to try quietly without telling anyone about the decision",
+"Constantly postponing the quit date to a later date",
+"Making a signed, written promise to people they respect",
+"Focusing only on reading about the harms of smoking"
+],
+"aciklama": "The San Diego woman quit by giving signed cards to people whose respect she wanted. Pride combined with public commitment gave her powerful support in difficult moments."
+},
+{
+"durum": "To work at a company, you went through six rounds of interviews, a tough case study and a weekend-long assessment camp. After joining, you see some serious problems, yet you keep telling yourself, “This is a wonderful place.”",
+"soru": "According to Aronson and Mills's finding, how should you evaluate this feeling?",
+"secenekler": [
+"The effort invested may be inflating the company's value in your eyes",
+"Such a hard process proves the company really is excellent",
+"The problems are unimportant because being selected matters most",
+"Your feeling is completely objective and needs no questioning"
+],
+"aciklama": "People who put a lot of effort into attaining something value it more; even a boring group was judged valuable after a tough initiation. The problems should be evaluated separately, with this awareness."
+},
+{
+"durum": "You are the captain of a sports team and want to increase the commitment of new members. Some veteran players suggest subjecting newcomers to harsh pranks and humiliating “traditions.”",
+"soru": "In light of the information in this chapter, which approach is most responsible?",
+"secenekler": [
+"Keeping the humiliating practices because they are tradition",
+"Counting everyone as a full member at once without asking for any effort",
+"Offering newcomers challenging but meaningful, voluntary shared goals",
+"Banning the harsh practices but turning a blind eye if they continue secretly"
+],
+"aciklama": "The book shows that effort increases commitment, but the Hell Week examples also show that humiliation and danger can end in death. Effort can be created without humiliation, through meaningful and voluntary work."
+},
+{
+"durum": "In a negotiation, the other side declares in front of everyone at the start of the meeting, “We will never go below this price.” You want to reach a deal.",
+"soru": "How does knowledge of public commitment help you here?",
+"secenekler": [
+"Trying to force them to take back their words in front of everyone",
+"Not taking the public statement seriously and answering with the same pressure",
+"Ending the meeting immediately and leaving the table",
+"Offering a face-saving way out based on new conditions"
+],
+"aciklama": "A person who has taken a public stand finds it hard to retreat from it without looking inconsistent. Offering new conditions (a different package, a payment plan) lets them flex while remaining consistent."
+},
+{
+"durum": "You've started a weight-loss program. The counselor suggests you write your goal on a piece of paper and show it to the people close to you. This feels a little embarrassing.",
+"soru": "According to the book, what is the logic of this suggestion?",
+"secenekler": [
+"A public commitment lasts longer than a private decision",
+"The people around you are expected to give you diet recipes",
+"Showing the goal lowers motivation but is a tradition",
+"Written goals are only for the counselor's records"
+],
+"aciklama": "Weight-loss clinics know that private decisions give way to temptation; writing the goal and showing it to others creates a public commitment and, according to clinic operators, frequently works where all else has failed."
+}
+],
+"sorular": [
+{
+"soru": "What did the Chinese usually do with a prisoner's essay they liked?",
+"secenekler": [
+"Kept it secret and archived it carefully",
+"Posted it in camp, had it read aloud, broadcast it",
+"Gave it back and asked the prisoner to destroy it",
+"Showed it only to the officers"
+],
+"aciklama": "For the Chinese, the more public the better; essays were posted, read in groups and even broadcast on the radio."
+},
+{
+"soru": "In the Deutsch and Gerard experiment, which group was least loyal to its first estimate?",
+"secenekler": [
+"Those who signed and handed in their estimates",
+"Those who wrote on the Magic Pad and erased it",
+"The students who never wrote their estimates down",
+"Those who read their estimates aloud"
+],
+"aciklama": "The students whose decisions had never left their heads were the most influenced by the new information to change their minds."
+},
+{
+"soru": "According to Deutsch and Gerard, how did the students who wrote on the Magic Pad and erased it behave?",
+"secenekler": [
+"Exactly the same as those who never wrote",
+"Even more stubborn than those who wrote publicly",
+"More resistant than those who never wrote",
+"They chose to withdraw from the experiment"
+],
+"aciklama": "Even in the most anonymous condition, writing briefly created significant resistance to changing one's mind compared with not writing at all; the most stubborn were those who wrote publicly."
+},
+{
+"soru": "In experimental juries, under what condition were hung juries more frequent?",
+"secenekler": [
+"When views were given by secret ballot",
+"When the jury had only six members",
+"When votes were taken by a show of hands",
+"When the case was very clear and simple"
+],
+"aciklama": "Jurors who stated their views with a show of hands were reluctant to change their minds publicly, which increased deadlock."
+},
+{
+"soru": "What do weight-loss clinics ask their clients to do?",
+"secenekler": [
+"Not to share their goals with anyone",
+"Write down the goal and show it to others",
+"Weigh themselves every morning and take notes",
+"Join group therapy at the clinic"
+],
+"aciklama": "Clients write down an immediate weight-loss goal and show it to as many friends, relatives and neighbors as possible."
+},
+{
+"soru": "To whom did the San Diego woman give the cards?",
+"secenekler": [
+"To all her acquaintances who smoked",
+"To the people whose respect she wanted",
+"To her doctor and treatment team",
+"Only to her own family"
+],
+"aciklama": "She made a list of the people whose respect she wanted: her father, her brother, her boss, her best friend, her ex-husband and the man she was dating."
+},
+{
+"soru": "To whom, and how, did the San Diego woman give her last card?",
+"secenekler": [
+"To her father, with a long letter",
+"To her boss, at a crowded meeting",
+"To the man she was dating, without a word",
+"To her ex-husband, over the phone"
+],
+"aciklama": "She handed the card to the man she was crazy about, who worked in the same building, and walked away without saying anything."
+},
+{
+"soru": "According to the book, which is one of the reasons written commitments are powerful?",
+"secenekler": [
+"They require more effort",
+"They can be easily forgotten",
+"No one ever sees them",
+"They are always legally binding"
+],
+"aciklama": "A written commitment requires more effort than a verbal one, and the more effort goes into a commitment, the more it influences attitudes."
+},
+{
+"soru": "How long do boys stay in the “yard of mysteries” during the Thonga initiation?",
+"secenekler": [
+"About a week",
+"Exactly one month",
+"About three months",
+"For a whole year"
+],
+"aciklama": "The boys are secluded for about three months in the yard of mysteries, where they can be seen only by the initiated."
+},
+{
+"soru": "According to the anthropologists, which of these is not among the six trials Thonga initiates endure?",
+"secenekler": [
+"Thirst",
+"Exposure to cold",
+"Sleep deprivation",
+"Threat of death"
+],
+"aciklama": "The six trials: beatings, exposure to cold, thirst, eating of unsavory foods, punishment, and the threat of death."
+},
+{
+"soru": "What happened when new initiation rules were introduced at the University of Southern California?",
+"secenekler": [
+"The fraternities accepted the rules at once",
+"A very violent riot broke out",
+"Hell Week ended completely",
+"Help Week began in place of the rules"
+],
+"aciklama": "According to one magazine, the new rules set off a riot so violent that the police and fire detachments were afraid to enter campus."
+},
+{
+"soru": "What did studies of fraternity members' personality traits show?",
+"secenekler": [
+"That they were markedly more aggressive than average",
+"That they were slightly healthier in psychological adjustment",
+"That most had serious personality disorders",
+"That they never took part in community service"
+],
+"aciklama": "Members were, if anything, slightly healthier than other students in psychological adjustment; the problem lay not in the people but in the ceremony."
+},
+{
+"soru": "According to the University of Washington survey, what was the relationship between Help Week and Hell Week?",
+"secenekler": [
+"Help Week had replaced Hell Week",
+"Both had been abolished by the administration",
+"Help Week was held in addition, not instead",
+"Hell Week existed in only one chapter"
+],
+"aciklama": "Most chapters had a Help Week, but in addition to Hell Week; in only one case was the service directly related to initiation."
+},
+{
+"soru": "In which year did Aronson and Mills publish their study?",
+"secenekler": [
+"1964",
+"1971",
+"1988",
+"1959"
+],
+"aciklama": "Elliot Aronson and Judson Mills's study was published in 1959."
+},
+{
+"soru": "In the Aronson and Mills experiment, how did women who went through a severely embarrassing initiation rate the boring group?",
+"secenekler": [
+"As extremely worthless",
+"As the same as the other groups",
+"They wanted to leave the group at once",
+"As extremely valuable"
+],
+"aciklama": "Although the group members had been rehearsed to be as boring as possible, those who went through the tough initiation found the group extremely valuable."
+},
+{
+"soru": "In the additional research, what relationship was found between the amount of electric shock and the evaluation of the group?",
+"secenekler": [
+"More shock made the group seem more attractive",
+"The amount of shock had no effect",
+"More shock made them hate the group",
+"Only mild shock had a positive effect"
+],
+"aciklama": "The more shock received during the initiation, the more interesting, intelligent and desirable a woman found her group."
+},
+{
+"soru": "What did the study of fifty-four tribal cultures find?",
+"secenekler": [
+"That cultures without ceremonies were far more harmonious",
+"That the harshest ceremonies came with the strongest solidarity",
+"That ceremony severity had nothing to do with solidarity",
+"That harsh ceremonies broke groups apart over time"
+],
+"aciklama": "The cultures with the most dramatic and stringent initiation ceremonies were those with the greatest group solidarity."
+},
+{
+"soru": "Why was West Point cadet John Edwards expelled?",
+"secenekler": [
+"Because he could not endure the ritual",
+"Because he was excessively harsh to new cadets",
+"Because he failed academically",
+"Because he refused to inflict the harsh treatment"
+],
+"aciklama": "Edwards, near the top of his class, was expelled in 1988 because he refused to subject newcomers to what he felt was “absurd and dehumanizing” treatment."
+}
+],
+"kartlar": [
+{
+"on": "The public commitment principle",
+"arka": "Stands seen by others are lasting; the desire to look consistent keeps us maintaining them."
+},
+{
+"on": "Deutsch–Gerard: the three groups",
+"arka": "1) Wrote, signed and handed in (public) 2) Wrote on a Magic Pad and erased (private) 3) Never wrote anything."
+},
+{
+"on": "Deutsch–Gerard: the result",
+"arka": "Those who never wrote changed their minds most easily; those who wrote and erased were more resistant; those who wrote publicly were the most stubborn."
+},
+{
+"on": "The jury study",
+"arka": "Juries voting by show of hands deadlocked (failed to reach a verdict) more often than juries using a secret ballot."
+},
+{
+"on": "Cialdini's advice to a jury foreperson",
+"arka": "Reduce the risk of deadlock by choosing a secret rather than a public ballot."
+},
+{
+"on": "The weight-loss clinics' method",
+"arka": "Have clients write down the goal and show it to as many friends, relatives and neighbors as possible."
+},
+{
+"on": "The San Diego woman's card",
+"arka": "“I promise you that I will never smoke another cigarette” — she gave it, signed, to everyone whose respect she wanted."
+},
+{
+"on": "The effort principle",
+"arka": "The more effort that goes into a commitment, the more it influences the attitudes of the person who made it."
+},
+{
+"on": "The Thonga initiation",
+"arka": "Ages 10–16, every 4–5 years, about three months in the “yard of mysteries.”"
+},
+{
+"on": "The Thonga's six trials",
+"arka": "Beatings, cold, thirst, unsavory foods, punishment, threat of death."
+},
+{
+"on": "Hell Week",
+"arka": "The fraternity initiation week that tests the physical, psychological and social limits of pledges."
+},
+{
+"on": "Help Week",
+"arka": "A civic-service week proposed in place of dangerous rituals; fraternities added it to the ceremony rather than substituting it."
+},
+{
+"on": "The reaction at USC",
+"arka": "New oversight rules set off a riot that police and fire detachments were afraid to enter campus to deal with."
+},
+{
+"on": "Personality of fraternity members",
+"arka": "Slightly healthier than other students in psychological adjustment; the problem lies in the ceremony, not the people."
+},
+{
+"on": "Aronson–Mills (1959)",
+"arka": "After an embarrassing initiation, a deliberately boring group was judged “extremely valuable.”"
+},
+{
+"on": "The shock study",
+"arka": "More electric shock during the initiation → the group was judged more interesting, intelligent and desirable."
+},
+{
+"on": "The study of 54 tribal cultures",
+"arka": "The harshest initiation ceremonies = the strongest group solidarity."
+},
+{
+"on": "William Styron",
+"arka": "Novelist and former Marine: describes military training as brutal but a crucible out of which people emerged more resilient."
+},
+{
+"on": "John Edwards (West Point, 1988)",
+"arka": "One of the best in his class; expelled for refusing to inflict harsh treatment on new cadets."
+}
+],
+"gorsel_sorular": []
+}

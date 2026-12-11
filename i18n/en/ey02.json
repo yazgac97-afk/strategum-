@@ -1,0 +1,562 @@
+{
+ "id": "ey02",
+ "kitap": "ekmanyuz",
+ "bolum": "Foundations — getting ready to read the face",
+ "baslik": "Why do we make mistakes when reading facial expressions?",
+ "alt": "The multisignal face, the habit of not looking at faces, the communication barrage, and controlling the face",
+ "ozet": "The face broadcasts many kinds of signals and messages at once; the emotion message is carried only by the rapid signals. Most of the time we do not look at faces, words steal our attention, and people control their expressions deliberately or out of habit. This module covers the four sources of mistakes and how to guard against them.",
+ "dersler": [
+  {
+   "baslik": "A multisignal system and three kinds of signals: static, slow, rapid",
+   "metin": "The face conveys more than one kind of message through more than one kind of signal; if you look at the wrong signal while searching for the emotion message, you will be misled. The authors explain this with road signs: signs use three types of signals (shape, color, inscription/drawing) to transmit three types of messages (regulations: stop, no U-turn; warnings: school crossing, two-way traffic; information: service area, bike route, camping). If you are looking for a place to camp, you look for the blue or green signs (yellow ones give warnings, red ones give regulations). Likewise, if you want to know what someone is feeling, you must watch the temporary, rapid changes in the face; if you wanted to estimate age, you would look at muscle tone and permanent wrinkles. The face provides three types of signals. Static signals are more or less permanent: skin pigmentation, the shape of the face, bone structure, cartilage, fatty deposits, and the size, shape and location of the brows, eyes, nose and mouth. Slow signals appear gradually over time: permanent wrinkles and age-related changes in muscle tone, skin texture and coloration (especially in the later years of adulthood). Rapid signals are produced by the movements of the facial muscles: the appearance of the face and the location and shape of the features change temporarily, and temporary wrinkles appear; these last for seconds or fractions of a second. All three types can be modified or disguised, but the static and slow signals are harder to change: hair styles (e.g. bangs that make the forehead look smaller or conceal wrinkles), cosmetics, sunglasses and, at the extreme, plastic surgery. Rapid signals are disguised by inhibiting the muscle movement, by masking one expression with another, or by hiding the face behind a beard or sunglasses. So we can be misled, purposefully or accidentally, by all three types of signals.",
+   "noktalar": [
+    "Road signs: shape/color/inscription → regulation/warning/information; for emotion, look at the rapid signal",
+    "Static: skin color, face shape, bone structure, size/location of features",
+    "Slow: permanent wrinkles, muscle tone, skin texture/color (with age)",
+    "Rapid: muscle movements, temporary wrinkles; seconds or less",
+    "Static/slow: changed with hair, makeup, glasses, plastic surgery",
+    "Rapid: inhibiting, masking, hiding behind a beard/glasses"
+   ]
+  },
+  {
+   "baslik": "The kinds of messages the face sends and this book’s focus",
+   "metin": "The face broadcasts messages about emotion, mood, attitudes, character, intelligence, attractiveness, age, sex, race and probably other matters as well. The book focuses on one type of message and one type of signal: emotion messages transmitted by the rapid signals. What the authors call “emotions” are transitory feelings such as fear, anger and surprise; when these feelings occur, the facial muscles contract, wrinkles appear and disappear, and the location or shape of the eyebrows, eyes, eyelids, nostrils, lips, cheeks and chin temporarily changes. The emotion message is not transmitted by static or slow signals: whether a face is thin or full, wrinkled or smooth, young or old, female or male does not tell you whether the person is happy or angry. These features may, however, affect how the emotion is interpreted: when the rapid signals tell you someone is angry, your impression of why he is angry and what he is likely to do may be influenced by what you infer about his age, sex or temperament. The book does not go into these further interpretations; its central question is this: How do you tell from the face how someone feels, and is the expression genuine or phony?",
+   "noktalar": [
+    "The face’s messages: emotion, mood, attitude, character, intelligence, attractiveness, age, sex, race",
+    "The book’s focus: the emotion message in the rapid signals",
+    "Emotion = a transitory feeling (fear, anger, surprise…)",
+    "Static/slow signals do not convey emotion but may affect its interpretation",
+    "The central question: what is he feeling, and is the expression genuine?"
+   ]
+  },
+  {
+   "baslik": "The difference between emotion and mood",
+   "metin": "Moods are close to emotions, and some of them show in the rapid signals; the difference is duration. Anger lasting a few minutes, or even an hour, is an emotion; but if the person remains angry all day, becomes angry a dozen times during the day, or is angry for days, it is a mood: “irritable.” In such a mood it is possible, though not likely, that a complete anger face will stay for hours. More often just a trace of the angry expression is held over a long period: a tightened jaw, a tensed lower eyelid, lips pressed together, or brows drawn down and together. A mood can also be recognized by how often the full expression flashes on and off within a given period: he became angry so often this afternoon that it is obvious he is irritable. Other moods seen in rapid facial expressions are depression (sadness, fear, or a blend of both), anxiety (fear) and euphoria (happiness and excitement).",
+   "noktalar": [
+    "The difference is duration: minutes to an hour = emotion; all day/for days = mood",
+    "In a mood, a trace of the expression is usually held for a long time",
+    "Trace of anger: tightened jaw, tensed lower lid, pressed lips, lowered brows",
+    "A second clue: how often the full expression flashes on and off",
+    "Depression: sadness/fear; anxiety: fear; euphoria: happiness + excitement"
+   ]
+  },
+  {
+   "baslik": "Emblems and emotion emblems",
+   "metin": "Rapid facial signals also send emblematic messages. An emblem is a signal whose meaning is very specific, the nonverbal equivalent of a word or phrase: an eyewink for agreement (“right on,” “sure”) or flirtation (“will you?”), for example. Facial emblems are like waving a hand or nodding “yes/no”; the movement is always specific and everyone in the culture knows its meaning. The book deals only with emblems that are close to emotional expressions in movement or message. Example: raising the brows and holding them while keeping the rest of the face blank. This brow movement is part of the surprise signal; when the eyelids and lower face do not join in, it signals questioning. There are also emotion emblems: they resemble an emotional expression, but the person seeing them knows the person making them does not feel that way at the moment and is only mentioning the emotion. For example, one of the emotion emblems for disgust is wrinkling the nose; it is done alone, with little raising of the upper lip, and flashes on and off quickly. Its message: “disgust (I don’t feel that way now).”",
+   "noktalar": [
+    "Emblem: a specific signal equivalent to a word or phrase",
+    "Example: a wink — agreement or flirtation",
+    "Brows raised + rest of the face blank → questioning emblem",
+    "Emotion emblem: the emotion is mentioned, not felt",
+    "Disgust emblem: a quick nose wrinkle, on its own"
+   ]
+  },
+  {
+   "baslik": "Conversational punctuators and what the book leaves out",
+   "metin": "Rapid signals are also used as conversational punctuators: some people accent a word with their hands as they speak; the same can be done with the face, adding facial accents, commas and periods to the words. Besides emotions, emblems and punctuators, the face sends other rapid signals too: grimacing, pantomiming, the movements required by speech, lip-biting, lip-wiping. These are not covered in the book because they are not related to, or often confused with, emotional expressions. People believe they also read attitudes, personality, moral character and intelligence from the face; the authors do not discuss these, because it is not known whether people agree on such judgments, whether they are correct even if they do, or which signals the judgments are based on. Judgments of sex, age and race are probably correct at least some of the time, but their precise facial blueprints are not known either (the shape of the lips, the hair of the eyebrows, the shape of the chin?). About emotional expressions, by contrast, a great deal is known: people can make correct judgments, and the specific signals in each area of the face for each emotion are known. It is futile to look to static and slow signals for emotion.",
+   "noktalar": [
+    "Punctuator: emphasizing speech with the face (similar to hand gestures)",
+    "Not covered: grimacing, pantomime, speech movements, lip-biting/wiping",
+    "Readings of personality, character, intelligence are not discussed (their accuracy is unknown)",
+    "The blueprints for sex/age/race are not fully known either",
+    "Looking to static/slow signals for emotion is futile"
+   ]
+  },
+  {
+   "baslik": "Not watching faces: micro-expressions, macro-expressions and mock expressions",
+   "metin": "One source of problems is that people usually do not look at each other’s faces; because most expressions are brief, important messages are missed. Some expressions last only a fraction of a second; the authors call these micro-expressions. Most people fail to see them or fail to recognize their importance; Chapter 11 explains how they reveal concealed emotions. Even the more usual macro-expressions frequently last only a few seconds. It is rare for an emotional expression to last five to ten seconds; if it does, the feeling is very intense and is likely to show in the voice too (a cry, a laugh, a roar, or words). That is why you would hear intense emotions even if you were not looking. Very long expressions are often not genuine but mock expressions: the person plays at the emotion in an exaggerated way, and this is obvious. Sometimes it is a way of showing the emotion without taking responsibility for it: you agreed to join an escapade, and as you approach it you get scared, so you put on a mock fear face. If your companion is hesitant too, he can say so; if he is unsympathetic, he cannot ridicule you, because you were “only playing.”",
+   "noktalar": [
+    "Micro-expression: a fraction of a second; most people miss it",
+    "Macro-expression: usually 2–3 seconds",
+    "A 5–10 second expression is rare: either very intense (it shows in the voice) or mock",
+    "Mock expression: exaggerated, obviously playing",
+    "A mock expression can serve to show an emotion without taking responsibility"
+   ]
+  },
+  {
+   "baslik": "The face commands attention, yet we do not look: when do we look at faces in conversation?",
+   "metin": "The authors point out a paradox: the face is the site of sight, hearing, smell, taste and speech; we partly identify our selves with our faces, there are industries for enhancing the face, a person is most easily identified by his face, an embarrassing photograph of the face exposes privacy far more than one of the body, we want to see the face of someone we have not met, and unless there is sexual interest we look more at the face than at the body. Yet even macro-expressions are missed. In conversation you do not look continuously at the other person’s face; you probably spend more time looking away than looking at him. We usually arrange chairs not head-on but adjacent or at angles; with our heads aligned with our bodies we both look off into space, and we have to turn our heads to see the face. According to research, the speaker looks to see whether the listener agrees, is amused, angry, interested or bored; to see whether the other person wants to get a word in; to check him if he has not made listener responses (“mm-hmm,” “yes,” “is that so”) for a while; and to hand over the floor. If you do not want to give up the floor, you have to be careful not to look at the other person while pausing. The listener, in turn, looks when the speaker stresses a word or when his inflection rises at the end of a phrase, inviting a response. In some situations faces are watched far longer: the audience watches the performer on stage, the interrogator the person being questioned, the person with formal authority the one in front of him; and at the opposite extreme, lovers still in the courting stage gaze unabashedly into each other’s faces for long periods.",
+   "noktalar": [
+    "The paradox: the face commands attention and is tied to identity and privacy, yet expressions are missed",
+    "In conversation the face is usually not looked at; seating is at an angle",
+    "The speaker looks to check reactions, a wish to speak, a silent listener, and to hand over the floor",
+    "Someone who wants to keep the floor does not look while pausing",
+    "The listener looks at a stressed word and at rising inflection",
+    "Continuous gazing: audience, interrogator, authority, and courting lovers"
+   ]
+  },
+  {
+   "baslik": "Why don’t we look? Politeness, responsibility and childhood habits",
+   "metin": "One reason for not looking at faces is politeness: we are brought up not to stare (at least in the U.S. and some other cultures); taking information the other person has not given is considered rude and intrusive, and could embarrass both of us. Watching a face is intimate; you take that liberty only if the other person grants it by being a performer, if your social role bestows it (interrogator, employer, juryman, parent), or if you openly seek intimacy. The second reason is less innocent: not wanting to know. If you don’t look at his face you don’t know, or can pretend not to know; if it has not been put into words, you are not obliged to deal with his feelings. If you saw his anger and he knows you saw it, you may have to find out whether you are the cause; if you see sadness or fear, you may have to comfort or help him. The third reason is childhood: a child may learn that it is dangerous to look at Daddy’s face when he is angry. This learning can happen so early that the adult avoids seeing certain emotions, or certain people’s certain emotions, without realizing it. According to the authors, to improve you must reexamine when you want to know how the other person feels, and counteract the habits you acquired without knowing it.",
+   "noktalar": [
+    "Politeness: not staring, not being intrusive",
+    "The right to watch a face: the stage, a social role, or openly seeking intimacy",
+    "Not wanting to know: if you see it, responsibility follows",
+    "Childhood: unconscious avoidance such as “don’t look at angry Daddy’s face”",
+    "The remedy: reexamining when you want to know"
+   ]
+  },
+  {
+   "baslik": "The communication barrage: two channels, seven sources",
+   "metin": "The face is only one of the sources of information in a conversation, and it competes with the others for attention. In Western industrialized settings there is little touching in conversation, and odors are camouflaged; what remains is sight and sound. The auditory channel has at least three sources: the words used, the sound of the voice, and the rate of speech, pauses and disruptions such as “aah” or “ummh.” The visual channel has at least four: the face, the tilts of the head, the total body posture, and the movements of the arms, hands, legs and feet. All of them can tell something about emotion. The channels differ: the sender can shut the auditory channel off completely (by falling silent), whereas the visual channel is always on, because you must have some posture, some hand position, some set to the face. The auditory message arrives more reliably, since the listener does not need to point his ears; the visual message is missed if the other person is not looking at that moment. This gives the sender an opportunity: to be rescued from a boring conversation, he can “slot” a visual signal to someone else without the person he is talking to noticing. But if he wants the message to reach his conversation partner, he must wait until that person’s eyes are on him. On the other hand, the receiver can fake listening more easily than looking: occasional nods and “mm-hmms” are enough. With looking, an out-of-focus gaze or eye movements tracking someone else give it away. That is why we have more protection from unwanted lookers than from unwanted listeners.",
+   "noktalar": [
+    "3 auditory sources: words, sound of the voice, rate/pauses/disruptions",
+    "4 visual sources: face, head tilt, body posture, arm-hand-leg-foot movements",
+    "The voice channel can be shut off; the visual channel is always on",
+    "In the visual channel a hidden message can be “slotted” to a third person",
+    "Faking listening is easier than faking looking"
+   ]
+  },
+  {
+   "baslik": "The division of labor between channels: words for information, the face for emotion",
+   "metin": "There is a natural division of labor between the channels. Most messages, especially factual ones, are best conveyed in words: where the museum is, who played the lead in the movie, whether you are hungry, how much the meal costs. You resort to the visual channel only if you cannot speak or be heard, or if the message is spatial (how to get to the post office). Voice tone and the visual sources add nuance and emphasis to the words, and instructions on how seriously to take them. Sign language or the language of the deaf can carry factual messages too, but the advantage lies with words. With emotions, however, the advantage lies with the visual channel, because the rapid facial signals are the primary system for expressing emotions. Words cannot always describe a feeling, and when it comes to emotions they are not trusted as much as faces. If someone says he is angry and his face shows it as well, nothing is amiss. If he says it but there is no trace on his face, you are suspicious. Conversely, if he looks angry but does not mention it, you doubt the words, not the anger; you wonder why he doesn’t admit it. The voice, posture and arm-hand-leg movements can also carry emotion; but according to the authors it is not yet known whether they tell, as precisely as the face does, not just that someone is “upset” but whether it is anger, fear, disgust or sadness. The conclusion: in the visual channel the face is looked at more than the body; but words get the most attention, because words always reach us, whereas you have to look to see the face. Even so, when it comes to emotion, the face is more important than words.",
+   "noktalar": [
+    "Factual message: words; spatial message: the visual channel too",
+    "Voice tone and visual sources: nuance, emphasis, instructions on seriousness",
+    "Emotion: the advantage is with the face; the face is more trusted than words",
+    "Says “I’m angry” but the face doesn’t show it → suspicion",
+    "Looks angry but doesn’t say so → doubt the words, not the anger",
+    "Other sources may only say “upset,” not which emotion it is"
+   ]
+  },
+  {
+   "baslik": "Controlling the face: qualifying, modulating, interrupting, inhibiting, simulating",
+   "metin": "A facial expression may be controlled or uncontrolled, voluntary or involuntary, truthful or false; the problem is telling which is which. When something frightens a person, the fear expression that comes over his face is automatic. But a longstanding habit or a deliberate choice of the moment can interfere. Minor interference qualifies or modulates the expression; major interference interrupts it or totally inhibits it. Qualifying: adding a bit of a smile to fear, showing that one can “grin and bear it.” Modulating: changing the intensity, showing strong fear as only slight worry. Interrupting: only a trace of the expression appears. Inhibiting: nothing shows on the face, or there is only a stiff appearance. There is also simulating: putting on an expression that looks like fear while feeling nothing at all, or feeling something else (e.g. sadness).",
+   "noktalar": [
+    "The involuntary expression comes automatically; interference comes from habit or choice",
+    "Qualifying: adding another expression to the expression (fear + a slight smile)",
+    "Modulating: changing the intensity",
+    "Interrupting: only a trace; inhibiting: nothing, or a stiff face",
+    "Simulating: showing an emotion that is not felt"
+   ]
+  },
+  {
+   "baslik": "Display rules and the reasons for control",
+   "metin": "Expressions are controlled for various reasons. Cultural display rules are social conventions that govern how people manage their faces in public; in the United States, for example, many little boys learn the rule “little men do not cry or look afraid.” Personal display rules are the idiosyncratic rules of a particular family: never looking angrily at your father, never looking sad when disappointed, and so on. Both kinds of rules are learned so early and so well that the control is done automatically, without awareness. A vocation may require control as well: the actor, or even the salesman, must be able to put on convincing simulations, while the diplomat must never reveal how he actually feels. Then there is advantage of the moment: a pupil cheating on an exam conceals his apprehension when the proctor walks by. So the face conveys both true and false emotion messages: uncontrolled, involuntary, true expressions and qualified, modulated or false ones; lies of omission through inhibition, and lies of commission through simulation. The first step is to learn how actually felt emotions appear on the face (Chapters 4–9); without that knowledge you cannot spot the clues to control. According to the authors, some of the clues lie in the shape of the expression, some in its timing, some in its location in the conversational stream, and some in how it relates to everything else the person is doing.",
+   "noktalar": [
+    "Cultural display rule: e.g. “little men do not cry”",
+    "Personal display rule: family-specific (don’t look angrily at your father)",
+    "Vocation: actor/salesman simulates, diplomat never shows",
+    "Advantage of the moment: the student cheating on an exam",
+    "Lie of omission = inhibiting; lie of commission = simulating",
+    "Clues: shape, timing, location in the conversation, fit with other behavior"
+   ]
+  }
+ ],
+ "puf": [
+  "To understand emotion, look not at a person’s facial features (thin lips, heavy brows) but at the movements that change in the moment.",
+  "If you think someone “always” looks angry, check whether a trace such as a tightened jaw, a tensed lower lid or pressed lips stays for a long time; it may be a sign of a mood.",
+  "If the other person raises their brows while keeping the rest of the face still, read it as “questioning/doubting,” not “surprised.”",
+  "Do not immediately take a quick nose wrinkle as disgust directed at you; it is often an emotion emblem about something they are describing.",
+  "An expression held for a very long time and exaggerated is most likely play (mock); genuine expressions usually last a few seconds.",
+  "If you want to keep the floor, do not look at the other person when you pause; a glance is read as a signal handing over the floor.",
+  "When you are listening, look at the speaker at a stressed word and at a rising tone at the end of a sentence; these are the moments when a response is expected.",
+  "Notice if you are avoiding knowing someone’s feelings; according to the book, not looking is often a way of not taking responsibility.",
+  "When words and face contradict each other, give more weight to the face on matters of emotion: someone who looks angry but says “I’m fine” is probably angry.",
+  "If you want to be rescued while talking in a group, a visual signal works; but remember the other person can do the same thing.",
+  "If someone is pretending to listen to you, don’t let their nodding fool you; watch for an out-of-focus gaze and eyes drifting elsewhere.",
+  "When you see a fear or worry face “qualified” with a smile, pay attention not to the smile but to the emotion beneath it.",
+  "Think about which emotions were forbidden to show in your own family; those personal display rules may be managing your face automatically today."
+ ],
+ "senaryolar": [
+  {
+   "durum": "In a meeting a teammate says, “Great idea, I love it,” but there is no liveliness at all in her face; her expression is stiff.",
+   "soru": "Based on the book’s view of how words and face fit together, what is the most reasonable conclusion?",
+   "secenekler": [
+    "Assume she definitely hates the idea and is skillfully hiding it from everyone",
+    "Be suspicious of her words; when an emotion is stated but not seen on the face, trust drops",
+    "Dismiss the facial expression as merely reflecting her personality",
+    "Accept her words at face value; in matters of emotion, words are more reliable than the face"
+   ],
+   "aciklama": "According to the book, if someone states an emotion but there is no trace of it on the face, people become suspicious. But this does not mean we know for certain which emotion is being concealed."
+  },
+  {
+   "durum": "At a café, while telling you about the car accident he had yesterday, a friend stretches his lips sideways for a moment and releases them at once, then carries on smiling.",
+   "soru": "What does this brief movement most likely mean?",
+   "secenekler": [
+    "A clear sign that he is feeling deep fear toward you right now",
+    "A meaningless movement during speech, like lip-biting",
+    "An emotion emblem referring to the fear he felt in the accident",
+    "Leakage showing that his story is completely made up"
+   ],
+   "aciklama": "Emotion emblems are made briefly and partially while the person is mentioning an emotion he does not feel at that moment."
+  },
+  {
+   "durum": "You and a friend go for a walk at night; as you turn into a deserted street, he makes an exaggerated, long “scared” face and laughs.",
+   "soru": "According to the book, what purpose can this kind of expression serve?",
+   "secenekler": [
+    "Showing his hesitation without taking responsibility for it, while leaving room for you to speak up too",
+    "Hiding his anger toward you behind an exaggerated mask of fear",
+    "Proving conclusively to everyone that he actually feels nothing",
+    "Deliberately manipulating you in order to frighten you"
+   ],
+   "aciklama": "A mock expression is a way of showing an emotion without taking responsibility: if you are hesitant too, you can say so; if you are unsympathetic, you cannot ridicule him, because he was “playing.”"
+  },
+  {
+   "durum": "In a job interview, after every question the candidate lowers her brows and presses her lips slightly; she has kept the same expression all day with different interviewers.",
+   "soru": "According to the book’s distinction between emotion and mood, what might this be?",
+   "secenekler": [
+    "A static signal arising from her permanent facial structure",
+    "A punctuator movement emphasizing speech",
+    "A sudden emotional reaction to a single question",
+    "The facial trace of a mood lasting all day"
+   ],
+   "aciklama": "When a trace of an emotion (lowered brows, pressed lips) is held for a long time, it is often the sign of a mood."
+  },
+  {
+   "durum": "While you are talking, the other person looks away into space when he pauses, and turns back to you when he finishes his sentence.",
+   "soru": "According to the book, what is this looking pattern about?",
+   "secenekler": [
+    "Wanting to keep the floor; looking during a pause hands over the floor",
+    "An emblem showing that he is not listening to you and is actually bored",
+    "A definite eye signal showing that he is lying",
+    "A deep feeling of fear and avoidance toward you"
+   ],
+   "aciklama": "A person who does not want to give up the floor is careful not to look at the other person while pausing; a glance functions as an opportunity to hand over the floor."
+  },
+  {
+   "durum": "Your friend looks sad but says nothing. You tend to act as if you haven’t noticed and change the subject.",
+   "soru": "How does the book explain this tendency?",
+   "secenekler": [
+    "Looking at your friend’s face being definitely disrespectful under all circumstances",
+    "Sadness being noticeable only in the voice",
+    "Choosing not to know, because seeing it would bring the burden of comforting",
+    "Sadness being an emotion that can never be seen on the face"
+   ],
+   "aciklama": "According to the authors, not looking at the face is often a way of not taking on the burden of dealing with the other person’s feelings."
+  },
+  {
+   "durum": "A friend who as a child was afraid to look at his angry father’s face never notices, as an adult, when his manager gets angry at work.",
+   "soru": "According to the book, what is the likely reason?",
+   "secenekler": [
+    "His manager’s facial features carrying static signals that hide anger",
+    "Anger not being visible on the face in adults",
+    "Anger being recognizable only through permanent wrinkles",
+    "An avoidance habit learned early and outside awareness"
+   ],
+   "aciklama": "The authors say that in childhood one can learn not to look at the faces of certain people or at certain expressions, and that this can continue unnoticed into adulthood."
+  },
+  {
+   "durum": "An elderly relative’s face is full of deep wrinkles, and you think she is always “sad.”",
+   "soru": "According to the book, what is the error in this judgment?",
+   "secenekler": [
+    "Trying to read emotion from rapid signals",
+    "Trying to read emotion from slow signals",
+    "Assuming that elderly people never show their emotions",
+    "Reading emotion from the face rather than the voice"
+   ],
+   "aciklama": "Permanent wrinkles are slow signals; the emotion message is transmitted only by rapid signals. Static and slow signals can at most affect the interpretation."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In the road sign analogy, which signal should you focus on to get emotional information from the face?",
+   "secenekler": [
+    "Bone structure and the general shape of the face",
+    "Permanent wrinkles",
+    "Skin color and skin texture",
+    "Temporary, rapid muscle movements"
+   ],
+   "aciklama": "Just as you look for blue/green signs to find a campsite, for emotion you must watch the rapid signals."
+  },
+  {
+   "soru": "Which of the following is a slow signal?",
+   "secenekler": [
+    "Bone structure",
+    "Permanent wrinkles",
+    "A momentary widening of the eyes",
+    "Raising the brows"
+   ],
+   "aciklama": "Slow signals are changes that develop over time: permanent wrinkles, muscle tone, skin texture and coloration."
+  },
+  {
+   "soru": "According to the book, how can rapid signals be disguised?",
+   "secenekler": [
+    "By inhibiting, masking, or hiding the face",
+    "By darkening the skin in the sun",
+    "By completely changing hair style, bangs and makeup",
+    "Only through plastic surgery"
+   ],
+   "aciklama": "Rapid signals are disguised by inhibiting, by masking, or by hiding the face with a beard or sunglasses."
+  },
+  {
+   "soru": "According to the book, how are static and slow signals related to the emotion message?",
+   "secenekler": [
+    "They have nothing to do with interpreting emotion",
+    "They convey only happiness and sadness",
+    "They do not convey emotion but may affect its interpretation",
+    "They convey emotion much more clearly than rapid signals"
+   ],
+   "aciklama": "Whether a face is old or young does not tell you what the person feels; but it may affect your impression of why they feel that way."
+  },
+  {
+   "soru": "What does the book call anger that lasts all day?",
+   "secenekler": [
+    "A conversational punctuator",
+    "A mood",
+    "An emotion emblem",
+    "A micro-expression"
+   ],
+   "aciklama": "Anger lasting a few minutes or an hour is an emotion; anger that lasts all day or recurs frequently is a mood."
+  },
+  {
+   "soru": "According to the book, the mood of anxiety shows on the face through signs of which emotion?",
+   "secenekler": [
+    "Fear",
+    "Happiness",
+    "Sadness",
+    "Anger"
+   ],
+   "aciklama": "In depression, sadness, fear or a blend of them is seen; in anxiety, fear; in euphoria, happiness and excitement."
+  },
+  {
+   "soru": "What distinguishes an emblem from other facial movements?",
+   "secenekler": [
+    "It unintentionally gives away the person’s true feeling",
+    "It appears only during strong emotions",
+    "It lasts a fraction of a second and goes unnoticed by most people",
+    "Its meaning is as specific as a word and known to everyone"
+   ],
+   "aciklama": "An emblem is the nonverbal equivalent of a word; the movement is specific and everyone in the culture knows its meaning."
+  },
+  {
+   "soru": "What message is sent by raising and holding the brows without moving the eyelids or lower face?",
+   "secenekler": [
+    "Fear",
+    "Greeting",
+    "Questioning",
+    "Full surprise"
+   ],
+   "aciklama": "This brow movement is part of surprise; when the eyes and lower face do not join in, it is the questioning emblem."
+  },
+  {
+   "soru": "How does the disgust emotion emblem differ from a real disgust expression?",
+   "secenekler": [
+    "It is seen only in the eyes",
+    "It involves the whole face and is held for several seconds",
+    "It is done on its own, with little lip raising, and very briefly",
+    "It always comes with a vocal reaction"
+   ],
+   "aciklama": "As an emblem, the nose wrinkle is done alone, without much raising of the upper lip, and flashes on and off quickly."
+  },
+  {
+   "soru": "Which of the following facial movements does the book leave out of its scope?",
+   "secenekler": [
+    "Conversational punctuators",
+    "Micro-expressions",
+    "Emotion emblems",
+    "Lip-biting"
+   ],
+   "aciklama": "Grimacing, pantomime, speech movements, lip-biting and lip-wiping are not covered because they are unrelated to emotional expressions."
+  },
+  {
+   "soru": "Why do the authors not discuss reading personality and intelligence from the face?",
+   "secenekler": [
+    "Because these topics concern only lawyers and psychologists",
+    "Because the accuracy and basis of these judgments are not known",
+    "Because this information is found only in rapid signals",
+    "Because these judgments are always correct"
+   ],
+   "aciklama": "It is not known whether people agree on these matters, whether they are right, or which signals the judgments are based on."
+  },
+  {
+   "soru": "What is a micro-expression?",
+   "secenekler": [
+    "A very rapid expression lasting a fraction of a second",
+    "A play expression that is deliberately exaggerated",
+    "A slight trace of expression lasting all day",
+    "A partial expression seen in only one area of the face"
+   ],
+   "aciklama": "Micro-expressions last a fraction of a second; most people fail to see them or to recognize their importance."
+  },
+  {
+   "soru": "According to the book, what is a facial expression lasting 5–10 seconds most likely to be?",
+   "secenekler": [
+    "Always the leakage of an emotion someone is trying to suppress",
+    "A punctuator emphasizing speech",
+    "A feature of the person’s permanent facial structure",
+    "Either a very intense emotion or a mock expression"
+   ],
+   "aciklama": "Long expressions are rare: either the emotion is intense and shows in the voice too, or the person is playing at the emotion."
+  },
+  {
+   "soru": "According to the book, how do people usually arrange their seating when conversing?",
+   "secenekler": [
+    "Directly facing each other, at eye level",
+    "Back to back, without seeing each other’s faces",
+    "Side by side or at an angle to each other",
+    "At opposite ends of a table, far apart"
+   ],
+   "aciklama": "According to the authors, we usually sit not head-on but adjacent or at angles; you have to turn your head to see the face."
+  },
+  {
+   "soru": "What should a speaker who wants to keep the floor be careful about?",
+   "secenekler": [
+    "Keeping the face completely still while talking",
+    "Not looking at the other person while pausing",
+    "Making eye contact at the end of every sentence",
+    "Constantly asking the listener for sounds of agreement"
+   ],
+   "aciklama": "Looking at the moment of a pause is a signal giving the other person the chance to take the floor."
+  },
+  {
+   "soru": "What is the advantage of the auditory channel from the sender’s point of view?",
+   "secenekler": [
+    "The sender can shut the channel off completely by falling silent",
+    "The sender conveys emotion more reliably through words",
+    "The sender is never misunderstood",
+    "The sender can deliver the message to only one person"
+   ],
+   "aciklama": "The voice channel can be shut off; the visual channel is always on, because there is always some posture and some set to the face."
+  },
+  {
+   "soru": "Which feature of the visual channel allows a signal to be “rescued” from a boring conversation?",
+   "secenekler": [
+    "The message reaches only the person who is looking",
+    "The message is always misunderstood",
+    "The message reaches everyone in the room at once",
+    "The message is louder than the voice"
+   ],
+   "aciklama": "A visual message does not reach someone who is not looking at that moment; so a signal can be sent to a third person without the conversation partner noticing."
+  },
+  {
+   "soru": "According to the book, why is pretending to listen easier than pretending to look?",
+   "secenekler": [
+    "People watch the other person’s voice much more closely than the face",
+    "Occasional nodding always shows genuine, attentive interest",
+    "The eyes never follow anything else during conversation",
+    "There is no visible sign that gives away listening, while the eyes give away looking"
+   ],
+   "aciklama": "With looking, an out-of-focus gaze or eye movements tracking someone else give it away; with listening there is no such sign."
+  },
+  {
+   "soru": "If someone looks angry but never mentions the anger, what do people doubt, according to the book?",
+   "secenekler": [
+    "Their own perceptions",
+    "The tone of voice",
+    "The words",
+    "The anger"
+   ],
+   "aciklama": "With someone who looks angry but does not say so, people doubt the words, not the anger; they wonder why he does not admit it."
+  },
+  {
+   "soru": "Adding a bit of a smile to a fear expression is which type of control?",
+   "secenekler": [
+    "Simulating",
+    "Qualifying",
+    "Inhibiting",
+    "Modulating"
+   ],
+   "aciklama": "Qualifying adds a comment to the expression: “I can grin and bear it.”"
+  },
+  {
+   "soru": "Showing strong fear as only slight worry is which type of control?",
+   "secenekler": [
+    "Qualifying",
+    "Interrupting",
+    "Modulating",
+    "Simulating"
+   ],
+   "aciklama": "Modulating means changing the apparent intensity of the expression."
+  },
+  {
+   "soru": "The rule “little men do not cry or look afraid” is an example of what?",
+   "secenekler": [
+    "A vocational need to simulate",
+    "A personal display rule",
+    "An emotion emblem",
+    "A cultural display rule"
+   ],
+   "aciklama": "Rules shared by most people in a culture about how to manage the face in public are cultural display rules."
+  },
+  {
+   "soru": "What does the book call a lie told through inhibition?",
+   "secenekler": [
+    "Lie of commission",
+    "Lie of omission",
+    "Qualified expression",
+    "False emblem"
+   ],
+   "aciklama": "With inhibition the emotion is not shown at all: a lie of omission. With simulation an unfelt emotion is shown: a lie of commission."
+  },
+  {
+   "soru": "According to the authors, what is the first step in catching controlled expressions?",
+   "secenekler": [
+    "Learning what actually felt emotions really look like",
+    "Examining the person’s body posture in detail",
+    "Focusing only on split-second micro-expressions",
+    "Memorizing subtle changes in tone of voice one by one"
+   ],
+   "aciklama": "Without knowing what felt emotions look like, the clues to control cannot be noticed; that is why Chapters 4–9 come first."
+  }
+ ],
+ "kartlar": [
+  {"on": "Three kinds of signals", "arka": "Static (skin color, bone), slow (permanent wrinkles, muscle tone), rapid (muscle movement)"},
+  {"on": "Which signal carries emotion?", "arka": "Only the rapid signals; static/slow signals only affect interpretation"},
+  {"on": "The road sign analogy", "arka": "Shape/color/inscription → regulation/warning/information; look at the right signal for the right message"},
+  {"on": "Emotion vs mood", "arka": "The difference is duration: minutes/an hour = emotion; all day or frequent recurrence = mood"},
+  {"on": "Trace of anger in a mood", "arka": "Tightened jaw, tensed lower lid, pressed lips, brows drawn down and together"},
+  {"on": "Depression / anxiety / euphoria", "arka": "Sadness-fear / fear / happiness-excitement"},
+  {"on": "Emblem", "arka": "The nonverbal equivalent of a word; e.g. a wink for agreement or flirtation"},
+  {"on": "Questioning emblem", "arka": "Brows raised and held, the rest of the face blank"},
+  {"on": "Emotion emblem", "arka": "The emotion is mentioned but not felt; a brief, partial expression"},
+  {"on": "Disgust emblem", "arka": "A quick nose wrinkle on its own; “disgust (I don’t feel that way now)”"},
+  {"on": "Conversational punctuator", "arka": "Emphasizing a word with a facial movement — the facial counterpart of a hand gesture"},
+  {"on": "Micro-expression", "arka": "An expression lasting a fraction of a second; it can reveal a concealed emotion (Chapter 11)"},
+  {"on": "Mock expression", "arka": "A play expression held long and exaggerated; it shows an emotion without taking responsibility"},
+  {"on": "Why does the speaker look?", "arka": "To see agreement/reaction, notice a wish to speak, check a silent listener, hand over the floor"},
+  {"on": "When does the listener look?", "arka": "At a stressed word and at a sentence ending with rising inflection"},
+  {"on": "Situations of continuous face-watching", "arka": "Audience-performer, interrogator, relationships of authority, courting lovers"},
+  {"on": "3 reasons for not looking at faces", "arka": "Politeness, avoiding responsibility, avoidance learned in childhood"},
+  {"on": "The 7 sources of communication", "arka": "Sound: words, sound of the voice, rate/pauses. Visual: face, head tilt, posture, limb movements"},
+  {"on": "Voice channel vs visual channel", "arka": "Voice can be shut off and arrives reliably; visual is always on but missed if no one is looking"},
+  {"on": "Words or face?", "arka": "Words for factual information; for emotion the face is more trusted"},
+  {"on": "Types of control", "arka": "Qualifying, modulating, interrupting, inhibiting; and also simulating"},
+  {"on": "Cultural display rule", "arka": "A society’s rule for managing the face; e.g. “little men do not cry”"},
+  {"on": "Personal display rule", "arka": "A family-specific rule; e.g. never looking angrily at your father"},
+  {"on": "Lie of omission vs lie of commission", "arka": "Omission: inhibiting; commission: simulating"},
+  {"on": "The 4 places where control clues lie", "arka": "Shape, timing, location in the conversational stream, relation to other behavior"}
+ ],
+ "gorsel_sorular": [
+  {
+   "soru": "In this face only one area differs from the neutral face, and it is held this way for a few seconds. According to the book, what kind of message is this?",
+   "secenekler": [
+    "A mood lasting all day",
+    "Leakage of a fear someone is trying to suppress",
+    "A full feeling of surprise",
+    "An emblem signaling doubt or questioning"
+   ],
+   "aciklama": "If the raised brow is held on its own for a few seconds, it is the doubt/questioning emblem (Figure 5B). Since the eyes and lower face do not join in, it is not an emotional expression."
+  },
+  {
+   "soru": "This expression appears briefly on a friend’s face while he is describing something that happened last week. According to the book, what is the most likely interpretation?",
+   "secenekler": [
+    "That he is disgusted right now by the event he is describing",
+    "A static signal arising from his facial structure",
+    "An emblem referring to the surprise he felt at the time",
+    "That he is feeling deep fear toward you right now"
+   ],
+   "aciklama": "The dropped jaw alone conveys being dumbfounded; a person can also make it without feeling it at that moment, to refer to surprise felt at another time (Figure 8B)."
+  },
+  {
+   "soru": "This expression flashes on and off the face for a moment while an accident story is being told. Based on the concepts in this chapter, what might it be?",
+   "secenekler": [
+    "A surprise punctuator emphasizing speech",
+    "An emotion emblem referring to past fear",
+    "An angry mood lasting all day",
+    "The person’s permanent facial structure"
+   ],
+   "aciklama": "If the stretched fear mouth flashes on and off quickly by itself, it may be an emblem through which the person telling about the accident refers to the fear or pain felt at the time (Figure 17)."
+  },
+  {
+   "soru": "This expression is held for a long time, in an exaggerated way, on a friend’s face while he is joking about some food. According to the book, what is it?",
+   "secenekler": [
+    "Mock disgust, that is, play",
+    "The questioning emblem",
+    "A conversational punctuator",
+    "Leakage of a suppressed micro-expression"
+   ],
+   "aciklama": "Holding a full disgust expression for an unusually long time is a mock expression, meaning the person is playing at the emotion."
+  }
+ ]
+}

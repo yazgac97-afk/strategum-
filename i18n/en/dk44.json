@@ -1,0 +1,409 @@
+{
+ "id": "dk44",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "Intuitions vs. Formulas: Meehl’s Finding",
+ "alt": "Why does a simple rule beat the expert in low-validity environments?",
+ "ozet": "The first half of Chapter 21 opens with Paul Meehl’s comparison of clinical and statistical prediction and shows that some 200 studies have reached the same conclusion. This module covers Ashenfelter’s wine formula, the two reasons experts lose to formulas (complexity and inconsistency), Dawes’s equal-weighting models and the Apgar score.",
+ "dersler": [
+  {
+   "baslik": "Paul Meehl and “my disturbing little book”",
+   "metin": "Paul Meehl was one of the most versatile psychologists of the twentieth century; at the University of Minnesota he held appointments in psychology, law, psychiatry, neurology and philosophy. Highly skilled in statistics and a fierce critic of empty claims in clinical psychology, he also worked as a practicing psychoanalyst. In his slim book Clinical vs. Statistical Prediction, he reviewed 20 studies that asked whether clinical predictions, based on the subjective impressions of trained professionals, were more accurate than statistical predictions, made by combining a few scores according to a rule. In a typical study, counselors predicted the end-of-year grades of college freshmen. They interviewed each student for 45 minutes and had access to high school grades, several aptitude tests and a four-page personal statement. The statistical algorithm used only a fraction of this information: high school grades and a single aptitude test. Even so, the formula was more accurate than 11 of the 14 counselors. Similar results appeared in areas such as parole violations, success in pilot training and criminal recidivism.",
+   "noktalar": [
+    "Clinical prediction: the expert’s subjective impression",
+    "Statistical prediction: a few scores combined by a rule",
+    "The formula beat 11 of the 14 counselors",
+    "The formula used only high school grades + one aptitude test",
+    "Parole, pilot training, recidivism: similar results"
+   ]
+  },
+  {
+   "baslik": "About 200 studies, always the same score",
+   "metin": "Meehl’s book caused shock and disbelief among clinical psychologists, and the controversy it started produced a stream of research that was still going more than fifty years after its publication. The number of studies comparing clinical and statistical prediction grew to roughly two hundred, but the score in the contest between algorithms and humans did not change. In about 60% of the studies the algorithms were significantly more accurate; the rest were ties. A tie also counts as a win for the statistical rules, because using rules is normally much cheaper than expert judgment. There is no convincingly documented exception. The outcomes predicted ranged from the survival of cancer patients to credit risk, from the suitability of foster parents to the winners of football games and the future prices of Bordeaux wine. Each of these domains involves considerable uncertainty; Kahneman calls them “low-validity environments.” In every case, a simple algorithm matched or exceeded the accuracy of the experts.",
+   "noktalar": [
+    "~200 comparisons, the score did not change",
+    "In ~60%, the algorithm was significantly better",
+    "The rest were ties = a win for the algorithm (cheaper)",
+    "No convincing exception",
+    "Low-validity environments: high uncertainty"
+   ]
+  },
+  {
+   "baslik": "Ashenfelter’s Bordeaux formula",
+   "metin": "Orley Ashenfelter, a Princeton economist and wine lover, wanted to predict the future value of fine Bordeaux wines from the information available in the year they were made. This is an important question, because wines from the same vineyard bottled twelve months apart can differ in value by a factor of 10 or more, and investors buy wine, like works of art, in the expectation that its value will rise. It is generally accepted that the vintage effect comes only from the weather during the grape-growing season: the best wines are made when the summer is warm and dry, while wet springs increase quantity without much effect on quality. Ashenfelter turned this knowledge into a formula based on three features of the weather: the average temperature over the summer growing season, the amount of rain at harvest time, and the total rainfall during the previous winter. The formula predicts prices years and even decades into the future far more accurately than the current prices of young wines do; the correlation between its predictions and actual prices is above .90. This challenges both the experts who set the early prices and the economic theory that says prices should reflect all available information, including the weather.",
+   "noktalar": [
+    "At the same vineyard, wines 12 months apart can differ in value by more than 10 times",
+    "Three variables: average summer temperature, harvest rainfall, previous winter’s rainfall",
+    "Correlation above .90",
+    "More accurate than the current price of the young wine",
+    "It also challenges efficient market theory"
+   ]
+  },
+  {
+   "baslik": "Why do experts lose? 1: Complexity and the broken-leg rule",
+   "metin": "One reason Meehl suspected is that experts try to be clever, think outside the box and take complex combinations of features into account in their predictions. Complexity may work now and then, but more often it reduces validity; simple combinations are better. Several studies have shown that human decision makers do worse than the formula even when they are given the score the formula suggests. They believe they can overrule the formula because they have additional information about the case, but they are wrong more often than not. According to Meehl, there are few circumstances in which it is a good idea to substitute judgment for a formula. In a famous thought experiment, he described a formula that predicts whether a particular person will go to the movies tonight, and noted that it is proper to disregard the formula if you learn that the person broke a leg today. This is where the name “broken-leg rule” comes from. The point is that broken legs are both very rare and decisive.",
+   "noktalar": [
+    "Experts try to be clever and complex",
+    "Complexity usually reduces validity",
+    "Even when given the formula’s score, people spoil it",
+    "Broken-leg rule: override the formula only for rare and decisive information"
+   ]
+  },
+  {
+   "baslik": "Why do experts lose? 2: Inconsistency and context",
+   "metin": "The second reason is that humans are incorrigibly inconsistent in summarizing complex information. When asked to evaluate the same information twice, they frequently give different answers. Experienced radiologists who see the same chest X-ray on different occasions contradict themselves 20% of the time in deciding whether it is “normal” or “abnormal.” A similar inconsistency was found among 101 independent auditors evaluating the reliability of internal audits. A review of 41 separate studies of the judgments of auditors, pathologists, psychologists and managers suggests that this inconsistency is typical, even when a case is re-evaluated within a few minutes. Unreliable judgments cannot be valid predictors of anything. According to Kahneman, the likely cause is the extreme context dependency of System 1: on a hot day, a cool breeze may make you slightly more optimistic about whatever you are evaluating; the time that has passed since parole judges’ last food break can significantly change a prisoner’s chances of release. Formulas do not suffer from such problems; given the same input, they always return the same answer.",
+   "noktalar": [
+    "Radiologists contradict themselves 20% of the time on the same X-ray",
+    "101 auditors and 41 studies: inconsistency is typical",
+    "An unreliable judgment cannot be valid",
+    "System 1 is highly sensitive to context: a breeze, a food break",
+    "Formula: same input, always the same output"
+   ]
+  },
+  {
+   "baslik": "Leaving the final decision to the formula",
+   "metin": "The research points to a surprising conclusion: to maximize predictive accuracy, final decisions should be left to formulas, especially in low-validity environments. In medical school admissions, for example, the final decision is often made by the faculty members who interview the candidate. Although the evidence is fragmentary, Kahneman ventures a solid guess: if the interviewers also make the final admission decision, conducting the interview is likely to reduce the accuracy of the selection process. Because interviewers are overconfident in their intuitions, they give too much weight to their personal impressions and too little to other sources of information. Similarly, experts who evaluate the quality of a young wine have a source of information that almost certainly makes things worse: they can taste the wine. Moreover, even if they understand the effects of the weather well, they cannot maintain the consistency of a formula.",
+   "noktalar": [
+    "In low-validity environments, the final decision should go to the formula",
+    "If the interviewer also makes the final decision, the interview can lower accuracy",
+    "Too much weight goes to personal impressions",
+    "Tasting the wine makes the expert’s prediction worse"
+   ]
+  },
+  {
+   "baslik": "Dawes: the robust beauty of improper linear models",
+   "metin": "The most important development after Meehl was Robyn Dawes’s famous article “The Robust Beauty of Improper Linear Models in Decision Making.” The dominant practice in the social sciences is to weight predictors using multiple regression, a method that finds the optimal weighted formula for the sample at hand. Dawes observed, however, that the complex statistical algorithm adds little or no value. Selecting a set of scores that have some validity for predicting the outcome, making them comparable (by using standard scores or ranks) and combining them with equal weights is generally just as accurate as multiple regression in predicting new cases. More recent research has gone further: equal-weighting formulas are often superior, because they are not affected by accidents of sampling. The practical implication is large: useful algorithms can be developed without any prior statistical research. In Dawes’s memorable example, marital stability is well predicted by a simple formula: frequency of lovemaking minus frequency of quarrels. As the book quips, you don’t want your result to be a negative number.",
+   "noktalar": [
+    "Multiple regression adds little value",
+    "Standardize valid variables and add them with equal weights",
+    "Equal weights are not affected by accidents of sampling",
+    "No prior statistical research is needed",
+    "A formula sketched on the back of an envelope beats expert judgment"
+   ]
+  },
+  {
+   "baslik": "The Apgar score: a simple rule that saves lives",
+   "metin": "A classic application of this approach is a simple algorithm that has saved the lives of hundreds of thousands of infants. A baby who is not breathing normally within a few minutes of birth is at high risk of brain damage or death. Until the anesthesiologist Virginia Apgar intervened in 1953, physicians and midwives used their clinical judgment to decide whether a baby was in distress; some looked at breathing problems, others at how quickly the baby cried. Because there was no standard procedure, danger signs were often missed and many newborns died. One day over breakfast, a medical resident asked how a systematic assessment of a newborn could be made. Apgar jotted down five variables (heart rate, respiration, reflex, muscle tone and color) and three scores for each (0, 1 or 2) depending on the strength of the sign. In this assessment, made one minute after birth, a baby with a total of 8 or above is likely to be in good shape, while a baby with 4 or below needs immediate intervention. The formula is credited with an important contribution to reducing infant mortality, and it is still used today in every delivery room. Atul Gawande’s A Checklist Manifesto provides many other examples of the virtues of checklists and simple rules.",
+   "noktalar": [
+    "1953, Virginia Apgar",
+    "5 variables: heart rate, respiration, reflex, muscle tone, color",
+    "Each scored 0–1–2, one minute after birth",
+    "8 or above: in good shape; 4 or below: immediate intervention",
+    "A shared standard prevented danger signs from being missed"
+   ]
+  }
+ ],
+ "puf": [
+  "For recurring decisions such as hiring, supplier selection or investment screening, prepare a simple scoring sheet of 4–6 items.",
+  "Instead of fussing over complex weights, make the variables comparable and add them with equal weights; it is usually good enough.",
+  "When you want to override the formula, ask yourself: Is this really a rare and decisive “broken leg,” or an excuse?",
+  "Repeat the same kind of evaluation on different days; seeing your own inconsistency teaches humility.",
+  "Do not make an important decision when you are hungry, tired or in a very good mood; System 1 is highly sensitive to context.",
+  "Use a checklist: the Apgar example shows that a simple rule catches what expert attention misses.",
+  "In investing, screen a few valid criteria (e.g., valuation, leverage, cash flow) with an equal-weighted sheet and add intuition afterward.",
+  "When someone says “this job is too complex to fit a formula,” remember that in low-validity environments simple rules almost always match or beat the expert."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A loan officer, even though he is given the risk score the formula suggests, often overrides the formula, saying “I know this customer.”",
+   "soru": "According to the research, what is the expected result of this practice?",
+   "secenekler": [
+    "Accuracy rises markedly thanks to the expert’s additional information",
+    "He usually gets worse results than the formula",
+    "The formula itself becomes more accurate over time",
+    "The results come out exactly the same as the formula’s"
+   ],
+   "aciklama": "Studies show that human decision makers do worse than the formula even when they are given the score it suggests; they think they can outdo the formula with additional information, but they are usually wrong."
+  },
+  {
+   "durum": "A formula predicts with 90% probability that a customer will renew a subscription this month. But you have learned from official records that the customer closed down his company today.",
+   "soru": "What can be said about ignoring the formula in this case?",
+   "secenekler": [
+    "The formula should never be ignored under any circumstances",
+    "The formula’s variable weights should be recalculated",
+    "The formula should be ignored whenever there is additional information",
+    "It is justified; this is rare and decisive information"
+   ],
+   "aciklama": "Meehl’s broken-leg rule: when very rare and decisive information arrives, it is right to disregard the formula; the point is that such information is rare."
+  },
+  {
+   "durum": "Your company sets credit limits for its dealers every year. The managers rely on their own observations for this, and it turns out that when they look at the same dealer file on different days, they propose different limits.",
+   "soru": "According to the chapter, what is the best solution to this problem?",
+   "secenekler": [
+    "Giving the managers more time for review",
+    "Leaving the decisions only to the most senior manager",
+    "A simple formula that gives the same answer to the same input",
+    "Holding longer face-to-face meetings with the dealers"
+   ],
+   "aciklama": "People are inconsistent when summarizing complex information; formulas always give the same answer to the same input. Unreliable judgments cannot be valid."
+  },
+  {
+   "durum": "A wine investment fund is going to buy young Bordeaux wines. The team includes a famous taster; there is also a price formula based on summer temperature and rainfall data.",
+   "soru": "According to the chapter, what should the fund prioritize in predicting future prices?",
+   "secenekler": [
+    "The formula based on weather data",
+    "The taster’s opinion after tasting the wine",
+    "The wine’s current market price",
+    "The vineyard owners’ expectations for the vintage"
+   ],
+   "aciklama": "Ashenfelter’s formula is far more accurate than the current prices of young wines (correlation above .90); tasting the wine probably makes the expert’s prediction worse."
+  },
+  {
+   "durum": "A master’s program evaluates applicants by test scores, grade point average and an interview. The final decision is also made by the faculty members who conduct the interview, based on their impressions.",
+   "soru": "According to Kahneman’s guess, what is the likely effect of this arrangement?",
+   "secenekler": [
+    "The interview markedly increases the accuracy of selection",
+    "Test scores become completely irrelevant over time",
+    "The interview probably reduces the accuracy of selection",
+    "The differences between applicants become clearer"
+   ],
+   "aciklama": "Because interviewers are overconfident in their intuitions, they give too much weight to personal impressions and too little to other information; if they also make the final decision, accuracy probably drops."
+  },
+  {
+   "durum": "Your analyst team plans to spend months building a complex ten-variable regression model to predict customer churn. You already have five indicators known to be valid.",
+   "soru": "According to Dawes’s finding, what is the most sensible starting point?",
+   "secenekler": [
+    "Collecting at least five years of data before building the model",
+    "Combining the indicators with the experts’ intuitive weights",
+    "Leaving the decision to an experienced manager instead of a formula",
+    "Standardizing the five indicators and adding them with equal weights"
+   ],
+   "aciklama": "Making valid variables comparable and combining them with equal weights is often as accurate as optimal regression and requires no prior statistical research."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "In the typical study Meehl reviewed, what information did the formula use?",
+   "secenekler": [
+    "Interview notes and a four-page personal statement",
+    "High school grades and a single aptitude test",
+    "All the tests and a 45-minute interview",
+    "Family background and teachers’ opinions"
+   ],
+   "aciklama": "The counselors had much more information; using only high school grades and one aptitude test, the formula beat 11 of the 14 counselors."
+  },
+  {
+   "soru": "In Meehl’s study, the formula was more accurate than how many counselors?",
+   "secenekler": [
+    "3 of the 14 counselors",
+    "7 of the 14 counselors",
+    "11 of the 14 counselors",
+    "All 14 counselors"
+   ],
+   "aciklama": "The formula was more accurate than 11 of the 14 counselors."
+  },
+  {
+   "soru": "In what share of the roughly 200 comparisons were the algorithms significantly more accurate?",
+   "secenekler": [
+    "About 30%",
+    "More than 90%",
+    "About 45%",
+    "About 60%"
+   ],
+   "aciklama": "In about 60% the algorithm was significantly better; the rest were ties."
+  },
+  {
+   "soru": "Why does Kahneman count a tie as a win for the algorithms?",
+   "secenekler": [
+    "Because rules are much cheaper than experts",
+    "Because in ties the experts later made errors",
+    "Because algorithms always work faster",
+    "Because a tie is statistically meaningless"
+   ],
+   "aciklama": "Statistical rules are generally much less costly than expert judgment; if accuracy is equal, the rule wins."
+  },
+  {
+   "soru": "Which three variables does Ashenfelter’s formula use?",
+   "secenekler": [
+    "The age of the vineyard, the grape variety and the harvest date",
+    "Summer temperature, harvest rainfall, previous winter’s rainfall",
+    "Wine experts’ ratings, the initial price and the size of the vintage",
+    "Soil type, altitude and hours of sunshine"
+   ],
+   "aciklama": "The average temperature over the summer growing season, the amount of rain at harvest time, and the total rainfall during the previous winter."
+  },
+  {
+   "soru": "What is the correlation between Ashenfelter’s predictions and actual prices?",
+   "secenekler": [
+    "Between .50 and .60",
+    "Around .70",
+    "Above .90",
+    "Around .30"
+   ],
+   "aciklama": "The correlation is above .90; the formula is far more accurate than the current prices of young wines."
+  },
+  {
+   "soru": "According to the book, under what conditions are the best Bordeaux wines produced?",
+   "secenekler": [
+    "When the summer is cool and wet",
+    "When the spring is dry and the summer cool",
+    "When the harvest period is rainy",
+    "When the summer is warm and dry"
+   ],
+   "aciklama": "The best wines are produced in warm, dry summers; a wet spring increases quantity without much effect on quality."
+  },
+  {
+   "soru": "What is the main message of the “broken-leg rule”?",
+   "secenekler": [
+    "Override the formula only for rare and decisive information",
+    "Update the formula immediately whenever new information arrives",
+    "Formulas should not be used in health decisions",
+    "The expert’s additional information should always come first"
+   ],
+   "aciklama": "Broken legs are both very rare and decisive; substituting judgment for the formula is a good idea only in such cases."
+  },
+  {
+   "soru": "When experienced radiologists see the same chest X-ray on different occasions, what percentage of the time do they contradict themselves?",
+   "secenekler": [
+    "5%",
+    "20%",
+    "About 50%",
+    "2%"
+   ],
+   "aciklama": "They contradict themselves 20% of the time in deciding “normal” or “abnormal.”"
+  },
+  {
+   "soru": "To what does Kahneman attribute the likely cause of inconsistency in human judgment?",
+   "secenekler": [
+    "The experts’ inadequate, old-fashioned training",
+    "Poor management of institutions",
+    "The extreme context dependency of System 1",
+    "Incomplete data collection"
+   ],
+   "aciklama": "Stimuli we do not notice (a cool breeze, the time left until a food break) influence our thoughts and decisions from moment to moment."
+  },
+  {
+   "soru": "According to Kahneman, what is likely to happen if the faculty members who conduct the interviews also make the final admission decision?",
+   "secenekler": [
+    "The accuracy of selection rises markedly",
+    "The accuracy of selection does not change at all",
+    "The admission process becomes fairer",
+    "The accuracy of selection probably drops"
+   ],
+   "aciklama": "Because interviewers are overconfident in their intuitions, they give too much weight to personal impressions and too little to other information, and validity drops."
+  },
+  {
+   "soru": "According to Kahneman, what source of information makes the work of experts who evaluate young wines worse?",
+   "secenekler": [
+    "Being able to taste the wine",
+    "Weather data",
+    "Past price lists",
+    "Their conversations with vineyard owners"
+   ],
+   "aciklama": "Tasting the wine is a source of information that almost certainly makes their predictions worse rather than better."
+  },
+  {
+   "soru": "What is Robyn Dawes’s main finding?",
+   "secenekler": [
+    "Multiple regression always gives the best result",
+    "An equal-weighted formula is often enough",
+    "Formulas work only with large data sets",
+    "Experts find the right weights by intuition"
+   ],
+   "aciklama": "Standardizing valid variables and combining them with equal weights is often as accurate as multiple regression for new cases."
+  },
+  {
+   "soru": "Why are equal-weighted formulas sometimes superior to multiple regression?",
+   "secenekler": [
+    "They use more variables",
+    "They also include the experts’ opinions as weights",
+    "They are not affected by accidents of sampling",
+    "They are calculated by computer"
+   ],
+   "aciklama": "Optimal weights fit the accidents of the original sample; equal weights are not affected by them."
+  },
+  {
+   "soru": "What is Dawes’s formula for predicting marital stability?",
+   "secenekler": [
+    "Time spent together plus shared hobbies",
+    "Income level minus amount of debt",
+    "Length of acquaintance plus family approval",
+    "Frequency of lovemaking minus frequency of quarrels"
+   ],
+   "aciklama": "A simple, equal-weighted formula: frequency of lovemaking minus frequency of quarrels; you don’t want your result to be a negative number."
+  },
+  {
+   "soru": "Which of the following is not among the five variables of the Apgar score?",
+   "secenekler": [
+    "Birth weight",
+    "Heart rate",
+    "Muscle tone",
+    "Color (skin color)"
+   ],
+   "aciklama": "The five variables: heart rate, respiration, reflex, muscle tone and color. Birth weight is not one of them."
+  },
+  {
+   "soru": "What is the threshold in the Apgar score that indicates a need for immediate intervention?",
+   "secenekler": [
+    "6 points or below",
+    "4 points or below",
+    "Only 0 points",
+    "7 points or less"
+   ],
+   "aciklama": "8 or above indicates good shape; 4 or below indicates a need for immediate intervention."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Clinical vs. statistical prediction",
+   "arka": "Clinical: the expert’s subjective impression. Statistical: a few scores combined according to a rule."
+  },
+  {
+   "on": "Meehl’s “disturbing little book”",
+   "arka": "Clinical vs. Statistical Prediction: 20 studies; the formula beat most of the experts."
+  },
+  {
+   "on": "Counselors vs. formula",
+   "arka": "Despite the counselors’ 45-minute interviews and all the tests, a formula using high school grades + one test beat 11 of the 14 counselors."
+  },
+  {
+   "on": "The score across ~200 studies",
+   "arka": "~60% algorithm better, the rest ties (a win for the algorithm because it is cheaper); no convincing exception."
+  },
+  {
+   "on": "Low-validity environment",
+   "arka": "A domain with significant uncertainty and unpredictability; here a simple algorithm matches or beats the expert."
+  },
+  {
+   "on": "Ashenfelter’s formula",
+   "arka": "Average summer temperature, harvest rainfall, previous winter’s rainfall → Bordeaux price; correlation > .90."
+  },
+  {
+   "on": "The broken-leg rule",
+   "arka": "Override the formula only when very rare and decisive information arrives."
+  },
+  {
+   "on": "The 2 reasons experts lose to formulas",
+   "arka": "1) Trying to be clever and complex. 2) Being inconsistent when evaluating the same information."
+  },
+  {
+   "on": "Radiologist inconsistency",
+   "arka": "They contradict themselves 20% of the time on the same X-ray."
+  },
+  {
+   "on": "The context dependency of System 1",
+   "arka": "A cool breeze brings optimism; the time until judges’ food breaks changes the chance of parole."
+  },
+  {
+   "on": "The consistency of a formula",
+   "arka": "Always the same answer to the same input; an unreliable judgment cannot be valid."
+  },
+  {
+   "on": "Interviews and the final decision",
+   "arka": "If the interviewer also makes the final decision, the interview can reduce the accuracy of selection."
+  },
+  {
+   "on": "Dawes, “Improper Linear Models”",
+   "arka": "Equal-weighted, standardized variables are as good as multiple regression, and often better."
+  },
+  {
+   "on": "The back-of-the-envelope algorithm",
+   "arka": "A simple formula built with common sense, without prior research, often beats expert judgment."
+  },
+  {
+   "on": "The Apgar score",
+   "arka": "1953; heart rate, respiration, reflex, muscle tone, color; 0–1–2; ≥8 good, ≤4 immediate intervention."
+  }
+ ],
+ "gorsel_sorular": []
+}

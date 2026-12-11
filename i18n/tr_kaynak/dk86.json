@@ -1,0 +1,622 @@
+{
+ "id": "dk86",
+ "kitap": "kahneman",
+ "bolum": "Ekler — Orijinal Makaleler",
+ "baslik": "Ek A — Belirsizlik Altında Yargı: Sezgisel Yöntemler ve Önyargılar",
+ "alt": "Tversky ve Kahneman'ın 1974 makalesi: temsil edicilik, erişilebilirlik, çapa",
+ "ozet": "Kitabın ekindeki bu klasik makale, insanların olasılık ve değer tahmininde birkaç sezgisel ilkeye (heuristic) dayandığını gösteriyor: temsil edicilik, erişilebilirlik ve çapadan ayarlama. Bu kısayollar genelde işe yarar ama ciddi ve sistematik hatalar doğurur: önsel olasılığı ve örneklem büyüklüğünü görmezden gelmek, şans ve gerilemeyi yanlış anlamak, kolay hatırlananı sık sanmak, yetersiz ayarlama ve aşırı dar güven aralıkları. Makale, bu önyargıların motivasyondan değil bilişsel kısayollardan doğduğunu ve uzmanları da etkilediğini vurguluyor.",
+ "dersler": [
+  {
+   "baslik": "Giriş ve temsil edicilik (representativeness): Steve kütüphaneci mi?",
+   "metin": "Seçim sonucu, sanığın suçu ya da doların gelecekteki değeri gibi belirsiz olaylara dair inançlar pek çok kararın temelidir. Makaleye göre insanlar, olasılık değerlendirmenin ve değer tahmin etmenin karmaşık görevlerini daha basit yargı işlemlerine indirgeyen sınırlı sayıda sezgisel ilkeye dayanır; bunlar genelde yararlıdır ama bazen ciddi ve sistematik hatalara yol açar. Yazarlar bunu fiziksel büyüklüklerin algısına benzetiyor: bir nesne ne kadar net görünürse o kadar yakın sanılır; bu kuralın geçerliliği vardır, ama görüş iyiyken mesafeler küçük, sisliyken büyük tahmin edilir. Birinci sezgisel temsil ediciliktir: “A'nın B sınıfına ait olma olasılığı nedir?” gibi sorulara, A'nın B'ye ne kadar benzediğine bakarak cevap veririz. Eski bir komşusu Steve'i “çok utangaç ve içine kapanık, her zaman yardımsever ama insanlara ve gerçek dünyaya az ilgili; düzen ve yapı ihtiyacı olan, ayrıntıya tutkun, uysal ve titiz biri” diye anlatıyor. İnsanlar Steve'in çiftçi, satıcı, pilot, kütüphaneci ya da hekim olma olasılığını, onun bu mesleklerin kalıp yargısına ne kadar benzediğine göre sıralar; araştırmalar olasılık sıralamasıyla benzerlik sıralamasının birebir aynı çıktığını gösterdi. Bu yaklaşım ciddi hatalara yol açar, çünkü benzerlik olasılığı etkilemesi gereken birçok etkenden etkilenmez.",
+   "noktalar": [
+    "Üç sezgisel: temsil edicilik, erişilebilirlik, çapadan ayarlama",
+    "Netlik-mesafe benzetmesi: geçerli bir kural da sistematik hata yaratır",
+    "Temsil edicilik: olasılığı benzerlikle değerlendirmek",
+    "Steve: olasılık sıralaması = kalıp yargıya benzerlik sıralaması"
+   ]
+  },
+  {
+   "baslik": "Önsel olasılığa duyarsızlık: mühendisler, avukatlar ve Dick",
+   "metin": "Benzerliği etkilemeyen ama olasılığı çok etkilemesi gereken etkenlerden biri önsel olasılık, yani taban oranıdır (base rate). Nüfusta kütüphaneciden çok daha fazla çiftçi olması, Steve'in kütüphaneci olma olasılığına dair her makul tahmine girmelidir. Bir deneyde katılımcılara 100 profesyonelden (mühendis ve avukat) rastgele seçildiği söylenen kişilerin kısa kişilik tanımları verildi. Bir koşulda grubun 70 mühendis ve 30 avukattan, ötekinde 30 mühendis ve 70 avukattan oluştuğu söylendi. Bayes kuralına göre her tanım için iki koşuldaki olasılık oranlarının oranı (0,7/0,3)², yani 5,44 olmalıydı. Katılımcılar ise Bayes kuralını açıkça ihlal ederek iki koşulda esasen aynı olasılıkları verdi. Hiç tanım verilmediğinde taban oranlarını doğru kullandılar (0,7 ve 0,3); ama bir tanım eklenince, tamamen bilgisiz olsa bile, görmezden geldiler. “Dick 30 yaşında, evli, çocuksuz; yetenekli ve motivasyonu yüksek, alanında başarılı olmaya aday, meslektaşlarınca sevilen biri” tanımı mühendis-avukat sorusuyla ilgili hiçbir bilgi taşımıyordu; yine de katılımcılar oran 0,7 de olsa 0,3 de olsa Dick'in mühendis olma olasılığını 0,5 verdi. Kanıt yokken önsel olasılık doğru kullanılır; değersiz kanıt verilince görmezden gelinir.",
+   "noktalar": [
+    "Taban oranı benzerliği etkilemez ama olasılığı etkilemeli",
+    "70/30 ve 30/70 koşulları neredeyse aynı yargıları üretti",
+    "Bayes'e göre oranların oranı (0,7/0,3)² = 5,44 olmalıydı",
+    "Bilgisiz Dick tanımı: oran ne olursa olsun 0,5",
+    "Kanıt yok → taban oranı kullanılır; değersiz kanıt → unutulur"
+   ]
+  },
+  {
+   "baslik": "Örneklem büyüklüğüne duyarsızlık: hastaneler ve torbalar",
+   "metin": "İnsanlar bir örneklem sonucunun olasılığını, onun nüfus değerine benzerliğine bakarak değerlendirir; benzerlik ise örneklem büyüklüğüne bağlı değildir. Katılımcılar 1.000, 100 ve 10 erkeklik örneklemlerde ortalama boyun 6 fitin (yaklaşık 183 cm) üzerinde çıkma olasılığına aynı değeri verdi. Problem örneklem büyüklüğünü vurgulasa bile sonuç değişmedi: Bir kasabada iki hastane var; büyüğünde günde yaklaşık 45, küçüğünde 15 bebek doğuyor. Bir yıl boyunca her biri doğanların %60'tan fazlasının erkek olduğu günleri kaydediyor. Hangisi daha çok böyle gün kaydeder? Lisans öğrencilerinden 21'i büyük hastane, 21'i küçük hastane, 53'ü “yaklaşık aynı” dedi. Oysa küçük örneklem %50'den daha kolay saptığı için böyle günler küçük hastanede çok daha fazla olur. Aynı duyarsızlık sonsal olasılık yargılarında da görülür: 2/3'ü bir renk, 1/3'ü başka renk toplarla dolu bir torbadan biri 5 top çekip 4 kırmızı 1 beyaz, diğeri 20 top çekip 12 kırmızı 8 beyaz buluyor. Eşit önsel olasılıkla doğru sonsal oranlar 4:1 örneklem için 8'e 1, 12:8 örneklem için 16'ya 1'dir; ama çoğu insan kırmızı oranı daha yüksek olduğu için ilk örneklemi daha güçlü kanıt sanır. Ayrıca sezgisel sonsal oran tahminleri doğru değerlerden çok daha az uçtur; kanıtın etkisinin bu şekilde küçümsenmesine muhafazakârlık (conservatism) denmiştir.",
+   "noktalar": [
+    "Boy örneği: 10, 100 ve 1.000 kişilik örneklemlere aynı olasılık",
+    "Hastaneler: 21 büyük, 21 küçük, 53 “aynı”; doğrusu küçük hastane",
+    "Büyük örneklem %50'den daha az sapar",
+    "Torba: 4:1 örneklem 8'e 1, 12:8 örneklem 16'ya 1",
+    "Muhafazakârlık: kanıtın etkisini küçümsemek"
+   ]
+  },
+  {
+   "baslik": "Şansa dair yanılgılar: kumarbaz yanılgısı ve küçük sayılar yasası",
+   "metin": "İnsanlar rastgele bir sürecin ürettiği dizinin, kısa bile olsa sürecin temel özelliklerini yansıtmasını bekler. Yazı-turada Y-T-Y-T-T-Y dizisi, rastgele görünmeyen Y-Y-Y-T-T-T'den ve paranın adilliğini yansıtmayan Y-Y-Y-Y-T-Y'den daha olası sanılır. Yani süreç özelliklerinin yalnızca bütün dizide değil, her parçasında da yerel olarak temsil edilmesi beklenir. Oysa yerel olarak temsil edici bir dizi şans beklentisinden sistematik olarak sapar: fazla değişim, az seri içerir. Yerel temsil ediciliğe inancın bir sonucu da ünlü kumarbaz yanılgısıdır (gambler's fallacy): rulette uzun bir kırmızı serisinden sonra çoğu insan sıranın siyaha geldiğine inanır. Şans, bir yöndeki sapmanın dengeyi sağlamak için ters yönde sapmaya yol açtığı kendi kendini düzelten bir süreç gibi görülür; oysa süreç ilerledikçe sapmalar “düzeltilmez”, yalnızca seyrelir. Bu yanılgılar saf deneklerle sınırlı değildir: deneyimli araştırma psikologlarının istatistik sezgileri üzerine bir çalışma, küçük örneklemlerin bile nüfusu çok iyi temsil ettiği inancına, “küçük sayılar yasası”na (law of small numbers) dayanan kalıcı bir eğilim gösterdi. Araştırmacılar küçük örneklem sonuçlarına fazla güveniyor, tekrarlanabilirliklerini aşırı derecede abartıyor, yetersiz büyüklükte örneklemler seçiyor ve bulguları fazla yorumluyordu.",
+   "noktalar": [
+    "Y-T-Y-T-T-Y, Y-Y-Y-T-T-T'den “daha olası” sanılır",
+    "Yerel temsil edicilik: fazla değişim, az seri",
+    "Kumarbaz yanılgısı: kırmızı serisinden sonra “sıra siyahta”",
+    "Sapmalar düzeltilmez, seyrelir",
+    "Küçük sayılar yasası: uzman araştırmacılar bile küçük örnekleme fazla güvenir"
+   ]
+  },
+  {
+   "baslik": "Öngörülebilirliğe duyarsızlık: şirket kârı ve öğretmen adayları",
+   "metin": "Bir hisse senedinin gelecekteki değeri, bir malın talebi ya da bir maçın sonucu gibi sayısal tahminler sıklıkla temsil edicilikle yapılır. Bir şirketin tanımı çok olumluysa çok yüksek bir kâr, vasat bir tanıma vasat bir performans en temsil edici görünür. Ama tanımın ne kadar olumlu olduğu, tanımın güvenilirliğinden ya da doğru tahmine ne kadar izin verdiğinden etkilenmez. Normatif istatistik teorisine göre tahminlerin ne kadar uç olacağını ve aralığını öngörülebilirlik belirlemelidir: öngörülebilirlik sıfırsa her durumda aynı tahmin, örneğin ortalama kâr verilmelidir; öngörülebilirlik mükemmelse tahminler gerçek değerlerle örtüşür. Genel kural: öngörülebilirlik ne kadar yüksekse tahmin aralığı o kadar geniş olmalı. Bir çalışmada katılımcılara öğretmen adaylarının tek bir deneme dersini anlatan paragraflar verildi. Bir grup dersin kalitesini yüzdelik puanla değerlendirdi, diğeri her adayın 5 yıl sonraki başarısını yüzdelik puanla tahmin etti. İki koşuldaki yargılar aynıydı: 5 yıl sonraki başarı tahmini, tek bir derse dayanmanın sınırlılığını bilen kişilerce yapılmasına rağmen, değerlendirme kadar uçtu.",
+   "noktalar": [
+    "Olumlu tanım → yüksek kâr tahmini, güvenilirlikten bağımsız",
+    "Öngörülebilirlik sıfırsa herkes için ortalama tahmin edilmeli",
+    "Öngörülebilirlik arttıkça tahmin aralığı genişler",
+    "Öğretmen adayları: 5 yıllık tahmin = tek dersin değerlendirmesi"
+   ]
+  },
+  {
+   "baslik": "Geçerlilik yanılsaması (illusion of validity) ve gereksiz girdiler",
+   "metin": "İnsanlar girdiye en çok benzeyen sonucu seçerek tahmin yapar ve tahminlerine olan güvenleri, doğruluğu sınırlayan etkenlere pek bakmadan, büyük ölçüde seçilen sonuç ile girdi arasındaki uyumun kalitesine dayanır. Kişilik tanımı kütüphaneci kalıp yargısına uyuyorsa, tanım yetersiz, güvenilmez ya da eski olsa bile insanlar o kişinin kütüphaneci olduğundan çok emin olur. Tahmin edilen sonuç ile girdi arasındaki iyi uyumun yarattığı haksız güvene geçerlilik yanılsaması denir. Yanılsama, yargıcın doğruluğu sınırlayan etkenlerin farkında olduğu durumda bile sürer: seçme mülakatı yapan psikologlar, mülakatların çok yanılabilir olduğunu gösteren geniş literatürü bilseler de tahminlerine büyük güven duyar; klinik mülakatın yetersizliği defalarca gösterildiği hâlde kullanılmaya devam etmesi bu etkinin gücünü kanıtlar. Girdilerin iç tutarlılığı da güveni belirler: birinci yıl notlarının hepsi B olan bir öğrencinin mezuniyet ortalamasını, çok sayıda A ve C'si olan bir öğrencininkinden daha güvenle tahmin ederiz. Çok tutarlı örüntüler çoğunlukla girdiler gereksiz (redundant) ya da birbiriyle ilişkili olduğunda ortaya çıkar. Oysa istatistiğin temel bir sonucuna göre, geçerliliği belli girdilerle yapılan tahmin, girdiler birbirinden bağımsızken ilişkili olduklarından daha isabetlidir. Yani girdiler arasındaki gereksizlik güveni artırırken doğruluğu azaltır.",
+   "noktalar": [
+    "Güven, girdi ile sonuç arasındaki uyumdan gelir",
+    "Yetersiz ya da eski tanım bile büyük güven yaratabilir",
+    "Seçme mülakatları: literatürü bilen psikologlar bile emin",
+    "Hep B'li karne, A-C karışık karneden daha “güvenle” tahmin edilir",
+    "Gereksiz (ilişkili) girdiler güveni artırır, doğruluğu düşürür"
+   ]
+  },
+  {
+   "baslik": "Ortalamaya gerileme yanılgısı ve uçuş eğitmenleri",
+   "metin": "Bir çocuk grubu bir yetenek testinin iki eşdeğer formuna girer. Formlardan birinde en iyi yapan on çocuk seçilirse, ikinci formdaki performansları genelde biraz hayal kırıklığı yaratır; en kötü yapan on çocuk ise ikinci formda ortalamada biraz daha iyi yapar. Genel olarak aynı dağılıma sahip X ve Y değişkenleri için, X ortalaması kendi ortalamasından k birim sapan kişilerin Y ortalaması genelde k birimden az sapar. Bu, Galton'un 100 yılı aşkın süre önce belgelediği ortalamaya gerileme (regression toward the mean) olgusudur. Babalar ile oğulların boyu, eşlerin zekâsı ya da ardışık sınavlardaki performans gibi hayatta sayısız örneği vardır; yine de insanlar doğru sezgi geliştirmez. Birincisi, kesinlikle gerçekleşeceği pek çok bağlamda gerilemeyi beklemezler; ikincisi, fark ettiklerinde sahte nedensel açıklamalar uydururlar. Yazarlara göre bunun sebebi, sonucun girdiyi en iyi temsil etmesi, yani girdi kadar uç olması gerektiği inancıyla gerilemenin uyuşmamasıdır. Uçuş eğitimi üzerine bir tartışmada deneyimli eğitmenler, olağanüstü yumuşak bir inişten sonraki övgünün ardından genelde daha kötü, sert bir inişten sonraki azarın ardından genelde daha iyi bir iniş geldiğini fark etmiş ve sözlü ödülün öğrenmeye zararlı, sözlü cezanın yararlı olduğu sonucuna varmıştı. Bu sonuç geçersizdir: eğitmen hiçbir şey yapmasa da kötü performansı genelde iyileşme, olağanüstü performansı genelde kötüleşme izler. Ödüller performans iyiyken, cezalar kötüyken verildiği için yalnızca gerileme yüzünden davranış en çok cezadan sonra iyileşir, ödülden sonra kötüleşir. Yazarlara göre insan durumu öyledir ki, salt şans yüzünden başkalarını cezalandırdığımız için çoğu zaman ödüllendirilir, ödüllendirdiğimiz için çoğu zaman cezalandırılırız.",
+   "noktalar": [
+    "En iyiler ikinci testte biraz düşer, en kötüler biraz yükselir",
+    "X'te k birim sapma → Y'de k'dan az sapma (Galton)",
+    "İnsanlar gerilemeyi beklemez ya da sahte neden uydurur",
+    "Uçuş eğitmenleri: övgü zararlı, azar yararlı sandılar",
+    "Gerileme yüzünden cezanın etkisi abartılır, ödülünki küçümsenir"
+   ]
+  },
+  {
+   "baslik": "Erişilebilirlik (availability): kolay hatırlanan sık sanılır",
+   "metin": "İnsanlar bazen bir sınıfın sıklığını ya da bir olayın olasılığını, örneklerin akla gelme kolaylığıyla değerlendirir: orta yaşlılarda kalp krizi riskini tanıdıklarındaki vakalarla, bir girişimin başarısız olma olasılığını karşılaşabileceği zorlukları hayal ederek. Erişilebilirlik yararlı bir ipucudur, çünkü büyük sınıfların örnekleri genelde daha iyi ve hızlı hatırlanır; ama sıklık ve olasılık dışındaki etkenlerden de etkilenir. Örneklerin hatırlanabilirliğine bağlı önyargılar: Katılımcılar iki cinsiyetten tanınmış kişilerin listesini dinleyip listede kadın mı erkek mi fazla olduğunu yargıladı; her listede, ünlü kişileri daha fazla olan cinsiyeti yanlışlıkla daha kalabalık sandılar. Tanınmışlığın yanında belirginlik (salience) de etkilidir: yanan bir evi görmek, yerel gazetede yangın haberi okumaktan daha çok etkiler. Yakın zamanda olanlar da daha erişilebilirdir: yol kenarında devrilmiş bir araba görünce trafik kazası olasılığına dair öznel tahmin geçici olarak yükselir. Arama kümesinin etkinliğine bağlı önyargılar: İngilizce bir metinden rastgele seçilen üç harfli ya da daha uzun bir kelimenin r ile başlaması mı, üçüncü harfinin r olması mı daha olası? İnsanlar r ile başlayan (road) ve üçüncü harfi r olan (car) kelimeleri hatırlamaya çalışır; ilk harfe göre aramak çok daha kolay olduğu için, r ve k gibi aslında üçüncü sırada daha sık görülen ünsüzlerde bile ilk harfle başlayanları daha çok sanır. Farklı görevler farklı arama kümeleri doğurur: love gibi soyut kelimelerin geçebileceği bağlamları (aşk hikâyeleri) düşünmek, door gibi somut kelimelerinkinden kolaydır; bu yüzden nesnel sıklıkları eşit olsa da soyut kelimelerin çok daha sık ve çok daha çeşitli bağlamlarda geçtiği sanıldı.",
+   "noktalar": [
+    "Erişilebilirlik: sıklığı akla gelme kolaylığıyla değerlendirmek",
+    "Ünlü isimler listesi: ünlüsü çok olan cinsiyet kalabalık sanıldı",
+    "Belirginlik ve yakınlık: yanan ev, devrilmiş araba",
+    "r harfi: ilk harfe göre aramak kolay, üçüncü harf daha sık olsa da",
+    "Soyut kelimeler somutlardan daha sık sanıldı"
+   ]
+  },
+  {
+   "baslik": "Hayal edilebilirlik ve yanıltıcı korelasyon (illusory correlation)",
+   "metin": "Bazen sıklığını değerlendirmemiz gereken sınıfın örnekleri bellekte durmaz ama bir kurala göre üretilebilir; o zaman birkaç örnek üretip sıklığı onları kurmanın kolaylığıyla değerlendiririz. 10 kişiden k üyeli (2 ≤ k ≤ 8) kaç farklı komite kurulabilir? Doğru cevap binom katsayısıdır ve k = 5 için 252 ile en yüksek değerine ulaşır; k üyeli komite sayısı (10 − k) üyeli komite sayısına eşittir, çünkü her komite üye olmayanların tek bir grubunu tanımlar. Komiteleri zihinde kurarak cevaplamaya çalışanlar için küçük komiteler daha erişilebilirdir: 2 kişilik beş ayrık komite kurmak kolaydır, 8 kişilik iki ayrık komite kurmak imkânsızdır. Nitekim saf denekler komite sayısını büyüklükle azalan bir fonksiyon olarak tahmin etti: 2 kişilik komiteler için medyan tahmin 70, 8 kişilikler için 20'ydi; doğru cevap ikisinde de 45. Hayal edilebilirlik gerçek hayatta da önemlidir: maceralı bir keşif gezisinin riski, ekibin baş edemeyeceği olası durumları hayal ederek değerlendirilir; pek çok zorluk canlı biçimde betimlenirse gezi aşırı tehlikeli görünebilir, akla gelmeyen tehlikeler varsa risk büyük ölçüde küçümsenir. Yanıltıcı korelasyon: Chapman ve Chapman saf yargıçlara hayali akıl hastalarının teşhisini ve her hastanın çizdiği bir insan resmini gösterdi. Yargıçlar, şüphecilik (paranoya) ile tuhaf çizilmiş gözler gibi doğal çağrışımların birlikte görülme sıklığını belirgin biçimde abarttı ve “kişi çiz” testine dair yaygın ama temelsiz klinik inanışların çoğunu “yeniden keşfetti”. Etki çelişkili verilere çok dirençliydi: belirti ile teşhis arasındaki ilişki aslında negatif olduğunda bile sürdü ve gerçekte var olan ilişkilerin fark edilmesini engelledi. Erişilebilirlik bunu doğal olarak açıklar: iki olayın birlikte görülme sıklığı aralarındaki çağrışım bağının gücüyle yargılanır; şüphecilik gözlerle vücudun diğer kısımlarından daha kolay ilişkilendirilir.",
+   "noktalar": [
+    "Komiteler: doğru sayı k = 5'te 252, 2 ve 8 kişilikte 45",
+    "Tahminler: 2 kişilik 70, 8 kişilik 20 (küçükler kolay kurulur)",
+    "Keşif gezisi riski hayal edilebilen tehlikelere göre değerlendirilir",
+    "Chapman ve Chapman: şüphecilik-tuhaf göz ilişkisi abartıldı",
+    "Yanıltıcı korelasyon negatif ilişkiye rağmen sürdü"
+   ]
+  },
+  {
+   "baslik": "Çapa ve yetersiz ayarlama; bileşik olayların değerlendirilmesi",
+   "metin": "Birçok durumda insanlar bir başlangıç değerinden yola çıkıp onu ayarlayarak tahmin yapar; başlangıç noktası problemin ifadesinden gelebilir ya da kısmi bir hesabın sonucu olabilir. Her iki durumda da ayarlamalar genelde yetersizdir ve farklı başlangıç noktaları, o değerlere doğru çarpık farklı tahminler üretir: buna çapa etkisi (anchoring) denir. Katılımcılardan, örneğin BM'deki Afrika ülkelerinin yüzdesini tahmin etmeleri istendi; önce gözlerinin önünde bir şans çarkı çevrilip 0-100 arası bir sayı belirlendi. Önce sayının gerçek değerden büyük mü küçük mü olduğunu söylediler, sonra o sayıdan aşağı ya da yukarı giderek tahmin yaptılar. Çark 10 gösteren grubun medyan tahmini 25, 65 gösterenlerinki 45'ti; doğruluk için ödül vermek çapa etkisini azaltmadı. Çapa eksik bir hesaptan da gelebilir: lise öğrencilerinin iki grubu tahtadaki bir çarpımı 5 saniyede tahmin etti. 8×7×6×5×4×3×2×1 için medyan tahmin 2.250, 1×2×3×4×5×6×7×8 için 512 oldu; doğru cevap 40.320. Bar-Hillel'in çalışmasında denekler basit olaya (%50 kırmızı torbadan kırmızı çekmek, olasılık 0,50), birleşik olaya (%90 kırmızı torbadan yerine koyarak yedi kez üst üste kırmızı çekmek, 0,48) ve ayrık olaya (%10 kırmızı torbadan yedi denemede en az bir kırmızı çekmek, 0,52) bahis yaptı. Çoğunluk birleşik olayı basit olaya, basit olayı ayrık olaya tercih etti; yani iki karşılaştırmada da daha az olası olana bahis yaptı. Temel olayın olasılığı doğal bir çapa olduğundan ve ayarlama yetersiz kaldığından, birleşik (ve) olayların olasılığı abartılır, ayrık (veya) olaylarınki küçümsenir. Planlamada bu kritiktir: yeni bir ürün geliştirmek gibi bir girişim, bir dizi olayın hepsinin gerçekleşmesini gerektiren birleşik yapıdadır; her adım çok olası olsa da toplam başarı olasılığı düşük olabilir ve bu da plana dair haksız iyimserliğe yol açar. Risk değerlendirmesinde ise ayrık yapılar vardır: nükleer reaktör ya da insan vücudu gibi karmaşık bir sistem, temel bileşenlerinden biri bozulursa arızalanır; bu yüzden karmaşık sistemlerde arıza olasılığı küçümsenir. Zincir benzeri birleşik yapı abartmaya, huni benzeri ayrık yapı küçümsemeye yol açar.",
+   "noktalar": [
+    "Çark 10 → tahmin 25; çark 65 → tahmin 45; ödül etkisiz",
+    "8×7×...×1 → 2.250; 1×2×...×8 → 512; doğrusu 40.320",
+    "Birleşik olay (0,48) ve basit olay (0,50) ve ayrık olay (0,52): çoğunluk az olasıya bahis yaptı",
+    "Birleşik olaylar abartılır, ayrık olaylar küçümsenir",
+    "Planlamada aşırı iyimserlik, karmaşık sistemlerde arıza riskinin küçümsenmesi"
+   ]
+  },
+  {
+   "baslik": "Öznel olasılık dağılımlarında çapa ve kalibrasyon",
+   "metin": "Karar analizinde uzmanlardan, örneğin belirli bir gündeki Dow Jones ortalaması hakkındaki inançlarını bir olasılık dağılımı olarak ifade etmeleri istenir. Kişiden öznel dağılımının belirli yüzdeliklerine karşılık gelen değerleri seçmesi istenir: X90, Dow Jones'un onu aşmayacağına dair 9'a 1 bahse girmeye ancak razı olacağı değerdir. Pek çok nicelik için bu dağılımlar toplanarak yargıcın kalibrasyonu sınanabilir: yargıç, gerçek değerlerin tam %X'i belirttiği X değerlerinin altında kalıyorsa doğru (dışsal) kalibre edilmiştir; gerçek değerler sorunların %98'inde X01 ile X99 arasına düşmelidir. Pek çok araştırmacı büyük ve sistematik sapmalar buldu: çoğu çalışmada gerçek değerler sorunların yaklaşık %30'unda X01'in altında ya da X99'un üstünde kaldı. Denekler, bilgilerinin haklı çıkarmadığı kadar kesinlik yansıtan aşırı dar güven aralıkları veriyor; bu önyargı saf ve uzman deneklerde ortaktır ve doğru kalibrasyonu ödüllendiren uygun puanlama kurallarıyla da ortadan kalkmaz. Kısmen çapaya bağlanabilir: X90'ı seçmek için doğal olan en iyi tahminden başlayıp yukarı ayarlamaktır; ayarlama yetersizse X90 yeterince uç olmaz, X10 için de aynısı aşağı yönde olur ve aralık fazla dar çıkar. Formel olarak eşdeğer iki yöntem karşılaştırıldı: (i) belirli yüzdeliklere karşılık gelen değerleri seçmek ve (ii) gerçek değerin belirli değerleri aşma olasılığını değerlendirmek. İkincisinde çapa sorudaki değer ya da yüzde 50 olasılık olabilir, bu yüzden daha az uç olasılıklar beklenir. Yeni Delhi-Pekin hava mesafesi gibi 24 nicelikte bir grup X10 ya da X90 verdi; ikinci gruba birinci grubun medyan yargıları verilip bunların gerçek değeri aşma olasılığı soruldu. Önyargı olmasa 9:1 bulunmalıydı; medyan 3:1 çıktı. Birinci grup fazla uçtu: 0,10 olasılık verdikleri olaylar vakaların %24'ünde gerçekleşti. İkinci grup fazla muhafazakârdı: ortalama 0,34 olasılık verdikleri olaylar %26'sında gerçekleşti. Kalibrasyonun derecesi, görüşün nasıl sorulduğuna bağlıdır.",
+   "noktalar": [
+    "X90: değerin onu aşmayacağına 9'a 1 bahse razı olunan sınır",
+    "Doğru kalibrasyonda değerler %98 oranında X01-X99 arasında olmalı",
+    "Gerçekte ~%30 aralık dışında kalıyor: aşırı dar aralıklar",
+    "Neden: en iyi tahminden yetersiz ayarlama (çapa)",
+    "24 nicelik deneyi: beklenen 9:1, bulunan 3:1; %24 ve %26 sonuçları"
+   ]
+  },
+  {
+   "baslik": "Tartışma: önyargıların kaynağı, öznel olasılık ve özet",
+   "metin": "Makaledeki önyargılar hüsnükuruntu ya da ödül-cezanın yargıyı çarpıtması gibi motivasyonel etkilere bağlanamaz; ciddi hataların bir kısmı, denekler doğru olmaya teşvik edilip doğru cevaplar için ödüllendirildiği hâlde ortaya çıktı. Sezgisellere dayanma ve önyargılar sıradan insanlarla sınırlı değildir: deneyimli araştırmacılar da sezgisel düşündüklerinde aynı hatalara düşer. İstatistik eğitimi almış kişilerde de önsel olasılığa yeterince bakmadan veriyi en iyi temsil eden sonucu tahmin etme eğilimi görüldü; istatistik bilenler kumarbaz yanılgısı gibi temel hatalardan kaçınsa da daha karmaşık ve daha az şeffaf problemlerde benzer yanılgılara düşer. Asıl şaşırtıcı olan, insanların ömür boyu deneyimden ortalamaya gerileme ya da örneklem büyüklüğünün değişkenliğe etkisi gibi temel istatistik kurallarını çıkaramamasıdır. Sebep, ilgili örneklerin uygun biçimde kodlanmamasıdır: metindeki ardışık satırların ortalama kelime uzunluğunun ardışık sayfalarınkinden daha çok değiştiğini kimse keşfetmez, çünkü buna hiç dikkat etmeyiz. Aynı kod eksikliği olasılık yargılarındaki önyargıları fark etmememizi de açıklar: aynı olasılığı verdiğimiz olaylardan kaçının gerçekleştiğini sayarak kalibrasyonumuzu öğrenebilirdik; ama olayları verdiğimiz olasılığa göre gruplamak doğal değildir, bu yüzden 0,9 ya da üstü olasılık verdiğimiz tahminlerin yalnızca %50'sinin gerçekleştiğini keşfedemeyiz. Modern karar teorisi öznel olasılığı idealize bir kişinin sayısallaştırılmış görüşü sayar: bir olayın öznel olasılığı, o kişinin bu olayla ilgili kabul ettiği bahisler kümesiyle tanımlanır. Bahis seçimleri teorinin aksiyomlarını karşılarsa kişi için iç tutarlı (coherent) bir olasılık ölçüsü türetilebilir; farklı kişilerin aynı olay için farklı olasılıkları olabilir. Bu yaklaşımın katkısı, tekil olaylara uygulanabilen ve genel bir rasyonel karar teorisine gömülü sıkı bir öznel olasılık yorumu sunmasıdır. Ama öznel olasılıklar bazen bahis tercihlerinden çıkarılabilse de normalde böyle oluşmaz: biri A takımına, kazanma olasılığı daha yüksek olduğuna inandığı için bahis yapar; bu inancı bahis tercihinden çıkarmaz. Gerçekte öznel olasılıklar bahis tercihlerini belirler, onlardan türetilmez. Pek çok kişi tutarlılığın olasılık yargılarının tek geçerli ölçütü olduğuna inanır; ama bu yeterli değildir. Kumarbaz yanılgısını yansıtan, ardışık tura sayısı arttıkça yazı olasılığını yükselten birinin yargıları iç tutarlı olabilir; yine de “paranın hafızası yoktur” şeklindeki genel inançla çelişir. Yeterli ya da rasyonel sayılmak için yargılar kişinin bütün inanç ağıyla uyumlu olmalıdır: konu hakkındaki bilgisiyle, olasılık yasalarıyla ve kendi sezgiselleri ve önyargılarıyla. Bunun basit bir formel yolu yoktur, ama rasyonel yargıç bu uyum için çabalar. Özetle makale üç sezgisel tanımladı: bir nesne ya da olayın bir sınıfa ya da sürece ait olma olasılığında kullanılan temsil edicilik; bir sınıfın sıklığı ya da bir gelişmenin akla yatkınlığında kullanılan örneklerin veya senaryoların erişilebilirliği; ilgili bir değer varken sayısal tahminde kullanılan çapadan ayarlama. Bunlar çok ekonomik ve genelde etkilidir, ama sistematik ve öngörülebilir hatalara yol açar.",
+   "noktalar": [
+    "Önyargılar motivasyonel değil; ödül de hatayı önlemedi",
+    "Uzmanlar da sezgisel düşünürken aynı hatalara düşer",
+    "İstatistik kuralları deneyimden öğrenilmez: örnekler uygun kodlanmaz",
+    "Öznel olasılık: idealize kişinin kabul ettiği bahislerle tanımlanır",
+    "Gerçekte inanç bahsi belirler, bahisten çıkarılmaz",
+    "Tutarlılık yetmez: kumarbaz yanılgısı da tutarlı olabilir"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir kişi ya da şirket hakkında “tam da şuna benziyor” dediğinde dur ve taban oranını sor: bu sınıftan dünyada kaç tane var?",
+  "Ayrıntılı ama aslında bilgi taşımayan bir tanım duyduğunda önsel olasılığı çöpe atma; değersiz kanıt, kanıt yokluğundan farklı davranmanı gerektirmez.",
+  "Küçük örneklem sonuçlarına (birkaç müşteri, birkaç işlem günü, birkaç fon getirisi) fazla güvenme; küçük örneklemler uç sonuçları çok daha sık üretir.",
+  "Bir dizi kayıptan ya da kazançtan sonra “sıra artık bende” deme; sapmalar düzelmez, yalnızca seyrelir.",
+  "Bir tahminin ne kadar uç olacağını, elindeki bilginin ne kadar öngörü gücü taşıdığına göre ayarla; zayıf bilgiyle ortalamaya yakın tahmin yap.",
+  "Birbirini tekrar eden göstergelerden gelen tutarlı bir tablo seni çok emin yapıyorsa dikkat: bağımsız ama dağınık göstergeler genelde daha isabetlidir.",
+  "Çalışanını olağanüstü bir performanstan sonra övüp ardından düşüş görürsen, övgünün zarar verdiği sonucuna atlama; büyük olasılıkla ortalamaya gerileme.",
+  "Bir riskin olasılığını, son gördüğün çarpıcı habere göre değil, verilere göre değerlendir; erişilebilirlik sıklığı çarpıtır.",
+  "Çok sayıda adımın hepsinin başarılı olmasını gerektiren planlarda toplam başarı olasılığını adımların olasılıklarını çarparak hesapla; sezgi bunu abartır.",
+  "Birçok bileşenden herhangi birinin bozulmasıyla çökecek sistemlerde toplam arıza riskini hesapla; sezgi bunu küçümser.",
+  "Güven aralığı verirken ilk aklına gelen aralığı bilinçli olarak genişlet; insanlar %98 dediği aralıkların dışında ~%30 oranında kalıyor.",
+  "Bir pazarlıkta karşı tarafın ilk rakamının seni çapaladığını bil; kendi bağımsız tahminini rakamı duymadan önce yaz.",
+  "Kendi kalibrasyonunu ölç: “%90 eminim” dediğin tahminleri bir yere yaz ve kaçının gerçekleştiğini say.",
+  "Bir yargının yalnızca kendi içinde tutarlı olmasına güvenme; olasılık yasalarıyla ve bildiğin diğer her şeyle uyumlu mu, kontrol et."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir yatırım analisti, yeni halka arz olan bir şirketin kurucusunu “tam bir başarılı teknoloji girişimcisi profili” diye tanımlıyor ve şirketin büyük olasılıkla çok başarılı olacağını söylüyor. Bu sektördeki yeni şirketlerin büyük çoğunluğunun beş yıl içinde kapandığı biliniyor.",
+   "soru": "Analistin akıl yürütmesindeki temel hata nedir?",
+   "secenekler": [
+    "Benzerliğe dayanıp taban oranını göz ardı etmesi",
+    "Kurucunun özgeçmişine gereğinden az ağırlık vermesi",
+    "Sektörün büyüme hızını gereğinden yüksek tahmin etmesi",
+    "Şirketin finansal tablolarına hiç bakmamış olması"
+   ],
+   "aciklama": "Temsil edicilik: olasılığı kalıp yargıya benzerlikle değerlendirmek ve sektördeki başarısızlık taban oranını ihmal etmek. Mühendis-avukat deneyinde de tanım verilince taban oranı unutulmuştu."
+  },
+  {
+   "durum": "Bir fon yöneticisi, yeni bir stratejiyi 8 işlem günü test ediyor; 7 gün kazandırıyor. “Strateji kanıtlandı, büyük sermaye ayıralım” diyor.",
+   "soru": "Makaleye göre bu yaklaşımın sorunu nedir?",
+   "secenekler": [
+    "Taban oranlarına gereğinden fazla ağırlık vermek",
+    "Küçük örneklem sonuçlarına aşırı güven",
+    "Kazançlar konusunda gereksiz muhafazakârlık",
+    "Çapa etkisi yüzünden fazla kötümserlik"
+   ],
+   "aciklama": "Küçük sayılar yasası: küçük örneklemlerin nüfusu iyi temsil ettiğine inanmak ve sonuçların tekrarlanabilirliğini abartmak. Deneyimli araştırmacılar bile bu hataya düşüyordu."
+  },
+  {
+   "durum": "Bir rulet masasında art arda 8 kez kırmızı geldi. Yanındaki kişi “Artık kesin siyah gelir, tüm parayı siyaha basıyorum” diyor.",
+   "soru": "Bu düşünce hangi yanılgıdır ve neden yanlıştır?",
+   "secenekler": [
+    "Çapa etkisi; ilk renk sonraki sonuçları belirler",
+    "Erişilebilirlik; kırmızılar daha kolay hatırlanır",
+    "Kumarbaz yanılgısı; sapmalar düzelmez, seyrelir",
+    "Gerileme yanılgısı; kırmızının olasılığı artar"
+   ],
+   "aciklama": "Kumarbaz yanılgısı şansı kendini düzelten bir süreç sanır. Oysa her dönüş bağımsızdır; sapmalar telafi edilmez, yalnızca uzun vadede seyrelir."
+  },
+  {
+   "durum": "Bir satış müdürü, ay sonunda en yüksek satışı yapan temsilciyi büyük bir törenle ödüllendiriyor; ertesi ay temsilcinin satışları düşüyor. Müdür “Ödül onu rehavete soktu, bundan sonra yalnızca eleştireceğim” diyor.",
+   "soru": "Makaleye göre müdürün sonucunu en iyi ne açıklar?",
+   "secenekler": [
+    "Ödülün gerçekten performansı bozduğu",
+    "Ortalamaya gerileme; uç ayı zayıf ay izler",
+    "Temsilcinin ödülden sonra kasıtlı olarak tembellik yaptığı",
+    "Eleştirinin her durumda övgüden etkili olduğu"
+   ],
+   "aciklama": "Uçuş eğitmenleri örneğinin aynısı: olağanüstü performansı, kimse bir şey yapmasa da genelde daha kötüsü izler. Gerileme, cezanın etkisini abartıp ödülünkini küçümsetir."
+  },
+  {
+   "durum": "Bir yazılım ekibi, 10 bağımsız modülün her birinin zamanında bitme olasılığını %90 olarak tahmin ediyor ve projenin zamanında bitme olasılığını “yaklaşık %85-90” diye raporluyor.",
+   "soru": "Makaleye göre bu tahmindeki hata nedir?",
+   "secenekler": [
+    "Birleşik olay abartılmış; gerçek olasılık düşük",
+    "Ayrık olay küçümsenmiş; gerçek olasılık daha yüksek",
+    "Tahmin doğru, çünkü her modül tek tek çok olası",
+    "Taban oranı fazla kullanılmış; olasılık %100 olmalı"
+   ],
+   "aciklama": "Projenin başarısı birleşik bir olaydır: 0,9¹⁰ ≈ 0,35. Temel olayın olasılığı (0,9) çapa olur, ayarlama yetersiz kalır; bu da plana dair haksız iyimserlik doğurur."
+  },
+  {
+   "durum": "Bir risk yöneticisi, bir veri merkezinde 20 kritik bileşenden her birinin yıllık arıza olasılığının yalnızca %3 olduğunu görüp “Sistem neredeyse hiç çökmez” diyor. Herhangi bir bileşenin arızası sistemi durduruyor.",
+   "soru": "Makaleye göre yöneticinin muhtemel hatası nedir?",
+   "secenekler": [
+    "Birleşik yapıdaki başarı olasılığını küçümsemek",
+    "Bileşen arıza olasılıklarını fazla tahmin etmek",
+    "Erişilebilirlik yüzünden arızaları abartmak",
+    "Ayrık yapıdaki toplam arıza riskini küçümsemek"
+   ],
+   "aciklama": "Herhangi bir bileşen bozulunca çöken sistem ayrık (huni benzeri) yapıdadır; toplam arıza olasılığı yaklaşık %46'dır. Temel olasılığa çapalanan sezgi bunu küçümser."
+  },
+  {
+   "durum": "Bir yatırım komitesinde başkan, “Yıl sonunda BIST 100 kaç olur? Önce şunu söyleyin: 15.000'in üstünde mi altında mı?” diye soruyor, sonra herkesten tahmin istiyor.",
+   "soru": "Makaleye göre bu soru biçiminin tahminlere olası etkisi nedir?",
+   "secenekler": [
+    "Hiçbir etkisi olmaz; uzmanlar sayıyı görmezden gelir",
+    "Tahminler 15.000'den bilinçli olarak uzaklaşır",
+    "Yalnızca deneyimsiz üyeler etkilenir, uzmanlar etkilenmez",
+    "Tahminler 15.000'e doğru çekilir"
+   ],
+   "aciklama": "Şans çarkı deneyindeki gibi, önce “üstünde mi altında mı” diye sorulan sayı bir çapa olur ve ayarlamalar yetersiz kalır. Makaleye göre uzmanlar da sezgisel düşündüklerinde etkilenir."
+  },
+  {
+   "durum": "Bir analistten gelecek yılın petrol fiyatı için %98 güven aralığı isteniyor. Önce en iyi tahminini (80 dolar) söylüyor, sonra “65-95 dolar” diyor.",
+   "soru": "Makaleye göre bu aralık hakkında ne beklenir?",
+   "secenekler": [
+    "Muhtemelen fazla geniştir; bu aşırı temkinliliğin sonucudur",
+    "Kesinlikle doğru kalibre edilmiştir",
+    "Muhtemelen fazla dardır; ayarlama yetersizdir",
+    "Tahminin yönünü değil yalnızca seviyesini etkiler"
+   ],
+   "aciklama": "En iyi tahmin çapa olur ve uçlara doğru ayarlama yetersiz kalır; araştırmalarda gerçek değerler %98'lik aralıkların dışında yaklaşık %30 oranında kaldı."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Makaleye göre olasılık yargısında kullanılan üç sezgisel ilke hangileridir?",
+   "secenekler": [
+    "Kayıptan kaçınma, çerçeveleme ve sahiplik etkisi",
+    "Doruk-son kuralı, süre ihmali ve odaklanma yanılsaması",
+    "Muhafazakârlık, iyimserlik, aşırı güven ve inat",
+    "Temsil edicilik, erişilebilirlik, çapadan ayarlama"
+   ],
+   "aciklama": "Makale temsil edicilik, örneklerin erişilebilirliği ve çapadan ayarlama olmak üzere üç sezgiseli tanımlar."
+  },
+  {
+   "soru": "Netlik-mesafe benzetmesinde görüş iyiyken ne olur?",
+   "secenekler": [
+    "Mesafeler gerçeğinden büyük tahmin edilir",
+    "Mesafeler her zaman tam doğru tahmin edilir",
+    "Nesnelerin boyutu küçük, mesafesi büyük görünür",
+    "Mesafeler gerçeğinden küçük tahmin edilir"
+   ],
+   "aciklama": "Nesneler net görüldüğü için daha yakın sanılır; sisli havada ise mesafeler büyük tahmin edilir."
+  },
+  {
+   "soru": "Steve örneğinde insanlar meslekleri neye göre sıralar?",
+   "secenekler": [
+    "Her mesleğin nüfustaki gerçek sıklığına göre",
+    "Mesleklerin ortalama gelir düzeyine göre",
+    "Kalıp yargıya benzerliğine göre",
+    "Steve'in yaşına, eğitim geçmişine ve ailesine göre"
+   ],
+   "aciklama": "Olasılık sıralaması ile benzerlik sıralaması birebir aynı çıktı; taban oranı (çiftçilerin çokluğu) hesaba katılmadı."
+  },
+  {
+   "soru": "Mühendis-avukat deneyinde Bayes kuralına göre iki koşul arasındaki olasılık oranlarının oranı kaç olmalıydı?",
+   "secenekler": [
+    "5,44",
+    "2,33",
+    "1,00",
+    "yaklaşık 0,49"
+   ],
+   "aciklama": "(0,7/0,3)² = 5,44. Katılımcılar ise iki koşulda esasen aynı yargıları verdi."
+  },
+  {
+   "soru": "Bilgisiz Dick tanımı verildiğinde katılımcılar onun mühendis olma olasılığına kaç dedi?",
+   "secenekler": [
+    "Taban oranına göre 0,7 ya da 0,3",
+    "Her iki koşulda da 0,5",
+    "Her iki koşulda da 0,9",
+    "Her iki koşulda da 0,1"
+   ],
+   "aciklama": "Değersiz kanıt verildiğinde taban oranı göz ardı edildi ve 0,5 verildi; hiç tanım verilmediğinde ise 0,7 ve 0,3 doğru kullanılmıştı."
+  },
+  {
+   "soru": "Hastane probleminde doğru cevap hangisidir?",
+   "secenekler": [
+    "Büyük hastane daha çok gün kaydeder",
+    "İki hastane yaklaşık aynı sayıda gün kaydeder",
+    "Küçük hastane daha çok gün kaydeder",
+    "Hangisinin daha çok kaydedeceği önceden bilinemez"
+   ],
+   "aciklama": "Küçük örneklem %50'den daha kolay sapar; öğrencilerin çoğu (53 kişi) ise “yaklaşık aynı” demişti."
+  },
+  {
+   "soru": "Torba probleminde 12 kırmızı 8 beyaz çeken kişi için doğru sonsal oran nedir (eşit önsel olasılıkla)?",
+   "secenekler": [
+    "8'e 1",
+    "16'ya 1",
+    "3'e 2",
+    "4'e 1 (oran kadar)"
+   ],
+   "aciklama": "4:1 örneklem için 8'e 1, 12:8 örneklem için 16'ya 1. İnsanlar oran yüksek diye ilk örneklemi daha güçlü sanır."
+  },
+  {
+   "soru": "Makalede “muhafazakârlık” (conservatism) neyi ifade eder?",
+   "secenekler": [
+    "Riskten kaçınma eğilimini",
+    "Kanıtın etkisinin küçümsenmesini",
+    "Statükoyu koruma isteğini",
+    "Siyasi görüşlerin olasılık yargısını gizlice etkilemesini"
+   ],
+   "aciklama": "Sezgisel sonsal oran tahminleri doğru değerlerden çok daha az uçtur; kanıtın etkisi küçümsenir."
+  },
+  {
+   "soru": "Yazı-tura dizilerinden hangisi insanlara en olası gelir?",
+   "secenekler": [
+    "Y-T-Y-T-T-Y",
+    "Y-Y-Y-T-T-T",
+    "Y-Y-Y-Y-T-Y",
+    "Üçü de eşit olası gelir"
+   ],
+   "aciklama": "Y-T-Y-T-T-Y hem rastgele görünür hem adilliği yansıtır; insanlar yerel temsil edicilik bekler. Gerçekte üçü de eşit olasıdır."
+  },
+  {
+   "soru": "“Küçük sayılar yasası” inancı araştırmacıları hangi hataya götürüyordu?",
+   "secenekler": [
+    "Yetersiz örneklem ve fazla yorum",
+    "Gereğinden büyük örneklemler seçmeye",
+    "Anlamlı sonuçları yayımlamamaya",
+    "Taban oranlarına fazla güvenmeye"
+   ],
+   "aciklama": "Küçük örneklem sonuçlarına fazla güvenip tekrarlanabilirliği abartıyor, yetersiz örneklem seçiyor ve bulguları fazla yorumluyorlardı."
+  },
+  {
+   "soru": "Normatif teoriye göre öngörülebilirlik sıfırsa ne tahmin edilmelidir?",
+   "secenekler": [
+    "Tanım ne kadar olumluysa o kadar yüksek değer",
+    "Rastgele bir değer",
+    "Her durumda aynı değer, örneğin ortalama",
+    "En uç değer"
+   ],
+   "aciklama": "Tanımlar bilgi taşımıyorsa her şirket için aynı değer (ortalama kâr) tahmin edilmelidir."
+  },
+  {
+   "soru": "Öğretmen adayı çalışmasında ne bulundu?",
+   "secenekler": [
+    "5 yıllık tahminler değerlendirmelerden çok daha ılımlıydı",
+    "Katılımcılar tahmin yapmayı reddetti",
+    "5 yıllık tahminler ders değerlendirmeleriyle aynıydı",
+    "Tahminler rastgele dağıldı"
+   ],
+   "aciklama": "Uzak bir ölçütün (5 yıl sonraki başarı) tahmini, tek bir dersin değerlendirmesiyle aynı derecede uçtu."
+  },
+  {
+   "soru": "Geçerlilik yanılsamasını besleyen ana etken nedir?",
+   "secenekler": [
+    "Bilginin güvenilirliği",
+    "Sonuç ile girdi arasındaki uyum",
+    "Örneklemin büyüklüğü",
+    "Tahmin edenin yılların getirdiği mesleki deneyimi"
+   ],
+   "aciklama": "Güven, doğruluğu sınırlayan etkenlerden çok, sonuç ile girdi arasındaki uyumdan gelir."
+  },
+  {
+   "soru": "Makaleye göre gereksiz (birbiriyle ilişkili) girdiler tahmini nasıl etkiler?",
+   "secenekler": [
+    "Güveni de doğruluğu da artırır",
+    "Güveni azaltır, doğruluğu artırır",
+    "Güveni artırır, doğruluğu düşürür",
+    "Ne güveni ne de doğruluğu hiçbir şekilde etkilemez"
+   ],
+   "aciklama": "Tutarlı örüntüler güveni artırır; ama bağımsız girdilerle yapılan tahmin ilişkili girdilerle yapılandan daha isabetlidir."
+  },
+  {
+   "soru": "Uçuş eğitmenleri hangi yanlış sonuca vardı?",
+   "secenekler": [
+    "Sözlü ödül zararlı, sözlü ceza yararlıdır",
+    "Övgü öğrenmeye yararlı, azar zararlıdır",
+    "Ne ödül ne ceza performansı etkiler",
+    "İniş kalitesi tamamen hava durumuna bağlıdır"
+   ],
+   "aciklama": "İyi inişten sonra övgüyü genelde daha kötü iniş, kötü inişten sonra azarı genelde daha iyi iniş izlediği için; oysa bu gerilemedir."
+  },
+  {
+   "soru": "Ünlü isimler listesi deneyinde katılımcılar hangi cinsiyetin daha kalabalık olduğuna karar verdi?",
+   "secenekler": [
+    "Listede gerçekten sayıca fazla olan cinsiyetin",
+    "Daha ünlü kişileri olan cinsiyetin",
+    "Her zaman erkeklerin",
+    "Listenin başında yer alan cinsiyetin"
+   ],
+   "aciklama": "Her listede, ünlü kişileri daha fazla olan cinsiyet yanlışlıkla daha kalabalık sanıldı: hatırlanabilirlik önyargısı."
+  },
+  {
+   "soru": "r harfi probleminde insanlar neden yanılır?",
+   "secenekler": [
+    "r harfini hiç tanımadıkları için",
+    "İngilizcedeki toplam kelime sayısını bilmedikleri için",
+    "Kısa kelimeleri hesaba katmadıkları için",
+    "İlk harfe göre aramak daha kolay olduğu için"
+   ],
+   "aciklama": "Arama kümesinin etkinliği: ilk harfle başlayan kelimeler kolay akla gelir; r ve k aslında üçüncü sırada daha sıktır."
+  },
+  {
+   "soru": "Komite probleminde 2 ve 8 kişilik komitelerin doğru sayısı kaçtır?",
+   "secenekler": [
+    "45 ve 45",
+    "70 ve 20",
+    "252 ve 252",
+    "10 ve 8"
+   ],
+   "aciklama": "İkisi de 45'tir; tahminler ise 70 ve 20'ydi. En yüksek değer k = 5'te 252'dir."
+  },
+  {
+   "soru": "Chapman ve Chapman'ın yanıltıcı korelasyon bulgusu hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Çelişkili veriyle hemen ortadan kalktı",
+    "Yalnızca deneyimli klinisyenlerde görüldü",
+    "Gerçek ilişkilerin fark edilmesini kolaylaştırdı",
+    "Gerçek ilişki negatif olduğunda bile sürdü"
+   ],
+   "aciklama": "Etki çelişkili verilere çok dirençliydi; negatif ilişkiye rağmen sürdü ve var olan ilişkilerin fark edilmesini engelledi."
+  },
+  {
+   "soru": "Şans çarkı deneyinde çark 65 gösterdiğinde BM'deki Afrika ülkeleri yüzdesi için medyan tahmin kaçtı?",
+   "secenekler": [
+    "45",
+    "25",
+    "65",
+    "10 (çarkın değeri)"
+   ],
+   "aciklama": "10 gösterenlerde 25, 65 gösterenlerde 45; doğruluk ödülü etkiyi azaltmadı."
+  },
+  {
+   "soru": "8×7×6×5×4×3×2×1 çarpımı için medyan tahmin neydi?",
+   "secenekler": [
+    "512",
+    "40.320",
+    "8.000",
+    "2.250"
+   ],
+   "aciklama": "Azalan dizide 2.250, artan dizide 512; doğrusu 40.320. İlk adımların sonucu çapa olur ve ayarlama yetersiz kalır."
+  },
+  {
+   "soru": "Bar-Hillel çalışmasında birleşik olayın (yedi kez üst üste kırmızı, %90 kırmızı torba) olasılığı neydi?",
+   "secenekler": [
+    "0,50",
+    "0,48",
+    "0,52",
+    "0,90 (tek çekiş)"
+   ],
+   "aciklama": "0,48; yine de çoğunluk bunu 0,50'lik basit olaya tercih etti."
+  },
+  {
+   "soru": "Makaleye göre kalibrasyon araştırmalarında gerçek değerler sorunların ne kadarında X01-X99 aralığının dışında kaldı?",
+   "secenekler": [
+    "Yaklaşık %2",
+    "Yaklaşık %50",
+    "Yaklaşık %30",
+    "Yaklaşık %10"
+   ],
+   "aciklama": "Doğru kalibrasyonda %2 olmalıyken yaklaşık %30'du: aşırı dar güven aralıkları."
+  },
+  {
+   "soru": "Makaleye göre insanlar temel istatistik kurallarını deneyimden neden öğrenemez?",
+   "secenekler": [
+    "Örnekler uygun kodlanmadığı için",
+    "Kurallar çok karmaşık olduğu için",
+    "Hayatta yeterli sayıda örnekle karşılaşmadıkları için",
+    "Okulda öğretilmediği için"
+   ],
+   "aciklama": "Örneğin satırlar ve sayfaların ortalama kelime uzunluğuna dikkat etmediğimiz için örneklem büyüklüğü-değişkenlik ilişkisini fark etmeyiz."
+  },
+  {
+   "soru": "Makaleye göre iç tutarlılık neden yeterli bir rasyonellik ölçütü değildir?",
+   "secenekler": [
+    "Tutarlı yargılar her zaman ve her koşulda yanlış olduğu için",
+    "Tutarlılık ölçülemediği için",
+    "Yalnızca uzmanlar tutarlı olabildiği için",
+    "Diğer inançlarla çelişebildiği için"
+   ],
+   "aciklama": "Kumarbaz yanılgısını yansıtan olasılıklar iç tutarlı olabilir ama “paranın hafızası yoktur” inancıyla çelişir."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Sezgisel ilke (heuristic)",
+   "arka": "Karmaşık olasılık ve değer tahminini basit işlemlere indirgeyen kısayol; yararlı ama sistematik hata yaratır."
+  },
+  {
+   "on": "Netlik-mesafe benzetmesi",
+   "arka": "Net görünen yakın sanılır: iyi görüşte mesafe küçük, sisli havada büyük tahmin edilir."
+  },
+  {
+   "on": "Temsil edicilik (representativeness)",
+   "arka": "A'nın B'ye ait olma olasılığını, A'nın B'ye benzerliğiyle değerlendirmek."
+  },
+  {
+   "on": "Steve örneği",
+   "arka": "Utangaç, düzenli, ayrıntıcı Steve kütüphaneci sanılır; çiftçilerin çok daha fazla olduğu unutulur."
+  },
+  {
+   "on": "Önsel olasılık (taban oranı) duyarsızlığı",
+   "arka": "70/30 ve 30/70 mühendis-avukat koşullarında neredeyse aynı yargılar."
+  },
+  {
+   "on": "Dick örneği",
+   "arka": "Bilgisiz tanım → oran ne olursa olsun 0,5. Değersiz kanıt taban oranını sildi."
+  },
+  {
+   "on": "Örneklem büyüklüğüne duyarsızlık",
+   "arka": "10, 100 ve 1.000 kişilik örneklemlere aynı olasılık; küçük örneklemler daha çok sapar."
+  },
+  {
+   "on": "Hastane problemi",
+   "arka": "%60'tan fazla erkek doğan günler küçük hastanede (15 doğum) daha sık; çoğunluk “aynı” dedi."
+  },
+  {
+   "on": "Torba problemi",
+   "arka": "4 kırmızı 1 beyaz → 8'e 1; 12 kırmızı 8 beyaz → 16'ya 1. Oran değil büyüklük önemli."
+  },
+  {
+   "on": "Muhafazakârlık (conservatism)",
+   "arka": "Kanıtın etkisini küçümseyip sonsal olasılıkları az uç tahmin etmek."
+  },
+  {
+   "on": "Yerel temsil edicilik",
+   "arka": "Kısa dizinin bile süreci yansıtması beklentisi: fazla değişim, az seri."
+  },
+  {
+   "on": "Kumarbaz yanılgısı (gambler's fallacy)",
+   "arka": "Kırmızı serisinden sonra “sıra siyahta” sanmak; sapmalar düzelmez, seyrelir."
+  },
+  {
+   "on": "Küçük sayılar yasası",
+   "arka": "Küçük örneklemlerin nüfusu iyi temsil ettiği inancı; araştırmacılarda bile görülür."
+  },
+  {
+   "on": "Öngörülebilirliğe duyarsızlık",
+   "arka": "Tahminin uçluğunu bilginin güvenilirliğine göre ayarlamamak; öğretmen adayı çalışması."
+  },
+  {
+   "on": "Geçerlilik yanılsaması (illusion of validity)",
+   "arka": "Girdi ile sonuç arasındaki iyi uyumun yarattığı haksız güven; seçme mülakatları."
+  },
+  {
+   "on": "Gereksiz girdiler",
+   "arka": "Birbirini tekrar eden göstergeler güveni artırır, doğruluğu azaltır (hep B'li karne)."
+  },
+  {
+   "on": "Ortalamaya gerileme",
+   "arka": "Uç bir ölçümü genelde ortalamaya daha yakın bir ölçüm izler (Galton)."
+  },
+  {
+   "on": "Uçuş eğitmenleri",
+   "arka": "Övgüden sonra düşüş, azardan sonra iyileşme → “ceza işe yarar” sandılar; aslında gerileme."
+  },
+  {
+   "on": "Erişilebilirlik (availability)",
+   "arka": "Sıklığı ya da olasılığı örneklerin akla gelme kolaylığıyla değerlendirmek."
+  },
+  {
+   "on": "Hatırlanabilirlik önyargısı",
+   "arka": "Ünlüsü çok olan cinsiyet listede kalabalık sanıldı; yanan ev ve devrilmiş araba etkisi."
+  },
+  {
+   "on": "Arama kümesinin etkinliği",
+   "arka": "r ile başlayan kelimeler, üçüncü harfi r olanlardan sık sanılır; soyut kelimeler somutlardan sık sanılır."
+  },
+  {
+   "on": "Hayal edilebilirlik",
+   "arka": "Komiteler: 2 kişilik 70, 8 kişilik 20 tahmin edildi; ikisi de 45."
+  },
+  {
+   "on": "Yanıltıcı korelasyon (illusory correlation)",
+   "arka": "Chapman ve Chapman: şüphecilik ile tuhaf göz çizimi birlikte görülme sıklığı abartıldı."
+  },
+  {
+   "on": "Çapa etkisi (anchoring)",
+   "arka": "Başlangıç değerinden yetersiz ayarlama: çark 10 → 25, çark 65 → 45."
+  },
+  {
+   "on": "Çarpım deneyi",
+   "arka": "8×7×...×1 → 2.250; 1×2×...×8 → 512; gerçek 40.320."
+  },
+  {
+   "on": "Birleşik ve ayrık olaylar",
+   "arka": "Birleşik (ve) olaylar abartılır, ayrık (veya) olaylar küçümsenir. Zincir → abartma, huni → küçümseme."
+  },
+  {
+   "on": "Bar-Hillel olasılıkları",
+   "arka": "Basit 0,50; birleşik (7 kez kırmızı, %90) 0,48; ayrık (7 denemede en az bir, %10) 0,52."
+  },
+  {
+   "on": "Kalibrasyon",
+   "arka": "Gerçek değerlerin %X'i X yüzdeliğinin altında kalmalı; X01-X99 arası %98 olmalı, gerçekte ~%70."
+  },
+  {
+   "on": "24 nicelik deneyi",
+   "arka": "Beklenen 9:1 yerine 3:1; birinci grup fazla uç (%24), ikinci grup fazla muhafazakâr (0,34 → %26)."
+  },
+  {
+   "on": "Tutarlılık yetmez",
+   "arka": "Yargılar olasılık yasaları, konu bilgisi ve kendi önyargılarımızla da uyumlu olmalı."
+  }
+ ],
+ "gorsel_sorular": []
+}

@@ -1,0 +1,577 @@
+{
+ "id": "dk49",
+ "kitap": "kahneman",
+ "bolum": "Part 3 — Overconfidence",
+ "baslik": "Competition Neglect, Overconfidence and the Premortem",
+ "alt": "Bold forecasts, timid decisions and a partial remedy",
+ "ozet": "The second half of Chapter 24 covers the cognitive roots of optimism (WYSIATI, substitution), the above-average effect, competition neglect and excess entry. This module covers the Duke study of chief financial officers, the social pressures that reward overconfidence, optimism as a source of resilience and Gary Klein’s premortem method.",
+ "dersler": [
+  {
+   "baslik": "The cognitive roots of optimism: four WYSIATI traps",
+   "metin": "It is tempting to explain entrepreneurial optimism as wishful thinking, but emotion is only part of the story. Cognitive biases, especially the WYSIATI feature of System 1, play an important role. Kahneman lists four traps. We focus on our goal, anchor on our plan and neglect relevant base rates, which exposes us to the planning fallacy. We focus on what we want to do and can do, and neglect the plans and skills of others. In both explaining the past and predicting the future, we focus on the causal role of skill and neglect the role of luck; this makes us prone to the illusion of control. We focus on what we know and neglect what we do not know, which makes us overly confident in our beliefs.",
+   "noktalar": [
+    "Focus on the goal, anchor on the plan, neglect the base rate → planning fallacy",
+    "Focus on what you can do, neglect competitors",
+    "Focus on skill, neglect luck → illusion of control",
+    "Focus on what you know, neglect what you don’t → overconfidence"
+   ]
+  },
+  {
+   "baslik": "The above-average effect",
+   "metin": "The finding that “90% of drivers believe they are better than average” is a well-established psychological result that has become part of the culture, and it often features as a prime example of a more general above-average effect. In recent years, however, the interpretation of the finding has shifted from self-aggrandizement to a cognitive bias. Consider two questions: “Are you a good driver?” and “Are you better than average as a driver?” The first is easy and the answer comes quickly: most drivers say yes. The second is much harder and, for most people, almost impossible to answer seriously and correctly, because it requires an assessment of the average quality of drivers. People respond to the difficult question by answering an easier one: they compare themselves to the average without ever thinking about the average. Evidence for the cognitive interpretation is that when people are asked about a task they find difficult (for many of us, this could be “Are you better than average at starting conversations with strangers?”), they readily rate themselves as below average. The upshot is that people tend to be overly optimistic about their relative standing in any activity in which they do moderately well.",
+   "noktalar": [
+    "The finding that “90% of drivers are better than average”",
+    "The interpretation changed: not self-aggrandizement but a cognitive bias",
+    "The easy question (am I good?) replaces the hard one (am I better than average?)",
+    "On difficult tasks, people rate themselves below average",
+    "In activities we do moderately well, we exaggerate our relative standing"
+   ]
+  },
+  {
+   "baslik": "Entrepreneurs and the 80% sense of control",
+   "metin": "Kahneman has had several opportunities to ask founders and employees of innovative start-ups this question: To what extent will the outcome of your effort depend on what you do in your firm? This is evidently an easy question; the answer comes quickly, and in his small sample it has never been less than 80%. Even when they are not sure they will succeed, these bold people think their fate is almost entirely in their own hands. According to Kahneman, they are surely wrong: the outcome of a start-up depends as much on the achievements of its competitors and on changes in the market as on its own efforts. But WYSIATI comes into play, and entrepreneurs naturally focus on what they know best: their plans and actions, and the most immediate threats and opportunities, such as access to funding. They know less about their competitors, so it feels natural to them to imagine a future in which competition plays little part.",
+   "noktalar": [
+    "The question: To what extent does the outcome depend on what you do?",
+    "The answer was never below 80%",
+    "In reality competitors and market changes are equally decisive",
+    "The entrepreneur focuses on what he knows best (WYSIATI)",
+    "Knowing little about competitors, he drops them from mind"
+   ]
+  },
+  {
+   "baslik": "Competition neglect and excess entry",
+   "metin": "Colin Camerer and Dan Lovallo, who coined the concept of competition neglect, illustrated it with a quotation from the then chairman of Disney Studios. Asked why so many expensive big-budget movies are released on the same days, such as Memorial Day and Independence Day, he replied: “Hubris. Hubris. If you only think about your own business, you think, ‘I’ve got a good story department, I’ve got a good marketing department, we’re going to go out and do this.’ And you don’t think that everybody else is thinking the same way. In a given weekend in a year you’ll have five movies open, and there’s certainly not enough people to go around.” According to Kahneman, this candid answer refers to hubris but displays no arrogance or claim of superiority over rival studios. Competition is simply not part of the decision; once again a difficult question has been replaced by an easier one. The question that needs an answer is: Considering what others will do, how many people will see our film? The question the executives considered is simpler and refers to the information most readily available to them: Do we have a good film and a good organization to market it? The familiar System 1 processes of WYSIATI and substitution produce both competition neglect and the above-average effect. The consequence of competition neglect is excess entry: more competitors enter the market than the market can profitably sustain, so their average outcome is a loss. For the typical entrant the outcome is disappointing, but the effect on the economy as a whole may well be positive. Giovanni Dosi and Dan Lovallo call entrepreneurial firms that fail but signal new markets to more qualified competitors “optimistic martyrs”: good for the economy but bad for their investors.",
+   "noktalar": [
+    "Camerer and Lovallo: the concept of competition neglect",
+    "“You don’t think that everybody else is thinking the same way”",
+    "The right question: How many will see it, given the competitors?",
+    "The question asked: Are our film and our marketing good?",
+    "Excess entry: more competitors enter than the market can sustain",
+    "Optimistic martyrs: good for the economy, bad for investors"
+   ]
+  },
+  {
+   "baslik": "Chief financial officers and the 80% confidence interval",
+   "metin": "For a number of years, professors at Duke University ran a survey in which the chief financial officers (CFOs) of large corporations predicted the return of the S&P index over the following year. They collected 11,600 forecasts and examined their accuracy. The conclusion was clear: the CFOs of large corporations had no clue about the short-term future of the stock market; the correlation between their estimates and the true value was slightly less than zero! When they said the market would go down, it was slightly more likely to go up. According to Kahneman, the really bad news was that they did not appear to know that their forecasts were worthless. Alongside their best guess, participants gave two more values: a value they were 90% sure was too high and a value they were 90% sure was too low. The range between these two values is called an “80% confidence interval,” and outcomes falling outside it are counted as “surprises.” Someone who sets confidence intervals on many occasions expects about 20% of the outcomes to be surprises. As is frequent in such exercises, there were far too many surprises: their rate was 67%, more than three times higher than expected. According to Kahneman, overconfidence is another manifestation of WYSIATI: when we estimate a quantity, we rely on information that comes to mind and construct a coherent story in which the estimate makes sense; taking into account information that does not come to mind, perhaps because one never knew it, is impossible.",
+   "noktalar": [
+    "The Duke survey: 11,600 CFO forecasts",
+    "Forecast–outcome correlation slightly below zero",
+    "Expected surprise rate in an 80% confidence interval: 20%",
+    "Actual surprise rate: 67% (more than 3 times as high)",
+    "Overconfidence = WYSIATI: we cannot account for the unknown"
+   ]
+  },
+  {
+   "baslik": "An honest interval looks ridiculous: the social roots of overconfidence",
+   "metin": "The researchers calculated the confidence intervals that would have reduced the surprise rate to 20%. The result was striking: to keep the rate at the desired level, the CFOs would have had to say every year, “There is an 80% chance that the S&P return next year will be between –10% and +30%.” The confidence interval that properly reflects their knowledge, or more precisely their ignorance, is more than four times as wide as the intervals they gave. This is where social psychology comes in, because the answer an honest CFO would give is plainly ridiculous. A CFO who tells his colleagues that the S&P return is likely to be between –10% and +30% can expect to be laughed out of the room. A wide confidence interval is a confession of ignorance, which is not socially acceptable for someone who is paid to be knowledgeable about finance. Even if they knew how little they knew, the executives would be penalized for admitting it. President Truman, too, famously wanted a “one-armed economist” who would take a clear stand; he was sick and tired of economists who kept saying, “On the other hand…”",
+   "noktalar": [
+    "The right interval: –10% to +30% (4 times wider than the one given)",
+    "An honest interval is met with laughter in the meeting",
+    "A wide interval = a confession of ignorance; socially unacceptable",
+    "Even if they knew, admitting it would be penalized",
+    "Truman wanted a “one-armed economist”"
+   ]
+  },
+  {
+   "baslik": "The cost of overconfidence: institutions, crisis and intensive care",
+   "metin": "Organizations that take the word of overconfident experts can expect costly consequences. The CFO study showed that those who were most confident and optimistic about the S&P index were also overconfident and optimistic about the prospects of their own firm, and those firms took more risk than others. As Nassim Taleb has argued, inadequate appreciation of the uncertainty of the environment inevitably leads economic agents to take risks they should avoid. However, optimism is highly valued, socially and in the market; people and firms reward those who provide dangerously misleading information more than they reward truth tellers. One of the lessons of the financial crisis that led to the Great Recession is that there are periods in which competition among experts and organizations creates powerful forces favoring a collective blindness to risk and uncertainty. This pressure is not confined to finance: Tetlock observed that the most overconfident experts are the most likely to be invited to appear on news shows. Overconfidence also appears to be common in medicine: in a study that compared autopsy results of patients who died in intensive care with the diagnoses made while they were alive, clinicians who were “completely certain” of the diagnosis had been wrong 40% of the time. Here too overconfidence is encouraged by the clients: clinicians appearing unsure is considered a weakness, and there is a prevailing censure against disclosing uncertainty to patients.",
+   "noktalar": [
+    "The firms of the most optimistic CFOs took more risk",
+    "Underestimating uncertainty pushes toward unnecessary risk (Taleb)",
+    "Misleading optimists are rewarded more than truth tellers",
+    "The financial crisis: competition can create collective blindness to risk",
+    "Intensive care: “completely certain” clinicians were wrong 40% of the time"
+   ]
+  },
+  {
+   "baslik": "Bold forecasts and timid decisions",
+   "metin": "Experts who acknowledge the full extent of their ignorance may expect to be replaced by more confident competitors who are better able to win the trust of clients. An unbiased appreciation of uncertainty is a cornerstone of rationality; but it is not what people and organizations want. Extreme uncertainty is paralyzing under dangerous circumstances, and admitting that you are merely guessing is especially unacceptable when the stakes are high; acting on pretended knowledge is often the preferred solution. When emotional, cognitive and social factors come together, they form a heady mix that supports exaggerated optimism, which leads people to take risks they would avoid if they knew the odds. According to Kahneman, there is no evidence that risk takers in the economic domain have an unusual appetite for high-stakes gambles; they are merely less aware of the risk than more timid people are. With Dan Lovallo, he coined the phrase “bold forecasts and timid decisions” to describe the background of risk taking.",
+   "noktalar": [
+    "The expert who admits uncertainty loses to his confident rival",
+    "An unbiased appreciation of uncertainty is a cornerstone of rationality",
+    "With high stakes, saying “I’m guessing” is unacceptable",
+    "Risk takers have no appetite for gambling; they are less aware of the risk",
+    "“Bold forecasts and timid decisions”"
+   ]
+  },
+  {
+   "baslik": "The real benefit of optimism: resilience (Seligman)",
+   "metin": "The effects of high optimism on decision making are, at best, a mixed blessing; but the contribution of optimism to good implementation is certainly positive. The main benefit of optimism is resilience in the face of setbacks. According to Martin Seligman, the founder of positive psychology, an “optimistic explanation style” contributes to resilience by defending one’s self-image. In essence, the optimistic style involves taking credit for successes and accepting little blame for failures. This style can be taught, at least to some extent; Seligman documented the effects of training in occupations with a high rate of failure, such as cold-call sales of insurance, which was common in pre-Internet days. When an angry homemaker has just slammed a door in your face, the thought that “she was an awful woman” is clearly superior to “I am an inept salesperson.” Kahneman believes that scientific research is another field where a form of optimism is essential to success: he has never met a successful scientist who lacked the ability to exaggerate the importance of what he or she was doing, and he believes that someone who lacks a delusional sense of significance will wilt in the face of the repeated small failures and rare successes that are the fate of most researchers.",
+   "noktalar": [
+    "A mixed blessing in decision making, a clear benefit in implementation",
+    "The main benefit: resilience in the face of setbacks",
+    "The optimistic explanation style: take credit for success, accept little blame for failure",
+    "It can be taught: the effect of training in cold-call sales was documented",
+    "In science too, exaggerating one’s importance makes persistence possible"
+   ]
+  },
+  {
+   "baslik": "The premortem: a partial remedy",
+   "metin": "Can overconfident optimism be overcome by training? Kahneman is not optimistic about this. There have been numerous attempts to train people to give confidence intervals that reflect the uncertainty of their judgments, and only a few modest successes have been reported. In an often-cited example, geologists at Royal Dutch Shell became less overconfident in their assessments of possible drilling sites after training with many past cases whose outcomes were known. In other situations, overconfidence was reduced, but not eliminated, when judges were encouraged to consider competing hypotheses. Overconfidence is a direct consequence of features of System 1 that can be tamed but not vanquished; the main obstacle is that subjective confidence is determined by the coherence of the story one has constructed, not by the quality and amount of the information that supports it. Organizations may be better able than individuals to tame optimism. The best idea for doing so came from Gary Klein, who usually defends intuitive decision making: the premortem. When an organization has almost come to an important decision but has not formally committed itself, the people who are knowledgeable about the decision are gathered for a brief session. The session opens with a short speech: “Imagine that we are a year into the future. We implemented the plan as it now exists. The outcome was a disaster. Please take 5 to 10 minutes to write a brief history of that disaster.”",
+   "noktalar": [
+    "Confidence-interval training brought only modest success",
+    "Shell geologists: training with cases of known outcome worked",
+    "Considering competing hypotheses reduces overconfidence but does not eliminate it",
+    "Overconfidence can be tamed but not vanquished",
+    "The premortem: “A year later it was a disaster; write its history.”"
+   ]
+  },
+  {
+   "baslik": "The two advantages of the premortem and its limit",
+   "metin": "Klein’s idea of the premortem usually evokes immediate enthusiasm. When Kahneman described it casually at a session in Davos, someone behind him muttered, “It was worth coming to Davos just for this!”; Kahneman later noticed that the speaker was the CEO of a major international corporation. The premortem has two main advantages: it overcomes the groupthink that affects many teams once a decision appears to have been made, and it unleashes the imagination of knowledgeable individuals in a much-needed direction. As a team converges on a decision, especially when the leader tips her hand, public doubts about the wisdom of the planned move are gradually suppressed and eventually come to be treated as evidence of disloyalty to the team and its leaders. The suppression of doubt contributes to overconfidence in a group where only supporters of the decision have a voice. According to Kahneman, the premortem is not a panacea and does not provide complete protection against nasty surprises; but it goes some way toward reducing the damage of plans that are subject to the biases of WYSIATI and uncritical optimism.",
+   "noktalar": [
+    "Davos: “It was worth coming just for this!”",
+    "Advantage 1: it overcomes groupthink",
+    "Advantage 2: it directs the imagination of knowledgeable people the right way",
+    "Once the leader tips her hand, doubt is treated as disloyalty",
+    "Not a panacea, but it reduces the damage"
+   ]
+  },
+  {
+   "baslik": "Optimism in everyday language (Speaking of Optimism)",
+   "metin": "The chapter ends with four sentences for using these concepts in everyday language. A team that seriously underestimates the obstacles has an illusion of control. A plan that takes no account of competitors is an acute case of competitor neglect. People who believe they know more than they actually know are overconfident. And finally, a suggestion: we should hold a premortem session; someone may come up with a threat we have neglected.",
+   "noktalar": [
+    "“They have an illusion of control. They seriously underestimate the obstacles.”",
+    "“They seem to suffer from an acute case of competitor neglect.”",
+    "“This is a case of overconfidence. They seem to believe they know more than they actually do know.”",
+    "“We should conduct a premortem session. Someone may come up with a threat we have neglected.”"
+   ]
+  }
+ ],
+ "puf": [
+  "When preparing a plan, open a separate heading: “What will competitors be doing at the same time?” Skipping this question is competition neglect.",
+  "Before answering “Am I better than average?”, think about what the average really is; otherwise you will be answering “Am I good?”",
+  "When you estimate how much of the outcome is in your hands, write down the share of competitors and the market explicitly too.",
+  "Before entering a crowded market, ask: How many others see this opportunity, and can the market sustain all of us?",
+  "Use 80% confidence intervals in your forecasts and track how many outcomes fall outside; if you get more than 20% surprises, widen your interval.",
+  "Do not be afraid that giving a wide interval in a meeting will make you look “uninformed”; an honest interval leads to better decisions.",
+  "Do not prefer an expert just because he speaks with great certainty; remember that even “completely certain” clinicians were wrong 40% of the time.",
+  "When you make bold forecasts, make your decisions knowing the real risks; it may be your awareness of risk, not your appetite for it, that is low.",
+  "After a failure, look for situational explanations instead of telling yourself “I’m inept”; an optimistic explanation style builds resilience.",
+  "Before formally committing to an important decision, run a 5–10-minute premortem with the team: “A year later it was a disaster — why?”",
+  "As a leader, do not reveal your inclination early; doubts within the team start to be seen as disloyalty and fall silent.",
+  "Apply the premortem to investment decisions too: assume the position has lost heavily a year from now and write down the possible causes."
+ ],
+ "senaryolar": [
+  {
+   "durum": "A mobile app team decides to launch over a public holiday, saying their product is high quality and they have a good marketing team. The fact that competitors are targeting the same week is not even discussed.",
+   "soru": "This decision is an example of which concept?",
+   "secenekler": [
+    "The planning fallacy",
+    "Competition neglect",
+    "Loss aversion",
+    "Hindsight bias"
+   ],
+   "aciklama": "As the Disney chairman described, competition is simply not part of the decision: the question “Is our film good?” replaces the question “How many people will see it, given the competitors?”"
+  },
+  {
+   "durum": "A friend of yours sees himself as a “far above average driver”; but the same friend rates himself below average at starting conversations with strangers.",
+   "soru": "According to Kahneman, what is the best explanation for this difference?",
+   "secenekler": [
+    "Your friend really being a very good driver",
+    "People aggrandizing themselves in every domain",
+    "Replacing a hard question with an easy one (substitution)",
+    "Social skills being more important than driving"
+   ],
+   "aciklama": "People compare themselves to the average without thinking about the average; they are optimistic in activities they do moderately well and see themselves as below average in those they find difficult."
+  },
+  {
+   "durum": "Your company’s CFO says of next year’s market return, “I’m 80% sure it will be between 5% and 9%.”",
+   "soru": "According to the findings of the Duke study, what can be said about this interval?",
+   "secenekler": [
+    "It is probably too narrow to reflect his knowledge",
+    "It is probably wider than necessary",
+    "It matches the interval Duke recommended",
+    "It is an ideal interval for a short-term forecast"
+   ],
+   "aciklama": "The CFOs’ surprise rate was 67%; the interval that properly reflected their ignorance (–10% to +30%) was more than four times wider than the ones they gave."
+  },
+  {
+   "durum": "A board is about to approve a large expansion plan. The CEO has made it clear that the plan is certain to succeed, and no one is raising objections.",
+   "soru": "Which is the best step Kahneman recommends?",
+   "secenekler": [
+    "Approving the plan immediately to gain speed",
+    "Having an outside consultant rewrite the plan",
+    "Having everyone write down the plan’s best-case scenario",
+    "Holding a premortem session before formal approval"
+   ],
+   "aciklama": "The premortem overcomes the groupthink that forms once a decision appears to have been made, and directs the imagination of knowledgeable people toward possible causes of disaster."
+  },
+  {
+   "durum": "An insurance salesperson was rejected again and again during the day and started thinking, “I’m inept at this job.”",
+   "soru": "According to Seligman’s optimistic explanation style, which thought contributes more to resilience?",
+   "secenekler": [
+    "“I need to quit this job”",
+    "“I really am inept”",
+    "“Today’s customers were difficult people”",
+    "“I will never make a sale”"
+   ],
+   "aciklama": "The optimistic style is taking credit for successes and accepting little blame for failures; in the book’s example, “she was an awful woman” is superior to “I am an inept salesperson.”"
+  },
+  {
+   "durum": "At a hospital, a physician who honestly voices her uncertainty when making a diagnosis is seen by patients as “indecisive”; her colleague who speaks with great certainty is preferred.",
+   "soru": "According to the chapter, what does this situation show?",
+   "secenekler": [
+    "That the physician who speaks with certainty is more accurate",
+    "That overconfidence is rewarded",
+    "That patients have a high level of statistical knowledge",
+    "That the honest physician is less experienced"
+   ],
+   "aciklama": "Clinicians appearing unsure is considered a weakness; experts who acknowledge their ignorance may expect to be replaced by confident rivals who are better at winning trust."
+  },
+  {
+   "durum": "An entrepreneur thinks that 90% of his company’s success depends on what his own team does; he hardly ever talks about market conditions or competitors.",
+   "soru": "According to the phrase at the end of the chapter, what can be said about this entrepreneur?",
+   "secenekler": [
+    "“He has an illusion of control; he underestimates the obstacles.”",
+    "“He has analyzed his competitors and the market very well.”",
+    "“His plan has been built more pessimistically than necessary.”",
+    "“He uses the outside view and base rates correctly.”"
+   ],
+   "aciklama": "Focusing on skill and neglecting luck and competitors is the illusion of control; the outcome of a venture also depends on competitors and market changes."
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "According to Kahneman, why is it incomplete to explain entrepreneurial optimism only as wishful thinking?",
+   "secenekler": [
+    "Because entrepreneurs are actually pessimistic",
+    "Because cognitive biases also play an important role",
+    "Because emotions have no effect on decisions at all",
+    "Because optimism is purely inherited"
+   ],
+   "aciklama": "Emotion is only part of the story; cognitive biases such as WYSIATI play an important role."
+  },
+  {
+   "soru": "Focusing on skill and neglecting the role of luck leads to which illusion?",
+   "secenekler": [
+    "The illusion of validity",
+    "The focusing illusion",
+    "The illusion of control",
+    "The illusion of understanding"
+   ],
+   "aciklama": "Because we focus on skill and neglect luck both in explaining the past and in predicting the future, we are prone to the illusion of control."
+  },
+  {
+   "soru": "What does focusing on what you know and neglecting what you do not know lead to?",
+   "secenekler": [
+    "Loss aversion",
+    "Competition neglect",
+    "The planning fallacy",
+    "Overconfidence in one’s beliefs"
+   ],
+   "aciklama": "The last of the four WYSIATI traps: neglecting what we do not know makes us overly confident in our beliefs."
+  },
+  {
+   "soru": "How has the interpretation of the finding that “90% of drivers believe they are better than average” changed?",
+   "secenekler": [
+    "From self-aggrandizement to a cognitive bias",
+    "From a cognitive bias to self-aggrandizement",
+    "From a cultural effect to a genetic effect",
+    "From an individual error to a social norm"
+   ],
+   "aciklama": "The finding is now interpreted as a hard question being replaced by an easy one."
+  },
+  {
+   "soru": "What evidence supports the cognitive interpretation of the above-average effect?",
+   "secenekler": [
+    "People seeing themselves as superior in every domain",
+    "Rating oneself below average on difficult tasks",
+    "Drivers knowing accident statistics",
+    "Men aggrandizing themselves more than women"
+   ],
+   "aciklama": "For a difficult task such as starting conversations with strangers, people readily rate themselves as below average."
+  },
+  {
+   "soru": "According to the entrepreneurs Kahneman asked, how much of the outcome depended on what the firm itself did?",
+   "secenekler": [
+    "It never exceeded 50%",
+    "It stayed around 30% on average",
+    "It was never below 80%",
+    "It was exactly 100% every time"
+   ],
+   "aciklama": "The answer came quickly and in his small sample was never below 80%; yet competitors and the market are equally decisive."
+  },
+  {
+   "soru": "Who coined the concept of “competition neglect”?",
+   "secenekler": [
+    "Malmendier and Tate",
+    "Dosi and Lovallo",
+    "Barber and Odean",
+    "Camerer and Lovallo"
+   ],
+   "aciklama": "Colin Camerer and Dan Lovallo; they illustrated the concept with a quotation from the chairman of Disney Studios."
+  },
+  {
+   "soru": "How did the chairman of Disney Studios explain why big films are released on the same days?",
+   "secenekler": [
+    "“Hubris. Hubris.”",
+    "“Audiences grow on those days.”",
+    "“The distributors impose it.”",
+    "“We deliberately crush our rivals.”"
+   ],
+   "aciklama": "If you only think about your own business, you don’t consider that everybody else is thinking the same way; but his answer contains no claim of superiority."
+  },
+  {
+   "soru": "In competition neglect, which (easy) question do studio executives answer?",
+   "secenekler": [
+    "How many people will see our film, given the competitors?",
+    "Do we have a good film and a good marketing team?",
+    "On which day will the fewest rival films be showing?",
+    "By how much might the film’s budget be exceeded?"
+   ],
+   "aciklama": "The real question is the one that takes competitors into account; executives answer the simple question based on the information most readily available to them."
+  },
+  {
+   "soru": "What is “excess entry,” the consequence of competition neglect?",
+   "secenekler": [
+    "A firm taking on excessive debt",
+    "Entering a market too late",
+    "More competitors entering a market than it can sustain",
+    "A single firm monopolizing the market"
+   ],
+   "aciklama": "Because too many competitors enter, the average outcome is a loss; the typical entrepreneur is disappointed."
+  },
+  {
+   "soru": "What kind of firms do Dosi and Lovallo call “optimistic martyrs”?",
+   "secenekler": [
+    "Those that made big profits for their investors before going bust",
+    "Those that survive thanks to government support",
+    "Those that deliberately ruin their competitors",
+    "Those that fail but show a new market to others"
+   ],
+   "aciklama": "Good for the economy, bad for their investors."
+  },
+  {
+   "soru": "What was the correlation between the CFOs’ S&P forecasts and the actual returns?",
+   "secenekler": [
+    "Around .30",
+    "Slightly below zero",
+    "Around .60",
+    "Exactly 1"
+   ],
+   "aciklama": "When they said the market would go down, it was slightly more likely to go up."
+  },
+  {
+   "soru": "According to Kahneman, what is the “really bad news” in the CFO study?",
+   "secenekler": [
+    "That the forecasts were very expensive",
+    "That the CFOs refused to make forecasts",
+    "That they did not know their forecasts were worthless",
+    "That the companies concealed the forecasts"
+   ],
+   "aciklama": "It was not surprising that the forecasts were worthless; the really bad news was that they did not appear to know it."
+  },
+  {
+   "soru": "What surprise rate does someone using an 80% confidence interval expect, and what was the CFOs’ actual surprise rate?",
+   "secenekler": [
+    "10% expected, 30% actual",
+    "20% expected, 40% actual",
+    "50% expected, 67% actual",
+    "20% expected, 67% actual"
+   ],
+   "aciklama": "20% expected, 67% actual: more than three times as high."
+  },
+  {
+   "soru": "What confidence interval would honestly reflect the CFOs’ knowledge?",
+   "secenekler": [
+    "Between –10% and +30%",
+    "Between 0% and +10%",
+    "Between –2% and +12%",
+    "Between +5% and +15%"
+   ],
+   "aciklama": "This interval is more than four times wider than the ones they gave."
+  },
+  {
+   "soru": "Why does an honest CFO avoid giving a wide confidence interval?",
+   "secenekler": [
+    "Because it is legally prohibited",
+    "Because it counts as a confession of ignorance and is penalized",
+    "Because it is very hard to calculate",
+    "Because investors do not ask for it"
+   ],
+   "aciklama": "For someone who is paid to be knowledgeable about finance, confessing ignorance is not socially acceptable."
+  },
+  {
+   "soru": "What kind of economist did President Truman want?",
+   "secenekler": [
+    "One who never makes forecasts",
+    "One who is always pessimistic",
+    "A one-armed one who takes a clear stand",
+    "One who weighs every possibility"
+   ],
+   "aciklama": "He was sick and tired of economists who kept saying “On the other hand…”"
+  },
+  {
+   "soru": "In the intensive care autopsy study, how often were clinicians who were “completely certain” of the diagnosis wrong?",
+   "secenekler": [
+    "5%",
+    "15%",
+    "25%",
+    "40%"
+   ],
+   "aciklama": "Clinicians who were “completely certain” were wrong 40% of the time."
+  },
+  {
+   "soru": "With what phrase did Kahneman and Lovallo describe the background of risk taking?",
+   "secenekler": [
+    "Bold forecasts and timid decisions",
+    "Timid forecasts and bold decisions",
+    "Clever forecasts and quick decisions",
+    "Realistic forecasts and bold decisions"
+   ],
+   "aciklama": "Risk takers have no unusual appetite for high-stakes gambles; they are merely less aware of the risk."
+  },
+  {
+   "soru": "What does Seligman’s “optimistic explanation style” involve?",
+   "secenekler": [
+    "Taking full blame for failures",
+    "Taking credit for success and little blame for failure",
+    "Attributing every event to luck",
+    "Never expecting failure"
+   ],
+   "aciklama": "It contributes to resilience by defending one’s self-image, and it can be taught to some extent."
+  },
+  {
+   "soru": "According to Kahneman, what is the main benefit of optimism?",
+   "secenekler": [
+    "More accurate and precise forecasts",
+    "Lower risk and fewer losses",
+    "Resilience in the face of setbacks",
+    "Better and faster interpretation of statistics"
+   ],
+   "aciklama": "Its effect on decision making is mixed, but its contribution to implementation is clearly positive; its main benefit is resilience."
+  },
+  {
+   "soru": "After what training did Royal Dutch Shell’s geologists become less overconfident?",
+   "secenekler": [
+    "Meditation and mindfulness training",
+    "Lessons in statistical theory",
+    "Reading rival companies’ reports",
+    "Working with past cases whose outcomes were known"
+   ],
+   "aciklama": "After training with past drilling cases whose outcomes were known, their assessments became less overconfident."
+  },
+  {
+   "soru": "According to Kahneman, what is the main obstacle in combating overconfidence?",
+   "secenekler": [
+    "Confidence arising from coherence",
+    "People resisting training",
+    "Information always being incomplete",
+    "There being few experts"
+   ],
+   "aciklama": "Subjective confidence is determined not by the quality and amount of supporting information but by the coherence of the story constructed."
+  },
+  {
+   "soru": "When should a premortem session be held?",
+   "secenekler": [
+    "After the project has failed",
+    "Just before the decision is formalized",
+    "When the project idea first arises",
+    "A year after the project is completed"
+   ],
+   "aciklama": "When the organization has almost come to an important decision but has not yet formally committed itself."
+  },
+  {
+   "soru": "What are the two main advantages of the premortem?",
+   "secenekler": [
+    "Lowering costs and shortening the schedule",
+    "Strengthening the leader and uniting the team",
+    "Overcoming groupthink and directing imagination the right way",
+    "Eliminating risks entirely and increasing speed"
+   ],
+   "aciklama": "It overcomes the groupthink that forms once a decision seems to have been made, and unleashes the imagination of knowledgeable individuals."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "The four WYSIATI traps",
+   "arka": "Anchoring on the plan (planning fallacy), neglecting competitors, neglecting luck (illusion of control), neglecting the unknown (overconfidence)."
+  },
+  {
+   "on": "The illusion of control",
+   "arka": "Focusing on skill and neglecting the role of luck when explaining the past and predicting the future."
+  },
+  {
+   "on": "The above-average effect",
+   "arka": "Answering “Am I good?” instead of “Am I better than average?”; exaggerating our relative standing in activities we do moderately well."
+  },
+  {
+   "on": "Evidence for the cognitive interpretation",
+   "arka": "On difficult tasks (such as starting conversations with strangers), people rate themselves below average."
+  },
+  {
+   "on": "Entrepreneurs’ 80%",
+   "arka": "They think at least 80% of the outcome depends on what they do; yet competitors and the market are also decisive."
+  },
+  {
+   "on": "Competition neglect",
+   "arka": "Camerer and Lovallo: failing to take into account what competitors will do when making a decision."
+  },
+  {
+   "on": "The Disney chairman",
+   "arka": "“Hubris. Hubris.” — Because everyone thinks the same way, five films open on the same weekend and there aren’t enough viewers."
+  },
+  {
+   "on": "Excess entry",
+   "arka": "More competitors enter the market than it can profitably sustain; the average outcome is a loss."
+  },
+  {
+   "on": "Optimistic martyrs",
+   "arka": "Dosi and Lovallo: firms that fail but show a new market to more qualified competitors; good for the economy, bad for investors."
+  },
+  {
+   "on": "The Duke CFO survey",
+   "arka": "11,600 forecasts; correlation slightly below zero; the CFOs did not know their forecasts were worthless."
+  },
+  {
+   "on": "The 80% confidence interval and surprises",
+   "arka": "Expected surprise rate 20%; actual rate among the CFOs 67%."
+  },
+  {
+   "on": "The honest CFO interval",
+   "arka": "–10% to +30%; four times wider than those given — and met with laughter in a meeting."
+  },
+  {
+   "on": "Truman’s one-armed economist",
+   "arka": "The wish for an economist who takes a clear stand and never says “On the other hand…”; social intolerance of admitted uncertainty."
+  },
+  {
+   "on": "The intensive care autopsy study",
+   "arka": "Clinicians who were “completely certain” of the diagnosis were wrong 40% of the time."
+  },
+  {
+   "on": "A system that rewards overconfidence",
+   "arka": "Misleading optimists are rewarded more than truth tellers; the expert who admits uncertainty loses to his rival."
+  },
+  {
+   "on": "Bold forecasts and timid decisions",
+   "arka": "Risk takers do not have a high appetite for gambling; they are merely less aware of the risk."
+  },
+  {
+   "on": "The optimistic explanation style (Seligman)",
+   "arka": "Take credit for success, accept little blame for failure; it builds resilience and can be taught."
+  },
+  {
+   "on": "“She was an awful woman” vs. “I’m inept”",
+   "arka": "For the salesperson who has had a door slammed in her face, the first thought is clearly superior in terms of resilience."
+  },
+  {
+   "on": "Training against overconfidence",
+   "arka": "Mostly modest success; Shell geologists improved with past cases. It can be tamed, not vanquished."
+  },
+  {
+   "on": "The premortem",
+   "arka": "Gary Klein: “A year from now we implemented the plan and it was a disaster. Write its history in 5–10 minutes.”"
+  },
+  {
+   "on": "The two advantages of the premortem",
+   "arka": "It overcomes groupthink; it directs the imagination of knowledgeable people toward possible threats."
+  },
+  {
+   "on": "The suppression of doubt",
+   "arka": "Once the leader tips her hand, doubts are treated as disloyalty; only supporters are heard and overconfidence grows."
+  }
+ ],
+ "gorsel_sorular": []
+}

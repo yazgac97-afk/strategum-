@@ -1,0 +1,7 @@
+veri/*
+!veri/.gitkeep
+__pycache__/
+*.pyc
+*.jks
+*.keystore
+build/

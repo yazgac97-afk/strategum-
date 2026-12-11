@@ -1,0 +1,606 @@
+{
+ "id": "dk28",
+ "kitap": "kahneman",
+ "bolum": "Kısım 2 — Sezgisel Yöntemler ve Önyargılar",
+ "baslik": "Ortalamaya Gerileme",
+ "alt": "Övgü, ceza ve şans: uç sonuçların neden ortalamaya döndüğü ve zihnimizin buna neden sebep uydurduğu",
+ "ozet": "Uç bir performansın ardından daha sıradan bir performans gelmesi çoğu zaman övgünün ya da cezanın değil, şansın eseridir. Kahneman uçuş eğitmenleri, golf turnuvası ve Galton’un keşfiyle ortalamaya gerilemeyi anlatıyor: iki ölçüm arasındaki korelasyon mükemmel değilse gerileme kaçınılmazdır. Gerilemenin bir açıklaması vardır ama sebebi yoktur; zihnimiz ise ısrarla sebep arar.",
+ "dersler": [
+  {
+   "baslik": "Uçuş eğitmeninin itirazı: övgü kötüleştirir, bağırmak iyileştirir mi?",
+   "metin": "Kahneman, İsrail Hava Kuvvetleri’nde uçuş eğitmenlerine etkili eğitim psikolojisini anlatırken önemli bir ilkeyi savunuyordu: iyileşen performansı ödüllendirmek, hataları cezalandırmaktan daha iyi çalışır; bu, güvercinler, sıçanlar, insanlar ve başka hayvanlarla yapılmış pek çok araştırmayla desteklenir. Coşkulu konuşmasının ardından gruptaki en deneyimli eğitmenlerden biri söz aldı: ödül kuşlar için iyi olabilir ama pilot adayları için değil. Bir manevrayı temiz yapan adayı övdüğünde bir sonraki denemede genellikle daha kötü yaptığını, kötü yapanın kulaklığına bağırdığında ise genellikle bir sonrakinde daha iyi yaptığını söyledi: “Bana ödülün işe yarayıp cezanın yaramadığını söylemeyin, çünkü durum tam tersi.” Yazar için bu, yıllardır öğrettiği bir istatistik ilkesini yeni bir ışıkta gördüğü sevinçli bir aydınlanma anıydı. Eğitmen haklıydı ama tamamen yanılıyordu da. Gözlemi doğruydu: övdüğü performansların ardından çoğu zaman hayal kırıklığı, cezalandırdıklarının ardından iyileşme geliyordu. Ama ödül ve cezanın etkinliğine dair çıkarımı tamamen yanlıştı. Gözlemlediği şey, performans kalitesindeki rastgele dalgalanmalardan kaynaklanan ortalamaya gerilemeydi. Doğal olarak sadece ortalamanın çok üstünde performans göstereni övüyordu; o aday o denemede muhtemelen şanslıydı ve övülse de övülmese de kötüleşmesi olasıydı. Benzer şekilde sadece alışılmadık derecede kötü performansta bağırıyordu ve aday ne yapılırsa yapılsın muhtemelen iyileşecekti. Eğitmen, rastgele bir sürecin kaçınılmaz dalgalanmalarına nedensel bir yorum yüklemişti.",
+   "noktalar": [
+    "İlke: iyileşmeyi ödüllendirmek hatayı cezalandırmaktan iyidir",
+    "Eğitmen: övgüden sonra kötüleşme, bağırmadan sonra iyileşme görüyordu",
+    "Gözlem doğru, çıkarım yanlış",
+    "Sadece uç performanslar övülüp cezalandırılıyordu",
+    "Rastgele dalgalanmaya nedensel yorum yüklendi"
+   ]
+  },
+  {
+   "baslik": "Tebeşirle hedef, iki bozuk para ve hayatın sapkın geri bildirimi",
+   "metin": "Bu itiraz bir cevap gerektiriyordu ama tahmin cebiri dersi pek coşkuyla karşılanmayacaktı. Kahneman bunun yerine yere tebeşirle bir hedef çizdi. Odadaki her subaydan sırtını hedefe dönüp, bakmadan art arda iki bozuk parayı hedefe atmasını istedi. Hedefe uzaklıkları ölçüp her yarışmacının iki sonucunu tahtaya yazdılar. Sonra sonuçları ilk atıştaki en iyiden en kötüye doğru yeniden sıraladılar. İlk seferde en iyi yapanların çoğunun (hepsinin değil) ikinci atışta kötüleştiği, kötü yapanların genellikle iyileştiği açıkça görülüyordu. Yazar eğitmenlere, tahtadaki tablonun akrobatik manevraların ardışık denemeleri hakkında duydukları şeyle örtüştüğünü gösterdi: kötü performansın ardından genellikle iyileşme, iyi performansın ardından kötüleşme geliyordu; ne övgünün ne cezanın yardımı olmadan. Yazarın o gün keşfettiği şey, uçuş eğitmenlerinin talihsiz bir olasılık ilişkisine sıkışmış olmasıydı: performans kötü olduğunda cezalandırdıkları için, ceza aslında etkisiz olsa bile, ardından gelen iyileşmeyle çoğunlukla “ödüllendiriliyorlardı.” Üstelik bu çıkmazda yalnız değillerdi. Kahneman insanlık durumuna dair önemli bir gerçeğe rastlamıştı: hayatın bize sunduğu geri bildirim sapkındır. İnsanlar bizi memnun ettiğinde onlara iyi, etmediğinde kötü davranmaya eğilimli olduğumuz için, istatistiksel olarak iyi davrandığımız için cezalandırılır, kötü davrandığımız için ödüllendiriliriz.",
+   "noktalar": [
+    "Sırtını dönüp bakmadan iki bozuk para atmak",
+    "İlk atışta en iyiler çoğunlukla kötüleşti",
+    "İlk atışta en kötüler genellikle iyileşti",
+    "Övgü ya da ceza olmadan aynı örüntü",
+    "Hayatın geri bildirimi sapkındır",
+    "İyi davranınca istatistiksel olarak cezalandırılır, kötü davranınca ödüllendiriliriz"
+   ]
+  },
+  {
+   "baslik": "Yetenek ve şans: golf turnuvası",
+   "metin": "Edge dergisinin editörü John Brockman bilim insanlarından “en sevdikleri denklemi” istediğinde Kahneman şunları önerdi: başarı = yetenek + şans; büyük başarı = biraz daha fazla yetenek + çok fazla şans. Bu sıradan fikir, üst düzey bir golf turnuvasının ilk iki gününe uygulandığında şaşırtıcı sonuçlar doğurur. Basitlik için iki günde de ortalama skorun par 72 olduğunu varsayın. İlk gün 66 ile bitiren çok iyi bir oyuncuya odaklanın. İlk çıkarım: bu oyuncu ortalama katılımcıdan daha yeteneklidir. Formül, eşit derecede haklı ikinci bir çıkarım da önerir: o gün ortalamanın üstünde şanslıydı. Aynı şekilde 5 üstü par (77) skor yapan bir oyuncunun hem oldukça zayıf olduğunu hem de kötü bir gün geçirdiğini düşünmek için sebebiniz vardır. Bu çıkarımlar kesin değildir; 77 yapan oyuncu aslında çok yetenekli olup korkunç bir gün geçirmiş olabilir. Ama şu çıkarımlar makuldür ve yanlış olduğundan daha sık doğru çıkar: ilk gün ortalamanın üstü skor = ortalama üstü yetenek + ilk gün şanslı; ortalamanın altı skor = ortalama altı yetenek + ilk gün şanssız.",
+   "noktalar": [
+    "Başarı = yetenek + şans",
+    "Büyük başarı = biraz daha fazla yetenek + çok fazla şans",
+    "Ortalama par 72; ilk gün 66 → yetenekli VE şanslı",
+    "77 (5 üstü par) → zayıf VE kötü gün",
+    "Çıkarımlar kesin değil ama çoğunlukla doğru"
+   ]
+  },
+  {
+   "baslik": "İkinci günü tahmin etmek: ortalamaya gerileme",
+   "metin": "Bir oyuncunun ilk gün skorunu biliyor ve ikinci gün skorunu tahmin etmeniz isteniyor. Oyuncunun yetenek düzeyini koruyacağını beklersiniz; bu yüzden en iyi tahminleriniz birinci oyuncu için “ortalamanın üstü”, ikinci için “ortalamanın altı”dır. Şans ise başka meseledir: herhangi bir günün şansını tahmin edemeyeceğiniz için en iyi tahmininiz şansın ortalama olacağıdır. Dolayısıyla başka bilgi yokken ikinci gün için en iyi tahmininiz birinci günün tekrarı olmamalıdır. Söylenebilecek en fazla şey şudur: İlk gün iyi yapan oyuncu ikinci gün de muhtemelen başarılı olur ama daha az, çünkü ilk gündeki olağandışı şansın devam etmesi olası değildir. İlk gün kötü yapan oyuncu ikinci gün muhtemelen ortalamanın altında kalır ama iyileşir, çünkü kötü şans serisinin devam etmesi olası değildir. İki oyuncu arasındaki farkın da ikinci gün daralmasını bekleriz. İkinci gün için en iyi tahminin, dayandığı kanıttan (ilk gün skoru) daha ılımlı, ortalamaya daha yakın olmasına bu yüzden ortalamaya gerileme denir. Orijinal skor ne kadar uçsa o kadar çok gerileme beklenir, çünkü çok iyi bir skor çok şanslı bir günü düşündürür. Gerileyen tahmin makuldür ama isabeti garanti değildir: ilk gün 66 yapanlardan birkaçı şansları daha da iyileşirse ikinci gün daha iyi yapar; çoğu ise daha kötü yapar.",
+   "noktalar": [
+    "Yetenek korunur, şansın ortalama olacağı tahmin edilir",
+    "İyi oyuncu yine iyi ama daha az; kötü oyuncu iyileşir",
+    "İki oyuncu arasındaki fark daralır",
+    "Ne kadar uç skor, o kadar çok gerileme",
+    "Gerileyen tahmin makul ama garanti değil"
+   ]
+  },
+  {
+   "baslik": "Zaman okunun tersi, Sports Illustrated laneti ve kayakla atlama",
+   "metin": "Şimdi zaman okunun tersine gidin: oyuncuları ikinci gün performansına göre sıralayıp birinci gün performanslarına bakın. Ortalamaya gerilemenin tam olarak aynı örüntüsünü bulursunuz: ikinci gün en iyi yapanlar o gün muhtemelen şanslıydı ve en iyi tahmin, birinci gün daha az şanslı olup daha kötü yaptıklarıdır. Geç bir olaydan erken bir olayı tahmin ederken de gerileme gözlemlemeniz, gerilemenin nedensel bir açıklaması olmadığına sizi ikna etmelidir. Gerileme etkileri her yerdedir, onları açıklayan yanlış nedensel hikâyeler de öyle. Bilinen bir örnek “Sports Illustrated laneti”dir: derginin kapağına çıkan sporcunun ertesi sezon kötü performansa mahkûm olduğu iddiası. Açıklama olarak çoğu zaman aşırı özgüven ve yüksek beklentileri karşılama baskısı öne sürülür. Daha basit bir açıklama var: kapağa çıkan sporcu önceki sezon olağanüstü performans göstermiş olmalıdır, muhtemelen şansın bir dürtmesiyle; şans ise vefasızdır. Kahneman, Amos’la sezgisel tahmin üzerine makale yazarken Kış Olimpiyatları’nda erkekler kayakla atlama yarışmasını izliyordu; her sporcu iki atlayış yapar, sonuçlar birleştirilir. Sunucunun ikinci atlayış öncesi yorumları onu şaşırttı: “Norveçli harika bir ilk atlayış yaptı; gergin olacak, liderliğini korumaya çalışacak ve muhtemelen daha kötü yapacak” ya da “İsveçli kötü bir ilk atlayış yaptı; kaybedecek bir şeyi yok, rahat olacak ve bu ona yardım eder.” Sunucu ortalamaya gerilemeyi fark etmiş ve hiçbir kanıtı olmayan nedensel bir hikâye uydurmuştu. Hikâye doğru bile olabilir, belki nabızları ölçülse kötü ilk atlayıştan sonra daha rahat oldukları görülürdü, belki de görülmezdi. Hatırlanacak nokta: ilk atlayıştan ikinciye değişim nedensel bir açıklamaya ihtiyaç duymaz; ilk atlayışta şansın rol oynamasının matematiksel olarak kaçınılmaz sonucudur.",
+   "noktalar": [
+    "Zaman okunun tersinde de gerileme görülür → sebep yok",
+    "Sports Illustrated laneti: kapak öncesi sezon şanslıydı",
+    "Kayakla atlama sunucusu gerilemeye nedensel hikâye uydurdu",
+    "Değişim matematiksel olarak kaçınılmaz; açıklama gerekmez"
+   ]
+  },
+  {
+   "baslik": "Galton’un keşfi: “Kalıtsal Boyda Vasatlığa Doğru Gerileme”",
+   "metin": "Gerileme insan zihnine o kadar yabancıdır ki yerçekimi teorisinden ve diferansiyel hesaptan iki yüz yıl sonra tanımlanıp anlaşılabildi; üstelik bunu 19. yüzyıl Britanya’sının en iyi zihinlerinden biri büyük güçlükle başardı. Ortalamaya gerilemeyi 19. yüzyılın sonlarında, Charles Darwin’in üvey kuzeni ve ünlü çok yönlü bilgin Sir Francis Galton keşfedip adlandırdı. Galton 1886’da yayımladığı “Regression towards Mediocrity in Hereditary Stature” (Kalıtsal Boyda Vasatlığa Doğru Gerileme) makalesinde ardışık tohum kuşaklarının boyutlarını ve çocukların boyunu ebeveynlerinin boyuyla karşılaştırdı. Tohum çalışmalarını 9 Şubat 1877’de Kraliyet Enstitüsü’nde verdiği bir konferansın temeli yaptığını yazar: yavru tohumlar ebeveynlerine benzemiyor, her zaman daha vasat oluyordu; ebeveynler büyükse onlardan küçük, çok küçükse onlardan büyük. Ortalama yavru gerilemesi, ebeveynin ortalamadan sapmasıyla doğru orantılıydı. Galton, dünyanın en eski bağımsız araştırma topluluğu olan Kraliyet Enstitüsü’ndeki bilgili dinleyicilerin de onun kadar şaşıracağını bekliyordu. Yazara göre asıl dikkat çekici olan, Galton’un soluduğumuz hava kadar yaygın bir istatistiksel düzenlilik karşısında şaşırmasıdır. Gerileme etkileri her yerdedir ama onları tanımayız; göz önünde saklanırlar. Galton’un tohumlardaki keşiften, iki ölçüm arasındaki korelasyon mükemmel olmadığında gerilemenin kaçınılmaz olduğu genel fikrine ulaşması birkaç yıl sürdü ve döneminin en parlak istatistikçilerinin yardımına ihtiyaç duydu.",
+   "noktalar": [
+    "Gerileme, yerçekimi ve diferansiyel hesaptan ~200 yıl sonra anlaşıldı",
+    "Sir Francis Galton: Darwin’in üvey kuzeni, çok yönlü bilgin",
+    "1886 makalesi; 9 Şubat 1877 Kraliyet Enstitüsü konferansı (tohumlar)",
+    "Yavru gerilemesi ebeveynin sapmasıyla orantılı",
+    "Genel kural: korelasyon mükemmel değilse gerileme kaçınılmaz"
+   ]
+  },
+  {
+   "baslik": "Farklı ölçekler: kilo ve piyano, Tom ve Barbara",
+   "metin": "Galton’un aşması gereken engellerden biri, kilo ve piyano çalma gibi farklı ölçeklerle ölçülen değişkenler arasındaki gerilemeyi ölçmekti. Bu, topluluğu referans alarak yapılır. Bir ilkokulun tüm sınıflarından 100 çocuğun kilosunun ve piyano becerisinin ölçülüp her ikisinde yüksekten düşüğe sıralandığını düşünün. Jane piyanoda üçüncü, kiloda yirmi yedinci ise onun boyundan çok daha iyi bir piyanist olduğunu söylemek uygundur. Basitleştirici varsayımlar: her yaşta piyano başarısı yalnızca haftalık çalışma saatine, kilo yalnızca dondurma tüketimine bağlıdır; dondurma tüketimi ile haftalık çalışma saati ilişkisizdir. Sıralarla (ya da istatistikçilerin tercih ettiği standart puanlarla) şöyle yazılabilir: kilo = yaş + dondurma tüketimi; piyano = yaş + haftalık çalışma saati. Kilodan piyanoyu ya da tersini tahmin ederken ortalamaya gerileme olacağı görülür. Tom hakkında bildiğiniz tek şey kiloda on ikinci (ortalamanın epey üstü) olmasıysa, istatistiksel olarak muhtemelen ortalamadan büyük olduğunu ve diğer çocuklardan daha çok dondurma yediğini çıkarabilirsiniz. Barbara hakkında bildiğiniz tek şey piyanoda seksen beşinci (grubun epey altı) olmasıysa, muhtemelen küçük olduğunu ve çoğu çocuktan daha az çalıştığını çıkarabilirsiniz.",
+   "noktalar": [
+    "Farklı ölçekler topluluk sıralamasıyla karşılaştırılır",
+    "Jane: piyanoda 3., kiloda 27. → boyundan iyi piyanist",
+    "Kilo = yaş + dondurma; piyano = yaş + çalışma",
+    "Ortak faktör (yaş) kısmi olduğundan gerileme olur",
+    "Tom kiloda 12. → büyük ve çok dondurma yiyor olabilir; Barbara piyanoda 85. → küçük ve az çalışıyor olabilir"
+   ]
+  },
+  {
+   "baslik": "Korelasyon katsayısı ve örnekleri",
+   "metin": "0 ile 1 arasında değişen korelasyon katsayısı, iki ölçümün paylaştığı faktörlerin göreli ağırlığının ölçüsüdür. Örneğin genlerimizin yarısını her bir ebeveynimizle paylaşırız ve boy gibi çevresel etkinin görece az olduğu özelliklerde ebeveyn ile çocuk arasındaki korelasyon .50’den çok uzak değildir. Yazarın verdiği örnekler: Nesnelerin İngiliz ya da metrik birimlerle hassas ölçülen boyutları arasındaki korelasyon 1’dir; birini etkileyen her etken diğerini de etkiler, belirleyicilerin %100’ü ortaktır. Yetişkin Amerikalı erkeklerde beyan edilen boy ile kilo arasındaki korelasyon .41’dir; kadınlar ve çocuklar eklenseydi çok daha yüksek olurdu, çünkü cinsiyet ve yaş hem boyu hem kiloyu etkiler ve ortak faktörlerin ağırlığını artırır. SAT puanları ile üniversite not ortalaması arasındaki korelasyon yaklaşık .60’tır; ama yetenek testleri ile lisansüstü başarı arasındaki korelasyon çok daha düşüktür, çünkü bu seçilmiş grupta ölçülen yetenek pek değişmez; herkesin yeteneği benzerse bu ölçümdeki farkların başarıda büyük rol oynaması olası değildir. ABD’de gelir ile eğitim düzeyi arasındaki korelasyon yaklaşık .40’tır. Aile geliri ile telefon numarasının son dört hanesi arasındaki korelasyon 0’dır.",
+   "noktalar": [
+    "Korelasyon: ortak faktörlerin göreli ağırlığı (0–1)",
+    "Ebeveyn–çocuk boyu ≈ .50; İngiliz/metrik ölçüm = 1",
+    "Yetişkin Amerikalı erkeklerde boy–kilo = .41",
+    "SAT–üniversite not ortalaması ≈ .60; seçilmiş grupta yetenek–başarı çok daha düşük",
+    "Gelir–eğitim ≈ .40; gelir–telefon numarası = 0"
+   ]
+  },
+  {
+   "baslik": "Zeki kadınlar ve eşleri: ilginç ile sıradan aynı şey",
+   "metin": "Galton’un korelasyon ile regresyonun iki ayrı kavram değil, aynı kavramın farklı bakış açıları olduğunu anlaması yıllar aldı. Genel kural basit ama sonuçları şaşırtıcıdır: iki puan arasındaki korelasyon mükemmel olmadığında ortalamaya gerileme olur. Çoğu insanın ilginç bulduğu bir önermeyi ele alın: “Çok zeki kadınlar kendilerinden daha az zeki erkeklerle evlenme eğilimindedir.” Bir partide açıklama isteyin; arkadaşlarınız seve seve açıklama yapar. İstatistiğe biraz aşina olanlar bile önermeyi kendiliğinden nedensel yorumlar: belki çok zeki kadınlar eşit zekâdaki erkeklerin rekabetinden kaçınıyordur, belki zeki erkekler zeki kadınlarla rekabet etmek istemediği için eş seçiminde taviz vermek zorunda kalıyorlardır. İyi bir partide daha uçuk açıklamalar da çıkar. Şimdi şu önermeyi düşünün: “Eşlerin zekâ puanları arasındaki korelasyon mükemmel değildir.” Bu açıkça doğrudur ve hiç ilginç değildir; korelasyonun mükemmel olmasını kim bekler ki? Açıklanacak bir şey yoktur. Ama ilginç bulduğunuz önerme ile sıradan bulduğunuz önerme cebirsel olarak eşdeğerdir. Eşlerin zekâsı arasındaki korelasyon mükemmel değilse (ve ortalamada kadınlar ile erkekler zekâda farklı değilse), çok zeki kadınların ortalamada kendilerinden daha az zeki kocalarla evli olması (ve elbette tersi) matematiksel bir kaçınılmazlıktır. Gözlenen gerileme, mükemmel olmayan korelasyondan daha ilginç ya da daha açıklanabilir olamaz.",
+   "noktalar": [
+    "Korelasyon ve regresyon aynı kavramın iki yüzü",
+    "“Zeki kadınlar daha az zeki erkeklerle evlenir” = ilginç, nedensel yorumlanır",
+    "“Eşlerin zekâ korelasyonu mükemmel değil” = sıradan",
+    "İkisi cebirsel olarak eşdeğer",
+    "Gerileme, kusurlu korelasyondan daha fazla açıklama gerektirmez"
+   ]
+  },
+  {
+   "baslik": "Açıklaması var, sebebi yok: neden bu kadar zor?",
+   "metin": "İstatistikçi David Freedman, bir ceza ya da hukuk davasında regresyon konusu açılırsa jüriye regresyonu anlatmak zorunda kalan tarafın davayı kaybedeceğini söylerdi. Neden bu kadar zor? Ana sebep kitabın tekrar eden temasıdır: zihnimiz nedensel açıklamalara güçlü biçimde yatkındır ve “salt istatistikle” iyi başa çıkamaz. Dikkatimiz bir olaya çekildiğinde çağrışım hafızası onun sebebini arar; daha doğrusu aktivasyon hafızada zaten kayıtlı herhangi bir sebebe otomatik olarak yayılır. Gerileme fark edildiğinde nedensel açıklamalar çağrılır, ama yanlış olurlar; çünkü gerçek şu ki ortalamaya gerilemenin bir açıklaması vardır ama sebebi yoktur. Golf turnuvasında dikkat çeken olay, ilk gün başarılı olan oyuncuların performansının sık sık düşmesidir; en iyi açıklama o oyuncuların o gün alışılmadık derecede şanslı olmasıdır, ama bu açıklama zihnimizin tercih ettiği nedensel güçten yoksundur. Hatta ilginç gerileme açıklamaları sunan insanlara iyi para öderiz: “Şirket bu yıl daha iyi yaptı çünkü geçen yıl kötü yapmıştı” diyerek doğruyu söyleyen bir ekonomi yorumcusunun ekrandaki ömrü muhtemelen kısa olur. Gerilemeyle ilgili güçlüklerimiz hem Sistem 1’den hem Sistem 2’den kaynaklanır: özel eğitim olmadan, hatta biraz istatistik eğitiminden sonra bile korelasyon ile regresyon ilişkisi belirsiz kalır; Sistem 2 bunu anlamakta ve öğrenmekte zorlanır; bunun bir kısmı Sistem 1’in nedensel yorum için ısrarlı talebinden kaynaklanır.",
+   "noktalar": [
+    "Freedman: regresyonu jüriye anlatmak zorunda kalan taraf kaybeder",
+    "Zihin sebep arar, “salt istatistik”le zorlanır",
+    "Gerilemenin açıklaması var, sebebi yok",
+    "“Geçen yıl kötüydü, bu yıl iyi” diyen yorumcu ekranda uzun kalmaz",
+    "Hem Sistem 1 (sebep talebi) hem Sistem 2 (anlama güçlüğü) zorlanır"
+   ]
+  },
+  {
+   "baslik": "Enerji içeceği, kontrol grubu ve mağaza satış tahmini",
+   "metin": "“Enerji içeceğiyle tedavi edilen depresif çocuklar üç ayda belirgin biçimde iyileşti.” Yazar bu manşeti uydurduğunu ama bildirdiği olgunun doğru olduğunu söylüyor: bir grup depresif çocuğa bir süre enerji içeceği verseniz klinik olarak anlamlı bir iyileşme görürsünüz. Bir süre amuda kalkan ya da günde yirmi dakika kedi kucaklayan depresif çocuklar da iyileşir. Bu tür manşetleri okuyanların çoğu iyileşmeye içeceğin ya da kedinin yol açtığı sonucunu otomatik olarak çıkarır, ama bu tamamen haksız bir çıkarımdır. Depresif çocuklar uç bir gruptur, diğer çocukların çoğundan daha depresiftirler; uç gruplar zamanla ortalamaya geriler. Ardışık testlerdeki depresyon puanları arasındaki korelasyon mükemmel olmadığından, hiç kedi kucaklamasalar da Red Bull içmeseler de biraz iyileşirler. Bir enerji içeceğinin ya da herhangi bir tedavinin etkili olduğu sonucuna varmak için tedavi alan hastaları tedavi almayan (ya da daha iyisi plasebo alan) bir “kontrol grubu”yla karşılaştırmak gerekir; kontrol grubunun sadece gerileme yoluyla iyileşmesi beklenir ve deneyin amacı tedavi edilenlerin gerilemenin açıklayabileceğinden fazla iyileşip iyileşmediğini bulmaktır. Gerilemenin yanlış nedensel yorumları popüler basın okurlarıyla sınırlı değildir; istatistikçi Howard Wainer, aynı hatayı yapan, yani salt korelasyonu nedensellikle karıştıran seçkin araştırmacıların uzun bir listesini çıkarmıştır. Yazarın favori örneklerinden biri Max Bazerman’ın “Judgment in Managerial Decision Making” kitabından uyarlanmıştır: Benzer büyüklükte ve ürün çeşitliliğinde dört mağazalı bir zincirin satış tahmincisisiniz; satışlar konum, rekabet ve rastgele etkenlerle farklılaşıyor. 2011 sonuçları: 1. mağaza 11 milyon $, 2. mağaza 23 milyon $, 3. mağaza 18 milyon $, 4. mağaza 29 milyon $; toplam 61 milyon $. Ekonomistlerin satışların genel olarak %10 artacağı tahminini kabul etmeniz isteniyor; 2012 toplamı 67,1 milyon $ olmalı. Her mağazaya %10 eklemek bariz ama yanlış çözümdür. Tahminleriniz gerileyen olmalıdır: düşük performanslı şubelere %10’dan fazla, diğerlerine daha az ekleyin (hatta çıkarın). Bunu başkalarına sorarsanız “neden bu kadar bariz bir soruyla uğraşıyorsun?” şaşkınlığıyla karşılaşabilirsiniz; Galton’un acı biçimde keşfettiği gibi regresyon kavramı hiç de bariz değildir.",
+   "noktalar": [
+    "Depresif çocuklar uç grup → tedavisiz de biraz iyileşir",
+    "Etkiyi kanıtlamak için kontrol grubu (tercihen plasebo) şart",
+    "Howard Wainer: seçkin araştırmacılar da korelasyonu nedensellikle karıştırır",
+    "Bazerman: 11, 23, 18, 29 milyon $; toplam 61 → 67,1 milyon $",
+    "Gerileyen tahmin: zayıf şubeye %10’dan fazla, güçlüye daha az"
+   ]
+  },
+  {
+   "baslik": "“Vasatlığa gerileme üzerine konuşurken”",
+   "metin": "Bölüm üç örnek cümleyle bitiyor. Birincisi: “Deneyimlerinin ona eleştirinin övgüden daha etkili olduğunu öğrettiğini söylüyor. Anlamadığı şey, bunun tamamen ortalamaya gerilemeden kaynaklandığı.” İkincisi: “Belki ikinci mülakatı ilkinden daha az etkileyiciydi çünkü bizi hayal kırıklığına uğratmaktan korkuyordu; ama daha olası olan, ilk mülakatının alışılmadık derecede iyi olmasıydı.” Üçüncüsü: “Eleme sürecimiz iyi ama mükemmel değil, bu yüzden gerileme beklemeliyiz. En iyi adayların çoğu zaman beklentilerimizi karşılamamasına şaşırmamalıyız.” Üç cümle de iş hayatındaki aynı tuzağa işaret ediyor: uç bir gözlemin ardından gelen daha sıradan gözlemi bir sebebe bağlamak.",
+   "noktalar": [
+    "“Eleştiri övgüden etkili” inancı gerilemeden doğar",
+    "İkinci mülakat zayıfsa muhtemelen ilki olağandışı iyiydi",
+    "Mükemmel olmayan eleme → en iyi adaylarda gerileme beklenir",
+    "Uç gözlemden sonraki sıradanlığa sebep uydurma"
+   ]
+  }
+ ],
+ "puf": [
+  "Bir çalışanı çok iyi bir işten sonra övdüğünde bir sonraki işinin daha sıradan olması övgünün zararı değil, büyük ihtimalle gerilemedir; övmeyi bırakma.",
+  "Kötü bir performanstan sonra sert eleştirinin “işe yaradığını” düşündüğünde, eleştirmeseydin de iyileşme olabileceğini hatırla.",
+  "Bir fonun ya da hissenin olağanüstü bir yılından sonra aynı getiriyi bekleme; uç sonuçlar şansla şişmiş olabilir.",
+  "En kötü performans gösteren varlık/strateji bir sonraki dönem toparlarsa bunun sebebini aramadan önce gerilemeyi düşün.",
+  "Bir müdahalenin (yeni yönetici, yeni yöntem, yeni ilaç) etkisini değerlendirirken mutlaka müdahalesiz bir karşılaştırma grubu ara.",
+  "Kriz anında (en kötü noktada) alınan önlemlerin sonrasındaki iyileşmeyi tamamen önlemlere bağlama; uç noktadan dönüş kendiliğinden de olur.",
+  "Bütçe ve satış tahminlerinde her birime aynı yüzdeyi ekleme; zayıf birimler için daha fazla, güçlüler için daha az artış öngör.",
+  "Mülakatta çok parlayan bir adayın işte daha sıradan çıkmasına hazırlıklı ol; eleme süreci mükemmel değilse gerileme kaçınılmazdır.",
+  "“Kapak laneti”, “ikinci albüm sendromu” gibi hikâyeleri duyduğunda önce olağanüstü ilk dönemin şansla desteklenmiş olabileceğini düşün.",
+  "Bir sporcu, yönetici ya da ekip için “baskı yüzünden kötüleşti” açıklamasını kabul etmeden önce sadece gerileme olup olmadığını sor.",
+  "İki ölçüm arasındaki korelasyon ne kadar düşükse, birinden diğerini tahmin ederken o kadar çok ortalamaya yaklaş.",
+  "İnsanlara iyi davrandığında “cezalandırıldığını” hissedersen, hayatın sapkın geri bildirimini hatırla ve iyi davranmaya devam et."
+ ],
+ "senaryolar": [
+  {
+   "durum": "Bir satış müdürü şöyle diyor: “Geçen ay rekor kıran ekibimi övdüm, bu ay performansları düştü. Geçen ay hedefin çok altında kalan ekibi ise azarladım, bu ay toparladılar. Demek ki övgü işe yaramıyor, azar yarıyor.”",
+   "soru": "Bölüme göre bu çıkarımın sorunu nedir?",
+   "secenekler": [
+    "Azarlamak gerçekten övmekten daha etkili bir yöntemdir",
+    "Övgü ekibi gevşettiği için performans düşmüştür",
+    "Müdürün gözlemi tamamen yanlıştır, böyle bir örüntü yoktur",
+    "Uç performanslar şansla şişer; sonra ortalamaya dönülür"
+   ],
+   "aciklama": "Uçuş eğitmeni örneği: gözlem doğru, çıkarım yanlış. Sadece uç performanslar övülüp azarlandığı için ardından gelen dönüş ortalamaya gerilemedir; övgü ya da azarın etkisi değildir."
+  },
+  {
+   "durum": "Bir yatırım dergisi “Yılın Fon Yöneticisi” seçtiği kişileri kapağa koyuyor. Okurlar kapağa çıkanların ertesi yıl genellikle vasat getiri sağladığını fark edip “kapak laneti” diyor.",
+   "soru": "Kahneman’ın Sports Illustrated örneğine göre en basit açıklama nedir?",
+   "secenekler": [
+    "Kapak, yöneticilerde aşırı özgüven yaratıp onları bozuyor",
+    "Kapağa çıkmak için gereken yıl muhtemelen şansla desteklenmişti",
+    "Dergi bilerek ertesi yıl başarısız olacak kişileri seçiyor",
+    "Yöneticiler kapaktan sonra işlerini bırakıp tanınırlığın tadını çıkarıyor"
+   ],
+   "aciklama": "Kapağa çıkmak için önceki dönem olağanüstü performans gerekir; bu muhtemelen şansın dürtmesiyle olmuştur ve şans vefasızdır. Aşırı özgüven gibi nedensel hikâyelere gerek yoktur."
+  },
+  {
+   "durum": "Dört mağazalı bir zincirde geçen yıl satışlar 10, 20, 30 ve 40 milyon TL. Ekonomistler toplam satışın %10 artacağını öngörüyor. Planlama ekibi her mağazaya aynen %10 ekliyor.",
+   "soru": "Bazerman’dan uyarlanan örneğe göre daha iyi tahmin nasıl yapılır?",
+   "secenekler": [
+    "Her mağazaya tam olarak %10 eklemek en doğru ve tutarlı yoldur",
+    "En iyi mağazaya %10’dan fazla, en zayıfa daha az eklemek",
+    "Zayıf mağazalara %10’dan fazla, güçlülere daha az eklemek",
+    "Bütün mağazalara aynı tutarda (yüzde değil) artış eklemek"
+   ],
+   "aciklama": "Satışlar kısmen rastgele etkenlere bağlı olduğundan tahminler gerileyen olmalı: düşük performanslı şubelere %10’dan fazla, diğerlerine daha az (hatta eksi) eklenmeli; toplam yine %10 artmalı."
+  },
+  {
+   "durum": "Bir şirket, en kötü performans gösteren 20 şubesine yeni bir koçluk programı uyguluyor. Altı ay sonra bu şubelerin çoğu belirgin biçimde iyileşmiş; yönetim programı bütün şirkete yaymak istiyor.",
+   "soru": "Karar vermeden önce bölüme göre neye bakılmalı?",
+   "secenekler": [
+    "Programsız benzer zayıf şubelerin de iyileşip iyileşmediğine",
+    "Programın maliyetinin şube başına ne kadar olduğuna",
+    "Koçların şubelerden aldığı memnuniyet puanlarının yüksekliğine",
+    "İyileşen şubelerin müdürlerinin kişisel görüşlerine"
+   ],
+   "aciklama": "En kötü şubeler uç gruptur ve hiçbir şey yapılmasa da ortalamaya doğru iyileşir. Depresif çocuk örneğindeki gibi etkiyi kanıtlamak için müdahale almayan bir kontrol grubu gerekir."
+  },
+  {
+   "durum": "Bir adayın ilk mülakatı muhteşemdi; ikinci mülakatı ise iyi ama sıradandı. Bir yönetici “Muhtemelen bizi hayal kırıklığına uğratmaktan korktu, gerildi” diyor.",
+   "soru": "Bölüm sonundaki cümleye göre daha olası açıklama nedir?",
+   "secenekler": [
+    "Adayın aslında yeteneksiz olduğu",
+    "İlk mülakatın alışılmadık derecede iyi geçmiş olduğu",
+    "Mülakatı yapanların ikinci seferde adaya haksızlık ettiği",
+    "Adayın ikinci mülakata hiç hazırlanmadığı"
+   ],
+   "aciklama": "“Belki ikinci mülakatı daha az etkileyiciydi çünkü bizi hayal kırıklığına uğratmaktan korkuyordu; ama daha olası olan, ilk mülakatının alışılmadık derecede iyi olmasıydı.”"
+  },
+  {
+   "durum": "Bir spor yorumcusu: “Bu forvet ilk yarıda üç gol attı; ikinci yarıda baskı altında kalacak ve muhtemelen etkisiz olacak. Rakip forvet ise ilk yarıda hiçbir şey yapamadı; kaybedecek bir şeyi yok, rahatlayacak.”",
+   "soru": "Bölümdeki hangi örnek bu yorumla aynı hatayı içerir?",
+   "secenekler": [
+    "Kayakla atlama sunucusunun yorumları",
+    "Galton’un tohum deneyindeki ölçüm sonuçları",
+    "Bazerman’ın mağaza satış tahmini",
+    "Korelasyon katsayısı örnekleri"
+   ],
+   "aciklama": "Kayakla atlama sunucusu da gerilemeyi fark edip kanıtı olmayan bir nedensel hikâye (gerginlik, rahatlık) uydurmuştu. İlk yarıdan ikinciye değişim, ilk yarıda şansın rol oynamasının matematiksel sonucudur."
+  },
+  {
+   "durum": "Bir ekonomi kanalında yorumcu, “Şirket bu yıl iyi bir yıl geçirdi, çünkü geçen yıl çok kötü bir yıl geçirmişti” diyor ve izleyiciler bunu tatmin edici bulmuyor.",
+   "soru": "Yazara göre bu tepki neyi gösterir?",
+   "secenekler": [
+    "Yorumcunun açıklamasının istatistiksel olarak tamamen yanlış olduğunu",
+    "İzleyicilerin regresyon istatistiğini çok iyi bildiğini",
+    "Gerilemede zihnin istediği nedensel gücün olmadığını",
+    "Ekonomide gerileme diye bir şeyin olmadığını"
+   ],
+   "aciklama": "Gerilemenin açıklaması vardır ama sebebi yoktur; zihnimiz nedensel güç ister. Yazara göre bunu doğru söyleyen yorumcunun ekrandaki ömrü kısa olur."
+  },
+  {
+   "durum": "Bir İK müdürü, çok titiz bir eleme sürecinden geçen “yıldız” adayların işte çoğu zaman beklentinin altında kalmasından yakınıyor ve eleme sürecini tamamen değiştirmek istiyor.",
+   "soru": "Bölüm sonu cümlesine göre en makul yorum hangisi?",
+   "secenekler": [
+    "Eleme süreci tamamen işe yaramıyor, hemen kaldırılmalı",
+    "Yıldız adaylar işe girince bilerek daha az çalışıyor",
+    "Beklentinin altında kalan adaylar baştan beri yetersiz insanlardı",
+    "Süreç iyi ama mükemmel değilse en iyilerde gerileme beklenir"
+   ],
+   "aciklama": "“Eleme sürecimiz iyi ama mükemmel değil, bu yüzden gerileme beklemeliyiz. En iyi adayların çoğu zaman beklentilerimizi karşılamamasına şaşırmamalıyız.”"
+  }
+ ],
+ "sorular": [
+  {
+   "soru": "Uçuş eğitmeninin itirazı neydi?",
+   "secenekler": [
+    "Ödülün de cezanın da pilotlar üzerinde hiçbir etkisi olmadığı",
+    "Güvercin ve sıçan deneylerinin tamamen yanlış yorumlandığı",
+    "Pilot adaylarının yalnızca para ödülüyle motive olduğu",
+    "Övgü sonrası kötüleşme, azar sonrası iyileşme gördüğü"
+   ],
+   "aciklama": "Eğitmen, övdüğü adayların sonraki denemede genellikle kötüleştiğini, bağırdıklarının ise iyileştiğini söyledi; bundan cezanın daha etkili olduğu sonucunu çıkardı."
+  },
+  {
+   "soru": "Kahneman eğitmen hakkında ne dedi?",
+   "secenekler": [
+    "Hem gözleminde hem de çıkarımında tamamen haklıydı",
+    "Gözleminde haklı, çıkarımında tamamen yanılıyordu",
+    "Gözleminde yanılıyor, çıkarımında haklıydı",
+    "Hem gözleminde hem çıkarımında yanılıyordu"
+   ],
+   "aciklama": "Gözlem doğruydu ama gördüğü şey ortalamaya gerilemeydi; ödül ve cezaya nedensel bir yorum yüklemesi yanlıştı."
+  },
+  {
+   "soru": "Kahneman eğitmenlere gerilemeyi göstermek için ne yaptı?",
+   "secenekler": [
+    "Subaylara sırtları dönük hedefe iki bozuk para attırdı",
+    "Tahtada uzun bir cebir dersi anlattı",
+    "Pilotların uçuş kayıtlarını istatistiksel olarak analiz etti",
+    "Güvercinlerle küçük bir deney düzenledi"
+   ],
+   "aciklama": "Tebeşirle çizilen hedefe sırtları dönük, bakmadan art arda iki para attılar; ilk atışta en iyiler çoğunlukla kötüleşti, en kötüler iyileşti."
+  },
+  {
+   "soru": "Yazara göre hayatın sunduğu geri bildirim neden “sapkındır”?",
+   "secenekler": [
+    "Çünkü insanlar aldıkları övgüyü hiçbir zaman gerçekten hak etmez",
+    "Çünkü geri bildirim her zaman çok geç ve eksik gelir",
+    "Çünkü iyi davranınca istatistiksel olarak “cezalanırız”",
+    "Çünkü insanlar eleştiriye hiçbir koşulda tahammül etmez"
+   ],
+   "aciklama": "Bizi memnun edenlere iyi, etmeyenlere kötü davrandığımız için, gerileme yüzünden iyi davranınca cezalandırılır, kötü davranınca ödüllendiriliriz."
+  },
+  {
+   "soru": "Kahneman’ın Edge dergisine önerdiği “en sevdiği denklemler” hangileriydi?",
+   "secenekler": [
+    "Başarı = çalışma + disiplin; büyük başarı = çok daha fazla çalışma + disiplin",
+    "Başarı = deneyim + bağlantı; büyük başarı = biraz deneyim + çok bağlantı",
+    "Başarı = zekâ × motivasyon; büyük başarı = biraz daha zekâ × çok motivasyon",
+    "Başarı = yetenek + şans; büyük başarı = biraz daha yetenek + çok şans"
+   ],
+   "aciklama": "Başarı = yetenek + şans; büyük başarı = biraz daha fazla yetenek + çok fazla şans."
+  },
+  {
+   "soru": "Golf örneğinde ortalama skor 72 iken ilk gün 66 yapan oyuncu hakkında hangi iki çıkarım makuldür?",
+   "secenekler": [
+    "Yeteneklidir ve o gün şanslıydı",
+    "Yeteneksizdir ama o gün şanslıydı",
+    "Yeteneklidir ve o gün şanssızdı",
+    "Sadece şanslıydı, yeteneği ortalama"
+   ],
+   "aciklama": "Yetenek ve şans birlikte başarıyı belirlediğine göre ortalama üstü skor, ortalama üstü yetenek + o gün şans demektir."
+  },
+  {
+   "soru": "İkinci gün skorunu tahmin ederken şans için en iyi tahmin nedir?",
+   "secenekler": [
+    "Şansın ortalama olacağı",
+    "İlk günkü şansın aynen devam edeceği",
+    "İlk günkünün tersi olacağı",
+    "Şansın tamamen kötü olacağı"
+   ],
+   "aciklama": "Herhangi bir günün şansını tahmin edemeyeceğimiz için en iyi tahmin ortalama şanstır; bu yüzden tahmin ortalamaya doğru geriler."
+  },
+  {
+   "soru": "Hangi skor ikinci gün en fazla gerileme beklemeyi gerektirir?",
+   "secenekler": [
+    "Ortalamaya en yakın skor",
+    "Ortalamanın biraz üstündeki skor",
+    "En uç (aşırı iyi ya da kötü) skor",
+    "Gerileme miktarı skordan bağımsızdır"
+   ],
+   "aciklama": "Orijinal skor ne kadar uçsa o kadar çok gerileme beklenir, çünkü çok iyi bir skor çok şanslı bir günü düşündürür."
+  },
+  {
+   "soru": "Oyuncuları ikinci gün skoruna göre sıralayıp ilk güne bakınca ne görülür ve bu neyi gösterir?",
+   "secenekler": [
+    "Hiç gerileme görülmez; çünkü gerileme yalnızca zamanda ileriye doğru işler",
+    "Rastgele bir dağılım görülür; demek ki golf tamamen şanstır",
+    "Ters gerileme görülür; demek ki ikinci gün baskı vardır",
+    "Aynı gerileme görülür; demek ki gerilemenin nedensel açıklaması yoktur"
+   ],
+   "aciklama": "Geç olaydan erken olayı tahmin ederken de aynı gerileme görülür; bu, gerilemenin nedensel olmadığını gösterir."
+  },
+  {
+   "soru": "“Sports Illustrated laneti” için Kahneman’ın daha basit açıklaması nedir?",
+   "secenekler": [
+    "Kapağa çıkan sporcunun ünle birlikte aşırı özgüvene kapılıp gevşemesi",
+    "Kapak öncesi sezonun muhtemelen şansla desteklenmiş olması",
+    "Derginin rakiplerin motivasyonunu artırması",
+    "Kapak çekimlerinin antrenman zamanını azaltması"
+   ],
+   "aciklama": "Kapağa çıkmak olağanüstü bir sezon gerektirir; bu muhtemelen şansın dürtmesiyle olmuştur ve şans vefasızdır."
+  },
+  {
+   "soru": "Kayakla atlama sunucusunun hatası neydi?",
+   "secenekler": [
+    "Gerilemeyi fark edip kanıtsız nedensel hikâye uydurması",
+    "Atlayışların puanlamasını yanlış yapması",
+    "Norveçli ve İsveçli sporcuları karıştırması",
+    "İkinci atlayışın sonucunu doğru tahmin edememesi ve yanılması"
+   ],
+   "aciklama": "“Gergin olacak, kötü yapacak”, “rahatlayacak, iyi yapacak” gibi yorumlar gerilemeye uydurulmuş kanıtsız nedensel hikâyelerdir."
+  },
+  {
+   "soru": "Ortalamaya gerilemeyi kim keşfedip adlandırdı?",
+   "secenekler": [
+    "Charles Robert Darwin",
+    "Sir Francis Galton",
+    "Papaz Thomas Bayes",
+    "Howard Wainer ve ekibi"
+   ],
+   "aciklama": "Darwin’in üvey kuzeni Sir Francis Galton 19. yüzyılın sonlarında keşfedip adlandırdı."
+  },
+  {
+   "soru": "Galton’un ünlü makalesi hangi yıl yayımlandı?",
+   "secenekler": [
+    "1859",
+    "1877",
+    "1886",
+    "1901"
+   ],
+   "aciklama": "“Regression towards Mediocrity in Hereditary Stature” 1886’da yayımlandı; tohum çalışmasını ise 9 Şubat 1877’de Kraliyet Enstitüsü’nde anlatmıştı."
+  },
+  {
+   "soru": "Galton’un tohum çalışmasının bulgusu neydi?",
+   "secenekler": [
+    "Yavrular ebeveynlerine tam olarak benziyordu",
+    "Tohum boyutunun kuşaktan kuşağa hiç aktarılmadığı görüldü",
+    "Büyük tohumların yavruları daha da büyüyordu",
+    "Yavrular her zaman ebeveynlerinden daha vasattı"
+   ],
+   "aciklama": "Ebeveynler büyükse yavrular onlardan küçük, ebeveynler çok küçükse büyüktü; gerileme ebeveynin ortalamadan sapmasıyla orantılıydı."
+  },
+  {
+   "soru": "Kilo ve piyano örneğinde ortak faktör hangisidir?",
+   "secenekler": [
+    "Dondurma tüketimi",
+    "Haftalık çalışma saati",
+    "Yaş",
+    "Boy"
+   ],
+   "aciklama": "Kilo = yaş + dondurma; piyano = yaş + çalışma. Yaş ortaktır; ortaklık kısmi olduğu için birinden diğeri tahmin edilirken gerileme olur."
+  },
+  {
+   "soru": "Kitaba göre yetişkin Amerikalı erkeklerde beyan edilen boy ile kilo arasındaki korelasyon kaçtır?",
+   "secenekler": [
+    ".20",
+    ".41",
+    ".60",
+    ".80"
+   ],
+   "aciklama": "Korelasyon .41’dir; kadınlar ve çocuklar eklenseydi çok daha yüksek olurdu."
+  },
+  {
+   "soru": "SAT puanları ile üniversite not ortalaması arasındaki korelasyon yaklaşık kaçtır?",
+   "secenekler": [
+    ".30",
+    ".40",
+    ".60",
+    ".90"
+   ],
+   "aciklama": "Yaklaşık .60; yetenek testleri ile lisansüstü başarı arasında ise çok daha düşüktür."
+  },
+  {
+   "soru": "Yetenek testleri ile lisansüstü başarı arasındaki korelasyon neden çok daha düşüktür?",
+   "secenekler": [
+    "Lisansüstü dersler daha kolay olduğu için",
+    "Yetenek testleri lisansüstü düzeyde neredeyse hiç uygulanmadığı için",
+    "Bu seçilmiş grupta ölçülen yetenek pek değişmediği için",
+    "Lisansüstü öğrenciler daha az çalıştığı için"
+   ],
+   "aciklama": "Herkesin yeteneği benzerse bu ölçümdeki farkların başarıda büyük rol oynaması olası değildir."
+  },
+  {
+   "soru": "Aile geliri ile telefon numarasının son dört hanesi arasındaki korelasyon kaçtır?",
+   "secenekler": [
+    "0",
+    ".10",
+    ".40",
+    "1"
+   ],
+   "aciklama": "Hiçbir ortak faktör yoktur; korelasyon 0’dır."
+  },
+  {
+   "soru": "“Çok zeki kadınlar daha az zeki erkeklerle evlenir” önermesi hangisiyle cebirsel olarak eşdeğerdir?",
+   "secenekler": [
+    "“Eşlerin zekâ korelasyonu mükemmel değildir.”",
+    "“Zeki erkekler zeki kadınlardan kaçınır.”",
+    "“Kadınlar ortalamada erkeklerden zekidir.”",
+    "“Zeki kadınlar evliliğe ve aile kurmaya daha az ilgi duyar.”"
+   ],
+   "aciklama": "Eşlerin zekâ korelasyonu mükemmel değilse (ve ortalamalar eşitse) çok zeki kadınların ortalamada daha az zeki kocalarla evli olması matematiksel bir kaçınılmazlıktır."
+  },
+  {
+   "soru": "David Freedman’a göre bir davada regresyon konusu açılırsa ne olur?",
+   "secenekler": [
+    "Jüri konuyu kısa bir açıklamayla kolayca anlar",
+    "Dava istatistik tartışması yüzünden tamamen düşer",
+    "Hâkim davayı istatistik uzmanlarına havale etmek zorunda kalır",
+    "Regresyonu açıklamak zorunda kalan taraf kaybeder"
+   ],
+   "aciklama": "Freedman, regresyonu jüriye anlatmak zorunda kalan tarafın davayı kaybedeceğini söylerdi; zihnimiz sebep ister."
+  },
+  {
+   "soru": "Yazara göre ortalamaya gerileme hakkında hangisi doğrudur?",
+   "secenekler": [
+    "Hem bir açıklaması hem de bir sebebi vardır",
+    "Açıklaması vardır ama sebebi yoktur",
+    "Sebebi vardır ama açıklaması yoktur",
+    "Ne açıklaması ne sebebi vardır"
+   ],
+   "aciklama": "Gerilemenin bir açıklaması vardır (uç sonuçtaki şans) ama nedensel bir sebebi yoktur."
+  },
+  {
+   "soru": "Enerji içeceği verilen depresif çocukların iyileşmesi neden içeceğin etkisini kanıtlamaz?",
+   "secenekler": [
+    "Çünkü enerji içeceği çocuklar için zararlı bir içecektir",
+    "Çünkü depresyon güvenilir biçimde ölçülemez",
+    "Çünkü çocukların çoğu içeceği aslında hiç içmemiştir",
+    "Çünkü uç gruplar tedavisiz de ortalamaya geriler"
+   ],
+   "aciklama": "Depresif çocuklar uç bir gruptur; ardışık ölçümler arasındaki korelasyon mükemmel olmadığından kendiliğinden biraz iyileşirler. Etki için kontrol grubu gerekir."
+  },
+  {
+   "soru": "Bazerman’dan uyarlanan mağaza örneğinde 2011 toplam satış ve 2012 hedefi neydi?",
+   "secenekler": [
+    "61 milyon $ → 67,1 milyon $",
+    "67,1 milyon $ → 73,8 milyon $",
+    "51 milyon $ → 56,1 milyon $",
+    "61 milyon $ → 71 milyon $"
+   ],
+   "aciklama": "Mağazalar 11, 23, 18 ve 29 milyon $; toplam 61 milyon $. %10 artışla 2012 toplamı 67,1 milyon $."
+  }
+ ],
+ "kartlar": [
+  {
+   "on": "Ortalamaya gerileme (regression to the mean)",
+   "arka": "Uç bir ölçümün ardından gelen ölçümün ortalamaya daha yakın olması; şansın rol oynadığı her yerde görülür."
+  },
+  {
+   "on": "Uçuş eğitmeni",
+   "arka": "Övgüden sonra kötüleşme, bağırmadan sonra iyileşme gördü; gözlem doğru, nedensel çıkarım yanlış."
+  },
+  {
+   "on": "İki bozuk para deneyi",
+   "arka": "Sırtı dönük hedefe iki atış: ilk atışta en iyiler çoğunlukla kötüleşti, en kötüler iyileşti."
+  },
+  {
+   "on": "Sapkın geri bildirim",
+   "arka": "İyi davranınca istatistiksel olarak cezalandırılır, kötü davranınca ödüllendiriliriz."
+  },
+  {
+   "on": "En sevilen denklemler",
+   "arka": "Başarı = yetenek + şans. Büyük başarı = biraz daha fazla yetenek + çok fazla şans."
+  },
+  {
+   "on": "Golf: ilk gün 66",
+   "arka": "Ortalama 72’yken 66: ortalama üstü yetenek + o gün şanslı. 77: zayıf + kötü gün."
+  },
+  {
+   "on": "İkinci gün tahmini",
+   "arka": "Yetenek korunur, şans ortalama olur: iyi oyuncu yine iyi ama daha az; kötü oyuncu iyileşir; fark daralır."
+  },
+  {
+   "on": "Uçluk ve gerileme",
+   "arka": "Skor ne kadar uçsa o kadar çok gerileme beklenir."
+  },
+  {
+   "on": "Zaman okunun tersi",
+   "arka": "İkinci günden ilk günü tahmin ederken de gerileme görülür → gerilemenin nedensel açıklaması yoktur."
+  },
+  {
+   "on": "Sports Illustrated laneti",
+   "arka": "Kapağa çıkan sporcunun kötüleşmesi: önceki sezon muhtemelen şanslıydı; şans vefasızdır."
+  },
+  {
+   "on": "Kayakla atlama sunucusu",
+   "arka": "“Gergin olacak / rahatlayacak” hikâyeleri gerilemeye uydurulmuş kanıtsız sebeplerdir."
+  },
+  {
+   "on": "Galton",
+   "arka": "Darwin’in üvey kuzeni; 1886 “Regression towards Mediocrity in Hereditary Stature”; tohum konferansı 9 Şubat 1877, Kraliyet Enstitüsü."
+  },
+  {
+   "on": "Galton’un tohumları",
+   "arka": "Büyük ebeveynin yavrusu daha küçük, küçüğün yavrusu daha büyük; gerileme sapmayla orantılı."
+  },
+  {
+   "on": "Genel kural",
+   "arka": "İki ölçüm arasındaki korelasyon mükemmel değilse ortalamaya gerileme olur."
+  },
+  {
+   "on": "Kilo ve piyano",
+   "arka": "Kilo = yaş + dondurma; piyano = yaş + çalışma. Jane piyanoda 3., kiloda 27.; Tom kiloda 12.; Barbara piyanoda 85."
+  },
+  {
+   "on": "Korelasyon katsayısı",
+   "arka": "Ortak faktörlerin göreli ağırlığı (0–1). Ebeveyn–çocuk boyu ≈ .50."
+  },
+  {
+   "on": "Korelasyon örnekleri",
+   "arka": "İngiliz/metrik ölçüm 1; ABD’li erkeklerde boy–kilo .41; SAT–not ort. ≈ .60; gelir–eğitim ≈ .40; gelir–telefon no 0."
+  },
+  {
+   "on": "Seçilmiş grupta düşük korelasyon",
+   "arka": "Lisansüstü öğrencilerde yetenek pek değişmediği için yetenek testi–başarı korelasyonu çok daha düşük."
+  },
+  {
+   "on": "Zeki kadınlar ve eşleri",
+   "arka": "“Daha az zeki erkeklerle evlenirler” = “Eşlerin zekâ korelasyonu mükemmel değil.” Cebirsel olarak eşdeğer."
+  },
+  {
+   "on": "David Freedman",
+   "arka": "Davada regresyonu jüriye anlatmak zorunda kalan taraf kaybeder."
+  },
+  {
+   "on": "Açıklama vs sebep",
+   "arka": "Gerilemenin açıklaması var (şans), sebebi yok; zihin ise nedensel güç ister."
+  },
+  {
+   "on": "Ekonomi yorumcusu",
+   "arka": "“Bu yıl iyi, çünkü geçen yıl kötüydü” diyen doğruyu söyler ama ekranda uzun kalmaz."
+  },
+  {
+   "on": "Enerji içeceği manşeti",
+   "arka": "Depresif çocuklar uç grup; içecek, amuda kalkmak ya da kedi kucaklamak olmadan da biraz iyileşirler."
+  },
+  {
+   "on": "Kontrol grubu",
+   "arka": "Tedavinin etkisi için tedavisiz (tercihen plasebo) grupla karşılaştırma şart; kontrol grubu da gerilemeyle iyileşir."
+  },
+  {
+   "on": "Howard Wainer’ın listesi",
+   "arka": "Korelasyonu nedensellikle karıştıran seçkin araştırmacıların uzun listesi."
+  },
+  {
+   "on": "Bazerman mağaza örneği",
+   "arka": "11, 23, 18, 29 milyon $ (toplam 61) → 67,1 milyon $. Zayıflara %10’dan fazla, güçlülere daha az ekle."
+  },
+  {
+   "on": "Konuşurken: eleştiri",
+   "arka": "“Eleştirinin övgüden etkili olduğunu deneyimle öğrendiğini söylüyor; anlamadığı şey, bunun tamamen gerileme olduğu.”"
+  },
+  {
+   "on": "Konuşurken: mülakat",
+   "arka": "“İkinci mülakatı belki korkudan zayıftı; ama daha olası olan ilkinin alışılmadık derecede iyi olması.”"
+  },
+  {
+   "on": "Konuşurken: eleme",
+   "arka": "“Eleme sürecimiz iyi ama mükemmel değil; gerileme beklemeliyiz. En iyi adayların beklentiyi karşılamamasına şaşırmayalım.”"
+  }
+ ],
+ "gorsel_sorular": []
+}

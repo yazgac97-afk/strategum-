@@ -1,0 +1,622 @@
+{
+"id": "dk86",
+"kitap": "kahneman",
+"bolum": "Appendices — The Original Articles",
+"baslik": "Appendix A — Judgment Under Uncertainty: Heuristics and Biases",
+"alt": "Tversky and Kahneman's 1974 article: representativeness, availability, anchoring",
+"ozet": "This classic article, reprinted in the book's appendix, shows that people rely on a few heuristic principles when they assess probabilities and predict values: representativeness, availability, and adjustment from an anchor. These shortcuts are generally useful but lead to severe and systematic errors: ignoring prior probabilities and sample size, misunderstanding chance and regression, taking what is easily recalled to be frequent, insufficient adjustment, and overly narrow confidence intervals. The article stresses that these biases arise not from motivation but from cognitive shortcuts, and that they affect experts too.",
+"dersler": [
+{
+"baslik": "Introduction and representativeness: is Steve a librarian?",
+"metin": "Beliefs about uncertain events, such as the outcome of an election, the guilt of a defendant or the future value of the dollar, underlie many decisions. According to the article, people rely on a limited number of heuristic principles that reduce the complex tasks of assessing probabilities and predicting values to simpler judgmental operations; these are generally quite useful but sometimes lead to severe and systematic errors. The authors compare this to the perception of physical quantities: the more sharply an object is seen, the closer it appears to be; this rule has some validity, but distances are underestimated when visibility is good and overestimated when it is poor. The first heuristic is representativeness: we answer questions such as “What is the probability that A belongs to class B?” by looking at how much A resembles B. A former neighbor describes Steve as follows: “Steve is very shy and withdrawn, invariably helpful, but with little interest in people, or in the world of reality. A meek and tidy soul, he has a need for order and structure, and a passion for detail.” People rank the probability that Steve is a farmer, salesman, airline pilot, librarian or physician by how much he resembles the stereotype of each occupation; research showed that the ranking by probability and the ranking by similarity were identical. This approach leads to serious errors, because similarity is not influenced by several factors that should affect judgments of probability.",
+"noktalar": [
+"Three heuristics: representativeness, availability, adjustment from an anchor",
+"The clarity–distance analogy: a valid rule can still produce systematic error",
+"Representativeness: judging probability by similarity",
+"Steve: probability ranking = ranking by similarity to the stereotype"
+]
+},
+{
+"baslik": "Insensitivity to prior probability: engineers, lawyers and Dick",
+"metin": "One of the factors that has no effect on representativeness but should have a major effect on probability is prior probability, or the base rate. The fact that there are many more farmers than librarians in the population should enter into any reasonable estimate of the probability that Steve is a librarian. In one experiment, participants were shown brief personality descriptions of several individuals, allegedly sampled at random from a group of 100 professionals (engineers and lawyers). In one condition they were told that the group consisted of 70 engineers and 30 lawyers; in the other, of 30 engineers and 70 lawyers. According to Bayes' rule, the ratio of the odds in the two conditions should be (.7/.3)², or 5.44, for each description. Participants, in sharp violation of Bayes' rule, gave essentially the same probability judgments in the two conditions. When no description was given, they used the base rates correctly (.7 and .3); but when a description was introduced, they ignored them, even when the description was totally uninformative. The description “Dick is a 30-year-old man. He is married with no children. A man of high ability and high motivation, he promises to be quite successful in his field. He is well liked by his colleagues” carried no information relevant to the engineer–lawyer question; yet participants judged the probability that Dick is an engineer to be .5, whether the base rate was .7 or .3. When there is no evidence, prior probabilities are used properly; when worthless evidence is given, they are ignored.",
+"noktalar": [
+"The base rate does not affect similarity but should affect probability",
+"The 70/30 and 30/70 conditions produced almost identical judgments",
+"By Bayes' rule, the odds ratio should have been (.7/.3)² = 5.44",
+"The uninformative Dick description: .5 whatever the base rate",
+"No evidence → base rate used; worthless evidence → base rate forgotten"
+]
+},
+{
+"baslik": "Insensitivity to sample size: hospitals and urns",
+"metin": "People evaluate the probability of a sample result by its similarity to the corresponding population parameter, and this similarity does not depend on sample size. Participants assigned the same probability to an average height above 6 feet (about 183 cm) in samples of 1,000, 100 and 10 men. The result did not change even when the problem emphasized sample size: A town is served by two hospitals; about 45 babies are born each day in the larger one and about 15 in the smaller one. For a period of one year, each hospital records the days on which more than 60% of the babies born were boys. Which hospital recorded more such days? Of the undergraduates, 21 said the larger hospital, 21 the smaller hospital, and 53 “about the same.” Yet because a small sample is more likely to stray from 50%, such days are far more frequent in the smaller hospital. The same insensitivity appears in judgments of posterior probability: from an urn filled with balls, 2/3 of one color and 1/3 of another, one person draws 5 balls and finds 4 red and 1 white, while another draws 20 balls and finds 12 red and 8 white. With equal prior probabilities, the correct posterior odds are 8 to 1 for the 4:1 sample and 16 to 1 for the 12:8 sample; but most people believe the first sample is stronger evidence because its proportion of red is higher. Moreover, intuitive estimates of posterior odds are far less extreme than the correct values; this underestimation of the impact of evidence has been called conservatism.",
+"noktalar": [
+"The height example: the same probability for samples of 10, 100 and 1,000",
+"Hospitals: 21 larger, 21 smaller, 53 “the same”; the answer is the smaller one",
+"A large sample strays less from 50%",
+"The urn: the 4:1 sample gives 8 to 1, the 12:8 sample 16 to 1",
+"Conservatism: underestimating the impact of evidence"
+]
+},
+{
+"baslik": "Misconceptions of chance: the gambler's fallacy and the law of small numbers",
+"metin": "People expect a sequence generated by a random process to represent the essential characteristics of that process even when the sequence is short. In coin tossing, the sequence H-T-H-T-T-H is regarded as more likely than H-H-H-T-T-T, which does not appear random, and than H-H-H-H-T-H, which does not represent the fairness of the coin. In other words, the essential characteristics of the process are expected to be represented not only globally in the entire sequence but also locally in each of its parts. A locally representative sequence, however, deviates systematically from chance expectation: it contains too many alternations and too few runs. Another consequence of the belief in local representativeness is the well-known gambler's fallacy: after observing a long run of red on the roulette wheel, most people believe that black is now due. Chance is viewed as a self-correcting process in which a deviation in one direction induces a deviation in the opposite direction to restore the equilibrium; in fact, deviations are not “corrected” as a chance process unfolds, they are merely diluted. These misconceptions are not limited to naive subjects: a study of the statistical intuitions of experienced research psychologists revealed a lingering belief in what may be called the “law of small numbers,” according to which even small samples are highly representative of the populations from which they are drawn. The researchers put too much faith in the results of small samples, grossly overestimated their replicability, chose samples of inadequate size, and overinterpreted findings.",
+"noktalar": [
+"H-T-H-T-T-H is thought “more likely” than H-H-H-T-T-T",
+"Local representativeness: too many alternations, too few runs",
+"The gambler's fallacy: after a run of red, “black is due”",
+"Deviations are not corrected, only diluted",
+"The law of small numbers: even expert researchers overtrust small samples"
+]
+},
+{
+"baslik": "Insensitivity to predictability: company profits and student teachers",
+"metin": "Numerical predictions, such as the future value of a stock, the demand for a commodity or the outcome of a game, are often made by representativeness. If a company's description is very favorable, a very high profit will appear most representative; if it is mediocre, a mediocre performance will. But the degree to which the description is favorable is unaffected by its reliability or by the degree to which it permits accurate prediction. According to normative statistical theory, predictability should control how extreme the predictions are and their range: if predictability is nil, the same prediction, such as the average profit, should be made in all cases; if predictability is perfect, the predictions will match the actual values. The general rule: the higher the predictability, the wider the range of predicted values should be. In one study, participants were given paragraphs describing the performance of student teachers during a single practice lesson. One group evaluated the quality of the lesson as a percentile score; the other predicted, also as a percentile, each student teacher's standing five years later. The judgments under the two conditions were identical: the prediction of success five years later was as extreme as the evaluation, although the people making it were aware of the limited value of relying on a single lesson.",
+"noktalar": [
+"A favorable description → a high profit forecast, regardless of reliability",
+"With zero predictability, the average should be predicted for everyone",
+"The range of predictions should widen as predictability increases",
+"Student teachers: the five-year prediction = the evaluation of a single lesson"
+]
+},
+{
+"baslik": "The illusion of validity and redundant inputs",
+"metin": "People predict by selecting the outcome that is most representative of the input, and their confidence in the prediction depends primarily on the quality of the match between the selected outcome and the input, with little regard for the factors that limit predictive accuracy. If a personality description matches the stereotype of a librarian, people will be highly confident that the person is a librarian, even if the description is scanty, unreliable or outdated. The unwarranted confidence produced by a good fit between the predicted outcome and the input is called the illusion of validity. The illusion persists even when the judge is aware of the factors that limit accuracy: psychologists who conduct selection interviews often have considerable confidence in their predictions, even when they know of the vast literature showing that interviews are highly fallible; the continued reliance on the clinical interview, despite repeated demonstrations of its inadequacy, attests to the strength of this effect. The internal consistency of the inputs also determines confidence: we can predict the final grade point average of a student whose first-year record consists entirely of B's with more confidence than that of a student with many A's and C's. Highly consistent patterns are most often observed when the inputs are redundant or correlated. Yet an elementary result of statistics is that, given inputs of stated validity, a prediction based on several such inputs can achieve higher accuracy when they are independent of each other than when they are correlated. Thus redundancy among inputs increases confidence while decreasing accuracy.",
+"noktalar": [
+"Confidence comes from the fit between input and outcome",
+"Even a scanty or outdated description can produce great confidence",
+"Selection interviews: even psychologists who know the literature are confident",
+"An all-B record is predicted “with more confidence” than a mixed A–C record",
+"Redundant (correlated) inputs raise confidence and lower accuracy"
+]
+},
+{
+"baslik": "Misconceptions of regression and the flight instructors",
+"metin": "A group of children takes two equivalent versions of an aptitude test. If ten children are selected from among those who did best on one version, their performance on the second version will usually be somewhat disappointing; the ten who did worst will, on average, do somewhat better on the second version. More generally, for two variables X and Y with the same distribution, if one selects individuals whose average X score deviates from the mean of X by k units, their average Y score will usually deviate from the mean of Y by less than k units. This is regression toward the mean, first documented by Galton more than 100 years ago. There are countless examples in life, such as the heights of fathers and sons, the intelligence of husbands and wives, or performance on successive examinations; yet people do not develop correct intuitions about it. First, they do not expect regression in many contexts where it is bound to occur; second, when they recognize it, they often invent spurious causal explanations. According to the authors, this is because regression is inconsistent with the belief that the predicted outcome should be maximally representative of the input, and hence as extreme as the input. In a discussion of flight training, experienced instructors noted that praise for an exceptionally smooth landing is typically followed by a poorer landing, while harsh criticism after a rough landing is usually followed by an improvement, and they concluded that verbal rewards are detrimental to learning while verbal punishments are beneficial. This conclusion is unwarranted: even if the instructor does nothing, poor performance is usually followed by improvement and outstanding performance by deterioration. Because rewards are typically given when performance is good and punishments when it is poor, by regression alone behavior is most likely to improve after punishment and to deteriorate after reward. According to the authors, the human condition is such that, by chance alone, one is most often rewarded for punishing others and most often punished for rewarding them.",
+"noktalar": [
+"The best drop slightly on the second test; the worst rise slightly",
+"A deviation of k units in X → less than k units in Y (Galton)",
+"People don't expect regression, or they invent spurious causes",
+"The flight instructors: they thought praise harmful and reprimands helpful",
+"Because of regression, the effect of punishment is exaggerated and that of reward underestimated"
+]
+},
+{
+"baslik": "Availability: what is easily recalled seems frequent",
+"metin": "People sometimes assess the frequency of a class or the probability of an event by the ease with which instances come to mind: the risk of heart attack among middle-aged people by recalling such cases among their acquaintances, or the probability that a venture will fail by imagining the difficulties it could encounter. Availability is a useful clue, because instances of large classes are usually recalled better and faster; but it is also affected by factors other than frequency and probability. Biases due to the retrievability of instances: participants heard a list of well-known people of both sexes and judged whether the list contained more names of men or of women; in each list, they erroneously judged that the sex with the more famous personalities was the more numerous. Besides familiarity, salience also matters: seeing a house burning has a greater impact than reading about a fire in the local paper. Recent occurrences are also more available: seeing a car overturned by the side of the road temporarily raises the subjective probability of traffic accidents. Biases due to the effectiveness of a search set: if a word of three letters or more is sampled at random from an English text, is it more likely that the word starts with r or that r is the third letter? People try to recall words that begin with r (road) and words that have r in the third position (car); because it is much easier to search for words by their first letter, they judge words beginning with a given consonant to be more numerous, even for consonants such as r and k that are actually more frequent in the third position. Different tasks elicit different search sets: it is easier to think of contexts in which an abstract word such as love appears (love stories) than contexts for a concrete word such as door; so although their objective frequencies were equal, abstract words were judged to appear much more frequently and in a much wider variety of contexts.",
+"noktalar": [
+"Availability: judging frequency by the ease with which instances come to mind",
+"The list of famous names: the sex with more celebrities seemed more numerous",
+"Salience and recency: the burning house, the overturned car",
+"The letter r: searching by first letter is easier, though third position is more frequent",
+"Abstract words were judged more frequent than concrete ones"
+]
+},
+{
+"baslik": "Imaginability and illusory correlation",
+"metin": "Sometimes the instances of the class whose frequency we must assess are not stored in memory but can be generated according to a rule; we then generate a few instances and judge frequency by the ease with which they can be constructed. How many different committees of k members (2 ≤ k ≤ 8) can be formed from a group of 10 people? The correct answer is given by the binomial coefficient, which reaches its maximum of 252 for k = 5; the number of committees of k members equals the number of committees of (10 − k) members, because each committee defines a unique group of nonmembers. For those who try to answer by mentally constructing committees, small committees are more available: it is easy to form five disjoint committees of 2, but impossible to form even two disjoint committees of 8. Indeed, naive subjects estimated the number of committees as a decreasing function of committee size: the median estimate was 70 for committees of 2 and 20 for committees of 8, whereas the correct answer is 45 in both cases. Imaginability also plays a role in real life: the risk of an adventurous expedition is evaluated by imagining contingencies the expedition is not equipped to cope with; if many difficulties are vividly portrayed, the expedition can be made to appear exceedingly dangerous, and if possible dangers are hard to conceive of or simply do not come to mind, the risk may be grossly underestimated. Illusory correlation: Chapman and Chapman presented naive judges with information about several hypothetical mental patients, consisting of a clinical diagnosis and a drawing of a person made by each patient. The judges markedly overestimated the frequency of co-occurrence of natural associates, such as suspiciousness (paranoia) and peculiar eyes, and “rediscovered” much of the common but unfounded clinical lore about the draw-a-person test. The effect was extremely resistant to contradictory data: it persisted even when the correlation between symptom and diagnosis was actually negative, and it prevented the judges from detecting relationships that were in fact present. Availability provides a natural account: the frequency with which two events co-occur is judged by the strength of the associative bond between them; suspiciousness is more readily associated with the eyes than with any other part of the body.",
+"noktalar": [
+"Committees: the correct count is 252 at k = 5, and 45 for both 2 and 8 members",
+"Estimates: 70 for committees of 2, 20 for committees of 8 (small ones are easy to construct)",
+"An expedition's risk is judged by the dangers one can imagine",
+"Chapman and Chapman: the link between suspiciousness and peculiar eyes was exaggerated",
+"The illusory correlation persisted despite a negative relationship"
+]
+},
+{
+"baslik": "Anchoring and insufficient adjustment; evaluating compound events",
+"metin": "In many situations people make estimates by starting from an initial value and adjusting it; the starting point may be suggested by the formulation of the problem or may be the result of a partial computation. In either case, adjustments are typically insufficient, and different starting points yield different estimates biased toward those values: this is called anchoring. Participants were asked, for example, to estimate the percentage of African countries in the UN; first, a number between 0 and 100 was determined by spinning a wheel of fortune in their presence. They first indicated whether that number was higher or lower than the true value, then estimated the value by moving upward or downward from it. The median estimate was 25 for the group that received 10 and 45 for the group that received 65; payoffs for accuracy did not reduce the anchoring effect. An anchor can also come from an incomplete computation: two groups of high school students estimated, within 5 seconds, a product written on the blackboard. The median estimate for 8×7×6×5×4×3×2×1 was 2,250, and for 1×2×3×4×5×6×7×8 it was 512; the correct answer is 40,320. In Bar-Hillel's study, subjects bet on a simple event (drawing a red marble from a bag with 50% red marbles, probability .50), a conjunctive event (drawing a red marble seven times in succession, with replacement, from a bag with 90% red marbles, .48) and a disjunctive event (drawing a red marble at least once in seven tries, with replacement, from a bag with 10% red marbles, .52). Most preferred the conjunctive event to the simple event and the simple event to the disjunctive event; that is, in both comparisons they bet on the less likely event. Because the probability of the elementary event provides a natural anchor and adjustment is insufficient, the probability of conjunctive (and) events is overestimated and that of disjunctive (or) events underestimated. This is critical in planning: an undertaking such as developing a new product has a conjunctive character, requiring a series of events all to occur; even if each step is very likely, the overall probability of success can be low, and this leads to unwarranted optimism about the plan. Disjunctive structures arise in risk assessment: a complex system such as a nuclear reactor or a human body will malfunction if any of its essential components fails; so the probability of failure in complex systems is underestimated. The chain-like structure of conjunctions leads to overestimation; the funnel-like structure of disjunctions leads to underestimation.",
+"noktalar": [
+"Wheel at 10 → estimate 25; wheel at 65 → estimate 45; payoffs had no effect",
+"8×7×…×1 → 2,250; 1×2×…×8 → 512; the answer is 40,320",
+"Conjunctive (.48), simple (.50) and disjunctive (.52) events: most bet on the less likely one",
+"Conjunctive events are overestimated, disjunctive events underestimated",
+"Excessive optimism in planning; underestimated failure risk in complex systems"
+]
+},
+{
+"baslik": "Anchoring and calibration in subjective probability distributions",
+"metin": "In decision analysis, experts are asked to express their beliefs about a quantity, such as the value of the Dow Jones average on a particular day, as a probability distribution. The person is asked to select values that correspond to specified percentiles of his subjective distribution: X90 is the value for which he would just be willing to accept 9 to 1 odds that the Dow Jones will not exceed it. By collecting such distributions for many quantities, the judge's calibration can be tested: a judge is properly (externally) calibrated if exactly X% of the true values fall below his stated X values; the true values should fall between X01 and X99 in 98% of the problems. Many investigators have found large and systematic departures: in most studies the true values fell below X01 or above X99 in about 30% of the problems. Subjects state overly narrow confidence intervals that reflect more certainty than their knowledge justifies; this bias is common to naive and sophisticated subjects, and it is not eliminated by introducing proper scoring rules that reward correct calibration. It can be attributed in part to anchoring: the natural way to select X90 is to start from one's best estimate and adjust upward; if the adjustment is insufficient, X90 will not be extreme enough, and the same happens downward for X10, so the interval comes out too narrow. Two formally equivalent procedures were compared: (i) selecting values that correspond to specified percentiles, and (ii) assessing the probability that the true value exceeds specified values. In the second, the anchor may be the value in the question or a 50% probability, so less extreme probabilities are expected. For 24 quantities, such as the air distance from New Delhi to Peking, one group gave X10 or X90; a second group was given the first group's median judgments and asked for the probability that each exceeded the true value. Without bias, the odds should have been 9:1; the median was 3:1. The first group was too extreme: events to which they had assigned a probability of .10 actually occurred in 24% of the cases. The second group was too conservative: events to which they assigned an average probability of .34 actually occurred in 26% of the cases. The degree of calibration depends on the procedure of elicitation.",
+"noktalar": [
+"X90: the value one would bet 9 to 1 will not be exceeded",
+"With proper calibration, values should fall between X01 and X99 98% of the time",
+"In reality ~30% fall outside: overly narrow intervals",
+"Cause: insufficient adjustment from the best estimate (anchoring)",
+"The 24-quantity experiment: expected 9:1, found 3:1; outcomes of 24% and 26%"
+]
+},
+{
+"baslik": "Discussion: the source of the biases, subjective probability, and summary",
+"metin": "The biases in the article cannot be attributed to motivational effects such as wishful thinking or the distortion of judgments by payoffs and penalties; several of the severe errors occurred even though subjects were encouraged to be accurate and rewarded for correct answers. Reliance on heuristics and the resulting biases are not restricted to laymen: experienced researchers are also prone to the same errors when they think intuitively. People with training in statistics also showed the tendency to predict the outcome that best represents the data, with insufficient regard for prior probability; although the statistically sophisticated avoid elementary errors such as the gambler's fallacy, they fall into similar errors in more intricate and less transparent problems. What is truly surprising is that people do not learn fundamental statistical rules, such as regression toward the mean or the effect of sample size on sampling variability, from a lifetime of experience. The reason is that the relevant instances are not coded appropriately: nobody discovers that the average word length in successive lines of a text varies more than in successive pages, because we simply do not attend to it. The same lack of coding explains why people do not detect the biases in their judgments of probability: one could learn one's calibration by counting how many of the events to which one assigned the same probability actually occurred; but it is not natural to group events by their judged probability, so we fail to discover, for example, that only 50% of the predictions to which we assigned a probability of .9 or higher actually came true. Modern decision theory regards subjective probability as the quantified opinion of an idealized person: the subjective probability of an event is defined by the set of bets about this event that the person is willing to accept. If the person's choices among bets satisfy the axioms of the theory, a coherent probability measure can be derived for that person; different individuals may hold different probabilities for the same event. The contribution of this approach is a rigorous interpretation of subjective probability that applies to unique events and is embedded in a general theory of rational decision. But although subjective probabilities can sometimes be inferred from preferences among bets, they are normally not formed in this way: a person bets on team A because he believes it is more likely to win; he does not infer this belief from his betting preferences. In reality, subjective probabilities determine preferences among bets and are not derived from them. Many people believe that coherence is the only valid criterion for judged probabilities; but it is not sufficient. A person whose judgments reflect the gambler's fallacy, raising the probability of heads as the number of consecutive tails grows, may be internally consistent; yet his judgments are incompatible with the generally held belief that a coin has no memory. To be considered adequate or rational, judgments must be compatible with the entire web of beliefs held by the individual: with his knowledge of the subject matter, with the laws of probability, and with his own judgmental heuristics and biases. There can be no simple formal procedure for this, but the rational judge will strive for such compatibility. In summary, the article described three heuristics: representativeness, used when people are asked to judge the probability that an object or event belongs to a class or process; the availability of instances or scenarios, used when people are asked to assess the frequency of a class or the plausibility of a particular development; and adjustment from an anchor, used in numerical prediction when a relevant value is available. These heuristics are highly economical and usually effective, but they lead to systematic and predictable errors.",
+"noktalar": [
+"The biases are not motivational; rewards did not prevent the errors",
+"Experts fall into the same errors when they think intuitively",
+"Statistical rules are not learned from experience: instances are not coded properly",
+"Subjective probability: defined by the bets an idealized person accepts",
+"In reality, belief determines the bet; it is not inferred from it",
+"Coherence is not enough: the gambler's fallacy can be coherent too"
+]
+}
+],
+"puf": [
+"When you say of a person or company, “That fits the profile exactly,” stop and ask for the base rate: how many of this class are there in the world?",
+"When you hear a detailed description that actually carries no information, don't throw away the prior probability; worthless evidence should not make you behave differently than no evidence.",
+"Don't put too much faith in small-sample results (a few customers, a few trading days, a few fund returns); small samples produce extreme results far more often.",
+"After a run of losses or wins, don't say “My turn is coming”; deviations are not corrected, only diluted.",
+"Adjust how extreme a prediction is according to how much predictive power your information carries; with weak information, predict close to the average.",
+"Be careful if a consistent picture from indicators that repeat one another makes you very confident: independent but scattered indicators are usually more accurate.",
+"If you praise an employee after an exceptional performance and then see a decline, don't jump to the conclusion that the praise did harm; most likely it is regression to the mean.",
+"Assess the probability of a risk from the data, not from the last striking news story you saw; availability distorts frequency.",
+"In plans that require many steps all to succeed, compute the overall probability of success by multiplying the steps' probabilities; intuition overestimates it.",
+"For systems that will collapse if any one of many components fails, compute the total failure risk; intuition underestimates it.",
+"When giving a confidence interval, consciously widen the first range that comes to mind; people's 98% intervals miss the true value about 30% of the time.",
+"In a negotiation, know that the other side's opening number anchors you; write down your own independent estimate before you hear it.",
+"Measure your own calibration: write down the predictions you are “90% sure” of and count how many come true.",
+"Don't rely on a judgment merely being internally consistent; check whether it fits the laws of probability and everything else you know."
+],
+"senaryolar": [
+{
+"durum": "An investment analyst describes the founder of a newly listed company as “the perfect profile of a successful tech entrepreneur” and says the company will very probably be highly successful. It is known that the great majority of new companies in this sector close within five years.",
+"soru": "What is the fundamental error in the analyst's reasoning?",
+"secenekler": [
+"Relying on similarity and ignoring the base rate",
+"Giving too little weight to the founder's résumé",
+"Overestimating the sector's growth rate",
+"Not looking at the company's financial statements at all"
+],
+"aciklama": "Representativeness: judging probability by similarity to a stereotype and neglecting the base rate of failure in the sector. In the engineer–lawyer experiment, too, the base rate was forgotten once a description was given."
+},
+{
+"durum": "A fund manager tests a new strategy for 8 trading days; it makes money on 7 of them. He says, “The strategy is proven; let's allocate a lot of capital to it.”",
+"soru": "According to the article, what is wrong with this approach?",
+"secenekler": [
+"Giving too much weight to base rates",
+"Overconfidence in small-sample results",
+"Needless conservatism about gains",
+"Excessive pessimism caused by anchoring"
+],
+"aciklama": "The law of small numbers: believing that small samples represent the population well and overestimating the replicability of results. Even experienced researchers fell into this error."
+},
+{
+"durum": "At a roulette table, red has come up 8 times in a row. The person next to you says, “Black is certain to come now; I'm putting all my money on black.”",
+"soru": "Which fallacy is this, and why is it wrong?",
+"secenekler": [
+"Anchoring; the first color determines later results",
+"Availability; reds are easier to remember",
+"The gambler's fallacy; deviations are not corrected, only diluted",
+"The regression fallacy; the probability of red increases"
+],
+"aciklama": "The gambler's fallacy treats chance as a self-correcting process. In fact each spin is independent; deviations are not compensated, only diluted in the long run."
+},
+{
+"durum": "A sales manager rewards the top-selling representative at the end of the month with a big ceremony; the next month, the representative's sales fall. The manager says, “The award made him complacent; from now on I'll only criticize.”",
+"soru": "According to the article, what best explains the manager's result?",
+"secenekler": [
+"The award really did damage his performance",
+"Regression to the mean; an extreme month is followed by a weaker one",
+"The representative deliberately slacked off after the award",
+"Criticism is more effective than praise in every case"
+],
+"aciklama": "It is the flight instructors' example exactly: outstanding performance is usually followed by worse performance even if nobody does anything. Regression makes us exaggerate the effect of punishment and underestimate that of reward."
+},
+{
+"durum": "A software team estimates that each of 10 independent modules has a 90% chance of being finished on time and reports the probability that the project will be finished on time as “about 85–90%.”",
+"soru": "According to the article, what is the error in this estimate?",
+"secenekler": [
+"A conjunctive event has been overestimated; the true probability is low",
+"A disjunctive event has been underestimated; the true probability is higher",
+"The estimate is correct, because each module is very likely individually",
+"The base rate has been overused; the probability should be 100%"
+],
+"aciklama": "The project's success is a conjunctive event: 0.9¹⁰ ≈ 0.35. The probability of the elementary event (0.9) becomes an anchor and adjustment is insufficient, which produces unwarranted optimism about the plan."
+},
+{
+"durum": "A risk manager sees that each of 20 critical components in a data center has an annual failure probability of only 3% and says, “The system will almost never go down.” The failure of any one component stops the system.",
+"soru": "According to the article, what is the manager's likely error?",
+"secenekler": [
+"Underestimating the probability of success in a conjunctive structure",
+"Overestimating the components' failure probabilities",
+"Exaggerating failures because of availability",
+"Underestimating the total failure risk in a disjunctive structure"
+],
+"aciklama": "A system that collapses when any component fails has a disjunctive (funnel-like) structure; the total probability of failure is about 46%. Intuition anchored on the elementary probability underestimates it."
+},
+{
+"durum": "At an investment committee meeting, the chair asks, “Where will the BIST 100 index be at year-end? First tell me: above or below 15,000?” and then asks everyone for an estimate.",
+"soru": "According to the article, what is the likely effect of this way of asking on the estimates?",
+"secenekler": [
+"No effect; experts ignore the number",
+"The estimates deliberately move away from 15,000",
+"Only inexperienced members are affected, not the experts",
+"The estimates are pulled toward 15,000"
+],
+"aciklama": "As in the wheel-of-fortune experiment, a number first presented with “above or below?” becomes an anchor and adjustments remain insufficient. According to the article, experts are affected too when they think intuitively."
+},
+{
+"durum": "An analyst is asked for a 98% confidence interval for next year's oil price. He first states his best estimate ($80) and then says “$65–95.”",
+"soru": "According to the article, what is to be expected of this interval?",
+"secenekler": [
+"It is probably too wide, the result of excessive caution",
+"It is definitely well calibrated",
+"It is probably too narrow; the adjustment is insufficient",
+"It affects only the level of the estimate, not its direction"
+],
+"aciklama": "The best estimate becomes an anchor and adjustment toward the extremes is insufficient; in research, true values fell outside 98% intervals about 30% of the time."
+}
+],
+"sorular": [
+{
+"soru": "According to the article, which are the three heuristic principles used in judging probability?",
+"secenekler": [
+"Loss aversion, framing and the endowment effect",
+"The peak-end rule, duration neglect and the focusing illusion",
+"Conservatism, optimism, overconfidence and stubbornness",
+"Representativeness, availability, adjustment from an anchor"
+],
+"aciklama": "The article describes three heuristics: representativeness, the availability of instances, and adjustment from an anchor."
+},
+{
+"soru": "In the clarity–distance analogy, what happens when visibility is good?",
+"secenekler": [
+"Distances are overestimated",
+"Distances are always estimated exactly",
+"Objects look small and far away",
+"Distances are underestimated"
+],
+"aciklama": "Because objects are seen sharply, they are thought to be closer; in fog, distances are overestimated."
+},
+{
+"soru": "In the Steve example, how do people rank the occupations?",
+"secenekler": [
+"By each occupation's actual frequency in the population",
+"By the occupations' average income",
+"By similarity to the stereotype",
+"By Steve's age, education and family"
+],
+"aciklama": "The ranking by probability and the ranking by similarity were identical; the base rate (the large number of farmers) was not taken into account."
+},
+{
+"soru": "In the engineer–lawyer experiment, what should the ratio of the odds between the two conditions have been according to Bayes' rule?",
+"secenekler": [
+"5.44",
+"2.33",
+"1.00",
+"about 0.49"
+],
+"aciklama": "(.7/.3)² = 5.44. The participants, however, gave essentially the same judgments in both conditions."
+},
+{
+"soru": "When given the uninformative description of Dick, what probability did participants assign to his being an engineer?",
+"secenekler": [
+".7 or .3, according to the base rate",
+".5 in both conditions",
+".9 in both conditions",
+".1 in both conditions"
+],
+"aciklama": "When worthless evidence was given, the base rate was ignored and .5 was given; when no description was given, .7 and .3 had been used correctly."
+},
+{
+"soru": "What is the correct answer to the hospital problem?",
+"secenekler": [
+"The larger hospital records more such days",
+"The two hospitals record about the same number of days",
+"The smaller hospital records more such days",
+"It cannot be known in advance which will record more"
+],
+"aciklama": "A small sample strays from 50% more easily; most of the students (53), however, said “about the same.”"
+},
+{
+"soru": "In the urn problem, what are the correct posterior odds for the person who drew 12 red and 8 white (with equal prior probabilities)?",
+"secenekler": [
+"8 to 1",
+"16 to 1",
+"3 to 2",
+"4 to 1 (the same as the proportion)"
+],
+"aciklama": "8 to 1 for the 4:1 sample, 16 to 1 for the 12:8 sample. People think the first sample is stronger because its proportion is higher."
+},
+{
+"soru": "What does “conservatism” refer to in the article?",
+"secenekler": [
+"A tendency toward risk aversion",
+"Underestimating the impact of evidence",
+"A desire to preserve the status quo",
+"Political views secretly influencing probability judgments"
+],
+"aciklama": "Intuitive estimates of posterior odds are far less extreme than the correct values; the impact of the evidence is underestimated."
+},
+{
+"soru": "Which coin-toss sequence seems most likely to people?",
+"secenekler": [
+"H-T-H-T-T-H",
+"H-H-H-T-T-T",
+"H-H-H-H-T-H",
+"All three seem equally likely"
+],
+"aciklama": "H-T-H-T-T-H both looks random and reflects fairness; people expect local representativeness. In reality all three are equally likely."
+},
+{
+"soru": "To which error did the belief in the “law of small numbers” lead researchers?",
+"secenekler": [
+"Inadequate samples and overinterpretation",
+"Choosing samples that were larger than necessary",
+"Not publishing significant results",
+"Relying too heavily on base rates"
+],
+"aciklama": "They put too much faith in small-sample results, overestimated replicability, chose samples of inadequate size and overinterpreted findings."
+},
+{
+"soru": "According to normative theory, what should be predicted when predictability is nil?",
+"secenekler": [
+"The more favorable the description, the higher the value",
+"A random value",
+"The same value in every case, for example the average",
+"The most extreme value"
+],
+"aciklama": "If the descriptions carry no information, the same value (the average profit) should be predicted for every company."
+},
+{
+"soru": "What was found in the student-teacher study?",
+"secenekler": [
+"The five-year predictions were much more moderate than the evaluations",
+"The participants refused to make predictions",
+"The five-year predictions were identical to the lesson evaluations",
+"The predictions were scattered at random"
+],
+"aciklama": "The prediction of a remote criterion (success five years later) was as extreme as the evaluation of a single lesson."
+},
+{
+"soru": "What is the main factor feeding the illusion of validity?",
+"secenekler": [
+"The reliability of the information",
+"The fit between the outcome and the input",
+"The size of the sample",
+"The predictor's years of professional experience"
+],
+"aciklama": "Confidence comes from the fit between the outcome and the input rather than from the factors that limit accuracy."
+},
+{
+"soru": "According to the article, how do redundant (correlated) inputs affect prediction?",
+"secenekler": [
+"They increase both confidence and accuracy",
+"They decrease confidence and increase accuracy",
+"They increase confidence and decrease accuracy",
+"They affect neither confidence nor accuracy in any way"
+],
+"aciklama": "Consistent patterns increase confidence; but a prediction based on independent inputs is more accurate than one based on correlated inputs."
+},
+{
+"soru": "What mistaken conclusion did the flight instructors reach?",
+"secenekler": [
+"Verbal reward is harmful and verbal punishment beneficial",
+"Praise is good for learning and reprimand harmful",
+"Neither reward nor punishment affects performance",
+"Landing quality depends entirely on the weather"
+],
+"aciklama": "Because praise after a good landing was usually followed by a worse one, and a reprimand after a bad landing by a better one; but this is regression."
+},
+{
+"soru": "In the experiment with the list of famous names, which sex did participants judge to be more numerous?",
+"secenekler": [
+"The sex that actually had more names on the list",
+"The sex that had more famous people",
+"Always men",
+"The sex listed at the top of the list"
+],
+"aciklama": "In each list, the sex with more famous personalities was wrongly judged more numerous: a bias of retrievability."
+},
+{
+"soru": "Why do people err in the letter r problem?",
+"secenekler": [
+"Because they do not know the letter r at all",
+"Because they do not know the total number of words in English",
+"Because they do not take short words into account",
+"Because searching by first letter is easier"
+],
+"aciklama": "The effectiveness of the search set: words beginning with the letter come to mind easily; r and k are actually more frequent in the third position."
+},
+{
+"soru": "In the committee problem, what is the correct number of committees of 2 and of 8 members?",
+"secenekler": [
+"45 and 45",
+"70 and 20",
+"252 and 252",
+"10 and 8"
+],
+"aciklama": "Both are 45; the estimates were 70 and 20. The maximum is 252, at k = 5."
+},
+{
+"soru": "Which statement about Chapman and Chapman's finding of illusory correlation is true?",
+"secenekler": [
+"It vanished immediately with contradictory data",
+"It appeared only among experienced clinicians",
+"It made real relationships easier to detect",
+"It persisted even when the real relationship was negative"
+],
+"aciklama": "The effect was extremely resistant to contradictory data; it persisted despite a negative relationship and prevented detection of relationships that did exist."
+},
+{
+"soru": "In the wheel-of-fortune experiment, what was the median estimate of the percentage of African countries in the UN when the wheel showed 65?",
+"secenekler": [
+"45",
+"25",
+"65",
+"10 (the wheel's value)"
+],
+"aciklama": "25 for those who got 10, 45 for those who got 65; payoffs for accuracy did not reduce the effect."
+},
+{
+"soru": "What was the median estimate for the product 8×7×6×5×4×3×2×1?",
+"secenekler": [
+"512",
+"40,320",
+"8,000",
+"2,250"
+],
+"aciklama": "2,250 for the descending sequence, 512 for the ascending one; the correct answer is 40,320. The result of the first steps becomes an anchor and adjustment is insufficient."
+},
+{
+"soru": "In Bar-Hillel's study, what was the probability of the conjunctive event (red seven times in a row, from a bag with 90% red)?",
+"secenekler": [
+".50",
+".48",
+".52",
+".90 (a single draw)"
+],
+"aciklama": ".48; even so, most subjects preferred it to the simple event at .50."
+},
+{
+"soru": "According to the article, in what proportion of problems did true values fall outside the X01–X99 range in calibration studies?",
+"secenekler": [
+"About 2%",
+"About 50%",
+"About 30%",
+"About 10%"
+],
+"aciklama": "It should be 2% with proper calibration, but it was about 30%: overly narrow confidence intervals."
+},
+{
+"soru": "According to the article, why do people fail to learn basic statistical rules from experience?",
+"secenekler": [
+"Because the instances are not coded appropriately",
+"Because the rules are too complex",
+"Because they do not encounter enough instances in life",
+"Because they are not taught at school"
+],
+"aciklama": "For example, because we do not attend to the average word length of lines and pages, we fail to notice the relationship between sample size and variability."
+},
+{
+"soru": "According to the article, why is internal consistency not a sufficient criterion of rationality?",
+"secenekler": [
+"Because consistent judgments are always wrong under all conditions",
+"Because consistency cannot be measured",
+"Because only experts can be consistent",
+"Because judgments can contradict one's other beliefs"
+],
+"aciklama": "Probabilities reflecting the gambler's fallacy can be internally consistent but contradict the belief that “a coin has no memory.”"
+}
+],
+"kartlar": [
+{
+"on": "Heuristic",
+"arka": "A shortcut that reduces complex estimates of probability and value to simple operations; useful, but it produces systematic errors."
+},
+{
+"on": "The clarity–distance analogy",
+"arka": "What looks sharp seems close: distances are underestimated in good visibility and overestimated in fog."
+},
+{
+"on": "Representativeness",
+"arka": "Judging the probability that A belongs to B by how much A resembles B."
+},
+{
+"on": "The Steve example",
+"arka": "Shy, orderly, detail-loving Steve is thought to be a librarian; the far greater number of farmers is forgotten."
+},
+{
+"on": "Insensitivity to prior probability (base rate)",
+"arka": "Almost identical judgments in the 70/30 and 30/70 engineer–lawyer conditions."
+},
+{
+"on": "The Dick example",
+"arka": "An uninformative description → .5 whatever the ratio. Worthless evidence wiped out the base rate."
+},
+{
+"on": "Insensitivity to sample size",
+"arka": "The same probability for samples of 10, 100 and 1,000; small samples deviate more."
+},
+{
+"on": "The hospital problem",
+"arka": "Days with more than 60% boys are more frequent in the small hospital (15 births); most said “the same.”"
+},
+{
+"on": "The urn problem",
+"arka": "4 red 1 white → 8 to 1; 12 red 8 white → 16 to 1. Size matters, not the proportion."
+},
+{
+"on": "Conservatism",
+"arka": "Underestimating the impact of evidence and making posterior probabilities insufficiently extreme."
+},
+{
+"on": "Local representativeness",
+"arka": "The expectation that even a short sequence reflects the process: too many alternations, too few runs."
+},
+{
+"on": "Gambler's fallacy",
+"arka": "Thinking “black is due” after a run of red; deviations are not corrected, only diluted."
+},
+{
+"on": "The law of small numbers",
+"arka": "The belief that small samples represent the population well; found even among researchers."
+},
+{
+"on": "Insensitivity to predictability",
+"arka": "Failing to scale how extreme a prediction is to the reliability of the information; the student-teacher study."
+},
+{
+"on": "Illusion of validity",
+"arka": "Unwarranted confidence produced by a good fit between input and outcome; selection interviews."
+},
+{
+"on": "Redundant inputs",
+"arka": "Indicators that repeat one another raise confidence and lower accuracy (the all-B record)."
+},
+{
+"on": "Regression to the mean",
+"arka": "An extreme measurement is usually followed by one closer to the mean (Galton)."
+},
+{
+"on": "The flight instructors",
+"arka": "A decline after praise and improvement after reprimand → they thought “punishment works”; in fact, regression."
+},
+{
+"on": "Availability",
+"arka": "Judging frequency or probability by the ease with which instances come to mind."
+},
+{
+"on": "Bias of retrievability",
+"arka": "The sex with more celebrities seemed more numerous on the list; the burning house and overturned car effects."
+},
+{
+"on": "Effectiveness of a search set",
+"arka": "Words beginning with r seem more frequent than words with r third; abstract words seem more frequent than concrete ones."
+},
+{
+"on": "Imaginability",
+"arka": "Committees: 70 were estimated for size 2 and 20 for size 8; both are 45."
+},
+{
+"on": "Illusory correlation",
+"arka": "Chapman and Chapman: the co-occurrence of suspiciousness and peculiar eyes in drawings was overestimated."
+},
+{
+"on": "Anchoring",
+"arka": "Insufficient adjustment from a starting value: wheel at 10 → 25, wheel at 65 → 45."
+},
+{
+"on": "The multiplication experiment",
+"arka": "8×7×…×1 → 2,250; 1×2×…×8 → 512; the true value is 40,320."
+},
+{
+"on": "Conjunctive and disjunctive events",
+"arka": "Conjunctive (and) events are overestimated, disjunctive (or) events underestimated. Chain → overestimation, funnel → underestimation."
+},
+{
+"on": "Bar-Hillel's probabilities",
+"arka": "Simple .50; conjunctive (red 7 times, 90%) .48; disjunctive (at least one in 7 tries, 10%) .52."
+},
+{
+"on": "Calibration",
+"arka": "X% of true values should fall below the X percentile; 98% should fall between X01 and X99, but in reality ~70% do."
+},
+{
+"on": "The 24-quantity experiment",
+"arka": "3:1 instead of the expected 9:1; the first group too extreme (24%), the second too conservative (.34 → 26%)."
+},
+{
+"on": "Coherence is not enough",
+"arka": "Judgments must also fit the laws of probability, knowledge of the subject and our own biases."
+}
+],
+"gorsel_sorular": []
+}
