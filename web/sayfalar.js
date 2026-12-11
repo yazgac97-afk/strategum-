@@ -641,4 +641,5 @@ async function baslat() {
   yonlendir();
   surumIzle();
 }
-baslat();
+// tüm betikler (kavram.js dahil) yüklendikten sonra başla: geçersiz kılınan işlevler ilk çizimden önce hazır olur
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", baslat); else baslat();

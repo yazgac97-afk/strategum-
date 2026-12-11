@@ -30,7 +30,7 @@ if sys.stdout is None or sys.stderr is None or os.path.basename(sys.executable).
 import icerik  # noqa: E402
 
 _kilit = threading.Lock()
-SURUM = "6.1"
+SURUM = "6.2"
 _icerik_json = None
 _icerik_damga = None
 

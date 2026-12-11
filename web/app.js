@@ -14,6 +14,7 @@ const bugun = () => new Date().toLocaleDateString("sv-SE");
 const gunEkle = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return d.toLocaleDateString("sv-SE"); };
 const karistir = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const HARF = ["A", "B", "C", "D", "E"];
+const HATA_SEBEPLERI = [["kural", "Kuralı unuttum"], ["karistirdim", "İki kavramı karıştırdım"], ["okuma", "Soruyu yanlış okudum"], ["emin", "Emin değildim"]];
 
 const SEVIYELER = [
   [0, "Acemi"], [300, "Gözlemci"], [1000, "Okuyucu"], [2500, "Çözümleyici"], [5000, "Usta"], [10000, "Büyükusta"], [20000, "Zihin Okuyucu"],
@@ -804,7 +805,8 @@ function oturumBaslat(ayar) {
   const o = { ...ayar, i: 0, cevaplar: [], baslangic: Date.now(), can: ayar.mod === "aniolum" ? 3 : null, bitti: false };
   let zaman = null, soruZaman = null;
   const g = ana();
-  const temizle = () => { clearInterval(zaman); clearInterval(soruZaman); document.removeEventListener("keydown", tus); };
+  const temizle = () => { clearInterval(zaman); clearInterval(soruZaman); document.removeEventListener("keydown", tus); document.body.classList.remove("sinav-modu"); };
+  document.body.classList.toggle("sinav-modu", o.mod === "sinav");   // sınavda asistan ve ipuçları kapalı
   aktifTemizle = () => { temizle(); window.KABUK && KABUK.oturumKorumasi(false); };
   if (window.KABUK) KABUK.oturumKorumasi(true, () => bitir("Erken bitirildi"));
   const kalanToplam = () => o.toplamSure ? Math.max(0, o.toplamSure - Math.floor((Date.now() - o.baslangic) / 1000)) : null;
@@ -865,6 +867,7 @@ function oturumBaslat(ayar) {
     const dogruMu = secilen === og.q.dogru;
     o.cevaplar.push({ og, secilen, dogru: dogruMu });
     soruKaydet(og.qid, dogruMu);
+    if (dogruMu && ipucuSayi) P.sorular[og.qid].ipuclu = (P.sorular[og.qid].ipuclu || 0) + 1;   // "İpucuyla çözüldü" kanıtı
     xpEkle(dogruMu ? Math.max(1, Math.round(((og.q.zorluk || 2) * 2 + (og.tip === "gorsel" ? 2 : 0)) / (1 + ipucuSayi))) : 0);
     if (o.can !== null && !dogruMu) o.can--;
     const butonlar = g.querySelectorAll(".secenek");
@@ -881,8 +884,14 @@ function oturumBaslat(ayar) {
     });
     if (o.mod === "hiz") { setTimeout(ileri, dogruMu ? 350 : 1100); return; }
     $("#geri").innerHTML = `<div class="aciklama">${dogruMu ? '<b class="ok">Doğru.</b>' : n < 0 ? '<b class="no">Süre doldu.</b>' : '<b class="no">Yanlış.</b>'} <span data-icerik>${esc(og.q.aciklama || "")}</span>${og.q.gozlem ? `<div class="gozlem-not">👁 <b>Gözlem alışkanlığı:</b> <span data-icerik>${esc(og.q.gozlem)}</span></div>` : ""}</div>
-      <div class="satir" style="margin-top:14px"><span class="soluk kucuk">Enter / → ile devam</span><span class="ara-bosluk"></span><button class="dugme ana" id="ileri">${o.can === 0 ? "Sonucu gör" : "Devam"}</button></div>`;
+      ${!dogruMu ? `<div class="kv-sebep" id="hata-sebep"><span class="soluk kucuk">İstersen nedenini işaretle:</span>${HATA_SEBEPLERI.map(([v, a]) => `<button type="button" data-sebep="${v}">${a}</button>`).join("")}</div>` : ""}
+      <div class="satir" style="margin-top:14px">${!og.qid.startsWith("ok:") && MOD[og.m.id] ? `<a class="dugme kucuk" href="#/modul/${og.m.id}/ogren" title="Bu sorunun dersini aç">Derste aç</a>` : ""}<span class="soluk kucuk">Enter / → ile devam</span><span class="ara-bosluk"></span><button class="dugme ana" id="ileri">${o.can === 0 ? "Sonucu gör" : "Devam"}</button></div>`;
     $("#ileri").onclick = ileri; $("#ileri").focus();
+    g.querySelectorAll("[data-sebep]").forEach((b) => b.onclick = () => {
+      const s = P.sorular[og.qid]; const ayni = s.sebep === b.dataset.sebep;
+      if (ayni) delete s.sebep; else s.sebep = b.dataset.sebep;
+      g.querySelectorAll("[data-sebep]").forEach((x) => x.classList.toggle("aktif", !ayni && x === b)); kaydet();
+    });
   }
   function ileri() {
     if (o.can === 0) return bitir("Canların bitti");
@@ -892,7 +901,8 @@ function oturumBaslat(ayar) {
     ciz();
   }
   function tus(e) {
-    if (e.target.tagName === "INPUT") return;
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable]")) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     const n = "1234ABCDabcd".indexOf(e.key);
     if (n >= 0 && !cevaplandi) { const k = n % 4; if (k < (o.ogeler[o.i]?.q.secenekler.length || 0)) cevapla(k); }
     else if ((e.key === "Enter" || e.key === "ArrowRight") && cevaplandi && $("#ileri")) ileri();

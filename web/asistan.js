@@ -5,7 +5,7 @@
   const SOHBET_LS = "ai_sohbet";
   const MODELLER = [["claude-sonnet-5-5", "Claude Sonnet 5.5 (dengeli)"], ["claude-opus-5-5", "Claude Opus 5.5 (en güçlü)"], ["claude-haiku-5-5", "Claude Haiku 5.5 (hızlı, ucuz)"]];
   const ls = { al: (k) => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }, koy: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* yok */ } } };
-  const AI = { mesajlar: [], mesgul: false, hata: "" };
+  const AI = { mesajlar: [], mesgul: false, hata: "", ekler: [], iptal: null };   // ekler: kullanıcının tek tek kaldırabildiği bağlam parçaları (yalnız bellekte)
   try { AI.mesajlar = JSON.parse(ls.al(SOHBET_LS) || "[]"); } catch (e) { AI.mesajlar = []; }
   const ayar = () => (P.ayarlar.ai ||= { model: "claude-sonnet-5-5", web: true });
 
@@ -77,8 +77,13 @@
       return `Kullanıcı "${kitapAdi(b)}" kitabının orijinal metninde "${art?.dataset.baslik || ""}" bölümünü okuyor [[kaynak:${b}/${art?.dataset.pid || c}]]:\n${(art?.innerText || "").slice(0, 7000)}`;
     }
     if (a === "kitap" && D.kitaplar[b]) return `Kullanıcı "${kitapAdi(b)}" kitabının modül listesine bakıyor.`;
+    if (a === "kavram" && typeof window.kavramBaglam === "function") return window.kavramBaglam(b) || "Kullanıcı bir kavram dersinde.";
     return "Kullanıcı uygulamanın genel bir sayfasında.";
   }
+  function eklerMetni() {
+    return AI.ekler.length ? "\n\nKullanıcının bu soruya eklediği bağlam parçaları:\n" + AI.ekler.map((e, i) => `(${i + 1}) [${e.tur}] ${e.ad}: ${String(e.metin || "").slice(0, 3000)}`).join("\n") : "";
+  }
+  let ogretmenEki = "";
   function sistem() {
     const kitaplar = Object.entries(D.kitaplar).map(([k, v]) => `- ${k}: ${v.ad} (${v.yazar})`).join("\n");
     const dilEn = window.DIL && DIL.get().ai === "en";
@@ -93,7 +98,9 @@ Kurallar:
 - Kitapların kaynaksız/tartışmalı iddialarını "kitaba göre" diye çerçevele; gerektiğinde bilimsel kanıtın ne dediğini de söyle.
 - Rıza ve saygı: sinyaller olasılık bildirir, izin değildir; geri çekilme, belirsizlik ya da "hayır" duraksama demektir. Manipülatif ya da rızayı aşan taktikleri öğretme.
 
-Şu anki bağlam:\n${AI.baglamKapali ? "(Kullanıcı sayfa bağlamını bu sohbet için kapattı.)" : baglam()}`;
+- Kitaptan gelen bilgiyi (yazarın görüşü) kendi açıklamandan ayır: kitaptan gelen her cümleye kaynak etiketi koy; etiketsiz cümleler senin açıklaman sayılır. Uygulamanın "Strategum özgün örneği" diye işaretlediği örnekleri kitap alıntısı gibi sunma.${ogretmenEki}
+
+Şu anki bağlam:\n${AI.baglamKapali ? "(Kullanıcı sayfa bağlamını bu sohbet için kapattı.)" : baglam()}${eklerMetni()}`;
   }
 
   /* ---------- API ---------- */
@@ -103,6 +110,7 @@ Kurallar:
       method: "POST",
       headers: { "content-type": "application/json", "x-api-key": anahtar, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
       body: JSON.stringify(govde),
+      signal: AI.iptal ? AI.iptal.signal : undefined,
     });
     let j = null; try { j = await r.json(); } catch (e) { /* yok */ }
     if (!r.ok) throw new Error(j?.error?.message || `HTTP ${r.status}`);
@@ -120,9 +128,13 @@ Kurallar:
     let m = AI.mesajlar; if (m.length > 40) m = m.slice(-40); while (m.length && (typeof m[0].content !== "string")) m = m.slice(1);
     AI.mesajlar = m; ls.koy(SOHBET_LS, JSON.stringify(m));
   }
-  async function gonder(metin) {
+  function taslakGeriKoy(metin) { const g = document.getElementById("ai-girdi"); if (g && !g.value) g.value = metin; }
+  async function gonder(metin, secenek = {}) {
     if (AI.mesgul || !metin.trim()) return;
-    AI.mesgul = true; AI.hata = "";
+    if (document.body.classList.contains("sinav-modu")) { AI.hata = "Sınav modundasın: asistan ve ipuçları sınav bitene kadar kapalı."; taslakGeriKoy(metin); ciz(); return; }
+    if (navigator.onLine === false) { AI.hata = "Çevrimdışısın. Mesajın taslak olarak kutuda duruyor; bağlantı gelince yeniden gönder."; taslakGeriKoy(metin); ciz(); return; }
+    ogretmenEki = secenek.ogretmen ? "\n\nÖğretmen eylemi (" + secenek.ogretmen.ad + "): " + secenek.ogretmen.talimat : "";
+    AI.mesgul = true; AI.hata = ""; AI.iptal = typeof AbortController === "function" ? new AbortController() : null;
     AI.mesajlar.push({ role: "user", content: metin.trim() });
     ciz();
     try {
@@ -139,14 +151,15 @@ Kurallar:
         break;
       }
     } catch (e) {
-      AI.hata = String(e.message || e);
+      AI.hata = e && e.name === "AbortError" ? "İstek durduruldu. Mesajın kutuya geri kondu." : (navigator.onLine === false ? "Bağlantı koptu. Mesajın kutuya geri kondu." : String(e.message || e));
       // yarım kalan araç turunu temizle ki sohbet bozulmasın
       while (AI.mesajlar.length && !(AI.mesajlar.at(-1).role === "assistant" && !AI.mesajlar.at(-1).content.some?.((b) => b.type === "tool_use"))) {
         const son = AI.mesajlar.pop(); if (son.role === "user" && typeof son.content === "string") { $("#ai-girdi") && ($("#ai-girdi").value = son.content); break; }
       }
     }
-    AI.mesgul = false; kaydetSohbet(); ciz();
+    AI.mesgul = false; AI.iptal = null; ogretmenEki = ""; kaydetSohbet(); ciz();
   }
+  function durdur() { if (AI.iptal) AI.iptal.abort(); }
 
   /* ---------- görünüm ---------- */
   let basliklar = null;
@@ -200,13 +213,15 @@ Kurallar:
       <div class="ai-oneriler">${["Bu modülün en önemli 3 dersini özetle", "Bunu basitçe açıkla", "Bunu akademik düzeyde açıkla", "Örnek ve karşı örnek ver", "Bu iddiayı sorgula: kanıt ne diyor?", "Bunu başka bir yazarla karşılaştır", "Bana Sokratik sorular sor", "Bu konuda bana bir alıştırma hazırla"].map((o) => `<button class="etiket" data-oneri>${o}</button>`).join("")}</div></div>`;
     for (const m of AI.mesajlar) {
       if (m.role === "user" && typeof m.content === "string") html += `<div class="ai-mesaj ben">${esc(m.content).replace(/\n/g, "<br>")}</div>`;
-      else if (m.role === "assistant") { const ic = asistanHtml(m.content); if (ic) html += `<div class="ai-mesaj o">${ic}</div>`; }
+      else if (m.role === "assistant") { const ic = asistanHtml(m.content); if (ic) html += `<div class="ai-mesaj o"><div class="ai-tur"><span class="kv-etiket ai" title="Bu yanıt dil modeli tarafından üretildi. Kitaptan gelen bilgiler kaynak etiketleriyle gösterilir.">✦ Model üretimi</span></div>${ic}</div>`; }
     }
-    if (AI.mesgul) html += `<div class="ai-mesaj o yaziyor"><span></span><span></span><span></span></div>`;
+    if (AI.mesgul) html += `<div class="ai-mesaj o yaziyor"><span></span><span></span><span></span></div><button type="button" class="dugme kucuk" id="ai-durdur" style="align-self:flex-start">■ Durdur</button>`;
+    else if (navigator.onLine === false) html += `<div class="ai-hata" style="border-style:dashed">Çevrimdışı: asistan şu an yanıt veremez. Dersler, kartlar ve testler çalışmaya devam eder.</div>`;
     if (AI.hata) html += `<div class="ai-hata">Hata: ${esc(AI.hata)}${/api key|x-api-key|authentication|401/i.test(AI.hata) ? " — API anahtarını kontrol et (⚙)." : ""}</div>`;
     kutu.innerHTML = html;
     kutu.scrollTop = kutu.scrollHeight;
     kutu.querySelectorAll("[data-oneri]").forEach((b) => b.onclick = () => gonder(b.textContent));
+    const dd = document.getElementById("ai-durdur"); if (dd) dd.onclick = durdur;
   }
   function kurulumHtml() {
     const a = ayar();
@@ -257,12 +272,29 @@ Kurallar:
     const k = document.getElementById("ai-baglam"); if (!k) return;
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0]; const [a, b] = h.split("/");
     let ad = "";
-    if (a === "modul" && MOD[b]) ad = MOD[b].baslik; else if (a === "oku" && D.kitaplar[b]) ad = kitapAdi(b) + " — orijinal metin"; else if (a === "kitap" && D.kitaplar[b]) ad = kitapAdi(b);
+    if (a === "kavram" && window.KAVRAMLAR) ad = (window.KAVRAMLAR.find((x) => x.id === b) || {}).baslik || ""; else if (a === "modul" && MOD[b]) ad = MOD[b].baslik; else if (a === "oku" && D.kitaplar[b]) ad = kitapAdi(b) + " — orijinal metin"; else if (a === "kitap" && D.kitaplar[b]) ad = kitapAdi(b);
     k.innerHTML = ad ? (AI.baglamKapali ? `<span class="etiket">Sayfa bağlamı gönderilmiyor <button data-bg="ac" title="Bağlamı ekle">＋</button></span>` : `<span class="etiket" title="Modele gönderilen bağlam: bu sayfanın dersleri / metni">Bağlam: <span data-icerik>${esc(ad)}</span> <button data-bg="kapat" title="Bağlamı kaldır">✕</button></span>`) : "";
+    k.innerHTML += AI.ekler.map((e, i) => `<span class="etiket" title="${esc(String(e.metin || "").slice(0, 240))}">${esc(e.tur)}: <span data-icerik>${esc(e.ad.length > 42 ? e.ad.slice(0, 42) + "…" : e.ad)}</span> <button data-ek="${i}" title="Bu parçayı bağlamdan kaldır" aria-label="Kaldır">✕</button></span>`).join("");
     k.querySelectorAll("[data-bg]").forEach((x) => x.onclick = () => { AI.baglamKapali = x.dataset.bg === "kapat"; baglamCiz(); });
+    k.querySelectorAll("[data-ek]").forEach((x) => x.onclick = () => { AI.ekler.splice(+x.dataset.ek, 1); baglamCiz(); });
+  }
+  function baglamEkle(ek) {   // {tur, ad, metin}; aynı ad ikinci kez eklenmez
+    if (!ek || !ek.ad) return;
+    if (!AI.ekler.some((e) => e.ad === ek.ad && e.tur === ek.tur)) AI.ekler.push({ tur: ek.tur || "not", ad: String(ek.ad), metin: String(ek.metin || "") });
+    if (AI.ekler.length > 8) AI.ekler.shift();
+    baglamCiz();
   }
   addEventListener("hashchange", () => { if (!document.getElementById("ai-panel")?.hidden) baglamCiz(); });
   window.asistanAc = panelAc;
+  window.asistanBaglamEkle = (ek) => { baglamEkle(ek); };
+  window.asistanGonder = (metin, secenek = {}) => {   // öğretmen eylemleri: paneli açar ve hemen gönderir
+    panelAc();
+    if (secenek.ekler) secenek.ekler.forEach(baglamEkle);
+    if (!ls.al(ANAHTAR_LS)) { const g = $("#ai-girdi"); if (g) g.value = metin; return; }
+    gonder(metin, secenek);
+  };
+  window.asistanDurdur = durdur;
+  addEventListener("online", () => ciz()); addEventListener("offline", () => ciz());
   window.asistanAyar = () => { panelAc(); const kutu = document.getElementById("ai-akis"); kutu.innerHTML = kurulumHtml(); kurulumBagla(); };
 
   /* ---------- yüzen pencere (masaüstü): sürükle, boyutlandır, küçült ---------- */

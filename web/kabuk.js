@@ -29,7 +29,7 @@
   /* ---------------- gezinme yapısı ---------------- */
   const GRUPLAR = [
     { ad: "Bugün", ogeler: [["", "Bugün", "bugun"]] },
-    { ad: "Akademi", ogeler: [["kutuphane", "Kütüphane", "kutuphane"], ["yollar", "Öğrenme yolları", "yol"]] },
+    { ad: "Akademi", ogeler: [["kutuphane", "Kütüphane", "kutuphane"], ["kavram", "Kavram dersleri", "yol"], ["yollar", "Öğrenme yolları", "yol"]] },
     { ad: "Pratik", ogeler: [["test", "Test merkezi", "test"], ["okuma", "Gözlem testleri", "okuma"], ["test?mod=senaryo", "Senaryo maratonu", "senaryo"]] },
     { ad: "Hafıza", ogeler: [["kartlar", "Kart tekrarı", "kartlar", "vade-rozet"], ["test?mod=hata", "Hatalarım", "hata"]] },
     { ad: "Kütüphane", ogeler: [["arsiv", "Orijinal kitaplar", "arsiv"], ["atlas", "Görsel atlas", "atlas"], ["alintilar", "Alıntılarım", "alinti", "alinti-rozet"], ["ara", "Ara", "ara"]] },
@@ -63,7 +63,7 @@
   function altAktif() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0];
     const bolum = h.split("/")[0];
-    const esle = { "": "bugun", kutuphane: "ogren", kitap: "ogren", modul: "ogren", yollar: "ogren", test: "pratik", okuma: "okuma", kartlar: "kartlar", arsiv: "kutuphane", oku: "kutuphane", atlas: "kutuphane", alintilar: "kutuphane", ara: "kutuphane", istatistik: "ilerleme", ayarlar: "ilerleme" };
+    const esle = { "": "bugun", kutuphane: "ogren", kitap: "ogren", modul: "ogren", yollar: "ogren", kavram: "ogren", test: "pratik", okuma: "okuma", kartlar: "kartlar", arsiv: "kutuphane", oku: "kutuphane", atlas: "kutuphane", alintilar: "kutuphane", ara: "kutuphane", istatistik: "ilerleme", ayarlar: "ilerleme" };
     let hedef = esle[bolum] ?? "";
     const secili = altNavSecim();
     if (!secili.includes(hedef)) hedef = { okuma: "pratik", kartlar: "pratik", ilerleme: "bugun" }[hedef] || hedef;
