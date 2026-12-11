@@ -1,0 +1,41 @@
+name: Release
+
+# dist/SURUM değiştiğinde: parçalı APK'yı birleştirip doğrular, masaüstü ZIP'ini repodan üretir
+# ve ikisini bir GitHub Release olarak yayınlar.
+on:
+  push:
+    branches: [main]
+    paths: ["dist/SURUM"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: APK'yı birleştir ve doğrula
+        run: |
+          cat dist/Strategum.apk.part* > Strategum.apk
+          sha256sum -c dist/Strategum.apk.sha256
+      - name: Masaüstü ZIP'ini üret
+        run: |
+          MV=$(cat dist/MASAUSTU_SURUM)
+          mkdir -p /tmp/z/Strategum
+          tar --exclude=./.git --exclude=./.github --exclude=./dist --exclude=./android --exclude=./.gitignore -cf - . | (cd /tmp/z/Strategum && tar -xf -)
+          rm -f /tmp/z/Strategum/veri/.gitkeep
+          (cd /tmp/z && zip -qr "$GITHUB_WORKSPACE/Strategum_Masaustu_${MV}.zip" Strategum)
+          ls -la Strategum.apk Strategum_Masaustu_*.zip
+      - name: Release oluştur
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(cat dist/SURUM); MV=$(cat dist/MASAUSTU_SURUM); TAG="v${V}"
+          NOTLAR="Telefon: Strategum.apk dosyasını indirip aç; aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur. Bilgisayar: Strategum_Masaustu_${MV}.zip dosyasını çıkar, baslat.bat ile aç."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Strategum.apk "Strategum_Masaustu_${MV}.zip" --clobber
+          else
+            gh release create "$TAG" Strategum.apk "Strategum_Masaustu_${MV}.zip" --title "Strategum ${V} (masaüstü ${MV})" --notes "$NOTLAR" --latest
+          fi
