@@ -948,3 +948,22 @@ textarea.kv-yazi { width: 100%; min-height: 110px; resize: vertical; font-family
   .kv-yan { grid-column: 2; }
 }
 .kavram-bugun { border-left: 3px solid var(--interactive-accent); }
+
+/* ---------- asistan: fotoğraf ekleme ve kitap görselleriyle cevap ---------- */
+#ai-form #ai-foto-ekle { align-self: stretch; padding: 0 12px; font-size: 1.1rem; }
+.ai-fotolar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px 0; }
+.ai-fotolar .soluk { flex-basis: 100%; }
+.ai-foto { position: relative; width: 64px; height: 64px; border: 1px solid var(--border-default); border-radius: var(--r-sm); overflow: hidden; background: var(--background-canvas); }
+.ai-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ai-foto button { position: absolute; top: 2px; right: 2px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: rgba(0, 0, 0, .72); color: #fff; font-size: .7rem; cursor: pointer; line-height: 22px; padding: 0; }
+#ai-panel.surukle { outline: 2px dashed var(--interactive-accent); outline-offset: -6px; }
+.ai-ben-foto { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.ai-ben-foto img { max-width: 180px; max-height: 180px; border-radius: var(--r-sm); cursor: zoom-in; display: block; }
+.ai-gorseller { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 6px 0 10px; }
+.ai-gorsel { margin: 0; border: 1px solid var(--border-subtle); border-radius: var(--r-sm); overflow: hidden; background: var(--background-surface); cursor: zoom-in; }
+.ai-gorsel img { display: block; width: 100%; height: 150px; object-fit: contain; background: #fff; }
+.ai-gorsel figcaption { font-size: .78rem; line-height: 1.4; padding: 6px 8px; color: var(--foreground-secondary); }
+.ai-gorsel figcaption b { color: var(--foreground-primary); font-weight: 600; }
+.ai-foto-buyuk { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, .9); display: grid; place-items: center; padding: 16px; cursor: zoom-out; }
+.ai-foto-buyuk img { max-width: 100%; max-height: calc(100vh - 80px); object-fit: contain; }
+.ai-foto-buyuk button { position: fixed; top: 12px; right: 12px; }

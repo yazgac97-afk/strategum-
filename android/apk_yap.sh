@@ -23,7 +23,8 @@ with zipfile.ZipFile('../base.apk','w') as z:
         for f in fs:
             y=os.path.join(k,f)[2:]; z.write(y, y, compress_type=zipfile.ZIP_STORED if y.endswith(('.png','.arsc')) else zipfile.ZIP_DEFLATED)
 ")
-python3 apkpaketle.py bd/base.apk eski/classes.dex bd/www imza_bedendili.jks Strategum.apk
+python3 dexyaz2.py com.eray.bedendili bd/classes.dex   # WebView + dosya seçici (fotoğraf ekleme)
+python3 apkpaketle.py bd/base.apk bd/classes.dex bd/www imza_bedendili.jks Strategum.apk
 rm -f Strategum.apk.ham.apk Strategum.apk.imzali.apk
 python3 axml.py --oku <(unzip -p Strategum.apk AndroidManifest.xml) | grep -E "version|SdkVersion|label|package"
 jarsigner -verify -certs Strategum.apk 2>/dev/null | grep -E "verified|SHA-256" | head -3

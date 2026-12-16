@@ -28,7 +28,8 @@
     if (durum === 400 && /web_search|tool/i.test(m)) return "Web araması bu hesapta açık değil (" + m + "). Ayarlardan “Webde arama yapabilsin” işaretini kaldır ya da konsolda web aramayı etkinleştir.";
     return m || ("HTTP " + durum);
   }
-  const AI = { mesajlar: [], mesgul: false, hata: "", ekler: [], iptal: null };   // ekler: kullanıcının tek tek kaldırabildiği bağlam parçaları (yalnız bellekte)
+  const AI = { mesajlar: [], mesgul: false, hata: "", ekler: [], iptal: null, foto: [] };   // foto: gönderilmeyi bekleyen fotoğraflar [{tam, kucuk}]
+  const FOTO_KUCUK = new Map();   // tam base64 -> küçük kopya (sohbet kaydında yer kaplamasın diye)   // ekler: kullanıcının tek tek kaldırabildiği bağlam parçaları (yalnız bellekte)
   try { AI.mesajlar = JSON.parse(ls.al(SOHBET_LS) || "[]"); } catch (e) { AI.mesajlar = []; }
   const ayar = () => (P.ayarlar.ai ||= { model: "claude-sonnet-5-5", web: true });
 
@@ -73,11 +74,48 @@
     return (bas > 0 ? "…" : "") + metin.slice(bas, bas + boy) + (bas + boy < metin.length ? "…" : "");
   }
   const kitapAdi = (kod) => D.kitaplar[kod]?.ad || kod;
+
+  /* ---------- kitap görselleri: asistan cevabını kitaptaki resimlerle gösterir ---------- */
+  let katalog = null;
+  function katalogKur() {
+    if (katalog) return katalog;
+    const harita = new Map();
+    const ekle = (yol, kitap, baslik, metin, aciklama, mid, i) => {
+      let g = harita.get(yol);
+      if (!g) { g = { yol, anahtar: yol.replace(/^gorseller\//, "").replace(/\.[a-z]+$/i, ""), kitap, baslik, metin: "", aciklama: "", mid, i }; harita.set(yol, g); }
+      if (aciklama && !g.aciklama) g.aciklama = aciklama;
+      g.metin += " " + metin;
+    };
+    for (const m of D.moduller) {
+      m.dersler.forEach((d, i) => (d.gorseller || []).forEach((y) => ekle(y, m.kitap, `${m.baslik} › ${d.baslik}`, `${m.baslik} ${d.baslik} ${d.metin} ${(d.noktalar || []).join(" ")}`, "", m.id, i)));
+      for (const q of m.gorsel_sorular || []) { if (!q.gorsel) continue; const y = `gorseller/${m.kitap}/${q.gorsel}.jpg`; ekle(y, m.kitap, m.baslik, `${q.soru} ${q.aciklama || ""}`, q.aciklama || "", m.id, null); }
+    }
+    const belgeler = [...harita.values()]; const df = new Map(); let top = 0;
+    for (const b of belgeler) { const tf = new Map(); const w = kelimeler(b.baslik + " " + b.aciklama + " " + b.aciklama + " " + b.metin); b.uz = w.length; top += w.length; for (const x of w) tf.set(x, (tf.get(x) || 0) + 1); b.tf = tf; for (const x of tf.keys()) df.set(x, (df.get(x) || 0) + 1); }
+    katalog = { belgeler, df, ort: top / Math.max(1, belgeler.length), N: belgeler.length, anahtar: new Map(belgeler.map((b) => [b.anahtar, b])) };
+    return katalog;
+  }
+  function gorselAra(sorgu, kitap, adet) {
+    const Z = katalogKur(); const q = [...new Set(kelimeler(sorgu))]; if (!q.length) return [];
+    const sonuc = [];
+    for (const d of Z.belgeler) {
+      if (kitap && d.kitap !== kitap) continue;
+      let s = 0;
+      for (const w of q) { const f = d.tf.get(w); if (!f) continue; const idf = Math.log(1 + (Z.N - Z.df.get(w) + 0.5) / (Z.df.get(w) + 0.5)); s += idf * (f * 2.4) / (f + 1.4 * (0.25 + 0.75 * d.uz / Z.ort)); }
+      if (s > 0) sonuc.push([s, d]);
+    }
+    return sonuc.sort((a, c) => c[0] - a[0]).slice(0, Math.min(8, Math.max(1, adet || 6))).map(([, d]) => d);
+  }
   function aracCalistir(ad, girdi) {
     if (ad === "kitaplarda_ara") {
       const s = ara(girdi.sorgu || "", girdi.kitap || null);
       if (!s.length) return "Sonuç bulunamadı. Farklı (İngilizce ya da Türkçe) anahtar kelimelerle tekrar ara.";
       return s.map((d) => `[[kaynak:${d.kod}/${d.ref}]] ${kitapAdi(d.kod)} — ${d.ders ? "uygulamadaki ders: " : ""}${d.baslik}\n${kesit(d.metin, girdi.sorgu)}`).join("\n\n---\n\n");
+    }
+    if (ad === "gorsel_bul") {
+      const l = gorselAra(girdi.sorgu || "", girdi.kitap || null, girdi.adet);
+      if (!l.length) return "Bu konuda kitaplarda görsel bulunamadı. Başka (Türkçe) kelimelerle dene ya da görselsiz cevap ver.";
+      return "Kitaplardaki aday görseller (cevabında göstermek istediklerini köşeli çift parantezli etiketiyle, aşağıdaki listedeki gibi [[gorsel:…]] biçiminde aynen yaz, en fazla 3 tane; yalnızca açıklaması konuya gerçekten uyanları seç):\n" + l.map((g) => `- [[gorsel:${g.anahtar}]] ${kitapAdi(g.kitap)} — ${g.baslik}${g.aciklama ? " · Görselin kitaptaki anlamı: " + g.aciklama.slice(0, 300) : ""}`).join("\n");
     }
     if (ad === "modul_oku") {
       const m = MOD[girdi.modul_id]; if (!m) return "Böyle bir modül yok.";
@@ -121,6 +159,8 @@ Kurallar:
 - Kitapların kaynaksız/tartışmalı iddialarını "kitaba göre" diye çerçevele; gerektiğinde bilimsel kanıtın ne dediğini de söyle.
 - Rıza ve saygı: sinyaller olasılık bildirir, izin değildir; geri çekilme, belirsizlik ya da "hayır" duraksama demektir. Manipülatif ya da rızayı aşan taktikleri öğretme.
 
+- Fotoğraflar: kullanıcı fotoğraf gönderebilir. Önce fotoğrafta doğrudan görüleni tarif et (vücut bölgeleri, jestler, ifade, mesafe, bağlam), sonra kitaplara dayanarak olası yorumları ver, en sonda fotoğraftan bilinemeyenleri söyle. Tek bir kareden kesin niyet ya da duygu çıkarma. Fotoğraftaki kişinin kim olduğunu tahmin etme; tanıdığın biri olsa bile ismini söyleme.
+- Cevabını görsellerle destekle: bir jesti, ifadeyi ya da duruşu anlatırken veya kullanıcının fotoğrafını kitaptaki örneklerle karşılaştırırken gorsel_bul aracıyla kitaptaki görselleri ara ve en uygun 1-3 tanesini cevabının içinde [[gorsel:anahtar]] yazarak göster (anahtarı araç sonucundan aynen kopyala; uydurma). Görselin altına uygulama kitaptaki anlamını kendisi yazar.
 - Kitaptan gelen bilgiyi (yazarın görüşü) kendi açıklamandan ayır: kitaptan gelen her cümleye kaynak etiketi koy; etiketsiz cümleler senin açıklaman sayılır. Uygulamanın "Strategum özgün örneği" diye işaretlediği örnekleri kitap alıntısı gibi sunma.${ogretmenEki}
 
 Şu anki bağlam:\n${AI.baglamKapali ? "(Kullanıcı sayfa bağlamını bu sohbet için kapattı.)" : baglam()}${eklerMetni()}`;
@@ -143,26 +183,72 @@ Kurallar:
     const t = [
       { name: "kitaplarda_ara", description: "Uygulamadaki kitapların tam metninde ve uygulamanın Türkçe derslerinde arama yapar; en ilgili pasajları kaynak etiketleriyle döndürür.", input_schema: { type: "object", properties: { sorgu: { type: "string", description: "Arama kelimeleri (İngilizce ya da Türkçe)" }, kitap: { type: "string", description: "İsteğe bağlı kitap kodu: " + Object.keys(D.kitaplar).join(", ") } }, required: ["sorgu"] } },
       { name: "modul_oku", description: "Bir modülün bütün derslerini getirir.", input_schema: { type: "object", properties: { modul_id: { type: "string" } }, required: ["modul_id"] } },
+      { name: "gorsel_bul", description: "Kitaplardaki fotoğraf ve çizimlerde (jestler, yüz ifadeleri, duruşlar, oturma düzenleri…) arama yapar; cevabında kullanıcıya gösterebileceğin görselleri anahtarları ve kitaptaki anlamlarıyla döndürür. Bir jesti, ifadeyi ya da duruşu anlatırken ya da kullanıcının fotoğrafını kitaptaki örneklerle karşılaştırırken kullan.", input_schema: { type: "object", properties: { sorgu: { type: "string", description: "Türkçe arama kelimeleri (ör. 'avuç içi yukarı', 'kollar kavuşturulmuş', 'sahte gülümseme')" }, kitap: { type: "string", description: "İsteğe bağlı kitap kodu" }, adet: { type: "integer", description: "En fazla kaç aday (1-8)" } }, required: ["sorgu"] } },
     ];
     if (ayar().web) t.push({ type: "web_search_20250305", name: "web_search", max_uses: 4 });
     return t;
   }
+  // kullanıcının yazdığı mesaj mı (araç sonucu değil): düz metin ya da fotoğraf + metin
+  const kullaniciMi = (m) => m.role === "user" && (typeof m.content === "string" || (Array.isArray(m.content) && m.content.some((b) => b.type === "text" || b.type === "image") && !m.content.some((b) => b.type === "tool_result")));
+  // API'ye giden kopya: son 2 kullanıcı mesajı dışındaki fotoğraflar küçük kopyayla gider (maliyet ve boyut)
+  function gonderilecek() {
+    const idx = AI.mesajlar.map((m, i) => (kullaniciMi(m) && Array.isArray(m.content) ? i : -1)).filter((i) => i >= 0).slice(-2);
+    return AI.mesajlar.map((m, i) => (Array.isArray(m.content) && m.role === "user" && !idx.includes(i)) ? { ...m, content: m.content.map((b) => b.type === "image" && FOTO_KUCUK.has(b.source.data) ? { ...b, source: { ...b.source, data: FOTO_KUCUK.get(b.source.data) } } : b) } : m);
+  }
   function kaydetSohbet() {
-    let m = AI.mesajlar; if (m.length > 40) m = m.slice(-40); while (m.length && (typeof m[0].content !== "string")) m = m.slice(1);
-    AI.mesajlar = m; ls.koy(SOHBET_LS, JSON.stringify(m));
+    let m = AI.mesajlar; if (m.length > 40) m = m.slice(-40); while (m.length && !kullaniciMi(m[0])) m = m.slice(1);
+    AI.mesajlar = m;
+    let kayit = m.map((x) => Array.isArray(x.content) && x.role === "user" ? { ...x, content: x.content.map((b) => b.type === "image" ? { ...b, source: { ...b.source, data: FOTO_KUCUK.get(b.source.data) || b.source.data } } : b) } : x);
+    let j = JSON.stringify(kayit);
+    // tarayıcı deposu sınırlı: çok büyürse en eski fotoğraflar kayıttan çıkarılır (bu oturumda görünmeye devam eder)
+    for (let i = 0; j.length > 3_000_000 && i < kayit.length; i++) {
+      if (Array.isArray(kayit[i].content) && kayit[i].content.some((b) => b.type === "image")) { kayit[i] = { ...kayit[i], content: kayit[i].content.map((b) => b.type === "image" ? { type: "text", text: "[Bu mesajdaki fotoğraf yer açmak için kayıttan çıkarıldı]" } : b) }; j = JSON.stringify(kayit); }
+    }
+    ls.koy(SOHBET_LS, j);
+  }
+  /* ---------- fotoğraf ekleme ---------- */
+  function resimOku(dosya) {   // en uzun kenar 1568 px JPEG + 384 px küçük kopya
+    return new Promise((ok, red) => {
+      if (!dosya || !/^image\//.test(dosya.type)) return red(new Error("Bu bir resim dosyası değil"));
+      const url = URL.createObjectURL(dosya); const img = new Image();
+      img.onload = () => {
+        const ciz = (en) => { const o = Math.min(1, en / Math.max(img.naturalWidth, img.naturalHeight)); const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(img.naturalWidth * o)); c.height = Math.max(1, Math.round(img.naturalHeight * o)); const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", en > 500 ? 0.86 : 0.7).split(",")[1]; };
+        try { const tam = ciz(1568), kucuk = ciz(384); URL.revokeObjectURL(url); FOTO_KUCUK.set(tam, kucuk); ok({ tam, kucuk }); } catch (e) { red(e); }
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); red(new Error("Resim açılamadı")); };
+      img.src = url;
+    });
+  }
+  async function fotoEkle(dosyalar) {
+    const l = [...(dosyalar || [])].filter((f) => /^image\//.test(f.type));
+    if (!l.length) return;
+    for (const f of l) {
+      if (AI.foto.length >= 4) { bildir("Bir mesajda en fazla 4 fotoğraf"); break; }
+      try { AI.foto.push(await resimOku(f)); } catch (e) { bildir(String(e.message || e)); }
+    }
+    fotoCiz();
+  }
+  function fotoCiz() {
+    const k = document.getElementById("ai-fotolar"); if (!k) return;
+    k.hidden = !AI.foto.length;
+    k.innerHTML = AI.foto.map((f, i) => `<span class="ai-foto"><img src="data:image/jpeg;base64,${f.kucuk}" alt="Eklenen fotoğraf ${i + 1}"><button type="button" data-fsil="${i}" aria-label="Fotoğrafı kaldır" title="Kaldır">✕</button></span>`).join("") + (AI.foto.length ? `<span class="soluk kucuk">Fotoğraf Anthropic'e gönderilir; uygulamada yalnızca küçük kopyası sohbet geçmişinde kalır.</span>` : "");
+    k.querySelectorAll("[data-fsil]").forEach((b) => b.onclick = () => { AI.foto.splice(+b.dataset.fsil, 1); fotoCiz(); });
   }
   function taslakGeriKoy(metin) { const g = document.getElementById("ai-girdi"); if (g && !g.value) g.value = metin; }
   async function gonder(metin, secenek = {}) {
-    if (AI.mesgul || !metin.trim()) return;
-    if (document.body.classList.contains("sinav-modu")) { AI.hata = "Sınav modundasın: asistan ve ipuçları sınav bitene kadar kapalı."; taslakGeriKoy(metin); ciz(); return; }
-    if (navigator.onLine === false) { AI.hata = "Çevrimdışısın. Mesajın taslak olarak kutuda duruyor; bağlantı gelince yeniden gönder."; taslakGeriKoy(metin); ciz(); return; }
+    const fotolar = secenek.fotolar || (secenek.ogretmen ? [] : AI.foto.splice(0));
+    if (AI.mesgul || (!metin.trim() && !fotolar.length)) { if (fotolar.length && !secenek.fotolar) AI.foto.unshift(...fotolar); return; }
+    if (!metin.trim()) metin = "Bu fotoğrafta beden dili açısından ne görüyorsun? Kitaplara göre yorumla.";
+    const geriAl = () => { if (fotolar.length) { AI.foto.unshift(...fotolar); fotoCiz(); } };
+    if (document.body.classList.contains("sinav-modu")) { AI.hata = "Sınav modundasın: asistan ve ipuçları sınav bitene kadar kapalı."; taslakGeriKoy(metin); geriAl(); ciz(); return; }
+    if (navigator.onLine === false) { AI.hata = "Çevrimdışısın. Mesajın taslak olarak kutuda duruyor; bağlantı gelince yeniden gönder."; taslakGeriKoy(metin); geriAl(); ciz(); return; }
     ogretmenEki = secenek.ogretmen ? "\n\nÖğretmen eylemi (" + secenek.ogretmen.ad + "): " + secenek.ogretmen.talimat : "";
     AI.mesgul = true; AI.hata = ""; AI.iptal = typeof AbortController === "function" ? new AbortController() : null;
-    AI.mesajlar.push({ role: "user", content: metin.trim() });
-    ciz();
+    AI.mesajlar.push({ role: "user", content: fotolar.length ? [...fotolar.map((f) => ({ type: "image", source: { type: "base64", media_type: "image/jpeg", data: f.tam } })), { type: "text", text: metin.trim() }] : metin.trim() });
+    fotoCiz(); ciz();
     try {
       for (let tur = 0; tur < 10; tur++) {
-        const j = await cagir({ model: ayar().model, max_tokens: 3000, system: sistem(), tools: araclar(), messages: AI.mesajlar });
+        const j = await cagir({ model: ayar().model, max_tokens: 3000, system: sistem(), tools: araclar(), messages: gonderilecek() });
         AI.mesajlar.push({ role: "assistant", content: j.content });
         ciz();
         if (j.stop_reason === "tool_use") {
@@ -177,7 +263,9 @@ Kurallar:
       AI.hata = e && e.name === "AbortError" ? "İstek durduruldu. Mesajın kutuya geri kondu." : (navigator.onLine === false ? "Bağlantı koptu. Mesajın kutuya geri kondu." : String(e.message || e));
       // yarım kalan araç turunu temizle ki sohbet bozulmasın
       while (AI.mesajlar.length && !(AI.mesajlar.at(-1).role === "assistant" && !AI.mesajlar.at(-1).content.some?.((b) => b.type === "tool_use"))) {
-        const son = AI.mesajlar.pop(); if (son.role === "user" && typeof son.content === "string") { $("#ai-girdi") && ($("#ai-girdi").value = son.content); break; }
+        const son = AI.mesajlar.pop();
+        if (son.role === "user" && typeof son.content === "string") { $("#ai-girdi") && ($("#ai-girdi").value = son.content); break; }
+        if (son.role === "user" && kullaniciMi(son)) { $("#ai-girdi") && ($("#ai-girdi").value = son.content.filter((b) => b.type === "text").map((b) => b.text).join("\n")); geriAl(); break; }
       }
     }
     AI.mesgul = false; AI.iptal = null; ogretmenEki = ""; kaydetSohbet(); ciz();
@@ -201,6 +289,7 @@ Kurallar:
   function md(t) {
     let h = esc(t);
     h = h.replace(/\[\[kaynak:([a-z0-9_]+)\/([^\]\s]+)\]\]/g, (_, kod, ref) => { const e = etiketCoz(kod, ref); return `<a class="ai-kaynak" href="${e.link || "javascript:void 0"}" ${e.sayfa ? `data-sayfa-kod="${e.sayfa[0]}" data-sayfa-no="${e.sayfa[1]}"` : ""} ${Number.isInteger(e.ders) ? `data-ders="${e.ders}"` : ""}>📖 ${esc(e.yazi)}</a>`; });
+    h = h.replace(/\[\[gorsel:([^\]\s]+)\]\]/g, (_, a) => { const g = katalogKur().anahtar.get(a); if (!g) return ""; return `<figure class="ai-gorsel" data-gyol="${esc(g.yol)}" data-gbas="${esc(kitapAdi(g.kitap) + " — " + g.baslik)}">${gorselHtml(g.yol, g.baslik)}<figcaption><b>📖 ${esc(kitapAdi(g.kitap))}</b> · ${esc(g.baslik)}${g.aciklama ? `<br><span>Kitaba göre: ${esc(g.aciklama.length > 220 ? g.aciklama.slice(0, 218) + "…" : g.aciklama)}</span>` : ""}</figcaption></figure>`; });
     h = h.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
     h = h.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<i>$2</i>");
     const satirlar = h.split("\n"); let out = "", liste = false;
@@ -209,7 +298,7 @@ Kurallar:
       if (m) { if (!liste) { out += "<ul>"; liste = true; } out += `<li>${m[1]}</li>`; continue; }
       if (liste) { out += "</ul>"; liste = false; }
       const b = /^#{1,4}\s+(.*)$/.exec(s);
-      if (b) out += `<h4>${b[1]}</h4>`; else if (s.trim()) out += `<p>${s}</p>`;
+      if (b) out += `<h4>${b[1]}</h4>`; else if (/^\s*(<figure[\s\S]*<\/figure>\s*)+$/.test(s)) out += `<div class="ai-gorseller">${s}</div>`; else if (s.trim()) out += `<p>${s.replace(/(<figure[\s\S]*?<\/figure>)/g, "</p><div class=\"ai-gorseller\">$1</div><p>")}</p>`.replace(/<p>\s*<\/p>/g, "");
     }
     if (liste) out += "</ul>";
     return out;
@@ -220,7 +309,7 @@ Kurallar:
       if (b.type === "text") {
         html += md(b.text);
         for (const c of b.citations || []) { if (!c.url) continue; const v = web.find((w) => w.url === c.url); if (v) v.sadece = false; else web.push({ url: c.url, title: c.title || c.url }); }
-      } else if (b.type === "tool_use") html += `<div class="ai-arac">📚 Kitaplarda aranıyor: <i>${esc(b.input?.sorgu || b.input?.modul_id || "")}</i></div>`;
+      } else if (b.type === "tool_use") html += `<div class="ai-arac">${b.name === "gorsel_bul" ? "🖼 Kitaplarda görsel aranıyor" : "📚 Kitaplarda aranıyor"}: <i>${esc(b.input?.sorgu || b.input?.modul_id || "")}</i></div>`;
       else if (b.type === "server_tool_use") html += `<div class="ai-arac">🌐 Webde aranıyor: <i>${esc(b.input?.query || "")}</i></div>`;
       else if (b.type === "web_search_tool_result" && Array.isArray(b.content)) for (const r of b.content) if (r.url && !web.some((w) => w.url === r.url) && web.length < 12) web.push({ url: r.url, title: r.title || r.url, sadece: true });
     }
@@ -236,6 +325,7 @@ Kurallar:
       <div class="ai-oneriler">${["Bu modülün en önemli 3 dersini özetle", "Bunu basitçe açıkla", "Bunu akademik düzeyde açıkla", "Örnek ve karşı örnek ver", "Bu iddiayı sorgula: kanıt ne diyor?", "Bunu başka bir yazarla karşılaştır", "Bana Sokratik sorular sor", "Bu konuda bana bir alıştırma hazırla"].map((o) => `<button class="etiket" data-oneri>${o}</button>`).join("")}</div></div>`;
     for (const m of AI.mesajlar) {
       if (m.role === "user" && typeof m.content === "string") html += `<div class="ai-mesaj ben">${esc(m.content).replace(/\n/g, "<br>")}</div>`;
+      else if (kullaniciMi(m)) html += `<div class="ai-mesaj ben"><div class="ai-ben-foto">${m.content.filter((b) => b.type === "image").map((b) => `<img src="data:${b.source.media_type};base64,${FOTO_KUCUK.get(b.source.data) || b.source.data}" alt="Gönderdiğin fotoğraf" data-buyut="${b.source.data.length > 60000 ? "tam" : "kucuk"}">`).join("")}</div>${m.content.filter((b) => b.type === "text").map((b) => esc(b.text).replace(/\n/g, "<br>")).join("<br>")}</div>`;
       else if (m.role === "assistant") { const ic = asistanHtml(m.content); if (ic) html += `<div class="ai-mesaj o"><div class="ai-tur"><span class="kv-etiket ai" title="Bu yanıt dil modeli tarafından üretildi. Kitaptan gelen bilgiler kaynak etiketleriyle gösterilir.">✦ Model üretimi</span></div>${ic}</div>`; }
     }
     if (AI.mesgul) html += `<div class="ai-mesaj o yaziyor"><span></span><span></span><span></span></div><button type="button" class="dugme kucuk" id="ai-durdur" style="align-self:flex-start">■ Durdur</button>`;
@@ -342,6 +432,8 @@ Kurallar:
     gonder(metin, secenek);
   };
   window.asistanDurdur = durdur;
+  window.asistanFotoEkle = (dosyalar) => { panelAc(); fotoEkle(dosyalar); };
+  window.asistanGorselAra = (q, k, n) => gorselAra(q, k, n).map((g) => [g.anahtar, g.baslik, g.aciklama.slice(0, 90)]);   // test ve hata ayıklama için
   addEventListener("online", () => ciz()); addEventListener("offline", () => ciz());
   window.asistanAyar = () => { panelAc(); const kutu = document.getElementById("ai-akis"); kutu.innerHTML = kurulumHtml(); kurulumBagla(); };
 
@@ -390,7 +482,8 @@ Kurallar:
         <span class="segment" id="ai-mod" title="Görünüm"><button data-m="yuzen" title="Yüzen pencere">▣</button><button data-m="dok" title="Sağa sabitle">▥</button><button data-m="tam" title="Tam ekran">⛶</button></span><button class="dugme kucuk" id="ai-yeni" title="Yeni sohbet">Yeni</button><button class="dugme kucuk" id="ai-ayar" title="Ayarlar">⚙</button><button class="dugme kucuk" id="ai-kucult" title="Küçült" aria-label="Küçült">–</button><button class="dugme kucuk" id="ai-kapat" aria-label="Kapat">✕</button></div>
       <div id="ai-akis"></div>
       <div class="ai-baglam" id="ai-baglam"></div>
-      <form id="ai-form"><textarea id="ai-girdi" rows="2" placeholder="Kitaplarına sor… (Enter gönderir, Shift+Enter yeni satır)"></textarea><button class="dugme ana" type="submit">Gönder</button></form>`;
+      <div class="ai-fotolar" id="ai-fotolar" hidden></div>
+      <form id="ai-form"><button class="dugme" type="button" id="ai-foto-ekle" title="Fotoğraf ekle (yapıştırabilir ya da sürükleyebilirsin de)" aria-label="Fotoğraf ekle">🖼</button><input type="file" id="ai-foto-dosya" accept="image/*" multiple hidden><textarea id="ai-girdi" rows="2" placeholder="Kitaplarına sor ya da fotoğraf ekle… (Enter gönderir, Shift+Enter yeni satır)"></textarea><button class="dugme ana" type="submit">Gönder</button></form>`;
     document.body.append(d, p);
     pencereKur(p);
     d.onclick = () => (p.hidden ? panelAc() : panelKapat());
@@ -398,11 +491,21 @@ Kurallar:
     $("#ai-mod").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; ls.koy(MOD_LS, b.dataset.m); gorunumUygula(p); };
     $("#ai-kucult").onclick = () => (p.classList.contains("yuzen") ? kucult(p) : panelKapat());
     d.innerHTML = '<span class="yildiz">✦</span><span>Sor</span>';
-    $("#ai-yeni").onclick = () => { AI.mesajlar = []; AI.hata = ""; kaydetSohbet(); ciz(); };
+    $("#ai-yeni").onclick = () => { AI.mesajlar = []; AI.hata = ""; AI.foto = []; fotoCiz(); kaydetSohbet(); ciz(); };
     $("#ai-ayar").onclick = () => { const kutu = document.getElementById("ai-akis"); kutu.innerHTML = kurulumHtml(); kurulumBagla(); };
     $("#ai-form").onsubmit = (e) => { e.preventDefault(); const g = $("#ai-girdi"); const v = g.value; g.value = ""; gonder(v); };
     $("#ai-girdi").onkeydown = (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#ai-form").requestSubmit(); } };
+    $("#ai-foto-ekle").onclick = () => $("#ai-foto-dosya").click();
+    $("#ai-foto-dosya").onchange = (e) => { fotoEkle(e.target.files); e.target.value = ""; };
+    $("#ai-girdi").addEventListener("paste", (e) => { const l = [...(e.clipboardData?.files || [])].filter((f) => /^image\//.test(f.type)); if (l.length) { e.preventDefault(); fotoEkle(l); } });
+    p.addEventListener("dragover", (e) => { if ([...(e.dataTransfer?.items || [])].some((i) => i.kind === "file")) { e.preventDefault(); p.classList.add("surukle"); } });
+    p.addEventListener("dragleave", (e) => { if (!p.contains(e.relatedTarget)) p.classList.remove("surukle"); });
+    p.addEventListener("drop", (e) => { if (!e.dataTransfer?.files?.length) return; e.preventDefault(); p.classList.remove("surukle"); fotoEkle(e.dataTransfer.files); });
     document.getElementById("ai-akis").addEventListener("click", (e) => {
+      const fig = e.target.closest(".ai-gorsel");
+      if (fig) { const l = [...document.querySelectorAll("#ai-akis .ai-gorsel")]; isikKutusu(l.map((f) => ({ yol: f.dataset.gyol, baslik: f.dataset.gbas })), l.indexOf(fig)); return; }
+      const bf = e.target.closest(".ai-ben-foto img");
+      if (bf) { const k = document.createElement("div"); k.className = "ai-foto-buyuk"; k.setAttribute("role", "dialog"); k.setAttribute("aria-label", "Fotoğraf"); k.innerHTML = `<img src="${bf.src}" alt="Gönderdiğin fotoğraf"><button type="button" class="dugme kucuk" aria-label="Kapat">✕ Kapat</button>`; k.onclick = () => k.remove(); document.body.append(k); return; }
       const a = e.target.closest(".ai-kaynak"); if (!a) return;
       if (a.dataset.sayfaKod) {
         e.preventDefault();
