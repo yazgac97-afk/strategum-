@@ -74,7 +74,11 @@ Durum etiketleri:
   - Kısayol sayfası
   - Editoryal tarama
   - "Bu öğeyi bildir"
-- **Android:** `hazirla.py` yamaları yeni koda uygulanıyor (www üretimi denendi). APK derlenmedi ve imzalanmadı; brif üretim imzasını yasaklıyor. Gerçek cihaz, Back, süreç ölümü, galeri: **engellendi** (cihaz yok).
+- **Android 2.5:** APK, kullanıcının açık isteğiyle (20 Ara) mevcut sürüm anahtarıyla imzalandı.
+  - versionCode 12, versionName 2.5. jarsigner doğrulandı.
+  - Sertifika SHA-256 C8:F8:D7:69:…:43:04:99:97, 2.4 ile aynı; yerinde güncellenir.
+  - Paketteki www tarayıcıda 412×915 ve 884×1104'te açıldı: Bugün turu yerel depoya yazıyor, sunucuya istek yok, beş adım görünüyor, sayfa hatası yok (`kanit/apk25_*.png`).
+  - Gerçek cihazda kurulum, Back, süreç ölümü ve galeri: **engellendi** (cihaz yok).
 - **Windows:** %125 / %150 ölçek yalnız tarayıcı CSS benzetimi. Gerçek Windows'ta `baslat.vbs`, ikinci monitör ve yüksek DPI denenmedi.
 
 ## Ölçümler
