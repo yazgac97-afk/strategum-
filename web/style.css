@@ -972,3 +972,9 @@ textarea.kv-yazi { width: 100%; min-height: 110px; resize: vertical; font-family
 #kayit-uyari { position: fixed; z-index: 400; top: max(8px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(720px, calc(100vw - 24px));
   background: var(--yuzey2); color: var(--metin); border: 1px solid var(--status-error, var(--yanlis)); border-left-width: 4px; border-radius: var(--r-sm, 4px); padding: 10px 14px; font-size: .9rem; line-height: 1.45; box-shadow: 0 8px 28px rgba(0,0,0,.35); }
 #kayit-uyari .satir { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+/* 6.5 · sınav bütünlüğü: sınav sürerken asistanın giriş yolları kapalı (gönderim zaten engelli; burada görünürlük) */
+body.sinav-modu #ai-dugme, body.sinav-modu #alinti-balon [data-ab="sor"] { display: none !important; }
+body.sinav-modu #ai-panel #ai-form, body.sinav-modu #ai-panel #ai-fotolar { opacity: .45; pointer-events: none; }
+body.sinav-modu #ai-panel #ai-akis::before { content: "Sınav sürüyor: asistan sınav bitene kadar kapalı. Taslağın korunuyor."; display: block; margin: 8px; padding: 8px 10px; border: 1px solid var(--cizgi); border-left: 3px solid var(--status-warning, var(--sinyal)); border-radius: var(--r-sm, 4px); font-size: .85rem; }
+html[lang="en"] body.sinav-modu #ai-panel #ai-akis::before { content: "Exam in progress: the assistant stays closed until you submit. Your draft is kept."; }

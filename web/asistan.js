@@ -220,6 +220,7 @@ Kurallar:
     });
   }
   async function fotoEkle(dosyalar) {
+    if (document.body.classList.contains("sinav-modu")) { AI.hata = "Sınav modundasın: fotoğraf ekleme sınav bitene kadar kapalı."; ciz(); return; }
     const l = [...(dosyalar || [])].filter((f) => /^image\//.test(f.type));
     if (!l.length) return;
     for (const f of l) {
