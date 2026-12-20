@@ -141,17 +141,21 @@ function sayfaKavram(id, adim) {
     <section class="kv-govde" id="kv-govde">
       <div class="kv-adim-ust"><span class="ust-etiket">${sira + 1} / ${KV_ADIMLAR.length} · ${KV_ADIMLAR[sira][1]}</span><span class="ara-bosluk"></span>
         ${yalnizTr ? `<span class="etiket dil" title="Bu kavram dersi şimdilik yalnız Türkçe hazır. Dil ayarın değişmedi; ilerleme dilden bağımsız tek kayıtta tutulur.">Yalnız TR</span>` : ""}
-        <span class="soluk kucuk">~${K.sure_dk} dk</span></div>
+        <span class="soluk kucuk">${(() => { const kalan = KV_ADIMLAR.filter(([a]) => !kvAdimBitti(K, a)).length; const dk = Math.max(1, Math.round(K.sure_dk * kalan / KV_ADIMLAR.length)); return kalan ? `Ders ~${K.sure_dk} dk · kalan ~${dk} dk` : `Ders ~${K.sure_dk} dk · adımlar tamam`; })()}</span></div>
       <h1 data-icerik style="margin:0">${esc(K.baslik)}</h1>
-      <div class="kv-mobil-adim" role="tablist">${KV_ADIMLAR.map(([a, ad], i) => `<button type="button" class="dugme kucuk ${a === adim ? "ana" : ""}" data-adim="${a}">${kvAdimBitti(K, a) ? "✓ " : `${i + 1}. `}${ad}</button>`).join("")}</div>
+      <nav class="kv-mobil-adim" aria-label="Ders adımları"><ol>${KV_ADIMLAR.map(([a, ad], i) => `<li><button type="button" class="${a === adim ? "aktif" : ""} ${kvAdimBitti(K, a) ? "bitti" : ""}" data-adim="${a}" ${a === adim ? 'aria-current="step"' : ""}><span class="no">${kvAdimBitti(K, a) ? "✓" : i + 1}</span><span>${ad}</span></button></li>`).join("")}</ol></nav>
       <div id="kv-adim"></div>
       <div class="kv-alt">
         ${sira > 0 ? `<button class="dugme" data-adim="${KV_ADIMLAR[sira - 1][0]}">‹ ${KV_ADIMLAR[sira - 1][1]}</button>` : "<span></span>"}
-        ${sira < KV_ADIMLAR.length - 1 ? `<button class="dugme" data-adim="${KV_ADIMLAR[sira + 1][0]}" id="kv-sonraki">${KV_ADIMLAR[sira + 1][1]} ›</button>` : `<a class="dugme" href="#/kavram">Tüm kavramlar</a>`}
+        ${sira < KV_ADIMLAR.length - 1 ? (kvAdimBitti(K, adim) ? `<button class="dugme" data-adim="${KV_ADIMLAR[sira + 1][0]}" id="kv-sonraki">${KV_ADIMLAR[sira + 1][1]} ›</button>` : `<span class="soluk kucuk">Başka adıma yukarıdaki adım listesinden geçebilirsin.</span>`) : `<a class="dugme" href="#/kavram">Tüm kavramlar</a>`}
       </div>
     </section>
     <aside class="kv-yan" id="kv-yan"></aside></div>`;
-  ana().querySelectorAll("[data-adim]").forEach((b) => b.onclick = () => { location.hash = `#/kavram/${id}/${b.dataset.adim}`; });
+  ana().querySelectorAll("[data-adim]").forEach((b) => b.onclick = () => {
+    const o = kvAktif?.oge;   // 6.5: yarım kalan soru sessizce atlanmaz; seçimler taslakta kalır, çözülmüş sayılmaz
+    if (b.dataset.adim !== adim && o && !o.cevaplandi && o.secimVar && !confirm("Bu soruyu henüz kontrol etmedin. Seçimlerin saklanır ama soru çözülmüş sayılmaz. Başka adıma geçilsin mi?")) return;
+    location.hash = `#/kavram/${id}/${b.dataset.adim}`;
+  });
   const kap = document.getElementById("kv-adim");
   ({ ogren: kvOgren, hatirla: kvHatirla, ayirt: kvAyirt, uygula: kvUygula, tekrar: kvTekrar })[adim](K, kap);
   kvYanCiz(K);
@@ -203,9 +207,11 @@ function kvSebepBagla(kap, K, anahtar) {
   });
 }
 function kvGeriHtml({ dogru, kendi, beklenen, neden, K, derste }) {
+  // 6.5 (S05): doğru cevapta seçilen cevap bir kez, belirleyici neden ve kaynak; yanlışta seçilen, beklenen ve kural
+  const tek = dogru && (kendi === beklenen || !beklenen);
   return `<div class="kv-geri ${dogru ? "iyi" : "kotu"}" role="status"><h4 style="color:${dogru ? "var(--status-success)" : "var(--status-error)"}">${dogru ? "✓ Doğru" : "✗ Henüz değil"}</h4>
-    <dl><dt>Senin seçimin</dt><dd data-icerik>${kendi}</dd><dt>Beklenen</dt><dd data-icerik>${beklenen}</dd>
-    <dt>Belirleyici neden</dt><dd data-icerik>${esc(neden)}</dd><dt>İlgili kural</dt><dd data-icerik>${esc(K.kural.ifade)}</dd></dl>
+    <dl>${tek ? `<dt>Cevabın</dt><dd data-icerik>${kendi}</dd>` : `<dt>Senin seçimin</dt><dd data-icerik>${kendi}</dd><dt>Beklenen</dt><dd data-icerik>${beklenen}</dd>`}
+    <dt>Belirleyici neden</dt><dd data-icerik>${esc(neden)}</dd>${dogru ? "" : `<dt>İlgili kural</dt><dd data-icerik>${esc(K.kural.ifade)}</dd>`}</dl>
     <div class="satir" style="margin-top:8px">${derste ? `<a class="dugme kucuk" href="#/kavram/${K.id}/ogren">Derste aç</a>` : ""}${kvKaynakHtml((K.derin[1] || {}).kaynak?.slice(0, 1))}</div></div>`;
 }
 
@@ -282,6 +288,12 @@ function kvHatirla(K, kap) {
 function kvOgeCiz(K, kap, oge, ayar) {   // ayar: {anahtar, tur: "yardimsiz"|"farkli", baslik, sahne, bitince}
   const kv = kvp(K.id);
   const d = { seviye: 0, cozum: false, cevaplandi: false, secim: new Set(), sinif: {} };
+  // 6.5 (J3): yarım seçimler (sınıflandırma satırları, işaretli şıklar, kullanılan ipucu) yeniden çizim, katlama,
+  // tema değişimi ve yenilemede korunur. Yalnızca bu cihazda tutulur; kontrol edilince silinir.
+  const TASLAK = "strategum_kv_taslak";
+  const taslakAnahtar = `${K.id}|${ayar.anahtar || ayar.baslik}`;
+  const taslakYaz = () => { try { const t = JSON.parse(localStorage.getItem(TASLAK) || "{}"); if (d.cevaplandi) delete t[taslakAnahtar]; else t[taslakAnahtar] = { secim: [...d.secim], sinif: d.sinif, seviye: d.seviye, cozum: d.cozum, t: Date.now() }; localStorage.setItem(TASLAK, JSON.stringify(t)); } catch (e) { /* yok */ } };
+  try { const t = JSON.parse(localStorage.getItem(TASLAK) || "{}")[taslakAnahtar]; if (t && Date.now() - t.t < 7 * 864e5) { d.secim = new Set(t.secim || []); d.sinif = t.sinif || {}; d.seviye = t.seviye || 0; d.cozum = !!t.cozum; } } catch (e) { /* yok */ }
   const tip = oge.tip || (oge.maddeler ? "siniflandir" : "tek");
   const metinOzet = () => {
     if (tip === "siniflandir") return `${oge.sahne}\nHer maddeyi Gözlem / Çıkarım / Bilinmiyor olarak sınıflandır:\n` + oge.maddeler.map((m, i) => `${i + 1}. ${m.t}`).join("\n");
@@ -294,7 +306,8 @@ function kvOgeCiz(K, kap, oge, ayar) {   // ayar: {anahtar, tur: "yardimsiz"|"fa
     return [...dogruCoklu()].map((i) => `<div data-icerik>• ${esc(oge.secenekler[i].t)}</div>`).join("");
   };
   const ciz = () => {
-    kvAktif.oge = { ad: ayar.baslik, metin: metinOzet(), cevaplandi: d.cevaplandi, ipucuIsle: (n) => { if (d.cevaplandi) return; d.seviye = Math.max(d.seviye, n); ciz(); } };
+    taslakYaz();
+    kvAktif.oge = { ad: ayar.baslik, metin: metinOzet(), cevaplandi: d.cevaplandi, secimVar: d.secim.size > 0 || Object.keys(d.sinif).length > 0, ipucuIsle: (n) => { if (d.cevaplandi) return; d.seviye = Math.max(d.seviye, n); ciz(); } };
     const ipuclari = oge.ipuclari || (tip === "siniflandir" ? K.siniflandir.ipuclari : []);
     let govde = "";
     if (tip === "siniflandir") {
@@ -335,13 +348,13 @@ function kvOgeCiz(K, kap, oge, ayar) {   // ayar: {anahtar, tur: "yardimsiz"|"fa
       }
       geri = kvGeriHtml({ dogru, kendi, beklenen, neden, K, derste: !dogru }) + (!dogru ? kvSebepHtml(kv, ayar.anahtar) : "")
         + `<div class="satir" style="margin-top:6px"><span class="soluk kucuk">${d.cozum ? "Çözüm görüldüğü için çözülmüş sayılmadı." : dogru ? (d.seviye ? "İpucuyla çözüldü olarak kaydedildi." : (ayar.tur === "farkli" ? "Farklı örnekte hatırlandı olarak kaydedildi." : "Yardımsız çözüldü olarak kaydedildi.")) : "Bu öğe Hatalarım'a ve sonraki tekrara eklendi."}</span><span class="ara-bosluk"></span>
-          <button class="dugme hayalet" id="kv-o-tekrar">Yeniden dene</button><button class="dugme ana" id="kv-o-ileri">Devam ›</button></div>`;
+          ${dogru && !d.cozum ? "" : `<button class="dugme hayalet" id="kv-o-tekrar">Yeniden dene</button>`}<button class="dugme ana" id="kv-o-ileri">${esc(ayar.ileri || "Devam")} ›</button></div>`;
     }
     kap.innerHTML = `<div class="kart" style="display:flex;flex-direction:column;gap:10px">
       <div class="kv-adim-ust"><b>${esc(ayar.baslik)}</b>${oge.baglam ? `<span class="etiket">${esc(oge.baglam)}</span>` : ""}<span class="ara-bosluk"></span>${ayar.sayac ? `<span class="soluk kucuk mono">${ayar.sayac}</span>` : ""}</div>
       ${ayar.ilerleme != null ? `<div class="kv-ilerleme"><i style="width:${ayar.ilerleme}%"></i></div>` : ""}
       ${govde}
-      ${d.cevaplandi ? "" : `${ipuclari.length ? kvIpucuKutu(ipuclari, cozumHtml(), d) : ""}<div class="satir"><span class="soluk kucuk">${tip === "tek" ? "1–4 ya da A–D ile seç, Enter ile kontrol et." : ""}</span><span class="ara-bosluk"></span><button class="dugme ana" id="kv-o-kontrol">Kontrol et</button></div>`}
+      ${d.cevaplandi ? "" : `${ipuclari.length ? kvIpucuKutu(ipuclari, cozumHtml(), d) : ""}<div class="satir"><span class="soluk kucuk">${tip === "tek" ? `<span class="klavye-ipucu">1–4 ya da A–D ile seç, Enter ile kontrol et.</span>` : ""}</span><span class="ara-bosluk"></span><button class="dugme ana" id="kv-o-kontrol">Kontrol et</button></div>`}
       ${geri}</div>`;
     kap.querySelectorAll("[data-sec]").forEach((b) => b.onclick = () => sec(+b.dataset.sec));
     kap.querySelectorAll("[data-madde]").forEach((b) => b.onclick = () => { d.sinif[b.dataset.madde] = b.dataset.v; ciz(); });
@@ -437,6 +450,7 @@ function kvAyirt(K, kap) {
     }
     kvAktifOge = kvOgeCiz(K, kap, x.oge, {
       anahtar: x.anahtar, baslik: x.baslik, sayac: say, ilerleme: ilr, sahne: x.tur === "sahne" ? K.sahne.metin : null,
+      ileri: i < liste.length - 1 ? "Sonraki soruya geç" : "Uygula adımına geç",
       bitince: () => (i < liste.length - 1 ? git(i + 1) : (location.hash = `#/kavram/${K.id}/uygula`)),
     });
   };
@@ -463,6 +477,7 @@ function kvUygula(K, kap) {
     const u = K.uygula[i];
     kvAktifOge = kvOgeCiz(K, kap, u, {
       anahtar: u.id, baslik: `Uygulama senaryosu`, sayac: `${i + 1} / ${K.uygula.length}`, ilerleme: Math.round(i / K.uygula.length * 100),
+      ileri: i < K.uygula.length - 1 ? (i === 0 ? "İkinci örneğe geç" : `${i + 2}. örneğe geç`) : "Tekrar adımına geç",
       bitince: () => (i < K.uygula.length - 1 ? git(i + 1) : (location.hash = `#/kavram/${K.id}/tekrar`)),
     });
   };
@@ -518,7 +533,7 @@ function kvTekrar(K, kap) {
     const gCiz = () => {
       if (gi >= K.gecikmeli.length) { kvAktifOge = null; gk.innerHTML = `<p style="margin:0">Farklı örnek sınaması bitti. Yanlış kalanlar bir sonraki girişinde yeniden gelir.</p>`; return; }
       const og = K.gecikmeli[gi];
-      kvAktifOge = kvOgeCiz(K, gk, og, { anahtar: og.id, tur: "farkli", baslik: `Farklı örnek · ${og.baglam}`, sayac: `${gi + 1} / ${K.gecikmeli.length}`, bitince: () => { gi++; gCiz(); } });
+      kvAktifOge = kvOgeCiz(K, gk, og, { anahtar: og.id, tur: "farkli", baslik: `Farklı örnek · ${og.baglam}`, sayac: `${gi + 1} / ${K.gecikmeli.length}`, ileri: gi < K.gecikmeli.length - 1 ? "Sonraki örneğe geç" : "Sınamayı bitir", bitince: () => { gi++; gCiz(); } });
     };
     gCiz();
   }

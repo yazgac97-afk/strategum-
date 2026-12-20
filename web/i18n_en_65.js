@@ -9,6 +9,11 @@ Object.assign(window.I18N_EN = window.I18N_EN || {}, {
   "Bugün’e dön": "Back to Today", "Serbest tur: takvime yazılmadı.": "Free round: not written to the schedule.",
   "vadesi gelen kart (toplam)": "cards due (total)", "Kart turu": "Card round",
   "İlerleme başka bir pencerede değişti.": "Progress changed in another window.",
+  "Kitaplarına sor ya da fotoğraf ekle…": "Ask your books or add a photo…", "Cevabın": "Your answer", "İkinci örneğe geç": "Go to the second case",
+  "Tekrar adımına geç": "Go to the review step", "Sonraki soruya geç": "Next question", "Uygula adımına geç": "Go to the apply step",
+  "Sonraki örneğe geç": "Next case", "Sınamayı bitir": "Finish the check", "Ders adımları": "Lesson steps", "Başka adıma yukarıdaki adım listesinden geçebilirsin.": "Use the step list above to go to another step.",
+  "Kartı çevir, sonra Sonraki ya da bir değerlendirme ile geç.": "Flip the card, then go on with Next or a rating.",
+  "Cevabı görünce nasıl bildiğini seç; seçim seni sonraki karta geçirir. Önceki / Sonraki değerlendirmeden gezer.": "After seeing the answer, rate how well you knew it; rating moves you on. Previous / Next browse without rating.",
 });
 (window.I18N_EN_KALIP = window.I18N_EN_KALIP || []).unshift(
   [/^Bugün · (\d+) dk$/, "Today · $1 min"],
@@ -39,6 +44,9 @@ Object.assign(window.I18N_EN = window.I18N_EN || {}, {
   [/^(.+) adımına dön$/, "back to $1"],
   [/^Süreler örnek hızlara göre: kart (\d+) sn, gözlem (\d+) sn, senaryo (\d+) sn, zor soru (\d+) sn, hata (\d+) sn\.$/, "Times use these speeds: card $1 s, observation $2 s, scenario $3 s, hard question $4 s, mistake $5 s."],
   [/^(\d+) \/ (\d+) · turda kalan (\d+)$/, "$1 / $2 · $3 left in round"],
+  [/^(\d+)\. örneğe geç$/, "Go to case $1"],
+  [/^Ders ~(\d+) dk · kalan ~(\d+) dk$/, "Lesson ~$1 min · ~$2 min left"],
+  [/^Ders ~(\d+) dk · adımlar tamam$/, "Lesson ~$1 min · steps done"],
   [/^genel isabet · (\d+) cevap$/, "overall accuracy · $1 answers"],
   [/^(\d+) \/ (\d+) XP · hedefe ulaştın$/, "$1 / $2 XP · goal reached"],
 );

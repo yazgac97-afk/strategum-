@@ -993,3 +993,18 @@ a.sirada > span:not(.soluk) { color: var(--interactive-accent); }
 .plan-adim .adet { display: block; margin-top: 2px; }
 .plan-adim.bitti b { color: var(--foreground-secondary); }
 #bugun-ikincil a.sirada.kavram-bugun { border: 0; box-shadow: none; background: none; padding-left: 2px; margin: 0; }
+
+/* 6.5 (S07): dokunmatikte klavye ipuçları yalnızca fiziksel klavye kullanılınca */
+@media (pointer: coarse) { html:not(.fiziksel-klavye) .klavye-ipucu { display: none !important; } }
+
+/* 6.5 (S06): telefonda beş adımın hepsi görünür; yatay kaydırma yok */
+@media (max-width: 900px) {
+  .kv-mobil-adim { display: block !important; overflow: visible !important; margin: 6px 0 2px; }
+  .kv-mobil-adim ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .kv-mobil-adim li { flex: 1 1 auto; }
+  .kv-mobil-adim button { width: 100%; min-height: 44px; display: flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--border-default); border-radius: var(--r-sm, 4px); background: transparent; color: var(--foreground-secondary); font: inherit; font-size: .88rem; text-align: left; }
+  .kv-mobil-adim button .no { font-family: var(--font-mono); font-size: .78rem; min-width: 1.2em; }
+  .kv-mobil-adim button.bitti { color: var(--foreground-primary); }
+  .kv-mobil-adim button.bitti .no { color: var(--status-success); }
+  .kv-mobil-adim button.aktif { border-color: var(--interactive-accent); color: var(--foreground-primary); box-shadow: inset 0 -2px 0 var(--interactive-accent); font-weight: 600; }
+}

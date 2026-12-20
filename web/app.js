@@ -110,6 +110,15 @@ function soruKaydet(qid, dogruMu) {
 }
 
 /* ---------------- yardımcılar ---------------- */
+/* 6.5 (S07): dokunmatik ekranda klavye kısayolu ipuçları gizlenir; fiziksel klavye kullanılınca görünür olur */
+(function () {
+  const isaretle = (e) => {
+    if (e.isComposing || (e.target && e.target.closest && e.target.closest("input, textarea, select, [contenteditable]"))) return;
+    if (/^(Arrow|Enter$| $|Tab$|[1-4a-dA-D]$)/.test(e.key)) document.documentElement.classList.add("fiziksel-klavye");
+  };
+  document.addEventListener("keydown", isaretle, true);
+  document.addEventListener("pointerdown", (e) => { if (e.pointerType === "touch") document.documentElement.classList.remove("fiziksel-klavye"); }, true);
+})();
 function bildir(m) {
   const b = document.getElementById("bildirim");
   b.textContent = m; b.classList.add("goster");
@@ -1165,10 +1174,10 @@ function kartOturumu(liste, baslik, yeni = false, serbest = false, secenek = {})
       <div class="flash"><div class="flash-ic">
         <div class="flash-yuz"><small data-icerik>${esc(kitapAd(x.m.kitap))} · ${esc(x.m.baslik)}</small><span data-icerik>${esc(x.k.on)}</span></div>
         <div class="flash-yuz arka"><small>Cevap</small><span data-icerik>${esc(x.k.arka)}</span></div></div></div>
-      <div class="degerlendir" id="deg"><button class="dugme ana" id="cevir">Cevabı göster (boşluk)</button></div>
+      <div class="degerlendir" id="deg"><button class="dugme ana" id="cevir">Cevabı göster<span class="klavye-ipucu"> (boşluk)</span></button></div>
       <div class="kart-gezinti">
         <button class="dugme kucuk" id="k-onceki" ${i > 0 ? "" : "disabled"}>‹ Önceki</button>
-        <span class="soluk kucuk">${serbest ? "Kartı çevir, sonra Sonraki ya da bir değerlendirme ile geç (← → tuşları da çalışır)." : "Cevabı görünce nasıl bildiğini seç; seçim seni sonraki karta geçirir. ← → ile değerlendirmeden de gezebilirsin."}</span>
+        <span class="soluk kucuk">${serbest ? "Kartı çevir, sonra Sonraki ya da bir değerlendirme ile geç." : "Cevabı görünce nasıl bildiğini seç; seçim seni sonraki karta geçirir. Önceki / Sonraki değerlendirmeden gezer."}</span>
         <button class="dugme kucuk" id="k-sonraki">${i < liste.length - 1 ? "Sonraki ›" : "Bitir ›"}</button>
       </div></div>`;
     $(".flash").onclick = () => { const f = $(".flash"); f.classList.toggle("cevrik"); yuzKaydet(f.classList.contains("cevrik")); if (f.classList.contains("cevrik")) dugmeler(); };
@@ -1185,7 +1194,7 @@ function kartOturumu(liste, baslik, yeni = false, serbest = false, secenek = {})
   }
   function dugmeler() {
     if ($("#deg [data-q]")) return;
-    $("#deg").innerHTML = ["Tekrar", "Zor", "İyi", "Kolay"].map((t, n) => `<button class="dugme ${n === 2 ? "ana" : ""}" data-q="${n}">${n + 1} · ${t} ›</button>`).join("");
+    $("#deg").innerHTML = ["Tekrar", "Zor", "İyi", "Kolay"].map((t, n) => `<button class="dugme ${n === 2 ? "ana" : ""}" data-q="${n}"><span class="klavye-ipucu">${n + 1} · </span>${t} ›</button>`).join("");
     $("#deg").querySelectorAll("[data-q]").forEach((b) => b.onclick = (e) => { e.stopPropagation(); degerlendir(+b.dataset.q); });
   }
   function degerlendir(n) {

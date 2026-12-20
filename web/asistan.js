@@ -484,7 +484,7 @@ Kurallar:
       <div id="ai-akis"></div>
       <div class="ai-baglam" id="ai-baglam"></div>
       <div class="ai-fotolar" id="ai-fotolar" hidden></div>
-      <form id="ai-form"><button class="dugme" type="button" id="ai-foto-ekle" title="Fotoğraf ekle (yapıştırabilir ya da sürükleyebilirsin de)" aria-label="Fotoğraf ekle">🖼</button><input type="file" id="ai-foto-dosya" accept="image/*" multiple hidden><textarea id="ai-girdi" rows="2" placeholder="Kitaplarına sor ya da fotoğraf ekle… (Enter gönderir, Shift+Enter yeni satır)"></textarea><button class="dugme ana" type="submit">Gönder</button></form>`;
+      <form id="ai-form"><button class="dugme" type="button" id="ai-foto-ekle" title="Fotoğraf ekle (yapıştırabilir ya da sürükleyebilirsin de)" aria-label="Fotoğraf ekle">🖼</button><input type="file" id="ai-foto-dosya" accept="image/*" multiple hidden><textarea id="ai-girdi" rows="2" placeholder="Kitaplarına sor ya da fotoğraf ekle…"></textarea><button class="dugme ana" type="submit">Gönder</button></form>`;
     document.body.append(d, p);
     pencereKur(p);
     d.onclick = () => (p.hidden ? panelAc() : panelKapat());
