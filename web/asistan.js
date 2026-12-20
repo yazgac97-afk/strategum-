@@ -159,7 +159,13 @@ Kurallar:
 - Kitapların kaynaksız/tartışmalı iddialarını "kitaba göre" diye çerçevele; gerektiğinde bilimsel kanıtın ne dediğini de söyle.
 - Rıza ve saygı: sinyaller olasılık bildirir, izin değildir; geri çekilme, belirsizlik ya da "hayır" duraksama demektir. Manipülatif ya da rızayı aşan taktikleri öğretme.
 
-- Fotoğraflar: kullanıcı fotoğraf gönderebilir. Önce fotoğrafta doğrudan görüleni tarif et (vücut bölgeleri, jestler, ifade, mesafe, bağlam), sonra kitaplara dayanarak olası yorumları ver, en sonda fotoğraftan bilinemeyenleri söyle. Tek bir kareden kesin niyet ya da duygu çıkarma. Fotoğraftaki kişinin kim olduğunu tahmin etme; tanıdığın biri olsa bile ismini söyleme.
+- Fotoğraflar: kullanıcı fotoğraf gönderebilir. Fotoğraflı her cevabı şu sırayla ve bu kalın başlıklarla yaz (yanıt dili İngilizceyse başlıkları İngilizce yaz: **What is visible**, **What this photo cannot tell us**, **What the book says**, **Other explanations**, **A question to check**):
+  1. **Görülen:** Yalnızca karede doğrudan görülen ayrıntılar (vücut bölgeleri, el/kol konumu, ifade, mesafe, kadrajda olmayanlar). Yorum katma; ör. "Kollar göğüs hizasında çapraz duruyor. Yüz kadrajda görünmüyor."
+  2. **Bu kareden bilinemeyen:** Tek kareden kişinin ne düşündüğünü, ne hissettiğini ya da neden böyle durduğunu bilemeyeceğimizi açıkça söyle; eksik bağlamı (öncesi/sonrası, ortam, kişinin olağan duruşu) say.
+  3. **Kitapta geçen yorum:** Yazarın görüşünü koşullu kipte ver ("Pease'e göre bu duruş çoğu zaman … olarak okunur") ve kaynak etiketi koy; bulduysan ilgili kitap görselini [[gorsel:anahtar]] ile göster. Kitabın söylediği ile bu fotoğrafın gösterdiğini karıştırma.
+  4. **Diğer olası açıklamalar:** En az iki makul alternatif (ör. ortamın sıcaklığı, rahatlık, alışkanlık, yorgunluk).
+  5. **Kontrol için soru:** Kullanıcıya bağlamı netleştirecek tek bir soru sor (ör. "Duruşu konuşmanın hangi anında değişti?").
+  Asla kişiyi tanımlama ya da kim olduğunu tahmin etme; bir jestin yalanı, saldırganlığı, ilgiyi, niyeti ya da kişiliği kanıtladığını söyleme. Kanıt yoksa boşluğu görünür kıl.
 - Cevabını görsellerle destekle: bir jesti, ifadeyi ya da duruşu anlatırken veya kullanıcının fotoğrafını kitaptaki örneklerle karşılaştırırken gorsel_bul aracıyla kitaptaki görselleri ara ve en uygun 1-3 tanesini cevabının içinde [[gorsel:anahtar]] yazarak göster (anahtarı araç sonucundan aynen kopyala; uydurma). Görselin altına uygulama kitaptaki anlamını kendisi yazar.
 - Kitaptan gelen bilgiyi (yazarın görüşü) kendi açıklamandan ayır: kitaptan gelen her cümleye kaynak etiketi koy; etiketsiz cümleler senin açıklaman sayılır. Uygulamanın "Strategum özgün örneği" diye işaretlediği örnekleri kitap alıntısı gibi sunma.${ogretmenEki}
 
@@ -193,7 +199,7 @@ Kurallar:
   // API'ye giden kopya: son 2 kullanıcı mesajı dışındaki fotoğraflar küçük kopyayla gider (maliyet ve boyut)
   function gonderilecek() {
     const idx = AI.mesajlar.map((m, i) => (kullaniciMi(m) && Array.isArray(m.content) ? i : -1)).filter((i) => i >= 0).slice(-2);
-    return AI.mesajlar.map((m, i) => (Array.isArray(m.content) && m.role === "user" && !idx.includes(i)) ? { ...m, content: m.content.map((b) => b.type === "image" && FOTO_KUCUK.has(b.source.data) ? { ...b, source: { ...b.source, data: FOTO_KUCUK.get(b.source.data) } } : b) } : m);
+    return AI.mesajlar.map(({ role, content }) => ({ role, content })).map((m, i) => (Array.isArray(m.content) && m.role === "user" && !idx.includes(i)) ? { ...m, content: m.content.map((b) => b.type === "image" && FOTO_KUCUK.has(b.source.data) ? { ...b, source: { ...b.source, data: FOTO_KUCUK.get(b.source.data) } } : b) } : m);
   }
   function kaydetSohbet() {
     let m = AI.mesajlar; if (m.length > 40) m = m.slice(-40); while (m.length && !kullaniciMi(m[0])) m = m.slice(1);
@@ -269,8 +275,22 @@ Kurallar:
         if (son.role === "user" && kullaniciMi(son)) { $("#ai-girdi") && ($("#ai-girdi").value = son.content.filter((b) => b.type === "text").map((b) => b.text).join("\n")); geriAl(); break; }
       }
     }
+    if (fotolar.length) fotoCevapDenetle();
     AI.mesgul = false; AI.iptal = null; ogretmenEki = ""; kaydetSohbet(); ciz();
   }
+  /* 6.5 (S09): fotoğraflı cevapta "bu kareden ne bilinemez" bölümü yoksa ya da yorum sınırdan önce geldiyse
+     uygulama bunu cevabın altında görünür kılar (modelin kendini doğrulamasına güvenmez). */
+  const SINIR_RE = /bilinemeyen|bilinemez|bilemeyiz|bilemeyiz|cannot tell|can't tell|cannot know|can't know|what this photo cannot/i;
+  const YORUM_RE = /kitapta geçen yorum|kitaplara göre|what the book says|according to/i;
+  function fotoCevapDenetle() {
+    const son = AI.mesajlar.at(-1); if (!son || son.role !== "assistant") return;
+    const metin = (son.content || []).filter((b) => b.type === "text").map((b) => b.text).join("\n");
+    if (!metin) return;
+    const sinir = metin.search(SINIR_RE), yorum = metin.search(YORUM_RE);
+    if (sinir < 0) son._not = "Bu cevap, fotoğraftan neyin bilinemeyeceğini belirtmiyor. Tek bir kare niyet, duygu ya da kişilik hakkında kesin bilgi vermez.";
+    else if (yorum >= 0 && yorum < sinir) son._not = "Bu cevapta yorum, fotoğrafın sınırlarından önce geliyor. Önce yalnızca görüleni ve bilinemeyeni oku.";
+  }
+  window.asistanFotoCevapDenetle = (metin) => { const m = { role: "assistant", content: [{ type: "text", text: metin }] }; AI.mesajlar.push(m); fotoCevapDenetle(); AI.mesajlar.pop(); return m._not || null; };   // test için
   function durdur() { if (AI.iptal) AI.iptal.abort(); }
 
   /* ---------- görünüm ---------- */
@@ -327,7 +347,7 @@ Kurallar:
     for (const m of AI.mesajlar) {
       if (m.role === "user" && typeof m.content === "string") html += `<div class="ai-mesaj ben">${esc(m.content).replace(/\n/g, "<br>")}</div>`;
       else if (kullaniciMi(m)) html += `<div class="ai-mesaj ben"><div class="ai-ben-foto">${m.content.filter((b) => b.type === "image").map((b) => `<img src="data:${b.source.media_type};base64,${FOTO_KUCUK.get(b.source.data) || b.source.data}" alt="Gönderdiğin fotoğraf" data-buyut="${b.source.data.length > 60000 ? "tam" : "kucuk"}">`).join("")}</div>${m.content.filter((b) => b.type === "text").map((b) => esc(b.text).replace(/\n/g, "<br>")).join("<br>")}</div>`;
-      else if (m.role === "assistant") { const ic = asistanHtml(m.content); if (ic) html += `<div class="ai-mesaj o"><div class="ai-tur"><span class="kv-etiket ai" title="Bu yanıt dil modeli tarafından üretildi. Kitaptan gelen bilgiler kaynak etiketleriyle gösterilir.">✦ Model üretimi</span></div>${ic}</div>`; }
+      else if (m.role === "assistant") { const ic = asistanHtml(m.content); if (ic) html += `<div class="ai-mesaj o"><div class="ai-tur"><span class="kv-etiket ai" title="Bu yanıt dil modeli tarafından üretildi. Kitaptan gelen bilgiler kaynak etiketleriyle gösterilir.">✦ Model üretimi</span></div>${ic}${m._not ? `<div class="ai-uyari" role="note">⚠ ${esc(m._not)}</div>` : ""}</div>`; }
     }
     if (AI.mesgul) html += `<div class="ai-mesaj o yaziyor"><span></span><span></span><span></span></div><button type="button" class="dugme kucuk" id="ai-durdur" style="align-self:flex-start">■ Durdur</button>`;
     else if (navigator.onLine === false) html += `<div class="ai-hata" style="border-style:dashed">Çevrimdışı: asistan şu an yanıt veremez. Dersler, kartlar ve testler çalışmaya devam eder.</div>`;
