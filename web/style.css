@@ -967,3 +967,8 @@ textarea.kv-yazi { width: 100%; min-height: 110px; resize: vertical; font-family
 .ai-foto-buyuk { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, .9); display: grid; place-items: center; padding: 16px; cursor: zoom-out; }
 .ai-foto-buyuk img { max-width: 100%; max-height: calc(100vh - 80px); object-fit: contain; }
 .ai-foto-buyuk button { position: fixed; top: 12px; right: 12px; }
+
+/* 6.5 · kayıt uyarısı: çakışma ya da kayıt hatası (kapanmaz, kullanıcı seçer) */
+#kayit-uyari { position: fixed; z-index: 400; top: max(8px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(720px, calc(100vw - 24px));
+  background: var(--yuzey2); color: var(--metin); border: 1px solid var(--status-error, var(--yanlis)); border-left-width: 4px; border-radius: var(--r-sm, 4px); padding: 10px 14px; font-size: .9rem; line-height: 1.45; box-shadow: 0 8px 28px rgba(0,0,0,.35); }
+#kayit-uyari .satir { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }

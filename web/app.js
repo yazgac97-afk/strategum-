@@ -29,10 +29,53 @@ function bosIlerleme() {
   };
 }
 let kayitZaman = null;
+/* Kayıt durumu (masaüstü): sunucu her yazımda dosyanın sürüm izini (rev) döndürür. Başka bir pencere dosyayı
+   değiştirdiyse sunucu 409 verir; bu pencere sessizce üzerine yazmaz, kullanıcıya sorar. */
+const KAYIT = { rev: null, cakisma: false, hata: false, ucusta: null, bekleyen: false };
+function ilerlemeOkuYanit(r) { KAYIT.rev = r.headers.get("X-Strategum-Rev") || null; return r.json(); }
+function ilerlemeSunucuyaYaz(zorla) {
+  if (KAYIT.cakisma && !zorla) return Promise.resolve(false);
+  if (KAYIT.ucusta) { KAYIT.bekleyen = true; return KAYIT.ucusta; }   // sıra: rev bir önceki yanıta bağlı
+  const govde = JSON.stringify(P);
+  const h = { "Content-Type": "application/json", "X-Strategum": "1" };
+  if (KAYIT.rev) h["X-Strategum-Rev"] = KAYIT.rev;
+  if (zorla) h["X-Strategum-Zorla"] = "1";
+  KAYIT.ucusta = fetch("/api/ilerleme", { method: "POST", headers: h, body: govde, keepalive: govde.length < 60000 })
+    .then(async (r) => {
+      if (r.status === 409) { KAYIT.cakisma = true; kayitUyari("cakisma"); return false; }
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json(); if (j.rev) KAYIT.rev = j.rev;
+      KAYIT.cakisma = false; if (KAYIT.hata) { KAYIT.hata = false; kayitUyari(null); }
+      return true;
+    })
+    .catch(() => { KAYIT.hata = true; kayitUyari("hata"); return false; })
+    .finally(() => { KAYIT.ucusta = null; if (KAYIT.bekleyen) { KAYIT.bekleyen = false; ilerlemeSunucuyaYaz(); } });
+  return KAYIT.ucusta;
+}
+function kayitUyari(tur) {
+  let u = document.getElementById("kayit-uyari");
+  if (!tur) { if (u) u.remove(); return; }
+  if (!u) { u = document.createElement("div"); u.id = "kayit-uyari"; u.setAttribute("role", "alert"); document.body.appendChild(u); }
+  const en = window.DIL && DIL.get && DIL.get().arayuz === "en";
+  if (tur === "cakisma") {
+    u.innerHTML = en
+      ? `<b>Progress changed in another window.</b> This window stopped saving so neither copy is overwritten silently. <span class="satir"><button class="dugme ana kucuk" data-k="yukle">Load the other window's progress</button><button class="dugme kucuk" data-k="zorla">Keep this window's progress</button></span>`
+      : `<b>İlerleme başka bir pencerede değişti.</b> İki kopyadan biri sessizce silinmesin diye bu pencere kaydetmeyi durdurdu. <span class="satir"><button class="dugme ana kucuk" data-k="yukle">Öbür penceredeki ilerlemeyi yükle</button><button class="dugme kucuk" data-k="zorla">Bu penceredekini kaydet</button></span>`;
+  } else {
+    u.innerHTML = en
+      ? `<b>Progress could not be saved.</b> Is the console window still open? Your changes stay in this window. <span class="satir"><button class="dugme ana kucuk" data-k="tekrar">Try again</button></span>`
+      : `<b>İlerleme kaydedilemedi.</b> Konsol penceresi açık mı? Değişikliklerin bu pencerede duruyor. <span class="satir"><button class="dugme ana kucuk" data-k="tekrar">Yeniden dene</button></span>`;
+  }
+  u.onclick = (e) => {
+    const k = e.target.closest("button")?.dataset.k; if (!k) return;
+    if (k === "yukle") location.reload();
+    else if (k === "zorla") { if (confirm(en ? "Overwrite the progress saved by the other window with this window's progress?" : "Öbür pencerenin kaydettiği ilerleme, bu penceredekiyle değiştirilsin mi? (Bugünün yedeği klasörde kalır.)")) ilerlemeSunucuyaYaz(true).then((ok) => { if (ok) { kayitUyari(null); bildir(en ? "Saved" : "Kaydedildi"); } }); }
+    else if (k === "tekrar") ilerlemeSunucuyaYaz();
+  };
+}
 function kaydet(hemen) {
   clearTimeout(kayitZaman);
-  const yap = () => fetch("/api/ilerleme", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(P) })
-    .catch(() => bildir("İlerleme kaydedilemedi — konsol penceresi açık mı?"));
+  const yap = () => ilerlemeSunucuyaYaz();
   if (hemen) yap(); else kayitZaman = setTimeout(yap, 400);
 }
 function mp(mid) { return (P.moduller[mid] ||= { okunan: [], test: 0, test_sayi: 0, gorsel: 0, senaryo: 0, puf: false }); }
@@ -1294,14 +1337,14 @@ function sayfaAyarlar() {
     try { const v = JSON.parse(await e.target.files[0].text()); if (!v.ayarlar) throw 0; P = Object.assign(bosIlerleme(), v); kaydet(true); temaUygula(); yanCiz(); bildir("İlerleme yüklendi"); }
     catch { bildir("Bu dosya bir ilerleme dosyası değil."); }
   };
-  $("#kapat").onclick = async () => { kaydet(true); await new Promise((r) => setTimeout(r, 300)); try { await fetch("/api/kapat", { method: "POST" }); } catch (e) { /* kapandı */ } ana().innerHTML = '<div class="bos"><h2>Uygulama kapatıldı</h2><p>Bu pencereyi kapatabilirsin. Yeniden açmak için masaüstündeki Strategum simgesine tıkla.</p></div>'; };
+  $("#kapat").onclick = async () => { kaydet(true); await new Promise((r) => setTimeout(r, 300)); try { await fetch("/api/kapat", { method: "POST", headers: { "X-Strategum": "1" } }); } catch (e) { /* kapandı */ } ana().innerHTML = '<div class="bos"><h2>Uygulama kapatıldı</h2><p>Bu pencereyi kapatabilirsin. Yeniden açmak için masaüstündeki Strategum simgesine tıkla.</p></div>'; };
   $("#sifirla").onclick = () => { if (confirm("Tüm ilerleme silinsin mi? (Günlük yedekler klasörde kalır.)")) { P = bosIlerleme(); kaydet(true); temaUygula(); yanCiz(); sayfaAyarlar(); bildir("Sıfırlandı"); } };
 }
 
 /* ---------------- başlat ---------------- */
 async function baslat() {
   try {
-    const [ic, il] = await Promise.all([fetch("/api/icerik").then((r) => r.json()), fetch("/api/ilerleme").then((r) => r.json())]);
+    const [ic, il] = await Promise.all([fetch("/api/icerik").then((r) => r.json()), fetch("/api/ilerleme").then(ilerlemeOkuYanit)]);
     D = ic;
     const bos = bosIlerleme();
     P = il && il.surum === 3 ? { ...bos, ...il, ayarlar: { ...bos.ayarlar, ...(il.ayarlar || {}) } } : bos;

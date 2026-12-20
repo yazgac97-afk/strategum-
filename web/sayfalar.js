@@ -577,7 +577,7 @@ function sayfaAyarlar() {
       if (!ok) return; P = Object.assign(bosIlerleme(), v); kaydet(true); temaUygula(); yanCiz(); bildir(t("İlerleme yüklendi")); sayfaAyarlar(); }
     catch { bildir(t("Bu dosya bir ilerleme dosyası değil.")); }
   };
-  $("#kapat").onclick = async () => { kaydet(true); await new Promise((r) => setTimeout(r, 300)); try { await fetch("/api/kapat", { method: "POST" }); } catch (e) { /* kapandı */ } ana().innerHTML = '<div class="bos"><h2>Uygulama kapatıldı</h2><p>Bu pencereyi kapatabilirsin. Yeniden açmak için masaüstündeki Strategum simgesine tıkla.</p></div>'; };
+  $("#kapat").onclick = async () => { kaydet(true); await new Promise((r) => setTimeout(r, 300)); try { await fetch("/api/kapat", { method: "POST", headers: { "X-Strategum": "1" } }); } catch (e) { /* kapandı */ } ana().innerHTML = '<div class="bos"><h2>Uygulama kapatıldı</h2><p>Bu pencereyi kapatabilirsin. Yeniden açmak için masaüstündeki Strategum simgesine tıkla.</p></div>'; };
   $("#sifirla").onclick = async () => { if (await KABUK.onayla({ baslik: t("Tüm ilerleme silinsin mi?"), metin: t("XP, seri, test geçmişi, kart takvimi ve alıntılar silinir. Günlük yedekler klasörde kalır."), evet: t("Sıfırla") })) { P = bosIlerleme(); kaydet(true); temaUygula(); yanCiz(); sayfaAyarlar(); bildir(t("Sıfırlandı")); } };
   $("#ayar-ara").oninput = (e) => { const q = KABUK.katla(e.target.value); ana().querySelectorAll(".ayar-bolum").forEach((s) => { s.hidden = q && !KABUK.katla(s.textContent).includes(q); }); };
   if (hedefB) setTimeout(() => { const el = document.getElementById("b-" + ({ ogrenme: "ogrenme", tema: "tema", dil: "dil", tipografi: "tipografi", ai: "ai", veri: "veri", gezinme: "gezinme", erisim: "erisim" }[hedefB] || hedefB)); el?.scrollIntoView({ block: "start" }); }, 30);
@@ -614,7 +614,7 @@ function yonlendir() {
 /* ---------------- başlat ---------------- */
 async function baslat() {
   try {
-    const [ic, il] = await Promise.all([fetch("/api/icerik").then((r) => r.json()), fetch("/api/ilerleme").then((r) => r.json())]);
+    const [ic, il] = await Promise.all([fetch("/api/icerik").then((r) => r.json()), fetch("/api/ilerleme").then(ilerlemeOkuYanit)]);
     D = ic;
     const bos = bosIlerleme();
     P = il && il.surum === 3 ? { ...bos, ...il, ayarlar: { ...bos.ayarlar, ...(il.ayarlar || {}) } } : bos;

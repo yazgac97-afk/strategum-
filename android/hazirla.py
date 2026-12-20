@@ -72,7 +72,7 @@ def yama(eski, yeni, say=1):
     assert js.count(eski) >= 1, eski[:80]
     js = js.replace(eski, yeni) if say == 0 else js.replace(eski, yeni, say)
 
-yama('const yap = () => fetch("/api/ilerleme", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(P) })\n    .catch(() => bildir("İlerleme kaydedilemedi — konsol penceresi açık mı?"));',
+yama('const yap = () => ilerlemeSunucuyaYaz();',
      'const yap = () => { if (!ilerlemeYaz(P)) bildir("İlerleme kaydedilemedi"); };')
 
 yama('function kitapYukle(kod) { return (KITAP_ONBELLEK[kod] ||= fetch(`/kitap/${kod}.json`).then((r) => r.json())); }',
@@ -81,7 +81,7 @@ js = js.replace('src="/${', 'src="${').replace('src="/gorseller/', 'src="gorsell
 open(os.path.join(hedef, "web", "app.js"), "w", encoding="utf-8").write(js)
 # sayfalar.js yamaları (başlatma ve ayarlar burada)
 js = open(os.path.join(hedef, "web", "sayfalar.js"), encoding="utf-8").read()
-yama('const [ic, il] = await Promise.all([fetch("/api/icerik").then((r) => r.json()), fetch("/api/ilerleme").then((r) => r.json())]);',
+yama('const [ic, il] = await Promise.all([fetch("/api/icerik").then((r) => r.json()), fetch("/api/ilerleme").then(ilerlemeOkuYanit)]);',
      'const [ic, il] = [window.ICERIK, ilerlemeOku()];')
 # ayarlar: indir/yükle yerine kopyala/yapıştır; kapat kartını gizle
 yama('<div class="satir"><button class="dugme" id="disa">İlerlemeyi indir</button><label class="dugme">İlerleme yükle<input type="file" id="ice" accept=".json" hidden></label>',

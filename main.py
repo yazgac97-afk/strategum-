@@ -30,7 +30,7 @@ if sys.stdout is None or sys.stderr is None or os.path.basename(sys.executable).
 import icerik  # noqa: E402
 
 _kilit = threading.Lock()
-SURUM = "6.4"
+SURUM = "6.5"
 _icerik_json = None
 _icerik_damga = None
 
@@ -75,6 +75,14 @@ def icerik_en_json():
         return _en_json
 
 
+def _rev(govde):
+    """İlerleme dosyasının sürüm parmak izi (yok: "0")."""
+    if govde is None:
+        return "0"
+    import hashlib
+    return hashlib.sha256(govde).hexdigest()[:16]
+
+
 class Isleyici(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=KOK, **kw)
@@ -91,11 +99,38 @@ class Isleyici(SimpleHTTPRequestHandler):
         b = veri if isinstance(veri, bytes) else json.dumps(veri, ensure_ascii=False).encode("utf-8")
         self.send_response(kod)
         self.send_header("Content-Type", "application/json; charset=utf-8")
+        rev = getattr(self, "_ilerleme_rev", None)
+        if rev is not None:
+            self.send_header("X-Strategum-Rev", rev)
+            self._ilerleme_rev = None
         self.send_header("Content-Length", str(len(b)))
         self.end_headers()
         self.wfile.write(b)
 
+    # --- yerel sunucu koruması: yalnızca bu bilgisayardaki kendi sayfamız konuşabilir ---
+    def _host_izinli(self):
+        """DNS rebinding'e karşı: Host başlığı yalnızca 127.0.0.1/localhost ve bu port olabilir."""
+        port = self.server.server_address[1]
+        host = (self.headers.get("Host") or "").strip().lower()
+        return host in (f"127.0.0.1:{port}", f"localhost:{port}")
+
+    def _yazma_izinli(self):
+        """Başka sitelerin form/fetch ile yazmasını engeller: özel başlık CORS ön denetimi gerektirir
+        (bu sunucu ön denetime izin vermez); Origin varsa kendi adresimiz olmalı."""
+        if not self._host_izinli() or self.headers.get("X-Strategum") != "1":
+            return False
+        origin = self.headers.get("Origin")
+        if origin and origin.lower() not in (f"http://127.0.0.1:{self.server.server_address[1]}", f"http://localhost:{self.server.server_address[1]}"):
+            return False
+        return True
+
+    def do_OPTIONS(self):
+        self.send_error(403)
+
     def do_GET(self):
+        if not self._host_izinli():
+            self.send_error(403)
+            return
         yol = urlparse(self.path).path
         if yol == "/" or yol == "/index.html":
             with open(os.path.join(KOK, "web", "index.html"), encoding="utf-8") as f:
@@ -114,19 +149,23 @@ class Isleyici(SimpleHTTPRequestHandler):
             return self._json(icerik_en_json())
         if yol == "/api/ilerleme":
             with _kilit:
+                govde = b"{}"
                 if os.path.exists(ILERLEME):
                     with open(ILERLEME, "rb") as f:
-                        return self._json(f.read())
-            return self._json({})
+                        govde = f.read()
+                self._ilerleme_rev = _rev(govde if os.path.exists(ILERLEME) else None)
+            return self._json(govde)
         # yalnızca izin verilen klasörlerden statik dosya
         ilk = unquote(yol).lstrip("/").split("/")[0]
-        if ilk not in ("web", "gorseller", "sayfalar", "kitap", "veri"):
+        if ilk not in ("web", "gorseller", "sayfalar", "kitap"):  # veri/ (ilerleme, yedek, günlük) dışarı verilmez
             self.send_error(404)
             return
         return super().do_GET()
 
     def do_POST(self):
         yol = urlparse(self.path).path
+        if not self._yazma_izinli():
+            return self._json({"hata": "izin yok"}, 403)
         if yol == "/api/kapat":
             self._json({"tamam": True})
             threading.Thread(target=self.server.shutdown, daemon=True).start()
@@ -134,23 +173,38 @@ class Isleyici(SimpleHTTPRequestHandler):
         if yol != "/api/ilerleme":
             self.send_error(404)
             return
+        if (self.headers.get("Content-Type") or "").split(";")[0].strip().lower() != "application/json":
+            return self._json({"hata": "içerik türü"}, 415)
         n = int(self.headers.get("Content-Length", "0"))
         govde = self.rfile.read(n)
         try:
-            json.loads(govde.decode("utf-8"))
+            v = json.loads(govde.decode("utf-8"))
         except Exception:
             return self._json({"hata": "geçersiz json"}, 400)
+        if not isinstance(v, dict) or "surum" not in v:
+            return self._json({"hata": "ilerleme biçimi tanınmadı"}, 400)
         with _kilit:
+            onceki = None
+            if os.path.exists(ILERLEME):
+                with open(ILERLEME, "rb") as f:
+                    onceki = f.read()
+            # iki pencere: istemci yüklediği sürümü bildirir; dosya o arada değiştiyse üzerine yazma
+            beklenen = self.headers.get("X-Strategum-Rev")
+            if beklenen and self.headers.get("X-Strategum-Zorla") != "1" and beklenen != _rev(onceki):
+                return self._json({"hata": "çakışma", "rev": _rev(onceki)}, 409)
+            # günlük yedek: günün ilk yazımından ÖNCEKİ hâl saklanır (bozuk bir yazım yedeği ezmez)
+            yedek = os.path.join(VERI, "yedek_" + time.strftime("%Y%m%d") + ".json")
+            if onceki is not None and not os.path.exists(yedek):
+                with open(yedek + ".tmp", "wb") as f:
+                    f.write(onceki)
+                    f.flush(); os.fsync(f.fileno())
+                os.replace(yedek + ".tmp", yedek)
             gecici = ILERLEME + ".tmp"
             with open(gecici, "wb") as f:
                 f.write(govde)
+                f.flush(); os.fsync(f.fileno())
             os.replace(gecici, ILERLEME)
-            # günlük yedek
-            yedek = os.path.join(VERI, "yedek_" + time.strftime("%Y%m%d") + ".json")
-            if not os.path.exists(yedek):
-                with open(yedek, "wb") as f:
-                    f.write(govde)
-        return self._json({"tamam": True})
+        return self._json({"tamam": True, "rev": _rev(govde)})
 
 
 def pencere_ac(adres):
@@ -184,7 +238,7 @@ def zaten_calisiyor():
         if bilgi.get("surum") == SURUM:
             return f"http://127.0.0.1:{p}/"
         try:  # eski sürüm: kapat, yenisini başlatacağız
-            urllib.request.urlopen(urllib.request.Request(f"http://127.0.0.1:{p}/api/kapat", data=b"{}", method="POST"), timeout=2)
+            urllib.request.urlopen(urllib.request.Request(f"http://127.0.0.1:{p}/api/kapat", data=b"{}", method="POST", headers={"X-Strategum": "1", "Content-Type": "application/json"}), timeout=2)
         except Exception:
             pass
         time.sleep(1.5)
