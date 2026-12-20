@@ -145,6 +145,29 @@ function siradakiModul(kitaplar) {
   for (const kid of sira) for (const m of kitapMod(kid)) if (modulAcik(m) && mp(m.id).okunan.length < m.dersler.length) return m;
   return null;
 }
+/* ---- 6.5 · Bugün: tek öneri, tur ile toplamın ayrımı ----
+   Süreler kullanıcının hızıyla ölçeklenir: henüz yeterli gözlem yokken temkinli varsayılanlar kullanılır
+   (Ayarlar → hiz). Kart turu kararlı bir kuyruktur: aynı gün yenileme, döndürme ya da dil değişimi sırayı bozmaz. */
+const HIZ_VARSAYILAN = { kart: 20, gozlem: 60, uygulama: 90, zor: 60, hata: 40 };   // saniye / öğe
+function hizSn(tur) { const h = P.ayarlar.hiz || {}; return +h[tur] > 0 ? +h[tur] : HIZ_VARSAYILAN[tur]; }
+function vadeSirali() { return vadeli().sort((a, b) => (P.kartlar[a.id].sonraki < P.kartlar[b.id].sonraki ? -1 : P.kartlar[a.id].sonraki > P.kartlar[b.id].sonraki ? 1 : a.id < b.id ? -1 : 1)); }
+/* Kartın bugünkü takvim değerlendirmesi yapıldı mı (kavram.js'teki son_deg koruması ile aynı ölçüt) */
+function kartBugunDegerlendi(id) { const d = P.kartlar[id]; return !!d && d.son_deg === bugun(); }
+function kartTuru(hedef) {
+  const g = bugun(); const vade = vadeSirali(); const vadeIds = new Set(vade.map((x) => x.id));
+  let t = P.gunluk_tur; let degisti = false;
+  if (!t || t.tarih !== g) { t = P.gunluk_tur = { tarih: g, ids: [], ek: 0 }; degisti = true; }
+  const n = Math.max(0, hedef + (t.ek || 0));
+  const yapilan = t.ids.filter((id) => kartBugunDegerlendi(id));
+  let bekleyen = t.ids.filter((id) => !kartBugunDegerlendi(id) && vadeIds.has(id));
+  const eksik = n - yapilan.length - bekleyen.length;
+  if (eksik > 0) { const ek = vade.filter((x) => !t.ids.includes(x.id)).slice(0, eksik).map((x) => x.id); bekleyen = bekleyen.concat(ek); }
+  else if (eksik < 0) bekleyen = bekleyen.slice(0, Math.max(0, bekleyen.length + eksik));
+  const yeni = yapilan.concat(bekleyen);
+  if (yeni.join() !== t.ids.join()) { t.ids = yeni; degisti = true; }
+  if (degisti) kaydet();
+  return { tur: t.ids.length, yapilan: yapilan.length, kalan: bekleyen.length, bekleyen, toplam: vade.length, vadeDisi: vade.length - bekleyen.length };
+}
 function gunlukPlan() {
   const dk = P.ayarlar.plan_sure || 20;
   const kitaplar = planKitaplari();
@@ -152,19 +175,56 @@ function gunlukPlan() {
   const vade = vadeli().length;
   const hataSay = Object.values(P.sorular).filter((s) => s.hata).length;
   const pay = (oran) => Math.max(2, Math.round(dk * oran));
-  if (vade) adimlar.push({ ad: "Tekrar: vadesi gelen kartlar", neden: `${vade} kartın tekrar günü geldi; aralıklı tekrar unutmayı geciktirir.`, link: "#/kartlar", dk: pay(.2) });
+  if (vade || (P.gunluk_tur && P.gunluk_tur.tarih === bugun() && P.gunluk_tur.ids.length)) adimlar.push({ tur: "kart", ad: "Tekrar: vadesi gelen kartlar", link: "#/kartlar/tur", dk: pay(.2) });
   const m = siradakiModul(kitaplar);
-  if (m) adimlar.push({ ad: "Yeni ilke: " + m.baslik, neden: `${kitapAd(m.kitap)} · ${mp(m.id).okunan.length}/${m.dersler.length} ders okundu. Seçili profildeki sıradaki modül.`, link: `#/modul/${m.id}/ogren`, dk: pay(.3), icerik: true });
+  if (m) adimlar.push({ tur: "ders", ad: "Yeni ilke: " + m.baslik, neden: `${kitapAd(m.kitap)} · ${mp(m.id).okunan.length}/${m.dersler.length} ders okundu. Seçili profildeki sıradaki modül.`, link: `#/modul/${m.id}/ogren`, dk: pay(.3), icerik: true, m });
   const okumaCozulen = Object.keys(P.sorular).filter((k) => k.startsWith("ok:")).length;
-  adimlar.push({ ad: "Gözlem: fotoğraf okuma soruları", neden: okumaCozulen ? `Şimdiye kadar ${okumaCozulen} gözlem sorusu çözdün; görsel dikkat düzenli pratikle gelişir.` : "Henüz gözlem testi çözmedin; kolay seviyeden başla.", link: "#/okuma", dk: pay(.15) });
-  if (m && m.senaryolar.length) adimlar.push({ ad: "Uygula: modülün senaryoları", neden: "Yeni öğrendiğin ilkeyi gerçek bir sahnede dene.", link: `#/modul/${m.id}/uygula`, dk: pay(.15) });
-  else adimlar.push({ ad: "Uygula: senaryo maratonu", neden: "Karışık kitaplardan gerçek hayat sahneleri.", link: "#/test?mod=senaryo", dk: pay(.15) });
-  adimlar.push({ ad: "Zor bir akıl yürütme turu", neden: "Yalnızca zorluk 3 sorular: küme okuma, ayırt etme, istisnalar.", link: "#/test?mod=zor", dk: pay(.1) });
-  if (hataSay) adimlar.push({ ad: "Hataları gözden geçir", neden: `${hataSay} soru hata listende; iki kez üst üste doğru yapınca listeden düşer.`, link: "#/test?mod=hata", dk: pay(.1) });
+  adimlar.push({ tur: "gozlem", ad: "Gözlem: fotoğraf okuma soruları", neden: okumaCozulen ? `Şimdiye kadar ${okumaCozulen} gözlem sorusu çözdün; görsel dikkat düzenli pratikle gelişir.` : "Henüz gözlem testi çözmedin; kolay seviyeden başla.", link: "#/okuma", dk: pay(.15) });
+  if (m && m.senaryolar.length) adimlar.push({ tur: "uygulama", ad: "Uygula: modülün senaryoları", neden: "Yeni öğrendiğin ilkeyi gerçek bir sahnede dene.", link: `#/modul/${m.id}/uygula`, dk: pay(.15) });
+  else adimlar.push({ tur: "uygulama", ad: "Uygula: senaryo maratonu", neden: "Karışık kitaplardan gerçek hayat sahneleri.", link: "#/test?mod=senaryo", dk: pay(.15) });
+  adimlar.push({ tur: "zor", ad: "Zor bir akıl yürütme turu", neden: "Yalnızca zorluk 3 sorular: küme okuma, ayırt etme, istisnalar.", link: "#/test?mod=zor", dk: pay(.1) });
+  if (hataSay) adimlar.push({ tur: "hata", ad: "Hataları gözden geçir", link: "#/test?mod=hata", dk: pay(.1), toplam: hataSay });
   // dakikaları seçilen süreye ölçekle
   const top = adimlar.reduce((x, y) => x + y.dk, 0) || 1;
   adimlar.forEach((x) => { x.dk = Math.max(1, Math.round(x.dk * dk / top)); });
+  // her adımın bu turdaki iş miktarı: süre ÷ öğe başına süre, uygun havuzla sınırlı
+  for (const a of adimlar) {
+    const adet = (tur) => Math.max(1, Math.floor(a.dk * 60 / hizSn(tur)));
+    if (a.tur === "kart") {
+      const k = kartTuru(adet("kart")); a.kart = k; a.adet = k.tur;
+      a.neden = k.kalan ? `Bugün ${k.toplam} kartın tekrarı var. Bu turda ${k.tur} tanesini çalışacaksın${k.yapilan ? ` · ${k.yapilan} tamam, ${k.kalan} kaldı` : ""}.`
+        : k.toplam ? `Bu turu bitirdin (${k.yapilan} kart). Genel listede ${k.toplam} kart daha bekliyor.` : `Bugünkü ${k.yapilan} kartın tamam; vadesi gelen kart kalmadı.`;
+      a.bitti = !k.kalan;
+      a.ad = k.kalan ? `Tekrar: ${k.tur} kart` : "Tekrar: bu tur tamam";
+      a.adetYazi = `${k.toplam} karttan ${k.tur}’si · kart başına ${hizSn("kart")} sn`;
+    } else if (a.tur === "gozlem") { a.adet = adet("gozlem"); a.adetYazi = `${a.adet} fotoğraf sorusu`; }
+    else if (a.tur === "uygulama") { a.adet = adet("uygulama"); a.adetYazi = `${a.adet} senaryo`; }
+    else if (a.tur === "zor") { a.adet = adet("zor"); a.adetYazi = `${a.adet} zor soru`; a.link = `#/test?mod=zor&adet=${a.adet}`; }
+    else if (a.tur === "hata") { a.adet = Math.min(a.toplam, adet("hata")); a.neden = `${a.toplam} soru hata listende; bu turda ${a.adet} tanesi. İki kez üst üste doğru yapınca listeden düşer.`; a.adetYazi = `${a.toplam} hatadan ${a.adet}’i`; a.link = `#/test?mod=hata&adet=${a.adet}`; }
+    else if (a.tur === "ders") { a.adetYazi = "Kaldığın ders"; }
+  }
   return adimlar;
+}
+/* Tek öneri seçicisi: Bugün, Sade görünüm ve plan satırları aynı kararı kullanır.
+   Öneri = planın bitmemiş ilk adımı (plan satırı ile ana düğme aynı kuyruğu açar). */
+function bugunOnerisi(plan) {
+  const a = plan.find((x) => !x.bitti);
+  if (!a) return { baslik: "Bugünkü planı bitirdin", metin: "İyi bir durma noktası. İstersen bir tur daha çalışabilirsin.", dugme: "Bir tur kart daha", link: "#/kartlar/tur?ek=1", adim: null };
+  const fiil = ({
+    kart: () => [`${a.kart.kalan} kartla ${a.kart.yapilan ? "devam et" : "başla"} · yaklaşık ${Math.max(1, Math.round(a.kart.kalan * hizSn("kart") / 60))} dk`, `${a.kart.kalan} kartı çalış`],
+    ders: () => [`${a.m ? a.m.baslik : ""} · ${a.dk} dk`, "Derse devam et"],
+    gozlem: () => [`${a.adet} gözlem sorusu · ${a.dk} dk`, "Gözlem testine geç"],
+    uygulama: () => [`${a.adet} senaryo · ${a.dk} dk`, "Senaryoları aç"],
+    zor: () => [`${a.adet} zor soru · ${a.dk} dk`, `${a.adet} zor soruyu çöz`],
+    hata: () => [`${a.adet} hata · ${a.dk} dk`, `${a.adet} hatayı tekrar et`],
+  })[a.tur]();
+  return { baslik: fiil[0], metin: a.neden, dugme: fiil[1], link: a.link, adim: a, icerik: a.tur === "ders" };
+}
+function modulDurumYazi(m) {
+  const p = mp(m.id);
+  if (p.okunan.length < m.dersler.length) return { yazi: `${p.okunan.length}/${m.dersler.length} ders okundu`, fiil: "dersine devam", sekme: "ogren" };
+  if (m.sorular.length && !(p.test >= P.ayarlar.baraj)) return { yazi: `${m.dersler.length}/${m.dersler.length} ders okundu · test bekliyor`, fiil: "testini çöz", sekme: "test" };
+  return { yazi: `${m.dersler.length}/${m.dersler.length} ders okundu · test geçildi`, fiil: "derslerini yeniden oku", sekme: "ogren" };
 }
 function sayfaBugun() {
   baslikYaz("");
@@ -173,35 +233,43 @@ function sayfaBugun() {
   const dogru = Object.values(P.sorular).reduce((a, s) => a + s.d, 0);
   const son = P.son && MOD[P.son.mid] && modulAcik(MOD[P.son.mid]) ? MOD[P.son.mid] : null;
   const kompakt = !!P.ayarlar.bugun_kompakt;
-  const g = gununGorevi();
   const plan = gunlukPlan();
+  const oneri = bugunOnerisi(plan);
   const toplamDk = plan.reduce((a, x) => a + x.dk, 0);
   const pr = PLAN_PROFILLERI.find((x) => x[0] === (P.ayarlar.plan_profil || "dengeli")) || PLAN_PROFILLERI[0];
   const suren = kitapSirali().filter(([kid]) => kitapDurum(kid) === "suruyor").sort((a, b) => kitapYuzde(b[0]) - kitapYuzde(a[0])).slice(0, 4);
   const tarih = new Date().toLocaleDateString(DIL.arayuz() === "en" ? "en-GB" : "tr-TR", { weekday: "long", day: "numeric", month: "long" });
+  // ikincil bağlantılar: öneriden farklıysa son modül (eylemi adıyla) — kavram.js buraya duraklatılmış kavramı ekler
+  const sonD = son ? modulDurumYazi(son) : null;
+  const sonLink = son ? `#/modul/${son.id}/${sonD.sekme === "test" ? "test" : (P.son.sekme || "ogren")}` : null;
+  const ikincil = son && sonLink !== oneri.link && !(oneri.adim?.tur === "ders" && oneri.adim.m === son)
+    ? `<a class="sirada" href="${sonLink}"><span class="soluk">Sırada</span> · <b data-icerik>${esc(son.baslik)}</b> <span>${esc(sonD.fiil)}</span> <span class="soluk kucuk">· ${esc(sonD.yazi)}</span></a>` : "";
   ana().innerHTML = `
   <div class="ust"><div><span class="ust-etiket">${esc(tarih)}</span><h1>Bugün ne öğrenip ne çalışacağız?</h1>
     <p class="soluk">Gözlemle, düşün, uygula, tekrar et. Plan gerçek ilerlemene göre hazırlanır.</p></div>
     <div class="segment" id="bugun-gorunum"><button data-v="0" class="${kompakt ? "" : "aktif"}">Geniş</button><button data-v="1" class="${kompakt ? "aktif" : ""}">Sade</button></div></div>
-  ${son ? `<a class="kart tik devam" href="#/modul/${son.id}/${P.son.sekme || "ogren"}" style="--kitap:${D.kitaplar[son.kitap].renk}">
-      ${halka(modulYuzde(son))}
-      <span><span class="soluk kucuk">Kaldığın yerden devam et · <span data-icerik>${esc(kitapAd(son.kitap))}</span></span><br><b style="font-size:1.06rem" data-icerik>${esc(son.baslik)}</b></span>
-      <span class="dugme ana">Devam et</span></a>` : ""}
+  <section class="kart bugun-oneri" aria-labelledby="oneri-baslik">
+    <span class="ust-etiket">Bugün · ${toplamDk} dk</span>
+    <h2 id="oneri-baslik" ${oneri.icerik ? "data-icerik" : ""}>${esc(oneri.baslik)}</h2>
+    <p class="soluk">${esc(oneri.metin || "")}</p>
+    <div class="satir"><a class="dugme ana" id="oneri-dugme" href="${oneri.link}">${esc(oneri.dugme)}</a><button class="dugme" id="plan-degistir">Planı değiştir</button></div>
+    <div id="bugun-ikincil">${ikincil}</div>
+  </section>
   <div class="selam">
-    <div class="kart">
+    <div class="kart" id="plan-kart">
       <div class="satir"><div><span class="ust-etiket">Günlük antrenman</span><h2 style="margin-top:4px">${toplamDk} dakikalık plan</h2></div><span class="ara-bosluk"></span>
         <select id="plan-sure" aria-label="Süre">${[5, 10, 15, 20, 30, 45, 60, 90].map((n) => `<option value="${n}" ${n === (P.ayarlar.plan_sure || 20) ? "selected" : ""}>${n} dk</option>`).join("")}</select>
         <select id="plan-profil" aria-label="Profil">${PLAN_PROFILLERI.map(([v, a]) => `<option value="${v}" ${v === pr[0] ? "selected" : ""}>${a}</option>`).join("")}</select></div>
-      <div class="plan-liste">${plan.map((a, i) => `<a class="plan-adim" href="${a.link}"><span class="no">${i + 1}</span><span><b ${a.icerik ? "data-icerik" : ""}>${esc(a.ad)}</b><span>${esc(a.neden)}</span></span><span class="soluk kucuk mono">~${a.dk} dk</span></a>`).join("")}</div>
+      <div class="plan-liste">${plan.map((a, i) => `<a class="plan-adim ${a.bitti ? "bitti" : ""} ${a === oneri.adim ? "oneri" : ""}" href="${a.link}" data-tur="${a.tur}"><span class="no">${a.bitti ? "✓" : i + 1}</span><span><b ${a.icerik ? "data-icerik" : ""}>${esc(a.ad)}</b><span>${esc(a.neden || "")}</span>${a.adetYazi ? `<span class="adet soluk kucuk">Bu turda: ${esc(a.adetYazi)}</span>` : ""}</span><span class="soluk kucuk mono">~${a.dk} dk</span></a>`).join("")}</div>
+      <p class="soluk kucuk" style="margin:8px 0 0">Süreler örnek hızlara göre: kart ${hizSn("kart")} sn, gözlem ${hizSn("gozlem")} sn, senaryo ${hizSn("uygulama")} sn, zor soru ${hizSn("zor")} sn, hata ${hizSn("hata")} sn.</p>
     </div>
     <div class="izgara">
-      <div class="kart gorev"><span class="soluk kucuk">Öncelik</span><h2 data-icerik>${esc(g.baslik)}</h2><p style="margin:0 0 14px">${esc(g.metin)}</p><a class="dugme ana" href="${g.link}">${g.dugme}</a></div>
-      <div class="kart"><div class="satir"><b>Günlük hedef</b><span class="ara-bosluk"></span><span class="soluk mono">${bugunXp} / ${hedef} XP</span></div>
-        <div class="ilerleme" style="margin:10px 0 16px;--kitap:var(--brand-accent)"><i style="width:${Math.min(100, bugunXp / hedef * 100)}%"></i></div>
+      <div class="kart"><div class="satir"><b>Günlük hedef</b><span class="ara-bosluk"></span><span class="soluk mono">${bugunXp} / ${hedef} XP${bugunXp >= hedef ? " · hedefe ulaştın" : ""}</span></div>
+        <div class="ilerleme" style="margin:10px 0 16px;--kitap:var(--brand-accent)" role="img" aria-label="${bugunXp} / ${hedef} XP"><i style="width:${Math.min(100, bugunXp / hedef * 100)}%"></i></div>
         <div class="istat-satir" style="grid-template-columns:repeat(2,1fr)">
           <div class="istat"><b>${P.seri.uzunluk || 0}</b><span>günlük seri</span></div>
-          <div class="istat"><b>${vadeli().length}</b><span>vadesi gelen kart</span></div>
-          <div class="istat"><b>${toplamSoru ? Math.round(dogru / toplamSoru * 100) : 0}%</b><span>genel isabet</span></div>
+          <div class="istat"><b>${vadeli().length}</b><span>vadesi gelen kart (toplam)</span></div>
+          <div class="istat"><b>${toplamSoru ? Math.round(dogru / toplamSoru * 100) : 0}%</b><span>genel isabet · ${toplamSoru} cevap</span></div>
           <div class="istat"><b>${toplamSoru}</b><span>çözülen soru</span></div></div></div>
     </div>
   </div>
@@ -220,12 +288,22 @@ function sayfaBugun() {
     <a class="kart tik mod-kart" href="#/test?mod=dy"><h3>Doğru mu, yanlış mı?</h3><p>Kartlardan hızlı doğru/yanlış turu.</p></a>
   </div>`}`;
   $("#plan-sure").onchange = (e) => { P.ayarlar.plan_sure = +e.target.value; kaydet(); sayfaBugun(); };
+  $("#plan-degistir").onclick = () => { const s = $("#plan-sure"); s.scrollIntoView({ block: "center" }); s.focus(); };
   $("#plan-profil").onchange = (e) => {
     P.ayarlar.plan_profil = e.target.value; kaydet();
     if (e.target.value === "ozel") return KABUK.cokluSec({ baslik: t("Plan için kitaplar"), gruplar: kitapGruplari(), secili: P.ayarlar.plan_kitaplar || [], anahtar: "plan", onay: (l) => { P.ayarlar.plan_kitaplar = l; kaydet(); sayfaBugun(); } });
     sayfaBugun();
   };
   $("#bugun-gorunum").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; P.ayarlar.bugun_kompakt = b.dataset.v === "1"; kaydet(); sayfaBugun(); };
+}
+/* Kart turu: Bugün planının ilk satırı ile ana düğmenin açtığı aynı kuyruk */
+function sayfaKartTuru(ek) {
+  const plan = gunlukPlan(); let a = plan.find((x) => x.tur === "kart");
+  if (ek) { P.gunluk_tur = P.gunluk_tur && P.gunluk_tur.tarih === bugun() ? P.gunluk_tur : { tarih: bugun(), ids: [], ek: 0 }; P.gunluk_tur.ek = (P.gunluk_tur.ek || 0) + Math.max(1, Math.floor((a?.dk || 4) * 60 / hizSn("kart"))); kaydet(); a = gunlukPlan().find((x) => x.tur === "kart"); history.replaceState(null, "", "#/kartlar/tur"); }
+  if (!a || !a.kart.kalan) { location.hash = "#/"; bildir(a && a.kart.toplam ? "Bu tur bitti; Bugün ekranından bir tur daha başlatabilirsin." : "Vadesi gelen kart yok."); return; }
+  const ids = a.kart.bekleyen; const tum = new Map(vadeli().map((x) => [x.id, x]));
+  const liste = ids.map((id) => tum.get(id)).filter(Boolean);
+  kartOturumu(liste, "Bugünün kart turu", false, false, { tur: true });
 }
 function kitapGruplari() {
   return KONULAR.map(([, ad, l]) => ({ ad: t(ad), ogeler: l.filter((k) => D.kitaplar[k]).map((k) => ({ id: k, ad: kitapAd(k), renk: D.kitaplar[k].renk, sayi: kitapMod(k).length })) }));
@@ -416,7 +494,7 @@ function sayfaTestMerkezi() {
   baslikYaz("Test merkezi");
   const q = new URLSearchParams(location.hash.split("?")[1] || "");
   const hazir = q.get("mod");
-  if (hazir) { history.replaceState(null, "", "#/test"); return hazirMod(hazir); }
+  if (hazir) { history.replaceState(null, "", "#/test"); return hazirMod(hazir, +q.get("adet") || 0); }
   if (!TM.kitaplar) TM.kitaplar = Object.keys(D.kitaplar);
   const sec = (ad, secenekler, coklu) => `<div class="secim-grup" data-ad="${ad}">${secenekler.map(([v, tt]) => {
     const aktif = coklu ? TM[ad].includes(v) : TM[ad] === v;
@@ -601,6 +679,7 @@ function yonlendir() {
   if (a === "modul" && MOD[b]) { if (sorgu.has("ders")) bekleyenDers = +sorgu.get("ders"); return sayfaModul(MOD[b], c || "ogren"); }
   if (a === "oku" && D.kitaplar[b]?.okuyucu) return sayfaOku(b, c);
   if (a === "test") return sayfaTestMerkezi();
+  if (a === "kartlar" && b === "tur") return sayfaKartTuru(sorgu.get("ek"));
   if (a === "kartlar") return sayfaKartlar(b);
   if (a === "atlas") { document.body.classList.add("genis-icerik"); return sayfaAtlas(); }
   if (a === "okuma" && typeof sayfaOkuma === "function") return sayfaOkuma(b);

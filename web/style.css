@@ -978,3 +978,18 @@ body.sinav-modu #ai-dugme, body.sinav-modu #alinti-balon [data-ab="sor"] { displ
 body.sinav-modu #ai-panel #ai-form, body.sinav-modu #ai-panel #ai-fotolar { opacity: .45; pointer-events: none; }
 body.sinav-modu #ai-panel #ai-akis::before { content: "Sınav sürüyor: asistan sınav bitene kadar kapalı. Taslağın korunuyor."; display: block; margin: 8px; padding: 8px 10px; border: 1px solid var(--cizgi); border-left: 3px solid var(--status-warning, var(--sinyal)); border-radius: var(--r-sm, 4px); font-size: .85rem; }
 html[lang="en"] body.sinav-modu #ai-panel #ai-akis::before { content: "Exam in progress: the assistant stays closed until you submit. Your draft is kept."; }
+
+/* 6.5 · Bugün: tek öneri */
+.bugun-oneri { margin-bottom: 14px; padding: 18px 20px; border-left: 3px solid var(--interactive-accent); }
+.bugun-oneri h2 { margin: 6px 0 4px; font-size: 1.25rem; }
+.bugun-oneri p { margin: 0 0 12px; max-width: 70ch; }
+.bugun-oneri .satir { gap: 8px; flex-wrap: wrap; }
+#bugun-ikincil:empty { display: none; }
+#bugun-ikincil { margin-top: 12px; border-top: 1px solid var(--border-subtle); padding-top: 8px; display: grid; gap: 2px; }
+a.sirada { display: block; padding: 8px 2px; min-height: 44px; box-sizing: border-box; color: var(--metin); text-decoration: none; line-height: 1.45; border-radius: var(--r-xs, 2px); }
+a.sirada:hover b, a.sirada:focus-visible b { text-decoration: underline; }
+a.sirada > span:not(.soluk) { color: var(--interactive-accent); }
+.plan-adim.oneri { box-shadow: inset 3px 0 0 var(--interactive-accent); padding-left: 8px; }
+.plan-adim .adet { display: block; margin-top: 2px; }
+.plan-adim.bitti b { color: var(--foreground-secondary); }
+#bugun-ikincil a.sirada.kavram-bugun { border: 0; box-shadow: none; background: none; padding-left: 2px; margin: 0; }

@@ -1085,14 +1085,15 @@ function sayfaTestMerkezi() {
     oturumBaslat({ baslik: `${D.kitaplar[kid].ad} — Ustalık sınavı`, ogeler: karistir(soruHavuzu({ kitaplar: [kid], turler: ["soru", "senaryo", "gorsel"], sadeceAcik: false })).slice(0, 30), mod: "sinav", toplamSure: 25 * 60, gecme: 80, ustalik: kid });
   });
 }
-function hazirMod(ad) {
+function hazirMod(ad, adet) {
+  const kes = (l, n) => l.slice(0, adet > 0 ? Math.min(adet, n || adet) : n);   // Bugün planı turdaki öğe sayısını bildirir
   const hepsi = soruHavuzu({ turler: ["soru", "senaryo", "gorsel"] });
   const ks = kartlarHepsi((m) => modulAcik(m));
   if (ad === "hizli") return oturumBaslat({ baslik: "Hızlı test", ogeler: karistir(soruHavuzu({ turler: ["soru", "senaryo"] })).slice(0, 10), mod: "normal" });
   if (ad === "gorsel") return oturumBaslat({ baslik: "Görsel test", ogeler: karistir(soruHavuzu({ turler: ["gorsel"] })).slice(0, 15), mod: "normal" });
-  if (ad === "senaryo") return oturumBaslat({ baslik: "Senaryo maratonu", ogeler: karistir(soruHavuzu({ turler: ["senaryo"] })).slice(0, 20), mod: "normal" });
-  if (ad === "zor") return oturumBaslat({ baslik: "Zor sorular", ogeler: karistir(soruHavuzu({ turler: ["soru"], zorluk: 3 })).slice(0, 20), mod: "normal" });
-  if (ad === "hata") return oturumBaslat({ baslik: "Hatalarım", ogeler: karistir(soruHavuzu({ turler: ["soru", "senaryo", "gorsel"], sadeceAcik: false }).filter((o) => P.sorular[o.qid]?.hata)), mod: "normal" });
+  if (ad === "senaryo") return oturumBaslat({ baslik: "Senaryo maratonu", ogeler: kes(karistir(soruHavuzu({ turler: ["senaryo"] })), 20), mod: "normal" });
+  if (ad === "zor") return oturumBaslat({ baslik: "Zor sorular", ogeler: kes(karistir(soruHavuzu({ turler: ["soru"], zorluk: 3 })), 20), mod: "normal" });
+  if (ad === "hata") return oturumBaslat({ baslik: "Hatalarım", ogeler: karistir(soruHavuzu({ turler: ["soru", "senaryo", "gorsel"], sadeceAcik: false }).filter((o) => P.sorular[o.qid]?.hata)).slice(0, adet > 0 ? adet : undefined), mod: "normal" });
   if (ad === "zayif") {
     const puan = (o) => { const s = P.sorular[o.qid]; return s ? s.d / (s.d + s.y) : 0.5; };
     const denenmis = hepsi.filter((o) => P.sorular[o.qid]);
@@ -1127,13 +1128,19 @@ function sayfaKartlar(kid) {
   $("#yeni").onclick = () => kartOturumu(y.slice(0, yeniAlinabilir), "Yeni kartlar", true);
   $("#karisik").onclick = () => kartOturumu(karistir(kartlarHepsi(filtre)).slice(0, 20), "Karışık kartlar", false, true);
 }
-function kartOturumu(liste, baslik, yeni = false, serbest = false) {
+function kartOturumu(liste, baslik, yeni = false, serbest = false, secenek = {}) {
   if (!liste.length) return bildir("Kart yok.");
   let i = 0; const g = ana();
   const say = [0, 0, 0, 0];
+  let takvimli = 0;   // takvime gerçekten yazılan değerlendirme sayısı (aynı gün ikinci kez sayılmaz)
+  // 6.5: açık kart yüzü uygulama değişince / döndürmede geri gelsin (yalnızca bu tarayıcıda, ilerlemeye yazılmaz)
+  const YUZ = "strategum_kart_yuz";
+  const yuzKaydet = (cevrik) => { try { localStorage.setItem(YUZ, JSON.stringify({ id: liste[i]?.id, cevrik, t: Date.now() })); } catch (e) { /* yok */ } };
+  const yuzOku = () => { try { const y = JSON.parse(localStorage.getItem(YUZ) || "null"); return y && Date.now() - y.t < 6 * 3600e3 ? y : null; } catch (e) { return null; } };
   const tus = (e) => {
     if (e.target.closest && e.target.closest("input, textarea, select")) return;
-    if (e.key === " " || e.key === "Enter") { e.preventDefault(); if ($(".flash")) { $(".flash").classList.add("cevrik"); dugmeler(); } }
+    if (e.repeat) return;   // basılı tutulan tuş ikinci kez çevirmesin / puanlamasın
+    if (e.key === " " || e.key === "Enter") { e.preventDefault(); if ($(".flash")) { $(".flash").classList.add("cevrik"); yuzKaydet(true); dugmeler(); } }
     if (e.key === "ArrowRight") { e.preventDefault(); gec(1); }
     if (e.key === "ArrowLeft") { e.preventDefault(); gec(-1); }
     const n = "1234".indexOf(e.key); if (n >= 0 && $(".flash.cevrik")) degerlendir(n);
@@ -1143,9 +1150,13 @@ function kartOturumu(liste, baslik, yeni = false, serbest = false) {
   function ciz() {
     if (i >= liste.length) {
       aktifTemizle(); aktifTemizle = null;
+      try { localStorage.removeItem(YUZ); } catch (e) { /* yok */ }
+      const kalanVade = serbest ? 0 : vadeli().length;
+      const deneme = say.reduce((a, b) => a + b, 0);
       g.innerHTML = `<div class="sinav"><div class="kart" style="text-align:center;padding:34px"><h2>Tur bitti</h2>
-        <p>${liste.length} kart · tekrar ${say[0]} · zor ${say[1]} · iyi ${say[2]} · kolay ${say[3]}</p>
-        <div class="satir" style="justify-content:center"><a class="dugme ana" href="#/kartlar">Kart sayfası</a><a class="dugme" href="#/">Bugün</a></div></div></div>`;
+        <p>${deneme} değerlendirme · tekrar ${say[0]} · zor ${say[1]} · iyi ${say[2]} · kolay ${say[3]}</p>
+        ${serbest ? `<p class="soluk kucuk">Serbest tur: takvime yazılmadı.</p>` : `<p class="soluk kucuk">Takvime yazılan: <b>${takvimli}</b> · genel listede hâlâ vadesi gelen: <b>${kalanVade}</b> kart</p>`}
+        <div class="satir" style="justify-content:center">${secenek.tur ? `<a class="dugme ana" href="#/">Bugün’e dön</a><a class="dugme" href="#/kartlar">Kart sayfası</a>` : `<a class="dugme ana" href="#/kartlar">Kart sayfası</a><a class="dugme" href="#/">Bugün</a>`}</div></div></div>`;
       yanCiz(); return;
     }
     const x = liste[i]; const k = D.kitaplar[x.m.kitap];
@@ -1160,8 +1171,10 @@ function kartOturumu(liste, baslik, yeni = false, serbest = false) {
         <span class="soluk kucuk">${serbest ? "Kartı çevir, sonra Sonraki ya da bir değerlendirme ile geç (← → tuşları da çalışır)." : "Cevabı görünce nasıl bildiğini seç; seçim seni sonraki karta geçirir. ← → ile değerlendirmeden de gezebilirsin."}</span>
         <button class="dugme kucuk" id="k-sonraki">${i < liste.length - 1 ? "Sonraki ›" : "Bitir ›"}</button>
       </div></div>`;
-    $(".flash").onclick = () => { const f = $(".flash"); f.classList.toggle("cevrik"); if (f.classList.contains("cevrik")) dugmeler(); };
-    $("#cevir").onclick = (e) => { e.stopPropagation(); $(".flash").classList.add("cevrik"); dugmeler(); };
+    $(".flash").onclick = () => { const f = $(".flash"); f.classList.toggle("cevrik"); yuzKaydet(f.classList.contains("cevrik")); if (f.classList.contains("cevrik")) dugmeler(); };
+    $("#cevir").onclick = (e) => { e.stopPropagation(); $(".flash").classList.add("cevrik"); yuzKaydet(true); dugmeler(); };
+    const y = yuzOku(); if (y && y.id === x.id && y.cevrik) { $(".flash").classList.add("cevrik"); dugmeler(); }
+    if (secenek.tur) { const k = $(".sinav .satir .soluk"); if (k) k.textContent = `${i + 1} / ${liste.length} · turda kalan ${liste.length - i}`; }
     $("#k-onceki").onclick = () => gec(-1);
     $("#k-sonraki").onclick = () => gec(1);
   }
@@ -1177,8 +1190,9 @@ function kartOturumu(liste, baslik, yeni = false, serbest = false) {
   }
   function degerlendir(n) {
     const x = liste[i]; say[n]++;
-    if (!serbest) { const yeniMi = !P.kartlar[x.id]; kartDegerlendir(x.id, n); if (yeniMi) P.kartlar[x.id].ilk = bugun(); }
+    if (!serbest) { const yeniMi = !P.kartlar[x.id]; const yazildi = kartDegerlendir(x.id, n); if (yazildi !== false) takvimli++; if (yeniMi && P.kartlar[x.id]) P.kartlar[x.id].ilk = bugun(); }
     else xpEkle(1);
+    try { localStorage.removeItem(YUZ); } catch (e) { /* yok */ }
     if (n === 0 && !serbest) liste.push(x);  // "tekrar" kartı tur sonunda yeniden gelir
     i++; ciz();
   }

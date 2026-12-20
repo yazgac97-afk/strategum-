@@ -542,13 +542,14 @@ sayfaBugun = function () {
     else if (!kvAdimBitti(K, sonraki)) neden = `Kaldığın adım: ${ad}`;
     else return "";
     const hedef = gecBekliyor || vade ? "tekrar" : sonraki;
-    return `<a class="kart tik devam kavram-bugun" href="#/kavram/${K.id}/${hedef}"><span class="ust-etiket" style="writing-mode:initial">Kavram</span>
-      <span><span class="soluk kucuk">${esc(neden)}</span><br><b style="font-size:1.06rem" data-icerik>${esc(K.baslik)}</b></span>
-      <span class="dugme ${kv?.baslangic ? "" : "ana"}">${kv?.baslangic ? "Devam et" : "Başla"}</span></a>`;
+    // 6.5: Bugün'de tek ana eylem var; kavram, adı belli ikincil bir bağlantı olarak durur
+    const eylem = !kv?.baslangic ? "kavram dersine başla" : gecBekliyor ? "farklı örnekte sına" : vade ? "kural kartlarını tekrar et" : `${ad} adımına dön`;
+    return `<a class="sirada kavram-bugun" href="#/kavram/${K.id}/${hedef}"><span class="soluk">Kavram</span> · <b data-icerik>${esc(K.baslik)}</b> <span>${esc(eylem)}</span> <span class="soluk kucuk">· ${esc(neden)}</span></a>`;
   }).join("");
   if (!satirlar) return;
-  const selam = ana().querySelector(".selam");
-  if (selam) selam.insertAdjacentHTML("beforebegin", satirlar);
+  const yer = document.getElementById("bugun-ikincil");
+  if (yer) yer.insertAdjacentHTML("beforeend", satirlar);
+  else { const selam = ana().querySelector(".selam"); if (selam) selam.insertAdjacentHTML("beforebegin", satirlar); }
 };
 
 /* ---------- kartlar: kavram ve kendi kartları SM-2 destesine katılır; aynı gün çift değerlendirme yok ---------- */
