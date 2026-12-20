@@ -117,12 +117,16 @@ class Isleyici(SimpleHTTPRequestHandler):
     def _yazma_izinli(self):
         """Başka sitelerin form/fetch ile yazmasını engeller: özel başlık CORS ön denetimi gerektirir
         (bu sunucu ön denetime izin vermez); Origin varsa kendi adresimiz olmalı."""
-        if not self._host_izinli() or self.headers.get("X-Strategum") != "1":
+        if not self._host_izinli():
             return False
         origin = self.headers.get("Origin")
         if origin and origin.lower() not in (f"http://127.0.0.1:{self.server.server_address[1]}", f"http://localhost:{self.server.server_address[1]}"):
             return False
-        return True
+        if self.headers.get("X-Strategum") == "1":
+            return True
+        # güncelleme anında açık kalan eski (6.4) pencere başlık göndermez; tarayıcı aynı kökenden POST'ta Origin'i
+        # kendisi koyar ve başka site bunu taklit edemez. Origin'siz ve başlıksız istek (ör. başka yerel program) reddedilir.
+        return bool(origin)
 
     def do_OPTIONS(self):
         self.send_error(403)

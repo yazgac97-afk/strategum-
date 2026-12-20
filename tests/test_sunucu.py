@@ -48,6 +48,14 @@ class SunucuTest(unittest.TestCase):
         self.assertEqual(st, 403)
         self.assertFalse(os.path.exists(main.ILERLEME))
 
+    def test_eski_pencere_ayni_kokenden_yazabilir(self):
+        # 6.4 penceresi güncelleme sırasında başlıksız ama kendi Origin'iyle yazar: kabul (veri kaybı olmasın)
+        st, _, _ = self.istek("POST", "/api/ilerleme", b'{"surum":3,"xp":5}', {"Content-Type": "application/json", "Origin": f"http://127.0.0.1:{self.port}"})
+        self.assertEqual(st, 200)
+        # Origin'siz ve başlıksız: red
+        st, _, _ = self.istek("POST", "/api/ilerleme", b'{"surum":3,"xp":6}', {"Content-Type": "application/json"})
+        self.assertEqual(st, 403)
+
     def test_baska_siteden_kapatma_reddedilir(self):
         st, _, _ = self.istek("POST", "/api/kapat", b"{}", {"Content-Type": "text/plain"})
         self.assertEqual(st, 403)
