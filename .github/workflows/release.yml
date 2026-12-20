@@ -5,14 +5,50 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: ["dist/SURUM"]
+    paths: ["dist/SURUM", "dist/MASAUSTU_SURUM"]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
+  # Strategum.exe: Python gömülü Windows başlatıcısı (PyInstaller). Windows'ta derlenir ve ZIP'ten açılmış
+  # klasörde gerçekten çalıştırılıp yerel sunucunun cevap verdiği doğrulanır.
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Strategum.exe derle
+        shell: pwsh
+        run: |
+          python -m pip install --disable-pip-version-check pyinstaller==6.11.1
+          pyinstaller --noconfirm --clean --onefile --noconsole --name Strategum --icon marka/exe/strategum_exe.ico --version-file araclar/strategum_exe_surum.txt araclar/strategum_exe.py
+          Get-Item dist/Strategum.exe | Format-List Name,Length
+      - name: Exe'yi gerçek klasörde dene (Python PATH'te değilken)
+        shell: pwsh
+        run: |
+          $d = "$env:RUNNER_TEMP\deneme\Strategum"; New-Item -ItemType Directory -Force $d | Out-Null
+          git archive -o "$env:RUNNER_TEMP\kaynak.tar" HEAD
+          tar -xf "$env:RUNNER_TEMP\kaynak.tar" -C $d
+          Copy-Item dist/Strategum.exe $d
+          $env:PATH = ($env:PATH.Split(';') | Where-Object { $_ -notmatch 'Python' }) -join ';'
+          $p = Start-Process -FilePath "$d\Strategum.exe" -ArgumentList "--tarayicisiz" -WorkingDirectory $d -PassThru
+          $ok = $false
+          for ($i = 0; $i -lt 40 -and -not $ok; $i++) { Start-Sleep 1; try { $r = Invoke-RestMethod http://127.0.0.1:8765/api/saglik; if ($r.surum) { $ok = $true; "saglik: $($r | ConvertTo-Json -Compress)" } } catch {} }
+          try { $h = (Invoke-WebRequest http://127.0.0.1:8765/ -UseBasicParsing).StatusCode; "ana sayfa: $h" } catch { "ana sayfa hata" }
+          if (Test-Path "$d\veri\akademi.log") { Get-Content "$d\veri\akademi.log" -Tail 15 }
+          Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue
+          if (-not $ok) { throw "Strategum.exe yerel sunucuyu başlatmadı" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strategum-exe
+          path: dist/Strategum.exe
+
   yayinla:
+    needs: exe
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,12 +56,17 @@ jobs:
         run: |
           cat dist/Strategum.apk.part* > Strategum.apk
           sha256sum -c dist/Strategum.apk.sha256
+      - uses: actions/download-artifact@v4
+        with:
+          name: strategum-exe
+          path: exe
       - name: Masaüstü ZIP'ini üret
         run: |
           MV=$(cat dist/MASAUSTU_SURUM)
           mkdir -p /tmp/z/Strategum
-          tar --exclude=./.git --exclude=./.github --exclude=./dist --exclude=./android --exclude=./.gitignore --exclude=./Strategum.apk --exclude=./tests --exclude=./docs -cf - . | (cd /tmp/z/Strategum && tar -xf -)
+          tar --exclude=./.git --exclude=./.github --exclude=./dist --exclude=./android --exclude=./.gitignore --exclude=./Strategum.apk --exclude=./exe --exclude=./tests --exclude=./docs -cf - . | (cd /tmp/z/Strategum && tar -xf -)
           rm -f /tmp/z/Strategum/veri/.gitkeep
+          cp exe/Strategum.exe /tmp/z/Strategum/Strategum.exe
           (cd /tmp/z && zip -qr "$GITHUB_WORKSPACE/Strategum_Masaustu_${MV}.zip" Strategum)
           ls -la Strategum.apk Strategum_Masaustu_*.zip
       - name: Release oluştur
@@ -33,9 +74,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           V=$(cat dist/SURUM); MV=$(cat dist/MASAUSTU_SURUM); TAG="v${V}"
-          NOTLAR="Telefon: Strategum.apk dosyasını indirip aç; aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur. Bilgisayar: Strategum_Masaustu_${MV}.zip dosyasını çıkar, baslat.bat ile aç."
+          NOTLAR="Telefon: Strategum.apk dosyasını indirip aç; aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur. Bilgisayar: Strategum_Masaustu_${MV}.zip dosyasını mevcut klasörün üstüne çıkar, Strategum.exe ile aç (Python gerekmez; ilk açılışta SmartScreen uyarısında Ek bilgi → Yine de çalıştır). veri/ klasörüne dokunulmaz."
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" Strategum.apk "Strategum_Masaustu_${MV}.zip" --clobber
+            for a in $(gh release view "$TAG" --json assets -q '.assets[].name' | grep '^Strategum_Masaustu_' | grep -v "_${MV}.zip$"); do gh release delete-asset "$TAG" "$a" -y; done
+            gh release edit "$TAG" --title "Strategum ${V} (masaüstü ${MV})" --notes "$NOTLAR" --latest
           else
             gh release create "$TAG" Strategum.apk "Strategum_Masaustu_${MV}.zip" --title "Strategum ${V} (masaüstü ${MV})" --notes "$NOTLAR" --latest
           fi

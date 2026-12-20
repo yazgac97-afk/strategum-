@@ -4,6 +4,12 @@ Gözlem · Psikoloji · Strateji · İletişim
 
 Başlatma (Windows)
 ------------------
+En kolayı (6.6'dan itibaren): klasördeki Strategum.exe'ye çift tıkla. Python gerekmez; Python gömülü gelir.
+İstersen exe'ye sağ tıklayıp "Görev çubuğuna sabitle" ya da "Gönder → Masaüstü (kısayol oluştur)" diyebilirsin.
+Exe imzasız olduğu için ilk açılışta Windows SmartScreen "Windows bilgisayarınızı korudu" diyebilir:
+"Ek bilgi" (More info) → "Yine de çalıştır" (Run anyway). Exe, Strategum klasöründe main.py'nin yanında kalmalı.
+
+Python ile (eski yol, hâlâ çalışır):
 1. Python 3.8 veya üstü kurulu olmalı (python.org). Ek kütüphane gerekmez.
 2. Klasördeki baslat.vbs (ya da baslat.bat) dosyasına çift tıkla. İlk açılışta masaüstüne ve Başlat menüsüne
    "Strategum" kısayolu eklenir.
