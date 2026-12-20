@@ -1337,11 +1337,25 @@ function sayfaIstatistik() {
     for (const [qid, s] of Object.entries(P.sorular)) if (qid.startsWith(m.id + ":")) { d += s.d; y += s.y; }
     return { m, d, y, isabet: d + y ? Math.round(d / (d + y) * 100) : null };
   });
-  const zayif = satirlar.filter((r) => r.isabet !== null && r.d + r.y >= 5).sort((a, b) => a.isabet - b.isabet).slice(0, 6);
+  // 6.5 (S10): örnek büyüklüğü olmadan yüzde sıralanmaz. "Zayıf" sıralaması Wilson üst sınırına göre: az veriyle düşük görünen
+  // modül (ör. 0/1) kalıcı zayıflık sayılmaz, çok veriyle düşük kalan öne çıkar;
+  // 5 cevaptan azı "az veri" olarak ayrı sayılır; her satır arkasındaki soru kayıtlarına açılır.
+  const ESIK = 5;
+  const wilson = (d, n) => { if (!n) return 0; const z = 1.96, p = d / n; return (p + z * z / (2 * n) + z * Math.sqrt((p * (1 - p) + z * z / (4 * n)) / n)) / (1 + z * z / n); };
+  const yeterli = satirlar.filter((r) => r.isabet !== null && r.d + r.y >= ESIK);
+  const azVeri = satirlar.filter((r) => r.isabet !== null && r.d + r.y < ESIK).length;
+  const zayif = yeterli.map((r) => ({ ...r, w: wilson(r.d, r.d + r.y) })).sort((a, b) => a.w - b.w).slice(0, 6);
+  const kayitlar = (m) => Object.entries(P.sorular).filter(([qid]) => qid.startsWith(m.id + ":")).sort((a, b) => (a[1].d / (a[1].d + a[1].y || 1)) - (b[1].d / (b[1].d + b[1].y || 1))).slice(0, 10)
+    .map(([qid, k]) => { const [, ek] = qid.split(":"); const i = +ek.slice(1); const q = ek[0] === "s" ? m.sorular[i] : ek[0] === "c" ? m.senaryolar[i] : ek[0] === "g" ? m.gorsel_sorular[i] : null;
+      return `<li><span class="mono">${k.d}/${k.d + k.y}</span> <span data-icerik>${esc(((q && (q.soru || q.durum || q.metin)) || qid).slice(0, 110))}</span>${k.hata ? ' <span class="etiket kotu" style="font-size:.7rem">Hatalarım’da</span>' : ""}</li>`; }).join("");
   ana().innerHTML = `<div class="ust"><div><h1>İlerleme</h1><p class="soluk">Seviye: ${seviye().ad} · ${P.xp} XP · en uzun seri ${P.seri.en_uzun || 0} gün</p></div></div>
   <div class="izgara iki">
-    <div class="kart"><h3>Son 21 gün (XP)</h3><div class="cubuk-grafik" style="margin-bottom:26px">${gunler.map((g, i) => `<div style="height:${(P.gunler[g] || 0) / max * 100}%" title="${g}: ${P.gunler[g] || 0} XP">${i % 5 === 0 || i === 20 ? `<span>${g.slice(5)}</span>` : ""}</div>`).join("")}</div></div>
-    <div class="kart"><h3>En zayıf modüllerin</h3>${zayif.length ? `<table class="tablo"><tbody>${zayif.map((r) => `<tr><td><a href="#/modul/${r.m.id}/ogren">${esc(r.m.baslik)}</a><br><span class="soluk kucuk" data-icerik>${esc(kitapAd(r.m.kitap))}</span></td><td style="color:var(--yanlis)"><b>%${r.isabet}</b></td></tr>`).join("")}</tbody></table>` : `<p class="soluk">En az 5 soru çözdüğün modüller burada sıralanır.</p>`}</div>
+    <div class="kart"><h3>Son 21 gün (XP)</h3><div class="cubuk-grafik" style="margin-bottom:26px" role="list" aria-label="Son 21 günün XP değerleri">${gunler.map((g, i) => `<div role="listitem" tabindex="0" style="height:${(P.gunler[g] || 0) / max * 100}%" title="${g}: ${P.gunler[g] || 0} XP" aria-label="${g}: ${P.gunler[g] == null ? "kayıt yok" : P.gunler[g] + " XP"}" data-deger="${g.slice(5)} · ${P.gunler[g] || 0} XP">${i % 5 === 0 || i === 20 ? `<span>${g.slice(5)}</span>` : ""}</div>`).join("")}</div>
+      <p class="soluk kucuk" style="margin:0">Günlük hedef ${P.ayarlar.gunluk_hedef} XP · hedefe ulaşılan gün: ${gunler.filter((g) => (P.gunler[g] || 0) >= P.ayarlar.gunluk_hedef).length}/21. Bir çubuğa dokun ya da odaklan: tarih ve değer görünür.</p>
+      <details style="margin-top:6px"><summary class="kucuk" style="cursor:pointer">Değer tablosu</summary><table class="tablo"><thead><tr><th>Tarih</th><th>XP</th></tr></thead><tbody>${gunler.slice().reverse().map((g) => `<tr><td class="mono">${g}</td><td class="mono">${P.gunler[g] == null ? "kayıt yok" : P.gunler[g]}</td></tr>`).join("")}</tbody></table></details></div>
+    <div class="kart"><h3>Desteğe ihtiyacı olan modüller</h3>
+      <p class="soluk kucuk" style="margin:0 0 8px">İsabet = doğru cevap ÷ tüm cevaplar (ilk deneme ve tekrarlar dahil, tüm zamanlar). Yalnız en az ${ESIK} cevabı olan modüller sıralanır; sıralama örnek büyüklüğünü hesaba katar.${azVeri ? ` ${azVeri} modülde ${ESIK}'ten az cevap var: henüz yorum için az veri.` : ""}</p>
+      ${zayif.length ? zayif.map((r) => `<details class="zayif-satir"><summary><a href="#/modul/${r.m.id}/test">${esc(r.m.baslik)}</a> <span class="soluk kucuk" data-icerik>· ${esc(kitapAd(r.m.kitap))}</span><span class="ara-bosluk"></span><b class="mono">%${r.isabet}</b> <span class="soluk kucuk mono">${r.d}/${r.d + r.y} cevap</span></summary><ul class="kucuk">${kayitlar(r.m)}</ul></details>`).join("") : `<p class="soluk">Sıralama için yeterli veri yok (en az ${ESIK} cevaplı modül gerekir).</p>`}</div></div>
   </div>
   <div class="bolum-blok"><h2>Rozetler</h2></div>
   <div class="kart">${P.rozetler.length ? `<div class="etiketler" style="justify-content:flex-start">${P.rozetler.map((r) => `<span class="etiket iyi">🏅 ${esc(r)}</span>`).join("")}</div>` : '<span class="soluk">Henüz rozet yok. Bir modül testinde %100, ustalık sınavı, hatasız eşleştirme…</span>'}</div>

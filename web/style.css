@@ -1029,3 +1029,11 @@ body.ai-dok .kv-mobil-adim button.aktif { border-color: var(--interactive-accent
 
 /* 6.5 (S09): fotoğraflı cevapta eksik sınır uyarısı */
 .ai-uyari { margin-top: 10px; padding: 8px 10px; border: 1px solid var(--border-default); border-left: 3px solid var(--status-warning, var(--sinyal)); border-radius: var(--r-sm, 4px); font-size: .85rem; color: var(--foreground-secondary); }
+
+/* 6.5 (S10): ilerleme — örnek büyüklüğü, değer gösterimi */
+.zayif-satir { border-bottom: 1px solid var(--border-subtle); padding: 6px 0; }
+.zayif-satir summary { display: flex; align-items: baseline; gap: 6px; cursor: pointer; min-height: 32px; flex-wrap: wrap; }
+.zayif-satir ul { margin: 6px 0 4px; padding-left: 18px; display: grid; gap: 3px; }
+.cubuk-grafik > div { position: relative; }
+.cubuk-grafik > div:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: 1px; }
+.cubuk-grafik > div:focus::after, .cubuk-grafik > div:hover::after { content: attr(data-deger); position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: .72rem; padding: 2px 6px; background: var(--background-elevated); border: 1px solid var(--border-default); border-radius: var(--r-xs, 2px); z-index: 2; }
