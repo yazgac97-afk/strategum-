@@ -380,9 +380,11 @@ Kurallar:
       bildir(kalici ? "Anahtar çalışıyor ✦ Asistan hazır" : "Anahtar çalışıyor, ama bu cihaz kaydetmeye izin vermedi: uygulama kapanınca yeniden girmen gerekecek");
     };
   }
+  let odakDonus = null;   // tam ekran pencere kapanınca odak açıldığı yere döner
   function panelAc(onDoldur) {
     const p = document.getElementById("ai-panel");
     const ilkAcilis = p.hidden;
+    if (ilkAcilis && document.activeElement && document.activeElement !== document.body && !p.contains(document.activeElement)) odakDonus = document.activeElement;
     p.hidden = false; document.body.classList.add("ai-acik"); p.classList.remove("kucuk-pencere"); gorunumUygula(p); baglamCiz();
     if (ilkAcilis && gorunum() !== "dok" && (gorunum() === "tam" || !yuzenMi()) && window.KABUK) { katmanli = true; KABUK.katmanAc(() => panelKapat(true)); }
     bilgiYukle().then(() => { dizinKur(); if (AI.mesajlar.length && !AI.mesgul) ciz(); }).catch(() => { /* bilgi yüklenemezse dersler yine aranır */ });
@@ -394,13 +396,29 @@ Kurallar:
   function panelKapat(geriden) {
     const p = document.getElementById("ai-panel"); if (p.hidden) return;
     p.hidden = true; document.body.classList.remove("ai-acik", "ai-dok", "ai-tam");
+    const uy = document.getElementById("uygulama"); if (uy) uy.inert = false;
+    if (odakDonus && document.contains(odakDonus)) { try { odakDonus.focus({ preventScroll: true }); } catch (e) { /* yok */ } } odakDonus = null;
     if (katmanli) { katmanli = false; if (!geriden && window.KABUK) KABUK.katmanKapat(); }
   }
   const MOD_LS = "ai_gorunum";
-  function gorunum() { const m = ls.al(MOD_LS) || "yuzen"; return yuzenMi() ? m : "tam"; }
+  /* 6.5 (S03): asistan canlı soru kontrollerinin üstüne binmez. Yan sütun ancak içerik ≥ 480 px ve panel ≥ 320 px
+     sığıyorsa açılır; sığmazsa tam ekran pencere olur (kapatınca odak geri döner, taslak korunur).
+     Yüzen pencere yalnızca kullanıcı açıkça seçerse ve geniş, fareli ekranda kullanılır. */
+  function dokGenisligi() {
+    const yan = document.getElementById("yan"); const ray = yan && getComputedStyle(yan).position !== "fixed" ? yan.getBoundingClientRect().width : 0;
+    return Math.min(420, Math.floor(innerWidth - ray - 480 - 40));
+  }
+  function gorunum() {
+    const m = ls.al(MOD_LS);
+    if (m === "yuzen" && yuzenMi()) return "yuzen";
+    if (m === "tam") return "tam";
+    return dokGenisligi() >= 320 ? "dok" : "tam";
+  }
   function gorunumUygula(p) {
     const m = gorunum();
-    document.body.classList.toggle("ai-dok", m === "dok"); document.body.classList.toggle("ai-tam", m === "tam" && yuzenMi());
+    if (m === "dok") document.documentElement.style.setProperty("--sag-gen", dokGenisligi() + "px");
+    document.body.classList.toggle("ai-dok", m === "dok"); document.body.classList.toggle("ai-tam", m === "tam");
+    const uy = document.getElementById("uygulama"); if (uy) uy.inert = m === "tam";   // tam ekranda arkadaki kontroller klavyeyle de erişilemez
     const uyg = document.getElementById("uygulama");
     if (m === "dok") { if (p.parentElement !== uyg) uyg.appendChild(p); p.classList.remove("yuzen", "kucuk-pencere"); p.style.cssText = ""; }
     else { if (p.parentElement !== document.body) document.body.appendChild(p); if (m === "tam") { p.classList.remove("yuzen", "kucuk-pencere"); p.style.cssText = ""; } else yerlestir(p); }
@@ -488,6 +506,7 @@ Kurallar:
     document.body.append(d, p);
     pencereKur(p);
     d.onclick = () => (p.hidden ? panelAc() : panelKapat());
+    const ya = document.getElementById("yan-ai"); if (ya) ya.onclick = () => (p.hidden ? panelAc() : panelKapat());   // 6.5 (S04): kalıcı yer: kenar çubuğu
     $("#ai-kapat").onclick = () => panelKapat();
     $("#ai-mod").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; ls.koy(MOD_LS, b.dataset.m); gorunumUygula(p); };
     $("#ai-kucult").onclick = () => (p.classList.contains("yuzen") ? kucult(p) : panelKapat());
