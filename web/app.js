@@ -1273,6 +1273,34 @@ function sayfaAtlas() {
 }
 
 /* ---------------- ARA ---------------- */
+/* 6.5 (J2): arama Türkçe harf ve aksan katlamalı ("temel cizgi" = "temel çizgi", İ/i, I/ı), başlık eşleşmeleri öne çıkar,
+   vurgu özgün metindeki doğru harflere düşer; dönüşte sorgu, seçili satır ve kaydırma geri gelir. */
+let ARA_DIZIN = null;
+function araKatla(s) { return window.KABUK ? KABUK.katla(s) : String(s || "").toLocaleLowerCase("tr"); }
+function araKarakterKatla(c) { if (/\s/.test(c)) return " "; return araKatla(c); }
+function araDizin() {
+  if (ARA_DIZIN) return ARA_DIZIN;
+  ARA_DIZIN = [];
+  for (const m of D.moduller) {
+    m.dersler.forEach((d, i) => ARA_DIZIN.push({ m, tur: "Ders", b: d.baslik, x: d.metin, ders: i, kb: araKatla(d.baslik), kx: araKatla(d.metin + " " + (d.noktalar || []).join(" ")) }));
+    m.puf.forEach((p) => ARA_DIZIN.push({ m, tur: "Püf", b: "", x: p, kb: "", kx: araKatla(p) }));
+    m.kartlar.forEach((k) => ARA_DIZIN.push({ m, tur: "Kart", b: k.on, x: k.arka, kb: araKatla(k.on), kx: araKatla(k.arka) }));
+  }
+  return ARA_DIZIN;
+}
+function araIsaretle(metin, q) {   // katlanmış eşleşmeyi özgün metindeki karakter aralığına taşır
+  if (!q) return esc(metin);
+  let f = ""; const harita = [];
+  for (let i = 0; i < metin.length; i++) { const k = araKarakterKatla(metin[i]); for (let n = 0; n < k.length; n++) harita.push(i); f += k; }
+  const parcalar = []; let son = 0, bas = f.indexOf(q);
+  while (bas >= 0 && q.length) {
+    const a = harita[bas], z = (harita[bas + q.length - 1] ?? metin.length - 1) + 1;
+    if (a >= son) { parcalar.push(esc(metin.slice(son, a)), `<mark>${esc(metin.slice(a, z))}</mark>`); son = z; }
+    bas = f.indexOf(q, bas + q.length);
+  }
+  parcalar.push(esc(metin.slice(son)));
+  return parcalar.join("");
+}
 function sayfaAra() {
   ana().innerHTML = `<div class="ust"><div><h1>Ara</h1><p class="soluk">Derslerde, püf noktalarında ve kartlarda ara. Örnek: “burun”, “tokalaşma”, “yalan”.</p></div></div>
     <input type="search" id="ara" placeholder="Bir hareket ya da kavram yaz…" style="width:100%;font-size:1.1rem;padding:12px 14px" autofocus>
@@ -1280,20 +1308,24 @@ function sayfaAra() {
   const kutu = $("#ara");
   kutu.value = sayfaAra.son || "";
   const calis = () => {
-    const t = kutu.value.trim().toLocaleLowerCase("tr"); sayfaAra.son = kutu.value;
-    if (t.length < 2) { $("#sonuclar").innerHTML = ""; return; }
-    const isaret = (s) => esc(s).replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), (x) => `<mark>${x}</mark>`);
+    const q = araKatla(kutu.value); if (sayfaAra.son !== kutu.value) sayfaAra.secili = null; sayfaAra.son = kutu.value;
+    if (q.length < 2) { $("#sonuclar").innerHTML = ""; return; }
     const s = [];
-    for (const m of D.moduller) {
-      m.dersler.forEach((d) => { const h = (d.baslik + " " + d.metin + " " + (d.noktalar || []).join(" ")).toLocaleLowerCase("tr"); if (h.includes(t)) s.push({ m, tur: "Ders", b: d.baslik, x: d.metin }); });
-      m.puf.forEach((p) => { if (p.toLocaleLowerCase("tr").includes(t)) s.push({ m, tur: "Püf", b: "", x: p }); });
-      m.kartlar.forEach((k) => { if ((k.on + " " + k.arka).toLocaleLowerCase("tr").includes(t)) s.push({ m, tur: "Kart", b: k.on, x: k.arka }); });
+    for (const r of araDizin()) {
+      const puan = r.kb === q ? 100 : r.kb.includes(q) ? 50 : r.kx.includes(q) ? 10 : 0;
+      if (puan) s.push({ r, puan });
     }
-    $("#sonuclar").innerHTML = `<p class="soluk">${s.length} sonuç</p>` + s.slice(0, 150).map((r) => `<div class="ara-sonuc">
-      <div class="soluk kucuk">${r.tur} · ${esc(D.kitaplar[r.m.kitap].ad)} · <a href="#/modul/${r.m.id}/${r.tur === "Püf" ? "puf" : r.tur === "Kart" ? "kartlar" : "ogren"}">${esc(r.m.baslik)}</a></div>
-      ${r.b ? `<b>${isaret(r.b)}</b><br>` : ""}<span>${isaret(r.x)}</span></div>`).join("");
+    s.sort((a, b) => b.puan - a.puan);   // kararlı sıralama: aynı puanda kitap sırası korunur
+    $("#sonuclar").innerHTML = `<p class="soluk">${s.length} sonuç</p>` + s.slice(0, 150).map(({ r }, i) => `<div class="ara-sonuc">
+      <div class="soluk kucuk">${r.tur} · ${esc(D.kitaplar[r.m.kitap].ad)} · <a data-i="${i}" href="#/modul/${r.m.id}/${r.tur === "Püf" ? "puf" : r.tur === "Kart" ? "kartlar" : "ogren"}${r.tur === "Ders" ? `?ders=${r.ders}` : ""}">${esc(r.m.baslik)}</a></div>
+      ${r.b ? `<b>${araIsaretle(r.b, q)}</b><br>` : ""}<span>${araIsaretle(r.x, q)}</span></div>`).join("");
+    $("#sonuclar").querySelectorAll("a[data-i]").forEach((a) => a.addEventListener("click", () => { sayfaAra.secili = +a.dataset.i; sayfaAra.kaydirma = window.scrollY; }));
   };
-  kutu.oninput = calis; calis(); kutu.focus();
+  kutu.oninput = calis; calis();
+  if (sayfaAra.secili != null) {   // dönüş: aynı sorgu, aynı satır, aynı kaydırma
+    const a = $(`#sonuclar a[data-i="${sayfaAra.secili}"]`);
+    requestAnimationFrame(() => { window.scrollTo(0, sayfaAra.kaydirma || 0); if (a) a.focus({ preventScroll: true }); });
+  } else kutu.focus();
 }
 
 /* ---------------- İSTATİSTİK ---------------- */
@@ -1401,3 +1433,4 @@ function surumIzle() {
   }, 15000);
 }
 /* baslat() → sayfalar.js sonunda çağrılır */
+window.addEventListener("dil-degisti", () => { ARA_DIZIN = null; });   // içerik dili değişince arama dizini yeniden kurulur
