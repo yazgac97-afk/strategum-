@@ -50,3 +50,10 @@ Object.assign(window.I18N_EN = window.I18N_EN || {}, {
   [/^genel isabet · (\d+) cevap$/, "overall accuracy · $1 answers"],
   [/^(\d+) \/ (\d+) XP · hedefe ulaştın$/, "$1 / $2 XP · goal reached"],
 );
+/* Strategum 6.7 — Trader Math düzeni */
+Object.assign(window.I18N_EN = window.I18N_EN || {}, {
+  "Ara veya git…": "Search or jump to…", "Sohbet": "Chat", "AI": "AI", "Kurslar": "Courses", "Kavram dersleri": "Concept lessons",
+  "Yazı boyutu": "Text size", "Asistanla tam ekran sohbet": "Full-screen chat with the assistant", "Asistan paneli": "Assistant panel",
+  "Modülleri göster": "Show modules", "Arayüz dili": "Interface language", "Konum": "Location",
+  "Trader Math (açık)": "Trader Math (light)", "Trader Math (koyu)": "Trader Math (dark)",
+});

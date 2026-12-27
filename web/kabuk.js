@@ -12,6 +12,7 @@
     test: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="m8 12 3 3 5-6"/>',
     okuma: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
     senaryo: '<circle cx="6" cy="18" r="2.5"/><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-5 3.5-10.5 6"/>',
+    kurslar: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/>',
     kartlar: '<rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
     hata: '<path d="M6 3h10l4 4v14H6z"/><path d="m10.5 11 4 4m0-4-4 4"/>',
     arsiv: '<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>',
@@ -22,35 +23,35 @@
     ayarlar: '<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
     ai: '<path d="M12 3.5 13.7 8.3 18.5 10l-4.8 1.7L12 16.5l-1.7-4.8L5.5 10l4.8-1.7z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
     odak: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+    harita: '<path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
     yol: '<path d="M5 21V8a3 3 0 0 1 3-3h11"/><path d="m16 2 3 3-3 3"/><circle cx="5" cy="21" r="0.5"/>',
   };
   const svg = (ad) => `<svg viewBox="0 0 24 24" aria-hidden="true">${S[ad] || ""}</svg>`;
 
   /* ---------------- gezinme yapısı ---------------- */
   const GRUPLAR = [
-    { ad: "Bugün", ogeler: [["", "Bugün", "bugun"]] },
-    { ad: "Akademi", ogeler: [["kutuphane", "Kütüphane", "kutuphane"], ["kavram", "Kavram dersleri", "yol"], ["yollar", "Öğrenme yolları", "yol"]] },
-    { ad: "Pratik", ogeler: [["test", "Test merkezi", "test"], ["okuma", "Gözlem testleri", "okuma"], ["test?mod=senaryo", "Senaryo maratonu", "senaryo"]] },
-    { ad: "Hafıza", ogeler: [["kartlar", "Kart tekrarı", "kartlar", "vade-rozet"], ["test?mod=hata", "Hatalarım", "hata"]] },
-    { ad: "Kütüphane", ogeler: [["arsiv", "Orijinal kitaplar", "arsiv"], ["atlas", "Görsel atlas", "atlas"], ["alintilar", "Alıntılarım", "alinti", "alinti-rozet"], ["ara", "Ara", "ara"]] },
-    { ad: "Kişisel", ogeler: [["istatistik", "İlerleme", "ilerleme"], ["ayarlar", "Ayarlar", "ayarlar"]] },
+    // 6.7: Trader Math düzeni — üstte başlıksız ana bölümler, altta gruplar; Ayarlar kenar çubuğunun altında
+    { ad: "", ogeler: [["", "Bugün", "bugun"], ["kartlar", "Kart tekrarı", "kartlar", "vade-rozet"], ["test", "Test merkezi", "test"], ["kavram", "Kavram dersleri", "yol"], ["alintilar", "Alıntılarım", "alinti", "alinti-rozet"]] },
+    { ad: "Akademi", ogeler: [["kutuphane", "Kütüphane", "kutuphane"], ["yollar", "Öğrenme yolları", "harita"], ["arsiv", "Orijinal kitaplar", "arsiv"], ["atlas", "Görsel atlas", "atlas"]] },
+    { ad: "Pratik", ogeler: [["okuma", "Gözlem testleri", "okuma"], ["test?mod=senaryo", "Senaryo maratonu", "senaryo"], ["test?mod=hata", "Hatalarım", "hata"]] },
+    { ad: "Kişisel", ogeler: [["istatistik", "İlerleme", "ilerleme"], ["ara", "Ara", "ara"]] },
   ];
   const ALT_SECENEK = {
-    bugun: ["#/", "Bugün", "bugun"], ogren: ["#/kutuphane", "Öğren", "kutuphane"], pratik: ["#/test", "Pratik", "test"],
-    kutuphane: ["#/arsiv", "Kütüphane", "arsiv"], ai: ["ai", "Asistan", "ai"], kartlar: ["#/kartlar", "Kartlar", "kartlar"],
+    bugun: ["#/", "Bugün", "bugun"], ogren: ["#/kutuphane", "Kurslar", "kurslar"], pratik: ["#/test", "Pratik", "test"],
+    kutuphane: ["#/arsiv", "Kütüphane", "arsiv"], ai: ["ai", "AI", "ai"], kartlar: ["#/kartlar", "Kartlar", "kartlar"],
     okuma: ["#/okuma", "Gözlem", "okuma"], ilerleme: ["#/istatistik", "İlerleme", "ilerleme"], ara: ["ara", "Ara", "ara"],
   };
-  const altNavSecim = () => { const v = yerel.al("strategum_altnav", null); return Array.isArray(v) && v.length === 5 && v.every((x) => ALT_SECENEK[x]) ? v : ["bugun", "ogren", "pratik", "kutuphane", "ai"]; };
+  const altNavSecim = () => { const v = yerel.al("strategum_altnav", null); return Array.isArray(v) && v.length === 5 && v.every((x) => ALT_SECENEK[x]) ? v : ["bugun", "ogren", "ai", "kartlar", "pratik"]; };
 
   function navCiz() {
-    $("#ana-nav").innerHTML = GRUPLAR.map((g) => `<div class="yan-grup"><div class="yan-baslik"><span>${g.ad}</span></div>${g.ogeler.map(([r, ad, ik, rozet]) =>
+    $("#ana-nav").innerHTML = GRUPLAR.map((g) => `<div class="yan-grup${g.ad ? "" : " yan-ana"}">${g.ad ? `<div class="yan-baslik"><span>${g.ad}</span></div>` : ""}${g.ogeler.map(([r, ad, ik, rozet]) =>
       `<a href="#/${r}" data-r="${r.split("?")[0] === r ? r : r}" title="${ad}">${svg(ik)}<span>${ad}</span>${rozet ? `<span id="${rozet}" class="rozet"></span>` : ""}</a>`).join("")}</div>`).join("");
     altNavCiz();
   }
   function altNavCiz() {
     $("#alt-nav").innerHTML = altNavSecim().map((k) => {
       const [hedef, ad, ik] = ALT_SECENEK[k];
-      if (hedef === "ai") return `<button type="button" data-alt="ai">${svg(ik)}<span>${ad}</span></button>`;
+      if (hedef === "ai") return `<button type="button" data-alt="ai" class="alt-ai"><i class="alt-hap">${svg(ik)}</i><span>${ad}</span></button>`;
       if (hedef === "ara") return `<button type="button" data-alt="ara">${svg(ik)}<span>${ad}</span></button>`;
       return `<a href="${hedef}" data-alt="${k}" data-r="${hedef.slice(2)}">${svg(ik)}<span>${ad}</span></a>`;
     }).join("");
@@ -72,7 +73,7 @@
 
   /* ---------------- kenar çubuğu: boyut ve daraltma ---------------- */
   function yanKur() {
-    const gen = yerel.al("strategum_yan_gen", 268);
+    const gen = yerel.al("strategum_yan_gen", 288);
     document.documentElement.style.setProperty("--yan-gen", Math.min(420, Math.max(208, gen)) + "px");
     if (yerel.al("strategum_yan_dar", false)) document.body.classList.add("yan-dar");
     const t = $("#yan-tutamak");
@@ -83,13 +84,16 @@
         yerel.koy("strategum_yan_gen", parseInt(getComputedStyle(document.documentElement).getPropertyValue("--yan-gen"))); };
       t.addEventListener("pointermove", tasi); t.addEventListener("pointerup", birak);
     });
-    t.addEventListener("dblclick", () => { document.documentElement.style.setProperty("--yan-gen", "268px"); yerel.koy("strategum_yan_gen", 268); });
+    t.addEventListener("dblclick", () => { document.documentElement.style.setProperty("--yan-gen", "288px"); yerel.koy("strategum_yan_gen", 288); });
     $("#yan-daralt").onclick = () => { const dar = document.body.classList.toggle("yan-dar"); yerel.koy("strategum_yan_dar", dar); };
     $("#kitap-katla").onclick = () => { const kapali = $("#kitap-nav").hidden = !$("#kitap-nav").hidden; $("#kitap-ara").hidden = kapali; $("#kitap-katla").textContent = kapali ? "▸" : "▾"; yerel.koy("strategum_kitap_kapali", kapali); };
     if (yerel.al("strategum_kitap_kapali", false)) { $("#kitap-nav").hidden = true; $("#kitap-ara").hidden = true; $("#kitap-katla").textContent = "▸"; }
     $("#kitap-ara").addEventListener("input", (e) => {
       const q = katla(e.target.value);
-      document.querySelectorAll("#kitap-nav a").forEach((a) => { a.hidden = q && !katla(a.textContent).includes(q); });
+      document.querySelectorAll("#kitap-nav .tm-k").forEach((k) => {
+        const adEsle = !q || katla(k.querySelector(":scope > a .ad")?.textContent || "").includes(q); let modEsle = false;
+        k.querySelectorAll(".kitap-mod a").forEach((m) => { const e = !q || katla(m.textContent).includes(q); if (e) modEsle = true; m.parentElement.hidden = !e && !adEsle; });
+        k.hidden = !adEsle && !modEsle; });
     });
     // mobil çekmece
     $("#menu-ac").onclick = () => menuAc();
@@ -97,10 +101,28 @@
     $("#yan").addEventListener("click", (e) => { if (e.target.closest("a[href]") && document.body.classList.contains("menu-acik")) menuKapat(true); });
     $("#ust-ara").onclick = () => paletAc();
     $("#yan-ara").onclick = () => paletAc();
-    $("#dil-dugme").onclick = dilMenusu;
+    $("#dil-dugme").onclick = (e) => { const b = e.target.closest("button[data-dil]"); if (b && b.dataset.dil !== (window.DIL?.arayuz() || "tr")) dilDegistir(b.dataset.dil); };
+    $("#dil-dugme").oncontextmenu = (e) => { e.preventDefault(); dilMenusu(); };   // sağ tık: ayrıntılı dil ayarları
     $("#ust-dil").onclick = dilMenusu;
+    $("#ust-yazi").onclick = yaziBoyutu;
+    $("#ust-sohbet").onclick = () => { if (window.asistanSohbet) window.asistanSohbet(); };
+    $("#ust-ai").onclick = () => { const y = $("#yan-ai"); if (y) y.click(); };
+    dilSegment();
   }
-  function menuAc() { document.body.classList.add("menu-acik"); katmanAc(() => document.body.classList.remove("menu-acik")); }
+  function dilSegment() { const d = window.DIL?.arayuz() || "tr"; document.querySelectorAll("#dil-dugme [data-dil]").forEach((b) => { b.classList.toggle("on", b.dataset.dil === d); b.setAttribute("aria-pressed", b.dataset.dil === d); }); }
+  /* Trader Math "Aa": yazı boyutunu adım adım büyütür, en büyükten sonra en küçüğe döner (Ayarlar > Görünüm ile aynı değer) */
+  const YAZI_ADIM = [15, 16, 17, 18, 20];
+  function yaziBoyutu() {
+    if (!window.P?.ayarlar) return;
+    const simdi = window.P.ayarlar.yazi || 16; const i = YAZI_ADIM.findIndex((v) => v > simdi);
+    window.P.ayarlar.yazi = i < 0 ? YAZI_ADIM[0] : YAZI_ADIM[i];
+    if (window.temaUygula) window.temaUygula(); if (window.kaydet) window.kaydet();
+    if (window.bildir) window.bildir(t("Yazı boyutu") + ": " + window.P.ayarlar.yazi + " px");
+  }
+  function menuAc() {
+    document.body.classList.add("menu-acik"); katmanAc(() => document.body.classList.remove("menu-acik"));
+    requestAnimationFrame(() => { const a = $("#yan .kitap-mod a.aktif") || $("#yan .tm-k > a.aktif"); if (a) a.scrollIntoView({ block: "center" }); });   // 6.7: açık modül çekmecede görünür
+  }
   function menuKapat(gezinti) { if (!document.body.classList.contains("menu-acik")) return; document.body.classList.remove("menu-acik"); katmanKapat(gezinti); }
 
   /* ---------------- Android/tarayıcı geri davranışı ----------------
@@ -348,7 +370,7 @@
     if (window.P?.ayarlar) { window.P.ayarlar.dil = window.DIL.get(); window.kaydet && window.kaydet(); }
     dizin = null;
     navCiz(); if (window.yanCiz && window.D) window.yanCiz();
-    $("#ust-dil").textContent = arayuz.toUpperCase();
+    $("#ust-dil").textContent = arayuz.toUpperCase(); dilSegment();
     if (window.yonlendir && window.D) window.yonlendir();
   }
   function dilMenusu() {
@@ -373,7 +395,22 @@
   }
 
   /* ---------------- başlık senkronu (mobil üst çubuk) ---------------- */
-  new MutationObserver(() => { const tt = document.title.replace(/ · Strategum$/, ""); $("#ust-baslik").textContent = tt || "Strategum"; }).observe(document.querySelector("title"), { childList: true, characterData: true, subtree: true });
+  /* Trader Math üst çubuğu: konum izi (bölüm › sayfa) */
+  const BOLUM = { "": ["#/", "Bugün"], kutuphane: ["#/kutuphane", "Kütüphane"], kitap: ["#/kutuphane", "Kütüphane"], modul: ["#/kutuphane", "Kütüphane"], yollar: ["#/yollar", "Öğrenme yolları"],
+    kavram: ["#/kavram", "Kavram dersleri"], test: ["#/test", "Test merkezi"], okuma: ["#/okuma", "Gözlem testleri"], kartlar: ["#/kartlar", "Kart tekrarı"], arsiv: ["#/arsiv", "Orijinal kitaplar"],
+    oku: ["#/arsiv", "Orijinal kitaplar"], atlas: ["#/atlas", "Görsel atlas"], alintilar: ["#/alintilar", "Alıntılarım"], ara: ["#/ara", "Ara"], istatistik: ["#/istatistik", "İlerleme"], ayarlar: ["#/ayarlar", "Ayarlar"] };
+  function yolCiz() {
+    const h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0]; const ilk = h.split("/")[0];
+    const b = BOLUM[ilk]; const parca = [];
+    let tt = document.title.replace(/ · Strategum$/, "") || "Strategum";
+    if (tt === "Strategum" && b) tt = t(b[1]);
+    $("#ust-baslik").textContent = tt;
+    if (b && t(b[1]) !== tt && b[1] !== tt) parca.push(`<a href="${b[0]}">${escH(t(b[1]))}</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>`);
+    parca.push(`<b>${escH(tt)}</b>`);
+    $("#ust-yol").innerHTML = parca.join("");
+  }
+  window.addEventListener("hashchange", () => setTimeout(yolCiz, 0));
+  new MutationObserver(yolCiz).observe(document.querySelector("title"), { childList: true, characterData: true, subtree: true });
 
   /* ---------------- klavye ---------------- */
   document.addEventListener("keydown", (e) => {

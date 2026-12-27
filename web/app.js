@@ -220,9 +220,28 @@ function isikKutusu(liste, i = 0, degisti = null) {   // liste: [{yol, baslik, a
 }
 
 /* ---------------- kenar çubuğu ---------------- */
+/* 6.7: Trader Math ağacı — kitap satırı (ilerleme halkası + ad + yüzde), açılınca numaralı modüller */
+const KITAP_ACIK_LS = "strategum_kitap_acik";
+const kitapAcikOku = () => { try { const v = JSON.parse(localStorage.getItem(KITAP_ACIK_LS) || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
+const kitapAcikYaz = (v) => { try { localStorage.setItem(KITAP_ACIK_LS, JSON.stringify(v.slice(-6))); } catch (e) { /* yok say */ } };
 function yanCiz() {
-  $("#kitap-nav").innerHTML = kitapSirali().map(([kid, k]) =>
-    `<a href="#/kitap/${kid}" data-r="kitap/${kid}"><span class="nokta" style="background:${k.renk}"></span><span class="ad" data-icerik>${esc(kitapAd(kid))}</span><span class="yuzde">${kitapYuzde(kid)}%</span></a>`).join("");
+  const acik = kitapAcikOku();
+  const nav = $("#kitap-nav");
+  nav.innerHTML = kitapSirali().map(([kid, k]) => {
+    const ac = acik.includes(kid), y = kitapYuzde(kid);
+    const mods = ac ? `<ol class="kitap-mod">${kitapMod(kid).map((m, i) => { const my = modulYuzde(m); return `<li><a href="#/modul/${m.id}" data-r="modul/${m.id}"><span class="no${my >= 100 ? " tam" : ""}">${i + 1}</span><span class="ad" data-icerik>${esc(m.baslik)}</span><span class="yuzde">${my}%</span></a></li>`; }).join("")}</ol>` : "";
+    return `<div class="tm-k${ac ? " acik" : ""}" data-kid="${kid}"><a href="#/kitap/${kid}" data-r="kitap/${kid}" style="--kitap:${k.renk}"><span class="halka" style="--p:${y}" aria-hidden="true"></span><span class="ad" data-icerik>${esc(kitapAd(kid))}</span><span class="yuzde">${y}%</span></a><button type="button" class="kitap-ac" aria-expanded="${ac}" aria-label="Modülleri göster" title="Modülleri göster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>${mods}</div>`;
+  }).join("");
+  if (!nav.dataset.bagli) {
+    nav.dataset.bagli = "1";
+    nav.addEventListener("click", (e) => {
+      const b = e.target.closest(".kitap-ac"); if (!b) return;
+      e.preventDefault();
+      const kid = b.parentElement.dataset.kid; let a = kitapAcikOku();
+      a = a.includes(kid) ? a.filter((x) => x !== kid) : [...a, kid];
+      kitapAcikYaz(a); yanCiz(); navAktif(decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0]);
+    });
+  }
   const v = vadeli().length;
   $("#vade-rozet").textContent = v ? v : "";
   $("#alinti-rozet").textContent = (P.alintilar || []).length || "";
@@ -235,10 +254,19 @@ function seviyeCiz() {
     <div class="soluk kucuk">${s.sonraki ? `${s.ust - P.xp} XP sonra ${s.sonraki}` : "En üst seviye"} · Seri: ${P.seri.uzunluk || 0} gün</div>`;
 }
 function navAktif(r) {
+  const [ra, rb] = String(r || "").split("/");
+  const kid = ra === "kitap" ? rb : ra === "modul" && MOD[rb] ? MOD[rb].kitap : null;
+  if (kid && D.kitaplar[kid] && !kitapAcikOku().includes(kid)) { kitapAcikYaz([...kitapAcikOku(), kid]); yanCiz(); }
   document.querySelectorAll("#yan a[data-r]").forEach((a) => {
     const d = a.dataset.r;
     a.classList.toggle("aktif", d === r || (d && r.startsWith(d + "/")) || (d.startsWith("kitap/") && r.startsWith("modul/") && MOD[r.split("/")[1]]?.kitap === d.split("/")[1]));
   });
+  // 6.7: açık kitap/modül kenar çubuğunda görünür kalsın (yalnız kenar çubuğu kayar, sayfa değil)
+  const yan = document.getElementById("yan"), hedef = yan && (yan.querySelector(".kitap-mod a.aktif") || (kid && yan.querySelector(".tm-k > a.aktif")));
+  if (hedef && getComputedStyle(yan).overflowY !== "visible") {
+    const yr = yan.getBoundingClientRect(), hr = hedef.getBoundingClientRect();
+    if (hr.top < yr.top + 60 || hr.bottom > yr.bottom - 70) yan.scrollTop += hr.top - yr.top - yr.height / 3;
+  }
 }
 
 /* ---------------- yönlendirme ---------------- */

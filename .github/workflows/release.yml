@@ -56,6 +56,7 @@ jobs:
         run: |
           cat dist/Strategum.apk.part* > Strategum.apk
           sha256sum -c dist/Strategum.apk.sha256
+          cp Strategum.apk "Strategum_$(cat dist/SURUM).apk"
       - uses: actions/download-artifact@v4
         with:
           name: strategum-exe
@@ -68,17 +69,17 @@ jobs:
           rm -f /tmp/z/Strategum/veri/.gitkeep
           cp exe/Strategum.exe /tmp/z/Strategum/Strategum.exe
           (cd /tmp/z && zip -qr "$GITHUB_WORKSPACE/Strategum_Masaustu_${MV}.zip" Strategum)
-          ls -la Strategum.apk Strategum_Masaustu_*.zip
+          ls -la Strategum_*.apk Strategum_Masaustu_*.zip
       - name: Release oluştur
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           V=$(cat dist/SURUM); MV=$(cat dist/MASAUSTU_SURUM); TAG="v${V}"
-          NOTLAR="Telefon: Strategum.apk dosyasını indirip aç; aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur. Bilgisayar: Strategum_Masaustu_${MV}.zip dosyasını mevcut klasörün üstüne çıkar, Strategum.exe ile aç (Python gerekmez; ilk açılışta SmartScreen uyarısında Ek bilgi → Yine de çalıştır). veri/ klasörüne dokunulmaz."
+          NOTLAR="Telefon: Strategum_${V}.apk dosyasını indirip aç; aynı imzayla güncellendiği için eski sürümün üstüne kurulur, ilerlemen korunur. Bilgisayar: Strategum_Masaustu_${MV}.zip dosyasını mevcut klasörün üstüne çıkar, Strategum.exe ile aç (Python gerekmez; ilk açılışta SmartScreen uyarısında Ek bilgi → Yine de çalıştır). veri/ klasörüne dokunulmaz."
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" Strategum.apk "Strategum_Masaustu_${MV}.zip" --clobber
+            gh release upload "$TAG" "Strategum_${V}.apk" "Strategum_Masaustu_${MV}.zip" --clobber
             for a in $(gh release view "$TAG" --json assets -q '.assets[].name' | grep '^Strategum_Masaustu_' | grep -v "_${MV}.zip$"); do gh release delete-asset "$TAG" "$a" -y; done
             gh release edit "$TAG" --title "Strategum ${V} (masaüstü ${MV})" --notes "$NOTLAR" --latest
           else
-            gh release create "$TAG" Strategum.apk "Strategum_Masaustu_${MV}.zip" --title "Strategum ${V} (masaüstü ${MV})" --notes "$NOTLAR" --latest
+            gh release create "$TAG" "Strategum_${V}.apk" "Strategum_Masaustu_${MV}.zip" --title "Strategum ${V} (masaüstü ${MV})" --notes "$NOTLAR" --latest
           fi

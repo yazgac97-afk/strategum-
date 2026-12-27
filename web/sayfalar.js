@@ -551,6 +551,8 @@ function sayfaTestMerkezi() {
 
 /* ---------------- AYARLAR ---------------- */
 const TEMALAR = [
+  ["tm", "Trader Math (açık)", ["#0D0D10", "#FFFFFF", "#F07D1A", "#181A20"]],
+  ["tm-koyu", "Trader Math (koyu)", ["#0D0D10", "#1A1B20", "#F07D1A", "#E6E6EB"]],
   ["obsidian", "Strategum Obsidian", ["#0B0D10", "#191D24", "#C7AC82", "#7198F5"]],
   ["lacivert", "Midnight Navy", ["#0A1020", "#152036", "#C9B48A", "#7FA7FF"]],
   ["bronz", "Classical Bronze", ["#110E0A", "#1F1A13", "#D2B07A", "#D9B26C"]],
@@ -567,7 +569,7 @@ const TEMALAR = [
 const OLCEKLER = [["arayuz", "Arayüz metni"], ["ders", "Ders metni"], ["okuyucu", "Kitap okuyucu"], ["soru", "Sorular ve şıklar"], ["aciklama", "Cevap açıklamaları"], ["gorsel", "Görsel boyutu"]];
 function temaUygula() {
   const a = P.ayarlar;
-  let tema = a.tema || "obsidian";
+  let tema = a.tema || "tm";
   if (tema === "sistem") tema = matchMedia("(prefers-color-scheme: light)").matches ? "fildisi" : "obsidian";
   document.documentElement.dataset.tema = tema;
   try { localStorage.setItem("strategum_tema_onbellek", JSON.stringify(tema)); } catch (e) { /* yok say */ }
@@ -578,7 +580,7 @@ function temaUygula() {
   if (a.okuyucu_gen) kok.setProperty("--okuyucu-gen", a.okuyucu_gen + "ch");
   document.body.classList.toggle("az-hareket", !!a.az_hareket);
   document.body.classList.toggle("buyuk-kontrol", !!a.buyuk_kontrol);
-  const mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = getComputedStyle(document.documentElement).getPropertyValue("--background-canvas").trim() || "#0B0D10";
+  const mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = getComputedStyle(document.documentElement).getPropertyValue("--tm-cubuk").trim() || getComputedStyle(document.documentElement).getPropertyValue("--background-canvas").trim() || "#0B0D10";
 }
 matchMedia("(prefers-color-scheme: light)").addEventListener?.("change", () => { if (P?.ayarlar?.tema === "sistem") temaUygula(); });
 function sayfaAyarlar() {
@@ -597,7 +599,7 @@ function sayfaAyarlar() {
     <div class="form-satir"><b>Yapay zekâ</b>${seg("ai", [["tr", "TR"], ["en", "EN"]])}</div>
     <p class="soluk kucuk" style="margin:10px 0 0">İngilizce içerik şu an ${D.moduller.filter((m) => m._en).length} / ${D.moduller.length} modülde hazır. Olmayan modüllerde Türkçe gösterilir. Dil değişince ilerleme bölünmez: aynı soru her iki dilde aynı geçmişe yazılır.</p></section>
   <section class="kart ayar-bolum" id="b-tema"><h2>Görünüm</h2>
-    <div class="tema-izgara">${TEMALAR.map(([v, ad, r]) => `<button class="tema-sec ${(a.tema || "obsidian") === v ? "aktif" : ""}" data-tema="${v}"><span class="ornek">${r.map((c) => `<i style="background:${c}"></i>`).join("")}</span><span>${ad}</span></button>`).join("")}</div></section>
+    <div class="tema-izgara">${TEMALAR.map(([v, ad, r]) => `<button class="tema-sec ${(a.tema || "tm") === v ? "aktif" : ""}" data-tema="${v}"><span class="ornek">${r.map((c) => `<i style="background:${c}"></i>`).join("")}</span><span>${ad}</span></button>`).join("")}</div></section>
   <section class="kart ayar-bolum" id="b-tipografi"><h2>Tipografi</h2>
     <div class="form-satir"><b>Temel yazı boyutu</b><label class="olcek-satir"><input type="range" id="yazi" min="14" max="21" value="${a.yazi}"><span id="yazi-d" class="mono">${a.yazi}px</span></label></div>
     ${OLCEKLER.map(([k, ad]) => `<div class="form-satir"><b>${ad}</b><label class="olcek-satir"><input type="range" data-olcek="${k}" min="80" max="150" step="5" value="${a.olcek[k] || 100}"><span class="mono" data-olcek-d="${k}">%${a.olcek[k] || 100}</span></label></div>`).join("")}
@@ -703,6 +705,7 @@ async function baslat() {
   }
   if (!P.ayarlar.sirali_v2) { P.ayarlar.sirali = false; P.ayarlar.sirali_v2 = 1; }
   if (!P.ayarlar.tema_v6) { if (!P.ayarlar.tema || P.ayarlar.tema === "koyu") P.ayarlar.tema = "obsidian"; P.ayarlar.tema_v6 = 1; kaydet(); }
+  if (!P.ayarlar.tm67) { P.ayarlar.tema = "tm"; P.ayarlar.tm67 = 1; kaydet(); }   // 6.7: Trader Math görünümüne bir kez geçilir; eski temalar Ayarlar > Görünüm'de duruyor
   if (P.ayarlar.dil) DIL.ayarla(P.ayarlar.dil, true); else P.ayarlar.dil = DIL.get();
   D.moduller.forEach((m) => MOD[m.id] = m);
   const d = DIL.get();

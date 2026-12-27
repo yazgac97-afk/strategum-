@@ -192,3 +192,10 @@ Son çalıştırma (20 Ara 2026): 10 birim testi ve 181 tarayıcı denetimi geç
    - Pencereyi daralt: asistan tam ekrana geçer, kapatınca seçimin yerinde.
 5. **İlerleme → "Desteğe ihtiyacı olan modüller":**
    - Bir satırı aç; kaç cevaba dayandığını ve hangi soruların sayıldığını gör.
+
+## 6.7 / Android 2.6 — Trader Math düzeni (27 Ara 2026)
+- İstek: navigasyon ve görünüm Trader Math Course gibi olsun, isim aynı kalsın (masaüstü + APK).
+- Yapılan: koyu kenar çubuğu (logo + daralt, "Ara veya git… Ctrl K", başlıksız ana bölümler, gruplar, kitap ağacı: halka + yüzde, açınca numaralı modüller), altta Ayarlar + tema + EN/TR; koyu üst çubuk (konum izi, Aa, Sohbet = tam ekran asistan, turuncu AI); açık içerik, Roboto Flex (yerel woff2, OFL); telefonda koyu üst çubuk + 5 sekme (Bugün, Kurslar, AI hapı, Kartlar, Pratik).
+- Yeni temalar: "tm" (varsayılan) ve "tm-koyu"; ilk açılışta bir kez tm'ye geçilir (ayarlar.tm67). Eski temalar duruyor. İlerleme verisine dokunulmadı.
+- Test: tüm e2e (j2, j5, p0_kayit, p0_sinav, p1_asistan_yer, p1_bugun, p1_kavram, s10, sm2) + 10 sunucu testi geçti. p1_asistan_yer: kalıcı giriş artık üst çubuktaki AI düğmesi (yan-ai gizli).
+- Kanıt: docs/kanit/tm67_*.png

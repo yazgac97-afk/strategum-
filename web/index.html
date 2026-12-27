@@ -4,42 +4,50 @@
 <meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0B0D10">
+<meta name="theme-color" content="#131317">
 <title>Strategum</title>
 <script>/* tema ilk boyamadan önce: yanıp sönmeyi önler */
-try { var _p = JSON.parse(localStorage.getItem("strategum_tema_onbellek") || "null"); if (_p) document.documentElement.dataset.tema = _p; } catch (e) {}
+try { var _p = JSON.parse(localStorage.getItem("strategum_tema_onbellek") || "null"); document.documentElement.dataset.tema = _p || "tm"; } catch (e) { document.documentElement.dataset.tema = "tm"; }
 </script>
 <link rel="stylesheet" href="/web/style.css?v={{v}}">
+<link rel="stylesheet" href="/web/tm.css?v={{v}}">
 <link rel="icon" href="/web/simge.png?v={{v}}">
 <link rel="manifest" href="/web/manifest.json">
 </head>
 <body>
 <div id="uygulama">
   <aside id="yan" aria-label="Gezinme">
-    <a class="marka" href="#/">
-      <img src="/web/simge.svg?v={{v}}" alt="" class="marka-ikon">
-      <span><b>STRATEGUM</b><small>Human Intelligence Academy</small></span>
-    </a>
-    <button class="yan-ara" id="yan-ara" type="button" aria-label="Ara"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Ara…</span><kbd>Ctrl K</kbd></button>
+    <div class="yan-ust">
+      <a class="marka" href="#/">
+        <img src="/web/simge.svg?v={{v}}" alt="" class="marka-ikon">
+        <span><b>Strategum</b><small>Human Intelligence Academy</small></span>
+      </a>
+      <button class="yan-ikon" id="yan-daralt" type="button" title="Kenar çubuğunu daralt" aria-label="Kenar çubuğunu daralt"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM9.5 5v14"/></svg></button>
+    </div>
+    <button class="yan-ara" id="yan-ara" type="button" aria-label="Ara"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Ara veya git…</span><kbd>Ctrl K</kbd></button>
     <button class="yan-ara yan-ai" id="yan-ai" type="button" aria-label="Asistana sor"><i aria-hidden="true">✦</i><span>Asistana sor</span></button>
     <nav class="ana-nav" id="ana-nav"></nav>
-    <div class="yan-grup"><div class="yan-baslik"><span>Kitaplar</span><button type="button" id="kitap-katla" aria-label="Kitap listesini aç/kapat">▾</button></div>
+    <div class="yan-grup yan-kitaplar"><div class="yan-baslik"><span>Kitaplar</span><button type="button" id="kitap-katla" aria-label="Kitap listesini aç/kapat">▾</button></div>
       <input type="search" id="kitap-ara" placeholder="Kitap ara…" aria-label="Kitap ara">
       <nav id="kitap-nav"></nav></div>
     <div id="seviye-kutu"></div>
     <div class="yan-alt">
-      <button class="dugme kucuk hayalet" id="dil-dugme" type="button" title="Arayüz dili">TR · EN</button>
-      <button class="dugme kucuk hayalet" id="yan-daralt" type="button" title="Kenar çubuğunu daralt">⇤</button>
+      <a class="yan-ayar" href="#/ayarlar" data-r="ayarlar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9a3 3 0 1 0 0 6a3 3 0 0 0 0-6zM12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><span>Ayarlar</span></a>
+      <div class="lang" id="dil-dugme" role="group" aria-label="Arayüz dili"><button type="button" data-dil="en">EN</button><button type="button" data-dil="tr">TR</button></div>
     </div>
     <div id="yan-tutamak" aria-hidden="true"></div>
   </aside>
   <div id="katman-menu"></div>
   <div class="ana-sutun">
     <header id="ust-cubuk">
-      <button type="button" id="menu-ac" aria-label="Menü"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button type="button" id="menu-ac" aria-label="Menü"><img src="/web/simge.svg?v={{v}}" alt=""></button>
+      <nav class="ust-yol" id="ust-yol" aria-label="Konum"></nav>
       <span class="ust-baslik" id="ust-baslik">Strategum</span>
       <button type="button" id="ust-ara" aria-label="Ara"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-      <button type="button" id="ust-dil" aria-label="Dil" style="font-weight:700;font-size:.8rem;width:auto;padding:0 8px">TR</button>
+      <button type="button" id="ust-yazi" aria-label="Yazı boyutu" title="Yazı boyutu"><svg viewBox="0 0 24 24"><path d="M3 19l5-13 5 13M4.8 14.5h6.4M14 19l3.5-9 3.5 9M15.2 16h4.6"/></svg></button>
+      <button type="button" id="ust-dil" aria-label="Dil">TR</button>
+      <button type="button" id="ust-sohbet" class="ust-sohbet" title="Asistanla tam ekran sohbet"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Sohbet</span></button>
+      <button type="button" id="ust-ai" class="ust-ai" title="Asistan paneli"><svg viewBox="0 0 24 24"><path d="M12 3.5 13.7 8.3 18.5 10l-4.8 1.7L12 16.5l-1.7-4.8L5.5 10l4.8-1.7z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>AI</span></button>
     </header>
     <main id="ana" tabindex="-1">
       <div class="yukleniyor"><img src="/web/simge.svg?v={{v}}" alt=""><span>Kütüphane yükleniyor…</span></div>

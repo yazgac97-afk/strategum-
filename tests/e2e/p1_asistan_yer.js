@@ -46,7 +46,10 @@ const vurulabilir = (p, sel) => p.$$eval(sel, (els) => els.map((el) => {
       await p.goto(U + r); await p.waitForTimeout(250);
       ok(!(await p.isVisible('#ai-dugme')), `[${ad}] ${r}: içeriğin üstünde yüzen "Sor" yok`);
     }
-    ok(await p.isVisible('#yan-ai'), `[${ad}] kenar çubuğunda asistan girişi`);
+    // 6.7: kalıcı giriş Trader Math üst çubuğundaki turuncu AI düğmesi (telefonda alt çubuğun ortası)
+    ok(await p.isVisible('#ust-ai') || await p.isVisible('#alt-nav [data-alt="ai"]'), `[${ad}] üst çubukta (ya da alt çubukta) kalıcı asistan girişi`);
+    await p.click(await p.isVisible('#ust-ai') ? '#ust-ai' : '#alt-nav [data-alt="ai"]'); await p.waitForTimeout(250);
+    ok(await p.isVisible('#ai-panel'), `[${ad}] AI düğmesi asistanı açıyor`);
     ok(errs.length === 0, `[${ad}] sayfa hatası yok ` + errs.join(' | '));
     await c.close();
   }

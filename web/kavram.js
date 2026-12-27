@@ -668,9 +668,9 @@ temaUygula = function () {
   try { _kvTemaUygula.apply(this, arguments); } finally { a.tema = "ase-sistem"; }
 };
 matchMedia("(prefers-color-scheme: light)").addEventListener?.("change", () => { if (P?.ayarlar?.tema === "ase-sistem") temaUygula(); });
-const KV_TEMA_CIFT = { obsidian: "fildisi", fildisi: "obsidian", "ase-siyah": "ase-beyaz", "ase-beyaz": "ase-siyah", "yk-koyu": "yk-acik", "yk-acik": "yk-koyu", koyu: "acik", acik: "koyu" };
+const KV_TEMA_CIFT = { tm: "tm-koyu", "tm-koyu": "tm", obsidian: "fildisi", fildisi: "obsidian", "ase-siyah": "ase-beyaz", "ase-beyaz": "ase-siyah", "yk-koyu": "yk-acik", "yk-acik": "yk-koyu", koyu: "acik", acik: "koyu" };
 function temaGecis() {   // sayfayı yeniden çizmez: soru, taslak, okuma yeri, kart yüzü ve sohbet olduğu gibi kalır
-  const simdiki = document.documentElement.dataset.tema || "obsidian";
+  const simdiki = document.documentElement.dataset.tema || "tm";
   const acikMi = getComputedStyle(document.documentElement).colorScheme.includes("light");
   const yeni = KV_TEMA_CIFT[simdiki] || (acikMi ? "obsidian" : "fildisi");
   P.ayarlar.tema = yeni; temaUygula(); kaydet();
@@ -681,7 +681,7 @@ function temaGecis() {   // sayfayı yeniden çizmez: soru, taslak, okuma yeri, 
 window.temaGecis = temaGecis;
 (function temaDugmeleri() {
   const yanAlt = document.querySelector(".yan-alt");
-  if (yanAlt && !document.getElementById("tema-gecis")) yanAlt.insertAdjacentHTML("afterbegin", `<button class="dugme kucuk hayalet" id="tema-gecis" type="button" title="Koyu / açık tema (tek dokunuş)" aria-label="Temayı değiştir">◐</button>`);
+  if (yanAlt && !document.getElementById("tema-gecis")) yanAlt.insertAdjacentHTML("afterbegin", `<button class="dugme kucuk hayalet" id="tema-gecis" type="button" title="Koyu / açık tema (tek dokunuş)" aria-label="Temayı değiştir"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" style="fill:currentColor;stroke:none"/></svg></button>`);
   const ust = document.getElementById("ust-dil");
   if (ust && !document.getElementById("ust-tema")) ust.insertAdjacentHTML("beforebegin", `<button type="button" id="ust-tema" aria-label="Temayı değiştir" title="Koyu / açık tema" style="font-size:1rem">◐</button>`);
   document.querySelectorAll("#tema-gecis, #ust-tema").forEach((b) => b.onclick = () => P && temaGecis());

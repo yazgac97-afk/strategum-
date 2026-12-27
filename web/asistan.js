@@ -415,7 +415,7 @@ Kurallar:
   let katmanli = false;
   function panelKapat(geriden) {
     const p = document.getElementById("ai-panel"); if (p.hidden) return;
-    p.hidden = true; document.body.classList.remove("ai-acik", "ai-dok", "ai-tam");
+    p.hidden = true; zorlaTam = false; document.body.classList.remove("ai-acik", "ai-dok", "ai-tam");
     const uy = document.getElementById("uygulama"); if (uy) uy.inert = false;
     if (odakDonus && document.contains(odakDonus)) { try { odakDonus.focus({ preventScroll: true }); } catch (e) { /* yok */ } } odakDonus = null;
     if (katmanli) { katmanli = false; if (!geriden && window.KABUK) KABUK.katmanKapat(); }
@@ -428,7 +428,9 @@ Kurallar:
     const yan = document.getElementById("yan"); const ray = yan && getComputedStyle(yan).position !== "fixed" ? yan.getBoundingClientRect().width : 0;
     return Math.min(420, Math.floor(innerWidth - ray - 480 - 40));
   }
+  let zorlaTam = false;   // 6.7: üst çubuktaki "Sohbet" düğmesi bu açılış için tam ekran ister; kalıcı tercihi değiştirmez
   function gorunum() {
+    if (zorlaTam) return "tam";
     const m = ls.al(MOD_LS);
     if (m === "yuzen" && yuzenMi()) return "yuzen";
     if (m === "tam") return "tam";
@@ -463,6 +465,7 @@ Kurallar:
   }
   addEventListener("hashchange", () => { if (!document.getElementById("ai-panel")?.hidden) baglamCiz(); });
   window.asistanAc = panelAc;
+  window.asistanSohbet = () => { const p = document.getElementById("ai-panel"); if (!p) return; if (!p.hidden && zorlaTam) { panelKapat(); return; } zorlaTam = true; if (p.hidden) panelAc(); else { gorunumUygula(p); if (window.KABUK && !katmanli) { katmanli = true; KABUK.katmanAc(() => panelKapat(true)); } } };
   window.asistanBaglamEkle = (ek) => { baglamEkle(ek); };
   window.asistanGonder = (metin, secenek = {}) => {   // öğretmen eylemleri: paneli açar ve hemen gönderir
     panelAc();
@@ -528,7 +531,8 @@ Kurallar:
     d.onclick = () => (p.hidden ? panelAc() : panelKapat());
     const ya = document.getElementById("yan-ai"); if (ya) ya.onclick = () => (p.hidden ? panelAc() : panelKapat());   // 6.5 (S04): kalıcı yer: kenar çubuğu
     $("#ai-kapat").onclick = () => panelKapat();
-    $("#ai-mod").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; ls.koy(MOD_LS, b.dataset.m); gorunumUygula(p); };
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !p.hidden && document.body.classList.contains("ai-tam") && !document.querySelector(".palet, .alt-sayfa")) panelKapat(); });   // 6.7: tam ekran sohbet Esc ile kapanır
+    $("#ai-mod").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; zorlaTam = false; ls.koy(MOD_LS, b.dataset.m); gorunumUygula(p); };
     $("#ai-kucult").onclick = () => (p.classList.contains("yuzen") ? kucult(p) : panelKapat());
     d.innerHTML = '<span class="yildiz">✦</span><span>Sor</span>';
     $("#ai-yeni").onclick = () => { AI.mesajlar = []; AI.hata = ""; AI.foto = []; fotoCiz(); kaydetSohbet(); ciz(); };
