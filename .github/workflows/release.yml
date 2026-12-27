@@ -65,7 +65,7 @@ jobs:
         run: |
           MV=$(cat dist/MASAUSTU_SURUM)
           mkdir -p /tmp/z/Strategum
-          tar --exclude=./.git --exclude=./.github --exclude=./dist --exclude=./android --exclude=./.gitignore --exclude=./Strategum.apk --exclude=./exe --exclude=./tests --exclude=./docs -cf - . | (cd /tmp/z/Strategum && tar -xf -)
+          tar --exclude=./.git --exclude=./.github --exclude=./dist --exclude=./android --exclude=./.gitignore --exclude=./Strategum.apk --exclude=./Strategum_*.apk --exclude=./exe --exclude=./tests --exclude=./docs -cf - . | (cd /tmp/z/Strategum && tar -xf -)
           rm -f /tmp/z/Strategum/veri/.gitkeep
           cp exe/Strategum.exe /tmp/z/Strategum/Strategum.exe
           (cd /tmp/z && zip -qr "$GITHUB_WORKSPACE/Strategum_Masaustu_${MV}.zip" Strategum)
