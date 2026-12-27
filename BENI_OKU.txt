@@ -20,6 +20,10 @@ Android
 Strategum.apk mevcut uygulamanın (com.eray.bedendili) üzerine güncelleme olarak kurulur; aynı imza, ilerleme korunur.
 Telefonda her şey çevrimdışı çalışır; yalnızca yapay zekâ asistanı internet ister.
 
+6.7.1 / Android 2.7 — yeni simge
+--------------------------------
+Strategum.exe, Android uygulama simgesi ve tarayıcı sekmesi simgesi "Puppet Master" (kukla ustası) görseli oldu.
+
 6.7 — Trader Math görünümü
 --------------------------
 Arayüz Trader Math Course düzenine geçti: koyu kenar çubuğu (logo, "Ara veya git… Ctrl K", simgeli ana bölümler,
