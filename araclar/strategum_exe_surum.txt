@@ -1,14 +1,14 @@
 VSVersionInfo(
-  ffi=FixedFileInfo(filevers=(6, 7, 1, 0), prodvers=(6, 7, 1, 0), mask=0x3f, flags=0x0, OS=0x40004, fileType=0x1, subtype=0x0, date=(0, 0)),
+  ffi=FixedFileInfo(filevers=(6, 8, 0, 0), prodvers=(6, 8, 0, 0), mask=0x3f, flags=0x0, OS=0x40004, fileType=0x1, subtype=0x0, date=(0, 0)),
   kids=[
     StringFileInfo([StringTable('041f04b0', [
       StringStruct('CompanyName', 'Eray Yazgaç'),
       StringStruct('FileDescription', 'Strategum'),
-      StringStruct('FileVersion', '6.7.1'),
+      StringStruct('FileVersion', '6.8'),
       StringStruct('InternalName', 'Strategum'),
       StringStruct('OriginalFilename', 'Strategum.exe'),
       StringStruct('ProductName', 'Strategum — Human Intelligence Academy'),
-      StringStruct('ProductVersion', '6.7.1')])]),
+      StringStruct('ProductVersion', '6.8')])]),
     VarFileInfo([VarStruct('Translation', [0x041f, 1200])])
   ]
 )

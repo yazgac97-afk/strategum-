@@ -898,6 +898,7 @@ function oturumBaslat(ayar) {
   }, 500);
 
   let secenekSira = [], cevaplandi = false, ipucuSayi = 0;
+  window.OTURUM68 = { og: (i) => (i >= 0 ? o.ogeler[i] : null) || null, bitti: () => o.bitti, sonaEkle: (og) => { if (!o.ogeler.slice(o.i + 1).includes(og)) o.ogeler.push(og); } };   // 6.8: ders çekmecesi ve bildir
   function ciz() {
     clearInterval(soruZaman);
     const og = o.ogeler[o.i];
@@ -907,7 +908,7 @@ function oturumBaslat(ayar) {
     const k = D.kitaplar[og.m.kitap];
     const ilerl = o.mod === "hiz" ? 100 : Math.round(o.i / o.ogeler.length * 100);
     g.innerHTML = `<div class="sinav ${og.tip === "gorsel" ? "yan-yana" : ""}" style="--kitap:${k.renk}">
-      <div class="satir" style="margin-bottom:10px"><b>${esc(o.baslik)}</b><span class="ara-bosluk"></span>${o.mod === "hiz" || o.mod === "aniolum" ? "" : `<button class="dugme kucuk" id="soru-atla" title="Bu soruyu atla (puana sayılmaz)">Soruyu atla ›</button>`}<button class="dugme kucuk" id="cik">Bitir</button></div>
+      <div class="satir" style="margin-bottom:10px"><b>${esc(o.baslik)}</b><span class="ara-bosluk"></span>${o.mod === "hiz" || o.mod === "aniolum" ? "" : `<button class="dugme kucuk" id="soru-atla" title="Bu soruyu atla (puana sayılmaz)">Soruyu atla ›</button>`}<span class="atla-bitir-ara" aria-hidden="true"></span><button class="dugme kucuk hayalet tehlike-metin" id="cik" title="Testi bitir (onay ister)">✕ Bitir</button></div>
       <div class="sinav-ust"><span class="soluk kucuk">${o.mod === "hiz" ? `${o.cevaplar.filter((c) => c.dogru).length} doğru` : `${o.i + 1} / ${o.ogeler.length}`}</span>
         <div class="ilerleme"><i style="width:${ilerl}%"></i></div>
         ${o.can !== null ? `<span class="can" title="Kalan can">${"♥".repeat(o.can)}${"♡".repeat(3 - o.can)}</span>` : ""}
@@ -929,7 +930,11 @@ function oturumBaslat(ayar) {
       $("#ipuclari").insertAdjacentHTML("beforeend", `<div class="ipucu" data-icerik>💡 ${esc(l[ipucuSayi])}</div>`); ipucuSayi++;
       $("#ipucu-ac").textContent = ipucuSayi < l.length ? `💡 Bir ipucu daha (${l.length - ipucuSayi})` : "İpuçları bitti"; $("#ipucu-ac").disabled = ipucuSayi >= l.length;
     };
-    $("#cik").onclick = () => bitir("Erken bitirildi");
+    $("#cik").onclick = () => {   // 6.8 (S07): "Atla" ile karışmasın — kalan soru varken Bitir onay ister
+      const kalan = o.mod === "hiz" ? 0 : o.ogeler.length - o.i - (cevaplandi ? 1 : 0);
+      if (kalan <= 0) return bitir("Erken bitirildi");
+      KABUK.onayla({ baslik: "Test bitirilsin mi?", metin: `${o.cevaplar.length} soru cevaplandı, ${kalan} soru kaldı. Bitirirsen sonuç yalnız cevapladıklarından hesaplanır.`, evet: "Testi bitir", hayir: "Devam et" }).then((ok) => { if (ok) bitir("Erken bitirildi"); });
+    };
     if ($("#soru-atla")) $("#soru-atla").onclick = () => { if (cevaplandi || o.bitti) return; o.atlanan = (o.atlanan || 0) + 1; ileri(); };
     if (o.soruSure) {
       let s = o.soruSure;
@@ -965,7 +970,7 @@ function oturumBaslat(ayar) {
     if (o.mod === "hiz") { setTimeout(ileri, dogruMu ? 350 : 1100); return; }
     $("#geri").innerHTML = `<div class="aciklama">${dogruMu ? '<b class="ok">Doğru.</b>' : n < 0 ? '<b class="no">Süre doldu.</b>' : '<b class="no">Yanlış.</b>'} <span data-icerik>${esc(og.q.aciklama || "")}</span>${og.q.gozlem ? `<div class="gozlem-not">👁 <b>Gözlem alışkanlığı:</b> <span data-icerik>${esc(og.q.gozlem)}</span></div>` : ""}</div>
       ${!dogruMu ? `<div class="kv-sebep" id="hata-sebep"><span class="soluk kucuk">İstersen nedenini işaretle:</span>${HATA_SEBEPLERI.map(([v, a]) => `<button type="button" data-sebep="${v}">${a}</button>`).join("")}</div>` : ""}
-      <div class="satir" style="margin-top:14px">${!og.qid.startsWith("ok:") && MOD[og.m.id] ? `<a class="dugme kucuk" href="#/modul/${og.m.id}/ogren" title="Bu sorunun dersini aç">Derste aç</a>` : ""}<span class="soluk kucuk">Enter / → ile devam</span><span class="ara-bosluk"></span><button class="dugme ana" id="ileri">${o.can === 0 ? "Sonucu gör" : "Devam"}</button></div>`;
+      <div class="satir" style="margin-top:14px">${!og.qid.startsWith("ok:") && MOD[og.m.id] ? `<button class="dugme kucuk${dogruMu ? "" : " vurgulu"}" data-ders-ac="${o.i}" title="Testten çıkmadan bu sorunun dersini oku">📖 Dersi oku</button>` : ""}<button class="dugme kucuk hayalet" data-bildir="${o.i}" title="Soruda bir sorun mu var?">⚑ Bildir</button><span class="soluk kucuk klavye-ipucu">Enter / → ile devam</span><span class="ara-bosluk"></span><button class="dugme ana" id="ileri">${o.can === 0 ? "Sonucu gör" : "Devam"}</button></div>`;
     $("#ileri").onclick = ileri; $("#ileri").focus();
     g.querySelectorAll("[data-sebep]").forEach((b) => b.onclick = () => {
       const s = P.sorular[og.qid]; const ayni = s.sebep === b.dataset.sebep;
@@ -1030,7 +1035,8 @@ function oturumBaslat(ayar) {
           <span data-icerik>${c.og.tip === "senaryo" ? esc(c.og.q.durum) + " — " : ""}${esc(c.og.q.soru)}</span></div>
           ${c.og.tip === "gorsel" ? `<div style="max-width:260px;margin-top:8px"><div class="kirpik" data-kirp="${i}"></div></div>` : ""}
           <p class="kucuk" style="margin:8px 0 0">${!c.dogru ? `Senin cevabın: <span style="color:var(--yanlis)" data-icerik>${c.secilen >= 0 ? esc(c.og.q.secenekler[c.secilen]) : "—"}</span><br>` : ""}
-          Doğru: <b data-icerik>${esc(c.og.q.secenekler[c.og.q.dogru])}</b><br><span class="soluk" data-icerik>${esc(c.og.q.aciklama || "")}</span></p></div>`).join("")}</div>` : ""}
+          Doğru: <b data-icerik>${esc(c.og.q.secenekler[c.og.q.dogru])}</b><br><span class="soluk" data-icerik>${esc(c.og.q.aciklama || "")}</span></p>
+          <div class="satir" style="margin-top:8px">${MOD[c.og.m.id] && !c.og.qid.startsWith("ok:") ? `<button class="dugme kucuk${c.dogru ? " hayalet" : ""}" data-ders-ac="${o.ogeler.indexOf(c.og)}">📖 Dersi oku</button>` : ""}<button class="dugme kucuk hayalet" data-bildir="${o.ogeler.indexOf(c.og)}">⚑ Bildir</button></div></div>`).join("")}</div>` : ""}
     </div>`;
     g.querySelectorAll("[data-kirp]").forEach((el) => { const c = o.cevaplar[+el.dataset.kirp]; kirpikCiz(el, c.og.q.yol, c.og.q.kirp, 260); });
     $("#tekrar").onclick = () => oturumBaslat({ ...ayar, ogeler: karistir(ayar.ogeler) });
@@ -1227,7 +1233,7 @@ function kartOturumu(liste, baslik, yeni = false, serbest = false, secenek = {})
   }
   function degerlendir(n) {
     const x = liste[i]; say[n]++;
-    if (!serbest) { const yeniMi = !P.kartlar[x.id]; const yazildi = kartDegerlendir(x.id, n); if (yazildi !== false) takvimli++; if (yeniMi && P.kartlar[x.id]) P.kartlar[x.id].ilk = bugun(); }
+    if (!serbest) { const yeniMi = !P.kartlar[x.id]; const yazildi = kartDegerlendir(x.id, n); if (yazildi === true || yazildi === undefined) takvimli++; if (yeniMi && P.kartlar[x.id]) P.kartlar[x.id].ilk = bugun(); }
     else xpEkle(1);
     try { localStorage.removeItem(YUZ); } catch (e) { /* yok */ }
     if (n === 0 && !serbest) liste.push(x);  // "tekrar" kartı tur sonunda yeniden gelir

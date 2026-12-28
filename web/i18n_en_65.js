@@ -57,3 +57,25 @@ Object.assign(window.I18N_EN = window.I18N_EN || {}, {
   "Modülleri göster": "Show modules", "Arayüz dili": "Interface language", "Konum": "Location",
   "Trader Math (açık)": "Trader Math (light)", "Trader Math (koyu)": "Trader Math (dark)",
 });
+/* Strategum 6.8 */
+Object.assign(window.I18N_EN = window.I18N_EN || {}, {
+  "Ders": "Lesson", "ders": "lesson", "Doğru cevap": "Correct answer", "Önceki ders": "Previous lesson", "Sonraki ders": "Next lesson", "Modülde aç": "Open in module",
+  "Teste dön": "Back to the test", "Turun sonunda yeniden sor": "Ask again at the end", "Turun sonunda yeniden gelecek": "Will come back at the end",
+  "Testten çıkılsın mı?": "Leave the test?", "Modül sayfasına geçersen bu test burada biter. Cevapladıkların kaydedildi.": "Going to the module page ends this test here. Your answers are saved.", "Modüle git": "Go to module",
+  "📖 Dersi oku": "📖 Read the lesson", "Dersi oku": "Read the lesson", "⚑ Bildir": "⚑ Report", "Bu öğeyi bildir": "Report this item", "Kaydet": "Save",
+  "Cevap anahtarı yanlış": "Answer key is wrong", "Soru belirsiz / iki şık doğru": "Ambiguous / two options correct", "Çeviri ya da yazım hatası": "Translation or typo", "Görsel sorunlu": "Image problem", "Başka bir şey": "Something else",
+  "Kısa not (isteğe bağlı)": "Short note (optional)", "Bildirim kaydedildi ⚑": "Report saved ⚑", "Not cihazında kalır; Ayarlar > Bildirdiklerim'den kopyalayıp bana iletebilirsin.": "Stays on this device; copy it from Settings > My reports.",
+  "Test bitirilsin mi?": "Finish the test?", "Testi bitir": "Finish test", "Devam et": "Keep going", "✕ Bitir": "✕ Finish",
+  "Hatalarım": "My mistakes", "Yanlış yaptığın sorular. Bir soru iki kez üst üste doğru yapınca listeden düşer.": "Questions you got wrong. A question leaves the list after two correct answers in a row.",
+  "Tüm türler": "All types", "Tüm nedenler": "All reasons", "Neden işaretlenmemiş": "No reason marked", "Her zaman": "Any time", "Bugün": "Today", "Son 7 gün": "Last 7 days", "7 günden eski": "Older than 7 days",
+  "Üçünü şimdi tekrar et": "Redo three now", "Filtredekilerin hepsini çöz": "Solve all filtered", "yanlış": "wrong", "son": "last", "soru": "questions",
+  "Hatan yok": "No mistakes", "Test çözdükçe yanlışların burada toplanır.": "Your wrong answers collect here as you take tests.", "Test merkezine git": "Go to the test centre", "Hatalarım — üç soru": "My mistakes — three questions",
+  "Alıntının geçtiği paragraf işaretlendi.": "The paragraph with your quote is highlighted.", "Alıntı bu bölümde bulunamadı; bölümün başındasın.": "Quote not found in this section; you are at its start.", "Alıntılarıma dön": "Back to my quotes",
+  "Kapsam": "Coverage", "Sayılar kitap kataloğundan hesaplanır": "Counts come from the book catalogue", "kitap": "books", "kitapta orijinal metin yok": "books have no original text",
+  "Kitap": "Book", "Modül": "Modules", "Soru": "Questions", "Görsel soru": "Image questions", "Kart": "Cards", "Görsel": "Images", "Sayfa": "Pages", "Orijinal": "Original", "Toplam": "Total",
+  "Tam metin": "Full text", "Yalnız sayfa görüntüsü (metin yok)": "Page images only (no text)", "Orijinal yok — yalnız dersler": "No original — lessons only",
+  "Klavye kısayolları": "Keyboard shortcuts", "Her yerde": "Everywhere", "Ara veya git (komut paleti)": "Search or jump (command palette)", "Bu kısayol sayfası": "This shortcuts sheet", "Açık pencereyi kapat": "Close the open panel",
+  "Test": "Test", "Şık seç": "Pick an option", "Sonraki soru": "Next question", "Kartlar": "Cards", "Boşluk": "Space", "Kartı çevir": "Flip card", "Tekrar · Zor · İyi · Kolay": "Again · Hard · Good · Easy", "Orijinal metin": "Original text", "Önceki / sonraki bölüm": "Previous / next section",
+  "Klavyede ? tuşu da bu listeyi açar.": "The ? key also opens this list.", "Kısayolları göster": "Show shortcuts", "Bildirdiklerim": "My reports", "kayıt. Kopyalayıp bana iletebilirsin.": "items. Copy and send them on.",
+  "Henüz bildirdiğin bir öğe yok. Test ekranında ⚑ Bildir ile kaydedilir.": "Nothing reported yet. Use ⚑ Report on the test screen.", "Temizle": "Clear", "Bildirimler silinsin mi?": "Delete reports?", "Bu liste kalıcı olarak temizlenir.": "This list is cleared permanently.", "Kapat": "Close",
+});

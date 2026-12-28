@@ -33,7 +33,7 @@
     // 6.7: Trader Math düzeni — üstte başlıksız ana bölümler, altta gruplar; Ayarlar kenar çubuğunun altında
     { ad: "", ogeler: [["", "Bugün", "bugun"], ["kartlar", "Kart tekrarı", "kartlar", "vade-rozet"], ["test", "Test merkezi", "test"], ["kavram", "Kavram dersleri", "yol"], ["alintilar", "Alıntılarım", "alinti", "alinti-rozet"]] },
     { ad: "Akademi", ogeler: [["kutuphane", "Kütüphane", "kutuphane"], ["yollar", "Öğrenme yolları", "harita"], ["arsiv", "Orijinal kitaplar", "arsiv"], ["atlas", "Görsel atlas", "atlas"]] },
-    { ad: "Pratik", ogeler: [["okuma", "Gözlem testleri", "okuma"], ["test?mod=senaryo", "Senaryo maratonu", "senaryo"], ["test?mod=hata", "Hatalarım", "hata"]] },
+    { ad: "Pratik", ogeler: [["okuma", "Gözlem testleri", "okuma"], ["test?mod=senaryo", "Senaryo maratonu", "senaryo"], ["hatalarim", "Hatalarım", "hata"]] },
     { ad: "Kişisel", ogeler: [["istatistik", "İlerleme", "ilerleme"], ["ara", "Ara", "ara"]] },
   ];
   const ALT_SECENEK = {
@@ -250,7 +250,7 @@
     const l = [];
     const ekle = (tur, baslik, alt, link, metin, oncelik = 0) => l.push({ tur, baslik, alt, link, k: katla(baslik), m: katla(metin || ""), oncelik });
     const SAYFALAR = [["#/", "Bugün"], ["#/kutuphane", "Kütüphane"], ["#/yollar", "Öğrenme yolları"], ["#/test", "Test merkezi"], ["#/okuma", "Gözlem testleri"], ["#/kartlar", "Kart tekrarı"],
-      ["#/test?mod=hata", "Hatalarım"], ["#/test?mod=senaryo", "Senaryo maratonu"], ["#/arsiv", "Orijinal kitaplar"], ["#/atlas", "Görsel atlas"], ["#/alintilar", "Alıntılarım"], ["#/ara", "Tam metin arama"],
+      ["#/hatalarim", "Hatalarım"], ["#/test?mod=senaryo", "Senaryo maratonu"], ["#/arsiv", "Orijinal kitaplar"], ["#/atlas", "Görsel atlas"], ["#/alintilar", "Alıntılarım"], ["#/ara", "Tam metin arama"],
       ["#/istatistik", "İlerleme"], ["#/ayarlar", "Ayarlar"]];
     SAYFALAR.forEach(([h, a]) => ekle("sayfa", t(a), "", h, a + " " + t(a), 3));
     const AYAR = [["Tema", "tema"], ["Dil", "dil"], ["Yazı boyutu", "tipografi"], ["Sıralı mod ve geçme barajı", "ogrenme"], ["Günlük hedef", "ogrenme"], ["Yapay zekâ asistanı", "ai"], ["Yedekleme ve veri", "veri"], ["Alt gezinme", "gezinme"], ["Erişilebilirlik", "erisim"]];
@@ -398,7 +398,7 @@
   /* Trader Math üst çubuğu: konum izi (bölüm › sayfa) */
   const BOLUM = { "": ["#/", "Bugün"], kutuphane: ["#/kutuphane", "Kütüphane"], kitap: ["#/kutuphane", "Kütüphane"], modul: ["#/kutuphane", "Kütüphane"], yollar: ["#/yollar", "Öğrenme yolları"],
     kavram: ["#/kavram", "Kavram dersleri"], test: ["#/test", "Test merkezi"], okuma: ["#/okuma", "Gözlem testleri"], kartlar: ["#/kartlar", "Kart tekrarı"], arsiv: ["#/arsiv", "Orijinal kitaplar"],
-    oku: ["#/arsiv", "Orijinal kitaplar"], atlas: ["#/atlas", "Görsel atlas"], alintilar: ["#/alintilar", "Alıntılarım"], ara: ["#/ara", "Ara"], istatistik: ["#/istatistik", "İlerleme"], ayarlar: ["#/ayarlar", "Ayarlar"] };
+    oku: ["#/arsiv", "Orijinal kitaplar"], atlas: ["#/atlas", "Görsel atlas"], alintilar: ["#/alintilar", "Alıntılarım"], ara: ["#/ara", "Ara"], istatistik: ["#/istatistik", "İlerleme"], ayarlar: ["#/ayarlar", "Ayarlar"], hatalarim: ["#/hatalarim", "Hatalarım"] };
   function yolCiz() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0]; const ilk = h.split("/")[0];
     const b = BOLUM[ilk]; const parca = [];

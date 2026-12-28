@@ -594,6 +594,12 @@ const _kvKartDegerlendir = kartDegerlendir;
 kartDegerlendir = function (id, kalite) {
   const g = bugun(); const d = P.kartlar[id];
   if (d && d.son_deg === g && d.sonraki > g) return false;   // aynı kart aynı gün ikinci kez (iki pencere, yenileme, döndürme) puanlanmaz
+  /* 6.8: bugün "Tekrar" denmiş kart turda yeniden gelir; ikinci cevap takvime ikinci SM-2 puanı yazmaz.
+     Bilinirse yarına alınır (öğrenme adımı), yine "Tekrar" ise bugün kalır. ef ve tekrar sayısı değişmez. */
+  if (d && d.son_deg === g && d.sonraki <= g) {
+    d.sonraki = kalite > 0 ? gunEkle(1) : g; d.aralik = kalite > 0 ? 1 : 0; d.adim = (d.adim || 0) + 1;
+    xpEkle(1); kvYay({ tur: "kart", id, d }); return "adim";
+  }
   _kvKartDegerlendir(id, kalite);
   P.kartlar[id].son_deg = g;
   kvYay({ tur: "kart", id, d: P.kartlar[id] });

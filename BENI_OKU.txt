@@ -20,6 +20,20 @@ Android
 Strategum.apk mevcut uygulamanın (com.eray.bedendili) üzerine güncelleme olarak kurulur; aynı imza, ilerleme korunur.
 Telefonda her şey çevrimdışı çalışır; yalnızca yapay zekâ asistanı internet ister.
 
+6.8 / Android 2.8 — eksikler tamamlandı
+---------------------------------------
+- Yanlış cevapta "📖 Dersi oku": ilgili ders testten çıkmadan yan pencerede açılır, doğru cevap ve anahtar
+  kelimeler işaretlidir. "Turun sonunda yeniden sor" ile soru tura eklenir; "Teste dön" aynı soruya geri getirir.
+  Sonuç özetinde de her soru için "Dersi oku" var.
+- Hatalarım artık ayrı bir sayfa: kitap, tür, neden ve zaman filtreleri; "Üçünü şimdi tekrar et" ve
+  "Filtredekilerin hepsini çöz"; her satırdan ders açılır.
+- Kart tekrarında "Tekrar" denen kart turda yeniden gelir ama takvime ikinci puan yazmaz.
+- Testte "✕ Bitir" Atla'dan ayrıldı; kalan soru varken onay ister.
+- Alıntılarım → orijinal metin: alıntının geçtiği paragraf işaretlenir, "Alıntılarıma dön" ile geri dönülür.
+- Orijinal kitaplar sayfasında kapsam tablosu (ders, soru, kart, görsel, sayfa; tam metin / yalnız tarama).
+- "⚑ Bildir": sorudaki hatayı not et; Ayarlar > Bildirdiklerim'den kopyala.
+- "?" tuşu klavye kısayollarını gösterir (Ayarlar'da da var). Kenar çubuğu logosu Puppet Master oldu.
+
 6.7.1 / Android 2.7 — yeni simge
 --------------------------------
 Strategum.exe, Android uygulama simgesi ve tarayıcı sekmesi simgesi "Puppet Master" (kukla ustası) görseli oldu.

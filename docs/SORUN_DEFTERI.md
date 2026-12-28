@@ -199,3 +199,19 @@ Son çalıştırma (20 Ara 2026): 10 birim testi ve 181 tarayıcı denetimi geç
 - Yeni temalar: "tm" (varsayılan) ve "tm-koyu"; ilk açılışta bir kez tm'ye geçilir (ayarlar.tm67). Eski temalar duruyor. İlerleme verisine dokunulmadı.
 - Test: tüm e2e (j2, j5, p0_kayit, p0_sinav, p1_asistan_yer, p1_bugun, p1_kavram, s10, sm2) + 10 sunucu testi geçti. p1_asistan_yer: kalıcı giriş artık üst çubuktaki AI düğmesi (yan-ai gizli).
 - Kanıt: docs/kanit/tm67_*.png
+
+## 6.8 / Android 2.8 — açık kalanlar kapatıldı (28 Ara 2026)
+| ID | Durum | Değişiklik | Test |
+|---|---|---|---|
+| J4 | düzeltildi | Yanlış cevapta "📖 Dersi oku" ilgili dersi (soru + doğru şık + açıklama ↔ ders metni eşleşmesi) testten çıkmadan çekmecede açar; doğru cevap ve anahtar kelimeler işaretli; "Turun sonunda yeniden sor"; "Teste dön" odağı Devam'a geri verir. Özet ekranında da var. | `e2e/s68.js` |
+| "Tekrar" kartı | düzeltildi | Aynı gün "Tekrar" denen kartın turdaki ikinci cevabı SM-2'ye ikinci puan yazmaz (ef / tekrar değişmez; bilinirse yarına, yine Tekrar ise bugün). | `e2e/sm2.js` (+2) |
+| Hatalarım | düzeltildi | `#/hatalarim` sayfası: kitap / tür / neden / zaman filtreleri, "Üçünü şimdi tekrar et", "Filtredekilerin hepsini çöz", satırdan ders. | `e2e/s68.js` |
+| S07 Atla / Bitir | düzeltildi | "✕ Bitir" ayrı (telefonda 42 px aralık), kalan soru varken onay ister. | `e2e/s68.js` |
+| J2 alıntı döngüsü | düzeltildi | Orijinal metin alıntısı → okuyucuda aynı paragraf işaretli + "Alıntılarıma dön". | `e2e/s68.js` |
+| S11 | düzeltildi | Orijinal kitaplar > Kapsam: kitap başına modül, ders, soru, görsel soru, kart, görsel, sayfa ve tam metin / yalnız tarama / yok; toplamlar katalogla eşleşir. | `e2e/s68.js` |
+| S12 | düzeltildi | Mutabakat testi: rozet = kart sayfası = Bugün (sentetik profilde 289). | `e2e/s68.js` |
+| Kısayol sayfası | düzeltildi | "?" tuşu ve Ayarlar kartı. | `e2e/s68.js` |
+| "Bu öğeyi bildir" | düzeltildi | Test geri bildiriminde ve özette ⚑ Bildir; ilerleme kaydında `bildirimler`; Ayarlar > Bildirdiklerim (kopyala / temizle). | `e2e/s68.js` |
+| Asistan fiyat metni | doğrulandı | "web araması 1.000 aramada 10 $" Anthropic duyurusuyla uyumlu (token ücretine ek): https://anthropic.com/news/web-search-api | — |
+| PC ↔ telefon aktarımı | mevcut davranış doğrulandı | Bilgisayarda "İlerlemeyi indir", telefonda "Yapıştırarak yükle" (ve tersi) zaten var. | — |
+- Hâlâ açık: beş yeni iki dilli kavram ünitesi + "tedarikçi" alıştırması (içerik yazımı), A–F puanlama düzeneğinin genel test motoruna taşınması, editoryal tarama.
