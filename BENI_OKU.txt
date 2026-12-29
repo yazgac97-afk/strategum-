@@ -1,4 +1,4 @@
-STRATEGUM — Human Intelligence Academy · 6.1
+STRATEGUM — Human Intelligence Academy · 6.9
 =============================================
 Gözlem · Psikoloji · Strateji · İletişim
 
@@ -19,6 +19,26 @@ Android
 -------
 Strategum.apk mevcut uygulamanın (com.eray.bedendili) üzerine güncelleme olarak kurulur; aynı imza, ilerleme korunur.
 Telefonda her şey çevrimdışı çalışır; yalnızca yapay zekâ asistanı internet ister.
+
+6.9 / Android 2.9 — Çalışma masası (Shredder mantığı)
+----------------------------------------------------
+Sol menüde "Çalışma masası": her modül için tek yerde öğren, özetle, sına, ilerlemeni gör.
+- Modül modül ilerleme: okuma, sorular, kartlar ve "Bana öğret" birleşik halkada; "Sıradaki adım" önerisi;
+  önceki / sonraki modül; kitap ilerlemesi ve "Kaldığın yer".
+- Özet: Kısa, Orta, Her ayrıntıyla, Bölüm bölüm, Kolay okunur, 12 yaşındaymışım gibi. AI olmadan derslerin
+  kendi cümleleri; AI ile akıcı özet, her cümlede ders çipi ve "modül metninden / çıkarım" işareti, son 3 sürüm.
+- Ana fikirler (fikir, dayanağı, sonucu, sınırı), Kavramlar (arama + ezber turu), Sayılar ve listeler (değer ne
+  anlatıyor + adım listeleri), Argümanlar (en güçlü hâli, itirazlar, gizli varsayımlar ve çökerse ne olur, en zayıf
+  nokta), Uygula (duruma uygula, "Bunu nasıl kullanırım?", 7 günlük plan).
+- Bana öğret: bir dersi kendi cümlelerinle anlat; kaçırdığın noktalar gösterilir, istersen AI puanlar.
+- Test: 10 tür (hazır, boşluk doldur, eşleştir, "bu modülde mi?", AI'ın yazdığı çoktan seçmeli, doğru/yanlış,
+  birden çok doğru, hatayı bul, açık uçlu, senaryo); düzey kolay / orta / zor / karışık / uyarlanır (bildikçe
+  zorlaşır); kapsam: bütün modül, tek ders ya da zayıf olduğun yerler. Açık uçlular sonda AI ile puanlanır;
+  "Yanlışları yeniden sor"; her yanlışta "Dersi oku".
+- Geçmiş: test grafiği, anlatımlar, AI sonuçları; Markdown kopyala / indir.
+- Seçim menüsünde Açıkla, Örnek, Nasıl kullanırım?, Çevir; AI panelindeki yanıttan bir parça seçip de sorabilirsin.
+- Ayarlar > AI kullanımı: her istek, model, token ve tahmini maliyet; aylık sınır; masa modeli; "AI'ı tamamen kapat".
+AI olmadan da masanın özet, kavram, sayı, bana öğret ve test bölümleri çalışır. İlerleme dosyan korunur.
 
 6.8 / Android 2.8 — eksikler tamamlandı
 ---------------------------------------

@@ -23,6 +23,7 @@
     ayarlar: '<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
     ai: '<path d="M12 3.5 13.7 8.3 18.5 10l-4.8 1.7L12 16.5l-1.7-4.8L5.5 10l4.8-1.7z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
     odak: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+    masa: '<path d="M3 10h18M5 10v9M19 10v9M8 6h8l2 4H6z"/>',
     harita: '<path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
     yol: '<path d="M5 21V8a3 3 0 0 1 3-3h11"/><path d="m16 2 3 3-3 3"/><circle cx="5" cy="21" r="0.5"/>',
   };
@@ -31,7 +32,7 @@
   /* ---------------- gezinme yapısı ---------------- */
   const GRUPLAR = [
     // 6.7: Trader Math düzeni — üstte başlıksız ana bölümler, altta gruplar; Ayarlar kenar çubuğunun altında
-    { ad: "", ogeler: [["", "Bugün", "bugun"], ["kartlar", "Kart tekrarı", "kartlar", "vade-rozet"], ["test", "Test merkezi", "test"], ["kavram", "Kavram dersleri", "yol"], ["alintilar", "Alıntılarım", "alinti", "alinti-rozet"]] },
+    { ad: "", ogeler: [["", "Bugün", "bugun"], ["masa", "Çalışma masası", "masa"], ["kartlar", "Kart tekrarı", "kartlar", "vade-rozet"], ["test", "Test merkezi", "test"], ["kavram", "Kavram dersleri", "yol"], ["alintilar", "Alıntılarım", "alinti", "alinti-rozet"]] },
     { ad: "Akademi", ogeler: [["kutuphane", "Kütüphane", "kutuphane"], ["yollar", "Öğrenme yolları", "harita"], ["arsiv", "Orijinal kitaplar", "arsiv"], ["atlas", "Görsel atlas", "atlas"]] },
     { ad: "Pratik", ogeler: [["okuma", "Gözlem testleri", "okuma"], ["test?mod=senaryo", "Senaryo maratonu", "senaryo"], ["hatalarim", "Hatalarım", "hata"]] },
     { ad: "Kişisel", ogeler: [["istatistik", "İlerleme", "ilerleme"], ["ara", "Ara", "ara"]] },
@@ -250,7 +251,7 @@
     const l = [];
     const ekle = (tur, baslik, alt, link, metin, oncelik = 0) => l.push({ tur, baslik, alt, link, k: katla(baslik), m: katla(metin || ""), oncelik });
     const SAYFALAR = [["#/", "Bugün"], ["#/kutuphane", "Kütüphane"], ["#/yollar", "Öğrenme yolları"], ["#/test", "Test merkezi"], ["#/okuma", "Gözlem testleri"], ["#/kartlar", "Kart tekrarı"],
-      ["#/hatalarim", "Hatalarım"], ["#/test?mod=senaryo", "Senaryo maratonu"], ["#/arsiv", "Orijinal kitaplar"], ["#/atlas", "Görsel atlas"], ["#/alintilar", "Alıntılarım"], ["#/ara", "Tam metin arama"],
+      ["#/masa", "Çalışma masası"], ["#/hatalarim", "Hatalarım"], ["#/test?mod=senaryo", "Senaryo maratonu"], ["#/arsiv", "Orijinal kitaplar"], ["#/atlas", "Görsel atlas"], ["#/alintilar", "Alıntılarım"], ["#/ara", "Tam metin arama"],
       ["#/istatistik", "İlerleme"], ["#/ayarlar", "Ayarlar"]];
     SAYFALAR.forEach(([h, a]) => ekle("sayfa", t(a), "", h, a + " " + t(a), 3));
     const AYAR = [["Tema", "tema"], ["Dil", "dil"], ["Yazı boyutu", "tipografi"], ["Sıralı mod ve geçme barajı", "ogrenme"], ["Günlük hedef", "ogrenme"], ["Yapay zekâ asistanı", "ai"], ["Yedekleme ve veri", "veri"], ["Alt gezinme", "gezinme"], ["Erişilebilirlik", "erisim"]];
@@ -398,7 +399,7 @@
   /* Trader Math üst çubuğu: konum izi (bölüm › sayfa) */
   const BOLUM = { "": ["#/", "Bugün"], kutuphane: ["#/kutuphane", "Kütüphane"], kitap: ["#/kutuphane", "Kütüphane"], modul: ["#/kutuphane", "Kütüphane"], yollar: ["#/yollar", "Öğrenme yolları"],
     kavram: ["#/kavram", "Kavram dersleri"], test: ["#/test", "Test merkezi"], okuma: ["#/okuma", "Gözlem testleri"], kartlar: ["#/kartlar", "Kart tekrarı"], arsiv: ["#/arsiv", "Orijinal kitaplar"],
-    oku: ["#/arsiv", "Orijinal kitaplar"], atlas: ["#/atlas", "Görsel atlas"], alintilar: ["#/alintilar", "Alıntılarım"], ara: ["#/ara", "Ara"], istatistik: ["#/istatistik", "İlerleme"], ayarlar: ["#/ayarlar", "Ayarlar"], hatalarim: ["#/hatalarim", "Hatalarım"] };
+    oku: ["#/arsiv", "Orijinal kitaplar"], atlas: ["#/atlas", "Görsel atlas"], alintilar: ["#/alintilar", "Alıntılarım"], ara: ["#/ara", "Ara"], istatistik: ["#/istatistik", "İlerleme"], ayarlar: ["#/ayarlar", "Ayarlar"], hatalarim: ["#/hatalarim", "Hatalarım"], masa: ["#/masa", "Çalışma masası"] };
   function yolCiz() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("?")[0]; const ilk = h.split("/")[0];
     const b = BOLUM[ilk]; const parca = [];

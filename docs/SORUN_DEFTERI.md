@@ -200,6 +200,16 @@ Son çalıştırma (20 Ara 2026): 10 birim testi ve 181 tarayıcı denetimi geç
 - Test: tüm e2e (j2, j5, p0_kayit, p0_sinav, p1_asistan_yer, p1_bugun, p1_kavram, s10, sm2) + 10 sunucu testi geçti. p1_asistan_yer: kalıcı giriş artık üst çubuktaki AI düğmesi (yan-ai gizli).
 - Kanıt: docs/kanit/tm67_*.png
 
+## 6.9 / Android 2.9 — Çalışma masası, Shredder mantığı (29 Ara 2026)
+| ID | Durum | Değişiklik | Test |
+|---|---|---|---|
+| Masa | eklendi | `#/masa` ve `#/masa/<modül>/<sekme>`: modül modül ilerleme halkası, sıradaki adım; sekmeler Özet (6 mod), Ana fikirler, Kavramlar, Sayılar, Argümanlar, Uygula, Bana öğret, Test, Geçmiş. AI sonuçları cihazda (`strategum_masa_v1`, son 3 sürüm); testler ve anlatımlar `P.masa` içinde. | `e2e/masa69.js` (33) |
+| Test türleri | eklendi | Çevrimdışı: hazır, boşluk, eşleştir, bu modülde mi. AI: çoktan, D/Y, çoklu, hatayı bul, açık uçlu (sonda puanlanır), senaryo. Düzey "uyarlanır": 2'den başlar, doğru → üst, yanlış → alt düzey. | `e2e/masa69.js` |
+| AI kullanımı | eklendi | Her AI isteği günlüğe (iş, model, token, tahmini $; içerik yok); aylık sınır ve "AI kapalı" istek göndermeyi engeller. Fiyatlar Anthropic fiyat sayfasından (Opus 5.5 4/20, Sonnet 5.5 2/10, Haiku 5.5 0,10/0,50 $/MTok; web araması 10 $/1.000). | `e2e/masa69.js` |
+| Seçim menüsü | eklendi | Açıkla / Örnek / Nasıl kullanırım? / Çevir; AI panelinde seçilen yanıt parçası için "Bunu sor / Kısalt". | `e2e/masa69.js` |
+| Kayıtlı yalnız-AI test seçimi | düzeltildi | Anahtar yokken kayıtlı türler yalnız AI ise çevrimdışı türlere döner (test başlatılamaz kalmıyordu). | `e2e/masa69.js` |
+| p1_kavram yarış | düzeltildi | Test, sayfayı yenilemeden önce kaydı sunucuya yazdırıyor (400 ms gecikmeli kayıt yarışı, ara sıra 11/12). | `e2e/p1_kavram.js` |
+
 ## 6.8 / Android 2.8 — açık kalanlar kapatıldı (28 Ara 2026)
 | ID | Durum | Değişiklik | Test |
 |---|---|---|---|

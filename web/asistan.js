@@ -173,18 +173,57 @@ Kurallar:
   }
 
   /* ---------- API ---------- */
-  async function cagir(govde) {
-    const anahtar = ls.al(ANAHTAR_LS);
+  /* 6.9: her AI isteği kullanım günlüğüne yazılır (zaman, iş, model, token, tahmini maliyet); aylık sınır ve "AI kapalı" burada uygulanır.
+     Fiyatlar (USD / milyon token): Anthropic fiyat sayfası, platform.claude.com/docs/en/about-claude/pricing — web araması 1.000 aramada 10 $. */
+  const FIYAT = { "claude-opus-5-5": [4, 20], "claude-sonnet-5-5": [2, 10], "claude-haiku-5-5": [0.10, 0.50] };
+  function maliyet(model, u) {
+    const f = FIYAT[model]; if (!f || !u) return null;
+    const giren = (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) * 1.25 + (u.cache_read_input_tokens || 0) * 0.1;
+    let k = f; if (model === "claude-haiku-5-5" && (u.input_tokens || 0) > 100000) k = [0.50, 2.50];
+    return (giren * k[0] + (u.output_tokens || 0) * k[1]) / 1e6 + ((u.server_tool_use?.web_search_requests || 0) * 10) / 1000;
+  }
+  const kullanim = () => { const a = (P.ai_kullanim ||= { kayit: [], sinir: 0, kapali: false }); a.kayit ||= []; return a; };
+  const buAy = () => new Date().toISOString().slice(0, 7);
+  function aylikHarcama() { return kullanim().kayit.filter((k) => (k.t || "").startsWith(buAy())).reduce((x, k) => x + (k.usd || 0), 0); }
+  function sinirDenetle() {
+    const a = kullanim();
+    if (a.kapali) throw new Error("AI kapalı: Ayarlar > AI kullanımı'ndan açabilirsin. Kitaplar, testler ve kartlar AI olmadan çalışır.");
+    if (a.sinir > 0 && aylikHarcama() >= a.sinir) throw new Error(`Bu ayın AI sınırına ulaştın (${a.sinir} $). Ayarlar > AI kullanımı'ndan sınırı değiştirebilirsin.`);
+  }
+  function kullanimYaz(is, model, j, sure) {
+    const u = j?.usage || {}; const a = kullanim();
+    a.kayit.push({ t: new Date().toISOString(), is, model, giren: u.input_tokens || 0, cikan: u.output_tokens || 0, web: u.server_tool_use?.web_search_requests || 0, usd: maliyet(model, u), sn: Math.round(sure / 100) / 10 });
+    if (a.kayit.length > 500) a.kayit = a.kayit.slice(-500);
+    try { kaydet(); } catch (e) { /* yok */ }
+  }
+  async function cagir(govde, ops = {}) {
+    sinirDenetle();
+    const anahtar = ls.al(ANAHTAR_LS); const t0 = Date.now();
     const r = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
       headers: { "content-type": "application/json", "x-api-key": anahtar, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
       body: JSON.stringify(govde),
-      signal: AI.iptal ? AI.iptal.signal : undefined,
+      signal: ops.signal || (AI.iptal ? AI.iptal.signal : undefined),
     });
     let j = null; try { j = await r.json(); } catch (e) { /* yok */ }
     if (!r.ok) throw new Error(hataCevir(r.status, j?.error?.message, j?.error?.type));
+    kullanimYaz(ops.is || "Asistan sohbeti", govde.model, j, Date.now() - t0);
     return j;
   }
+  /* Çalışma masası ve seçim menüsü için tek seferlik çağrı: sistem + istem → metin (ya da JSON) */
+  window.AI_TEK = async function ({ sistem, istem, model, max_tokens = 4000, is = "Çalışma masası", json = false, signal } = {}) {
+    if (!ls.al(ANAHTAR_LS)) throw new Error("AI_ANAHTAR_YOK");
+    const j = await cagir({ model: model || ayar().model, max_tokens, system: sistem, messages: [{ role: "user", content: istem }] }, { is, signal });
+    const metin = (j.content || []).filter((b) => b.type === "text").map((b) => b.text).join("\n").trim();
+    if (!json) return metin;
+    const a = metin.indexOf("{"), b = metin.lastIndexOf("}");
+    if (a < 0 || b < a) throw new Error("AI yanıtı beklenen biçimde gelmedi. Bir kez daha dene.");
+    try { return JSON.parse(metin.slice(a, b + 1)); } catch (e) { throw new Error("AI yanıtı okunamadı (JSON). Bir kez daha dene."); }
+  };
+  window.AI_ANAHTAR_VAR = () => !!ls.al(ANAHTAR_LS);
+  window.AI_MODEL = () => ayar().model;
+  window.AI_MODELLER = MODELLER;
+  window.AI_KULLANIM = { kullanim, aylikHarcama, maliyet, FIYAT };
   function araclar() {
     const t = [
       { name: "kitaplarda_ara", description: "Uygulamadaki kitapların tam metninde ve uygulamanın Türkçe derslerinde arama yapar; en ilgili pasajları kaynak etiketleriyle döndürür.", input_schema: { type: "object", properties: { sorgu: { type: "string", description: "Arama kelimeleri (İngilizce ya da Türkçe)" }, kitap: { type: "string", description: "İsteğe bağlı kitap kodu: " + Object.keys(D.kitaplar).join(", ") } }, required: ["sorgu"] } },
@@ -255,7 +294,7 @@ Kurallar:
     fotoCiz(); ciz();
     try {
       for (let tur = 0; tur < 10; tur++) {
-        const j = await cagir({ model: ayar().model, max_tokens: 3000, system: sistem(), tools: araclar(), messages: gonderilecek() });
+        const j = await cagir({ model: ayar().model, max_tokens: 3000, system: sistem(), tools: araclar(), messages: gonderilecek() }, { is: "Asistan sohbeti" });
         AI.mesajlar.push({ role: "assistant", content: j.content });
         ciz();
         if (j.stop_reason === "tool_use") {

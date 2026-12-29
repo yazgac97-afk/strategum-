@@ -55,7 +55,7 @@ const ok = (k, m) => { if (!k) { console.log('FAIL', m); process.exitCode = 1; }
   for (const m of ['m4', 'm5']) await p.tap(`[data-madde="${m}"][data-v="${dogru[m]}"]`);
   await p.tap('#kv-o-kontrol'); await p.waitForSelector('.kv-geri');
   const k1 = await p.evaluate(() => JSON.stringify(P.kavramlar['gozlem-cikarim'].kanit['s-muzakere']));
-  await p.reload(); await p.waitForSelector('.kv-sinif'); await p.waitForTimeout(300);
+  await p.evaluate(() => (typeof ilerlemeSunucuyaYaz === 'function' ? ilerlemeSunucuyaYaz() : null)); await p.waitForTimeout(300); await p.reload(); await p.waitForSelector('.kv-sinif'); await p.waitForTimeout(300);
   const k2 = await p.evaluate(() => P.kavramlar['gozlem-cikarim'].kanit['s-muzakere']);
   ok(k2 && k2.d + k2.y === 1 && k2.tur === 'ipuclu', 'beş satır tek alıştırma olarak bir kez, "ipuçlu" yazıldı: ' + k1);
   ok(errs.length === 0, 'sayfa hatası yok ' + errs.join(' | '));

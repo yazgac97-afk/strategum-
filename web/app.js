@@ -451,6 +451,7 @@ function seciliBaglam() {
   if (metin.length < 3) return null;
   const r = sel.getRangeAt(0);
   const kok = r.commonAncestorContainer.nodeType === 1 ? r.commonAncestorContainer : r.commonAncestorContainer.parentElement;
+  if (kok && kok.closest("#ai-akis") && !kok.closest("input, textarea, button")) return { metin: metin.slice(0, 4000), kaynak: null, gorseller: [], rect: r.getBoundingClientRect(), ai: true };   // 6.9: AI'ın kendi yanıtı da sorulabilir
   if (!kok || !kok.closest("#ana") || kok.closest("input, textarea, button, .secenekler, .alinti-kart")) return null;
   const ek = {};
   const ders = kok.closest(".ders[data-i]");
@@ -481,7 +482,8 @@ function balonKur() {
     const b = seciliBaglam();
     if (!b) { if (balon.dataset.mod !== "menu") gizle(); return; }
     son = b; balon.dataset.mod = "";
-    balon.innerHTML = `<button data-ab="metin">❝ Alıntı kaydet</button>${b.gorseller.length ? `<button data-ab="ikisi" title="Metni ve yanındaki görseli birlikte kaydet">❝ + görselle kaydet</button>` : ""}${window.asistanAc ? `<button data-ab="sor" title="Seçtiğin metni yapay zekâ asistanına sor">✦ Sor</button>` : ""}`;
+    balon.innerHTML = `<button data-ab="metin">❝ Alıntı kaydet</button>${b.gorseller.length ? `<button data-ab="ikisi" title="Metni ve yanındaki görseli birlikte kaydet">❝ + görselle kaydet</button>` : ""}${window.asistanAc ? `<button data-ab="sor" title="Seçtiğin metni yapay zekâ asistanına sor">✦ Sor</button><button data-ab="ai:acikla" title="Bunu açıkla">Açıkla</button><button data-ab="ai:ornek" title="Bir örnek ver">Örnek</button><button data-ab="ai:nasil" title="Bunu nasıl kullanırım?">Nasıl kullanırım?</button><button data-ab="ai:cevir" title="Türkçe ↔ İngilizce çevir">Çevir</button>` : ""}`;
+    if (b.ai) balon.innerHTML = `<button data-ab="sor">✦ Bunu sor</button><button data-ab="ai:acikla">Açıkla</button><button data-ab="ai:ornek">Örnek</button><button data-ab="ai:ozet">Kısalt</button><button data-ab="ai:cevir">Çevir</button>`;
     balon.hidden = false;
     const w = balon.offsetWidth, hh = balon.offsetHeight;
     let x = b.rect.left + b.rect.width / 2 - w / 2, y = dokunmatik ? b.rect.bottom + 26 : b.rect.top - hh - 10;
@@ -527,7 +529,17 @@ function balonKur() {
       gizle(); return;
     }
     if (!son) return;
-    if (t.dataset.ab === "sor") { const m = son.metin.length > 1500 ? son.metin.slice(0, 1500) + "…" : son.metin; window.getSelection()?.removeAllRanges(); gizle(); asistanAc(`„${m}"\n\nBu kısmı açıklar mısın? `); return; }
+    if (t.dataset.ab === "sor") { const m = son.metin.length > 1500 ? son.metin.slice(0, 1500) + "…" : son.metin; window.getSelection()?.removeAllRanges(); gizle(); asistanAc(`„${m}"\n\n${son.ai ? "Bu yanıtın şu kısmını sormak istiyorum: " : "Bu kısmı açıklar mısın? "}`); return; }
+    if (t.dataset.ab.startsWith("ai:")) {   // 6.9: seçim menüsünden tek dokunuşla AI eylemleri (Shredder)
+      const m = son.metin.length > 2500 ? son.metin.slice(0, 2500) + "…" : son.metin; window.getSelection()?.removeAllRanges(); gizle();
+      const dilEn = window.DIL && DIL.get().ai === "en";
+      const istem = { acikla: dilEn ? "Explain this clearly and simply; say which book or lesson it relates to." : "Bunu sade ve net açıkla; hangi kitap ya da dersle ilgili olduğunu söyle.",
+        ornek: dilEn ? "Give one concrete, everyday example of this." : "Bunun için günlük hayattan tek bir somut örnek ver.",
+        nasil: dilEn ? "How do I use this in real life? 3–5 practical steps." : "Bunu gerçek hayatta nasıl kullanırım? 3–5 pratik adım.",
+        ozet: dilEn ? "Shorten this to 2–3 sentences without losing the point." : "Bunu anlamını kaybetmeden 2–3 cümleye indir.",
+        cevir: "Bunu Türkçeye çevir; zaten Türkçeyse İngilizceye çevir. Yalnızca çeviriyi yaz. / Translate into Turkish; if already Turkish, into English. Only the translation." }[t.dataset.ab.slice(3)];
+      window.asistanGonder?.(`„${m}"\n\n${istem}`); return;
+    }
     const ok = alintiEkle({ metin: son.metin, gorseller: t.dataset.ab === "ikisi" ? son.gorseller.slice(0, 2) : [], kaynak: son.kaynak });
     if (ok) bildir(t.dataset.ab === "ikisi" ? "Alıntı görseliyle kaydedildi ❝" : "Alıntı kaydedildi ❝");
     window.getSelection()?.removeAllRanges(); gizle();
