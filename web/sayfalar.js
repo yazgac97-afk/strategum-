@@ -673,6 +673,7 @@ function yonlendir() {
   const sorgu = new URLSearchParams(tam.split("?")[1] || "");
   navAktif(h); KABUK.altAktif();
   window.scrollTo(0, 0);
+  baslikYaz("");   // 7.0: başlığı yazmayan sayfalarda bir önceki sayfanın adı konum izinde kalmasın
   if (!a) return sayfaBugun();
   if (a === "kutuphane") return sayfaKutuphane();
   if (a === "yollar") return sayfaYollar(b);

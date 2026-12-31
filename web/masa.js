@@ -426,11 +426,11 @@ ${T("Yalnızca JSON", "Only JSON")}: {"puan":70,"guclu":["…"],"eksik":["…"],
         const aiPay = aiTur.length ? Math.max(aiTur.length, Math.round(ayar.sayi * aiTur.length / ayar.turler.length)) : 0;
         let sorular = yerelSorular(m, yerel, ayar.sayi - aiPay, dersler, ayar.duzey);
         if (aiTur.length) {
-          await calistir(m, g, () => aiSorular(m, aiTur, Math.max(aiPay, ayar.sayi - sorular.length), dersler, ayar.duzey), (v) => { sorular = karistir([...sorular, ...v]).slice(0, ayar.sayi); kosucu(m, g, sorular, ayar); }, ciz, t("Sorular hazırlanıyor…"));
+          await calistir(m, g, () => aiSorular(m, aiTur, Math.max(aiPay, ayar.sayi - sorular.length), dersler, ayar.duzey), (v) => { sorular = karistir([...sorular, ...v]); if (ayar.duzey !== "uyarlanir") sorular = sorular.slice(0, ayar.sayi); kosucu(m, g, sorular, ayar); }, ciz, t("Sorular hazırlanıyor…"));
           return;
         }
         if (!sorular.length) { ciz(`<div class="masa-uyari">${t("Bu kapsamdan bu türlerde soru çıkmadı. Başka tür ya da kapsam seç.")}</div>`); return; }
-        kosucu(m, g, karistir(sorular).slice(0, ayar.sayi), ayar);
+        kosucu(m, g, ayar.duzey === "uyarlanir" ? karistir(sorular) : karistir(sorular).slice(0, ayar.sayi), ayar);   // uyarlanır: bütün havuz kalır, düzeye göre seçilir, sayıya ulaşınca biter
       };
     };
     ciz();
@@ -496,12 +496,13 @@ ${T("Yalnızca JSON", "Only JSON")}: {"sorular":[{"tur":"coktan|dy|coklu|hata|ac
     // uyarlanır düzey: 2'den başlar; doğru → bir üst, yanlış → bir alt; sıradaki soru o düzeye en yakın olandır
     const uyar = ayar.duzey === "uyarlanir"; let seviye = 2;
     const siraDiz = () => { if (!uyar || i >= sorular.length) return; let en = i; for (let k = i; k < sorular.length; k++) if (Math.abs((sorular[k].z || 2) - seviye) < Math.abs((sorular[en].z || 2) - seviye)) en = k; if (en !== i) [sorular[i], sorular[en]] = [sorular[en], sorular[i]]; };
-    const ilerle = () => { const c = cev[i]; if (uyar && c && c.dogru !== null && c.dogru !== undefined) seviye = Math.max(1, Math.min(3, seviye + (c.dogru ? 1 : -1))); i++; siraDiz(); };
+    const hedef = uyar ? Math.min(ayar.sayi || sorular.length, sorular.length) : sorular.length;
+    const ilerle = () => { const c = cev[i]; if (uyar && c && c.dogru !== null && c.dogru !== undefined) seviye = Math.max(1, Math.min(3, seviye + (c.dogru ? 1 : -1))); i++; if (uyar && i >= hedef) sorular.length = i; siraDiz(); };
     siraDiz();
     KABUK.oturumKorumasi?.(true, () => sonuc());
     const ciz = () => {
       const q = sorular[i]; const cv = cev[i];
-      const ust = `<div class="masa-kos-ust"><span class="soluk">${i + 1} / ${sorular.length} · ${q.kaynak === "ai" ? "✦ " : ""}${esc(t(TUR_AD[q.tur] || q.tur))}</span><i class="masa-kos-cubuk"><em style="width:${(i / sorular.length) * 100}%"></em></i><button class="dugme kucuk hayalet tehlike-metin" data-k="bitir">✕ ${t("Bitir")}</button></div>`;
+      const ust = `<div class="masa-kos-ust"><span class="soluk">${i + 1} / ${hedef} · ${q.kaynak === "ai" ? "✦ " : ""}${esc(t(TUR_AD[q.tur] || q.tur))}</span><i class="masa-kos-cubuk"><em style="width:${(i / hedef) * 100}%"></em></i><button class="dugme kucuk hayalet tehlike-metin" data-k="bitir">✕ ${t("Bitir")}</button></div>`;
       let govde = "";
       if (q.tur === "coktan") govde = `${q.durum ? `<div class="durum">${esc(q.durum)}</div>` : ""}<h2>${esc(q.soru)}</h2><div class="secenekler">${q.secenekler.map((s, j) => `<button class="secenek ${cv ? (j === q.dogru ? "dogru" : j === cv.v ? "yanlis" : "") : ""}" data-v="${j}" ${cv ? "disabled" : ""}><span class="harf">${"ABCDE"[j]}</span>${esc(s)}</button>`).join("")}</div>`;
       if (q.tur === "dy") govde = `<h2>${esc(q.soru)}</h2>${q.ek ? `<p class="soluk">${esc(q.ek)}</p>` : ""}<div class="secenekler iki">${[[true, t("Doğru")], [false, t("Yanlış")]].map(([v, a]) => `<button class="secenek ${cv ? (v === q.dogru ? "dogru" : v === cv.v ? "yanlis" : "") : ""}" data-v="${v}" ${cv ? "disabled" : ""}>${a}</button>`).join("")}</div>`;
@@ -510,7 +511,7 @@ ${T("Yalnızca JSON", "Only JSON")}: {"sorular":[{"tur":"coktan|dy|coklu|hata|ac
       if (q.tur === "hata") govde = `<h2>${t("Hatayı bul")}</h2><blockquote>${esc(q.soru)}</blockquote><label>${t("Yanlış olan")} <input id="k-hata" value="${cv ? esc(cv.v.hata) : ""}" ${cv ? "disabled" : ""}></label><label>${t("Doğrusu")} <input id="k-dogru" value="${cv ? esc(cv.v.dogru) : ""}" ${cv ? "disabled" : ""}></label>${cv ? `<p>${t("Hatalı kısım")}: <b>${esc(q.hatali || "")}</b> → ${t("doğrusu")}: <b>${esc(q.dogrusu || "")}</b></p>` : `<button class="dugme ana" data-k="onay">${t("Yanıtla")}</button>`}`;
       if (q.tur === "acik") govde = `<h2>${esc(q.soru)}</h2><textarea id="k-acik" rows="5" ${cv ? "disabled" : ""} placeholder="${t("Yanıtını yaz; test sonunda AI değerlendirir.")}">${cv ? esc(cv.v) : ""}</textarea>${cv ? "" : `<button class="dugme ana" data-k="onay">${t("Kaydet ve devam")}</button>`}`;
       if (q.tur === "eslestir") { const sag = q._sag ||= karistir(q.ciftler.map((c, j) => j)); govde = `<h2>${esc(q.soru)}</h2><div class="masa-eslestir">${q.ciftler.map((c, j) => `<div><b>${esc(c.sol)}</b><select data-es="${j}" ${cv ? "disabled" : ""}><option value="">—</option>${sag.map((k) => `<option value="${k}" ${cv && +cv.v[j] === k ? "selected" : ""}>${esc(q.ciftler[k].sag.slice(0, 110))}</option>`).join("")}</select>${cv ? (+cv.v[j] === j ? " ✓" : ` ✗ <span class="soluk kucuk">${esc(c.sag.slice(0, 110))}</span>`) : ""}</div>`).join("")}</div>${cv ? "" : `<button class="dugme ana" data-k="onay">${t("Yanıtla")}</button>`}`; }
-      const geri = cv && q.tur !== "acik" ? `<div class="geri ${cv.dogru ? "iyi" : "kotu"}"><b>${cv.dogru ? t("Doğru.") : t("Yanlış.")}</b> ${esc(q.aciklama || "")}<div class="satir" style="margin-top:10px">${q.ders >= 0 ? `<button class="dugme kucuk${cv.dogru ? "" : " vurgulu"}" data-ders="${q.ders}">📖 ${t("Dersi oku")} · D${q.ders + 1}</button>` : ""}<span class="ara-bosluk"></span><button class="dugme ana" data-k="ileri">${i + 1 < sorular.length ? t("Devam") : t("Sonucu gör")}</button></div></div>` : "";
+      const geri = cv && q.tur !== "acik" ? `<div class="geri ${cv.dogru ? "iyi" : "kotu"}"><b>${cv.dogru ? t("Doğru.") : t("Yanlış.")}</b> ${esc(q.aciklama || "")}<div class="satir" style="margin-top:10px">${q.ders >= 0 ? `<button class="dugme kucuk${cv.dogru ? "" : " vurgulu"}" data-ders="${q.ders}">📖 ${t("Dersi oku")} · D${q.ders + 1}</button>` : ""}<span class="ara-bosluk"></span><button class="dugme ana" data-k="ileri">${i + 1 < hedef ? t("Devam") : t("Sonucu gör")}</button></div></div>` : "";
       g.innerHTML = `<div class="masa-kos">${ust}<div class="soru-kart">${govde}${geri}</div></div>`;
       g.querySelector('[data-k="ileri"]')?.focus();
     };

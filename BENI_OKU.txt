@@ -1,4 +1,4 @@
-STRATEGUM — Human Intelligence Academy · 6.9
+STRATEGUM — Human Intelligence Academy · 7.0
 =============================================
 Gözlem · Psikoloji · Strateji · İletişim
 
@@ -19,6 +19,24 @@ Android
 -------
 Strategum.apk mevcut uygulamanın (com.eray.bedendili) üzerine güncelleme olarak kurulur; aynı imza, ilerleme korunur.
 Telefonda her şey çevrimdışı çalışır; yalnızca yapay zekâ asistanı internet ister.
+
+7.0 / Android 3.0 — okuyucu, kart tekrarı ve ilerleme yenilendi
+-------------------------------------------------------------
+Okurken:
+- Her dersin sonunda "Kendini yokla": o derse ait 3 soru, sayfadan çıkmadan. Yanlışlar Hatalarım'a, cevaplar
+  isabet istatistiğine yazılır.
+- "Hatırla": dersin bir noktasındaki anahtar kelime gizlenir; aklından tamamlayıp dokunursun, kendin puanlarsın.
+- "Dinle" (masaüstü): dersi sesli okur. İçindekilerde her dersin okuma süresi; üstte okuma ilerleme çizgisi.
+Kart tekrarı:
+- Önümüzdeki 14 günün kart takvimi, kart durumları (yeni / öğreniliyor / genç / olgun), kitap kitap tablo ve
+  kitap başına "Çalış", en zor kartların, bütün kartlarda arama yapan kart tarayıcı.
+İlerleme:
+- 26 haftalık çalışma takvimi (ısı haritası), bu hafta / geçen hafta karşılaştırması, en iyi gün,
+  kitap kitap ilerleme çubukları. Modül tabloları kitap kitap katlanır; sayfa çok kısaldı.
+Çalışma masası: "Uyarlanır" testte bütün soru havuzu kullanılır, zorluk doğru bildikçe gerçekten artar.
+Düzeltmeler: konum izinde önceki sayfanın adı kalmıyor; bir kitaptan çıkınca kenar çubuğu menüye döner;
+kitap kartlarındaki ilerleme halkaları düzgün çiziliyor.
+İlerleme dosyan korunur; hiçbir kayıt silinmez.
 
 6.9 / Android 2.9 — Çalışma masası (Shredder mantığı)
 ----------------------------------------------------

@@ -200,6 +200,17 @@ Son çalıştırma (20 Ara 2026): 10 birim testi ve 181 tarayıcı denetimi geç
 - Test: tüm e2e (j2, j5, p0_kayit, p0_sinav, p1_asistan_yer, p1_bugun, p1_kavram, s10, sm2) + 10 sunucu testi geçti. p1_asistan_yer: kalıcı giriş artık üst çubuktaki AI düğmesi (yan-ai gizli).
 - Kanıt: docs/kanit/tm67_*.png
 
+## 7.0 / Android 3.0 — okuyucu, kart tekrarı, ilerleme (31 Ara 2026)
+| ID | Durum | Değişiklik | Test |
+|---|---|---|---|
+| Konum izi | düzeltildi | Başlık yazmayan sayfalarda (Kart tekrarı, İlerleme) önceki sayfanın adı konum izinde kalıyordu; yönlendirme başında başlık sıfırlanıyor. | `e2e/s70.js` |
+| Kenar çubuğu | düzeltildi | Kitap/modül sayfasından çıkınca kenar çubuğu kitap ağacında kaydırılmış kalıyordu; etkin menü öğesi görünür yapılıyor. | `e2e/s70.js` |
+| İlerleme halkaları | düzeltildi | Kenar çubuğunun `.halka` kuralı SVG halkalara bulaşıyordu (kalın siyah disk); kural `span.halka` ile sınırlandı. | `e2e/s70.js` |
+| Okuyucu | eklendi | Ders sonu "Kendini yokla" (dersBul ile derse eşlenen sorular, soru kaydına yazar), "Hatırla" (boşluklu nokta, kendin puanla), "Dinle" (yalnız konuşma sentezi olan tarayıcıda), ders okuma süreleri, okuma çizgisi. | `e2e/s70.js` |
+| Kart tekrarı | eklendi | 14 günlük vade takvimi, kart durumu dağılımı, kitap kitap tablo + Çalış, en zor kartlar, kart tarayıcı (arama + durum süzgeci, serbest çalışma takvime yazmaz). | `e2e/s70.js` |
+| İlerleme | eklendi | 26 haftalık ısı haritası, haftalık karşılaştırma, kitap kitap ilerleme; modül tabloları katlanır (sayfa ~31.000 px → ~4.500 px). | `e2e/s70.js` |
+| Uyarlanır test | düzeltildi | Soru havuzu önceden rastgele kesildiği için bir düzeyin soruları kalmayabiliyordu; artık bütün havuz kalır, seçilen sayıya ulaşınca biter. | `e2e/masa69.js` |
+
 ## 6.9 / Android 2.9 — Çalışma masası, Shredder mantığı (29 Ara 2026)
 | ID | Durum | Değişiklik | Test |
 |---|---|---|---|

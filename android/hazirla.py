@@ -95,7 +95,7 @@ yama('$("#disa").onclick = () => { const u = URL.createObjectURL(new Blob([JSON.
      '    try { const v = JSON.parse(t.value); if (!v.ayarlar) throw 0; P = Object.assign(bosIlerleme(), v); kaydet(true); temaUygula(); yanCiz(); bildir("İlerleme yüklendi"); sayfaAyarlar(); } catch (e) { bildir("Bu metin bir ilerleme kaydı değil."); } };')
 js = js.replace('src="/${', 'src="${').replace('src="/gorseller/', 'src="gorseller/').replace('src="/web/', 'src="web/')
 open(os.path.join(hedef, "web", "sayfalar.js"), "w", encoding="utf-8").write(js)
-for ad in ("kabuk.js", "asistan.js", "okuma.js", "i18n.js", "kavram.js", "s68.js", "masa.js"):
+for ad in ("kabuk.js", "asistan.js", "okuma.js", "i18n.js", "kavram.js", "s68.js", "masa.js", "s70.js"):
     y = os.path.join(hedef, "web", ad); x = open(y, encoding="utf-8").read()
     x = x.replace('src="/${', 'src="${').replace('src="/gorseller/', 'src="gorseller/').replace('src="/web/', 'src="web/')
     open(y, "w", encoding="utf-8").write(x)

@@ -266,6 +266,11 @@ function navAktif(r) {
   if (hedef && getComputedStyle(yan).overflowY !== "visible") {
     const yr = yan.getBoundingClientRect(), hr = hedef.getBoundingClientRect();
     if (hr.top < yr.top + 60 || hr.bottom > yr.bottom - 70) yan.scrollTop += hr.top - yr.top - yr.height / 3;
+  } else if (yan && !kid) {
+    // 7.0: kitap dışı bir sayfaya geçince etkin menü öğesi görünür olsun (kenar çubuğu kitap ağacında takılı kalmasın)
+    const ak = yan.querySelector("a.aktif[data-r]:not([data-r^='kitap/']):not([data-r^='modul/'])");
+    if (ak) { const yr = yan.getBoundingClientRect(), hr = ak.getBoundingClientRect(); if (hr.top < yr.top || hr.bottom > yr.bottom) yan.scrollTop += hr.top - yr.top - 80; }
+    else if (!r || !ra) yan.scrollTop = 0;
   }
 }
 

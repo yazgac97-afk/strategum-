@@ -125,7 +125,7 @@ const ok = (k, m) => { if (!k) { console.log('FAIL', m); process.exitCode = 1; }
   ok(ai.acik, 'açık uçlu yanıt sonda AI ile değerlendirildi (75/100)');
 
   // uyarlanır düzey: doğru bildikçe sıradaki soru zorlaşır
-  await p.evaluate(() => { window.__eski = window.AI_TEK; window.AI_TEK = async () => ({ sorular: [1, 1, 2, 2, 3, 3].map((z, k) => ({ tur: 'coktan', soru: `Z${z}-${k}`, secenekler: ['a', 'b'], dogru: 0, aciklama: '', ders: 1, duzey: z })) }); });
+  await p.evaluate(() => { window.__eski = window.AI_TEK; window.AI_TEK = async () => ({ sorular: [1, 1, 1, 2, 2, 2, 3, 3, 3].map((z, k) => ({ tur: 'coktan', soru: `Z${z}-${k}`, secenekler: ['a', 'b'], dogru: 0, aciklama: '', ders: 1, duzey: z })) }); });
   await p.click('#ms-yeni'); await p.waitForSelector('#ts-basla');
   await p.evaluate(() => { document.querySelectorAll('.masa-turler input').forEach((x) => { x.checked = x.value === 'ai_coktan'; }); });
   await p.selectOption('#ts-sayi', '5'); await p.selectOption('#ts-duzey', 'uyarlanir'); await p.click('#ts-basla'); await p.waitForSelector('.masa-kos');
